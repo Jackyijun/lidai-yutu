@@ -1,6 +1,6 @@
 # 统一数据格式 v1
 
-规范第十九节迁移第 2 步的产物：各卷共用的一套数据格式，以及跨卷的全局表。
+统一架构迁移第 2 步的产物（要点见《规范-数据与构建》第二节）：各卷共用的一套数据格式，以及跨卷的全局表。
 
 **现状（2026-11）**：各卷的史料仍写在各卷自己的源文件里，用各卷的 `run.py`（第 1 段）写成 `eras/<短名>/source.json`（入库，是数据来源）：旧版页面里内嵌的 GEO、DATA 两块，不含疆域几何与疆域色（架构整理第三批起；此前是整张旧版页面 `legacy.html`）。秦汉卷例外，它的第 1 段自己拼合引擎的疆域，source.json 带几何。v1 数据包由 source.json 转出（`legacy.py` 的 `bundle_of`），疆域由 `engine_geom.py` 从各卷的 `engine.json` 填进来，颜色由 `overlay.py` 按 `global/palette.toml` 填；转回旧格式与 source.json 完全相同（往返无损：`roundtrip.py` 解析后逐项比，略去 source.json 里没有的几何与颜色）。旧格式有战国式（春秋、战国）与唐宋系两套，v1 只有一种「点 → 单位 → 政权」的写法（2026-11-20 起；此前春秋、战国是另一种简单写法）。第 3 步起，`build.py` 在往返校验之后套用不牵动疆域的改正（`core/v1/overlay.py`），新页面 `docs/<短名>/` 由改正后的 v1 生成（`core/web/`）。之后各卷逐步改成直接写 v1，旧格式随之退役。
 
@@ -15,14 +15,14 @@
 | `core/v1/overlay.py` | 第 3 步先行的改正：条目点位、英文译名、标了 step = 3 的内容、时间轴短标题；全局配色 | 是 |
 | `eras/<短名>/source.json` | 各卷第 1 段的产物，v1 的数据来源（键：`v` 版本、`inline` 唐宋系的几何写法、`geo`、`data`） | 是（构建生成） |
 | `eras/<短名>/engine.json` | 统一疆域引擎算出的各节点疆域，生成 v1 时换进去（秦汉卷没有） | 是（构建生成） |
-| `eras/<短名>/short.tsv` | 时间轴短标题（唐宋系；战国式写在各卷源文件里） | 是（手写） |
+| `eras/<短名>/short.tsv` | 时间轴短标题（汉末、两晋、隋唐、唐宋、宋元、民国六卷；春秋、战国、秦汉写在各卷源文件里） | 是（手写） |
 | `global/places.jsonl` | 全局地点表 | 是 |
 | `global/polities.jsonl` | 全局政权表（含二级单位：藩镇、路、派系等） | 是 |
 | `global/physical.jsonl` | 全局山川表（山脉、河流、运河、沙漠、长城、道路） | 是 |
 | `global/glossary.jsonl` | 全局译名表 | 是 |
 | `global/decisions.toml` | 人工决定：地点定组与城址、治所迁城、政权合并与 ID、山川画法、译名 | 是（手写） |
-| `global/palette.toml` | 全局配色：按政权全局 ID 定浅、深两色，五德主色（规范第三节）；`core/v1/overlay.py` 套用；新政权用 `tools/palette.py` 选色 | 是（手写） |
-| `global/walls.toml` | 国界墙：统一疆域引擎烧进代价栅格的今国界与手画的历史界线（规范第十三节「混合疆域法」，民国卷用） | 是（手写） |
+| `global/palette.toml` | 全局配色：按政权全局 ID 定浅、深两色，五德主色（《规范-页面》第三节）；`core/v1/overlay.py` 套用；新政权用 `tools/palette.py` 选色 | 是（手写） |
+| `global/walls.toml` | 国界墙：统一疆域引擎烧进代价栅格的今国界与手画的历史界线（《规范-数据与构建》第三节第 10 条「国界墙」，民国卷用） | 是（手写） |
 | `global/corrections.toml` | 各卷页面里要改的内容（坐标以外） | 是（手写） |
 | `global/corrections.md` | 各卷改正清单：坐标、内容、英文 | 是 |
 | `global/junctions.toml` | 相邻两卷的衔接与空档 | 是（手写） |
@@ -109,6 +109,7 @@ v1 里所有时间都是**月序号** `t = 年 × 12 + (月 − 1)`。
 | `names` | 改名：`[[t, 名], …]` |
 | `t1` | 最后一个参与分区的月份，此后不参与（春秋、战国为早期小国、戎狄补的点，`content/seeds.txt` 的 `~年份`；隋唐卷 669 年后退出的本卷独有点，`content/seeds_late.py` 的 `RETIRE`） |
 | `t0` | 第一个参与分区的月份，此前不参与（春秋、战国，`content/seeds.txt` 的 `^年份`：战国卷前280 起的下辨；隋唐卷 670 年起补入的唐宋卷点，`content/seeds_late.py` 的 `IMPORT`；另有 `EXTRA` 的东牟山，698 年起） |
+| `v0` | 起显的月份（第 1 段 seeds 的 `v` × 12，即那年正月）：此前的节点不画这个点、不列它的沿革，索引里标灰，选中时跳到它出现的节点。现在只有隋唐卷用（`content/seeds_late.py` 的 `VIS`、`SHOW`），只管显示，不影响分区。有 `t0` 的点同样到 `t0` 那年才画（隋唐卷 `IMPORT`、`EXTRA` 补入的点）；`v0`、`t0` 都没有的州府城邑点从首节点起就画 |
 | `global` | `false`：不进全局地点表。春秋、战国的归属点取自两卷共用的 `content/seeds.txt`，是推算疆域用的分区点，暂不进全局表；两卷的城邑以条目进全局表 |
 | `jn` `jnm` `note` | 郡名、郡名变化、说明 |
 | `en` | 英文 |
@@ -118,7 +119,7 @@ v1 里所有时间都是**月序号** `t = 年 × 12 + (月 − 1)`。
 | 字段 | 含义 |
 | --- | --- |
 | `t` `tp` | 时间、精度 |
-| `title` `desc` `short` | 标题、说明、时间轴短标题（春秋、战国写在源文件里，其余各卷由 `eras/<短名>/short.tsv` 并入） |
+| `title` `desc` `short` | 标题、说明、时间轴短标题（春秋、战国、秦汉写在源文件里，其余六卷由 `eras/<短名>/short.tsv` 并入） |
 | `era` `era2` | 年号、并行年号（唐宋系） |
 | `en` | 英文：`title` `desc` `short` `era` `era2` `lab` |
 | `u` | 单位疆域：`{单位: 几何序号}`，单位是 `polities` 的序号（字符串） |
@@ -240,7 +241,7 @@ v1 里所有时间都是**月序号** `t = 年 × 12 + (月 − 1)`。
 4. 各卷页面里要改的内容（名称、归属、画错的山川等），写进 `global/corrections.toml`。
 5. 再运行 `registry.py`，看清单、`global/corrections.md` 和 `git diff global/` 是否如愿。
 
-配色不同的政权这一步只列出；统一时改按五德主色、邻接避让重定，写在 `global/palette.toml`（2026-11-17 定，见规范第三节）。每个政权都要在表里有颜色，缺了生成 v1 时停下；新政权运行 `python tools/palette.py`，按统一引擎算出的疆域邻接选色（`--write` 写进表），再 `python run.py --web`。
+配色不同的政权这一步只列出；统一时改按五德主色、邻接避让重定，写在 `global/palette.toml`（2026-11-17 定，见《规范-页面》第三节）。每个政权都要在表里有颜色，缺了生成 v1 时停下；新政权运行 `python tools/palette.py`，按统一引擎算出的疆域邻接选色（`--write` 写进表），再 `python run.py --web`。
 
 **第 2 步的审定已于 2026-11-15 完成**：68 处地点、16 处山川、168 处译名、979 年衔接都已定下，写在 `decisions.toml` 与 `corrections.toml` 里；各卷要改的坐标、内容、英文见 `global/corrections.md`。
 

@@ -55,7 +55,7 @@ def dec(a):
 
 
 def view(slug, b=None):
-    """引擎读入的「点 → 单位 → 政权」（规范第十九节），取 v1 的 places 与各节点的 own / pol：
+    """引擎读入的「点 → 单位 → 政权」（《规范-数据与构建》第二节「统一数据格式 v1」），取 v1 的 places 与各节点的 own / pol：
 
       seeds  [(经, 纬, 键)]
       nodes  [(t, own, pol, active)]：own = 各点归哪个单位（polities 的序号，字符串；不属任何单位为 None），

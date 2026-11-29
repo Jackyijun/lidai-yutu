@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """政权与部族（郡国单位在 src/build.py 里按用到的郡国自动生成，说明写治所）。
 
-颜色不在这里定：按政权全局 ID 统一在单仓的 global/palette.toml（规范第三节），同一政权跨卷同色。
+颜色不在这里定：按政权全局 ID 统一在单仓的 global/palette.toml（《规范-页面》第三节），同一政权跨卷同色。
 kind：state 政权，tribe 部族（疆域按部族画法），zhen 二级单位（郡国、王国）。
 """
 

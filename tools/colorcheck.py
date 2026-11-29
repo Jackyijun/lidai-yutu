@@ -5,7 +5,7 @@
 
 读 build/v1/<短名>.json（先跑 python run.py --v1 或 --web）。缺省按政权着色（春秋即共主着色：奉周的诸侯并入周）、浅色底；
 --zhen 按单位着色（郡国、方镇、路、派系；春秋、战国是各诸侯国，即两卷页面缺省的着色），--dark 深色底。列出：相邻且色差小于 10、相距 3° 以内且色差小于 4、同色的政权对。
---json 把明细写到 build/colorcheck.json。改 global/palette.toml 后用它复查（规范第三节）。
+--json 把明细写到 build/colorcheck.json。改 global/palette.toml 后用它复查（《规范-页面》第三节）。
 """
 import json, math, sys
 from pathlib import Path

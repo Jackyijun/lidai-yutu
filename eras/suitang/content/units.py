@@ -1,5 +1,5 @@
 # 政权与二级单位。kind: state 政权 / dh 都护·都督府 / tribe 部族
-# 颜色不在这里定：按政权全局 ID 统一在单仓的 global/palette.toml（规范第三节），同一政权跨卷同色
+# 颜色不在这里定：按政权全局 ID 统一在单仓的 global/palette.toml（《规范-页面》第三节），同一政权跨卷同色
 U = []
 def unit(k, n, kind, note):
     U.append({'k': k, 'n': n, 'kind': kind, 'note': note.strip()})

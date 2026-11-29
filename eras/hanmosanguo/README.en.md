@@ -116,7 +116,7 @@ There is no ready-made boundary data for the late Han warlords. What the histori
 
 ### 3. The old front end (`src/template.html`)
 
-The skeleton, palette, symbols and interactions all follow the unified specification for the historical maps, shared with the Tang–Song, Warring States and Sui–Tang maps:
+The skeleton, palette, symbols and interactions all followed the series style guide of the time, as in the Tang–Song, Warring States and Sui–Tang maps:
 
 - No dependencies: plain JavaScript + SVG, Albers equal-area conic projection (standard parallels 25°N and 47°N, centred on 108°E, 34°N).
 - Colouring switches between "Warlords" (actual control) and "States" (nominal allegiance); the Gongsun clan, Shi Xie, Zhang Lu and Black Mountain are hatched to show nominal submission but de facto independence.

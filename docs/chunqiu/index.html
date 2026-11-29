@@ -423,7 +423,7 @@
 </div>
 
 <script>
-/* 历代舆图 · 各卷页面共用的外壳（规范第十九节第 3 步）
+/* 历代舆图 · 各卷页面共用的外壳（时间轴、深链接、界面语言：《规范-页面》第六、七、十节）
    时间轴（真实年代比例的细条 + 等宽刻度）、深链接、界面语言。各卷模板在自己的脚本里调用。 */
 (function () {
   "use strict";
@@ -1986,7 +1986,7 @@
       b.addEventListener("mouseleave", () => { hovered = null; buildTerr(); render(); });
       legStates.append(b);
     }
-    // 本期新亡：上一节点在图例里、这一节点不在，且灭国表里有它（规范八）；名字取上一节点的叫法
+    // 本期新亡：上一节点在图例里、这一节点不在，且灭国表里有它（《规范-页面》第八节）；名字取上一节点的叫法
     const pv = si > 0 ? SNAPS[si - 1] : null;
     for (const [p, f] of fellAt(si)) {
       const b = document.createElement("button");
@@ -2000,7 +2000,7 @@
       legStates.append(b);
     }
   }
-  /* ---------------- 本期新亡（灭国表，规范八） ---------------- */
+  /* ---------------- 本期新亡（灭国表，《规范-页面》第八节） ---------------- */
   // 每条：yr 年、mo 月（可无）、ca 约数、t 时间值（单位同节点）、ks 所涉单位、how 方式、ti/tie 年表标题、p/pe 经过、chron 为 false 时年表里已有同一件事（只用来划图例）
   const FALLS = DATA.falls || [];
   const fallYT = f => (f.ca ? LZ("约", "c. ") : "") + (!f.mo ? (TIME === "t" || TIME === "ym" ? LZ(`${f.yr} 年`, `${f.yr}`) : yTxt(f.yr))

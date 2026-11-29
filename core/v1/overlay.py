@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""在新页面上改正的内容（规范第十九节第 3 步起）。
+"""在新页面上改正的内容（《规范-数据与构建》第二节「全局表」的「改正」）。
 
 各卷第 1 段的产物（eras/<短名>/source.json）保持原样，作为数据来源；build.py 转成 v1 后在这里套用改正，新页面由改正后的 v1 生成：
   · 坐标（apply_coords，build.py 在换引擎几何之前先套用）：条目点位（都城、关隘等）与归属点（州府等）按 global/places.jsonl 的城址。
@@ -9,8 +9,8 @@
   · 英文译名统一（global/corrections.md「英文」一节）；
   · global/corrections.toml 里标了 step = 3 的内容改正；
   · 时间轴短标题（eras/<短名>/short.tsv）；
-  · 全局配色（global/palette.toml，按政权全局 ID；规范第三节）；
-  · 大漠的范围（geodata/derived/damo.json，由 tools/damo.py 从生态区改绘，七卷共用；规范第十九节「大漠范围」）；
+  · 全局配色（global/palette.toml，按政权全局 ID；《规范-页面》第三节）；
+  · 大漠的范围（geodata/derived/damo.json，由 tools/damo.py 从生态区改绘，七卷共用；《规范-数据与构建》第二节「大漠与沙地」，各卷的档见《各卷》）；
   · 毛乌素、科尔沁、库布齐三处沙地的范围（geodata/derived/sands.json，由 tools/sands.py 手绘，按卷分档）。
 """
 import csv

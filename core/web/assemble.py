@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""新版页面：v1 数据包 → docs/<短名>/index.html（规范第十九节第 3、4 步）。
+"""新版页面：v1 数据包 → docs/<短名>/index.html（页面的做法见《规范-页面》）。
 
   python core/web/assemble.py              各卷全部
   python core/web/assemble.py songyuan     只做这几卷

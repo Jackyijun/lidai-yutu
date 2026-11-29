@@ -60,7 +60,6 @@ eras/zhanguo/
 ├── era.toml               basic facts about the volume (volume number, opening node, unified-engine settings, junctions) and the page's text and switches ([web])
 ├── source.json            ★ the stage-1 output (checked in): ownership at each node, texts, entries and base map; the monorepo's v1 data is converted from it
 ├── engine.json            territories at each node computed by the unified territory engine (checked in; recomputed by python run.py zhanguo in the monorepo)
-├── short.tsv              short timeline labels
 ├── README.md · README.en.md   Chinese · English documentation
 ├── content/               ★ historical content (hand-written; this is what you edit)
 │   ├── seeds.txt          491 ownership points: name, coordinates, which state held it when (shared with the Spring and Autumn volume; each keeps an identical copy)

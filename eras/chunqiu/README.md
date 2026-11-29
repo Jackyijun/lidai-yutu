@@ -58,7 +58,6 @@ eras/chunqiu/
 ├── era.toml               卷的基本信息（卷次、首屏、统一引擎的设置、衔接）与页面的文字、开关（[web]）
 ├── source.json            ★ 第 1 段的产物（入库）：节点归属、文字、条目与底图，单仓的 v1 数据由它转出
 ├── engine.json            统一疆域引擎算出的各节点疆域（入库；单仓 python run.py chunqiu 时重算）
-├── short.tsv              时间轴短标题
 ├── README.md · README.en.md   中文说明 · 英文说明
 ├── content/               ★ 史料内容（手写，主要改这里）
 │   ├── seeds.txt          491 个归属点：地名、经纬度、哪年归哪国（与战国卷共用，两卷各存一份，内容完全相同）

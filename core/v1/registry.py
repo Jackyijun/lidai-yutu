@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""全局表：把各卷里的地点、政权、山川归并成跨卷的同一个对象，给出全局 ID（规范第十九节第 2 步）。
+"""全局表：把各卷里的地点、政权、山川归并成跨卷的同一个对象，给出全局 ID（《规范-数据与构建》第二节「全局表」）。
 
   python core/v1/registry.py        重建 global/ 下的各表与 global/review/ 下的审定清单
 
@@ -865,7 +865,7 @@ def main():
     rows2 = [(f"{a['n']}（{ERA_ZH[a['era']]}）↔ {b['n']}（{ERA_ZH[b['era']]}）", a["en"], f"{gap:.0f}") for a, b, gap in flagged]
     rows3 = [(pid, "；".join(f"{ERA_ZH[c['era']]} {c['en']}" for c in cs)) for pid, cs in en_review]
     (REVIEW / "polities.md").write_text(
-        "# 政权审定清单\n\n## 同一政权、各卷配色不同\n\n同一政权跨卷同色，由 `global/palette.toml` 统一（规范第三节）；下面列的是套用全局配色后仍然不同的，应为空。\n\n"
+        "# 政权审定清单\n\n## 同一政权、各卷配色不同\n\n同一政权跨卷同色，由 `global/palette.toml` 统一（《规范-页面》第三节）；下面列的是套用全局配色后仍然不同的，应为空。\n\n"
         + md_table(["全局 ID", "各卷名称与浅色"], rows)
         + "\n\n## 同名、同英文名，但时间不连续，未合并\n\n按规则当作不同政权（前后两段相隔超过 60 年，又不是隔着空档首尾相接）。若其实是同一政权，写进 `[polities] merge`。\n\n"
         + md_table(["两处", "英文名", "相隔年数"], rows2)

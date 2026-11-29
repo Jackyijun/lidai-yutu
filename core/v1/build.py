@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""v1 数据包：各卷第 1 段的产物 eras/<短名>/source.json → v1（附全局 ID）→ build/v1/<短名>.json（规范第十九节）。
+"""v1 数据包：各卷第 1 段的产物 eras/<短名>/source.json → v1（附全局 ID）→ build/v1/<短名>.json（《规范-数据与构建》第二节）。
 
   python core/v1/build.py              各卷全部
   python core/v1/build.py songyuan     只做这几卷

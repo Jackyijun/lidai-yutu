@@ -13,7 +13,7 @@
   python run.py --check            不构建，只核对 docs/、各卷 engine.json 与首页源文件是否最新
   python run.py --list             列出各卷短名
 
-构建分三段（规范第十九节）：
+构建分三段（《规范-数据与构建》第一节）：
   1. 各卷自己的构建脚本 eras/<短名>/run.py 出归属、文字、条目与底图，存为 eras/<短名>/source.json（入库，是数据来源；
      不含疆域与配色）；
   2. core/v1/registry.py 由九卷 source.json 重建全局表，core/v1/build.py 转成 v1 数据包并套用第 3 步的改正（build/v1/，不入库）；

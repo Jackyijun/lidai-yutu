@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""政权、诸侯与部族。kind: state / zhen / tribe / waste（弃地，画法同部族）。颜色不在这里定：按政权全局 ID 统一在单仓的 global/palette.toml（规范第三节），同一政权跨卷同色。"""
+"""政权、诸侯与部族。kind: state / zhen / tribe / waste（弃地，画法同部族）。颜色不在这里定：按政权全局 ID 统一在单仓的 global/palette.toml（《规范-页面》第三节），同一政权跨卷同色。"""
 UNITS = []
 
 def U(k, n, kind, note, pol=None, x=0):

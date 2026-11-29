@@ -18,13 +18,13 @@ The index page of the historical map series, in order: the title-slip header, th
 
 Volumes I to VIII join without a seam: at each junction the two neighboring volumes have identical territory and colors. The last snapshot of the Spring and Autumn map (476 BC) matches the first of the Warring States map (475 BC); the last of the Warring States map matches the first of the Qin and Han map (212 BC); the last of the Qin and Han map matches the first of the Late Han map (184); the last of the Late Han map matches the first of the Jin map (280); the last of the Jin map matches the first of the Sui–Tang map (581); the last of the Sui–Tang map matches the first of the Tang–Song map (755); and the last of the Tang–Song map matches the first of the Song–Yuan map (979). The Qin and Han map and the Jin map both copy the junction snapshots at either end; the Sui–Tang map copies its 755 snapshot from the Tang–Song map, and from 670 the two use the same set of allegiance points.
 
-The hub's source file `hub/index.html` is self-contained (the build copies it unchanged to `docs/index.html` for publishing): its styles, script and all nine thumbnails are written into the file, and it loads no outside resources. Its palette, fonts and hairlines match the maps' shared style guide (历史形势图统一规范), and it follows the system's light or dark setting.
+The hub's source file `hub/index.html` is self-contained (the build copies it unchanged to `docs/index.html` for publishing): its styles, script and all nine thumbnails are written into the file, and it loads no outside resources. Its palette, fonts and hairlines match the maps' shared page guide (规范-页面), and it follows the system's light or dark setting.
 
 Live page: https://jackyijun.github.io/lidai-yutu/
 
 ## Single repository (migration in progress since November 2026)
 
-This repository is being turned into a single repository for the whole atlas: the code, source material and base data of the original eight volumes have moved in, the new Qin and Han volume was compiled here directly, and the unified data format, global gazetteer, shared projection and terrain, unified territory engine and the hub's timeline mode will all be built here. Steps and progress are in section 19 of the style guide (历史形势图统一规范). Each volume's old repository and address are kept as the old edition and no longer change.
+This repository is being turned into a single repository for the whole atlas: the code, source material and base data of the original eight volumes have moved in, the new Qin and Han volume was compiled here directly, and the unified data format, global gazetteer, shared projection and terrain, unified territory engine and the hub's timeline mode will all be built here. What each migration step and each batch of the architecture cleanup did is recorded in the second half of this section; the Yuan–Ming and Qing volumes and the hub's timeline mode are still to come. Each volume's old repository and address are kept as the old edition and no longer change.
 
 ```
 lidai-yutu/

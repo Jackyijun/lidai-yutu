@@ -1,7 +1,7 @@
 # 汇编：各节点归属、底图（build/geo_base.json）、条目 → GEO / DATA，输出 build/out_data.json
 #   python src/compile_data.py --report         逐节点列出各单位所领归属点
 #   python src/compile_data.py --report 383     只列这一年
-# 衔接节点（规范第十八节）：280 年在汉末三国图范围内、581 年在隋及唐初图外缘内，归属照邻卷定，逐点写在 content/junction.py。
+# 衔接节点（《规范-数据与构建》第四节）：280 年在汉末三国图范围内、581 年在隋及唐初图外缘内，归属照邻卷定，逐点写在 content/junction.py。
 # 疆域由统一疆域引擎按各节点的归属推算（单仓 core/engine/，结果在本卷的 engine.json；衔接节点的疆域取邻卷的 engine.json），
 # 颜色由单仓的 global/palette.toml 定；本卷原来的势力格（src/territory.py → build/cells.pkl）、按势力格并合疆域与贪心配色
 # 2026-11 架构整理第三批起退役。

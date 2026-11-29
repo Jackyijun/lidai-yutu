@@ -1,4 +1,4 @@
-"""灭国表：eras/<卷>/content/falls.tsv → 页面的 DATA.falls（规范第八节「本期新亡」）
+"""灭国表：eras/<卷>/content/falls.tsv → 页面的 DATA.falls（《规范-页面》第八节「本期新亡与灭国表」）
 
 九卷同一种写法，一行一条，制表符分隔，第一行是列名：
 
