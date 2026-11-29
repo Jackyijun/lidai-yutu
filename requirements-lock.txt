@@ -4,3 +4,4 @@ numpy==2.5.3
 scipy==1.18.1
 shapely==2.2.0
 pillow==12.3.0
+pypinyin==0.55.0

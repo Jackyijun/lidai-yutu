@@ -1,21 +1,18 @@
 # -*- coding: utf-8 -*-
 """秦汉形势图：史料 → 旧格式 GEO / DATA（build/geo.json、data.json），再由 src/assemble.py 汇编成本卷的 source.json。
 
-  python src/build.py          有 build/engine/qinhan.json（统一引擎的推算结果）就填入疆域，没有则只出归属、不出疆域
-  python src/build.py --first  两遍构建的第一遍（根目录 run.py 传）：只出归属给引擎读，不读邻卷的疆域、不填疆域
+  python src/build.py          出归属、文字、条目与底图；不出疆域
 
-疆域不在这里算。构建分两遍（见 run.py）：第一遍出归属 → 由 core/v1 转成 v1 数据包 → core/engine/build.py qinhan
-推算疆域 → 第二遍把疆域填进来。首尾两个节点照搬邻卷：前212 取战国卷末节点的秦疆与秦郡郡界，184 取汉末卷首节点的疆域
-（都取邻卷统一引擎的 engine.json），本卷推算出的郡国裁进照搬来的外廓里。颜色由单仓的 global/palette.toml 定。
-时间一律是月序号 t = 年 × 12 + 月 − 1（年按夏正，见 README「纪年」）。
+疆域不在这里算（2026-11 元明清第 0 批起）：同其余八卷，由统一引擎按 v1 里的归属推算，存为 eras/qinhan/engine.json，
+生成 v1 时换进去（core/v1/engine_geom.py）。首尾两个节点照 global/junctions.toml 照搬邻卷：前212 以战国卷末节点为准，
+184 以汉末卷首节点为准；邻卷的秦、汉是一块，本卷是各郡国，照搬外廓、内部按本卷的郡国细分（engine_geom 的 split_block）。
+郡界、郡名（节点 ext 的 zb、zl）也在那里按画出来的郡国出（era.toml [engine] unit_lines）。这里只照搬邻卷衔接节点的文字。
+颜色由单仓的 global/palette.toml 定。时间一律是月序号 t = 年 × 12 + 月 − 1（年按夏正，见 README「纪年」）。
 """
 import json
 import sys
-from collections import Counter, defaultdict
+from collections import Counter
 from pathlib import Path
-
-import shapely
-from shapely.geometry import Polygon
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import config as C  # noqa: E402
@@ -26,19 +23,9 @@ sys.path.insert(0, str(C.CONTENT))
 import jun as J, seeds as SD, units as UN, nodes as ND, items as IT, en_names as EN, qinjun as QJ  # noqa: E402,E401
 
 INF = -10 ** 6
-FIRST = "--first" in sys.argv[1:]     # 第一遍：邻卷的 engine.json 这时可能还是上一次的，与刚出的 source.json 对不上，所以不读
 
 
 # ================================================================ 工具
-def dec(f):
-    x = y = 0
-    out = []
-    for i in range(0, len(f), 2):
-        x += f[i]; y += f[i + 1]
-        out.append((x / 100, y / 100))
-    return out
-
-
 def enc(pts):
     out, lx, ly, prev = [], 0, 0, None
     for a, b in pts:
@@ -47,44 +34,6 @@ def enc(pts):
             continue
         out += [x, y] if prev is None else [x - lx, y - ly]
         lx, ly, prev = x, y, (x, y)
-    return out
-
-
-def geom_of(rings):
-    """旧格式的环组（奇偶填充）→ shapely 多边形"""
-    g = None
-    for r in rings:
-        p = shapely.make_valid(Polygon(dec(r)))
-        p = shapely.union_all(polys_of(p)) if p.geom_type == "GeometryCollection" else p
-        g = p if g is None else g.symmetric_difference(p)
-    if g is None:
-        return Polygon()
-    return shapely.union_all(polys_of(g)) if g.geom_type == "GeometryCollection" else g
-
-
-def polys_of(g):
-    """拆到单个多边形为止（make_valid 可能给出嵌套的集合）"""
-    out, stack = [], [g]
-    while stack:
-        x = stack.pop()
-        if x.geom_type == "Polygon":
-            out.append(x)
-        elif x.geom_type in ("MultiPolygon", "GeometryCollection"):
-            stack.extend(shapely.get_parts(x))
-    return out
-
-
-def rings_of(g, min_area=0.004):
-    out = []
-    for p in polys_of(g):
-        if p.area < min_area:
-            continue
-        for r in [p.exterior] + list(p.interiors):
-            if Polygon(r).area < min_area:
-                continue
-            e = enc(list(r.coords))
-            if len(e) >= 8:
-                out.append(e)
     return out
 
 
@@ -119,55 +68,14 @@ def ytxt(y, en=False):
 
 
 # ================================================================ 邻卷
-# 归属、文字与条目取邻卷第 1 段的 source.json，疆域取邻卷统一引擎的 engine.json（两者都入库）
+# 衔接节点的文字、汉末卷 184 年各单位的归属取邻卷第 1 段的 source.json（疆域由 core/v1/engine_geom.py 照搬邻卷的 engine.json）
 ZG = legacy.load("zhanguo")
 HM = legacy.load("hanmosanguo")
 ZG_LAST = ZG[0]["snaps"][-1]
 ZG_JUN = {it["k"]: it for it in ZG[1]["items"] if it["c"] == "jun"}
-
-
-def engine_of(slug):
-    p = C.REPO / "eras" / slug / "engine.json"
-    if not p.exists():
-        sys.exit(f"缺 eras/{slug}/engine.json：先在仓库根目录 python run.py {slug} 算出这一卷的疆域")
-    return json.loads(p.read_text(encoding="utf8"))
-
-
-def zg_engine_212():
-    """前212 节点的秦、卫外廓与秦郡郡界取战国卷统一引擎的 eras/zhanguo/engine.json，与战国卷新页面一致。
-    引擎按郡治细分秦的各块（zp）就是秦郡，键与战国卷的秦郡条目相同"""
-    e = engine_of("zhanguo")
-    en = e["nodes"][-1]
-    if en["t"] // 12 != ZG_LAST["y"]:
-        sys.exit(f"eras/zhanguo/engine.json 末节点是 {en['t'] // 12} 年，source.json 是 {ZG_LAST['y']} 年")
-    key = e["meta"]["keys"]                              # 单位序号 → 战国卷的国名键；按国名的字数、字码排（引擎原来以国名为键的次序）
-    ZG_LAST["s"] = dict(sorted(((key[u], e["geom"][g]) for u, g in en["u"].items()), key=lambda kv: (len(kv[0]), kv[0])))
-    ZG_LAST["j"] = {k: e["geom"][g] for k, g in en["zp"].items()}
-
-
-if not FIRST:
-    zg_engine_212()
 # 秦郡治所的坐标与战国卷同名城邑条目不符的，取城邑条目（同地同坐标）
 QIN_SEAT_LL = {"肤施": (109.8, 38.0)}     # 战国卷秦郡表记在米脂一带，城邑条目「肤施」（zhanguo:i:肤施）在榆林东南
-# 前212 节点画的秦郡郡界（照搬战国卷引擎按郡治细分秦的各块）。各点归哪个秦郡（Q 一套郡制，前212—前180）不看它，
-# 冻结在 content/qinjun.py（原先按战国卷旧构建画的秦郡郡界定）
-QIN_POLY = {} if FIRST else {J.qin_unit(k): geom_of(r) for k, r in ZG_LAST["j"].items()}
 HM_184 = next(s for s in HM[0]["snaps"] if s["y"] == 184)
-
-
-def hm_engine_184():
-    """184 节点的疆域取汉末卷统一引擎的 eras/hanmosanguo/engine.json，与汉末卷新页面一致；归属、文字取它的 source.json。
-    engine.json 里的单位按单位键对回 source.json 的序号"""
-    e = engine_of("hanmosanguo")
-    en = next(n for n in e["nodes"] if n["t"] // 12 == 184)
-    idx = {u["k"]: str(i) for i, u in enumerate(HM[1]["units"])}
-    key = e["meta"]["keys"]
-    HM_184["z"] = {idx[key[k]]: e["geom"][g] for k, g in en["u"].items()}
-    HM_184["p"] = {idx[key[k]]: e["geom"][g] for k, g in en["pu"].items()}
-
-
-if not FIRST:
-    hm_engine_184()
 
 
 # ================================================================ 归属点
@@ -326,7 +234,7 @@ def node_rows():
         for u in dict.fromkeys(pol.values()):          # 保持先后次序（集合的次序随哈希种子变，成品就不可复现）
             pol.setdefault(u, u)
         if nd.get("junction") == "hanmosanguo":       # 照搬汉末卷的单位（如乌桓）本卷此时可能没有归属点：归属照汉末卷写
-            for k, pk in HM_184["pol"].items():        # 按汉末卷的归属，不按它画出来的疆域：第一遍还不读邻卷的疆域
+            for k, pk in HM_184["pol"].items():        # 按汉末卷 source.json 里的归属（第 1 段不读疆域）
                 uk = HM[1]["units"][int(k)]["k"]
                 mine = ND.HM_UNIT.get(uk, uk)
                 if uk != "汉" and mine in UK:
@@ -336,111 +244,10 @@ def node_rows():
     return rows
 
 
-# ================================================================ 疆域（统一引擎的结果）
-def engine_geoms():
-    p = C.REPO / "build" / "engine" / "qinhan.json"
-    if FIRST or not p.exists():
-        return None
-    e = json.loads(p.read_text(encoding="utf8"))
-    return e
-
-
-def fill_gaps(units, outline, others=()):
-    """把 units（键 → 多边形）裁进 outline，outline 里没被覆盖的部分并给共边最长的单位"""
-    out = {k: g.intersection(outline) for k, g in units.items()}
-    out = {k: g for k, g in out.items() if not g.is_empty and g.area > 1e-4}
-    cov = shapely.union_all(list(out.values())) if out else Polygon()
-    gap = outline.difference(cov)
-    for part in shapely.get_parts(gap):
-        if part.area < 1e-5 or not out:
-            continue
-        best = max(out, key=lambda k: part.buffer(0.02).intersection(out[k]).area)
-        out[best] = out[best].union(part)
-    return out
-
-
-def junction(i, row, z, lz, p, lp):
-    """首尾节点照搬邻卷：返回改过的 z / p（单位序号 → 多边形）"""
-    nd = row["nd"]
-    if nd.get("junction") == "zhanguo":
-        qin = geom_of(ZG_LAST["s"]["秦"])
-        wei = geom_of(ZG_LAST["s"]["卫"])
-        inner = {UK[k]: g for k, g in QIN_POLY.items() if k in UK}
-        zz = {u: g for u, g in z.items() if row["pol"].get(UNITS[u]["k"]) not in ("秦", "卫")}
-        # 秦以外的单位：扣掉照搬来的秦、卫；秦本身的郡用战国卷的郡界
-        for u in list(zz):
-            zz[u] = zz[u].difference(qin).difference(wei)
-        zz.update(fill_gaps(inner, qin))
-        zz[UK["卫"]] = wei
-        pp = {UK["秦"]: qin}
-        return zz, pp
-    if nd.get("junction") == "hanmosanguo":
-        hmu = {u["k"]: i for i, u in enumerate(HM[1]["units"])}
-        han = geom_of(HM_184["z"][str(hmu["汉"])])
-        # 汉的外廓取汉末卷的政权外廓（含内属的南匈奴）；没有就用汉这个单位本身
-        hp = HM_184.get("p", {}).get(str(hmu["汉"]))
-        han_outline = geom_of(hp) if hp is not None else han
-        zz = {}
-        copied = {}
-        for k, v in HM_184["z"].items():
-            uk = HM[1]["units"][int(k)]["k"]
-            mine = ND.HM_UNIT.get(uk, uk)
-            if uk == "汉" or mine not in UK:
-                continue
-            copied[UK[mine]] = geom_of(v)              # 这些单位的归属在 node_rows 里已照汉末卷写上
-        cut = shapely.union_all(list(copied.values()) + [han])
-        hanu = {u: g for u, g in z.items() if row["pol"].get(UNITS[u]["k"]) == "汉"}
-        zz.update(fill_gaps(hanu, han))
-        zz.update(copied)
-        for u, g in z.items():
-            if u not in zz and u not in hanu:
-                g2 = g.difference(cut)
-                if not g2.is_empty:
-                    zz[u] = g2
-        return zz, {UK["汉"]: han_outline}
-    return z, p
-
-
-LAND = None                                        # 底图陆地（标注位置只按陆地部分算，main 里载入）
-
-
-def label_of(g):
-    if LAND is not None:                           # 首节点照搬战国卷的秦疆画到了海上：标注只按陆上部分算
-        try:
-            gl = shapely.make_valid(g).intersection(LAND)
-        except shapely.errors.GEOSException:
-            gl = shapely.make_valid(g).buffer(0.001).intersection(LAND)
-        gl = shapely.union_all(polys_of(gl)) if not gl.is_empty else gl
-        if not gl.is_empty and gl.area > 0.02 * g.area:
-            g = gl
-    ps = polys_of(g)
-    if not ps:
-        return None
-    big = max(ps, key=lambda q: q.area)
-    from shapely.ops import polylabel
-    try:
-        c = polylabel(big, tolerance=0.02)
-    except Exception:
-        c = big.representative_point()
-    r = big.exterior.distance(c)
-    return [round(c.x, 2), round(c.y, 2), round(sum(q.area for q in ps), 2), round(r, 2)]
-
-
-def boundary_lines(polys):
-    """各郡国多边形之间的共边（郡界图层）"""
-    if len(polys) < 2:
-        return []
-    lines = shapely.union_all([q.boundary for q in polys])
-    outer = shapely.union_all(polys).boundary.buffer(0.03)
-    inner = lines.difference(outer)
-    inner = shapely.line_merge(inner) if not inner.is_empty else inner
-    return [enc(list(l.coords)) for l in shapely.get_parts(inner) if l.geom_type == "LineString" and l.length > 0.08]
-
-
 # ================================================================ 主程序
 def main():
     rows = node_rows()
-    for r in rows:                                 # 本卷用到的郡国单位（按点的次序，保证两遍构建的单位序号一致）
+    for r in rows:                                 # 本卷用到的郡国单位（按点的次序，单位序号逐次构建不变）
         for u in dict.fromkeys(x for x in r["own"] if x):
             if u not in UK:
                 zh, en = UN.KINGDOM_NOTE.get(u) or jun_note(u)
@@ -450,76 +257,23 @@ def main():
         for u, p in r["pol"].items():
             if u not in UK or p not in UK:
                 sys.exit(f"{r['nd']['label']}：单位 {u} 或政权 {p} 没有定义")
-    global LAND
     base = json.loads((C.GEODATA / "base.json").read_text(encoding="utf8"))
-    LAND = shapely.union_all([geom_of(p) for p in base["land"]])       # 每块陆地是一组环（奇偶填充）
-    eng = engine_geoms()
-    pool, where = [], {}
-
-    def put(v):
-        k = json.dumps(v, separators=(",", ":"))
-        if k not in where:
-            where[k] = len(pool); pool.append(v)
-        return where[k]
-
     snaps = []
-    zl_en = {}                                     # 郡名注记的英文：zl 里用了本节点别名或非郡国单位名的，补进 GEO.zhoue
-    for i, r in enumerate(rows):
+    for r in rows:
         nd = r["nd"]
-        z, lz, p, lp, zb, zl = {}, {}, {}, {}, [], []
-        if eng and len(eng["nodes"]) == len(rows):
-            en_ = eng["nodes"][i]
-            zg0 = {int(k): geom_of(eng["geom"][v]) for k, v in en_["u"].items()}
-            pg0 = {int(k): geom_of(eng["geom"][v]) for k, v in en_["pu"].items()}
-            zg, pg = junction(i, r, zg0, None, pg0, None)
-            for u, g in zg.items():
-                rr = rings_of(g)
-                if rr:
-                    z[u] = put(rr)
-                    L = label_of(g)
-                    if L: lz[u] = L
-            members = defaultdict(list)
-            for uk, pk in r["pol"].items():
-                if UK[uk] in zg:
-                    members[pk].append(UK[uk])
-            for pk, us in members.items():
-                pu = UK[pk]
-                if len(us) > 1 or us[0] != pu:
-                    g = pg.get(pu) or shapely.union_all([zg[u] for u in us])
-                    rr = rings_of(g)
-                    if rr:
-                        p[pu] = put(rr)
-                        L = label_of(g)
-                        if L: lp[pu] = L
-                    # 郡界：多郡国政权内部的界线与郡国名
-                    if len(us) > 1 and UNITS[pu]["kind"] != "tribe":
-                        zb += boundary_lines([zg[u] for u in us])
-                        for u in us:
-                            if u in lz and lz[u][2] >= 0.6:
-                                k = UNITS[u]["k"]
-                                if k in nd["lab"]:         # 本节点有别名（如 73 年「鄯善·于阗（附汉）」）就标别名
-                                    name, name_en = nd["lab"][k], nd["lab_en"].get(k, UNITS[u]["ne"])
-                                else:
-                                    name, name_en = UNITS[u]["n"], UNITS[u]["ne"]
-                                if UNITS[u]["kind"] != "zhen" or k in nd["lab"]:
-                                    assert zl_en.get(name, name_en) == name_en, (name, zl_en[name], name_en)
-                                    zl_en[name] = name_en
-                                zl.append([name] + lz[u])
         sn = dict(y=nd["t"], tp=nd["tp"], era=nd["era"], era2=nd.get("era2", ""), t=nd["title"], d=nd["desc"],
-                  z=z, lz=lz, p=p, lp=lp,
                   own=[UK[x] if x else -1 for x in r["own"]],
                   pol={UK[k]: UK[v] for k, v in r["pol"].items()},
                   lab={UK[k]: v for k, v in nd["lab"].items() if k in UK},
                   seat={UK[k]: SI[v] for k, v in nd["seat"].items() if k in UK and v in SI},
                   h=[UK[k] for k in nd["h"] if k in UK],
-                  zb=put(zb), zl=zl,
                   erae=nd["era_en"], te=nd["title_en"], de=nd["desc_en"],
                   labe={UK[k]: v for k, v in nd["lab_en"].items() if k in UK},
                   sh=nd["short"], she=nd["short_en"])
         if nd.get("era2_en"):
             sn["era2e"] = nd["era2_en"]
         snaps.append(sn)
-        print(f"   {nd['label']:>10}  {len(set(x for x in r['own'] if x)):>3} 单位  {len(p)} 政权层", flush=True)
+        print(f"   {nd['label']:>10}  {len(set(x for x in r['own'] if x)):>3} 单位", flush=True)
 
     items, layers = IT.build(base, SEEDS, UK, ZG[1]["items"])
     first = next(s["y"] for s in snaps if s["y"] == label_t(*C.FIRST))
@@ -537,9 +291,10 @@ def main():
             out.append(x)
         return out
     GEO = dict(land=base["land"], prov=base["prov"], border=base["border"], rivers=remap(base["rivers"]), lakes=remap(base["lakes"]),
-               canals=remap(base["canals"]), deserts=remap(base["deserts"]), snaps=snaps, pool=pool, regions=[],
+               canals=remap(base["canals"]), deserts=remap(base["deserts"]), snaps=snaps, regions=[],
                ext=[C.VIEW[0], C.VIEW[1], C.VIEW[2], C.VIEW[3]], first=first,
-               zhoue={**{u["n"]: u["ne"] for u in UNITS if u["kind"] == "zhen"}, **zl_en}, **layers)
+               # 郡界注记的英文：郡国名；别名与非郡国单位的由 core/v1/engine_geom.py 出郡界注记时补
+               zhoue={u["n"]: u["ne"] for u in UNITS if u["kind"] == "zhen"}, **layers)
     seeds_out = []
     for s in SEEDS:
         o = {k: s[k] for k in ("id", "n", "mod", "lon", "lat", "t")}
@@ -554,8 +309,7 @@ def main():
     C.BUILD.mkdir(exist_ok=True)
     dump = lambda o, q: q.write_text(json.dumps(o, ensure_ascii=False, separators=(",", ":")), encoding="utf8")
     dump(GEO, C.BUILD / "geo.json"); dump(DATA, C.BUILD / "data.json")
-    print(f"   {len(snaps)} 个节点 · {len(items)} 条目 · {len(SEEDS)} 个归属点 · {len(UNITS)} 个单位"
-          + ("" if eng else "（还没有疆域：先跑统一引擎）"))
+    print(f"   {len(snaps)} 个节点 · {len(items)} 条目 · {len(SEEDS)} 个归属点 · {len(UNITS)} 个单位")
     print("   " + " ".join(f"{k} {v}" for k, v in Counter(i['c'] for i in items).most_common()))
 
 

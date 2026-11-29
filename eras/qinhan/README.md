@@ -19,22 +19,22 @@
 在仓库根目录：
 
 ```bash
-python run.py qinhan        # 完整构建（两遍，见下）
+python run.py qinhan        # 完整构建（见下）
 python run.py --web         # 不重算疆域，由各卷的 source.json、engine.json 重建全局表、v1 数据与新页面
 ```
 
-疆域由统一引擎推算，所以要走两遍，`run.py` 会自动做：
+疆域由统一引擎推算，同其余八卷（2026-11 元明清第 0 批起；此前本卷两遍构建、source.json 带疆域）：
 
-1. `eras/qinhan/src/build.py --first` 由史料出归属与条目（这一遍没有几何，也不读邻卷的疆域：邻卷的 engine.json 这时可能还没重算），汇编成 `source.json`；
-2. 转成 v1 数据包，`core/engine/build.py qinhan` 推算各节点的郡国疆域，写到仓库根目录的 `build/engine/qinhan.json`（不入库）；
-3. 再跑一遍 `build.py`，填入疆域、合成政权外廓与郡界，写出 `source.json`（本卷的 source.json 带疆域，入库）；单仓再由它出 v1 数据与新页面。
+1. `eras/qinhan/src/build.py` 由史料出归属、文字与条目，`src/assemble.py` 汇编成 `source.json`（不含疆域，入库）；
+2. 转成 v1 数据包，`core/engine/build.py qinhan` 推算各节点的郡国疆域，结果复制为 `eras/qinhan/engine.json`（入库）；
+3. 单仓生成 v1 时（`core/v1/engine_geom.py`）把疆域换进去：首尾两个衔接节点照搬邻卷（见下「推算与衔接」），郡界与郡名（v1 节点 `ext` 的 `zb`、`zl`）按最后画出来的郡国出（`era.toml` `[engine]` 的 `unit_lines`、`unit_label_min`），再出新页面。
 
 只在本目录里改动时：
 
 ```bash
 cd eras/qinhan
-python run.py               # 史料 → 归属与条目，用上一次引擎的结果填疆域 → source.json
-python run.py --html        # 只重新汇编 source.json（build/ 已有这一遍的结果时）
+python run.py               # 史料 → 归属、文字与条目 → source.json
+python run.py --html        # 只重新汇编 source.json（build/ 已有上一次的结果时）
 python run.py --base        # 先重新生成底图 geodata/base.json（改了 src/basemap.py 时）
 ```
 
@@ -73,8 +73,9 @@ python run.py --base        # 先重新生成底图 geodata/base.json（改了 s
 ### 推算与衔接
 
 - 统一引擎按归属点在全球格网上推算各单位的疆域（外缘按可达代价，`era.toml` 的 `[engine]`；各点的可达倍数 `R=` 写在 `content/seeds.py`，引擎直接读其中的 `RM`）。
-- 前212 节点照搬战国卷末节点：秦、卫的外廓与 51 个秦郡的郡界，文字也照搬。战国卷已换到统一引擎（2026-11-19），外廓与郡界取 `eras/zhanguo/engine.json`（引擎按郡治细分秦的各块），与战国卷新页面一致；旧构建的秦疆画到了海上，原先扣去台湾、海南、济州，引擎的外缘贴着海岸，不再扣。各点归哪个秦郡（Q 一套郡制）原按战国卷旧构建画的秦郡郡界定，架构整理第三批（2026-11-20）起冻结在 `content/qinjun.py`（表里没有的点照旧取最近的有归属的点所属的郡）；各郡国的颜色都已定在 `global/palette.toml`。两者都不随战国卷的疆域改变。战国卷重算疆域后，本卷要跟着重新构建（根目录 `python run.py zhanguo qinhan` 一次即可）。
-- 184 节点照搬汉末卷首节点：各政权的外廓照搬，汉的郡国由引擎算出后裁进汉末卷的汉的外廓、补上缝隙。汉末卷已换到统一引擎（2026-11-19），外廓取 `eras/hanmosanguo/engine.json`，与汉末卷新页面一致；汉末卷重算疆域后，本卷要跟着重新构建。
+- 前212 节点照搬战国卷末节点：秦、卫的外廓与 51 个秦郡的郡界，文字也照搬。外廓与郡界取 `eras/zhanguo/engine.json`（引擎按郡治细分秦的各块），与战国卷新页面一致：战国卷的秦是一块，本卷是各秦郡，生成 v1 时照搬秦的外廓、内部取战国卷细分的各块，按各块里本卷归属点的多数一一对上本卷的秦郡（`core/v1/engine_geom.py` 的 `split_block`）；旧构建的秦疆画到了海上，原先扣去台湾、海南、济州，引擎的外缘贴着海岸，不再扣。各点归哪个秦郡（Q 一套郡制）原按战国卷旧构建画的秦郡郡界定，架构整理第三批（2026-11-20）起冻结在 `content/qinjun.py`（表里没有的点照旧取最近的有归属的点所属的郡）；各郡国的颜色都已定在 `global/palette.toml`。两者都不随战国卷的疆域改变。战国卷重算疆域后，本卷不必重新构建，根目录 `python run.py --web` 即可。
+- 184 节点照搬汉末卷首节点：在汉末卷的推算范围以内照搬它的各政权（`eras/hanmosanguo/engine.json`），与汉末卷新页面一致；汉末卷的汉是一块，本卷是上百个郡国，所以汉照搬外廓、内部按本卷引擎算的郡国裁进去，剩下的缝隙并给与它共边最长的郡国（`split_block`）。汉末卷推算范围（72°—136°E、14°—55°N）以外照本卷画，但与照搬部分不相连的碎块不要（`global/junctions.toml` 这条衔接写 `trim = true`：日南郡越过 14°N、鲜卑越过 55°N 的两截等）。两处衔接都写 `split = true`（照搬外廓、内部细分）。
+- 两处衔接都是生成 v1 时照 `global/junctions.toml` 做的（同其余各卷），邻卷重算疆域以后只要根目录 `python run.py --web`；本卷自己的疆域只在归属改了时重算。
 - 页面上前212、184 两个节点显示的归属，由单仓生成 v1 时按照搬来的疆域对齐（架构整理第四批，`core/v1/engine_geom.py` 的 `align_own`）：点落在画出来的哪个郡国或政权里就归哪个，所以前212 年页面上有二十多个点与 `content/qinjun.py` 定的秦郡不同，184 年广平、襄国归黄巾。本卷自己的归属不变，引擎照旧按它推算。
 - 配色：所有颜色都定在单仓的 `global/palette.toml`（按政权全局 ID，与战国、汉末共有的政权同色）。原先与两卷共有的政权照搬两卷的颜色（`units.py` 里写作 `zg:` / `hm:`），其余按邻接关系从色板里取，2026-11 架构整理第三批起随旧构建退役。
 
@@ -84,7 +85,8 @@ python run.py --base        # 先重新生成底图 geodata/base.json（改了 s
 eras/qinhan/
 ├── run.py                 第 1 段构建入口（单遍）：→ source.json
 ├── era.toml               卷的基本信息（卷次、首屏、着色、引擎设置、衔接）
-├── source.json            ★ 第 1 段的产物（入库，连同疆域）：单仓的 v1 数据由它转出
+├── source.json            ★ 第 1 段的产物（入库，不含疆域）：单仓的 v1 数据由它转出
+├── engine.json            统一引擎算的疆域（入库；python run.py qinhan 重算）
 ├── content/
 │   ├── seeds.py           归属点与归属沿革
 │   ├── jun.py             秦郡名、西汉 103 郡国、东汉→西汉换算、郡国英文
@@ -117,7 +119,7 @@ eras/qinhan/
 | 地名英文 | `content/en_names_data.py` 末尾的手改段 | 同上 |
 | 界面 | 单仓 `core/web/`（各卷共用；本卷不同的文字与开关在 `era.toml` 的 `[web]`） | 根目录 `python run.py --web` |
 
-衔接节点（前212、184）的文字和疆域由 `build.py` 从邻卷照搬，不要在本卷里改；邻卷改了，本卷重新构建即可。
+衔接节点（前212、184）的文字由 `build.py` 从邻卷照搬、疆域由单仓生成 v1 时照搬，都不要在本卷里改；邻卷的文字改了，本卷重新构建；只是邻卷的疆域改了，根目录 `python run.py --web` 即可。
 
 ## 七、资料与可靠程度
 

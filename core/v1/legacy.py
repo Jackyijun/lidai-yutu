@@ -4,7 +4,7 @@
 旧格式：各卷旧版页面里内嵌的 GEO、DATA 两块 JSON。架构整理第三批起各卷第 1 段不再出页面，只出
 eras/<短名>/source.json：同样的 GEO、DATA，但不含疆域几何（节点的 s / l / w / j / z / lz / p / lp / zb / zl、
 几何池 pool、重要地域的范围线与注记）与疆域色——疆域由统一引擎出（core/v1/engine_geom.py），颜色由
-global/palette.toml 定（core/v1/overlay.py）。秦汉卷例外：它的第 1 段自己拼合引擎的疆域与两端的衔接，source.json 带几何。
+global/palette.toml 定（core/v1/overlay.py）。九卷都是这样（秦汉卷原先自己拼合引擎的疆域、source.json 带几何，2026-11 起同其余各卷）。
 v1：每卷一份 JSON（build/v1/<短名>.json），字段与写法各卷统一，格式见 core/v1/FORMAT.md。
 
   load(slug)                 读 eras/<短名>/source.json：(GEO, DATA, 版式)
@@ -353,7 +353,7 @@ def node_to_v1(sn, clock, pool, inline):
         n["era2"] = sn["era2"]
     if "era2e" in sn:
         en["era2"] = sn["era2e"]
-    z, p = sn.get("z", {}), sn.get("p", {})         # source.json 里没有几何（秦汉卷除外），由引擎补上
+    z, p = sn.get("z", {}), sn.get("p", {})         # source.json 里没有几何，由引擎补上
     if inline:
         n["u"] = {k: pool.add(v) for k, v in z.items()}
         n["pu"] = {k: pool.add(v) for k, v in p.items()}
@@ -429,7 +429,7 @@ def to_v1(slug, G, D, inline=None):
         nodes = [node_a_to_v1(sn, pool, keys, ix, seeds, D.get("alleg"), D.get("kinds", {})) for sn in G["snaps"]]
     else:
         if inline is None:
-            z0 = next((v for sn in G["snaps"] for v in sn.get("z", {}).values()), 0)   # 秦汉卷第一遍构建时还没有疆域
+            z0 = next((v for sn in G["snaps"] for v in sn.get("z", {}).values()), 0)   # source.json 都不带疆域：缺省按几何池
             inline = isinstance(z0, list)
         pool = Pool(None if inline else G.get("pool"))
         form = "ymt" if "ti" in sn0 else ("ym" if "m" in sn0 else "y")

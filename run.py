@@ -2,7 +2,7 @@
 """历代舆图 · 单仓构建入口。
 
   python run.py                    九卷全部构建：各卷第 1 段 → 统一引擎推算疆域 → v1 数据 → 新页面，再更新首页；产物收进 docs/
-  python run.py zhanguo songyuan   只构建这几卷（短名见 python run.py --list）
+  python run.py zhanguo songyuan   只构建这几卷（短名见 python run.py --list）；照搬它们衔接节点的卷也一并重出 v1 与页面
   python run.py --html             各卷第 1 段只重新汇编、不重算疆域（须先完整构建过一次）
   python run.py --draft            英文有缺译或过期时也照常生成（缺译处显示中文），只供预览
   python run.py --web              不重算各卷，只由 eras/<短名>/source.json 与 engine.json 重建全局表、v1 数据和新页面
@@ -19,9 +19,9 @@
   2. core/v1/registry.py 由九卷 source.json 重建全局表，core/v1/build.py 转成 v1 数据包并套用第 3 步的改正（build/v1/，不入库）；
   3. core/web/assemble.py 由 v1 数据生成新页面 docs/<短名>/index.html（共用时间轴、深链接等，见 core/web/）；
      统一投影、全球底图、地形晕渲（第 4 步）由 core/geo/ 预先生成到 geodata/relief/、geodata/world/（入库），出页面时并入。
-疆域由统一疆域引擎（core/engine/）按 v1 数据里的归属推算：era.toml [engine] 写 geometry = "engine" 的八卷，结果存为
-eras/<短名>/engine.json（入库），第 2 段生成 v1 时换进去（core/v1/engine_geom.py；衔接节点按 global/junctions.toml 照搬为准的一卷）；
-秦汉卷（production = true）两遍构建，由它自己的第 1 段把引擎的疆域与两端的衔接拼进 source.json（见 eras/qinhan/run.py）。
+疆域由统一疆域引擎（core/engine/）按 v1 数据里的归属推算：九卷的 era.toml [engine] 都写 geometry = "engine"，结果存为
+eras/<短名>/engine.json（入库），第 2 段生成 v1 时换进去（core/v1/engine_geom.py；衔接节点按 global/junctions.toml 照搬为准的一卷，
+为准一卷的一块对上本卷几个单位时照搬外廓、内部按本卷单位细分）。秦汉卷 2026-11 起不再两遍构建。
 颜色由 global/palette.toml 定（core/v1/overlay.py）。各卷原来的疆域计算与旧版页面 2026-11 架构整理第三批起退役。
 """
 import argparse, hashlib, shutil, subprocess, sys, time
@@ -49,12 +49,15 @@ def sha(p):
     return hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else None
 
 
-def build_era(slug, html=False, draft=False, first=False):
-    """第 1 段：各卷自己的构建脚本 → eras/<短名>/source.json。
-    first：直接由引擎出图的卷（秦汉）两遍构建的第一遍，只出归属给引擎读"""
+# 第 1 段要读邻卷 source.json 的卷（秦汉卷照搬战国卷末节点、汉末卷首节点的文字），全部构建时放到最后
+READS_NEIGHBOURS = ("qinhan",)
+
+
+def build_era(slug, html=False, draft=False):
+    """第 1 段：各卷自己的构建脚本 → eras/<短名>/source.json"""
     d = ROOT / "eras" / slug
     (d / "build").mkdir(exist_ok=True)   # 有的卷（如唐宋）默认 build/ 已存在，全新克隆时没有
-    args = [sys.executable, "run.py"] + (["--html"] if html else []) + (["--draft"] if draft else []) + (["--first"] if first else [])
+    args = [sys.executable, "run.py"] + (["--html"] if html else []) + (["--draft"] if draft else [])
     print(f"\n==== {slug} ====", flush=True)
     t0 = time.time()
     r = subprocess.run(args, cwd=d)
@@ -75,32 +78,8 @@ def run_core(eras, web=True, geo=False, lenient=False):
             sys.exit(f"失败：core/{script}")
 
 
-def production_eras():
-    """疆域直接由统一引擎出图的卷（era.toml [engine] production = true）：两遍构建"""
-    try:
-        import tomllib
-    except ImportError:
-        import tomli as tomllib
-    return [s for s in SLUGS if tomllib.loads((ROOT / "eras" / s / "era.toml").read_text(encoding="utf8")).get("engine", {}).get("production")]
-
-
-def engine_pass(slugs, html=False, draft=False, v1_fresh=False):
-    """第一遍出的归属 → v1 → 统一引擎推算疆域 → 再构建一遍，把疆域填回去"""
-    todo = [s for s in slugs if s in production_eras()]
-    if not todo or html:
-        return False
-    if not v1_fresh:
-        run_core([], web=False, lenient=True)
-    for slug in todo:
-        r = subprocess.run([sys.executable, str(ROOT / "core" / "engine" / "build.py"), slug], cwd=ROOT)
-        if r.returncode != 0:
-            sys.exit(f"失败：core/engine/build.py {slug}")
-        build_era(slug, html, draft)
-    return True
-
-
 def migrated_eras():
-    """第 7 步已换到统一引擎的旧卷（era.toml [engine] geometry = "engine"）"""
+    """疆域取统一引擎结果的卷（era.toml [engine] geometry = "engine"；2026-11 起九卷都是）"""
     try:
         import tomllib
     except ImportError:
@@ -108,21 +87,35 @@ def migrated_eras():
     return [s for s in SLUGS if tomllib.loads((ROOT / "eras" / s / "era.toml").read_text(encoding="utf8")).get("engine", {}).get("geometry") == "engine"]
 
 
-def engine_pages(slugs, html=False, v1_fresh=False):
-    """已换到引擎的旧卷：按刚出的归属重算疆域 → eras/<短名>/engine.json（入库），第 2 段生成 v1 时换进去。
-    返回是否刚出过一遍 v1"""
+def engine_pages(slugs, html=False):
+    """按刚出的归属重算疆域 → eras/<短名>/engine.json（入库），第 2 段生成 v1 时换进去"""
     todo = [s for s in slugs if s in migrated_eras()]
     if not todo or html:
-        return v1_fresh
-    if not v1_fresh:
-        run_core([], web=False, lenient=True)
+        return
+    run_core([], web=False, lenient=True)
     for slug in todo:
         r = subprocess.run([sys.executable, str(ROOT / "core" / "engine" / "build.py"), slug], cwd=ROOT)
         if r.returncode != 0:
             sys.exit(f"失败：core/engine/build.py {slug}")
         shutil.copyfile(ROOT / "build" / "engine" / f"{slug}.json", ROOT / "eras" / slug / "engine.json")
         print(f"==== {slug} 疆域 → eras/{slug}/engine.json", flush=True)
-    return True
+
+
+def dependents(slugs):
+    """以这几卷为准、照搬它们衔接节点的另一卷（global/junctions.toml 里 kind = "shared" 的）：为准的一卷重算了疆域，
+    照搬它的卷 v1 与页面也要重出，否则 --check 查不出（它只比各卷自己的输入）"""
+    try:
+        import tomllib
+    except ImportError:
+        import tomli as tomllib
+    t = tomllib.loads((ROOT / "global" / "junctions.toml").read_text(encoding="utf8"))
+    out = []
+    for j in t.get("junction", []):
+        if j.get("kind") == "shared" and j.get("owner") in slugs:
+            other = j["to"] if j["owner"] == j["from"] else j["from"]
+            if other not in slugs and other not in out:
+                out.append(other)
+    return out
 
 
 def build_hub():
@@ -191,14 +184,11 @@ def main():
     DOCS.mkdir(exist_ok=True)
     (DOCS / ".nojekyll").touch()
     if not a.hub:
-        todo, prod = a.eras or SLUGS, production_eras()
-        # 直接由引擎出图的卷（秦汉）第 1 段要读邻卷（战国、汉末）的 source.json，放到最后
-        for slug in [s for s in todo if s not in prod] + [s for s in todo if s in prod]:
-            build_era(slug, a.html, a.draft, first=slug in prod)
-        # 已换到引擎的旧卷先重算 engine.json：秦汉卷第二遍构建要照搬战国卷（前212）、汉末卷（184）的引擎疆域
-        fresh = engine_pages(a.eras or SLUGS, a.html)
-        engine_pass(a.eras or SLUGS, a.html, a.draft, v1_fresh=fresh)
-        run_core(a.eras)
+        todo = a.eras or SLUGS
+        for slug in [s for s in todo if s not in READS_NEIGHBOURS] + [s for s in todo if s in READS_NEIGHBOURS]:
+            build_era(slug, a.html, a.draft)
+        engine_pages(todo, a.html)
+        run_core(a.eras + dependents(a.eras) if a.eras else a.eras)
     build_hub()
 
 

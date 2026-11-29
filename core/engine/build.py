@@ -294,7 +294,7 @@ def run(slug, log=None):
     sx, sy = geo.proj(np.array([s[0] for s in S]), np.array([s[1] for s in S]))
     pts = list(zip(sx, sy))
     bb = CO.bbox_ll(win)
-    W = DA.walls(slug, sp)
+    W = DA.walls(slug, sp, [n[0] for n in N])
     C = CO.build(win, DA.land(bb), DA.lakes(b), DA.ranges(), DA.rivers(b, cfg()["cost"]["river"]["weights"]), W, pts, log)
     log("代价", f"{C['cost'][C['land']].min():.2f}—{C['cost'][C['land']].max():.2f}，陆地均值 {C['cost'][C['land']].mean():.2f}")
     inner = CO.mask_of(win, [inner_g])

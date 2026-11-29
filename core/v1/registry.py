@@ -772,7 +772,7 @@ def build_junctions(B, polities):
         na, nz = B[a]["nodes"][-1], B[z]["nodes"][0]
         u = (a, z) in unit_level
         ex = (a, z) in exact
-        # 两遍构建的第一遍，换到引擎的卷还没有疆域（逐个单位比的只看单位层）
+        # 重算疆域之前先出的那一遍（--lenient），有的卷还没有疆域（逐个单位比的只看单位层）
         has_geom = all(n.get("u") or (not u and n.get("pu")) for n in (na, nz))
         sa, sz = node_shapes(B[a], na, u), node_shapes(B[z], nz, u)
         ia = {ref2id[f"{a}:{k}"]: v for k, v in sa.items()}
@@ -944,7 +944,7 @@ def main():
         low = junction_low(r)
         parts.append(f"\n## {ERA_ZH[r['from']]} → {ERA_ZH[r['to']]}（{same}）\n\n")
         if not r["has_geom"]:
-            parts.append("未比：这一遍有一卷还没有疆域（两遍构建的第一遍），下一遍再比。\n")
+            parts.append("未比：这一遍有一卷还没有疆域（重算疆域之前先出的那一遍），下一遍再比。\n")
             continue
         fmt = ".6f" if r["exact"] else ".2f"
         parts.append(f"共有政权 {len(r['ious'])} 个，其中疆域一致（重合度 ≥ {r['min_iou']:g}）{len(r['ious']) - len(low)} 个。\n")
@@ -1016,7 +1016,7 @@ def main():
     for k, v in stats.items():
         print(f"{k:12s} {v}")
     # 衔接节点画得不一致就停下（清单、全局表照常写完，供核对）。
-    # 两遍构建的第一遍（run.py 传 --lenient）：有的卷还没有疆域，不比；画得不一致只提示，留到最后一遍再停
+    # 重算疆域之前先出的那一遍（run.py 传 --lenient）：有的卷还没有疆域，不比；画得不一致只提示，留到最后一遍再停
     lenient = "--lenient" in sys.argv[1:]
     bad = []
     for r in jrows:

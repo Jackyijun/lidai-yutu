@@ -19,22 +19,22 @@ This volume was compiled in the single repository in November 2026 (migration st
 From the repository root:
 
 ```bash
-python run.py qinhan        # full build (two passes, see below)
+python run.py qinhan        # full build (see below)
 python run.py --web         # no territory computation: rebuild the global tables, v1 data and new pages from each volume's source.json and engine.json
 ```
 
-The territory comes from the unified engine, so the build takes two passes, which `run.py` does automatically:
+The territory comes from the unified engine and, since batch 0 of the Yuan–Ming and Qing work (November 2026), is handled as in the other eight volumes (before that, this volume was built in two passes and its source.json held the territory):
 
-1. `eras/qinhan/src/build.py --first` turns the source material into ownership data and entries (no geometry yet; it also skips the neighboring volumes' territory, since their engine.json may not have been recomputed yet) and assembles them into `source.json`;
-2. this is converted to a v1 bundle, and `core/engine/build.py qinhan` computes the commanderies' territory at every snapshot and writes it to `build/engine/qinhan.json` at the repository root (not tracked);
-3. `build.py` runs again, fills in the territory, merges the state outlines and commandery boundaries, and writes `source.json` (this volume's source.json includes the territory and is tracked); the repository then makes the v1 data and new page from it.
+1. `eras/qinhan/src/build.py` turns the source material into ownership data, text and entries, and `src/assemble.py` assembles them into `source.json` (no territory; tracked);
+2. this is converted to a v1 bundle, and `core/engine/build.py qinhan` computes the commanderies' territory at every snapshot; the result is copied to `eras/qinhan/engine.json` (tracked);
+3. when the repository generates the v1 data (`core/v1/engine_geom.py`), the territory is merged in: the junction snapshots at either end copy their territory from the neighboring volumes (see "Computation and junctions" below), and the commandery boundaries and names (`zb` and `zl` in the v1 snapshot's `ext`) are derived from the commanderies as finally drawn (`unit_lines` and `unit_label_min` under `[engine]` in `era.toml`); then the new page is made.
 
 When working inside this folder only:
 
 ```bash
 cd eras/qinhan
-python run.py               # source → ownership and entries, territory from the last engine run → source.json
-python run.py --html        # only reassemble source.json (when build/ already holds this pass's results)
+python run.py               # source → ownership, text and entries → source.json
+python run.py --html        # only reassemble source.json (when build/ already holds the results of an earlier run)
 python run.py --base        # first regenerate the base map geodata/base.json (after changing src/basemap.py)
 ```
 
@@ -73,8 +73,9 @@ Each snapshot gives the commandery system `sys`, the central dynasty `cent`, the
 ### Computation and junctions
 
 - The unified engine computes each unit's territory from the ownership points on the world-wide grid (outer edge by reach cost, `[engine]` in `era.toml`; each point's reach multiplier `R=` is set in `content/seeds.py`, and the engine reads the resulting `RM` table there directly).
-- The 212 BC snapshot copies the last snapshot of the Warring States volume: the outlines of Qin and Wey and the boundaries of the 51 Qin commanderies, and the text as well. Since the Warring States volume moved to the unified engine (19 November 2026), the outlines and commandery boundaries come from `eras/zhanguo/engine.json` (where the engine subdivides Qin by commandery seat), matching the new Warring States page. The old build drew Qin's territory out over the sea, so Taiwan, Hainan and Jeju used to be cut out; the engine's outer edge follows the coast, so nothing is cut out anymore. Which Qin commandery each place belongs to (the Q system) used to be decided by the commandery boundaries drawn by the Warring States volume's old build. Since the third batch of the architecture cleanup (20 November 2026), the result has been frozen in `content/qinjun.py` (a place not listed there still takes the commandery of the nearest place that has one), and the colors of all commanderies and kingdoms are now set in `global/palette.toml`. Neither changes when the Warring States territory changes. Whenever the Warring States territory is recomputed, this volume must be rebuilt as well (`python run.py zhanguo qinhan` at the repository root does both in one run).
-- The AD 184 snapshot copies the first snapshot of the Late Han volume: the state outlines are copied, and Han's commanderies, computed by the engine, are clipped to the Late Han volume's outline of Han with the gaps filled. Since the Late Han volume moved to the unified engine (19 November 2026), the outlines come from `eras/hanmosanguo/engine.json`, matching the new Late Han page; whenever the Late Han territory is recomputed, this volume must be rebuilt as well.
+- The 212 BC snapshot copies the last snapshot of the Warring States volume: the outlines of Qin and Wey and the boundaries of the 51 Qin commanderies, and the text as well. The outlines and commandery boundaries come from `eras/zhanguo/engine.json` (where the engine subdivides Qin by commandery seat), matching the new Warring States page. There Qin is a single unit and here it is split into commanderies, so when the v1 data is generated Qin's outline is copied and its interior takes the Warring States volume's subdivisions, each matched one-to-one to the Qin commandery that holds the majority of this volume's ownership points inside it (`split_block` in `core/v1/engine_geom.py`). The old build drew Qin's territory out over the sea, so Taiwan, Hainan and Jeju used to be cut out; the engine's outer edge follows the coast, so nothing is cut out anymore. Which Qin commandery each place belongs to (the Q system) used to be decided by the commandery boundaries drawn by the Warring States volume's old build. Since the third batch of the architecture cleanup (20 November 2026), the result has been frozen in `content/qinjun.py` (a place not listed there still takes the commandery of the nearest place that has one), and the colors of all commanderies and kingdoms are now set in `global/palette.toml`. Neither changes when the Warring States territory changes. When the Warring States territory is recomputed, this volume need not be rebuilt; `python run.py --web` at the repository root is enough.
+- The AD 184 snapshot copies the first snapshot of the Late Han volume: within that volume's computed area its states are copied from `eras/hanmosanguo/engine.json`, matching the new Late Han page. There Han is a single unit and here it has more than a hundred commanderies, so Han's outline is copied and the commanderies computed by this volume's engine are clipped to it, with any remaining gaps given to the commandery that shares the longest border with each (`split_block`). Outside the Late Han volume's computed area (72°–136°E, 14°–55°N) this volume's own territory is drawn, except for pieces that do not join the copied part (`trim = true` on this junction in `global/junctions.toml`: for example the stretches of Rinan beyond 14°N and of the Xianbei beyond 55°N). Both junctions set `split = true` (copy the outline, subdivide the interior).
+- Both junctions are applied when the v1 data is generated, following `global/junctions.toml`, as in the other volumes, so after a neighboring volume's territory is recomputed, `python run.py --web` at the repository root is enough; this volume's own territory is recomputed only when its ownership data changes.
 - The allegiances shown on the page at the 212 BC and AD 184 snapshots are aligned with the copied territory when the monorepo generates the v1 data (fourth batch of the architecture cleanup; `align_own` in `core/v1/engine_geom.py`): each point belongs to the commandery, kingdom or state drawn around it. So in 212 BC more than twenty points shown on the page fall outside the Qin commanderies set in `content/qinjun.py`, and in AD 184 Guangping and Xiangguo belong to the Yellow Turbans. This volume's own allegiances are unchanged, and the engine still computes from them.
 - Colors: all colors are set in the repository's `global/palette.toml` (by global polity ID; states shared with the Warring States and Late Han volumes have the same colors there). Formerly, states shared with those volumes took their colors from them (written `zg:` / `hm:` in `units.py`) and the rest were taken from a palette by adjacency; that was retired with the old build in the third batch of the architecture cleanup (November 2026).
 
@@ -84,7 +85,8 @@ Each snapshot gives the commandery system `sys`, the central dynasty `cent`, the
 eras/qinhan/
 ├── run.py                 stage-1 build entry point (one pass): → source.json
 ├── era.toml               basic facts (volume number, opening snapshot, coloring, engine settings, junctions)
-├── source.json            ★ the stage-1 output (tracked, territory included), from which the repository's v1 data is converted
+├── source.json            ★ the stage-1 output (tracked, no territory), from which the repository's v1 data is converted
+├── engine.json            the territory computed by the unified engine (tracked; recomputed by python run.py qinhan)
 ├── content/
 │   ├── seeds.py           ownership points and their histories
 │   ├── jun.py             Qin commandery names, the 103 Western Han units, Eastern → Western Han conversion, English names of units
@@ -117,7 +119,7 @@ eras/qinhan/
 | English place names | the hand-edited block at the end of `content/en_names_data.py` | the same |
 | the interface | the repository's `core/web/` (shared by the volumes; this volume's own text and switches are under `[web]` in `era.toml`) | `python run.py --web` at the root |
 
-The text and territory of the junction snapshots (212 BC, AD 184) are copied from the neighboring volumes by `build.py`; do not change them in this volume. When a neighboring volume changes, rebuild this one.
+The text of the junction snapshots (212 BC, AD 184) is copied from the neighboring volumes by `build.py`, and their territory is copied when the repository generates the v1 data; do not change either in this volume. When a neighboring volume's text changes, rebuild this one; when only its territory changes, `python run.py --web` at the repository root is enough.
 
 ## 7. Sources and reliability
 

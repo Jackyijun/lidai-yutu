@@ -7,7 +7,12 @@
 # compare = "unit" 衔接审定逐个单位比（缺省把各单位并到所属政权再比）。
 # 两卷实际画得一样不一样，见 global/review/junctions.md（python core/v1/registry.py 生成）。共有的政权（compare = "unit" 的为各单位），
 # 两卷疆域的重合度（交集 ÷ 并集，只在两卷都画到的范围内比）须 ≥ 0.98；写 exact = true 的不截范围、须 ≥ 0.999999，两边的单位也须一样。
-# 达不到，registry.py 写完清单后停下来报错（两遍构建的第一遍有的卷还没有疆域，不比，只在最后一遍查）。
+# 达不到，registry.py 写完清单后停下来报错（重算疆域之前先出的那一遍 v1 有的卷还没有疆域，不比，只在最后一遍查）。
+# split = true：对方的一块对上本卷一个在这一节点有下属单位的政权时（秦汉卷 184 年的汉、前212 年的秦），照搬外廓、内部按本卷的单位
+#   细分（core/v1/engine_geom.py 的 split_block）。没写的衔接不细分（整块归那个政权）。
+# trim = true：照搬时，本卷单位在对方推算范围以外、与照搬来的部分不相连的碎块不要（对方在范围边上留白，本卷越过范围线又冒出来的一截，
+#   如秦汉卷 184 年的日南郡、鲜卑）；落在对方对不上本卷单位的那几块里的照留。没写的衔接照旧（两晋 280、581，唐宋 979 各有几处
+#   这样的细碎块，最大的是两晋卷 581 年波斯在里海东岸约 0.4 平方度的一块，留待以后统一处理）。
 #
 # 空档是还没有卷覆盖的年代，plan 写准备由哪一卷补上。
 
@@ -26,7 +31,8 @@ to = "qinhan"
 year = -212
 kind = "shared"
 owner = "zhanguo"
-note = "秦汉卷构建时照搬战国卷末节点前212 的秦、卫外廓、秦郡郡界与文字（eras/qinhan/src/build.py）；2026-11-19 战国卷换到统一引擎后，外廓与郡界取 eras/zhanguo/engine.json"
+split = true
+note = "秦汉卷照搬战国卷末节点前212 的秦、卫外廓、秦郡郡界（eras/zhanguo/engine.json）与文字（eras/qinhan/src/build.py）；2026-11 元明清第 0 批起疆域在生成 v1 时照搬：秦照搬外廓，内部取战国卷按郡治细分的各块"
 
 [[junction]]
 from = "qinhan"
@@ -34,7 +40,9 @@ to = "hanmosanguo"
 year = 184
 kind = "shared"
 owner = "hanmosanguo"
-note = "秦汉卷构建时照搬汉末卷首节点 184 的政权外廓与文字，汉的郡国由引擎算出后裁进汉末卷的外廓；汉末卷 2026-11-16 删去 94 年序幕节点，从 184 年开始；2026-11-19 汉末卷换到统一引擎后，外廓取 eras/hanmosanguo/engine.json"
+split = true
+trim = true
+note = "秦汉卷照搬汉末卷首节点 184 的疆域（eras/hanmosanguo/engine.json）与文字；汉的郡国由本卷引擎算出后裁进汉末卷汉的外廓（2026-11 元明清第 0 批起在生成 v1 时照搬，此前由秦汉卷第二遍构建）；汉末卷 2026-11-16 删去 94 年序幕节点，从 184 年开始"
 
 [[junction]]
 from = "hanmosanguo"

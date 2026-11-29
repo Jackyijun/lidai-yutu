@@ -197,6 +197,8 @@ def spec(slug):
       pins = "active"      每个节点只护本节点参与分区的点（缺省 "all"：全卷参与过分区的点都当护点）；卷中改换一批归属点时用，
                            保此前节点的几何不变（隋唐卷 670 年起改用唐宋卷的点）。不能与重要地域同用
       align_retired = true 不归引擎：生成 v1 时，退出分区的点按画出来的疆域对齐归属，有名无地的单位从节点里去掉（core/v1/engine_geom）
+      geometry = "engine"  不归引擎：生成 v1 时疆域取 eras/<短名>/engine.json（九卷都写）
+      unit_lines = true / unit_label_min   不归引擎：生成 v1 时按画出来的单位出单位界与单位名（秦汉卷的郡界，core/v1/engine_geom）
     引擎只读这里、v1 数据包、全局表（山川、国界墙）与各卷的两样史料：手绘外缘 content/frontier.py、写可达倍数的 seeds 文件"""
     t = tomllib.loads((ROOT / "eras" / slug / "era.toml").read_text(encoding="utf8"))
     s = t.get("engine")
@@ -343,12 +345,37 @@ def wall_table():
     return t
 
 
-def walls(slug, s):
-    """国界墙（民国式），取全局表 global/walls.toml。返回 dict：fixed = 常设墙折线、prov = 今中国省界（弱墙）、
-    var = [(名称, 折线, 起月, 止月)]；折线都是经纬度点列。没有墙的卷返回 None"""
+def wall_view(times, T=None):
+    """一卷用到的国界墙表：global/walls.toml 去掉对这一卷没有意义的时效。times 是本卷各节点的月序号。
+    ne_var 的起止涵盖本卷每一个节点的（如清卷以后的卷之于 1858 年起的黑龙江界），那段今国界在这一卷就是常设墙：
+    它的框从 ne_skip 里去掉，这段 ne_var 也不再另作有时效的墙；manual 涵盖每一个节点的改作常设（去掉 from、to）；
+    一个节点也不在起止之内的 ne_var、manual 去掉。
+    这样各段今国界注上起始年月以后，节点都在那以后的卷（民国卷）读到的表与没注时逐条相同，疆域与指纹都不变"""
+    import copy
+    T = copy.deepcopy(wall_table() if T is None else T)
+    t0, t1 = min(times), max(times)
+    span = lambda w: (_month(w["from"]) if "from" in w else -10 ** 9, _month(w["to"]) if "to" in w else 10 ** 9)
+    always = lambda w: span(w)[0] <= t0 and t1 < span(w)[1]
+    never = lambda w: not any(span(w)[0] <= t < span(w)[1] for t in times)
+    fixed_boxes = {w["skip"] for w in T.get("ne_var", []) if always(w)}
+    # 本卷没有一个节点在起止之内的不要：引擎把各段有时效的墙都并进位移场的避让范围（core/engine/build.py 的 wallm），
+    # 留着会让不相干的卷界线微变、指纹也变。它的框照旧从常设墙里扣去
+    T["ne_var"] = [w for w in T.get("ne_var", []) if w["skip"] not in fixed_boxes and not never(w)]
+    T["ne_skip"] = [w for w in T.get("ne_skip", []) if w["name"] not in fixed_boxes]
+    T["manual"] = [w for w in T.get("manual", []) if not (("from" in w or "to" in w) and never(w))]
+    for w in T["manual"]:
+        if ("from" in w or "to" in w) and always(w):
+            w.pop("from", None)
+            w.pop("to", None)
+    return T
+
+
+def walls(slug, s, times):
+    """国界墙（民国式），取全局表 global/walls.toml（经 wall_view 按本卷节点的年代取舍时效）。返回 dict：fixed = 常设墙折线、
+    prov = 今中国省界（弱墙）、var = [(名称, 折线, 起月, 止月)]；折线都是经纬度点列。没有墙的卷返回 None"""
     if not s.get("walls"):
         return None
-    T = wall_table()
+    T = wall_view(times)
     skips = {w["name"]: w["poly"] for w in T.get("ne_skip", [])}
     W, E, S, N = s["box"]
     BB = box(W - 1, S - 1, E + 1, N + 1)
@@ -386,6 +413,11 @@ def walls(slug, s):
 
 
 # ---------------- 引擎输入的指纹（第 7 步） ----------------
+# era.toml [engine] 里只在生成 v1 时用、引擎不读的几项，不计入指纹。align_retired 也不归引擎，但隋唐卷的 engine.json 是连它一起
+# 算的指纹，列进来会让那份结果白白过期，所以不列
+V1_ONLY = ("geometry", "unit_lines", "unit_label_min")
+
+
 def fingerprint(slug, b=None):
     """由引擎读入的东西算一个指纹：归属点与各节点的「点 → 单位 → 政权」（view）、core/engine/config.toml、
     era.toml 的 [engine]（含推算范围 box、exclude）、手绘外缘的点列、各点可达倍数、国界墙表、区划块与细分治所、重要地域的成员点。
@@ -400,14 +432,14 @@ def fingerprint(slug, b=None):
     h = hashlib.sha1()
     h.update(js([[list(x) for x in S], [[t, own, sorted(pol.items()), act] for t, own, pol, act in N]]))
     h.update((ROOT / "core" / "engine" / "config.toml").read_bytes())
-    h.update(js({k: v for k, v in sp.items() if k != "geometry"}))
+    h.update(js({k: v for k, v in sp.items() if k not in V1_ONLY}))
     fr = frontier(slug)
     if fr is not None:                                # 手绘外缘
         h.update(js(fr.tolist()))
     if sp.get("outer") == "reach":                    # 各点可达倍数
         h.update(js(sorted(reach_mult(slug, sp).items())))
-    if sp.get("walls"):                               # 国界墙表（不算说明文字）
-        T = wall_table()
+    if sp.get("walls"):                               # 国界墙表（按本卷节点的年代取舍时效以后的；不算说明文字）
+        T = wall_view([t for t, _, _, _ in N])
         h.update(js({k: [{f: v for f, v in w.items() if f != "note"} for w in T.get(k, [])] for k in ("ne_skip", "ne_var", "manual")}))
     if sp.get("zones"):                               # 区划块
         h.update(js(zones(slug, sp, b, N)))

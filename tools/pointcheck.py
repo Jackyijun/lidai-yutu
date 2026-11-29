@@ -6,7 +6,7 @@
 离疆域超过容差（缺省 3 km）的列出来。缺省只查城、州府等点（kind 不是 r 的）；
 r 是只为推算疆域设的区域点，平滑、描界后落在界外几公里很常见，加 --all 才一起查（春秋、战国卷的点全是 r）。
 当年不参与分区的点（v1 地点的 t0、t1，即 seeds.txt 的 ^年份、~年份；规则同 core/engine/data.py 的 view）不查。
-v1 数据包还没有疆域（两遍构建的第一遍）时报错退出，免得「查了 0 个」被当成通过。
+v1 数据包还没有疆域（重算疆域之前先出的那一遍）时报错退出，免得「查了 0 个」被当成通过。
 原民国卷 tools/verify.py（《规范-数据与构建》第三节的验收项）只查那一卷、读旧构建的 geo.json；这里各卷通用。只读，不改任何文件。
 """
 import argparse
@@ -65,7 +65,7 @@ def check(slug, tol, all_kinds):
     b = json.load(open(ROOT / "build" / "v1" / f"{slug}.json", encoding="utf8"))
     P, U = b["places"], b["polities"]
     if not any(n.get("u") or n.get("pu") for n in b["nodes"]):
-        sys.exit(f"{slug}：build/v1/{slug}.json 还没有疆域（两遍构建的第一遍？），先完整构建：python run.py {slug}")
+        sys.exit(f"{slug}：build/v1/{slug}.json 还没有疆域（重算疆域之前先出的那一遍？），先完整构建：python run.py {slug}")
     cache, bad, n_checked = {}, defaultdict(list), 0
     for node in b["nodes"]:
         geo_u, geo_p, pol = node.get("u", {}), node.get("pu", {}), node.get("pol", {})
