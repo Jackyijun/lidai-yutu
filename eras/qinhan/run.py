@@ -5,7 +5,7 @@
   python run.py --html     只重新汇编 source.json（build/ 已有上一次的结果时用）
   python run.py --base     先重新生成底图 geodata/base.json（改了 src/basemap.py 时用）
 
-疆域同其余八卷，由统一引擎推算（core/engine），结果存为 eras/qinhan/engine.json；在仓库根目录用 python run.py qinhan
+疆域同其余各卷，由统一引擎推算（core/engine），结果存为 eras/qinhan/engine.json；在仓库根目录用 python run.py qinhan
 构建：出 source.json → 转成 v1 数据包 → 推算疆域 → 生成 v1 时换进去（core/v1/engine_geom.py，衔接节点照搬邻卷）。
 """
 import subprocess

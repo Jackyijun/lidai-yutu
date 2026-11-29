@@ -68,7 +68,7 @@ def fix_songyuan_indrapura(b):
         if p["key"] == "因陀罗补罗":
             p["names"] = [x for x in p["names"] if x[1] != "毗阇耶（迁都）"]
             p["en"]["names"] = [x for x in p["en"]["names"] if x != "Vijaya (capital moved)"]
-            return "宋元卷州府「因陀罗补罗」：去掉 1000 年改名「毗阇耶（迁都）」"
+            return f"{'元明卷（点取自宋元卷）' if b['era'] == 'yuanming' else '宋元卷'}州府「因陀罗补罗」：去掉 1000 年改名「毗阇耶（迁都）」"
     raise KeyError("因陀罗补罗")
 
 

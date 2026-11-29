@@ -9,6 +9,8 @@
 #          liangjin-nanbeichao:i:邺@534（东魏）。审定清单、改正清单里印的就是这种写法，照抄即可
 #          不写条目序号（chunqiu:i:303 这种）：序号随条目增删而变，会悄悄指到别的条目上，registry.py 读到序号会停下来
 #   政权   tangsong:契丹  songyuan:辽（单位的键）
+# 元明卷直接读宋元卷的 seeds.txt，两卷共用的州府只写一侧（songyuan:相州 或 yuanming:相州），registry.py 自动补上另一侧
+# （share_refs），不必两侧都写；元明卷自己补的点、元明卷的条目（yuanming:i:上都）照常另写。
 # 审定清单里每一条都附了引用，直接复制即可。年份公元前记负数。
 #
 # 地点的审定规则（2026-11-15 与用户定）：
@@ -20,6 +22,9 @@
 
 [places]
 split = [
+  "minguo-xinzhongguo:宁夏",   # 元明卷兴庆府 1288 年起名宁夏、邕州 1324 年起名南宁、都城「重庆（夏）」在渝州，会把民国卷的宁夏、南宁、重庆
+  "minguo-xinzhongguo:南宁",   # 与宋元卷以前的兴庆府、邕州、渝州连成一组，两个已发布的 ID 只能留一个；仍分两组（2026-11-28，元明清第 1 批）
+  "yuanming:i:重庆（夏）",     # 拆出后并回渝州（见下 merge）
   "qinhan:广平",          # 西汉广平县在鸡泽东南，与北朝以后的广平郡、洺州（永年广府）不是一城
   "qinhan:单于庭（漠南）",  # 秦汉卷漠南单于庭（2026-11-18 加），与隋唐以后各卷的「漠南」分区点不是一地
   "qinhan:i:单于庭（漠南）",         # 同上，都城条目
@@ -35,6 +40,7 @@ merge = [
   ["chunqiu:i:焦", "zhanguo:i:焦"],         # 春秋、战国两卷的焦
   ["liangjin-nanbeichao:汉州", "suitang:汉州", "tangsong:汉州"],   # 拆出后仍与唐宋以后各卷的汉州是一处
   ["liangjin-nanbeichao:汾州", "suitang:汾州", "tangsong:汾州"],   # 同上，汾州
+  ["yuanming:渝州", "yuanming:i:重庆（夏）"],   # 夏（明玉珍）的都城在渝州（重庆府），仍与民国卷的重庆分开（2026-11-28，元明清第 1 批）
 ]
 
 [places.keep]
@@ -112,6 +118,81 @@ merge = [
 "songyuan:和州·高丽" = "和州（朝鲜金野（永兴））"                                 # 自动取名为「和州」
 "minguo-xinzhongguo:原州" = "原州（韩国原州）"                              # 自动取名为「原州」
 "minguo-xinzhongguo:襄阳·朝鲜" = "襄阳"                                 # 自动取名为「襄阳（韩国襄阳）」
+# 第 8 步元明卷并入后自动取名会变的，钉回原 ID（2026-11-28，元明清第 1 批）
+"minguo-xinzhongguo:埃迪尔内" = "埃迪尔内"                          # 自动取名为「亚得里亚堡」
+"minguo-xinzhongguo:西奈" = "西奈"                              # 自动取名为「西奈（埃及西奈半岛中部）」
+"songyuan:西奈" = "西奈（埃及西奈半岛）"                                # 自动取名为「西奈」
+"minguo-xinzhongguo:马吉达勒" = "马吉达勒"                          # 自动取名为「阿斯卡隆」
+"minguo-xinzhongguo:叙利亚沙漠" = "叙利亚沙漠"                        # 自动取名为「叙利亚沙漠（叙利亚沙漠（泰德穆尔一带））」
+"songyuan:叙利亚沙漠" = "叙利亚沙漠（叙利亚沙漠）"                           # 自动取名为「叙利亚沙漠」
+"liangjin-nanbeichao:北高加索" = "北高加索草原"                       # 自动取名为「北高加索草原（俄罗斯北高加索）」
+"songyuan:北高加索草原" = "北高加索草原（俄罗斯斯塔夫罗波尔—卡尔梅克）"                # 自动取名为「北高加索草原」
+"liangjin-nanbeichao:内志" = "内志"                             # 自动取名为「内志（沙特阿拉伯中部）」
+"songyuan:内志" = "内志（沙特内志）"                                  # 自动取名为「内志」
+"songyuan:i:撒莱" = "撒莱"                                      # 自动取名为「萨莱」
+"liangjin-nanbeichao:哈杰尔" = "巴林"                            # 自动取名为「巴林（沙特阿拉伯哈萨）」
+"songyuan:巴林" = "巴林（巴林—哈萨）"                                 # 自动取名为「巴林」
+"liangjin-nanbeichao:史国" = "史国"                             # 自动取名为「渴石」
+"liangjin-nanbeichao:缚喝" = "缚喝"                             # 自动取名为「巴尔赫」
+"minguo-xinzhongguo:铁尔梅兹" = "铁尔梅兹"                          # 自动取名为「帖尔梅兹」
+"liangjin-nanbeichao:帆延" = "梵衍那"                            # 自动取名为「巴米扬」
+"liangjin-nanbeichao:谢䫻" = "谢䫻"                             # 自动取名为「加兹尼」
+"minguo-xinzhongguo:苦盏" = "苦盏"                              # 自动取名为「忽毡」
+"minguo-xinzhongguo:法扎巴德" = "法扎巴德"                          # 自动取名为「巴达赫尚」
+"qinhan:巴达赫尚" = "巴达赫尚"                                      # 自动取名为「巴达赫尚（71.00,36.80）」
+"liangjin-nanbeichao:拔汗那" = "拔汗那"                           # 自动取名为「拔汗那（乌兹别克斯坦费尔干纳盆地）」
+"songyuan:怛逻斯" = "怛逻斯（哈萨克斯坦塔拉兹）"                            # 自动取名为「怛逻斯（哈萨克斯坦塔拉兹东）」
+"songyuan:拔汗那" = "拔汗那（费尔干纳）"                                # 自动取名为「拔汗那」
+"liangjin-nanbeichao:热海南" = "热海南"                           # 自动取名为「热海南（吉尔吉斯斯坦纳伦）」
+"songyuan:热海南" = "热海南（吉尔吉斯斯坦纳伦）"                            # 自动取名为「热海南」
+"liangjin-nanbeichao:伊丽水" = "伊丽水"                           # 自动取名为「伊丽水（伊犁河下游）」
+"songyuan:伊丽水" = "伊丽水（伊犁河谷）"                                # 自动取名为「伊丽水」
+"liangjin-nanbeichao:i:穹窿银城" = "穹窿银城"                       # 自动取名为「羊同」
+"qinhan:坚昆" = "坚昆（91.00,52.00）"                             # 自动取名为「坚昆」
+"liangjin-nanbeichao:坚昆" = "坚昆"                             # 自动取名为「黠戛斯牙帐」
+"liangjin-nanbeichao:缅北" = "缅北"                             # 自动取名为「缅中」
+"liangjin-nanbeichao:燕然山" = "燕然山"                           # 自动取名为「燕然山（蒙古杭爱山）」
+"songyuan:燕然山" = "燕然山（蒙古杭爱山）"                               # 自动取名为「燕然山」
+"minguo-xinzhongguo:大城" = "大城"                              # 自动取名为「阿瑜陀耶」
+"minguo-xinzhongguo:琅勃拉邦" = "琅勃拉邦"                          # 自动取名为「孟斯瓦」
+"songyuan:回鹘牙帐" = "回纥牙帐"                                    # 自动取名为「回鹘牙帐」
+"liangjin-nanbeichao:滇池" = "滇池"                             # 自动取名为「拓东城」
+"liangjin-nanbeichao:武州" = "武州"                             # 自动取名为「阶州」
+"minguo-xinzhongguo:静宁" = "静宁"                              # 自动取名为「德顺军」
+"liangjin-nanbeichao:比景" = "比景"                             # 自动取名为「占城北境」
+"minguo-xinzhongguo:贵阳" = "贵阳"                              # 自动取名为「顺元」
+"hanmosanguo:合浦郡" = "合浦郡"                                   # 自动取名为「廉州」
+"minguo-xinzhongguo:府谷" = "府谷"                              # 自动取名为「府州」
+"hanmosanguo:武陵郡" = "武陵郡"                                   # 自动取名为「朗州」
+"hanmosanguo:桂阳郡" = "桂阳郡"                                   # 自动取名为「郴州」
+"liangjin-nanbeichao:循州" = "循州"                             # 自动取名为「惠州」
+"minguo-xinzhongguo:文莱" = "文莱"                              # 自动取名为「渤泥」
+"minguo-xinzhongguo:宣化" = "武州（河北张家口宣化）"                     # 自动取名为「武州」
+"songyuan:循州" = "循州（广东龙川佗城）"                                # 自动取名为「循州」
+"liangjin-nanbeichao:魏州" = "魏州"                             # 自动取名为「大名府」
+"liangjin-nanbeichao:济州" = "济州"                             # 自动取名为「济州（山东茌平西南）」
+"minguo-xinzhongguo:遵化" = "遵化"                              # 自动取名为「景州（河北遵化）」
+"liangjin-nanbeichao:泗州" = "泗州"                             # 自动取名为「泗州（江苏宿迁）」
+"liangjin-nanbeichao:姑孰" = "姑孰"                             # 自动取名为「太平州」
+"songyuan:泗州" = "泗州（江苏盱眙对岸（已没于洪泽湖））"                        # 自动取名为「泗州」
+"minguo-xinzhongguo:平泉" = "平泉"                              # 自动取名为「平泉（河北平泉）」
+"minguo-xinzhongguo:莆田" = "莆田"                              # 自动取名为「兴化军」
+"hanmosanguo:柳城" = "柳城"                                     # 自动取名为「营州」
+"songyuan:宜州·辽" = "安东都护府"                                   # 自动取名为「宜州（辽宁义县一带）」
+"liangjin-nanbeichao:室韦3" = "室韦3"                           # 自动取名为「大室韦」
+"suitang:i:柳城（怀远镇）" = "柳城（辽宁北镇一带）"                          # 自动取名为「柳城」
+"minguo-xinzhongguo:沈阳" = "沈阳"                              # 自动取名为「沈州」
+"liangjin-nanbeichao:乌骨城" = "乌骨城"                           # 自动取名为「开州（辽宁凤城）」
+"minguo-xinzhongguo:扶余" = "扶余"                              # 自动取名为「宁江州」
+"minguo-xinzhongguo:济州" = "济州（韩国济州）"                        # 自动取名为「济州」
+"minguo-xinzhongguo:开城" = "松岳"                              # 自动取名为「开京」
+"liangjin-nanbeichao:鸭渌" = "鸭渌"                             # 自动取名为「西京鸭渌府」
+"liangjin-nanbeichao:北青" = "北青"                             # 自动取名为「南京南海府」
+"minguo-xinzhongguo:依兰" = "依兰"                              # 自动取名为「五国城」
+"liangjin-nanbeichao:栅城" = "栅城"                             # 自动取名为「东京龙原府」
+"minguo-xinzhongguo:福冈" = "福冈"                              # 自动取名为「博多」
+"liangjin-nanbeichao:号室" = "号室"                             # 自动取名为「渤海东境」
+"songyuan:平泉" = "平泉（日本岩手平泉）"                                # 自动取名为「平泉」
 
 
 # ================================================================ 地点：人工定组
@@ -142,7 +223,7 @@ by = [[-9999, "邺"], [580, "安阳"]]
 
 [[place]]
 id = "上都"
-refs = ["songyuan:i:开平（上都）"]
+refs = ["songyuan:i:开平（上都）", "yuanming:开平", "yuanming:i:上都"]   # 元明卷的开平点、上都都城（2026-11-28，元明清第 1 批）
 mod = "内蒙古正蓝旗上都镇"
 sites = [{lon = 116.18, lat = 42.36, note = "元上都遗址"}]
 note = "1256 年忽必烈于金莲川筑开平城，1263 年称上都。"
@@ -351,7 +432,7 @@ sites = [{lon = 115.85, lat = 29.65}]
 
 [[place]]
 id = "江州"
-refs = ["suitang:江州", "tangsong:江州", "songyuan:江州", "minguo-xinzhongguo:九江"]
+refs = ["suitang:江州", "tangsong:江州", "songyuan:江州", "yuanming:i:江州（天完）", "minguo-xinzhongguo:九江"]
 mod = "江西九江"
 sites = [{lon = 116.00, lat = 29.71, note = "寻阳（湓口城）、江州、九江"}]
 
@@ -898,6 +979,9 @@ split = ["chunqiu:i:泰山·沂山", "zhanguo:i:泰山·沂山", "chunqiu:i:菏�
 "songyuan:i:平夏沙地" = "desert:毛乌素沙地"
 "songyuan:i:科尔沁沙地" = "desert:科尔沁沙地"
 "minguo-xinzhongguo:i:库布齐沙漠" = "desert:库布齐沙漠"
+# 第 8 步元明卷并入后自动取名会变的，钉回原 ID（2026-11-28，元明清第 1 批）
+"songyuan:i:御河" = "canal:永济渠"                    # 自动取名为「canal:御河」
+"songyuan:i:突厥斯坦山" = "range:突厥斯坦—阿赖山"     # 自动取名为「range:突厥斯坦山」
 
 [physical.prefer]
 "range:武陵山" = {era = "chunqiu", page = true, note = "武陵山东北—西南走向（贵州梵净山至湘鄂西）。春秋、战国两卷画对了；秦汉至民国七卷画成西北—东南走向，画反了，页面上照春秋卷改画"}

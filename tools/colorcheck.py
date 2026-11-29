@@ -14,7 +14,8 @@ import shapely
 from shapely.geometry import Polygon
 
 ROOT = Path(__file__).resolve().parents[1]
-ERAS = ["chunqiu", "zhanguo", "qinhan", "hanmosanguo", "liangjin-nanbeichao", "suitang", "tangsong", "songyuan", "minguo-xinzhongguo"]
+sys.path.insert(0, str(ROOT / "core" / "v1"))
+from registry import ERAS  # noqa: E402  卷表只在 core/v1/registry.py 写一份
 LAND = {"light": "#ECEBE3", "dark": "#1C1E22"}
 OP = {"light": (.5, .5 * .62), "dark": (.34, .34 * .62)}
 

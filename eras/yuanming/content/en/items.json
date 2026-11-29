@@ -1,0 +1,2353 @@
+{
+ "battle:两都之战": {
+  "cmd": "El Temür vs. Wangchan and Dawlat Shah",
+  "mod": "around Juyong Pass, Yanqing, Beijing",
+  "old": "War of the Two Capitals",
+  "sides": "Dadu defeated Shangdu",
+  "yt": "9th–10th month, 1328"
+ },
+ "battle:佩莱卡农之战": {
+  "cmd": "Orhan vs. Andronikos III",
+  "mod": "near Gebze, Kocaeli, Turkey",
+  "old": "Battle of Pelekanon",
+  "sides": "Ottomans defeated Byzantium",
+  "yt": "5th month, 1329"
+ },
+ "battle:占城之役": {
+  "cmd": "Sogetu vs. Indravarman V",
+  "mod": "around Quy Nhơn, Gia Lai, Vietnam",
+  "old": "Champa campaign",
+  "sides": "Yuan defeated Champa",
+  "yt": "1st month, 1283"
+ },
+ "battle:卡法之围": {
+  "cmd": "Jani Beg vs. the Genoese of Caffa",
+  "mod": "Feodosia, Crimea, Ukraine",
+  "old": "Siege of Caffa",
+  "sides": "The Genoese held Caffa",
+  "yt": "1346"
+ },
+ "battle:塔儿湾之战": {
+  "cmd": "Xu Da and Chang Yuchun vs. Toyin Temür",
+  "mod": "east of Luoyang, Henan",
+  "old": "Battle of Ta'erwan",
+  "sides": "Ming defeated Yuan",
+  "yt": "4th month, 1368"
+ },
+ "battle:士麦那十字军": {
+  "cmd": "Combined fleet of the Hospitallers, Venice and Cyprus vs. Umur Bey",
+  "mod": "İzmir, Turkey",
+  "old": "Smyrniote crusade",
+  "sides": "Crusaders defeated Aydın (fort fell)",
+  "yt": "9th month, 1344"
+ },
+ "battle:太原之战": {
+  "cmd": "Xu Da and Chang Yuchun vs. Köke Temür",
+  "mod": "Taiyuan, Shanxi",
+  "old": "Battle of Taiyuan",
+  "sides": "Ming defeated Yuan (city fell)",
+  "yt": "12th month, 1368"
+ },
+ "battle:安丰之战": {
+  "cmd": "Lü Zhen vs. Liu Futong",
+  "mod": "Shou County, Anhui",
+  "old": "Battle of Anfeng",
+  "sides": "Zhang Shicheng defeated Song (city fell)",
+  "yt": "2nd month, 1363"
+ },
+ "battle:巴菲翁之战": {
+  "cmd": "Osman I vs. George Mouzalon",
+  "mod": "near İzmit, Turkey",
+  "old": "Battle of Bapheus",
+  "sides": "Ottomans defeated Byzantium",
+  "yt": "7th month, 1302"
+ },
+ "battle:布尔萨之围": {
+  "cmd": "Orhan vs. the Byzantine garrison",
+  "mod": "Bursa, Turkey",
+  "old": "Siege of Bursa",
+  "sides": "Ottomans defeated Byzantium (city fell)",
+  "yt": "3rd month, 1326"
+ },
+ "battle:布巴特之战": {
+  "cmd": "Gajah Mada vs. Lingga Buana",
+  "mod": "near Trowulan, East Java, Indonesia",
+  "old": "Battle of Bubat",
+  "sides": "Majapahit defeated Sunda",
+  "yt": "1357"
+ },
+ "battle:平江之战": {
+  "cmd": "Xu Da and Chang Yuchun vs. Zhang Shicheng",
+  "mod": "Suzhou, Jiangsu",
+  "old": "Siege of Pingjiang",
+  "sides": "Zhu Yuanzhang defeated Zhang Shicheng (city fell)",
+  "yt": "11th month, 1366 – 9th month, 1367"
+ },
+ "battle:弘安之役": {
+  "cmd": "Shōni Tsunesuke and others (regent Hōjō Tokimune) vs. Fan Wenhu, Hindu and Hong Da-gu",
+  "mod": "Takashima, Matsuura, Nagasaki, Japan",
+  "old": "Kōan campaign",
+  "sides": "Japan defeated Yuan",
+  "yt": "6th–8th month, 1281"
+ },
+ "battle:征乃颜之战": {
+  "cmd": "Kublai, Öz Temür and Li Ting vs. Nayan",
+  "mod": "upper Liao River on the Inner Mongolia–Jilin border (location disputed)",
+  "old": "Campaign against Nayan",
+  "sides": "Yuan defeated Nayan",
+  "yt": "6th month, 1287"
+ },
+ "battle:徐州之战": {
+  "cmd": "Toqto'a vs. Zhima Li",
+  "mod": "Xuzhou, Jiangsu",
+  "old": "Battle of Xuzhou",
+  "sides": "Yuan defeated the Red Turbans (city fell)",
+  "yt": "9th month, 1352"
+ },
+ "battle:扎瓦之战": {
+  "cmd": "Mu'izz al-Din Husayn vs. Mas'ud",
+  "mod": "around Torbat-e Heydarieh, Iran",
+  "old": "Battle of Zava",
+  "sides": "Kartids defeated the Sarbadars",
+  "yt": "6th month, 1342"
+ },
+ "battle:杭爱山之战": {
+  "cmd": "Kaidu vs. Kammala",
+  "mod": "Khangai Mountains, Mongolia",
+  "old": "Battle of the Khangai Mountains",
+  "sides": "Kaidu defeated Yuan",
+  "yt": "1289"
+ },
+ "battle:汴梁之战": {
+  "cmd": "Chaghan Temür vs. Liu Futong",
+  "mod": "Kaifeng, Henan",
+  "old": "Battle of Bianliang",
+  "sides": "Yuan defeated Song (city fell)",
+  "yt": "8th month, 1359"
+ },
+ "battle:波萨达之战": {
+  "cmd": "Basarab I vs. Charles I",
+  "mod": "in the Southern Carpathians, Romania (location disputed)",
+  "old": "Battle of Posada",
+  "sides": "Wallachia defeated Hungary",
+  "yt": "late 9th month – early 10th month, 1330"
+ },
+ "battle:洪都之围": {
+  "cmd": "Zhu Wenzheng and Deng Yu vs. Chen Youliang",
+  "mod": "Nanchang, Jiangxi",
+  "old": "Siege of Hongdu",
+  "sides": "Zhu Yuanzhang held the city",
+  "yt": "4th–7th month, 1363"
+ },
+ "battle:瓦迪哈兹纳达尔之战": {
+  "cmd": "Ghazan vs. al-Nasir Muhammad",
+  "mod": "northeast of Homs, Syria",
+  "old": "Battle of Wadi al-Khazandar",
+  "sides": "Ilkhanate defeated the Mamluks",
+  "yt": "11th month, 1299"
+ },
+ "battle:白藤江之战": {
+  "cmd": "Trần Hưng Đạo vs. Omar and Fan Ji",
+  "mod": "Bạch Đằng River, Quảng Ninh, Vietnam",
+  "old": "Battle of Bạch Đằng",
+  "sides": "Đại Việt defeated Yuan",
+  "yt": "3rd month, 1288"
+ },
+ "battle:的黎波里之围": {
+  "cmd": "Qalawun vs. Lucia",
+  "mod": "Tripoli, Lebanon",
+  "old": "Fall of Tripoli",
+  "sides": "Mamluks defeated the County of Tripoli (city fell)",
+  "yt": "3rd–4th month, 1289"
+ },
+ "battle:益都之战": {
+  "cmd": "Köke Temür vs. Tian Feng and Wang Shicheng",
+  "mod": "Qingzhou, Shandong",
+  "old": "Battle of Yidu",
+  "sides": "Yuan defeated Song (city fell)",
+  "yt": "11th month, 1362"
+ },
+ "battle:破上都": {
+  "cmd": "Guan Xiansheng and Potou Pan vs. the Yuan garrison of Shangdu",
+  "mod": "Shangdu, Zhenglan Banner, Inner Mongolia",
+  "old": "Sack of Shangdu",
+  "sides": "Red Turbans defeated Yuan (city fell)",
+  "yt": "12th month, 1358"
+ },
+ "battle:第二次霍姆斯之战": {
+  "cmd": "Qalawun vs. Möngke Temür",
+  "mod": "Homs, Syria",
+  "old": "Second Battle of Homs",
+  "sides": "Mamluks defeated the Ilkhanate",
+  "yt": "9th month, 1281"
+ },
+ "battle:答哈之战": {
+  "cmd": "Shi Bi and Gao Xing vs. Jayakatwang",
+  "mod": "Kediri, East Java, Indonesia",
+  "old": "Battle of Daha",
+  "sides": "Yuan and Raden Wijaya defeated Kediri (city fell)",
+  "yt": "3rd month, 1293"
+ },
+ "battle:蓝水河之战": {
+  "cmd": "Algirdas vs. Qutlugh Buqa and two other princes",
+  "mod": "around the Syniukha River, Ukraine (location disputed)",
+  "old": "Battle of Blue Waters",
+  "sides": "Lithuania defeated the princes of the Golden Horde",
+  "yt": "autumn 1362"
+ },
+ "battle:蕲水之战": {
+  "cmd": "Yuan armies vs. Xu Shouhui",
+  "mod": "Xishui, Hubei",
+  "old": "Battle of Qishui",
+  "sides": "Yuan defeated Tianwan (city fell)",
+  "yt": "12th month, 1353"
+ },
+ "battle:西结之战": {
+  "cmd": "Trần Hưng Đạo and Trần Quang Khải vs. Sogetu",
+  "mod": "around Hưng Yên, Vietnam (location disputed)",
+  "old": "Battle of Tây Kết",
+  "sides": "Đại Việt defeated Yuan",
+  "yt": "5th month, 1285"
+ },
+ "battle:鄱阳湖之战": {
+  "cmd": "Zhu Yuanzhang, Xu Da and Chang Yuchun vs. Chen Youliang",
+  "mod": "around Mount Kanglang, Poyang Lake, Jiangxi",
+  "old": "Battle of Lake Poyang",
+  "sides": "Zhu Yuanzhang defeated Chen Youliang",
+  "yt": "7th–8th month, 1363"
+ },
+ "battle:铁坚古山之战": {
+  "cmd": "Khaishan and Chonghur vs. Kaidu and Duwa",
+  "mod": "west of the Khangai Mountains, Mongolia (location disputed)",
+  "old": "Battle of Tiejiangu",
+  "sides": "Yuan defeated Kaidu and Duwa",
+  "yt": "1301"
+ },
+ "battle:阿卡之围": {
+  "cmd": "al-Ashraf Khalil vs. the Kingdom of Jerusalem and the military orders",
+  "mod": "Acre, Israel",
+  "old": "Siege of Acre",
+  "sides": "Mamluks defeated the Crusaders (city fell)",
+  "yt": "3rd–4th month, 1291"
+ },
+ "battle:集庆之战": {
+  "cmd": "Zhu Yuanzhang vs. Fushou",
+  "mod": "Nanjing, Jiangsu",
+  "old": "Battle of Jiqing",
+  "sides": "Zhu Yuanzhang defeated Yuan (city fell)",
+  "yt": "3rd month, 1356"
+ },
+ "battle:韦尔布日德之战": {
+  "cmd": "Stefan Dečanski and Dušan vs. Michael III",
+  "mod": "Kyustendil, Bulgaria",
+  "old": "Battle of Velbazhd",
+  "sides": "Serbia defeated Bulgaria",
+  "yt": "7th month, 1330"
+ },
+ "battle:马尔吉萨法尔之战": {
+  "cmd": "al-Nasir Muhammad vs. Qutlugh-Shah",
+  "mod": "south of Damascus, Syria",
+  "old": "Battle of Marj al-Saffar",
+  "sides": "Mamluks defeated the Ilkhanate",
+  "yt": "4th month, 1303"
+ },
+ "battle:高邮之战": {
+  "cmd": "Zhang Shicheng vs. Toqto'a",
+  "mod": "Gaoyou, Jiangsu",
+  "old": "Battle of Gaoyou",
+  "sides": "Zhang Shicheng defeated Yuan",
+  "yt": "11th–12th month, 1354"
+ },
+ "battle:龙湾之战": {
+  "cmd": "Zhu Yuanzhang vs. Chen Youliang",
+  "mod": "Longjiang, Nanjing, Jiangsu",
+  "old": "Battle of Longwan",
+  "sides": "Zhu Yuanzhang defeated Chen Youliang",
+  "yt": "intercalary 5th month, 1360"
+ },
+ "canal:会通河": {
+  "mod": "Grand Canal, Liangshan–Linqing section",
+  "old": "Huitong Canal"
+ },
+ "canal:御河": {
+  "mod": "Wei River – South Canal – North Canal",
+  "old": "Yu River"
+ },
+ "canal:楚扬运河": {
+  "mod": "Liyun Canal",
+  "old": "Chu–Yang Canal"
+ },
+ "canal:济州河": {
+  "mod": "Grand Canal, Jining–Liangshan section",
+  "old": "Jizhou Canal"
+ },
+ "canal:浙东运河": {
+  "mod": "Zhedong Canal",
+  "old": "Zhedong Canal"
+ },
+ "canal:浙西运河": {
+  "mod": "Jiangnan Canal",
+  "old": "Zhexi Canal"
+ },
+ "canal:灵渠": {
+  "mod": "Lingqu Canal",
+  "note": "Linking the Xiang and Li rivers, the waterway between Lingnan and the Central Plains.",
+  "old": "Lingqu Canal"
+ },
+ "canal:通惠河": {
+  "mod": "Tonghui Canal",
+  "old": "Tonghui Canal"
+ },
+ "capital:上都": {
+  "mod": "Shangdu, Zhenglan Banner, Inner Mongolia",
+  "old": "Shangdu"
+ },
+ "capital:中都（旺兀察都）": {
+  "mod": "Mantouying, Zhangbei, Hebei",
+  "old": "Zhongdu (Ongghuchad)"
+ },
+ "capital:乃东": {
+  "mod": "Nêdong, Lhoka, Tibet",
+  "old": "Nêdong"
+ },
+ "capital:亳州（宋）": {
+  "mod": "Bozhou, Anhui",
+  "old": "Bozhou (Song)"
+ },
+ "capital:克拉科夫": {
+  "mod": "Kraków, Poland",
+  "old": "Kraków"
+ },
+ "capital:勒克瑙蒂": {
+  "mod": "Gaur, Malda, West Bengal, India",
+  "old": "Lakhnauti"
+ },
+ "capital:升龙": {
+  "mod": "Hanoi, Vietnam",
+  "old": "Thăng Long"
+ },
+ "capital:卡尔希": {
+  "mod": "Karshi, Uzbekistan",
+  "old": "Qarshi"
+ },
+ "capital:古尔伯加": {
+  "mod": "Kalaburagi, Karnataka, India",
+  "old": "Gulbarga"
+ },
+ "capital:叶密立（窝阔台系）": {
+  "mod": "Emin, Xinjiang",
+  "old": "Emil (Ögedeid line)"
+ },
+ "capital:吉野": {
+  "mod": "Yoshino, Nara, Japan",
+  "old": "Yoshino"
+ },
+ "capital:君士坦丁堡": {
+  "mod": "Istanbul, Turkey",
+  "old": "Constantinople"
+ },
+ "capital:吴哥": {
+  "mod": "Angkor, Siem Reap, Cambodia",
+  "old": "Angkor"
+ },
+ "capital:多罗萨摩陀罗": {
+  "mod": "Halebidu, Karnataka, India",
+  "old": "Dorasamudra"
+ },
+ "capital:大不里士": {
+  "mod": "Tabriz, Iran",
+  "old": "Tabriz"
+ },
+ "capital:大不里士（出班）": {
+  "mod": "Tabriz, Iran",
+  "old": "Tabriz (Chobanids)"
+ },
+ "capital:大不里士（札剌亦儿）": {
+  "mod": "Tabriz, Iran",
+  "old": "Tabriz (Jalayirids)"
+ },
+ "capital:大都": {
+  "mod": "Beijing",
+  "old": "Dadu"
+ },
+ "capital:孙丹尼牙": {
+  "mod": "Soltaniyeh, Zanjan, Iran",
+  "old": "Sultaniyya"
+ },
+ "capital:孟斯瓦": {
+  "mod": "Luang Prabang, Laos",
+  "old": "Muang Sua"
+ },
+ "capital:安丰（宋）": {
+  "mod": "Shou County, Anhui",
+  "old": "Anfeng (Song)"
+ },
+ "capital:尼科西亚": {
+  "mod": "Nicosia, Cyprus",
+  "old": "Nicosia"
+ },
+ "capital:巴格达（札剌亦儿）": {
+  "mod": "Baghdad, Iraq",
+  "old": "Baghdad (Jalayirids)"
+ },
+ "capital:布尔萨": {
+  "mod": "Bursa, Turkey",
+  "old": "Bursa"
+ },
+ "capital:布拉格": {
+  "mod": "Prague, Czech Republic",
+  "old": "Prague"
+ },
+ "capital:布达": {
+  "mod": "Budapest, Hungary",
+  "note": "After the Mongol invasion Béla IV built a castle on the hill on the right bank of the Danube, which gradually became the royal seat.",
+  "old": "Buda"
+ },
+ "capital:平安京": {
+  "mod": "Kyoto, Japan",
+  "old": "Heian-kyō"
+ },
+ "capital:平江（吴）": {
+  "mod": "Suzhou, Jiangsu",
+  "old": "Pingjiang (Wu)"
+ },
+ "capital:应天": {
+  "mod": "Nanjing, Jiangsu",
+  "old": "Yingtian"
+ },
+ "capital:开京": {
+  "mod": "Kaesong, North Korea",
+  "old": "Gaegyeong"
+ },
+ "capital:开塞利（埃雷特纳）": {
+  "mod": "Kayseri, Turkey",
+  "old": "Kayseri (Eretnids)"
+ },
+ "capital:开罗（马穆鲁克）": {
+  "mod": "Cairo, Egypt",
+  "old": "Cairo (Mamluks)"
+ },
+ "capital:弗拉基米尔": {
+  "mod": "Vladimir, Russia",
+  "old": "Vladimir"
+ },
+ "capital:德瓦吉里": {
+  "mod": "Daulatabad, Maharashtra, India",
+  "old": "Devagiri"
+ },
+ "capital:德里": {
+  "mod": "Delhi, India",
+  "old": "Delhi"
+ },
+ "capital:拉兰达": {
+  "mod": "Karaman, Turkey",
+  "old": "Laranda"
+ },
+ "capital:斯科普里": {
+  "mod": "Skopje, North Macedonia",
+  "old": "Skopje"
+ },
+ "capital:新柯沙里": {
+  "mod": "Singosari, Malang, East Java, Indonesia",
+  "old": "Singhasari"
+ },
+ "capital:新萨莱": {
+  "mod": "near Tsarev, Volgograd Oblast, Russia (location disputed)",
+  "old": "New Sarai"
+ },
+ "capital:武昌（汉）": {
+  "mod": "Wuchang, Wuhan, Hubei",
+  "old": "Wuchang (Han)"
+ },
+ "capital:毗奢耶那伽罗": {
+  "mod": "Hampi, Karnataka, India",
+  "old": "Vijayanagara"
+ },
+ "capital:毗阇耶": {
+  "mod": "An Nhơn, Gia Lai, Vietnam",
+  "old": "Vijaya"
+ },
+ "capital:汉阳（天完）": {
+  "mod": "Hanyang, Wuhan, Hubei",
+  "old": "Hanyang (Tianwan)"
+ },
+ "capital:江州（天完）": {
+  "mod": "Jiujiang, Jiangxi",
+  "old": "Jiangzhou (Tianwan)"
+ },
+ "capital:汴梁（宋）": {
+  "mod": "Kaifeng, Henan",
+  "old": "Bianliang (Song)"
+ },
+ "capital:清莱": {
+  "mod": "Chiang Rai, Thailand",
+  "old": "Chiang Rai"
+ },
+ "capital:清迈": {
+  "mod": "Chiang Mai, Thailand",
+  "old": "Chiang Mai"
+ },
+ "capital:滁州（宋）": {
+  "mod": "Chuzhou, Anhui",
+  "old": "Chuzhou (Song)"
+ },
+ "capital:满者伯夷": {
+  "mod": "Trowulan, East Java, Indonesia",
+  "old": "Majapahit"
+ },
+ "capital:潘杜阿": {
+  "mod": "Pandua, Malda, West Bengal, India",
+  "old": "Pandua"
+ },
+ "capital:特尔诺沃": {
+  "mod": "Veliko Tarnovo, Bulgaria",
+  "old": "Tarnovo"
+ },
+ "capital:特拉比松": {
+  "mod": "Trabzon, Turkey",
+  "old": "Trebizond"
+ },
+ "capital:特维尔": {
+  "mod": "Tver, Russia",
+  "old": "Tver"
+ },
+ "capital:瑟于特": {
+  "mod": "Söğüt, Bilecik, Turkey",
+  "old": "Söğüt"
+ },
+ "capital:瓦朗加尔": {
+  "mod": "Warangal, Telangana, India",
+  "old": "Warangal"
+ },
+ "capital:的黎波里": {
+  "mod": "Tripoli, Lebanon",
+  "old": "Tripoli"
+ },
+ "capital:科尼亚": {
+  "mod": "Konya, Turkey",
+  "old": "Konya"
+ },
+ "capital:第比利斯": {
+  "mod": "Tbilisi, Georgia",
+  "old": "Tbilisi"
+ },
+ "capital:素可泰": {
+  "mod": "Sukhothai, Thailand",
+  "old": "Sukhothai"
+ },
+ "capital:维也纳": {
+  "mod": "Vienna, Austria",
+  "old": "Vienna"
+ },
+ "capital:维尔纽斯": {
+  "mod": "Vilnius, Lithuania",
+  "old": "Vilnius"
+ },
+ "capital:维谢格拉德": {
+  "mod": "Visegrád, Hungary",
+  "old": "Visegrád"
+ },
+ "capital:耶兹德（穆扎法尔）": {
+  "mod": "Yazd, Iran",
+  "old": "Yazd (Muzaffarids)"
+ },
+ "capital:莫斯科": {
+  "mod": "Moscow, Russia",
+  "old": "Moscow"
+ },
+ "capital:萨布扎瓦尔": {
+  "mod": "Sabzevar, Iran",
+  "old": "Sabzevar"
+ },
+ "capital:萨莱": {
+  "mod": "Selitrennoye, north of Astrakhan, Russia",
+  "old": "Sarai"
+ },
+ "capital:萨迦": {
+  "mod": "Sakya, Shigatse, Tibet",
+  "old": "Sakya"
+ },
+ "capital:蒲甘": {
+  "mod": "Bagan, Myanmar",
+  "note": "A Buddhist city on the Irrawaddy with more than four thousand stupas and temples.",
+  "old": "Pagan"
+ },
+ "capital:蕲水（天完）": {
+  "mod": "Xishui, Hubei",
+  "old": "Qishui (Tianwan)"
+ },
+ "capital:西斯": {
+  "mod": "Kozan, Turkey",
+  "old": "Sis"
+ },
+ "capital:设拉子（因朱）": {
+  "mod": "Shiraz, Iran",
+  "old": "Shiraz (Injuids)"
+ },
+ "capital:设拉子（穆扎法尔）": {
+  "mod": "Shiraz, Iran",
+  "old": "Shiraz (Muzaffarids)"
+ },
+ "capital:赫拉特（卡尔特）": {
+  "mod": "Herat, Afghanistan",
+  "old": "Herat (Kartids)"
+ },
+ "capital:道拉塔巴德": {
+  "mod": "Daulatabad, Maharashtra, India",
+  "old": "Daulatabad"
+ },
+ "capital:那不勒斯": {
+  "mod": "Naples, Italy",
+  "old": "Naples"
+ },
+ "capital:邦牙": {
+  "mod": "near Inwa, Mandalay Region, Myanmar",
+  "old": "Pinya"
+ },
+ "capital:重庆（夏）": {
+  "mod": "Chongqing",
+  "old": "Chongqing (Xia)"
+ },
+ "capital:锡瓦斯（埃雷特纳）": {
+  "mod": "Sivas, Turkey",
+  "old": "Sivas (Eretnids)"
+ },
+ "capital:镰仓": {
+  "mod": "Kamakura, Kanagawa, Japan",
+  "old": "Kamakura"
+ },
+ "capital:阿力麻里": {
+  "mod": "Huocheng, Xinjiang",
+  "old": "Almaliq"
+ },
+ "capital:阿力麻里（东察合台）": {
+  "mod": "Huocheng, Xinjiang",
+  "old": "Almaliq (Eastern Chagatai)"
+ },
+ "capital:阿卡": {
+  "mod": "Acre, Israel",
+  "old": "Acre"
+ },
+ "capital:阿尔塔": {
+  "mod": "Arta, Greece",
+  "old": "Arta"
+ },
+ "capital:阿瑜陀耶": {
+  "mod": "Phra Nakhon Si Ayutthaya, Thailand",
+  "old": "Ayutthaya"
+ },
+ "capital:阿瓦": {
+  "mod": "Inwa, Mandalay Region, Myanmar",
+  "old": "Ava"
+ },
+ "capital:马杜赖": {
+  "mod": "Madurai, Tamil Nadu, India",
+  "old": "Madurai"
+ },
+ "capital:马杜赖（苏丹国）": {
+  "mod": "Madurai, Tamil Nadu, India",
+  "old": "Madurai (Sultanate)"
+ },
+ "capital:马林堡": {
+  "mod": "Malbork, Poland",
+  "old": "Marienburg"
+ },
+ "capital:马都八": {
+  "mod": "Mottama, Mon State, Myanmar",
+  "old": "Martaban"
+ },
+ "capital:高昌": {
+  "mod": "Gaochang ruins, Turpan, Xinjiang",
+  "old": "Qocho"
+ },
+ "capital:高邮（大周）": {
+  "mod": "Gaoyou, Jiangsu",
+  "old": "Gaoyou (Great Zhou)"
+ },
+ "desert:内夫得沙漠": {
+  "mod": "Nafud Desert",
+  "note": "Northern Arabia. The name is modern.",
+  "old": "Nafud Desert"
+ },
+ "desert:努比亚沙漠": {
+  "mod": "Nubian Desert",
+  "note": "Between Egypt and Nubia. The name is modern.",
+  "old": "Nubian Desert"
+ },
+ "desert:卡维尔盐漠": {
+  "mod": "Dasht-e Kavir",
+  "note": "The great salt desert of the central Iranian plateau. The name is modern.",
+  "old": "Dasht-e Kavir"
+ },
+ "desert:卢特荒漠": {
+  "mod": "Dasht-e Lut",
+  "note": "The desert of eastern Iran. The name is modern.",
+  "old": "Dasht-e Lut"
+ },
+ "desert:叙利亚沙漠": {
+  "mod": "Syrian Desert",
+  "old": "Syrian Desert"
+ },
+ "desert:塔尔沙漠": {
+  "mod": "Thar Desert",
+  "note": "East of the Indus; the Rajput kingdoms held its eastern edge. The name is modern.",
+  "old": "Thar Desert"
+ },
+ "desert:大流沙": {
+  "mod": "Taklamakan Desert",
+  "old": "Great Flowing Sands"
+ },
+ "desert:大漠": {
+  "mod": "Gobi Desert",
+  "old": "Gobi"
+ },
+ "desert:毛乌素沙地": {
+  "mod": "Mu Us Sandy Land",
+  "old": "Mu Us Sandy Land"
+ },
+ "desert:空旷之地": {
+  "mod": "Rub' al Khali",
+  "note": "Southern Arabia. The name is modern.",
+  "old": "Empty Quarter"
+ },
+ "desert:红沙漠": {
+  "mod": "Kyzylkum Desert",
+  "old": "Kyzylkum"
+ },
+ "desert:西部沙漠": {
+  "mod": "Libyan Desert",
+  "note": "West of the Nile. The name is modern.",
+  "old": "Western Desert"
+ },
+ "desert:饥饿草原": {
+  "mod": "Betpak-Dala",
+  "note": "The desert steppe north of the Chu River. The name is modern.",
+  "old": "Hungry Steppe"
+ },
+ "desert:黑沙漠": {
+  "mod": "Karakum Desert",
+  "old": "Karakum"
+ },
+ "event:《爪哇史颂》成书": {
+  "mod": "Trowulan, East Java, Indonesia",
+  "old": "Nagarakretagama completed",
+  "yt": "1365"
+ },
+ "event:亚历山大港之劫": {
+  "mod": "Alexandria, Egypt",
+  "old": "Sack of Alexandria",
+  "yt": "9th month, 1365"
+ },
+ "event:伊本·白图泰来华": {
+  "mod": "Quanzhou, Fujian",
+  "old": "Ibn Battuta in China",
+  "yt": "c. 1345–1346"
+ },
+ "event:伯颜罢相": {
+  "mod": "Beijing",
+  "old": "Fall of Bayan",
+  "yt": "2nd month, 1340"
+ },
+ "event:元朝恢复科举": {
+  "mod": "Beijing",
+  "old": "Yuan restores the civil examinations",
+  "yt": "1315"
+ },
+ "event:加里波利地震": {
+  "mod": "Gelibolu, Çanakkale, Turkey",
+  "old": "Gallipoli earthquake",
+  "yt": "2nd month, 1354"
+ },
+ "event:医院骑士团取罗得岛": {
+  "mod": "Rhodes, Greece",
+  "old": "Hospitallers take Rhodes",
+  "yt": "1306–1310"
+ },
+ "event:南北朝分立": {
+  "mod": "Yoshino, Nara, Japan",
+  "old": "Split into Northern and Southern Courts",
+  "yt": "12th month, 1336"
+ },
+ "event:南坡之变": {
+  "mod": "south of Shangdu, Zhenglan Banner, Inner Mongolia",
+  "old": "Nanpo coup",
+  "yt": "8th month, 1323"
+ },
+ "event:合赞改宗": {
+  "mod": "around Firuzkuh, Iran",
+  "old": "Conversion of Ghazan",
+  "yt": "5th month, 1295"
+ },
+ "event:周达观使真腊": {
+  "mod": "Angkor, Siem Reap, Cambodia",
+  "old": "Zhou Daguan's mission to Angkor",
+  "yt": "1296–1297"
+ },
+ "event:大德约和": {
+  "mod": "Beijing",
+  "old": "Peace of Dade",
+  "yt": "1303"
+ },
+ "event:天历之变": {
+  "mod": "Mantouying, Zhangbei, Hebei (Ongghuchad)",
+  "old": "Tianli incident",
+  "yt": "8th month, 1329"
+ },
+ "event:室町幕府": {
+  "mod": "Kyoto, Japan",
+  "old": "Muromachi shogunate",
+  "yt": "8th month, 1338"
+ },
+ "event:张士诚称吴王": {
+  "mod": "Suzhou, Jiangsu",
+  "old": "Zhang Shicheng becomes King of Wu",
+  "yt": "9th month, 1363"
+ },
+ "event:张士诚起兵": {
+  "mod": "Taizhou, Jiangsu",
+  "old": "Zhang Shicheng rises",
+  "yt": "1st month, 1353"
+ },
+ "event:忽必烈崩": {
+  "mod": "Beijing",
+  "old": "Death of Kublai",
+  "yt": "1st month, 1294"
+ },
+ "event:恭愍王反元": {
+  "mod": "Kaesong, North Korea",
+  "old": "King Gongmin breaks with the Yuan",
+  "yt": "5th month, 1356"
+ },
+ "event:方国珍起事": {
+  "mod": "Huangyan, Zhejiang",
+  "old": "Rising of Fang Guozhen",
+  "yt": "1348"
+ },
+ "event:明朝建立": {
+  "mod": "Nanjing, Jiangsu",
+  "old": "Founding of the Ming",
+  "yt": "1st month, 1368"
+ },
+ "event:明玉珍称帝": {
+  "mod": "Chongqing",
+  "old": "Ming Yuzhen proclaims himself emperor",
+  "yt": "1362"
+ },
+ "event:朱元璋称吴王": {
+  "mod": "Nanjing, Jiangsu",
+  "old": "Zhu Yuanzhang becomes King of Wu",
+  "yt": "1st month, 1364"
+ },
+ "event:杜尚称帝": {
+  "mod": "Skopje, North Macedonia",
+  "old": "Dušan crowned emperor",
+  "yt": "3rd month, 1346"
+ },
+ "event:白茅决口": {
+  "mod": "around Cao County, Shandong",
+  "old": "Yellow River breaches the Baimao dike",
+  "yt": "5th month, 1344"
+ },
+ "event:西西里晚祷": {
+  "mod": "Messina, Italy",
+  "old": "Sicilian Vespers",
+  "yt": "1282"
+ },
+ "event:贾鲁治河": {
+  "mod": "around Huanglinggang, Cao County, Shandong",
+  "old": "Jia Lu's river works",
+  "yt": "4th–11th month, 1351"
+ },
+ "event:都实探河源": {
+  "mod": "Xingxiuhai, Madoi, Qinghai",
+  "old": "Dushi seeks the source of the Yellow River",
+  "yt": "from the 10th month, 1280"
+ },
+ "event:金玺诏书": {
+  "mod": "Prague, Czech Republic (issued at Nuremberg and Metz)",
+  "old": "Golden Bull",
+  "yt": "1356"
+ },
+ "event:镰仓幕府灭亡": {
+  "mod": "Kamakura, Kanagawa, Japan",
+  "old": "Fall of the Kamakura shogunate",
+  "yt": "5th month, 1333"
+ },
+ "event:陈友谅称帝": {
+  "mod": "Caishi, Ma'anshan, Anhui",
+  "old": "Chen Youliang proclaims himself emperor",
+  "yt": "intercalary 5th month, 1360"
+ },
+ "event:韩林儿沉舟": {
+  "mod": "Guabu, Luhe, Nanjing, Jiangsu",
+  "old": "Han Lin'er drowns",
+  "yt": "12th month, 1366"
+ },
+ "event:韩林儿称帝": {
+  "mod": "Bozhou, Anhui",
+  "old": "Han Lin'er enthroned",
+  "yt": "2nd month, 1355"
+ },
+ "event:颁授时历": {
+  "mod": "Beijing",
+  "old": "Shoushi calendar issued",
+  "yt": "11th month, 1280"
+ },
+ "event:颍州起事": {
+  "mod": "Fuyang, Anhui",
+  "old": "Yingzhou rising",
+  "yt": "5th month, 1351"
+ },
+ "event:黑死病西传": {
+  "mod": "Messina, Italy",
+  "old": "Black Death reaches Europe",
+  "yt": "8th month, 1347"
+ },
+ "pass:井陉口": {
+  "mod": "Jingxing, Hebei",
+  "old": "Jingxing Pass"
+ },
+ "pass:剑门关": {
+  "mod": "Jiange, Sichuan",
+  "note": "The natural stronghold of the Jinniu road: \"one man at the pass, and ten thousand cannot get through\".",
+  "old": "Jianmen Pass"
+ },
+ "pass:博斯普鲁斯海峡": {
+  "mod": "Istanbul, Turkey",
+  "old": "Bosporus"
+ },
+ "pass:古北口": {
+  "mod": "Miyun, Beijing",
+  "old": "Gubeikou"
+ },
+ "pass:大庾岭": {
+  "mod": "Dayu, Jiangxi – Nanxiong, Guangdong",
+  "note": "The Meiling road, the most important route between Lingnan and the Central Plains.",
+  "old": "Dayu Pass"
+ },
+ "pass:大散关": {
+  "mod": "south of Baoji, Shaanxi",
+  "old": "Dasan Pass"
+ },
+ "pass:奇里乞亚门": {
+  "mod": "Gülek Pass, Taurus Mountains, Turkey",
+  "old": "Cilician Gates"
+ },
+ "pass:居庸关": {
+  "mod": "Changping, Beijing",
+  "old": "Juyong Pass"
+ },
+ "pass:开伯尔山口": {
+  "mod": "west of Peshawar, Pakistan",
+  "old": "Khyber Pass"
+ },
+ "pass:打耳班关": {
+  "mod": "Derbent, Dagestan, Russia",
+  "old": "Gates of Derbent"
+ },
+ "pass:昆仑关": {
+  "mod": "between Binyang and Xingning, Nanning, Guangxi",
+  "old": "Kunlun Pass"
+ },
+ "pass:松亭关": {
+  "mod": "Xifengkou, Kuancheng, Hebei",
+  "old": "Songting Pass"
+ },
+ "pass:武关": {
+  "mod": "Wuguan, Danfeng, Shaanxi",
+  "note": "The southeastern gate of Guanzhong, leading to Shangzhou and Dengzhou.",
+  "old": "Wu Pass"
+ },
+ "pass:渝关": {
+  "mod": "east of Funing, Hebei",
+  "old": "Yu Pass"
+ },
+ "pass:潼关": {
+  "mod": "Gangkou, Tongguan, Shaanxi",
+  "old": "Tong Pass"
+ },
+ "pass:玉门关": {
+  "mod": "east of Guazhou, Gansu",
+  "note": "The pass at the western end of Hexi.",
+  "old": "Yumen Pass"
+ },
+ "pass:紫荆关": {
+  "mod": "west of Yi County, Hebei",
+  "old": "Zijing Pass"
+ },
+ "pass:虎牢关": {
+  "mod": "Sishui, Xingyang, Henan",
+  "note": "The eastern gate of Luoyang.",
+  "old": "Hulao Pass"
+ },
+ "pass:达达尼尔海峡": {
+  "mod": "Çanakkale, Turkey",
+  "old": "Dardanelles"
+ },
+ "pass:采石矶": {
+  "mod": "Ma'anshan, Anhui",
+  "old": "Caishiji"
+ },
+ "pass:野狐岭": {
+  "mod": "northwest of Wanquan, Zhangjiakou, Hebei",
+  "old": "Yehuling"
+ },
+ "pass:铁门": {
+  "mod": "Darband, south of Boysun, Uzbekistan",
+  "old": "Iron Gate"
+ },
+ "pass:雁门关": {
+  "mod": "Dai County, Shanxi",
+  "old": "Yanmen Pass"
+ },
+ "people:努比亚（马库里亚）": {
+  "old": "Nubia (Makuria)"
+ },
+ "people:土库曼诸部": {
+  "old": "Turkoman tribes"
+ },
+ "people:巴什基尔人": {
+  "old": "Bashkirs"
+ },
+ "people:库尔德诸部": {
+  "old": "Kurdish tribes"
+ },
+ "people:拉其普特诸国": {
+  "old": "Rajput kingdoms"
+ },
+ "people:掸人诸部": {
+  "old": "Shan tribes"
+ },
+ "people:撒里畏兀儿": {
+  "old": "Sarig Uyghurs"
+ },
+ "people:斡亦剌": {
+  "old": "Oirats"
+ },
+ "people:昔兰尼加": {
+  "old": "Cyrenaica"
+ },
+ "people:林木中百姓": {
+  "old": "Forest Peoples"
+ },
+ "people:水达达·女真": {
+  "old": "Shui Dada and Jurchens"
+ },
+ "people:溪洞诸蛮": {
+  "old": "Xidong tribes"
+ },
+ "people:爱沙人": {
+  "old": "Estonians"
+ },
+ "people:罗罗": {
+  "old": "Luoluo"
+ },
+ "people:莫尔多瓦人": {
+  "old": "Mordvins"
+ },
+ "people:虾夷": {
+  "old": "Ezo"
+ },
+ "people:阿拉伯诸部": {
+  "old": "Arab tribes"
+ },
+ "people:骨嵬": {
+  "old": "Guwei"
+ },
+ "people:黎": {
+  "note": "The Li communities of central Hainan.",
+  "old": "Li people"
+ },
+ "range:不儿罕山": {
+  "mod": "Khentii Mountains",
+  "note": "The source of the Onon, Kherlen and Tuul, sacred mountain of the Mongols, where Temüjin, early in life, escaped a Merkit raid by hiding on the mountain.",
+  "old": "Burkhan Khaldun"
+ },
+ "range:中条山": {
+  "mod": "Zhongtiao Mountains",
+  "note": "The salt lake of Xiezhou lies at its northern foot, an important source of salt under the Song.",
+  "old": "Zhongtiao Mountains"
+ },
+ "range:乌拉尔山": {
+  "mod": "Ural Mountains",
+  "note": "The boundary between Europe and Asia; the Bashkirs lived in its southern foothills. The name is modern.",
+  "old": "Ural Mountains"
+ },
+ "range:五台山": {
+  "mod": "Mount Wutai",
+  "note": "The seat of the bodhisattva Manjushri, near the Song–Liao border; Yang Ye and his sons defended this area against Liao.",
+  "old": "Mount Wutai"
+ },
+ "range:五岭": {
+  "mod": "Nanling Mountains",
+  "note": "The five ridges of Yuecheng, Dupang, Mengzhu, Qitian and Dayu, the divide between Lingnan and the Central Plains.",
+  "old": "Five Ridges"
+ },
+ "range:仙霞岭": {
+  "mod": "Xianxia Range",
+  "note": "The main road from Liangzhe into Fujian; in 1276 the Song court in flight went south through it to Fuzhou.",
+  "old": "Xianxia Range"
+ },
+ "range:伏牛山": {
+  "mod": "Funiu Mountains",
+  "note": "Between Luoyang and the Nanyang Basin.",
+  "old": "Funiu Mountains"
+ },
+ "range:兴都库什山": {
+  "mod": "Hindu Kush",
+  "note": "The great range between Tokharistan and the Kabul valley, crossed by the Ghaznavid and Ghurid kings to invade India; in 1222 Genghis Khan received Qiu Chuji (Changchun) at his camp south of the mountains.",
+  "old": "Hindu Kush"
+ },
+ "range:冈底斯山": {
+  "mod": "Gangdise and Nyenchen Tanglha ranges",
+  "note": "The northern edge of the valleys of southern Tibet. The name is modern.",
+  "old": "Gangdise Mountains"
+ },
+ "range:医巫闾山": {
+  "mod": "Yiwulü Mountains",
+  "note": "The famous mountain of Liaoxi, at whose foot Emperors Shizong and Jingzong of Liao and others were buried in the Xian and Qian tombs.",
+  "old": "Yiwulü Mountains"
+ },
+ "range:华山": {
+  "mod": "Mount Hua",
+  "note": "The Western Peak, where Chen Tuan lived as a hermit.",
+  "old": "Mount Hua"
+ },
+ "range:厄尔布尔士山": {
+  "mod": "Alborz Mountains",
+  "note": "The barrier along the south shore of the Caspian, whose highest peak is Damavand. Alamut and the other Nizari castles were built in its western part.",
+  "old": "Alborz Mountains"
+ },
+ "range:吉尔吉斯山": {
+  "mod": "Kyrgyz Range",
+  "note": "Between the Talas and Chu valleys. The name is modern.",
+  "old": "Kyrgyz Range"
+ },
+ "range:吕梁山": {
+  "mod": "Lüliang Mountains",
+  "note": "The mountains of western Hedong, bordered on the west by the Yellow River, across which lay Western Xia.",
+  "old": "Lüliang Mountains"
+ },
+ "range:哀牢山": {
+  "mod": "Ailao Mountains",
+  "note": "Southeast of the heartland of the Dali kingdom. The name is modern.",
+  "old": "Ailao Mountains"
+ },
+ "range:唐古拉山": {
+  "mod": "Tanggula Mountains",
+  "note": "The northern Tibetan plateau. The name is modern.",
+  "old": "Tanggula Mountains"
+ },
+ "range:喀尔巴阡山": {
+  "mod": "Carpathians",
+  "note": "The northeastern screen of the Hungarian plain; in 1241 Batu and Subutai crossed its passes by separate routes into Hungary.",
+  "old": "Carpathians"
+ },
+ "range:塔尔巴哈台山": {
+  "mod": "Tarbagatai Mountains",
+  "note": "Emil lies at its southern foot. The name is modern.",
+  "old": "Tarbagatai Mountains"
+ },
+ "range:大兴安岭": {
+  "mod": "Greater Khingan",
+  "note": "Liao and Jin built border trenches (the Jin \"Great Wall\") along its western side against the Tatars and Mongols. The name is modern.",
+  "old": "Greater Khingan"
+ },
+ "range:大别山": {
+  "mod": "Dabie Mountains",
+  "note": "Between western Huainan and Hubei; the western end of the Southern Song's Huainan defenses.",
+  "old": "Dabie Mountains"
+ },
+ "range:大雪山": {
+  "mod": "Daxue Mountains",
+  "note": "The eastern edge of the western Sichuan plateau; Kublai passed this way on his march south to Dali in 1253. The name is modern.",
+  "old": "Daxue Mountains"
+ },
+ "range:大高加索山": {
+  "mod": "Greater Caucasus",
+  "note": "The natural barrier between the steppe and western Asia; Derbent on the Caspian at its eastern end was the only easy road. Jebe and Subutai crossed it northward in 1222.",
+  "old": "Greater Caucasus"
+ },
+ "range:天山": {
+  "mod": "Tian Shan",
+  "note": "The Qocho Uyghurs wintered at Qocho on the southern slopes of the Tian Shan and summered at Beiting (Beshbaliq) on the northern slopes.",
+  "old": "Tian Shan"
+ },
+ "range:天都山": {
+  "mod": "Nanhua Mountains",
+  "note": "Li Yuanhao built a summer palace here; Song and Xia fought over it many times, and Song set up Xi'an Zhou here in 1099.",
+  "old": "Tiandu Mountains"
+ },
+ "range:太行山": {
+  "mod": "Taihang Mountains",
+  "note": "The divide between Hedong and Hebei, crossed by the \"eight passes of the Taihang\". In 1126 the two Jin columns came south on either side of the Taihang to converge on Bianjing.",
+  "old": "Taihang Mountains"
+ },
+ "range:小高加索山": {
+  "mod": "Lesser Caucasus",
+  "note": "Between Georgia and Armenia. The name is modern.",
+  "old": "Lesser Caucasus"
+ },
+ "range:岷山": {
+  "mod": "Min Mountains",
+  "note": "In northwestern Sichuan, the divide between Song and the Tibetan tribes.",
+  "old": "Min Mountains"
+ },
+ "range:嵩山": {
+  "mod": "Mount Song",
+  "note": "The Central Peak; the Songyang Academy was one of the four great academies of the Song.",
+  "old": "Mount Song"
+ },
+ "range:巫山": {
+  "mod": "Wu Mountains",
+  "note": "Site of the Three Gorges of the Yangtze, the gateway of the Southern Song's Kuizhou Circuit.",
+  "old": "Wu Mountains"
+ },
+ "range:巴尔干山": {
+  "mod": "Balkan Mountains",
+  "note": "Anciently the Haemus, the backbone of Bulgaria, with Tarnovo at its northern foot.",
+  "old": "Balkan Mountains"
+ },
+ "range:巴山": {
+  "mod": "Daba Mountains",
+  "note": "The barrier between Hanzhong and Sichuan, the second line of the Southern Song's Sichuan–Shaanxi defenses.",
+  "old": "Ba Mountains"
+ },
+ "range:庐山": {
+  "mod": "Mount Lu",
+  "note": "Site of the White Deer Grotto Academy, rebuilt by Zhu Xi in 1179.",
+  "old": "Mount Lu"
+ },
+ "range:恒山": {
+  "mod": "Heng Mountains (Shanxi)",
+  "note": "The Northern Peak. The Northern Peak worshipped under the Song was Mount Damao northwest of Quyang, with its temple at Quyang in Dingzhou; worship moved to this range only under the Qing (1660). Under the Northern Song the land north of the range was Liao territory.",
+  "old": "Heng Mountains"
+ },
+ "range:扎格罗斯山": {
+  "mod": "Zagros Mountains",
+  "note": "The divide between the Mesopotamian plain and the Iranian plateau; the Great Khorasan Road crossed it by way of Hamadan to Baghdad.",
+  "old": "Zagros Mountains"
+ },
+ "range:托罗斯山": {
+  "mod": "Taurus Mountains",
+  "note": "The southern edge of Anatolia and once the traditional frontier between Byzantium and the Arabs; Cilician Armenia held its southern slopes.",
+  "old": "Taurus Mountains"
+ },
+ "range:昆仑山": {
+  "mod": "Kunlun Mountains",
+  "note": "The southern mountains of Khotan, a source of jade.",
+  "old": "Kunlun Mountains"
+ },
+ "range:本都山": {
+  "mod": "Eastern Black Sea Mountains",
+  "note": "The mountains of the southern Black Sea coast, which separated the Empire of Trebizond from the Turks.",
+  "old": "Pontic Mountains"
+ },
+ "range:杭爱山": {
+  "mod": "Khangai Mountains",
+  "note": "The heart of the steppe north of the Gobi and the divide between the Keraites and the Naimans; Karakorum lies at its eastern foot.",
+  "old": "Khangai Mountains"
+ },
+ "range:横山": {
+  "mod": "Hengshan (Baiyu Mountains)",
+  "note": "The focus of the Song–Xia struggle. The Hengshan line had good farmland, salt lakes and warlike tribes; the Song said \"take Hengshan and the Xia lose what they rely on\", and Xu Xi built Yongle in 1082 to seize it.",
+  "old": "Hengshan Range"
+ },
+ "range:武夷山": {
+  "mod": "Wuyi Mountains",
+  "note": "Between Fujian and Jiangxi; Zhu Xi built the Wuyi Retreat here to teach.",
+  "old": "Wuyi Mountains"
+ },
+ "range:武陵山": {
+  "mod": "Wuling Mountains",
+  "note": "Home of the tribes of the Five Streams.",
+  "old": "Wuling Mountains"
+ },
+ "range:汉志山地": {
+  "mod": "Sarawat Mountains",
+  "note": "The mountains along the east coast of the Red Sea, with Mecca and Medina at their western foot. The name is modern.",
+  "old": "Hejaz Mountains"
+ },
+ "range:泰山": {
+  "mod": "Mount Tai",
+  "note": "The Eastern Peak. In 1008 Emperor Zhenzong of Song, citing a \"heavenly text\", performed the feng sacrifice on Mount Tai, the last time it was ever held.",
+  "old": "Mount Tai"
+ },
+ "range:温迪亚山": {
+  "mod": "Vindhya Range",
+  "note": "The divide between northern India and the Deccan. The name is modern.",
+  "old": "Vindhya Range"
+ },
+ "range:点苍山": {
+  "mod": "Cang Mountains",
+  "note": "On the west shore of Erhai Lake; the capital of the Dali kingdom stood with its back to these mountains.",
+  "old": "Diancang Mountains"
+ },
+ "range:燕山": {
+  "mod": "Yan Mountains",
+  "note": "The northern screen of the Youyan region, with the passes of Juyong, Gubeikou and Songting. The Sixteen Prefectures had passed to Liao as early as 938, and apart from holding Yanshan Fu briefly in 1123–1125 the Northern Song never controlled this line.",
+  "old": "Yan Mountains"
+ },
+ "range:祁连山": {
+  "mod": "Qilian Mountains",
+  "note": "The snowy range on the south side of the Hexi Corridor, also called the Southern Mountains.",
+  "old": "Qilian Mountains"
+ },
+ "range:科佩特山": {
+  "mod": "Kopet Dag",
+  "note": "The northern edge of Khorasan; to its north lie the Karakum and the oasis of Khwarazm. The name is modern.",
+  "old": "Kopet Dag"
+ },
+ "range:积石山": {
+  "mod": "Amne Machin",
+  "note": "The Great Jishi Mountains, around which the Yellow River bends.",
+  "old": "Jishi Mountains"
+ },
+ "range:突厥斯坦山": {
+  "mod": "Turkestan and Alay ranges",
+  "note": "The southern edge of the Fergana Basin. The name is modern.",
+  "old": "Turkestan Range"
+ },
+ "range:终南山（秦岭）": {
+  "mod": "Qinling Mountains",
+  "note": "The southern screen of Guanzhong, crossed by the Ziwu, Tangluo, Baoxie and Chencang roads. Under the Treaty of Shaoxing of 1141 the western stretch of the Song–Jin border ran through Dasan Pass on the northern slopes of the Qinling.",
+  "old": "Zhongnan Mountains (Qinling)"
+ },
+ "range:罗多彼山": {
+  "mod": "Rhodopes",
+  "note": "Between Thrace and Macedonia. The name is modern.",
+  "old": "Rhodopes"
+ },
+ "range:罗霄山": {
+  "mod": "Luoxiao Mountains",
+  "note": "Between the Jinghu South and Jiangnan West circuits. The name is modern.",
+  "old": "Luoxiao Mountains"
+ },
+ "range:苏台德山": {
+  "mod": "Sudetes",
+  "note": "Between Silesia and Bohemia; Legnica lies to the north. The name is modern.",
+  "old": "Sudetes"
+ },
+ "range:苏莱曼山": {
+  "mod": "Sulaiman Mountains",
+  "note": "Between the Afghan plateau and the Indus plain. The name is modern.",
+  "old": "Sulaiman Mountains"
+ },
+ "range:葱岭": {
+  "mod": "Pamirs",
+  "note": "The divide between the Western Regions and Transoxiana.",
+  "old": "Pamirs"
+ },
+ "range:衡山": {
+  "mod": "Mount Heng (Hunan)",
+  "note": "The Southern Peak.",
+  "old": "Mount Heng"
+ },
+ "range:费尔干纳山": {
+  "mod": "Fergana Range",
+  "note": "The eastern edge of the Fergana Basin. The name is modern.",
+  "old": "Fergana Range"
+ },
+ "range:贺兰山": {
+  "mod": "Helan Mountains",
+  "note": "The western screen of the Western Xia capital, Xingqing Fu; the Western Xia imperial tombs lie at its eastern foot.",
+  "old": "Helan Mountains"
+ },
+ "range:迪纳拉山": {
+  "mod": "Dinaric Alps and Pindus",
+  "note": "The mountains of the western Balkans, running south into the Pindus; Serbia lay in the northern part and Epirus west of the Pindus. The name is modern.",
+  "old": "Dinaric Alps"
+ },
+ "range:邛崃山": {
+  "mod": "Qionglai Mountains",
+  "note": "The western edge of the Chengdu Plain, which the Song called the Western Mountains.",
+  "old": "Qionglai Mountains"
+ },
+ "range:金山": {
+  "mod": "Altai Mountains",
+  "note": "The homeland of the Naimans; Genghis Khan crossed it on his western campaign in 1219.",
+  "old": "Altai Mountains"
+ },
+ "range:长白山": {
+  "mod": "Changbai Mountains",
+  "note": "The \"White Mountain\" of the Jurchens, revered by the Jin as the place where their dynasty arose; in 1172 its spirit was enfeoffed as the King of Efficacious Response Who Prospers the State.",
+  "old": "Changbai Mountains"
+ },
+ "range:阴山": {
+  "mod": "Yin Mountains (Daqing Mountains)",
+  "note": "The barrier between the steppe south of the Gobi and the Ordos loop; in Liao and Jin times the pasture of the Ongud.",
+  "old": "Yin Mountains"
+ },
+ "range:阿尔金山": {
+  "mod": "Altyn-Tagh",
+  "note": "Between the Southern Route of the Western Regions and the Qaidam. The name is modern.",
+  "old": "Altyn-Tagh"
+ },
+ "range:阿拉套山": {
+  "mod": "Dzungarian Alatau",
+  "note": "The northern edge of the Ili valley, with Almaliq to its south. The name is modern.",
+  "old": "Alatau"
+ },
+ "range:陇山": {
+  "mod": "Liupan Mountains",
+  "note": "The barrier between Guanzhong and Longyou. In 1227 Genghis Khan spent the summer in the Liupan Mountains and died in the seventh month at his camp at Qingshui.",
+  "old": "Long Mountains"
+ },
+ "range:雪山": {
+  "mod": "Himalayas",
+  "note": "The great snowy range between Tibet on one side and India and Nepal on the other.",
+  "old": "Himalayas"
+ },
+ "range:雪峰山": {
+  "mod": "Xuefeng Mountains",
+  "note": "Between the Zi and Yuan rivers. The name is modern.",
+  "old": "Xuefeng Mountains"
+ },
+ "range:黎巴嫩山": {
+  "mod": "Mount Lebanon range",
+  "note": "The County of Tripoli stood with its back to these mountains.",
+  "old": "Mount Lebanon"
+ },
+ "river:中江": {
+  "mod": "Tuo River",
+  "old": "Zhong River"
+ },
+ "river:丹水": {
+  "mod": "Dan River",
+  "old": "Dan River"
+ },
+ "river:丽水": {
+  "mod": "Irrawaddy",
+  "old": "Irrawaddy"
+ },
+ "river:乌布苏湖": {
+  "mod": "Uvs Lake",
+  "old": "Uvs Lake"
+ },
+ "river:乌苏里江": {
+  "mod": "Ussuri",
+  "old": "Ussuri"
+ },
+ "river:乌鲁米耶湖": {
+  "mod": "Lake Urmia",
+  "note": "Hulagu was buried on Shahi Island in the lake after his death.",
+  "old": "Lake Urmia"
+ },
+ "river:也儿的石河": {
+  "mod": "Irtysh",
+  "old": "Irtysh"
+ },
+ "river:亦列河": {
+  "mod": "Ili River",
+  "note": "Almaliq lay in its valley, the center of the Ulus of Chagatai.",
+  "old": "Ili River"
+ },
+ "river:亦德儿河": {
+  "mod": "Ider River",
+  "old": "Ider River"
+ },
+ "river:亦的勒河": {
+  "mod": "Volga",
+  "note": "Itil in Turkic. The trade artery of Volga Bulgaria and the Kipchaks; Batu built Sarai on its lower course.",
+  "old": "Itil"
+ },
+ "river:伊希姆河": {
+  "mod": "Ishim River",
+  "old": "Ishim River"
+ },
+ "river:伊水": {
+  "mod": "Yi River",
+  "note": "It flows through the Yi Gate (Longmen).",
+  "old": "Yi River"
+ },
+ "river:伏尔塔瓦河": {
+  "mod": "Vltava",
+  "note": "Prague stands on its banks.",
+  "old": "Vltava"
+ },
+ "river:信度河": {
+  "mod": "Indus",
+  "note": "In 1221 Genghis Khan defeated Jalal al-Din on its bank, and Jalal al-Din escaped by leaping his horse into the river.",
+  "old": "Indus"
+ },
+ "river:兰沧水": {
+  "mod": "Lancang (upper Mekong)",
+  "old": "Lancang River"
+ },
+ "river:凡湖": {
+  "mod": "Lake Van",
+  "note": "Manzikert lies on its north shore.",
+  "old": "Lake Van"
+ },
+ "river:北海": {
+  "mod": "Lake Baikal",
+  "old": "Lake Baikal"
+ },
+ "river:北顿涅茨河": {
+  "mod": "Siverskyi Donets",
+  "old": "Donets"
+ },
+ "river:南布格河": {
+  "mod": "Southern Bug",
+  "old": "Southern Bug"
+ },
+ "river:卡尔黑河": {
+  "mod": "Karkheh River",
+  "old": "Karkheh River"
+ },
+ "river:卡马河": {
+  "mod": "Kama",
+  "old": "Kama"
+ },
+ "river:卢沟河": {
+  "mod": "Yongding River",
+  "note": "The Lugou (Marco Polo) Bridge was built across it in the Mingchang era of the Jin (1192).",
+  "old": "Lugou River"
+ },
+ "river:右江": {
+  "mod": "You River",
+  "note": "The Southern Song set up a horse-buying office at the Hengshan Fort in Yongzhou, and Dali horses were shipped by way of the You River.",
+  "old": "You River"
+ },
+ "river:叶尔羌河": {
+  "mod": "Yarkant River",
+  "old": "Yarkant River"
+ },
+ "river:哈尔乌苏湖": {
+  "mod": "Khar-Us Lake",
+  "old": "Khar-Us Lake"
+ },
+ "river:哈烈河": {
+  "mod": "Hari River",
+  "note": "Herat stands on its north bank.",
+  "old": "Hari River"
+ },
+ "river:哈里斯河": {
+  "mod": "Kızılırmak",
+  "old": "Halys"
+ },
+ "river:喀布尔河": {
+  "mod": "Kabul River",
+  "old": "Kabul River"
+ },
+ "river:嘉陵江": {
+  "mod": "Jialing River",
+  "note": "The axis of the Southern Song's mountain-fortress defenses; Diaoyu Fortress commands the meeting of the Jialing, Qu and Fu rivers.",
+  "old": "Jialing River"
+ },
+ "river:图们江": {
+  "mod": "Tumen River",
+  "old": "Tumen River"
+ },
+ "river:图兹湖": {
+  "mod": "Lake Tuz (salt lake)",
+  "old": "Lake Tuz"
+ },
+ "river:土兀剌河": {
+  "mod": "Tuul River",
+  "old": "Tuul River"
+ },
+ "river:垂河": {
+  "mod": "Chu River",
+  "old": "Chu River"
+ },
+ "river:塔纳湖": {
+  "mod": "Lake Tana",
+  "note": "The source of the Blue Nile.",
+  "old": "Lake Tana"
+ },
+ "river:塔里木河": {
+  "mod": "Tarim River",
+  "old": "Tarim River"
+ },
+ "river:塞凡湖": {
+  "mod": "Lake Sevan",
+  "old": "Lake Sevan"
+ },
+ "river:多瑙河": {
+  "mod": "Danube",
+  "note": "The traditional boundary between Byzantium and the steppe peoples; its middle course crosses the Hungarian plain, where the Mongol army crossed the ice in 1242.",
+  "old": "Danube"
+ },
+ "river:大渡河": {
+  "mod": "Dadu River",
+  "note": "The border between Song and Dali. Emperor Taizu of Song is said to have traced the Dadu River on a map with a jade axe and declared \"beyond this is not ours\" (a legend).",
+  "old": "Dadu River"
+ },
+ "river:太湖": {
+  "mod": "Lake Tai",
+  "note": "Anciently called Zhenze. \"When the harvest ripens in Suzhou and Huzhou, the realm has enough.\"",
+  "old": "Lake Tai"
+ },
+ "river:夷播海": {
+  "mod": "Lake Balkhash",
+  "old": "Lake Balkhash"
+ },
+ "river:奥卡河": {
+  "mod": "Oka",
+  "note": "Ryazan and Murom stand on its banks; in 1237 Batu marched north along its frozen channel.",
+  "old": "Oka"
+ },
+ "river:奥尔特河": {
+  "mod": "Olt",
+  "old": "Olt"
+ },
+ "river:奥得河": {
+  "mod": "Oder",
+  "note": "The main river of Silesia; Legnica lies on its tributary the Katzbach.",
+  "old": "Oder"
+ },
+ "river:奥涅加湖": {
+  "mod": "Lake Onega",
+  "old": "Lake Onega"
+ },
+ "river:孔雀河": {
+  "mod": "Kongque River",
+  "old": "Kongque River"
+ },
+ "river:富良江": {
+  "mod": "Red River",
+  "note": "The mother river of Đại Việt; Thăng Long stands on its right bank.",
+  "old": "Phú Lương River"
+ },
+ "river:尼罗河": {
+  "mod": "Nile (Rosetta branch)",
+  "old": "Nile"
+ },
+ "river:居延海": {
+  "mod": "Ejin, Inner Mongolia",
+  "old": "Juyan Lake"
+ },
+ "river:岷江": {
+  "mod": "Min River (Sichuan)",
+  "note": "The water source of the Chengdu Plain; the Dujiangyan irrigation works stand on it.",
+  "old": "Min River"
+ },
+ "river:巢湖": {
+  "mod": "Chao Lake",
+  "old": "Chao Lake"
+ },
+ "river:左江": {
+  "mod": "Zuo River",
+  "old": "Zuo River"
+ },
+ "river:巴塔伊赫沼泽": {
+  "mod": "Hammar Lake",
+  "note": "The great marshes of the lower Tigris and Euphrates.",
+  "old": "Batiha Marshes"
+ },
+ "river:巴拉顿湖": {
+  "mod": "Lake Balaton",
+  "old": "Lake Balaton"
+ },
+ "river:幼发拉底河": {
+  "mod": "Euphrates",
+  "old": "Euphrates"
+ },
+ "river:库拉河": {
+  "mod": "Kura",
+  "note": "Tbilisi spans both its banks.",
+  "old": "Kura"
+ },
+ "river:库班河": {
+  "mod": "Kuban River",
+  "old": "Kuban River"
+ },
+ "river:库苏古尔湖": {
+  "mod": "Lake Khövsgöl",
+  "old": "Lake Khövsgöl"
+ },
+ "river:底格里斯河": {
+  "mod": "Tigris",
+  "old": "Tigris"
+ },
+ "river:弱水": {
+  "mod": "Hei River (Ejin)",
+  "note": "It flows past Ganzhou and north into Juyan Lake; the Western Xia's Heishui City (Khara-Khoto) stood on its lower course.",
+  "old": "Ruoshui"
+ },
+ "river:微山湖": {
+  "mod": "Weishan Lake (formed in Ming–Qing times)",
+  "old": "Weishan Lake"
+ },
+ "river:德拉瓦河": {
+  "mod": "Drava",
+  "old": "Drava"
+ },
+ "river:德涅斯特河": {
+  "mod": "Dniester",
+  "old": "Dniester"
+ },
+ "river:忽章河": {
+  "mod": "Syr Darya",
+  "note": "Known in antiquity as the Jaxartes; Otrar and Khujand both stand on it, and north of it lay the Kipchak and Kangly steppe.",
+  "old": "Syr Darya"
+ },
+ "river:怒江": {
+  "mod": "Nu River (Salween)",
+  "old": "Nu River"
+ },
+ "river:怛逻斯河": {
+  "mod": "Talas River",
+  "old": "Talas River"
+ },
+ "river:怯绿连河": {
+  "mod": "Kherlen River",
+  "note": "Genghis Khan's great ordu lay on its upper course.",
+  "old": "Kherlen River"
+ },
+ "river:恒河": {
+  "mod": "Ganges",
+  "old": "Ganges"
+ },
+ "river:扎陵湖": {
+  "mod": "Gyaring Lake",
+  "old": "Gyaring Lake"
+ },
+ "river:托什干河": {
+  "mod": "Toxkan River",
+  "old": "Toxkan River"
+ },
+ "river:托博尔河": {
+  "mod": "Tobol River",
+  "old": "Tobol River"
+ },
+ "river:拉维河": {
+  "mod": "Ravi River",
+  "note": "Lahore stands on its banks.",
+  "old": "Ravi River"
+ },
+ "river:捕鱼儿海": {
+  "mod": "Lake Buir",
+  "old": "Lake Buir"
+ },
+ "river:摩拉瓦河": {
+  "mod": "Morava (Serbia)",
+  "old": "Morava"
+ },
+ "river:斋桑泊": {
+  "mod": "Lake Zaysan",
+  "old": "Lake Zaysan"
+ },
+ "river:斡儿寒河": {
+  "mod": "Orkhon River",
+  "note": "Karakorum was built on the east bank of its upper course.",
+  "old": "Orkhon River"
+ },
+ "river:斡难河": {
+  "mod": "Onon River",
+  "note": "Genghis Khan's birthplace; in 1206 he was enthroned as Great Khan at its source.",
+  "old": "Onon River"
+ },
+ "river:无定河": {
+  "mod": "Wuding River",
+  "old": "Wuding River"
+ },
+ "river:易北河": {
+  "mod": "Elbe",
+  "old": "Elbe"
+ },
+ "river:普斯科夫湖": {
+  "mod": "Lake Pskov",
+  "old": "Lake Pskov"
+ },
+ "river:普里皮亚季河": {
+  "mod": "Prypiat",
+  "old": "Prypiat"
+ },
+ "river:普鲁特河": {
+  "mod": "Prut",
+  "old": "Prut"
+ },
+ "river:木鹿河": {
+  "mod": "Murghab River",
+  "old": "Murghab River"
+ },
+ "river:札牙黑河": {
+  "mod": "Ural River",
+  "old": "Yaik"
+ },
+ "river:杰斯纳河": {
+  "mod": "Desna",
+  "note": "Chernihiv stands on its banks.",
+  "old": "Desna"
+ },
+ "river:杰纳布河": {
+  "mod": "Chenab River",
+  "old": "Chenab River"
+ },
+ "river:杰赫勒姆河": {
+  "mod": "Jhelum River",
+  "old": "Jhelum River"
+ },
+ "river:桑干河": {
+  "mod": "Sanggan River",
+  "note": "Between the Liao Western and Southern Capital circuits.",
+  "old": "Sanggan River"
+ },
+ "river:桑格里乌斯河": {
+  "mod": "Sakarya",
+  "old": "Sangarius"
+ },
+ "river:梁山泊": {
+  "mod": "Liangshan–Dongping area, Shandong (silted up)",
+  "old": "Liangshan Marsh"
+ },
+ "river:楚德湖": {
+  "mod": "Lake Peipus",
+  "note": "In 1242 the Novgorod army drove back the Teutonic Order on its ice.",
+  "old": "Lake Peipus"
+ },
+ "river:樊良湖": {
+  "mod": "Gaoyou Lake",
+  "old": "Fanliang Lake"
+ },
+ "river:死海": {
+  "mod": "Dead Sea",
+  "old": "Dead Sea"
+ },
+ "river:比亚斯河": {
+  "mod": "Beas River",
+  "old": "Beas River"
+ },
+ "river:汉水": {
+  "mod": "Han River",
+  "note": "The pivot of the Southern Song's Jinghu defenses, where Xiangyang and Fancheng faced each other across the Han.",
+  "old": "Han River"
+ },
+ "river:汉江": {
+  "mod": "Han River (Korea)",
+  "old": "Han River"
+ },
+ "river:汝水": {
+  "mod": "Ru River",
+  "old": "Ru River"
+ },
+ "river:江": {
+  "mod": "Yangtze",
+  "note": "The Great River. The Southern Song used the Yangtze as its natural moat, defending it in three theaters from upstream to downstream: Sichuan, Jinghu and Huainan.",
+  "old": "Yangtze"
+ },
+ "river:汶水": {
+  "mod": "Dawen River",
+  "old": "Wen River"
+ },
+ "river:汾水": {
+  "mod": "Fen River",
+  "note": "The central axis of Hedong: Taiyuan, Jinzhou and Jiangzhou all stand on the Fen.",
+  "old": "Fen River"
+ },
+ "river:沁水": {
+  "mod": "Qin River",
+  "old": "Qin River"
+ },
+ "river:沃尔霍夫河": {
+  "mod": "Volkhov",
+  "note": "Novgorod spans both its banks.",
+  "old": "Volkhov"
+ },
+ "river:沅水": {
+  "mod": "Yuan River",
+  "old": "Yuan River"
+ },
+ "river:河": {
+  "mod": "Yellow River",
+  "old": "Yellow River"
+ },
+ "river:泗水": {
+  "mod": "Si River (the old Si ran along today's Grand Canal)",
+  "note": "It flows past the Yan, Xu and Pi prefectures and Suqian to join the Huai at Qingkou. After the Yellow River turned south, its waters took over the Si on their way to the Huai.",
+  "old": "Si River"
+ },
+ "river:泸水": {
+  "mod": "Jinsha River",
+  "note": "Part of the border between Song and Dali; Kublai crossed it on skin rafts in 1253.",
+  "old": "Lu River"
+ },
+ "river:泾水": {
+  "mod": "Jing River",
+  "old": "Jing River"
+ },
+ "river:洛东江": {
+  "mod": "Nakdong River",
+  "old": "Nakdong River"
+ },
+ "river:洛水": {
+  "mod": "Luo River",
+  "note": "Henan Fu, the Western Capital, straddles the Luo.",
+  "old": "Luo River"
+ },
+ "river:洛水（北）": {
+  "mod": "Beiluo River",
+  "note": "It flows through the Fu, Fang and Tong prefectures.",
+  "old": "Northern Luo River"
+ },
+ "river:洞庭湖": {
+  "mod": "Dongting Lake",
+  "old": "Dongting Lake"
+ },
+ "river:洞里萨湖": {
+  "mod": "Tonlé Sap",
+  "note": "Angkor lies north of the lake.",
+  "old": "Tonlé Sap"
+ },
+ "river:洮水": {
+  "mod": "Tao River",
+  "old": "Tao River"
+ },
+ "river:洱海": {
+  "mod": "Erhai Lake",
+  "old": "Erhai Lake"
+ },
+ "river:济水（清河）": {
+  "mod": "old Ji River / Daqing River (the Yellow River's present course in Shandong follows it)",
+  "old": "Ji River (Qing River)"
+ },
+ "river:浙江": {
+  "mod": "Qiantang River",
+  "note": "Lin'an stands on its north bank; the Qiantang tidal bore was one of the wonders of the realm.",
+  "old": "Zhe River"
+ },
+ "river:涅曼河": {
+  "mod": "Neman",
+  "old": "Neman"
+ },
+ "river:涅瓦河": {
+  "mod": "Neva",
+  "note": "In 1240 Prince Alexander of Novgorod defeated the Swedes here and earned the name \"Nevsky\".",
+  "old": "Neva"
+ },
+ "river:涅瓦湖": {
+  "mod": "Lake Ladoga",
+  "old": "Lake Nevo"
+ },
+ "river:淮水": {
+  "mod": "Huai River",
+  "old": "Huai River"
+ },
+ "river:淯水": {
+  "mod": "Bai River",
+  "note": "The main river of the Nanyang Basin, which joins the Han at Xiangyang.",
+  "old": "Yu River"
+ },
+ "river:混同江": {
+  "mod": "Songhua River",
+  "note": "The Liao emperors often spent the spring here catching the \"first fish\"; in 1112 Aguda refused to dance for Emperor Tianzuo at the first-fish banquet.",
+  "old": "Huntong River"
+ },
+ "river:渭水": {
+  "mod": "Wei River",
+  "note": "The lifeline of Guanzhong.",
+  "old": "Wei River"
+ },
+ "river:湄公河": {
+  "mod": "Mekong",
+  "old": "Mekong"
+ },
+ "river:湄沱湖": {
+  "mod": "Lake Khanka",
+  "old": "Lake Meituo"
+ },
+ "river:湘水": {
+  "mod": "Xiang River",
+  "old": "Xiang River"
+ },
+ "river:湟水": {
+  "mod": "Huangshui",
+  "old": "Huangshui"
+ },
+ "river:溱水": {
+  "mod": "Bei River",
+  "old": "Zhen River"
+ },
+ "river:滇池": {
+  "mod": "Lake Dian",
+  "old": "Lake Dian"
+ },
+ "river:滦河": {
+  "mod": "Luan River",
+  "note": "On its upper course lies the Jinlian Plain, and Kublai's city of Kaiping stood on its north bank.",
+  "old": "Luan River"
+ },
+ "river:滹沱河": {
+  "mod": "Hutuo River",
+  "note": "It flows south of the city of Zhending Fu.",
+  "old": "Hutuo River"
+ },
+ "river:漓水": {
+  "mod": "Li River (Guangxi)",
+  "note": "Linked to the Xiang River by the Lingqu Canal.",
+  "old": "Li River"
+ },
+ "river:漳水": {
+  "mod": "Zhang River",
+  "old": "Zhang River"
+ },
+ "river:潢水": {
+  "mod": "Xar Moron",
+  "note": "The cradle of the Khitans; the Liao Supreme Capital lay north of it.",
+  "old": "Huang River"
+ },
+ "river:潭水": {
+  "mod": "Liu River",
+  "old": "Tan River"
+ },
+ "river:澧水": {
+  "mod": "Li River (Hunan)",
+  "old": "Li River"
+ },
+ "river:热海": {
+  "mod": "Issyk-Kul",
+  "old": "Issyk-Kul"
+ },
+ "river:焉耆海": {
+  "mod": "Bosten Lake",
+  "old": "Bosten Lake"
+ },
+ "river:犁牛河": {
+  "mod": "Tongtian River (upper Yangtze)",
+  "note": "The upper Yangtze.",
+  "old": "Drichu"
+ },
+ "river:玛旁雍错": {
+  "mod": "Mapam Yumco",
+  "old": "Mapam Yumco"
+ },
+ "river:琵琶湖": {
+  "mod": "Lake Biwa",
+  "old": "Lake Biwa"
+ },
+ "river:田吉兹湖": {
+  "mod": "Lake Tengiz",
+  "old": "Lake Tengiz"
+ },
+ "river:疏勒河": {
+  "mod": "Shule River",
+  "old": "Shule River"
+ },
+ "river:白湖": {
+  "mod": "Lake Beloye",
+  "old": "White Lake"
+ },
+ "river:白玉河": {
+  "mod": "Yurungkash River",
+  "note": "The jade-bearing river of Khotan.",
+  "old": "White Jade River"
+ },
+ "river:破釜塘": {
+  "mod": "Hongze Lake (the present lake formed in Ming–Qing times)",
+  "old": "Pofu Tang"
+ },
+ "river:穆列什河": {
+  "mod": "Mureș",
+  "old": "Mureș"
+ },
+ "river:第聂伯河": {
+  "mod": "Dnieper",
+  "note": "The trunk of the Rus' route \"from the Varangians to the Greeks\"; Kyiv stands on its right bank.",
+  "old": "Dnieper"
+ },
+ "river:红水河": {
+  "mod": "Hongshui River",
+  "old": "Hongshui River"
+ },
+ "river:约旦河": {
+  "mod": "Jordan River",
+  "old": "Jordan River"
+ },
+ "river:纳尔瓦河": {
+  "mod": "Narva",
+  "old": "Narva"
+ },
+ "river:维斯瓦河": {
+  "mod": "Vistula",
+  "note": "Kraków stands on its upper course.",
+  "old": "Vistula"
+ },
+ "river:罗布淖尔": {
+  "mod": "Lop Nur",
+  "old": "Lop Nur"
+ },
+ "river:羊卓雍错": {
+  "mod": "Yamdrok Tso",
+  "old": "Yamdrok Tso"
+ },
+ "river:腾格里海": {
+  "mod": "Namtso",
+  "old": "Namtso"
+ },
+ "river:色林错": {
+  "mod": "Siling Co",
+  "old": "Siling Co"
+ },
+ "river:艾比湖": {
+  "mod": "Ebinur Lake",
+  "old": "Ebinur Lake"
+ },
+ "river:花剌子模海": {
+  "mod": "Aral Sea (old shoreline)",
+  "note": "The terminal lake of the Amu Darya and Syr Darya, now largely dried up.",
+  "old": "Sea of Khwarazm"
+ },
+ "river:若水": {
+  "mod": "Yalong River",
+  "old": "Ruo River"
+ },
+ "river:萨特莱杰河": {
+  "mod": "Sutlej River",
+  "old": "Sutlej River"
+ },
+ "river:萨瓦河": {
+  "mod": "Sava",
+  "old": "Sava"
+ },
+ "river:蒂萨河": {
+  "mod": "Tisza",
+  "note": "The Battle of Mohi of 1241 was fought on its tributary, the Sajó.",
+  "old": "Tisza"
+ },
+ "river:薛灵哥河": {
+  "mod": "Selenge River",
+  "note": "The pastures of the Merkits.",
+  "old": "Selenge River"
+ },
+ "river:融江": {
+  "mod": "Rong River",
+  "old": "Rong River"
+ },
+ "river:西德维纳河": {
+  "mod": "Daugava",
+  "old": "Western Dvina"
+ },
+ "river:谦河": {
+  "mod": "Little Yenisei",
+  "old": "Kem"
+ },
+ "river:资水": {
+  "mod": "Zi River",
+  "old": "Zi River"
+ },
+ "river:赣水": {
+  "mod": "Gan River",
+  "old": "Gan River"
+ },
+ "river:赫尔曼德河": {
+  "mod": "Helmand River",
+  "note": "The lifeline of Sistan.",
+  "old": "Helmand River"
+ },
+ "river:辽水": {
+  "mod": "Liao River",
+  "old": "Liao River"
+ },
+ "river:那密水": {
+  "mod": "Zarafshan",
+  "note": "Both Samarkand and Bukhara were irrigated from this river.",
+  "old": "Zarafshan"
+ },
+ "river:那河": {
+  "mod": "Nen River",
+  "old": "Na River"
+ },
+ "river:郁水": {
+  "mod": "Xun River",
+  "old": "Yu River"
+ },
+ "river:鄂毕河": {
+  "mod": "Ob River",
+  "old": "Ob River"
+ },
+ "river:鄂陵湖": {
+  "mod": "Ngoring Lake",
+  "old": "Ngoring Lake"
+ },
+ "river:鄱阳湖": {
+  "mod": "Poyang Lake",
+  "old": "Poyang Lake"
+ },
+ "river:镜泊": {
+  "mod": "Jingpo Lake",
+  "old": "Jingpo Lake"
+ },
+ "river:闽江": {
+  "mod": "Min River (Fujian)",
+  "note": "Formed where the Jianxi and Futunxi meet, it reaches the sea past Fuzhou.",
+  "old": "Min River"
+ },
+ "river:阎牟那河": {
+  "mod": "Yamuna",
+  "note": "Delhi stands on its west bank.",
+  "old": "Yamuna"
+ },
+ "river:阔连海子": {
+  "mod": "Lake Hulun",
+  "old": "Lake Hulun"
+ },
+ "river:阿克苏河": {
+  "mod": "Aksu River",
+  "old": "Aksu River"
+ },
+ "river:阿拉伯河": {
+  "mod": "Shatt al-Arab",
+  "old": "Shatt al-Arab"
+ },
+ "river:阿拉斯河": {
+  "mod": "Aras River",
+  "old": "Aras River"
+ },
+ "river:阿拉湖": {
+  "mod": "Lake Alakol",
+  "old": "Lake Alakol"
+ },
+ "river:阿母河": {
+  "mod": "Panj (upper Amu Darya)",
+  "old": "Amu Darya"
+ },
+ "river:雅鲁藏布江": {
+  "mod": "Yarlung Zangbo River",
+  "old": "Yarlung Zangbo River"
+ },
+ "river:青海": {
+  "mod": "Qinghai Lake",
+  "old": "Qinghai Lake"
+ },
+ "river:韦利卡亚河": {
+  "mod": "Velikaya",
+  "note": "Pskov stands on its banks.",
+  "old": "Velikaya"
+ },
+ "river:顿河": {
+  "mod": "Don",
+  "note": "The western Kipchak Steppe.",
+  "old": "Don"
+ },
+ "river:颍水": {
+  "mod": "Ying River",
+  "old": "Ying River"
+ },
+ "river:额尔古涅河": {
+  "mod": "Argun",
+  "note": "Ergüne Qun, the legendary cradle of the Mongols, lay east of it.",
+  "old": "Ergune River"
+ },
+ "river:鸭渌水": {
+  "mod": "Yalu River",
+  "note": "The border between Liao and Goryeo; all three Liao invasions of Goryeo in 993–1019 crossed it.",
+  "old": "Yalu River"
+ },
+ "river:黑水": {
+  "mod": "Amur",
+  "old": "Heishui"
+ },
+ "river:黑水河": {
+  "mod": "Đà River (Vietnam)",
+  "old": "Black River"
+ },
+ "river:黔江": {
+  "mod": "Wu River",
+  "old": "Qian River"
+ },
+ "river:龙川江": {
+  "mod": "Dong River",
+  "old": "Longchuan River"
+ },
+ "route:元军征爪哇": {
+  "mod": "Quanzhou, Fujian – central Vietnam – East Java, Indonesia",
+  "old": "Yuan expedition to Java",
+  "p": {
+   "七洲洋": "Qizhou Sea",
+   "八节涧": "Bajiejian",
+   "勾栏山": "Gelam Island",
+   "占城": "Champa",
+   "杜并足": "Tuban",
+   "泉州": "Quanzhou",
+   "答哈": "Daha"
+  },
+  "yt": "12th month, 1292 – 1293"
+ },
+ "route:弘安之役·东路军": {
+  "mod": "Masan, Changwon, South Korea – Tsushima – Iki – Fukuoka – Takashima, Nagasaki, Japan",
+  "old": "Kōan campaign: Eastern Route Army",
+  "p": {
+   "合浦": "Happo",
+   "壹岐": "Iki",
+   "对马": "Tsushima",
+   "志贺岛": "Shikanoshima",
+   "鹰岛": "Takashima"
+  },
+  "yt": "5th–8th month, 1281"
+ },
+ "route:弘安之役·江南军": {
+  "mod": "Ningbo, Zhejiang – Hirado – Takashima, Nagasaki, Japan",
+  "old": "Kōan campaign: Jiangnan Army",
+  "p": {
+   "定海": "Dinghai",
+   "平户": "Hirado",
+   "庆元": "Qingyuan",
+   "鹰岛": "Takashima"
+  },
+  "yt": "6th–8th month, 1281"
+ },
+ "route:徐达北伐": {
+  "mod": "Nanjing, Jiangsu – Shandong – Henan – Hebei – Beijing",
+  "old": "Xu Da's northern expedition",
+  "p": {
+   "东昌": "Dongchang",
+   "临清": "Linqing",
+   "塔儿湾": "Ta'erwan",
+   "大都": "Dadu",
+   "应天": "Yingtian",
+   "德州": "Dezhou",
+   "汴梁": "Bianliang",
+   "沂州": "Yizhou",
+   "济南": "Jinan",
+   "淮安": "Huai'an",
+   "益都": "Yidu",
+   "直沽": "Zhigu",
+   "通州": "Tongzhou",
+   "长芦": "Changlu"
+  },
+  "yt": "10th month, 1367 – 8th month, 1368"
+ },
+ "route:脱欢征安南（1285）": {
+  "mod": "Ningming, Guangxi – Lạng Sơn – Hanoi – Nam Định, Ninh Bình, Vietnam",
+  "old": "Toghon's invasion of Annam (1285)",
+  "p": {
+   "万劫": "Vạn Kiếp",
+   "升龙": "Thăng Long",
+   "天长": "Thiên Trường",
+   "思明": "Siming",
+   "谅山": "Lạng Sơn"
+  },
+  "yt": "12th month, 1284 – 5th month, 1285"
+ },
+ "route:脱欢征安南（1287—1288）": {
+  "mod": "Ningming, Guangxi – Lạng Sơn – Hanoi – Bạch Đằng River, Quảng Ninh, Vietnam",
+  "old": "Toghon's invasion of Annam (1287–1288)",
+  "p": {
+   "万劫": "Vạn Kiếp",
+   "内傍关": "Nội Bàng Pass",
+   "升龙": "Thăng Long",
+   "思明": "Siming",
+   "白藤江": "Bạch Đằng River",
+   "谅山": "Lạng Sơn"
+  },
+  "yt": "winter 1287 – 3rd month, 1288"
+ },
+ "route:马可·波罗西归": {
+  "mod": "Quanzhou, Fujian – Sumatra – Sri Lanka – Iran – Turkey",
+  "old": "Marco Polo's return west",
+  "p": {
+   "占城": "Champa",
+   "君士坦丁堡": "Constantinople",
+   "大不里士": "Tabriz",
+   "忽鲁谟斯": "Hormuz",
+   "泉州": "Quanzhou",
+   "特拉比松": "Trebizond",
+   "苏门答剌": "Samudera",
+   "锡兰": "Ceylon",
+   "马八儿": "Ma'bar"
+  },
+  "yt": "1291–1295"
+ }
+}

@@ -4,7 +4,7 @@
 旧格式：各卷旧版页面里内嵌的 GEO、DATA 两块 JSON。架构整理第三批起各卷第 1 段不再出页面，只出
 eras/<短名>/source.json：同样的 GEO、DATA，但不含疆域几何（节点的 s / l / w / j / z / lz / p / lp / zb / zl、
 几何池 pool、重要地域的范围线与注记）与疆域色——疆域由统一引擎出（core/v1/engine_geom.py），颜色由
-global/palette.toml 定（core/v1/overlay.py）。九卷都是这样（秦汉卷原先自己拼合引擎的疆域、source.json 带几何，2026-11 起同其余各卷）。
+global/palette.toml 定（core/v1/overlay.py）。各卷都是这样（秦汉卷原先自己拼合引擎的疆域、source.json 带几何，2026-11 起同其余各卷）。
 v1：每卷一份 JSON（build/v1/<短名>.json），字段与写法各卷统一，格式见 core/v1/FORMAT.md。
 
   load(slug)                 读 eras/<短名>/source.json：(GEO, DATA, 版式)

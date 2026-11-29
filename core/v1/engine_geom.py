@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """各卷的页面疆域由统一疆域引擎出（core/engine/，第 7 步起）。
 
-era.toml 的 [engine] 写 geometry = "engine" 的卷（九卷都是；秦汉卷 2026-11 元明清第 0 批起），生成 v1 时把疆域（各节点 u / ul / pu / pul，
+era.toml 的 [engine] 写 geometry = "engine" 的卷（各卷都是；秦汉卷 2026-11 元明清第 0 批起），生成 v1 时把疆域（各节点 u / ul / pu / pul，
 战国卷的秦郡 ext j、汉末卷的州界 ext zb / zl，唐宋、宋元的重要地域）填成 eras/<短名>/engine.json——那是
 core/engine/build.py 的结果，入库，所以 python run.py --web 不必重算疆域，结果也与库版本无关。归属、文字、条目取
 各卷第 1 段的 source.json，那里面没有疆域（架构整理第三批起；此前取 legacy.html，换掉旧构建画的几何）。

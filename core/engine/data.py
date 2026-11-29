@@ -24,7 +24,7 @@ from shapely.geometry import shape, box
 ROOT = Path(__file__).resolve().parents[2]
 V1 = ROOT / "build" / "v1"
 NE = ROOT / "geodata" / "ne"
-ERAS = ["chunqiu", "zhanguo", "qinhan", "hanmosanguo", "liangjin-nanbeichao", "suitang", "tangsong", "songyuan", "minguo-xinzhongguo"]
+ERAS = ["chunqiu", "zhanguo", "qinhan", "hanmosanguo", "liangjin-nanbeichao", "suitang", "tangsong", "songyuan", "yuanming", "minguo-xinzhongguo"]   # 同 core/v1/registry.py 的 ERAS（引擎不 import v1 的模块；加卷时两处同改，根 run.py 的 ERAS 另带图名）
 
 try:
     import tomllib
@@ -182,7 +182,7 @@ def spec(slug):
     """era.toml 的 [engine]：
       outer = "frontier"   手绘外缘（content/frontier.py 的 outer_lonlat()）
       outer = "reach"      按可达代价定外缘；box = 推算范围 [西, 东, 南, 北]，exclude = 推算范围里剔除的多边形（民国卷的欧洲、非洲），
-                           seeds = 写各点可达倍数的史料文件（文本里的 R=倍数，或 Python 文件里的 RM，见 reach_mult）
+                           seeds = 写各点可达倍数的史料文件（文本里的 R=倍数，或 Python 文件里的 RM；也可以是几个文件的列表，见 reach_mult）
       outer = "box"        box 以内的陆地全部分给代价最近的点，不按可达代价截断；外缘由不属任何一方的点（·）定（春秋、战国）
       walls = true / prov_walls = true   烧国界墙（全局表 global/walls.toml）/ 今中国省界弱墙（民国）
       simplify = 0.25      覆盖简化容差（格），不写取 config.toml 的 [trace] simplify（0.06）；视野大、节点多的卷放宽，免得页面过大
@@ -197,7 +197,7 @@ def spec(slug):
       pins = "active"      每个节点只护本节点参与分区的点（缺省 "all"：全卷参与过分区的点都当护点）；卷中改换一批归属点时用，
                            保此前节点的几何不变（隋唐卷 670 年起改用唐宋卷的点）。不能与重要地域同用
       align_retired = true 不归引擎：生成 v1 时，退出分区的点按画出来的疆域对齐归属，有名无地的单位从节点里去掉（core/v1/engine_geom）
-      geometry = "engine"  不归引擎：生成 v1 时疆域取 eras/<短名>/engine.json（九卷都写）
+      geometry = "engine"  不归引擎：生成 v1 时疆域取 eras/<短名>/engine.json（各卷都写）
       unit_lines = true / unit_label_min   不归引擎：生成 v1 时按画出来的单位出单位界与单位名（秦汉卷的郡界，core/v1/engine_geom）
     引擎只读这里、v1 数据包、全局表（山川、国界墙）与各卷的两样史料：手绘外缘 content/frontier.py、写可达倍数的 seeds 文件"""
     t = tomllib.loads((ROOT / "eras" / slug / "era.toml").read_text(encoding="utf8"))
@@ -224,12 +224,18 @@ def era_module(slug, rel):
 
 def reach_mult(slug, s):
     """各点可达代价倍数，{点 ID: 倍数}，没列的点取 1。seeds 指向本卷的史料：文本文件（或文件夹里的各个 .txt）里每行
-    「点 经 纬 归属 …」后面的 R=倍数（唐宋、宋元、民国），或 Python 文件里的 RM 字典（汉末、秦汉）；
-    不写 seeds、也没有 content/seeds.txt 的卷一律取 1"""
+    「点 经 纬 归属 …」后面的 R=倍数（唐宋、宋元、民国），或 Python 文件里的 RM 字典（汉末、秦汉）；也可以写成几个文件的列表
+    （元明卷读宋元卷的 seeds.txt 加本卷的），路径相对本卷目录。不写 seeds、也没有 content/seeds.txt 的卷一律取 1"""
     out = {}
+    if isinstance(s.get("seeds"), list):           # 几个文件（元明卷：宋元卷的点 + 本卷补的点；两份不许重名，元明卷第 1 段查过）
+        for one in s["seeds"]:
+            out.update(reach_mult(slug, dict(s, seeds=one)))
+        return out
     p = ROOT / "eras" / slug / s.get("seeds", "content/seeds.txt")
     if "seeds" not in s and not p.exists():
         return out
+    if not p.exists():
+        sys.exit(f"eras/{slug}/era.toml [engine] 的 seeds 指向的 {s['seeds']} 不存在")
     if p.suffix == ".py":
         rm = getattr(era_module(slug, s["seeds"]), "RM", None)
         if not isinstance(rm, dict):

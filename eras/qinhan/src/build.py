@@ -3,7 +3,7 @@
 
   python src/build.py          出归属、文字、条目与底图；不出疆域
 
-疆域不在这里算（2026-11 元明清第 0 批起）：同其余八卷，由统一引擎按 v1 里的归属推算，存为 eras/qinhan/engine.json，
+疆域不在这里算（2026-11 元明清第 0 批起）：同其余各卷，由统一引擎按 v1 里的归属推算，存为 eras/qinhan/engine.json，
 生成 v1 时换进去（core/v1/engine_geom.py）。首尾两个节点照 global/junctions.toml 照搬邻卷：前212 以战国卷末节点为准，
 184 以汉末卷首节点为准；邻卷的秦、汉是一块，本卷是各郡国，照搬外廓、内部按本卷的郡国细分（engine_geom 的 split_block）。
 郡界、郡名（节点 ext 的 zb、zl）也在那里按画出来的郡国出（era.toml [engine] unit_lines）。这里只照搬邻卷衔接节点的文字。

@@ -28,13 +28,13 @@ import legacy
 ROOT = Path(__file__).resolve().parents[2]
 GLOBAL = ROOT / "global"
 REVIEW = GLOBAL / "review"
-ERAS = ["chunqiu", "zhanguo", "qinhan", "hanmosanguo", "liangjin-nanbeichao", "suitang", "tangsong", "songyuan", "minguo-xinzhongguo"]
+ERAS = ["chunqiu", "zhanguo", "qinhan", "hanmosanguo", "liangjin-nanbeichao", "suitang", "tangsong", "songyuan", "yuanming", "minguo-xinzhongguo"]
 ERA_ZH = {"chunqiu": "春秋", "zhanguo": "战国", "qinhan": "秦汉", "hanmosanguo": "汉末", "liangjin-nanbeichao": "两晋",
-          "suitang": "隋唐", "tangsong": "唐宋", "songyuan": "宋元", "minguo-xinzhongguo": "民国"}
+          "suitang": "隋唐", "tangsong": "唐宋", "songyuan": "宋元", "yuanming": "元明", "minguo-xinzhongguo": "民国"}
 
 
 def load_bundles():
-    """九卷 source.json → v1。还没有疆域几何（秦汉卷除外）：引擎几何要等坐标改正定下来（引擎的归属点用改后的坐标），见 engine_geometry"""
+    """各卷 source.json → v1。还没有疆域几何（秦汉卷除外）：引擎几何要等坐标改正定下来（引擎的归属点用改后的坐标），见 engine_geometry"""
     return {slug: legacy.bundle_of(slug) for slug in ERAS}
 
 
@@ -195,6 +195,7 @@ def cluster_places(cands, dec):
                         reason[(i, j)] = dist
     # 同一卷里，都城条目以 at 指向所在的州府
     by_ref = {c["ref"]: i for i, c in enumerate(cands)}
+    manual = {r: pl["id"] for pl in dec.get("place", []) for r in pl.get("refs", []) + pl.get("add", []) + [pl.get("anchor")] if r}
     for i, c in enumerate(cands):
         at = c.get("at")
         if isinstance(at, int):
@@ -202,6 +203,10 @@ def cluster_places(cands, dec):
             j = by_ref.get(f"{slug}:{PLACE_KEYS[slug][at]}") if at < len(PLACE_KEYS[slug]) else None
             if j is not None and km(c["ll"], cands[j]["ll"]) <= 5 and c["ref"] not in split and cands[j]["ref"] not in split:
                 uf.union(i, j)
+            elif (j is not None and km(c["ll"], cands[j]["ll"]) <= 5 and cands[j]["ref"] in manual
+                  and manual.get(c["ref"]) != manual[cands[j]["ref"]] and c["ref"] not in dec.get("places", {}).get("split", [])):
+                print(f"  提示：{ref_text(c['ref'])}（{c['main']}）的 at 指向人工定组「{manual[cands[j]['ref']]}」里的点，"
+                      f"自己却不在组里；是同一处就写进 global/decisions.toml 那一组的 refs")
     # 人工决定：合并（拆出的在上面已经不参与自动归并）
     for group in dec.get("places", {}).get("merge", []):
         idx = [by_ref[r] for r in group if r in by_ref]
@@ -345,6 +350,88 @@ def resolve_decisions(dec, B):
             return resolve_ref(B, x, physical)
         return x
     return {k: walk(v, k == "physical") for k, v in dec.items()}
+
+
+# 元明卷第 1 段直接读宋元卷的 content/seeds.txt，两卷同键的州府是同一个点（元明卷 build.py 不许本卷的点与宋元卷重名）。
+# decisions.toml 里两卷共用的点只写一侧（songyuan:相州 或 yuanming:相州），这里补上另一侧：两卷的这个点同在一个全局地点里
+# （深链接 place: 跨卷通用，坐标改正两卷一起套用；main 里另有硬核对）。条目（卷:i:）各卷各有，不补。
+SHARED_SEEDS = {"songyuan": "yuanming"}
+
+
+def share_refs(dec, B):
+    """decisions.toml（已换回序号）里宋元卷共用点的引用，补上元明卷的同一点"""
+    out = {k: v for k, v in dec.items()}
+    for a, b in SHARED_SEEDS.items():
+        if a not in B or b not in B:
+            continue
+        common = {p["key"] for p in B[a]["places"]} & {p["key"] for p in B[b]["places"]}
+
+        def sib(r):                       # 两卷共用的点：写哪一侧都行，补上另一侧
+            if not isinstance(r, str) or ":i:" in r or ":" not in r:
+                return None
+            era, key = r.split(":", 1)
+            if key not in common:
+                return None
+            return f"{b}:{key}" if era == a else f"{a}:{key}" if era == b else None
+
+        def with_sibs(refs):
+            res = []
+            for r in refs:
+                res.append(r)
+                if sib(r) and sib(r) not in refs:
+                    res.append(sib(r))
+            return res
+        pls = dict(out.get("places", {}))
+        split = list(pls.get("split", []))
+        merge = [with_sibs(g) for g in pls.get("merge", [])]
+        for r in split:                   # 拆出的点不参与自动归并，两卷的同一点也要人工并在一起
+            if sib(r) and sib(r) not in split:
+                merge.append([r, sib(r)])
+        pls["split"] = with_sibs(split)
+        pls["merge"] = merge
+        for sect in ("keep", "id"):
+            d = dict(pls.get(sect, {}))
+            for r, v in list(d.items()):
+                if sib(r) and sib(r) not in d:
+                    d[sib(r)] = v
+            pls[sect] = d
+        out["places"] = pls
+        place = []
+        for pl in out.get("place", []):
+            pl = dict(pl)
+            if "refs" in pl:
+                pl["refs"] = with_sibs(pl["refs"])
+            else:
+                pl["add"] = with_sibs(pl.get("add", []))
+                if sib(pl["anchor"]) and sib(pl["anchor"]) not in pl["add"]:
+                    pl["add"].append(sib(pl["anchor"]))
+            place.append(pl)
+        out["place"] = place
+        seat = []
+        for st in out.get("seat", []):
+            seat.append(st)
+            if sib(st["ref"]) and not any(x["ref"] == sib(st["ref"]) for x in out.get("seat", [])):
+                seat.append(dict(st, ref=sib(st["ref"])))
+        out["seat"] = seat
+    return out
+
+
+def check_shared(B, places, coords):
+    """两卷共用的点（SHARED_SEEDS）：全局 ID、坐标改正必须相同，不同就停下（城址按年代分段时两卷各按自己的年代挑，可能挑得不同）"""
+    gid = {r: p["id"] for p in places for r in p["refs"]}
+    fix = {c["ref"]: (c["lon"], c["lat"]) for c in coords}
+    bad = []
+    for a, b in SHARED_SEEDS.items():
+        if a not in B or b not in B:
+            continue
+        for k in sorted({p["key"] for p in B[a]["places"]} & {p["key"] for p in B[b]["places"]}):
+            ra, rb = f"{a}:{k}", f"{b}:{k}"
+            if gid.get(ra) != gid.get(rb):
+                bad.append(f"{k}：全局地点 {gid.get(ra)} / {gid.get(rb)}")
+            elif fix.get(ra) != fix.get(rb):
+                bad.append(f"{k}：坐标改正 {fix.get(ra)} / {fix.get(rb)}")
+    if bad:
+        sys.exit("两卷共用的点在全局表里不一致（global/decisions.toml 的写法或城址分段）：" + "；".join(bad[:10]))
 
 
 def site_for(sites, y0, y1):
@@ -713,7 +800,8 @@ def build_physical(B, dec):
 # ---------------------------------------------------------------- 衔接
 
 JUNCTIONS = [("chunqiu", "zhanguo"), ("zhanguo", "qinhan"), ("qinhan", "hanmosanguo"), ("hanmosanguo", "liangjin-nanbeichao"),
-             ("liangjin-nanbeichao", "suitang"), ("suitang", "tangsong"), ("tangsong", "songyuan")]
+             ("liangjin-nanbeichao", "suitang"), ("suitang", "tangsong"), ("tangsong", "songyuan"),
+             ("songyuan", "yuanming")]
 
 
 def shape_of(b, g):
@@ -833,9 +921,10 @@ def md_table(head, rows):
 
 def main():
     B = load_bundles()
-    dec = resolve_decisions(load_decisions(), B)
+    dec = share_refs(resolve_decisions(load_decisions(), B), B)
     places, p_review, cands, p_fix = build_places(B, dec)
     coords, c_rows = coord_fixes(B, p_fix, dec)
+    check_shared(B, places, coords)
     engine_geometry(B, coords)
     polities, flagged, colors_review, en_review, po_cands = build_polities(B, dec)
     physical, phys_review, ph_cands = build_physical(B, dec)

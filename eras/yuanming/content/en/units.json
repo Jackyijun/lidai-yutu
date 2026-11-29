@@ -1,0 +1,423 @@
+{
+ "三佛齐": {
+  "n": "Srivijaya (Malayu)",
+  "s": "Srivijaya"
+ },
+ "东察合台": {
+  "n": "Eastern Chagatai Khanate",
+  "s": "Eastern Chagatai"
+ },
+ "东恒伽": {
+  "n": "Eastern Gangas (Odisha)",
+  "s": "Eastern Gangas"
+ },
+ "云南": {
+  "n": "Yunnan Province",
+  "s": "Yunnan"
+ },
+ "亚达瓦": {
+  "n": "Yadavas"
+ },
+ "伊庇鲁斯": {
+  "n": "Despotate of Epirus",
+  "s": "Epirus"
+ },
+ "保加利亚": {
+  "n": "Bulgaria"
+ },
+ "信德": {
+  "n": "Sindh"
+ },
+ "俱蓝": {
+  "n": "Kollam (Venad)",
+  "s": "Kollam"
+ },
+ "元": {
+  "n": "Yuan"
+ },
+ "克什米尔王国": {
+  "n": "Kingdom of Kashmir",
+  "s": "Kashmir"
+ },
+ "克罗地亚": {
+  "n": "Croatia"
+ },
+ "兰纳": {
+  "n": "Lan Na"
+ },
+ "出班": {
+  "n": "Chobanids"
+ },
+ "切尔尼戈夫": {
+  "n": "Chernihiv"
+ },
+ "加利奇沃伦": {
+  "n": "Galicia–Volhynia"
+ },
+ "勃固": {
+  "n": "Hanthawaddy (Pegu)",
+  "s": "Hanthawaddy"
+ },
+ "匈牙利": {
+  "n": "Hungary"
+ },
+ "医院骑士团": {
+  "n": "Knights Hospitaller (Rhodes)",
+  "s": "Hospitallers"
+ },
+ "十字军诸国": {
+  "n": "Crusader states"
+ },
+ "单马令": {
+  "n": "Tambralinga"
+ },
+ "占城": {
+  "n": "Champa"
+ },
+ "卡卡提亚": {
+  "n": "Kakatiyas"
+ },
+ "卡尔特": {
+  "n": "Kartids"
+ },
+ "卡拉曼": {
+  "n": "Beylik of Karaman",
+  "s": "Karaman"
+ },
+ "卡雷西": {
+  "n": "Beylik of Karasi",
+  "s": "Karasi"
+ },
+ "吐蕃诸部": {
+  "n": "Tibetan tribes",
+  "s": "Tibet"
+ },
+ "四川": {
+  "n": "Sichuan Province",
+  "s": "Sichuan"
+ },
+ "因朱": {
+  "n": "Injuids"
+ },
+ "埃雷特纳": {
+  "n": "Eretnids"
+ },
+ "基辅公国": {
+  "n": "Principality of Kyiv",
+  "s": "Kyiv"
+ },
+ "塞尔维亚": {
+  "n": "Serbia"
+ },
+ "塞浦路斯王国": {
+  "n": "Kingdom of Cyprus",
+  "s": "Cyprus"
+ },
+ "大越": {
+  "n": "Đại Việt (Jiaozhi)",
+  "s": "Đại Việt"
+ },
+ "天完": {
+  "n": "Tianwan"
+ },
+ "奥地利": {
+  "n": "Austria"
+ },
+ "奥斯曼": {
+  "n": "Ottomans"
+ },
+ "威尼斯": {
+  "n": "Venice"
+ },
+ "孟加拉苏丹国": {
+  "n": "Bengal Sultanate",
+  "s": "Bengal"
+ },
+ "察合台兀鲁思": {
+  "n": "Ulus of Chagatai"
+ },
+ "小亚美尼亚": {
+  "n": "Armenian Kingdom of Cilicia",
+  "s": "Cilician Armenia"
+ },
+ "岭北": {
+  "n": "Lingbei Province",
+  "s": "Lingbei"
+ },
+ "巴赫曼尼": {
+  "n": "Bahmani Sultanate",
+  "s": "Bahmanis"
+ },
+ "巽他": {
+  "n": "Sunda"
+ },
+ "希尔万": {
+  "n": "Shirvanshahs"
+ },
+ "帕拉马拉": {
+  "n": "Paramaras (Malwa)",
+  "s": "Paramaras"
+ },
+ "帕木竹巴": {
+  "n": "Phagmodrupa"
+ },
+ "弗拉基米尔": {
+  "n": "Vladimir-Suzdal"
+ },
+ "张吴": {
+  "n": "Wu (Zhang Shicheng)"
+ },
+ "德里苏丹国": {
+  "n": "Delhi Sultanate"
+ },
+ "拉丁帝国": {
+  "n": "Latin Empire"
+ },
+ "拉古萨": {
+  "n": "Republic of Ragusa",
+  "s": "Ragusa"
+ },
+ "拜占庭": {
+  "n": "Byzantine Empire",
+  "s": "Byzantium"
+ },
+ "摩尔达维亚": {
+  "n": "Moldavia"
+ },
+ "斯摩棱斯克": {
+  "n": "Smolensk"
+ },
+ "方国珍": {
+  "n": "Fang Guozhen"
+ },
+ "日本": {
+  "n": "Japan"
+ },
+ "日本南朝": {
+  "n": "Japan (Southern Court)",
+  "s": "Southern Court"
+ },
+ "旭烈兀兀鲁思": {
+  "n": "Ulus of Hulagu"
+ },
+ "明": {
+  "n": "Ming"
+ },
+ "明夏": {
+  "n": "Xia (Ming Yuzhen)"
+ },
+ "曷萨拉": {
+  "n": "Hoysalas"
+ },
+ "木剌夷": {
+  "n": "Nizari Ismailis (Assassins)",
+  "s": "Nizaris"
+ },
+ "札剌亦儿": {
+  "n": "Jalayirids"
+ },
+ "术赤兀鲁思": {
+  "n": "Ulus of Jochi"
+ },
+ "条顿骑士团": {
+  "n": "Teutonic Order"
+ },
+ "格尔米扬": {
+  "n": "Beylik of Germiyan",
+  "s": "Germiyan"
+ },
+ "格鲁吉亚": {
+  "n": "Kingdom of Georgia",
+  "s": "Georgia"
+ },
+ "梁赞": {
+  "n": "Ryazan"
+ },
+ "毗奢耶那伽罗": {
+  "n": "Vijayanagara"
+ },
+ "江浙": {
+  "n": "Jiangzhe Province",
+  "s": "Jiangzhe"
+ },
+ "江西": {
+  "n": "Jiangxi Province",
+  "s": "Jiangxi"
+ },
+ "河南江北": {
+  "n": "Henan Jiangbei Province",
+  "s": "Henan Jiangbei"
+ },
+ "波兰": {
+  "n": "Poland"
+ },
+ "波希米亚": {
+  "n": "Bohemia"
+ },
+ "波斯尼亚": {
+  "n": "Bosnia"
+ },
+ "波洛茨克": {
+  "n": "Polotsk"
+ },
+ "泥婆罗": {
+  "n": "Nepal"
+ },
+ "渤泥": {
+  "n": "Brunei"
+ },
+ "湖广": {
+  "n": "Huguang Province",
+  "s": "Huguang"
+ },
+ "满者伯夷": {
+  "n": "Majapahit"
+ },
+ "潘地亚": {
+  "n": "Pandyas (Ma'bar)",
+  "s": "Pandyas"
+ },
+ "澜沧": {
+  "n": "Lan Xang"
+ },
+ "特拉比松": {
+  "n": "Empire of Trebizond",
+  "s": "Trebizond"
+ },
+ "特维尔": {
+  "n": "Tver"
+ },
+ "瓦拉几亚": {
+  "n": "Wallachia"
+ },
+ "瓦格拉": {
+  "n": "Vaghelas (Gujarat)",
+  "s": "Vaghelas"
+ },
+ "甘肃": {
+  "n": "Gansu Province",
+  "s": "Gansu"
+ },
+ "的黎波里伯国": {
+  "n": "County of Tripoli",
+  "s": "Tripoli"
+ },
+ "真腊": {
+  "n": "Khmer Empire (Angkor)",
+  "s": "Khmer"
+ },
+ "神圣罗马帝国": {
+  "n": "Holy Roman Empire"
+ },
+ "穆扎法尔": {
+  "n": "Muzaffarids"
+ },
+ "穆苏努里": {
+  "n": "Musunuri Nayakas",
+  "s": "Musunuri"
+ },
+ "窝阔台兀鲁思": {
+  "n": "Ulus of Ögedei"
+ },
+ "立陶宛": {
+  "n": "Lithuania"
+ },
+ "素可泰": {
+  "n": "Sukhothai (Xian)",
+  "s": "Sukhothai"
+ },
+ "罗姆": {
+  "n": "Sultanate of Rum",
+  "s": "Rum"
+ },
+ "耶路撒冷王国": {
+  "n": "Kingdom of Jerusalem",
+  "s": "Jerusalem"
+ },
+ "腹里": {
+  "n": "Central Region (Central Secretariat)",
+  "s": "Central Region"
+ },
+ "艾登": {
+  "n": "Beylik of Aydın",
+  "s": "Aydın"
+ },
+ "苏门答剌": {
+  "n": "Samudera Pasai",
+  "s": "Samudera"
+ },
+ "萨尔古尔": {
+  "n": "Salghurids"
+ },
+ "萨尔巴达尔": {
+  "n": "Sarbadars"
+ },
+ "蒲甘": {
+  "n": "Pagan Kingdom",
+  "s": "Pagan"
+ },
+ "西西里": {
+  "n": "Kingdom of Sicily",
+  "s": "Sicily"
+ },
+ "诺夫哥罗德": {
+  "n": "Novgorod Republic",
+  "s": "Novgorod"
+ },
+ "贾夫纳": {
+  "n": "Jaffna Kingdom",
+  "s": "Jaffna"
+ },
+ "辽阳": {
+  "n": "Liaoyang Province",
+  "s": "Liaoyang"
+ },
+ "锡兰山": {
+  "n": "Ceylon (Sinhalese kingdom)",
+  "s": "Ceylon"
+ },
+ "阿尔图格": {
+  "n": "Artuqids (Mardin)",
+  "s": "Artuqids"
+ },
+ "阿拉贡西西里": {
+  "n": "Kingdom of Sicily (Aragonese)",
+  "s": "Sicily"
+ },
+ "阿瑜陀耶": {
+  "n": "Ayutthaya"
+ },
+ "阿瓦": {
+  "n": "Ava"
+ },
+ "陕西": {
+  "n": "Shaanxi Province",
+  "s": "Shaanxi"
+ },
+ "陕西四川": {
+  "n": "Shaanxi–Sichuan Province",
+  "s": "Shaanxi–Sichuan"
+ },
+ "雅典公国": {
+  "n": "Duchy of Athens (Catalan)",
+  "s": "Athens"
+ },
+ "韩宋": {
+  "n": "Song (Han Lin'er)"
+ },
+ "马八儿": {
+  "n": "Madurai Sultanate",
+  "s": "Madurai"
+ },
+ "马穆鲁克": {
+  "n": "Mamluk Sultanate",
+  "s": "Mamluks"
+ },
+ "高丽": {
+  "n": "Goryeo"
+ },
+ "高昌回鹘": {
+  "n": "Kingdom of Qocho (Uyghurs)",
+  "s": "Qocho"
+ }
+}

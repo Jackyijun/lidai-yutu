@@ -76,8 +76,17 @@ kind = "shared"
 owner = "tangsong"
 note = "第 8 步隋唐卷延到 755 年：以唐宋卷为准，隋唐卷 755 年节点在唐宋卷的推算范围内照搬它的引擎几何；670 年起两卷用同一组归属点（eras/suitang/content/seeds_late.py），755 年各点的归属照唐宋卷（eras/suitang/content/snaps_tables.py）"
 
+[[junction]]
+from = "songyuan"
+to = "yuanming"
+year = 1279
+kind = "shared"
+owner = "songyuan"
+compare = "unit"            # 两卷 1279 年用同一套单位（行省、汗国），逐个单位比
+note = "第 8 步元明卷：以宋元卷为准，元明卷 1279 年节点在宋元卷的推算范围内照搬它的引擎几何；元明卷元代各节点读宋元卷的归属点（eras/yuanming/src/build.py 读 eras/songyuan/content/seeds.txt），1279 年各点的归属、别名、治所、斜线与标题、概述照宋元卷末节点（读它的 source.json），本卷只给本卷补的点（10°N 以南、小亚、南印度、元的开平与高邮等）定归属"
+
 [[gap]]
-after = "songyuan"
+after = "yuanming"
 before = "minguo-xinzhongguo"
-years = [1279, 1911]
-plan = "元明卷 yuanming、清卷 qing（第 8 步）"
+years = [1368, 1911]
+plan = "元明卷明代（第 8 步第 2 批，1368—1644）、清卷 qing（第 3—5 批）"

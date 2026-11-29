@@ -21,7 +21,8 @@ from shapely.geometry import Point, Polygon
 from shapely.ops import nearest_points
 
 ROOT = Path(__file__).resolve().parent.parent
-ERAS = ["chunqiu", "zhanguo", "qinhan", "hanmosanguo", "liangjin-nanbeichao", "suitang", "tangsong", "songyuan", "minguo-xinzhongguo"]
+sys.path.insert(0, str(ROOT / "core" / "v1"))
+from registry import ERAS  # noqa: E402  卷表只在 core/v1/registry.py 写一份
 
 
 def shape(b, gi, cache):

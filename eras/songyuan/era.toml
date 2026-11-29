@@ -51,9 +51,9 @@ at = "979"
 note = "共用节点，以哪一卷为准待定"
 
 [junction.next]
-era = "minguo-xinzhongguo"
-at = "空档 1279 — 1911"
-note = "元明卷 yuanming、清卷 qing 待补"
+era = "yuanming"
+at = "1279"
+note = "共用节点，以本卷为准（global/junctions.toml）：元明卷 1279 年节点在本卷的推算范围内照搬本卷的疆域，归属点、归属与标题、概述照本卷"
 
 [legacy]                    # 旧版：原仓库与原网址保持不变，总页上留「旧版 ↗」链接
 repo = "Jackyijun/songyuan-map"

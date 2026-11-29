@@ -4,7 +4,7 @@
   python core/web/assemble.py              各卷全部
   python core/web/assemble.py songyuan     只做这几卷
 
-数据来源是 core/v1/build.py 生成的 build/v1/<短名>.json（已附全局 ID）。九卷都套统一模板 core/web/template.html，
+数据来源是 core/v1/build.py 生成的 build/v1/<短名>.json（已附全局 ID）。各卷都套统一模板 core/web/template.html，
 各卷不同的文字与开关取 era.toml 的 [web]。春秋、战国两卷的 v1 由 legacy.from_v1 转回的是战国式写法，先经 simple.py 转成
 统一模板读的唐宋系写法。各卷的灭国表 eras/<短名>/content/falls.tsv 由 falls.py 读入。
 """

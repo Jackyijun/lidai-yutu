@@ -51,7 +51,8 @@ def check(slug):
 
 
 if __name__ == "__main__":
-    slugs = sys.argv[1:] or ["chunqiu", "zhanguo", "qinhan", "hanmosanguo", "liangjin-nanbeichao", "suitang", "tangsong", "songyuan", "minguo-xinzhongguo"]
+    from registry import ERAS
+    slugs = sys.argv[1:] or ERAS
     bad = 0
     for s in slugs:
         b, probs = check(s)

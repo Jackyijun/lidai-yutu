@@ -10,7 +10,7 @@
   长城、驰道直道          → 线状地物 road（sub = wall / road），长城的废弃年记 gone
   水系里的运河            → 运河 canal
   秦郡（jun）、秦郡界 j   → 原样保留，统一模板另画（有数据就画）
-  （灭国表不在这里：九卷都由 content/falls.tsv 经 falls.py 读入）
+  （灭国表不在这里：各卷都由 content/falls.tsv 经 falls.py 读入）
 
 疆域、注记点、归属点都不动：页面上的疆域与 engine.json 逐字相同，只是换一种写法交给模板。
 """
