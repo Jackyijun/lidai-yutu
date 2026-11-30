@@ -1,19 +1,19 @@
 # 第九卷 元明：卷的基本信息。统一前端、总页时间轴和全局表都从这里读。
 # 字段说明见 core/v1/FORMAT.md「era.toml」一节。
-# 第 8 步第 1 批只有元代（1279—1368，11 个节点）；第 2 批补明代至 1644，那时改起止、节点数、首屏、卷次（民国卷改卷十一），
-# 标签页标题与顶栏副题改回 1279—1644（[web] 的 doc_title、sub）。
+# 第 8 步第 1 批做元代（1279—1368，11 个节点），第 2 批补明代至 1644（24 个节点，含 1644 年三月按月的一个节点），同批上首页，
+# 民国卷由卷九改卷十一，卷十留给清卷。
 
 slug = "yuanming"
-volume = 9                    # 暂与民国卷重号：第 2 批上首页时民国卷改卷十一
+volume = 9
 title = "元明形势图"
 title_en = "Yuan and Ming"
 short = "元明"                  # 总页与时间轴上的短名
 short_en = "Yuan–Ming"
 
-years = [1279, 1368]          # 起止年（含），第 2 批改为 [1279, 1644]
-time = "year"                 # 节点的时间精度：year 按年（第 2 批加 1644 年三月节点后改为年 + 月）
-first = 1330                  # 打开页面时停在哪一年的节点（第 2 批改为 1424）
-nodes = 11                    # 节点数（构建时核对）
+years = [1279, 1644]          # 起止年（含）
+time = "year"                 # 节点的时间精度：按年；1644 年三月一个节点按月（节点写 m，页面时间轴用年 + 月，见 [web] time）
+first = 1424                  # 打开页面时停在哪一年的节点（永乐末，明疆域最广；方案第一节第 9 项）
+nodes = 35                    # 节点数（构建时核对）
 
 [coloring]                    # 着色切换：按钮文字与内部代号
 modes = [{ label = "行省·都司", key = "zhen" }, { label = "政权", key = "pol" }]
@@ -21,15 +21,16 @@ default = "政权"
 
 [layers]                      # 本卷用到的条目类别及条数（核对用）
 river = 195
-battle = 38
-capital = 91
+battle = 131
+capital = 179
 range = 70
-event = 35
-pass = 23
-people = 19
-route = 7
+event = 105
+pass = 36
+people = 30
+route = 23
 desert = 14
-canal = 8
+canal = 9
+road = 8
 
 [projection]                  # 新页面的投影：第 4 步起各卷统一，参数以 core/geo/config.toml 为准
 kind = "albers"
@@ -53,20 +54,20 @@ note = "共用节点，以宋元卷为准（global/junctions.toml）：本卷 12
 
 [junction.next]
 era = "minguo-xinzhongguo"
-at = "空档 1368 — 1911"
-note = "本卷明代（第 2 批）与清卷 qing 待补"
+at = "空档 1644 — 1911"
+note = "清卷 qing 待补（第 8 步第 3—5 批）；1644 年节点将与清卷共用，以清卷为准"
 
 [web]                         # 新页面（core/web/template.html）各卷不同的文字与开关，说明见 core/web/README.md
-# 时间单位：year 年
-time = "year"
+# 时间单位：ym 年 + 月（节点多数按年，1644 年三月一个节点按月）
+time = "ym"
 # 记界面语言用的键
 lang_key = "yuanming-map:lang"
 # 标签页标题 [中, 英]
-doc_title = ["元明形势图", "Yuan and Ming, 1279–1368"]   # 第 2 批改回 1279–1644
+doc_title = ["元明形势图", "Yuan and Ming, 1279–1644"]
 # 顶栏标题
 h1 = ["元明形势图", "Yuan and Ming"]
 # 顶栏副题
-sub = ["1279 — 1368 · 元一统至明朝建立（明代待续） · 古今地名对照", "1279–1368 · from the Yuan unification to the founding of the Ming (Ming to follow) · historical and modern place names"]   # 第 2 批改回「1279 — 1644 · 元一统至甲申之变」
+sub = ["1279 — 1644 · 元一统至甲申之变 · 古今地名对照", "1279–1644 · from the Yuan unification to the fall of Beijing · historical and modern place names"]
 # 地图的无障碍名称
 map_label = ["元明形势图", "Map of the Yuan and Ming"]
 # 视野：[代号, 中文名, 英文名, [西, 东, 南, 北]]，第一项为默认
@@ -81,7 +82,8 @@ fits = [
   ["bs", "巴蜀·湖广", "Sichuan & Huguang", [101, 115, 25, 34.5]],
   ["ln", "两广·安南", "Lingnan & Đại Việt", [103, 118, 16, 26.6]],
   ["nz", "吐蕃·云南", "Tibet & Yunnan", [78, 108, 20, 37]],
-  ["db", "东北·高丽", "Manchuria & Goryeo", [116, 135, 36, 50]],
+  ["db", "东北·朝鲜", "Manchuria & Korea", [116, 135, 36, 50]],
+  ["jb", "九边", "Nine Border Garrisons", [102, 122, 35.5, 43]],
   ["mb", "漠北", "Mongolian steppe", [86, 125, 40, 53]],
   ["xy", "西域·察合台", "Western Regions & Chagatai", [66, 97, 35, 48.5]],
   ["hz", "河中·呼罗珊", "Transoxiana & Khorasan", [52, 76, 30, 46]],
@@ -101,7 +103,7 @@ layers = [
   ["terr", "疆域", "Territories"],
   ["relief", "地形", "Relief"],
   ["capital", "都城行在", "Capitals"],
-  ["seat", "行省治所", "Provincial seats"],
+  ["seat", "行省·布政司治所", "Provincial seats"],
   ["pref", "路府州城", "Prefectures"],
   ["battle", "本期战役", "Battles"],
   ["route", "行军路线", "Campaigns"],
@@ -111,17 +113,18 @@ layers = [
   ["range", "山脉", "Mountains"],
   ["river", "水系湖泽", "Rivers & lakes"],
   ["canal", "运河", "Canals"],
+  ["road", "长城", "Great Wall"],
   ["desert", "荒漠", "Deserts"],
   ["sea", "海名", "Seas"],
   ["prov", "今省界", "Modern provinces"],
   ["border", "今国界", "Modern borders"],
 ]
 # 图例的斜线说明
-key2 = ["藩属·附庸", "Vassal or tributary"]
+key2 = ["藩属·附庸·羁縻", "Vassal, tributary or loosely held"]
 # 图例是否列「行军路线」
 key_route = true
 # 图例脚注 [中, 英]
-foot = ["疆域据《元史》《明史》《明太祖实录》及谭其骧《中国历史地图集》第七册大意推定；中亚、西亚、南亚、东南亚与欧洲部分据通行史地图集大意推定。以路府州城为单位、沿山川划界，仅为示意。1279 年节点照搬《宋辽夏金元形势图》末节点，两卷在此衔接。斜线为藩属或附庸。战役、事件与行军路线只显示当前节点所涵盖的年份（上一节点之后至本节点）。", "Borders are reconstructed from the Yuan and Ming dynastic histories and the Veritable Records of the Hongwu emperor, following in outline vol. 7 of Tan Qixiang’s Historical Atlas of China; Central, West, South and Southeast Asia and Europe follow standard historical atlases. Territory is assigned prefecture by prefecture and bounded along mountains and rivers, so it is only indicative. The 1279 snapshot copies the last snapshot of the Song, Liao, Xia, Jin and Yuan map, where the two maps join. Hatching marks vassals and tributaries. Battles, events and campaign routes are shown only for the years covered by the current snapshot (after the previous snapshot, up to this one)."]
+foot = ["疆域据《元史》《明史》《明实录》及谭其骧《中国历史地图集》第七册大意推定；中亚、西亚、南亚、东南亚与欧洲部分据通行史地图集大意推定。以路府州城为单位、沿山川划界，仅为示意。1279 年节点照搬《宋辽夏金元形势图》末节点，两卷在此衔接。斜线为藩属、附庸、明的羁縻都司卫所或占领区。节点画年末形势，只有 1644 年三月一个节点按月。战役、事件与行军路线只显示当前节点所涵盖的时段（上一节点之后至本节点）。", "Borders are reconstructed from the Yuan and Ming dynastic histories and the Ming Veritable Records, following in outline vol. 7 of Tan Qixiang’s Historical Atlas of China; Central, West, South and Southeast Asia and Europe follow standard historical atlases. Territory is assigned prefecture by prefecture and bounded along mountains and rivers, so it is only indicative. The 1279 snapshot copies the last snapshot of the Song, Liao, Xia, Jin and Yuan map, where the two maps join. Hatching marks vassals and tributaries, the Ming’s loosely held jimi commands and garrisons, and occupied zones. Snapshots show the situation at the end of each year, except one for the 3rd month of 1644. Battles, events and campaign routes are shown only for the period covered by the current snapshot (after the previous snapshot, up to this one)."]
 # 索引图高度（宽 140）
 inset_h = 100
 # 索引图范围 [西, 东, 南, 北]
@@ -131,7 +134,7 @@ veil = true
 # 斜线单位当作藩属：政权着色下加虚线轮廓与名称，说明标「藩属·附庸 / 宗主」，索引另列一组
 vassal = true
 # 顶栏计数里二级单位的说法 [中, 英单数, 英复数]
-count_zhen = ["个行省·汗国", "subdivision", "subdivisions"]
+count_zhen = ["个行省·布政司·汗国", "subdivision", "subdivisions"]
 # 顶栏计数不算斜线单位
 count_skip_h = true
 # 政权说明里「领 N 州」的说法 [中（{n} 为数）, 英单数, 英复数]
@@ -139,19 +142,25 @@ holds = ["领 {n} 路州（处）", "prefecture", "prefectures"]
 # 所领地点一行的标题
 holds_label = ["领路州", "Prefectures"]
 # 诸族年代：[起界, 起界文字, 止界, 止界文字, 「约」放最前]
-people = [1279, ["元初", "early Yuan"], 1368, ["元末", "late Yuan"], true]
+people = [1279, ["元初", "early Yuan"], 1644, ["明末", "late Ming"], true]
+people_open = true            # 到卷末的诸族止年写 9999：对照表写「起—」，说明里仍写「明末」
 # 运河开凿年份：[此年以前不写年份, 那时的说法, 「本期尚未开凿」加括号]
 canal = [1279, false, true]
 # 年表收运河开凿
 canal_chron = true
+# 索引里长城一组的名称；年表收长城修筑
+road_group = ["长城", "Great Wall"]
+road_chron = true
 # 时间轴刻度的样式：[字段, 比较, 值, 样式名]，取第一条符合的（元用点线圆点，同宋元卷）
 era_cls = [["y", "<", 1368, "era-y"]]
+# 按月的节点（1644 年三月）刻度写「1644·3」
+tick_m = true
 # 索引里默认收起的组
 closed = ["pref", "people", "other", "range", "zhen"]
 # 索引里其他时期一组的名称
-other_group = ["其他时期的政权与行省·汗国", "States and subdivisions of other periods"]
+other_group = ["其他时期的政权与行省·布政司", "States and subdivisions of other periods"]
 # 索引里二级单位一组的名称
-zhen_group = ["行省 · 宣政院辖地", "Provinces · Xuanzheng Yuan"]
+zhen_group = ["行省 · 布政司 · 都司", "Provinces and commands"]
 # 英文对照表、年表里关于日期的说明
 date_note_en = "Dates give the month of the Chinese lunar calendar (“5th month, 1351”), for events outside East Asia too; the year is the Western year in which most of that lunar year falls, so a 12th month can reach into January of the next year."
 # 对照表导语（{n} 为节点数，{date_note} 为上一项）
@@ -159,7 +168,7 @@ table_intro = ["<p>图中全部路府州城与地物，一名一行。州府的�
 # 年表导语
 chron_intro = ["<p>把战役、事件、行军、都城迁移、运河开凿、灭国、归附与地图上的 {n} 个时间节点排成一条线。灰底为地图节点；点击任一事件，地图会跳到该事件之后最近的节点并定位。</p>", "<p>Battles, events, campaigns, capital moves, canals, the fall or submission of states and the map’s {n} snapshots on a single line. Shaded entries are map snapshots; click any entry to jump to the nearest snapshot after it and locate it on the map.</p><p>{date_note}</p>"]
 # 年表收哪些年份的都城迁移 [起, 止, 起是否不含]（起为 false 取首节点，止为 false 不设上限）
-chron_cap = [1279, 1368, true]
+chron_cap = [1279, false, true]
 # 本卷专属样式
 css = """
 html[lang="en"] .row { grid-template-columns:fit-content(62%) minmax(0,1fr); }
@@ -175,10 +184,17 @@ tribe = ["部族", "Tribe"]
 "十字军诸国" = ["十字军国家", "Crusader state"]
 "神圣罗马帝国" = ["诸侯国", "Imperial state"]
 "术赤兀鲁思" = ["公国", "Principality"]
+"明" = ["布政司·都司", "Province or command"]
+"鞑靼" = ["万户", "Tumen"]
+"清" = ["藩部", "Dependency"]
+"日本" = ["占领区", "Occupied zone"]
+"大越" = ["割据", "Domain"]
+"波兰" = ["大公国", "Grand duchy"]
+"叶尔羌" = ["属部", "Dependency"]
 
 [web.cm]  # 着色按钮：zhen 名称与提示、pol 提示
 zhen = ["行省·都司", "Provinces"]
-zhen_title = ["元行省、宣政院辖地与各国下属单位分色", "Color by Yuan provinces, the Xuanzheng Yuan lands and other subdivisions"]
+zhen_title = ["元行省、明布政司与都司、各国下属单位分色", "Color by Yuan and Ming provinces, Ming military commands and other subdivisions"]
 pol_title = ["按政权分色", "Color by state"]
 
 [web.catname]  # 对照表的类别名
@@ -192,3 +208,4 @@ river = ["水系", "Water"]
 canal = ["运河", "Canal"]
 desert = ["荒漠", "Desert"]
 people = ["诸族", "People"]
+road = ["长城", "Great Wall"]

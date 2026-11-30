@@ -15,7 +15,7 @@
 疆域不在这里算：由统一疆域引擎按各节点的归属推算（单仓 core/engine/，结果在本卷的 engine.json），1279 年在宋元卷的
 推算范围以内照搬宋元卷（global/junctions.toml）；颜色由单仓的 global/palette.toml 定。
 """
-import json, re, sys
+import json, math, re, sys
 import shapely
 from shapely.geometry import shape, box, LineString, Polygon
 from shapely.ops import unary_union
@@ -58,16 +58,17 @@ def ne(name): return json.load(open(C.NE_DIR / f"{name}.geojson", encoding="utf8
 # 1. 归属点（州府、城邑、区域辅助点）
 # ======================================================================
 def read_seeds(path):
-    """seeds.txt：ID 经度 纬度 今地 [类型] [N=年:名,…] [R=可达代价倍数]（写法同宋元卷）"""
+    """seeds.txt：ID 经度 纬度 今地 [类型] [N=年:名,…] [R=可达代价倍数] [^年份] [~年份]（写法同宋元卷；^ ~ 见本卷 seeds.txt「明代补的点」一节）"""
     out = []
     for line in open(path, encoding="utf8"):
         line = line.strip()
         if not line or line.startswith("#"): continue
         t = line.split()
         sid, lo, la, mod = t[0], float(t[1]), float(t[2]), t[3]
-        typ, names, reach = "z", None, 1.0
+        typ, names, reach, a = "z", None, 1.0, [None, None]
         for x in t[4:]:
             if x in ("c", "r", "z"): typ = x
+            elif x[0] in "^~" and x[1:].isdigit(): a[x[0] == "~"] = int(x[1:])
             elif x.startswith("N="):
                 names = []
                 for part in x[2:].split(","):
@@ -75,7 +76,10 @@ def read_seeds(path):
             elif x.startswith("R="): reach = float(x[2:])
             else: raise SystemExit(f"{path.name} 无法识别的字段：{line}")
         assert LON0 < lo < LON1 and LAT0 < la < LAT1, ("归属点在全图范围外", sid)
-        out.append(dict(id=sid, n=sid.split("·")[0], lon=lo, lat=la, mod=mod, t=typ, names=names, R=reach))
+        if a != [None, None] and not (a[0] is None or a[1] is None or a[0] < a[1]):
+            raise SystemExit(f"{path.name} {sid}：^ 加入年须早于 ~ 退出年")
+        out.append(dict(id=sid, n=sid.split("·")[0], lon=lo, lat=la, mod=mod, t=typ, names=names, R=reach,
+                        **({"a": a} if a != [None, None] else {})))
     return out
 
 
@@ -139,6 +143,8 @@ SY_STATE = dict(own={SYS[i]: (SYU[u] if u >= 0 else None) for i, u in enumerate(
                 seat={SYU[int(k)]: SYS[v] for k, v in SY_LAST["seat"].items()},
                 hatch={SYU[i] for i in SY_LAST["h"]})
 
+def skey(sn): return f"{sn['y']}.{sn['m']}" if sn.get("m") else str(sn["y"])   # 节点的键：年末节点为年份，按月的节点为「年份.月」
+def tkey(sn): return (sn["y"], sn.get("m", 12))
 SNAPS = []
 state = dict(own=dict(SY_STATE["own"]), lab=dict(SY_STATE["lab"]),
              pol={u: p for u, p in SY_STATE["pol"].items() if p != UNITS[UK[u]]["pol"]},   # 只钉与本卷 units.py 不同的
@@ -150,15 +156,18 @@ for ln, raw in enumerate(open(C.CONTENT / "snaps.txt", encoding="utf8"), 1):
     line = raw.rstrip("\n")
     if not line.strip() or line.lstrip().startswith("#"): continue
     if line.startswith("@"):
-        if cur: history[cur["y"]] = snapshot(); SNAPS.append(dict(cur, st=history[cur["y"]]))
+        if cur: history[skey(cur)] = snapshot(); SNAPS.append(dict(cur, st=history[skey(cur)]))
         parts = [p.strip() for p in line[1:].split("|")]
         assert len(parts) == 4, ("节点行应有 4 段：年份 | 年号 | 标题 | 概述", ln)
-        cur = dict(y=int(parts[0]), era=parts[1], t=parts[2], d=parts[3])
+        y, _, mo = parts[0].partition(".")          # 按月的节点写「年份.月」（1644.3 = 1644 年三月，画该月末的形势）
+        cur = dict(y=int(y), era=parts[1], t=parts[2], d=parts[3], **({"m": int(mo)} if mo else {}))
+        if mo and not 1 <= cur["m"] <= 11:
+            raise SystemExit(f"snaps.txt 第 {ln} 行：按月的节点写 1 至 11 月（年末节点不写月）")
         if cur["y"] == 1279 and not parts[2] == parts[3] == "=":
             raise SystemExit(f"snaps.txt 第 {ln} 行：1279 年节点的标题、概述照宋元卷，两栏写“=”")
         if cur["y"] != 1279 and "=" in (parts[2], parts[3]):
             raise SystemExit(f"snaps.txt 第 {ln} 行：只有 1279 年衔接节点的标题、概述写“=”")
-        assert not SNAPS or cur["y"] > SNAPS[-1]["y"], ("节点年份须递增", cur["y"])
+        assert not SNAPS or tkey(cur) > tkey(SNAPS[-1]), ("节点年份须递增", parts[0])
         start = dict(own=dict(state["own"]))
         continue
     head, _, body = line.partition(":")
@@ -196,8 +205,8 @@ for ln, raw in enumerate(open(C.CONTENT / "snaps.txt", encoding="utf8"), 1):
     for tk in toks:
         if tk.startswith("@"):
             ref = tk[1:]
-            if "@" in ref:   # @单位@年份：取该年节点结束时该单位的点
-                rk, ry = ref.split("@"); src = history[int(ry)]["own"]
+            if "@" in ref:   # @单位@年份：取该年节点结束时该单位的点（按月的节点写 @单位@1644.3）
+                rk, ry = ref.split("@"); src = history[ry]["own"]
             else:
                 rk = ref; src = start["own"]
             assert rk in UK, ("引用的单位不存在", rk, ln)
@@ -206,12 +215,17 @@ for ln, raw in enumerate(open(C.CONTENT / "snaps.txt", encoding="utf8"), 1):
             for s in lst: state["own"][s] = uk
         else:
             assert tk in SID, ("未知归属点", tk, cur["y"], uk, ln); state["own"][tk] = uk
-history[cur["y"]] = snapshot()
-SNAPS.append(dict(cur, st=history[cur["y"]]))
-print("snaps", len(SNAPS), [s["y"] for s in SNAPS])
+history[skey(cur)] = snapshot()
+SNAPS.append(dict(cur, st=history[skey(cur)]))
+print("snaps", len(SNAPS), [skey(s) for s in SNAPS])
+def live(s, sn):                 # 这一节点参与分区的点：^ 加入年以后、~ 退出年以前（节点画年末，年份等于 ^ 年的节点已参与）
+    a = s.get("a", [None, None]); y = sn["y"]
+    return (a[0] is None or y >= a[0]) and (a[1] is None or y < a[1])
 for sn in SNAPS:
-    missing = [s["id"] for s in SEEDS if s["id"] not in sn["st"]["own"]]
-    if missing: print("  未分配 at", sn["y"], missing[:30], "…" if len(missing) > 30 else "")
+    missing = [s["id"] for s in SEEDS if live(s, sn) and s["id"] not in sn["st"]["own"]]
+    if missing: print("  未分配 at", skey(sn), missing[:30], "…" if len(missing) > 30 else "")
+    early = [s["id"] for s in SEEDS if "a" in s and s["a"][0] is not None and sn["y"] < s["a"][0] and sn["st"]["own"].get(s["id"]) is not None]
+    if early: raise SystemExit(f"{skey(sn)} 年节点给还没加入分区的点（^ 加入年以前）定了归属：" + "、".join(early[:20]))
 
 def pol_of(st, uk): return st["pol"].get(uk, UNITS[UK[uk]]["pol"])
 
@@ -222,19 +236,23 @@ OUTSN = []
 for sn in SNAPS:
     st = sn["st"]
     own_seed = [-1] * len(SEEDS)
-    for sid, uk in st["own"].items():
-        if uk is not None: own_seed[SID[sid]] = UK[uk]
+    for sid, uk in st["own"].items():       # ~ 退出年以后的点不再有归属（本卷 [engine] 没开 align_retired，页面仍画这个点）
+        if uk is not None and live(SEEDS[SID[sid]], sn): own_seed[SID[sid]] = UK[uk]
     present = sorted({u for u in own_seed if u >= 0})
     polmap = {u: UK[pol_of(st, UNITS[u]["k"])] for u in present}
     if sn["y"] == 1279:                      # 衔接节点的标题、概述照宋元卷（年号本卷按元写，括注宋祥兴）
         sn = dict(sn, t=SY_LAST["t"], d=SY_LAST["d"])
-    OUTSN.append(dict(y=sn["y"], era=sn["era"], t=sn["t"], d=sn["d"],
+    m_era = re.fullmatch(r"([^（）]+)(?:（([^（）]+)）)?", sn["era"])   # 末尾括注的并行年号另存 era2：刻度下只写本朝年号，说明栏、悬停提示照全
+    if not m_era:
+        sys.exit(f"snaps.txt {sn['y']} 的年号「{sn['era']}」：括注只能有一个、写在末尾")
+    era, era2 = m_era.group(1), m_era.group(2) or ""
+    OUTSN.append(dict(y=sn["y"], **({"m": sn["m"]} if sn.get("m") else {}), era=era, **({"era2": era2} if era2 else {}), t=sn["t"], d=sn["d"],
              own=own_seed,
              pol={str(u): p for u, p in polmap.items()},
              lab={str(UK[k]): v for k, v in sorted(st["lab"].items()) if UK[k] in polmap or UK[k] in polmap.values()},
              seat={str(UK[k]): SID[v] for k, v in sorted(st["seat"].items()) if UK[k] in polmap},
              h=sorted(UK[k] for k in st["hatch"] if UK[k] in polmap)))
-    print("snap", sn["y"], "units", len(present), "polities", len(set(polmap.values())), flush=True)
+    print("snap", skey(sn), "units", len(present), "polities", len(set(polmap.values())), flush=True)
 
 # 湖泊的取舍（底图用）、Natural Earth 地理区里的荒漠
 SKIP_LAKES = {"South Aral Sea", "North Aral Sea"} | set(getattr(IM, "SKIP_LAKES_EXTRA", ()))   # 今日已萎缩的咸海改用历史湖岸；近代形成的湖不画
@@ -407,14 +425,30 @@ for nm, mod, nename, note in IM.DESERTS:
 for nm, mod, lo, la, st, yrs, note, at in IM.CAPITALS:
     assert st in UK, ("都城所属政权不存在", st)
     if at: assert at in SID, ("都城关联的归属点不存在", at)
+    # 页面按年 + 月计时（[web] time = "ym"）：年末节点的时间是「次年初」，年段 [起, 止) 的整数年按年末节点的口径换成
+    # 起 + 0.999、止 + 0.999（起年年末起为都、止年年末起不为都，与按年的卷相同）；1644 年前后写小数年的照原样
+    yrs = [[v + 0.999 if isinstance(v, int) else v for v in ab] for ab in yrs]
+    assert all(a < b for a, b in yrs), ("都城年段换算后起不早于止（整数起年配同年的小数止年？）", nm, yrs)
     add_item(dict(c="capital", old=nm, mod=mod, lon=lo, lat=la, st=UK[st], yrs=yrs, note=note, at=SID.get(at) if at else None))
+BATTLE_MONTH, EVENT_MONTH = getattr(IM, "BATTLE_MONTH", {}), getattr(IM, "EVENT_MONTH", {})   # 按月的节点前后的条目写月份
+for tab, rows in (("BATTLE_MONTH", IM.BATTLES), ("EVENT_MONTH", IM.EVENTS), ("EVENT_END", IM.EVENTS)):
+    bad = set(getattr(IM, tab, {})) - {r[0] for r in rows}
+    assert not bad, (f"items.py 的 {tab} 里有不存在的条目", sorted(bad))
 for nm, mod, lo, la, y, yt, sides, cmd, note in IM.BATTLES:
-    add_item(dict(c="battle", old=nm, mod=mod, lon=lo, lat=la, y=y, yt=yt, sides=sides, cmd=cmd, note=note))
+    add_item(dict(c="battle", old=nm, mod=mod, lon=lo, lat=la, y=y, yt=yt, sides=sides, cmd=cmd, note=note,
+                  **({"m": BATTLE_MONTH[nm]} if nm in BATTLE_MONTH else {})))
+# 长城（明长城按镇分段）：线状条目，c = road、sub = wall，y 为始筑年份（此前的节点不画），yt 是年表、说明框里的年份；
+# geo 可以是多段，注记锚点取最长的一段的中点
+for nm, mod, geo, note, y, yt in getattr(IM, "WALLS", []):
+    segs = geo if isinstance(geo[0][0], list) else [geo]
+    a = LineString(max(segs, key=lambda s: LineString(s).length)).interpolate(0.5, normalized=True)
+    add_item(dict(c="road", sub="wall", old=nm, mod=mod, note=note, geo=geo, anc=[round(a.x, 3), round(a.y, 3)], major=True, y=y, yt=yt))
 for nm, mod, lo, la, note in IM.PASSES:
     add_item(dict(c="pass", old=nm, mod=mod, lon=lo, lat=la, note=note))
 EVENT_END = getattr(IM, "EVENT_END", {})
 for nm, mod, lo, la, y, yt, note in IM.EVENTS:
     d = dict(c="event", old=nm, mod=mod, lon=lo, lat=la, y=y, yt=yt, note=note)
+    if nm in EVENT_MONTH: d["m"] = EVENT_MONTH[nm]
     if nm in EVENT_END: d["y1"] = EVENT_END[nm]
     add_item(d)
 for nm, lo, la, y0, y1, note in IM.PEOPLES:
@@ -422,12 +456,24 @@ for nm, lo, la, y0, y1, note in IM.PEOPLES:
 for it in ITEMS:
     if "lon" in it: assert LON0 <= it["lon"] <= LON1 and LAT0 <= it["lat"] <= LAT1, ("条目在全图范围外", it["old"])
 
-# 行军路线：每条一组 [经, 纬, 到达年, 地名]，前端按节点年份画出已走过的一段
+# 行军路线：每条一组 [经, 纬, 到达年, 地名]，前端拿各点的到达时间与节点时间比，画出已走过的一段。页面按年 + 月计时，
+# 年末节点的时间是「次年初」：整数到达年写进 GEO 时换成年中（年 + 0.5），各点归哪个节点与按年的卷相同
 ROUTES = []
 for R in getattr(IM, "ROUTES", []):
     pts = [list(p) for p in R["pts"]]
-    it = add_item(dict(c="route", old=R["name"], mod=R["mod"], note=R["note"], y=pts[0][2], y1=pts[-1][2],
-                       yt=R.get("yt", f"{pts[0][2]}—{pts[-1][2]}"), anc=pts[len(pts) // 2][:2]))
+    a, b = pts[0][2], pts[-1][2]
+    if isinstance(a, int) and isinstance(b, int):
+        tm = dict(y=a, y1=b)
+    else:                                  # 按月的节点附近，到达时间写小数年 y + (月 - 0.5) / 12；条目改记年 + 月，年份栏照 yt
+        assert isinstance(a, float) and isinstance(b, float) and "yt" in R, ("路线首末点要同为小数年，并写 yt", R["name"])
+        ym = lambda f: (math.floor(f), min(12, int((f - math.floor(f)) * 12) + 1))
+        (ya, ma), (yb, mb) = ym(a), ym(b)
+        tm = dict(y=ya, m=ma, y1=yb, m1=mb)
+    it = add_item(dict(c="route", old=R["name"], mod=R["mod"], note=R["note"], **tm,
+                       yt=R.get("yt", f"{a}—{b}"), anc=pts[len(pts) // 2][:2]))
+    for p in pts:
+        if isinstance(p[2], int):
+            p[2] = p[2] + 0.5
     ROUTES.append(dict(it=it, pts=pts))
 
 # 重要地域（燕云十六州）：m 是成员点（含 extra），各分区的 m 与 line（画不画分界线）。范围线、分界线与注记由统一引擎
@@ -450,7 +496,8 @@ SEAS = [[n, lo, la, lv] for n, lo, la, lv in getattr(IM, "SEAS", [])]
 GEO = dict(land=LAND_OUT, prov=PROV, border=BORDER, rivers=RIV_OUT, lakes=LAKES, canals=CAN, deserts=DES,
            snaps=OUTSN, regions=REG_OUT, routes=ROUTES, seas=SEAS, ext=[LON0, LON1, LAT0, LAT1], base=list(C.BASE_EXTENT), proj=list(C.PROJ))
 UOUT = [dict(k=u["k"], n=u["n"], kind=u["kind"], note=u["note"]) for i, u in enumerate(UNITS)]
-SOUT = [dict(id=s["id"], n=s["n"], mod=s["mod"], lon=s["lon"], lat=s["lat"], t=s["t"], **({"nm": s["names"]} if s["names"] else {})) for s in SEEDS]
+SOUT = [dict(id=s["id"], n=s["n"], mod=s["mod"], lon=s["lon"], lat=s["lat"], t=s["t"], **({"nm": s["names"]} if s["names"] else {}),
+             **({"a": s["a"]} if "a" in s else {})) for s in SEEDS]
 DATA = dict(units=UOUT, seeds=SOUT, items=ITEMS)
 C.BUILD.mkdir(exist_ok=True)
 json.dump(GEO, open(C.BUILD / "geo.json", "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))

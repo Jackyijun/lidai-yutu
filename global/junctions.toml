@@ -88,5 +88,5 @@ note = "第 8 步元明卷：以宋元卷为准，元明卷 1279 年节点在宋
 [[gap]]
 after = "yuanming"
 before = "minguo-xinzhongguo"
-years = [1368, 1911]
-plan = "元明卷明代（第 8 步第 2 批，1368—1644）、清卷 qing（第 3—5 批）"
+years = [1644, 1911]
+plan = "清卷 qing（第 8 步第 3—5 批）；1644 年节点与元明卷共用，以清卷为准"

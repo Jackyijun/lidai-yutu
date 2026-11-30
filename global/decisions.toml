@@ -34,6 +34,9 @@ split = [
   "suitang:汉州",        # 同上
   "liangjin-nanbeichao:汾州",  # 两晋卷 581、隋唐卷隋初改标介州（2026-11-23）后会经「介州」并入 29 km 外的介休，仍分两组
   "suitang:汾州",        # 同上
+  "minguo-xinzhongguo:铁原",     # 元明卷铁圆 1369 年起名铁原、溪州明代名永顺、伊斯克尔 1587 年起名托博尔斯克，会把民国卷的铁原（旧邑）、
+  "minguo-xinzhongguo:永顺",     # 永顺（今县城）、托博尔斯克并进前代的一组，城址各相距 7—17 km，三个已发布的 ID 也会丢；仍分两组
+  "minguo-xinzhongguo:托博尔斯克", # （2026-11-29，元明清第 2 批）
 ]
 merge = [
   ["qinhan:单于庭（漠南）", "qinhan:i:单于庭（漠南）"],   # 拆出后两者仍是一处
@@ -193,6 +196,26 @@ merge = [
 "minguo-xinzhongguo:福冈" = "福冈"                              # 自动取名为「博多」
 "liangjin-nanbeichao:号室" = "号室"                             # 自动取名为「渤海东境」
 "songyuan:平泉" = "平泉（日本岩手平泉）"                                # 自动取名为「平泉」
+"liangjin-nanbeichao:摩揭陀" = "摩揭陀"                          # 元明卷第 2 批（2026-11-29）起自动取名为「巴特那」；以下各条同批钉回
+"minguo-xinzhongguo:新库兹涅茨克" = "新库兹涅茨克"                  # 自动取名为「库兹涅茨克」
+"minguo-xinzhongguo:马六甲" = "马六甲"                              # 自动取名为「满剌加」
+"minguo-xinzhongguo:叙永" = "叙永"                                  # 自动取名为「永宁」
+"minguo-xinzhongguo:郧县" = "郧县"                                  # 自动取名为「郧阳」
+"minguo-xinzhongguo:宁武" = "宁武"                                  # 自动取名为「宁武关」
+"minguo-xinzhongguo:南平" = "南平"                                  # 自动取名为「延平」
+"minguo-xinzhongguo:鹿儿岛" = "鹿儿岛"                              # 自动取名为「萨摩」
+"minguo-xinzhongguo:会宁·朝鲜" = "会宁（朝鲜会宁）"                  # 自动取名为「会宁（朝鲜咸镜北道会宁）」
+"liangjin-nanbeichao:鄂州" = "鄂州"                                 # 自动取名为「武昌」（武汉武昌），原来的「武昌」（湖北鄂州）因此改名
+"qinhan:武昌" = "武昌"                                              # 秦汉至两晋的武昌（湖北鄂州），同上
+
+[places.alias]
+# 两个已发布的组被新加的卷连成一处时只能留一个 ID，丢掉的 ID 记在这里（旧 ID = 现在那一组里任一条），
+# 写进 places.jsonl 的 alias，页面深链接照旧认得（core/web/assemble.py 的 place_alias）（2026-11-29，元明卷第 2 批）
+"蓟" = "qinhan:广阳郡"                                              # 蓟与北京（民国卷）并为「北京」
+"开县" = "minguo-xinzhongguo:开县"                                  # 并入「开州」
+"开原" = "minguo-xinzhongguo:开原"                                  # 并入「咸州」
+"狼林" = "suitang:狼林"                                            # 并入「江界」
+"南巫里" = "yuanming:南巫里"                                        # 元明卷第 1 批的南巫里与民国卷的亚齐并为「亚齐」
 
 
 # ================================================================ 地点：人工定组
@@ -416,7 +439,7 @@ sites = [{lon = 127.18, lat = 37.48, note = "新罗汉山州、汉州治所（�
 
 [[place]]
 id = "汉城"
-refs = ["songyuan:汉州·新罗", "minguo-xinzhongguo:i:京城（朝鲜总督府）", "minguo-xinzhongguo:i:汉城（美军政厅）", "minguo-xinzhongguo:i:汉城（大韩民国）", "minguo-xinzhongguo:汉城"]
+refs = ["songyuan:汉州·新罗", "yuanming:i:汉城", "minguo-xinzhongguo:i:京城（朝鲜总督府）", "minguo-xinzhongguo:i:汉城（美军政厅）", "minguo-xinzhongguo:i:汉城（大韩民国）", "minguo-xinzhongguo:汉城"]
 mod = "韩国首尔"
 sites = [{lon = 126.98, lat = 37.57, note = "高丽杨州、南京，朝鲜汉阳、汉城，今首尔"}]
 
@@ -925,6 +948,17 @@ mod = "陕西宝鸡"
 sites = [{lon = 107.15, lat = 34.37, note = "陈仓，757 年改名宝鸡；今陈仓区虢镇是另一处"}]
 
 
+[[place]]
+id = "万丹"
+anchor = "minguo-xinzhongguo:万丹"
+sites = [{lon = 106.15, lat = -6.03, to = 1812, note = "万丹旧城（Banten Lama）"}, {lon = 106.15, lat = -6.12, from = 1813, note = "西冷（今万丹省省会）"}]
+
+[[place]]
+id = "巴达维亚"
+anchor = "minguo-xinzhongguo:巴达维亚"
+sites = [{lon = 106.81, lat = -6.13, to = 1808, note = "巽他加拉巴、查雅加达，1619 年起荷兰人的巴达维亚城（今雅加达老城区）"}, {lon = 106.85, lat = -6.21, from = 1809, note = "19 世纪初起城市中心南移韦尔特夫雷登（今雅加达中心）"}]
+
+
 # ================================================================ 政权
 
 [polities]
@@ -946,6 +980,11 @@ merge = [
   ["qinhan:濊貊", "liangjin-nanbeichao:濊貊"],                        # 朝鲜半岛东部的濊、貊诸部；两晋卷 280—369 年的春川一带
 ]
 
+# 同名、前后两卷首尾相接，却不是同一政权的，不按同名合并（每组两个）
+separate = [
+  ["yuanming:朝鲜", "minguo-xinzhongguo:朝鲜"],                       # 李氏朝鲜（1392—1910）与日据朝鲜（1910—1945）
+]
+
 # 全局 ID。同名政权的取名原则：统一王朝与南北朝诸朝用本名，同名的先秦诸侯国、十国政权加卷名
 [polities.id]
 "tangsong:安西" = "安西"            # 第 8 步隋唐卷延到 755 年后，隋唐卷的「安西都护府」节点更多，钉回原 ID
@@ -962,6 +1001,17 @@ merge = [
 "songyuan:六谷部" = "凉州六谷部"
 "hanmosanguo:汉" = "东汉"                     # 秦汉卷并入后含西汉，ID 仍用汉末卷首发时的「东汉」，深链接不变
 "hanmosanguo:韩遂" = "韩遂·马腾"
+# 第 8 步元明卷明代的布政司与元的行省、唐宋卷的福建、秦汉卷的郡同名，已发布的 ID 钉回原卷（2026-11-29，元明清第 2 批）
+"songyuan:云南" = "云南"
+"songyuan:湖广" = "湖广"
+"yuanming:四川" = "四川"
+"yuanming:陕西" = "陕西"
+"tangsong:福建" = "福建"
+"qinhan:河南" = "河南"
+"qinhan:辽东" = "辽东"
+"qinhan:朝鲜" = "朝鲜"
+"yuanming:奥斯曼" = "奥斯曼帝国"                  # 第 1 批与民国卷的奥斯曼帝国首尾相接合并，取民国卷的名字；明代节点加进来后元明卷节点多，钉回
+"yuanming:朝鲜" = "朝鲜王朝"                    # 与秦汉卷的古朝鲜同名
 
 
 # ================================================================ 山川
@@ -1024,6 +1074,15 @@ by_era = [
   "北庭|北庭",              # 隋唐卷为都护府 Beiting Protectorate（745 年起兼节度）；唐宋卷为节度 Beiting
   "river:长江|江",          # 春秋、战国作 Jiang（先秦专名「江」），此后作 Yangtze
   "river:黄河|河",          # 同上：He / Yellow River
+  "马杜赖|马杜赖",          # 元明 Madurai（潘地亚、马八儿的都城），民国 Madura（殖民时期写法）
+  "顺化|顺化",              # 元明 Thuận Hóa（陈朝顺州、化州合称），民国 Huế
+  "北大年|北大年",          # 元明 Patani（北大年苏丹国），民国 Pattani（今泰国府名）
+  "巴达维亚|雅加达",        # 元明 Jakarta，民国 Djakarta（当时的拼法）
+  "卢龙塞|喜峰口",          # 元明为关隘 Xifeng Pass，民国为城镇 Xifengkou
+  "江界|江界",              # 元明照朝鲜王朝用新罗马字 Ganggye，民国照当时通行写法 Kanggye
+  "汉城|汉城",              # 元明 Hanseong（朝鲜王朝的汉城），民国 Seoul
+  "会宁（朝鲜会宁）|会宁",  # 元明 Hoeryeong，民国 Hoeryong（同江界）
+  "荷兰|荷兰",              # 元明 Dutch Republic（尼德兰联省共和国），民国 Netherlands
 ]
 
 [glossary.unify]

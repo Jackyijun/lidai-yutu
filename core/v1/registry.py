@@ -583,8 +583,32 @@ def build_places(B, dec):
                 x = min(site_for(sites, a, b), key=lambda x: km(c["ll"], (x["lon"], x["lat"])))
                 corrections.append((pid, c, a, b, x))
     dup_check(places, "地点", "places")
+    # 两个已发布的组连成一处时丢掉的 ID（[places.alias]）：记进那一组的 alias，页面深链接照旧认得（core/web/assemble.py）
+    for old, ref in dec.get("places", {}).get("alias", {}).items():
+        rec = next((r for r in places if ref in r["refs"]), None)
+        if rec is None:
+            sys.exit(f"[places.alias] {old}：没有引用 {ref} 的地点")
+        if old in by_id:
+            sys.exit(f"[places.alias] {old} 仍是现有地点的 ID，不必另记")
+        rec.setdefault("alias", []).append(old)
     places.sort(key=lambda r: (r["lon"], r["lat"], r["id"]))
     return places, review, cands, corrections
+
+
+def published_ids(places, polities, physical):
+    """已发布的全局 ID 不改（FORMAT.md）：与 git HEAD 里的三张全局表比，丢了的 ID 报出来停下。
+    改名的在 decisions.toml 的 [places.id]、[polities.id]、[physical.id] 钉回；两组连成一处的地点记进 [places.alias]"""
+    import subprocess
+    lost = []
+    for name, rows in (("places", places), ("polities", polities), ("physical", physical)):
+        try:
+            old = subprocess.run(["git", "show", f"HEAD:global/{name}.jsonl"], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+        except (OSError, subprocess.CalledProcessError):
+            return                        # 不在 git 仓库里（或还没有发布过）：不核对
+        now = {r["id"] for r in rows} | {a for r in rows for a in r.get("alias", [])}
+        lost += [f"{name}:{json.loads(l)['id']}" for l in old.splitlines() if l.strip() and json.loads(l)["id"] not in now]
+    if lost:
+        sys.exit("已发布的全局 ID 丢了（钉回或记进 [places.alias]，见 core/v1/FORMAT.md）：" + "、".join(lost))
 
 
 # ---------------------------------------------------------------- 政权
@@ -614,12 +638,17 @@ def build_polities(B, dec):
             by_name[c["key"]].append(i)
     flagged = []
     order = {s: k for k, s in enumerate(ERAS)}
+    apart = {frozenset(g) for g in dec.get("polities", {}).get("separate", [])}   # 同名、前后相接却不是同一政权的
+    refs_all = {c["ref"] for c in cands}
+    for g in apart:
+        if len(g) != 2 or not g <= refs_all:
+            sys.exit(f"decisions.toml [polities] separate 的一组要恰好两条、都是现有的引用：{sorted(g)}")
     for name, idx in by_name.items():
         idx = sorted(set(idx), key=lambda i: (order[cands[i]["era"]], i))
         for a_i, a in enumerate(idx):
             for b_ in idx[a_i + 1:]:
                 A, Bc = cands[a], cands[b_]
-                if A["era"] == Bc["era"] or not A["rng"] or not Bc["rng"]:
+                if A["era"] == Bc["era"] or not A["rng"] or not Bc["rng"] or frozenset((A["ref"], Bc["ref"])) in apart:
                     continue
                 first, second = (A, Bc) if A["rng"][0] <= Bc["rng"][0] else (Bc, A)
                 gap = (second["rng"][0] - first["rng"][1]) / 12
@@ -928,6 +957,7 @@ def main():
     engine_geometry(B, coords)
     polities, flagged, colors_review, en_review, po_cands = build_polities(B, dec)
     physical, phys_review, ph_cands = build_physical(B, dec)
+    published_ids(places, polities, physical)
     write_jsonl(GLOBAL / "places.jsonl", places)
     write_jsonl(GLOBAL / "polities.jsonl", polities)
     write_jsonl(GLOBAL / "physical.jsonl", physical)

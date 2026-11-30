@@ -1,4 +1,4 @@
-# 时间轴短标题（《规范-页面》第六节「时间轴」）：每个节点一行，节点 = 年份。中文不超过 5 字，英文尽量不超过 18 个字母。
+# 时间轴短标题（《规范-页面》第六节「时间轴」）：每个节点一行，节点 = 年份（按月的节点写「年份.月」，如 1644.3）。中文不超过 5 字，英文尽量不超过 18 个字母。
 # 由 core/v1/overlay.py 并入 v1 数据；改完重新运行 python run.py --v1 --web。1279 年衔接节点照宋元卷。
 节点	标题	短标题	英文
 1279	崖山海战·元一统	崖山海战	Yamen
@@ -12,3 +12,27 @@
 1358	红巾三路北伐	三路北伐	Red Turbans north
 1363	鄱阳湖之战	鄱阳湖之战	Lake Poyang
 1368	明朝建立·元帝北走	明朝建立	Ming founded
+1372	岭北之战	岭北之战	Lingbei
+1382	平定云南	平定云南	Yunnan taken
+1388	捕鱼儿海之战	捕鱼儿海	Buir Lake
+1402	靖难之役·安卡拉之战	靖难之役	Jingnan war
+1410	郑和下西洋·永乐北征	永乐北征	Yongle campaigns
+1424	迁都北京·永乐崩	迁都北京	Move to Beijing
+1435	弃交趾·郑和末航	弃交趾	Jiaozhi given up
+1449	土木之变	土木之变	Tumu
+1457	夺门之变·君士坦丁堡陷落	夺门之变	Duomen coup
+1480	河套之失·乌格拉河	河套之失	Ordos lost
+1517	应州之役·葡人东来	应州之役	Yingzhou
+1541	莫氏降附·弃哈密	莫氏降附	Mạc submit
+1556	庚戌之变·嘉靖倭患	嘉靖倭患	Wokou raids
+1571	俺答封贡	俺答封贡	Altan's tribute
+1584	一条鞭法·努尔哈赤起兵	努尔哈赤	Nurhaci rises
+1592	壬辰倭乱·宁夏之役	壬辰倭乱	Imjin War
+1600	露梁海战·播州之役	播州之役	Bozhou
+1616	后金建国	后金建国	Later Jin
+1622	萨尔浒·辽沈之失	辽沈之失	Liaodong lost
+1629	宁远之战·己巳之变	己巳之变	Jisi raid
+1637	大清建号·朝鲜降清	大清建号	Qing proclaimed
+1643	松锦之战·闯献纵横	松锦之战	Song–Jin
+1644.3	甲申之变	甲申之变	Fall of Beijing
+1644	甲申之变·清军入关	清军入关	Qing in Beijing

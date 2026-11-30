@@ -204,7 +204,7 @@ def apply_shorts(slug, b):
     n = 0
     for nd in b["nodes"]:
         y, m = nd["t"] // 12, nd["t"] % 12 + 1
-        key = f"{y}.{m}" if b["time"] == "month" else str(y)
+        key = f"{y}.{m}" if b["time"] == "month" or nd.get("tp") == "m" else str(y)   # 按年的卷里个别按月的节点（元明卷 1644.3）也写「年.月」
         r = rows.get(key)
         if r and r["短标题"].strip():
             nd["short"] = r["短标题"].strip()

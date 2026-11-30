@@ -1,293 +1,1086 @@
 {
+ "battle:东昌之战": {
+  "old": "Battle of Dongchang",
+  "mod": "Liaocheng, Shandong",
+  "sides": "Jianwen court defeated Yan",
+  "cmd": "Sheng Yong and Tie Xuan vs. Zhu Di",
+  "yt": "12th month, 1400",
+  "note": "Sheng Yong drew up his army with its back to the city and met the enemy with firearms and poisoned crossbow bolts. The Yan general Zhang Yu was killed, and Zhu Di broke out and fell back to Beiping. It was the southern army's greatest victory of the Jingnan campaign."
+ },
  "battle:两都之战": {
   "cmd": "El Temür vs. Wangchan and Dawlat Shah",
   "mod": "around Juyong Pass, Yanqing, Beijing",
   "old": "War of the Two Capitals",
   "sides": "Dadu defeated Shangdu",
-  "yt": "9th–10th month, 1328"
+  "yt": "9th–10th month, 1328",
+  "note": "After the death of the Taiding Emperor, El Temür enthroned Tugh Temür at Dadu, while the princes at Shangdu enthroned Ragibagh. The two sides fought for more than a month around Juyong Pass, Gubeikou and Zijing Pass; Öljei Temür, Prince of Qi, came from Liaodong and attacked Shangdu, Dawlat Shah came out and surrendered, and Ragibagh disappeared."
+ },
+ "battle:乌格拉河对峙": {
+  "old": "Great Stand on the Ugra River",
+  "mod": "Ugra River, Kaluga Oblast, Russia",
+  "sides": "Russia held (the Great Horde khan withdrew)",
+  "cmd": "Ivan III vs. Akhmat",
+  "yt": "9th–10th month, 1480",
+  "note": "Akhmat, khan of the Great Horde, marched north and faced the Muscovite army across the Ugra River for more than a month. The Lithuanian reinforcements did not arrive; when winter set in Akhmat withdrew, and he was killed the next year. Rus' was thereby freed from Golden Horde rule."
  },
  "battle:佩莱卡农之战": {
   "cmd": "Orhan vs. Andronikos III",
   "mod": "near Gebze, Kocaeli, Turkey",
   "old": "Battle of Pelekanon",
   "sides": "Ottomans defeated Byzantium",
-  "yt": "5th month, 1329"
+  "yt": "5th month, 1329",
+  "note": "The Byzantine emperor Andronikos III led a relief army in person to save Nicaea, but was defeated and wounded by Orhan. Byzantium never again had the strength to campaign in Asia Minor, and Nicaea fell in 1331 and Nicomedia in 1337."
+ },
+ "battle:关原之战": {
+  "old": "Battle of Sekigahara",
+  "mod": "Sekigahara, Gifu, Japan",
+  "sides": "The Eastern Army defeated the Western Army",
+  "cmd": "Tokugawa Ieyasu vs. Ishida Mitsunari",
+  "yt": "9th month, 1600",
+  "note": "After the death of Toyotomi Hideyoshi, Tokugawa Ieyasu led the Eastern Army against Ishida Mitsunari's Western Army in a decisive battle at Sekigahara. Kobayakawa Hideaki changed sides on the battlefield and the Western Army was crushed. Tokugawa Ieyasu thereby took control of the whole country, and in 1603 he founded the Edo shogunate."
+ },
+ "battle:勒班陀海战": {
+  "old": "Battle of Lepanto",
+  "mod": "mouth of the Gulf of Patras, near the Echinades, Greece",
+  "sides": "Holy League defeated the Ottomans",
+  "cmd": "Don John of Austria vs. Ali Pasha",
+  "yt": "9th month, 1571",
+  "note": "The fleet of the Holy League, formed by Spain, Venice, the Papacy and others, crushed the Ottoman fleet at Lepanto. But the Ottomans rebuilt their navy the very next year, and Cyprus remained Ottoman."
+ },
+ "battle:北京保卫战": {
+  "old": "Defense of Beijing",
+  "mod": "Desheng Gate, Beijing",
+  "sides": "Ming defeated the Oirats",
+  "cmd": "Yu Qian and Shi Heng vs. Esen",
+  "yt": "10th month, 1449",
+  "note": "Taking Emperor Yingzong with him, Esen broke in through Zijing Pass and closed on Beijing. Yu Qian sent his generals to draw up their troops outside the nine gates and drove back the Oirats at the Desheng Gate, the Xizhi Gate and elsewhere; five days later Esen withdrew beyond the frontier."
+ },
+ "battle:卒洞之战": {
+  "old": "Battle of Tốt Động",
+  "mod": "southwest of Hanoi, Vietnam (location disputed)",
+  "sides": "Lê Lợi defeated Ming",
+  "cmd": "Lê Lợi vs. Wang Tong",
+  "yt": "10th month, 1426",
+  "note": "Wang Tong led the Ming army out of Đông Quan to give battle and was ambushed and badly defeated between Tốt Động and Chúc Động. The Minister of War Chen Qia was killed, and Wang Tong fell back to hold Đông Quan."
+ },
+ "battle:南汉山城之战": {
+  "old": "Siege of Namhansanseong",
+  "mod": "Namhansanseong, Gwangju, Gyeonggi, South Korea",
+  "sides": "Qing defeated Joseon",
+  "cmd": "Hong Taiji vs. King Injo",
+  "yt": "12th month, 1636 – 1st month, 1637",
+  "note": "Hong Taiji crossed the Yalu River in person with more than 100,000 men and reached Hanseong in a little over ten days. King Injo withdrew to hold Namhansanseong, where he was besieged for more than forty days; on the 30th day of the 1st month he came out of the fortress and surrendered to Hong Taiji at Samjeondo."
  },
  "battle:占城之役": {
   "cmd": "Sogetu vs. Indravarman V",
   "mod": "around Quy Nhơn, Gia Lai, Vietnam",
   "old": "Champa campaign",
   "sides": "Yuan defeated Champa",
-  "yt": "1st month, 1283"
+  "yt": "1st month, 1283",
+  "note": "In the winter of 1282 Sogetu led an army across the sea from Guangzhou, and in the 1st month of 1283 he stormed the wooden fort on the coast of Champa. The king withdrew into the mountains and kept up the resistance, and the Yuan army could not subdue him; in 1284 it went north to join Toghon in the attack on Annam. In the end the campaign gained nothing."
  },
  "battle:卡法之围": {
   "cmd": "Jani Beg vs. the Genoese of Caffa",
   "mod": "Feodosia, Crimea, Ukraine",
   "old": "Siege of Caffa",
   "sides": "The Genoese held Caffa",
-  "yt": "1346"
+  "yt": "1346",
+  "note": "Jani Beg, khan of the Golden Horde, besieged Caffa, the Genoese trading post. Plague broke out in his army, and his troops are said to have hurled the bodies of the dead into the city. The khan's army lifted the siege, and when the Genoese merchant ships sailed home the Black Death went with them into the Mediterranean and Europe."
+ },
+ "battle:古勒山之战": {
+  "old": "Battle of Gure Mountain",
+  "mod": "around Gulou, Xinbin, Liaoning",
+  "sides": "Jianzhou defeated the nine-tribe coalition",
+  "cmd": "Nurhaci vs. Bujai and others",
+  "yt": "9th month, 1593",
+  "note": "Thirty thousand men of nine tribes, among them the Yehe, Hada, Ula, Hoifa and the Mongol Khorchin, attacked Jianzhou together. Nurhaci met them from a strong position on Gure Mountain and killed Bujai, beile of the Yehe; the coalition broke, and Jianzhou thereby became the dominant power among the Jurchens."
+ },
+ "battle:台州之战": {
+  "old": "Battle of Taizhou",
+  "mod": "Linhai, Zhejiang",
+  "sides": "Ming defeated the wokou",
+  "cmd": "Qi Jiguang vs. the wokou",
+  "yt": "4th–5th month, 1561",
+  "note": "The wokou invaded Taizhou in force. Qi Jiguang led the Qi Family Army, fighting in the \"mandarin duck formation\", at Huajie, Shangfengling, Changsha and elsewhere, and within a month won nine battles out of nine; the wokou menace in eastern Zhejiang was largely put down."
+ },
+ "battle:君士坦丁堡之战": {
+  "old": "Fall of Constantinople",
+  "mod": "Istanbul, Turkey",
+  "sides": "Ottomans defeated Byzantium (city fell)",
+  "cmd": "Mehmed II vs. Constantine XI",
+  "yt": "2nd–4th month, 1453",
+  "note": "Mehmed II bombarded the city with great cannon for more than fifty days and had ships dragged overland into the Golden Horn. In the 4th month his troops broke in; the last emperor, Constantine XI, was killed, and the Byzantine Empire came to an end."
+ },
+ "battle:喀山之战": {
+  "old": "Siege of Kazan",
+  "mod": "Kazan, Tatarstan, Russia",
+  "sides": "Russia defeated the Khanate of Kazan (city fell)",
+  "cmd": "Ivan IV vs. Yadegar Mokhammad",
+  "yt": "9th month, 1552",
+  "note": "Ivan IV besieged Kazan with a great army, dug mines to blow open the walls and stormed the city. The Khanate of Kazan came to an end, and the middle Volga passed to Russia."
+ },
+ "battle:土木堡之战": {
+  "old": "Battle of Tumu Fortress",
+  "mod": "Tumu, Huailai, Hebei",
+  "sides": "Oirats defeated Ming",
+  "cmd": "Esen vs. Wang Zhen and Emperor Yingzong",
+  "yt": "8th month, 1449",
+  "note": "Emperor Yingzong took the field in person. At Datong he learned that his vanguard had been destroyed and turned back; on the 14th day of the 8th month Esen caught up with him at Tumu Fortress. The Ming army was short of water, and on the 15th the Oirats feigned a truce and then attacked. The Ming army was routed and Emperor Yingzong was captured; Wang Zhen, Zhang Fu, Duke of Ying, and several dozen other high officials were killed."
+ },
+ "battle:坎努阿之战": {
+  "old": "Battle of Khanwa",
+  "mod": "Khanwa, Rajasthan, India",
+  "sides": "Babur defeated the Rajput coalition",
+  "cmd": "Babur vs. Rana Sanga",
+  "yt": "2nd month, 1527",
+  "note": "Rana Sanga of Mewar led an allied army of Rajput kings against Babur. Once again Babur won with his wagon laager and cannon, and the Mughals gained a firm foothold in northern India."
  },
  "battle:塔儿湾之战": {
   "cmd": "Xu Da and Chang Yuchun vs. Toyin Temür",
   "mod": "east of Luoyang, Henan",
   "old": "Battle of Ta'erwan",
   "sides": "Ming defeated Yuan",
-  "yt": "4th month, 1368"
+  "yt": "4th month, 1368",
+  "note": "Turning west on its northern expedition, the Ming army crushed the Yuan general Toyin Temür at Ta'erwan east of Luoyang, and the prefectures of Henan surrendered to Ming one after another."
+ },
+ "battle:塔利科塔之战": {
+  "old": "Battle of Talikota",
+  "mod": "Talikota, Karnataka, India",
+  "sides": "Deccan sultanates defeated Vijayanagara",
+  "cmd": "Ali Adil Shah, Hussain Nizam Shah and others vs. Rama Raya",
+  "yt": "12th month, 1564 (January 1565)",
+  "note": "The allied armies of four sultanates, Bijapur, Ahmadnagar, Golconda and Bidar, crushed Vijayanagara by the Krishna River. The regent Rama Raya was killed, and the capital, Vijayanagara, was burned and plundered for half a year and then abandoned."
  },
  "battle:士麦那十字军": {
   "cmd": "Combined fleet of the Hospitallers, Venice and Cyprus vs. Umur Bey",
   "mod": "İzmir, Turkey",
   "old": "Smyrniote crusade",
   "sides": "Crusaders defeated Aydın (fort fell)",
-  "yt": "9th month, 1344"
+  "yt": "9th month, 1344",
+  "note": "The fleet of the \"Holy League\" organized by the pope seized the harbor fortress of Smyrna, which the League garrisoned (from 1374 the Knights Hospitaller alone were responsible for it); Umur Bey was killed attacking the fortress in 1348."
+ },
+ "battle:多邦城之战": {
+  "old": "Battle of Đa Bang",
+  "mod": "northwest of Hanoi, Vietnam (location disputed)",
+  "sides": "Ming defeated the Hồ dynasty (city fell)",
+  "cmd": "Zhang Fu and Mu Sheng vs. Hồ Nguyên Trừng",
+  "yt": "12th month, 1406",
+  "note": "The Ming army crossed the Phú Lương River and attacked the citadel of Đa Bang by night, scaring off the Hồ army's war elephants with firearms and lion masks. It took the citadel and followed up the victory by taking the eastern capital, Thăng Long, and the western capital, Thanh Hóa."
+ },
+ "battle:大凌河之战": {
+  "old": "Siege of Dalinghe",
+  "mod": "Linghai, Liaoning",
+  "sides": "Later Jin defeated Ming (city surrendered)",
+  "cmd": "Hong Taiji vs. Zu Dashou",
+  "yt": "8th–10th month, 1631",
+  "note": "Later Jin besieged the new city of Dalinghe for three months. Ming relief armies were beaten again and again, and when the food ran out the people in the city ate one another. Zu Dashou pretended to surrender and, once free, went back into Jinzhou."
+ },
+ "battle:大理之战": {
+  "old": "Battle of Dali",
+  "mod": "Dali, Yunnan",
+  "sides": "Ming defeated the Duan of Dali (city fell)",
+  "cmd": "Lan Yu and Mu Ying vs. Duan Shi",
+  "yt": "intercalary 2nd month, 1382",
+  "note": "The Ming army seized Xiaguan and stormed the city of Dali. The Duan family, hereditary governors-general of Dali for more than a hundred years, came to an end, and all of Yunnan passed to Ming."
+ },
+ "battle:大藤峡之战": {
+  "old": "Battle of Datengxia",
+  "mod": "Guiping, Guangxi",
+  "sides": "Ming defeated the Yao",
+  "cmd": "Han Yong and Zhao Fu vs. Hou Dagou",
+  "yt": "11th–12th month, 1465",
+  "note": "The Yao and Zhuang people of Datengxia had long held out in revolt in their mountain strongholds. Han Yong led an army of 160,000 against them by several routes, stormed Jiucenglou and other mountain stockades and captured Hou Dagou; he cut the rattan cable across the river and renamed Datengxia (\"Great Rattan Gorge\") Duantengxia (\"Severed Rattan Gorge\")."
+ },
+ "battle:大马士革之围": {
+  "old": "Siege of Damascus",
+  "mod": "Damascus, Syria",
+  "sides": "Timur defeated the Mamluks (city fell)",
+  "cmd": "Timur vs. Faraj",
+  "yt": "3rd month, 1401",
+  "note": "After taking Aleppo, Timur marched south. The Mamluk sultan Faraj came with an army to relieve Damascus but went back to Egypt; Damascus surrendered and was then burned and plundered, and its craftsmen were carried off to Samarkand."
  },
  "battle:太原之战": {
   "cmd": "Xu Da and Chang Yuchun vs. Köke Temür",
   "mod": "Taiyuan, Shanxi",
   "old": "Battle of Taiyuan",
   "sides": "Ming defeated Yuan (city fell)",
-  "yt": "12th month, 1368"
+  "yt": "12th month, 1368",
+  "note": "Köke Temür marched out to take Beiping, and Xu Da struck straight at Taiyuan while it was undefended. Köke Temür came back to relieve it, but the Ming army raided his camp at night and he fled north with eighteen horsemen; on the 1st day of the 12th month the Ming army took Taiyuan."
+ },
+ "battle:威宁海之战": {
+  "old": "Battle of Weininghai",
+  "mod": "Huangqihai, Qahar Right Front Banner, Inner Mongolia",
+  "sides": "Ming defeated the Tatars",
+  "cmd": "Wang Yue and Wang Zhi vs. the Mongol tribes",
+  "yt": "2nd month, 1480",
+  "note": "Wang Yue and the army supervisor Wang Zhi led 20,000 horsemen out through Gudian Pass, raced through wind and snow to Weininghai and fell on the Mongol encampment, killing and capturing many."
+ },
+ "battle:宁夏之役": {
+  "old": "Ningxia campaign",
+  "mod": "Yinchuan, Ningxia",
+  "sides": "Ming defeated Pubei",
+  "cmd": "Li Rusong, Xiao Ruxun and Ye Mengxiong vs. Pubei",
+  "yt": "2nd–9th month, 1592",
+  "note": "Pubei, a Mongol who had surrendered to Ming and had retired as vice regional commander of Ningxia, seized the city in revolt with his son Pu Cheng'en and allied himself with the Ordos. The Ming army besieged the city for months; in the 9th month it flooded the city with water from the Yellow River, the city fell, and Pubei burned himself to death."
+ },
+ "battle:宁武关之战": {
+  "old": "Battle of Ningwu Pass",
+  "mod": "Ningwu, Shanxi",
+  "sides": "Great Shun defeated Ming (city fell)",
+  "cmd": "Li Zicheng vs. Zhou Yuji",
+  "yt": "3rd month, 1644",
+  "note": "As the Great Shun army marched east, Zhou Yuji, regional commander of Shanxi, held Ningwu Pass and fought to the death. The city fell and Zhou Yuji was killed; Datong and Xuanfu surrendered to Great Shun soon after."
+ },
+ "battle:宁远之战": {
+  "old": "Battle of Ningyuan",
+  "mod": "Xingcheng, Liaoning",
+  "sides": "Ming defeated Later Jin",
+  "cmd": "Yuan Chonghuan vs. Nurhaci",
+  "yt": "1st month, 1626",
+  "note": "Nurhaci attacked the isolated city of Ningyuan with a host said to number 200,000. Yuan Chonghuan wrote an oath in his own blood to hold the city and bombarded the attackers with Western cannon (hongyi cannon). Later Jin attacked again and again without success and withdrew, and Nurhaci died of illness in the 8th month."
+ },
+ "battle:宁锦之战": {
+  "old": "Battle of Ning-Jin",
+  "mod": "Jinzhou, Liaoning",
+  "sides": "Ming defeated Later Jin",
+  "cmd": "Yuan Chonghuan and Zhao Shuaijiao vs. Hong Taiji",
+  "yt": "5th–6th month, 1627",
+  "note": "Hong Taiji besieged Jinzhou and sent a detachment against Ningyuan. With Yuan Chonghuan in command at Ningyuan and Zhao Shuaijiao holding Jinzhou, the Ming relied on strong walls and cannon to drive off Later Jin."
  },
  "battle:安丰之战": {
   "cmd": "Lü Zhen vs. Liu Futong",
   "mod": "Shou County, Anhui",
   "old": "Battle of Anfeng",
   "sides": "Zhang Shicheng defeated Song (city fell)",
-  "yt": "2nd month, 1363"
+  "yt": "2nd month, 1363",
+  "note": "Zhang Shicheng's general Lü Zhen stormed Anfeng and killed Liu Futong (the usual account; another holds that Liu Futong drowned with Han Lin'er at Guabu in 1366). Zhu Yuanzhang arrived with his army, drove off Lü Zhen, rescued Han Lin'er and settled him at Chuzhou."
+ },
+ "battle:安卡拉之战": {
+  "old": "Battle of Ankara",
+  "mod": "Çubuk plain, Ankara, Turkey",
+  "sides": "Timur defeated the Ottomans",
+  "cmd": "Timur vs. Bayezid I",
+  "yt": "6th month, 1402",
+  "note": "Timur and Bayezid I fought a decisive battle northeast of Ankara. In the Ottoman army the troops of the Anatolian beys and the Tatar cavalry changed sides on the battlefield; the Ottomans were crushed, and Bayezid was captured and died in captivity the next year."
+ },
+ "battle:定边之战": {
+  "old": "Battle of Dingbian",
+  "mod": "around Nanjian, Yunnan",
+  "sides": "Ming defeated Möng Mao",
+  "cmd": "Mu Ying vs. Si Lunfa",
+  "yt": "3rd month, 1388",
+  "note": "Si Lunfa attacked Dingbian with a host said to number 300,000 and more than a hundred elephants. Mu Ying had his hand cannon and rocket arrows fired in turn by successive ranks and crushed the elephant formation; Si Lunfa fled, and the next year he sent envoys to apologize."
+ },
+ "battle:尼科波利斯之战": {
+  "old": "Battle of Nicopolis",
+  "mod": "Nikopol, Bulgaria",
+  "sides": "Ottomans defeated the crusaders",
+  "cmd": "Bayezid I vs. Sigismund",
+  "yt": "8th month, 1396",
+  "note": "King Sigismund of Hungary led a crusade of French, Burgundian and other forces to besiege Nicopolis. The French knights charged ahead rashly and were wiped out, the allied army was crushed, and Sigismund escaped by boat."
+ },
+ "battle:屯门海战": {
+  "old": "Battle of Tunmen",
+  "mod": "around Nantou, Shenzhen, Guangdong",
+  "sides": "Ming defeated Portugal",
+  "cmd": "Wang Hong vs. the Portuguese fleet",
+  "yt": "1521",
+  "note": "The Portuguese had built a stockade around Tunmen and refused to leave. Wang Hong, vice commissioner for coastal defense, besieged them and burned their ships with fire ships; the Portuguese fled, and the Ming army captured their Frankish cannon (folangji) and copied them."
+ },
+ "battle:山海关之战": {
+  "old": "Battle of Shanhai Pass",
+  "mod": "Shanhaiguan, Qinhuangdao, Hebei",
+  "sides": "Qing and Wu Sangui defeated Great Shun",
+  "cmd": "Dorgon and Wu Sangui vs. Li Zicheng",
+  "yt": "4th month, 1644",
+  "note": "Wu Sangui brought the Qing army in through the pass. On the 22nd day of the 4th month they fought a fierce battle with Li Zicheng at Yipianshi and west of the Shi River; under cover of a sandstorm the Qing army charged in on the flank, the Great Shun army was routed, and Li Zicheng fell back to Beijing."
+ },
+ "battle:岭北之战": {
+  "old": "Battle of Lingbei",
+  "mod": "around the Tuul River, Mongolia",
+  "sides": "Northern Yuan defeated Ming",
+  "cmd": "Köke Temür and He Zongzhe vs. Xu Da",
+  "yt": "5th month, 1372",
+  "note": "In Hongwu 5 the Ming launched a northern expedition in three columns. The central column under Xu Da went out through Yanmen Pass and headed straight for Karakorum, and its vanguard under Lan Yu won a minor victory on the Tuul River; but in the 5th month, in Lingbei, it met the combined forces of Köke Temür and He Zongzhe. The Ming army was badly defeated, and tens of thousands were killed."
+ },
+ "battle:己巳之变": {
+  "old": "Jisi Incident",
+  "mod": "Guangqu Gate, Beijing",
+  "sides": "Later Jin raided the capital region and withdrew",
+  "cmd": "Hong Taiji vs. Yuan Chonghuan and Man Gui",
+  "yt": "10th–11th month, 1629",
+  "note": "Hong Taiji went around through Mongol territory, broke through the Great Wall at Longjing Pass and Da'an Pass, took Zunhua and headed straight for Beijing. Yuan Chonghuan hurried to the rescue and fought hard outside the Guangqu Gate, but the Chongzhen Emperor, taken in by an enemy ruse to sow distrust, had Yuan Chonghuan arrested and imprisoned. Later Jin plundered Yongping, Qian'an and other places and went home."
  },
  "battle:巴菲翁之战": {
   "cmd": "Osman I vs. George Mouzalon",
   "mod": "near İzmit, Turkey",
   "old": "Battle of Bapheus",
   "sides": "Ottomans defeated Byzantium",
-  "yt": "7th month, 1302"
+  "yt": "7th month, 1302",
+  "note": "Osman Bey routed a regular Byzantine army for the first time and his fame spread far. Turkish warriors from all over Anatolia flocked to join him, and the Bithynian countryside passed entirely to the Ottomans."
  },
  "battle:布尔萨之围": {
   "cmd": "Orhan vs. the Byzantine garrison",
   "mod": "Bursa, Turkey",
   "old": "Siege of Bursa",
   "sides": "Ottomans defeated Byzantium (city fell)",
-  "yt": "3rd month, 1326"
+  "yt": "3rd month, 1326",
+  "note": "The Ottomans blockaded Prusa for years. In 1326 the garrison surrendered the city, and Orhan made it his capital and renamed it Bursa."
  },
  "battle:布巴特之战": {
   "cmd": "Gajah Mada vs. Lingga Buana",
   "mod": "near Trowulan, East Java, Indonesia",
   "old": "Battle of Bubat",
   "sides": "Majapahit defeated Sunda",
-  "yt": "1357"
+  "yt": "1357",
+  "note": "The king of Sunda and his retinue escorted the princess to Majapahit for her wedding. The chief minister Gajah Mada demanded that she be handed over as tribute; the king of Sunda refused, and he was surrounded and killed by the Majapahit army at Bubat. The princess took her own life."
+ },
+ "battle:帕尼帕特之战": {
+  "old": "First Battle of Panipat",
+  "mod": "Panipat, Haryana, India",
+  "sides": "Babur defeated the Lodi dynasty",
+  "cmd": "Babur vs. Ibrahim Lodi",
+  "yt": "3rd month, 1526",
+  "note": "With a wagon laager and cannon Babur routed the great army of Ibrahim Lodi, and Ibrahim was killed. Babur entered Delhi and Agra and founded the Mughal Empire."
+ },
+ "battle:平壤之战": {
+  "old": "Siege of Pyongyang",
+  "mod": "Pyongyang, North Korea",
+  "sides": "Ming and Joseon defeated Japan (city fell)",
+  "cmd": "Li Rusong vs. Konishi Yukinaga",
+  "yt": "1st month, 1593",
+  "note": "Li Rusong, with 40,000 Ming troops, joined the Joseon army in surrounding Pyongyang and bombarded the city with cannon. He took it on the 8th day of the 1st month, and Konishi Yukinaga fled south across the Taedong River."
  },
  "battle:平江之战": {
   "cmd": "Xu Da and Chang Yuchun vs. Zhang Shicheng",
   "mod": "Suzhou, Jiangsu",
   "old": "Siege of Pingjiang",
   "sides": "Zhu Yuanzhang defeated Zhang Shicheng (city fell)",
-  "yt": "11th month, 1366 – 9th month, 1367"
+  "yt": "11th month, 1366 – 9th month, 1367",
+  "note": "Xu Da and Chang Yuchun besieged Pingjiang for ten months, building a long ring of siege works and raising towers mounted with cannon. In the 9th month they took the city; Zhang Shicheng was captured and taken to Yingtian, where he hanged himself."
+ },
+ "battle:平海卫之战": {
+  "old": "Battle of Pinghai Guard",
+  "mod": "Pinghai, Putian, Fujian",
+  "sides": "Ming defeated the wokou",
+  "cmd": "Qi Jiguang, Yu Dayou and Liu Xian vs. the wokou",
+  "yt": "4th month, 1563",
+  "note": "The wokou took the prefectural city of Xinghua Fu and then moved to hold Pinghai Guard. Qi Jiguang led the center, with Yu Dayou and Liu Xian commanding the left and right; attacking by three routes, they took more than 2,200 heads and recovered Xinghua."
+ },
+ "battle:广宁之战": {
+  "old": "Battle of Guangning",
+  "mod": "Beizhen, Liaoning",
+  "sides": "Later Jin defeated Ming (city fell)",
+  "cmd": "Nurhaci vs. Wang Huazhen and Xiong Tingbi",
+  "yt": "1st month, 1622",
+  "note": "Later Jin crossed the Liao River and defeated the Ming army at Pingyang Bridge. Wang Huazhen abandoned Guangning and fled west, and Xiong Tingbi fell back without a fight, escorting the refugees inside Shanhai Pass; all of Liaoxi was lost. Both men were later sentenced to death."
+ },
+ "battle:库利科沃之战": {
+  "old": "Battle of Kulikovo",
+  "mod": "Kulikovo Field, Tula Oblast, Russia",
+  "sides": "Moscow defeated the Golden Horde (Mamai)",
+  "cmd": "Dmitry Donskoy vs. Mamai",
+  "yt": "8th month, 1380",
+  "note": "Grand Prince Dmitry of Moscow, leading an allied army of the Rus' principalities, crushed Mamai, the strongman of the Golden Horde, on Kulikovo Field on the upper Don. It was the first great victory of Rus' over a Mongol army; even so, in 1382 Tokhtamysh burned Moscow, and Rus' went on paying tribute."
+ },
+ "battle:应州之战": {
+  "old": "Battle of Yingzhou",
+  "mod": "Ying County, Shanxi",
+  "sides": "Ming defeated the Tatars (comparable losses on both sides)",
+  "cmd": "the Zhengde Emperor and Wang Xun vs. Dayan Khan's forces",
+  "yt": "10th month, 1517",
+  "note": "Dayan Khan's forces raided across the frontier with 50,000 horsemen. The Zhengde Emperor came from Xuanfu in person, and after five days of hard fighting around Yingzhou the Mongols withdrew. The Ming court proclaimed a great victory, but in fact the losses on the two sides were about equal."
+ },
+ "battle:应昌之战": {
+  "old": "Battle of Yingchang",
+  "mod": "southwest of Dali Nur, Hexigten Banner, Inner Mongolia",
+  "sides": "Ming defeated Northern Yuan (city fell)",
+  "cmd": "Li Wenzhong vs. Ayushiridara",
+  "yt": "5th month, 1370",
+  "note": "Li Wenzhong marched north out of Juyong Pass to strike at Yingchang. Emperor Shun of Yuan had died of illness in the 4th month and the crown prince Ayushiridara fled north to Karakorum; the Ming army captured the emperor's grandson Maidiribala, along with consorts and palace women."
+ },
+ "battle:庚戌之变": {
+  "old": "Gengxu Incident",
+  "mod": "outside Anding Gate, Beijing",
+  "sides": "Altan raided the outskirts of Beijing and withdrew",
+  "cmd": "Altan vs. Qiu Luan and Ding Rukui",
+  "yt": "8th month, 1550",
+  "note": "Altan broke in through Gubeikou and came right up to the Anding Gate of Beijing. The Ming army shut the gates and would not fight; after plundering for eight days Altan withdrew by way of Gubeikou. The Minister of War Ding Rukui was thrown into prison and executed."
+ },
+ "battle:开封之战": {
+  "old": "Siege of Kaifeng",
+  "mod": "Kaifeng, Henan",
+  "sides": "Li Zicheng besieged the city (city destroyed)",
+  "cmd": "Li Zicheng vs. Gao Mingheng and the Prince of Zhou",
+  "yt": "2nd month, 1641 – 9th month, 1642",
+  "note": "Li Zicheng besieged Kaifeng three times. The third siege lasted five months, and countless people in the city starved to death. In the 9th month the Yellow River dikes were breached and the river flooded the city (accounts differ on whether the defenders or the rebels cut the dikes), and Kaifeng was almost entirely destroyed."
  },
  "battle:弘安之役": {
   "cmd": "Shōni Tsunesuke and others (regent Hōjō Tokimune) vs. Fan Wenhu, Hindu and Hong Da-gu",
   "mod": "Takashima, Matsuura, Nagasaki, Japan",
   "old": "Kōan campaign",
   "sides": "Japan defeated Yuan",
-  "yt": "6th–8th month, 1281"
+  "yt": "6th–8th month, 1281",
+  "note": "The Yuan Eastern Route Army was held up in Hakata Bay by the Japanese stone walls along the shore; it then joined the Jiangnan Army, and the two moved their anchorage to Takashima. On the 1st day of the 8th month a typhoon struck and more than half the ships sank; the survivors were killed or captured by the Japanese, and barely one or two in ten came back alive. The Japanese called this typhoon the kamikaze (\"divine wind\")."
  },
  "battle:征乃颜之战": {
   "cmd": "Kublai, Öz Temür and Li Ting vs. Nayan",
   "mod": "upper Liao River on the Inner Mongolia–Jilin border (location disputed)",
   "old": "Campaign against Nayan",
   "sides": "Yuan defeated Nayan",
-  "yt": "6th month, 1287"
+  "yt": "6th month, 1287",
+  "note": "Kublai came to the front in person in a litter borne by elephants and attacked from both sides with Mongol and Han troops. Nayan was defeated and captured, and was put to death without the shedding of blood, according to Mongol custom. Marco Polo also recorded this battle."
  },
  "battle:徐州之战": {
   "cmd": "Toqto'a vs. Zhima Li",
   "mod": "Xuzhou, Jiangsu",
   "old": "Battle of Xuzhou",
   "sides": "Yuan defeated the Red Turbans (city fell)",
-  "yt": "9th month, 1352"
+  "yt": "9th month, 1352",
+  "note": "The Right Chancellor Toqto'a led a great army in person and stormed Xuzhou. Zhima Li fled and was later killed; the Yuan army massacred the people of the city and renamed Xuzhou Wu'an Zhou."
+ },
+ "battle:德里之战": {
+  "old": "Battle of Delhi",
+  "mod": "Delhi, India",
+  "sides": "Timur defeated the Delhi Sultanate",
+  "cmd": "Timur vs. Mahmud Tughluq",
+  "yt": "11th month, 1398",
+  "note": "Timur crossed the Hindu Kush into India and routed the elephant army of the Tughluq dynasty outside Delhi. Entering the city, he let his troops massacre and plunder for several days, and he left with its craftsmen and treasure."
+ },
+ "battle:忽兰忽失温之战": {
+  "old": "Battle of Hulan Hushiwen",
+  "mod": "east of Ulaanbaatar, Mongolia",
+  "sides": "Ming defeated the Oirats",
+  "cmd": "Zhu Di vs. Mahmud, Taiping and Batu Bolad",
+  "yt": "6th month, 1414",
+  "note": "On his second personal campaign the Yongle Emperor fought a fierce battle with the three Oirat tribes at Hulan Hushiwen and crushed the Oirats with hand cannon; Mahmud and the others fled north."
  },
  "battle:扎瓦之战": {
   "cmd": "Mu'izz al-Din Husayn vs. Mas'ud",
   "mod": "around Torbat-e Heydarieh, Iran",
   "old": "Battle of Zava",
   "sides": "Kartids defeated the Sarbadars",
-  "yt": "6th month, 1342"
+  "yt": "6th month, 1342",
+  "note": "The Sarbadar army attacked Herat and was defeated by the Kartids near Zava, and the eastward expansion of the Sarbadars was checked."
+ },
+ "battle:捕鱼儿海之战": {
+  "old": "Battle of Buir Lake",
+  "mod": "Lake Buir, China–Mongolia border",
+  "sides": "Ming defeated Northern Yuan",
+  "cmd": "Lan Yu vs. Toghus Temür",
+  "yt": "4th month, 1388",
+  "note": "Lan Yu rode out from Daning with 150,000 horsemen and, by way of Qingzhou, took the Northern Yuan main camp by surprise under cover of a sandstorm. He captured Toghus Temür's second son Dibao Nu, consorts and princesses, and more than 70,000 officials and soldiers; Toghus Temür himself fled west with the crown prince Tianbao Nu and a few dozen horsemen."
+ },
+ "battle:捷列克河之战": {
+  "old": "Battle of the Terek River",
+  "mod": "Terek River, North Caucasus, Russia",
+  "sides": "Timur defeated the Golden Horde (Tokhtamysh)",
+  "cmd": "Timur vs. Tokhtamysh",
+  "yt": "3rd month, 1395",
+  "note": "On his second northern campaign against the Golden Horde, Timur crushed Tokhtamysh on the Terek River, then went north and burned Sarai, Hajji Tarkhan and other cities. The Golden Horde never recovered."
+ },
+ "battle:攀枝花之战": {
+  "old": "Battle of Panzhihua",
+  "mod": "around Yaoguan, Shidian, Yunnan",
+  "sides": "Ming defeated Toungoo",
+  "cmd": "Deng Zilong and Liu Ting vs. the Toungoo army",
+  "yt": "1583",
+  "note": "The Toungoo army invaded western Yunnan and raided Shidian, Shunning and other places. Deng Zilong crushed it at Panzhihua south of Yaoguan, and Liu Ting followed up the victory by recovering the area of Longchuan and Bhamo."
+ },
+ "battle:支棱关之战": {
+  "old": "Battle of Chi Lăng Pass",
+  "mod": "Chi Lăng, Lạng Sơn, Vietnam",
+  "sides": "Lê Lợi defeated Ming",
+  "cmd": "Lê Lợi and Lê Sát vs. Liu Sheng",
+  "yt": "9th month, 1427",
+  "note": "Liu Sheng led a relief army from Guangxi into Lạng Sơn, advanced rashly to Chi Lăng Pass (Đảo Mã Pha) and was ambushed and killed, and the troops following him also broke. On hearing the news Mu Sheng's relief army withdrew, Wang Tong was forced to make peace, and Ming pulled out of Jiaozhi."
+ },
+ "battle:斡难河之战": {
+  "old": "Battle of the Onon River",
+  "mod": "Onon River, Mongolia",
+  "sides": "Ming defeated the Tatars",
+  "cmd": "Zhu Di vs. Bunyashiri",
+  "yt": "5th month, 1410",
+  "note": "On his first personal campaign the Yongle Emperor caught up with Bunyashiri on the Onon River and routed him; Bunyashiri escaped with only seven horsemen."
  },
  "battle:杭爱山之战": {
   "cmd": "Kaidu vs. Kammala",
   "mod": "Khangai Mountains, Mongolia",
   "old": "Battle of the Khangai Mountains",
   "sides": "Kaidu defeated Yuan",
-  "yt": "1289"
+  "yt": "1289",
+  "note": "Kaidu invaded eastward, defeated the imperial grandson Kammala (later made Prince of Jin) in the Khangai Mountains, and went on to occupy Karakorum. When Kublai heard the news he took the field in person, and Kaidu withdrew."
+ },
+ "battle:松锦之战": {
+  "old": "Battle of Song-Jin",
+  "mod": "Songshan, Jinzhou, Liaoning",
+  "sides": "Qing defeated Ming",
+  "cmd": "Hong Taiji vs. Hong Chengchou and Zu Dashou",
+  "yt": "4th month, 1641 – 3rd month, 1642",
+  "note": "The Qing army besieged Jinzhou. Hong Chengchou led a relief army of 130,000 under eight regional commanders to Songshan, where the Qing cut off his supply line and his line of retreat, and his generals broke and fled. In the 2nd month of 1642 Songshan fell, and Hong Chengchou was captured and went over to Qing; in the 3rd month Zu Dashou surrendered Jinzhou."
+ },
+ "battle:查尔迪兰之战": {
+  "old": "Battle of Chaldiran",
+  "mod": "Chaldoran, West Azerbaijan, Iran",
+  "sides": "Ottomans defeated the Safavids",
+  "cmd": "Selim I vs. Ismail I",
+  "yt": "8th month, 1514",
+  "note": "With cannon and the muskets of the Janissaries the Ottomans crushed the Safavid cavalry, then entered Tabriz and won eastern Anatolia."
+ },
+ "battle:格伦瓦尔德之战": {
+  "old": "Battle of Grunwald",
+  "mod": "Grunwald, Warmian-Masurian, Poland",
+  "sides": "Poland and Lithuania defeated the Teutonic Order",
+  "cmd": "Jogaila and Vytautas vs. Ulrich von Jungingen",
+  "yt": "6th month, 1410",
+  "note": "The allied army of Poland and Lithuania crushed the Teutonic Order. Grand Master Ulrich von Jungingen was killed, and the Order declined from then on."
+ },
+ "battle:楚瓦什角之战": {
+  "old": "Battle of Chuvash Cape",
+  "mod": "near Tobolsk, Russia",
+  "sides": "Cossacks defeated the Khanate of Sibir",
+  "cmd": "Yermak vs. Mametkul",
+  "yt": "10th month, 1582",
+  "note": "Funded by the Stroganov family, the Cossack leader Yermak crossed the Ural Mountains with more than eight hundred men. At Chuvash Cape on the Irtysh he defeated Mametkul, nephew of Kuchum Khan, and took the capital, Isker."
+ },
+ "battle:樵舍之战": {
+  "old": "Battle of Qiaoshe",
+  "mod": "Qiaoshe, Xinjian, Nanchang, Jiangxi",
+  "sides": "Ming (Wang Shouren) defeated the Prince of Ning",
+  "cmd": "Wang Shouren vs. Zhu Chenhao",
+  "yt": "7th month, 1519",
+  "note": "Zhu Chenhao, Prince of Ning, rose in revolt at Nanchang in the 6th month and went downriver to besiege Anqing. Wang Shouren took Nanchang while it was undefended; Zhu Chenhao turned back to save it and, in a series of battles around Huangjiadu and Qiaoshe at the mouth of Poyang Lake, was defeated and destroyed. The whole rising lasted only a little over forty days."
+ },
+ "battle:毗阇耶之战": {
+  "old": "Battle of Vijaya",
+  "mod": "An Nhơn, Gia Lai, Vietnam",
+  "sides": "Đại Việt defeated Champa (city fell)",
+  "cmd": "Lê Thánh Tông vs. Trà Toàn",
+  "yt": "2nd–3rd month, 1471",
+  "note": "Lê Thánh Tông led a great army south in person, stormed Vijaya, the capital of Champa, and captured King Trà Toàn. He made northern Champa into Quảng Nam Circuit, and from then on Champa was confined to a corner of the south."
  },
  "battle:汴梁之战": {
   "cmd": "Chaghan Temür vs. Liu Futong",
   "mod": "Kaifeng, Henan",
   "old": "Battle of Bianliang",
   "sides": "Yuan defeated Song (city fell)",
-  "yt": "8th month, 1359"
+  "yt": "8th month, 1359",
+  "note": "Chaghan Temür besieged Bianliang for more than a hundred days and took it in the 8th month. Liu Futong escorted Han Lin'er in retreat to Anfeng, and the Song never recovered."
+ },
+ "battle:沃尔斯克拉河之战": {
+  "old": "Battle of the Vorskla River",
+  "mod": "around Poltava, Ukraine",
+  "sides": "Golden Horde (Edigu) defeated Lithuania",
+  "cmd": "Edigu and Temür Qutlugh vs. Vytautas",
+  "yt": "7th month, 1399",
+  "note": "Grand Duke Vytautas of Lithuania, backing Tokhtamysh's bid to regain his throne, led an allied army east and was defeated by Edigu on the Vorskla River. Lithuania's push east into the steppe was checked."
+ },
+ "battle:沈儿峪之战": {
+  "old": "Battle of Shen'eryu",
+  "mod": "Dingxi, Gansu",
+  "sides": "Ming defeated Northern Yuan",
+  "cmd": "Xu Da vs. Köke Temür",
+  "yt": "4th month, 1370",
+  "note": "Xu Da marched west out of Tong Pass and faced Köke Temür at Shen'eryu in Dingxi. In a single battle he captured more than 80,000 Northern Yuan officers and men, and Köke Temür fled north to Karakorum with only a few members of his family."
+ },
+ "battle:沈辽之战": {
+  "old": "Battle of Shen-Liao",
+  "mod": "Shenyang and Liaoyang, Liaoning",
+  "sides": "Later Jin defeated Ming (city fell)",
+  "cmd": "Nurhaci vs. He Shixian and Yuan Yingtai",
+  "yt": "3rd month, 1621",
+  "note": "Later Jin attacked Shenyang. The regional commander He Shixian sallied out of the city and died fighting, and the city fell. Later Jin then attacked Liaoyang, where the military commissioner Yuan Yingtai burned himself to death, and more than seventy towns large and small east of the Liao River surrendered one after another."
  },
  "battle:波萨达之战": {
   "cmd": "Basarab I vs. Charles I",
   "mod": "in the Southern Carpathians, Romania (location disputed)",
   "old": "Battle of Posada",
   "sides": "Wallachia defeated Hungary",
-  "yt": "late 9th month – early 10th month, 1330"
+  "yt": "late 9th month – early 10th month, 1330",
+  "note": "King Charles I of Hungary campaigned against Wallachia in person. On the way back his army was ambushed by Basarab in a mountain valley and almost entirely destroyed, and Wallachia thereby broke free of Hungary."
+ },
+ "battle:洛阳之战": {
+  "old": "Battle of Luoyang",
+  "mod": "Luoyang, Henan",
+  "sides": "Li Zicheng defeated Ming (city fell)",
+  "cmd": "Li Zicheng vs. Zhu Changxun, Prince of Fu",
+  "yt": "1st month, 1641",
+  "note": "Li Zicheng stormed Luoyang and killed Zhu Changxun, Prince of Fu. He opened the granaries to relieve the starving, and his following swelled to several hundred thousand."
  },
  "battle:洪都之围": {
   "cmd": "Zhu Wenzheng and Deng Yu vs. Chen Youliang",
   "mod": "Nanchang, Jiangxi",
   "old": "Siege of Hongdu",
   "sides": "Zhu Yuanzhang held the city",
-  "yt": "4th–7th month, 1363"
+  "yt": "4th–7th month, 1363",
+  "note": "Chen Youliang besieged Hongdu for eighty-five days with an army said to number 600,000. Zhu Wenzheng and Deng Yu held out stubbornly, rebuilding the walls each time they were breached, until Zhu Yuanzhang's relief army arrived."
+ },
+ "battle:海龙囤之战": {
+  "old": "Battle of Hailongtun",
+  "mod": "Hailongtun, Zunyi, Guizhou",
+  "sides": "Ming defeated Yang Yinglong (city fell)",
+  "cmd": "Li Hualong and Liu Ting vs. Yang Yinglong",
+  "yt": "2nd–6th month, 1600",
+  "note": "Li Hualong directed a punitive campaign by eight armies of more than 200,000 men from Sichuan, Guizhou and Huguang. Liu Ting broke through Loushan Pass and other strongholds one after another, and in the 6th month he stormed Hailongtun, held by Yang Yinglong. Yang Yinglong burned himself to death, and the Yang family's rule over Bozhou, which had lasted more than seven hundred years, came to an end."
+ },
+ "battle:满剌加之围": {
+  "old": "Siege of Malacca",
+  "mod": "Malacca, Malaysia",
+  "sides": "Dutch and Johor defeated Portugal (city fell)",
+  "cmd": "Dutch East India Company vs. the Portuguese garrison",
+  "yt": "6th–12th month, 1640 (to January 1641)",
+  "note": "The allied forces of the Dutch East India Company and Johor besieged Portuguese-held Malacca for more than five months. Disease and famine raged in the city, and it fell in the 12th month; from then on the Dutch controlled the Strait of Malacca."
+ },
+ "battle:满剌加之战": {
+  "old": "Capture of Malacca",
+  "mod": "Malacca, Malaysia",
+  "sides": "Portugal defeated Malacca (city fell)",
+  "cmd": "Afonso de Albuquerque vs. Mahmud Shah",
+  "yt": "8th month, 1511",
+  "note": "Afonso de Albuquerque led a fleet against Malacca and took the city in the 8th month; Sultan Mahmud fled south. Malacca sent envoys to Ming to ask for help, but the Ming court was unable to send troops."
+ },
+ "battle:潼关之战": {
+  "old": "Battle of Tong Pass",
+  "mod": "Tongguan, Shaanxi",
+  "sides": "Li Zicheng defeated Ming",
+  "cmd": "Li Zicheng vs. Sun Chuanting",
+  "yt": "10th month, 1643",
+  "note": "On the court's orders Sun Chuanting marched out of the pass to suppress the rebels, but around Jia County his supplies ran out and his army broke up, and he fell back to hold Tong Pass. Li Zicheng stormed Tong Pass, Sun Chuanting was killed, and Li Zicheng followed up his victory by entering Xi'an."
+ },
+ "battle:澎湖之战": {
+  "old": "Battle of Penghu",
+  "mod": "Penghu, Taiwan",
+  "sides": "Ming defeated the Dutch",
+  "cmd": "Nan Juyi and Yu Zigao vs. the Dutch East India Company",
+  "yt": "1624",
+  "note": "In 1622 the Dutch occupied Penghu, built a fort there and raided Xiamen and the coasts of Zhangzhou and Quanzhou again and again. The Ming grand coordinator of Fujian, Nan Juyi, sent troops to besiege them for eight months, and in 1624 the Dutch dismantled their fort and withdrew to Tayouan on Taiwan."
+ },
+ "battle:灵璧之战": {
+  "old": "Battle of Lingbi",
+  "mod": "Lingbi, Anhui",
+  "sides": "Yan defeated the Jianwen court",
+  "cmd": "Zhu Di vs. He Fu and Ping An",
+  "yt": "4th month, 1402",
+  "note": "The Yan army cut the southern army's supply line. He Fu moved his camp to Lingbi and was trapped there; as he tried to break out, the Yan army broke in amid the confusion and captured Ping An and other generals alive. The main southern army was destroyed, and the Yan army went on to cross the Huai and march south."
+ },
+ "battle:王江泾之战": {
+  "old": "Battle of Wangjiangjing",
+  "mod": "Wangjiangjing, Jiaxing, Zhejiang",
+  "sides": "Ming defeated the wokou",
+  "cmd": "Zhang Jing and Yu Dayou vs. the wokou",
+  "yt": "5th month, 1555",
+  "note": "More than 4,000 wokou moved north from Zhelin against Jiaxing. Zhang Jing called up \"wolf troops\" and native troops and, together with Yu Dayou, attacked them by land and water; at Wangjiangjing they took more than 1,900 heads, the greatest victory since the fight against the wokou began. Soon afterward Zhang Jing was falsely accused by Zhao Wenhua and executed."
+ },
+ "battle:瓦尔纳之战": {
+  "old": "Battle of Varna",
+  "mod": "Varna, Bulgaria",
+  "sides": "Ottomans defeated the crusaders",
+  "cmd": "Murad II vs. Władysław III and John Hunyadi",
+  "yt": "10th month, 1444",
+  "note": "Władysław III, king of Hungary and Poland, broke a treaty and led a crusade east. He fought a decisive battle with Murad II at Varna on the Black Sea; the king was killed and the allied army was routed."
  },
  "battle:瓦迪哈兹纳达尔之战": {
   "cmd": "Ghazan vs. al-Nasir Muhammad",
   "mod": "northeast of Homs, Syria",
   "old": "Battle of Wadi al-Khazandar",
   "sides": "Ilkhanate defeated the Mamluks",
-  "yt": "11th month, 1299"
+  "yt": "11th month, 1299",
+  "note": "Ghazan Khan routed the Mamluk army and then occupied Damascus for several months; after he withdrew the next year, Syria reverted to the Mamluks."
+ },
+ "battle:白山之战": {
+  "old": "Battle of White Mountain",
+  "mod": "Prague, Czech Republic",
+  "sides": "Holy Roman Empire and Catholic League defeated Bohemia",
+  "cmd": "Tilly and Bucquoy vs. Christian of Anhalt",
+  "yt": "10th month, 1620",
+  "note": "The decisive battle of the early Thirty Years' War. The army of the Protestant nobles of Bohemia was crushed outside Prague, Frederick the \"Winter King\" fled, and Bohemia returned to Habsburg rule."
+ },
+ "battle:白沟河之战": {
+  "old": "Battle of the Baigou River",
+  "mod": "Baigou, Gaobeidian, Hebei",
+  "sides": "Yan defeated the Jianwen court",
+  "cmd": "Zhu Di vs. Li Jinglong",
+  "yt": "4th month, 1400",
+  "note": "Li Jinglong marched north with a host said to number 600,000 and fought the Yan army on the Baigou River. The Yan army set fires with the wind behind it, the southern army was routed, and Li Jinglong fled to Dezhou."
+ },
+ "battle:白石江之战": {
+  "old": "Battle of the Baishi River",
+  "mod": "Qujing, Yunnan",
+  "sides": "Ming defeated Yuan (Prince of Liang)",
+  "cmd": "Fu Youde and Mu Ying vs. Dalima",
+  "yt": "12th month, 1381",
+  "note": "Under cover of fog Mu Ying crossed the Baishi River and routed the more than 100,000 men of Dalima, general of the Prince of Liang. When he heard the news, Basalawarmi, Prince of Liang, fled to Jinning, where he and his family killed themselves."
  },
  "battle:白藤江之战": {
   "cmd": "Trần Hưng Đạo vs. Omar and Fan Ji",
   "mod": "Bạch Đằng River, Quảng Ninh, Vietnam",
   "old": "Battle of Bạch Đằng",
   "sides": "Đại Việt defeated Yuan",
-  "yt": "3rd month, 1288"
+  "yt": "3rd month, 1288",
+  "note": "Following the example of Ngô Quyền in 938, Trần Hưng Đạo drove wooden stakes into the mouth of the Bạch Đằng River. At high tide he lured the Yuan fleet into the river; when the tide went out the ships ran aground on the stakes, more than four hundred Yuan warships were burned, and Omar and Fan Ji were captured."
  },
  "battle:的黎波里之围": {
   "cmd": "Qalawun vs. Lucia",
   "mod": "Tripoli, Lebanon",
   "old": "Fall of Tripoli",
   "sides": "Mamluks defeated the County of Tripoli (city fell)",
-  "yt": "3rd–4th month, 1289"
+  "yt": "3rd–4th month, 1289",
+  "note": "The Mamluk sultan Qalawun took the city after a month's siege, massacred its people and razed it, and the County of Tripoli came to an end."
  },
  "battle:益都之战": {
   "cmd": "Köke Temür vs. Tian Feng and Wang Shicheng",
   "mod": "Qingzhou, Shandong",
   "old": "Battle of Yidu",
   "sides": "Yuan defeated Song (city fell)",
-  "yt": "11th month, 1362"
+  "yt": "11th month, 1362",
+  "note": "While besieging Yidu, Chaghan Temür was assassinated by Tian Feng and Wang Shicheng, generals who had surrendered to him. His adopted son Köke Temür kept up the siege; in the 11th month he tunneled into the city and killed Tian Feng and the others, and Shandong returned to Yuan."
  },
  "battle:破上都": {
   "cmd": "Guan Xiansheng and Potou Pan vs. the Yuan garrison of Shangdu",
   "mod": "Shangdu, Zhenglan Banner, Inner Mongolia",
   "old": "Sack of Shangdu",
   "sides": "Red Turbans defeated Yuan (city fell)",
-  "yt": "12th month, 1358"
+  "yt": "12th month, 1358",
+  "note": "The northern column of the Song army marched north from Shanxi and Datong, stormed Shangdu and burned its palaces, and then fought its way on into Liaoyang and Goryeo. Emperor Shun of Yuan never again made his progress to Shangdu."
+ },
+ "battle:碧蹄馆之战": {
+  "old": "Battle of Byeokjegwan",
+  "mod": "Goyang, South Korea",
+  "sides": "Japan defeated Ming",
+  "cmd": "Kobayakawa Takakage and Tachibana Muneshige vs. Li Rusong",
+  "yt": "1st month, 1593",
+  "note": "Li Rusong pursued south with light cavalry and was ambushed by the main Japanese army at Byeokjegwan, north of Hanseong; he fought his way out with great difficulty. After this Ming and Japan turned to peace talks."
+ },
+ "battle:科索沃之战": {
+  "old": "Battle of Kosovo",
+  "mod": "north of Pristina, Kosovo",
+  "sides": "Ottomans defeated the Serbian coalition",
+  "cmd": "Murad I and Bayezid vs. Lazar",
+  "yt": "5th month, 1389",
+  "note": "Prince Lazar of Serbia and his allies from Bosnia and elsewhere met the Ottomans on the plain of Kosovo. Murad I was assassinated by a Serbian noble, but Bayezid, succeeding him, turned defeat into victory, and Lazar was captured and executed."
+ },
+ "battle:第乌海战": {
+  "old": "Battle of Diu",
+  "mod": "Diu, India",
+  "sides": "Portugal defeated the Mamluk–Gujarati fleet",
+  "cmd": "Francisco de Almeida vs. Hussain al-Kurdi and Malik Ayaz",
+  "yt": "1st month, 1509",
+  "note": "A Portuguese fleet defeated the combined fleet of the Mamluks and Gujarat off the port of Diu, and from then on Portugal controlled the sea routes of the Arabian Sea."
+ },
+ "battle:第二次帕尼帕特之战": {
+  "old": "Second Battle of Panipat",
+  "mod": "Panipat, Haryana, India",
+  "sides": "Mughals defeated Hemu",
+  "cmd": "Bairam Khan and Akbar vs. Hemu",
+  "yt": "10th month, 1556",
+  "note": "Hemu, the leading general of the Sur Empire, took Delhi, and Bairam Khan, regent for Akbar, met him in battle. Hemu was hit by an arrow, captured and executed, and Mughal rule in northern India was thereby secured."
  },
  "battle:第二次霍姆斯之战": {
   "cmd": "Qalawun vs. Möngke Temür",
   "mod": "Homs, Syria",
   "old": "Second Battle of Homs",
   "sides": "Mamluks defeated the Ilkhanate",
-  "yt": "9th month, 1281"
+  "yt": "9th month, 1281",
+  "note": "Möngke Temür, brother of the Ilkhan Abaqa, led an allied army of Mongols, Georgians and Armenians into Syria and fought a decisive battle outside Homs against the Mamluk sultan Qalawun. Möngke Temür was wounded and withdrew first, and the allied army broke and fled."
  },
  "battle:答哈之战": {
   "cmd": "Shi Bi and Gao Xing vs. Jayakatwang",
   "mod": "Kediri, East Java, Indonesia",
   "old": "Battle of Daha",
   "sides": "Yuan and Raden Wijaya defeated Kediri (city fell)",
-  "yt": "3rd month, 1293"
+  "yt": "3rd month, 1293",
+  "note": "The Yuan army joined forces with Raden Wijaya and attacked Daha in three columns, and King Jayakatwang came out and surrendered. In the 4th month Wijaya broke the agreement: he lured the Yuan troops escorting him home into a trap and killed them, then attacked the Yuan camp, and the Yuan army withdrew to Quanzhou."
+ },
+ "battle:红盐池之战": {
+  "old": "Battle of Hongyanchi",
+  "mod": "around Otog Front Banner, Inner Mongolia",
+  "sides": "Ming defeated the Tatars",
+  "cmd": "Wang Yue vs. Manduul and Bolhu",
+  "yt": "9th month, 1473",
+  "note": "Wang Yue led light cavalry by forced marches day and night and fell on the base camp that the Mongol tribes had left at Hongyanchi, taking many captives. On hearing the news Manduul and the others withdrew north, and the next year the Ming court was able to build the Yansui Frontier Wall."
+ },
+ "battle:维也纳之围": {
+  "old": "Siege of Vienna",
+  "mod": "Vienna, Austria",
+  "sides": "Austria held",
+  "cmd": "Suleiman I vs. Count Niklas Salm",
+  "yt": "8th–9th month, 1529",
+  "note": "Suleiman I besieged Vienna for about three weeks, but with supplies hard to bring up in the rainy season and winter approaching he withdrew. The Ottoman advance into central Europe stopped here."
+ },
+ "battle:罗得岛之围": {
+  "old": "Siege of Rhodes",
+  "mod": "Rhodes, Greece",
+  "sides": "Ottomans defeated the Knights Hospitaller (city surrendered)",
+  "cmd": "Suleiman I vs. Philippe Villiers de L'Isle-Adam",
+  "yt": "6th–12th month, 1522",
+  "note": "Suleiman I besieged Rhodes with a great army for half a year. Their strength exhausted, the Knights negotiated a surrender and left Rhodes in the 12th month; they later moved to Malta."
+ },
+ "battle:肃州之战": {
+  "old": "Battle of Suzhou",
+  "mod": "Jiuquan, Gansu",
+  "sides": "Ming defeated Turpan",
+  "cmd": "Chen Jiuchou and others vs. Mansur",
+  "yt": "9th month, 1524",
+  "note": "Mansur of Turpan besieged Suzhou with 20,000 horsemen and sent a detachment against Ganzhou, but was driven back by the Ming army. The Ming court then closed Jiayu Pass and cut off his tribute."
+ },
+ "battle:胪朐河之战": {
+  "old": "Battle of the Kherlen River",
+  "mod": "Kherlen River, Mongolia",
+  "sides": "Tatars defeated Ming",
+  "cmd": "Bunyashiri and Arughtai vs. Qiu Fu",
+  "yt": "8th month, 1409",
+  "note": "Qiu Fu led 100,000 horsemen north. Underestimating the enemy, he pushed ahead rashly and was ambushed on the Kherlen River; Qiu Fu and four marquises were all killed and the whole army was lost. The next year the Yongle Emperor resolved to campaign in person."
+ },
+ "battle:莫哈奇之战": {
+  "old": "Battle of Mohács",
+  "mod": "Mohács, Hungary",
+  "sides": "Ottomans defeated Hungary",
+  "cmd": "Suleiman I vs. Louis II",
+  "yt": "7th month, 1526",
+  "note": "Suleiman I crushed the Hungarian army. Louis II drowned in the rout, and the Kingdom of Hungary was split apart as a result."
+ },
+ "battle:萨尔浒之战": {
+  "old": "Battle of Sarhu",
+  "mod": "around Dahuofang Reservoir, east of Fushun, Liaoning",
+  "sides": "Later Jin defeated Ming",
+  "cmd": "Nurhaci and Daišan vs. Yang Hao, Du Song, Ma Lin and Liu Ting",
+  "yt": "3rd month, 1619",
+  "note": "Yang Hao attacked Hetu Ala in four columns. Nurhaci concentrated his forces and defeated first Du Song at Sarhu, then Ma Lin at Shangjianya and Liu Ting at Abdari Ridge; Li Rubai's column fell back. The Ming army lost more than 40,000 killed and wounded."
  },
  "battle:蓝水河之战": {
   "cmd": "Algirdas vs. Qutlugh Buqa and two other princes",
   "mod": "around the Syniukha River, Ukraine (location disputed)",
   "old": "Battle of Blue Waters",
   "sides": "Lithuania defeated the princes of the Golden Horde",
-  "yt": "autumn 1362"
+  "yt": "autumn 1362",
+  "note": "Grand Duke Algirdas of Lithuania defeated three princes of the Golden Horde on the northern shore of the Black Sea and won Kyiv and Podolia."
  },
  "battle:蕲水之战": {
   "cmd": "Yuan armies vs. Xu Shouhui",
   "mod": "Xishui, Hubei",
   "old": "Battle of Qishui",
   "sides": "Yuan defeated Tianwan (city fell)",
-  "yt": "12th month, 1353"
+  "yt": "12th month, 1353",
+  "note": "Yuan armies converged on Qishui, the capital of Tianwan. Xu Shouhui escaped into the mountains of Huangmei, more than four hundred of his officials were captured, and Tianwan collapsed for a time."
  },
  "battle:西结之战": {
   "cmd": "Trần Hưng Đạo and Trần Quang Khải vs. Sogetu",
   "mod": "around Hưng Yên, Vietnam (location disputed)",
   "old": "Battle of Tây Kết",
   "sides": "Đại Việt defeated Yuan",
-  "yt": "5th month, 1285"
+  "yt": "5th month, 1285",
+  "note": "Sogetu came north from Thanh Hóa to join forces, but Toghon's main army had already withdrawn; Sogetu's isolated force was surrounded and destroyed by the Trần army at Tây Kết, and Sogetu was killed."
+ },
+ "battle:诺沙莱之战": {
+  "old": "Battle of Nong Sarai",
+  "mod": "around Suphan Buri, Thailand",
+  "sides": "Ayutthaya defeated Toungoo",
+  "cmd": "Naresuan vs. Mingyi Swa",
+  "yt": "12th month, 1592 (January 1593)",
+  "note": "Naresuan killed the Toungoo crown prince Mingyi Swa in combat on elephant-back, and Siam thereby broke free of Toungoo for good."
+ },
+ "battle:贝尔格莱德之围": {
+  "old": "Siege of Belgrade",
+  "mod": "Belgrade, Serbia",
+  "sides": "Hungary defeated the Ottomans",
+  "cmd": "John Hunyadi vs. Mehmed II",
+  "yt": "6th month, 1456",
+  "note": "Mehmed II besieged Belgrade, the southern gateway of Hungary. John Hunyadi and the friar John of Capistrano led a relief army and raised the siege, and for seventy years afterward the Ottomans could not advance north."
  },
  "battle:鄱阳湖之战": {
   "cmd": "Zhu Yuanzhang, Xu Da and Chang Yuchun vs. Chen Youliang",
   "mod": "around Mount Kanglang, Poyang Lake, Jiangxi",
   "old": "Battle of Lake Poyang",
   "sides": "Zhu Yuanzhang defeated Chen Youliang",
-  "yt": "7th–8th month, 1363"
+  "yt": "7th–8th month, 1363",
+  "note": "The two fleets fought on Poyang Lake for more than thirty days. The great ships of the Han fleet were chained together, and Zhu Yuanzhang attacked them with fire from small boats, burning several hundred warships. In the 8th month the Han fleet tried to break out; Chen Youliang was killed by a stray arrow, and the rest of his men broke and surrendered."
+ },
+ "battle:里达尼亚之战": {
+  "old": "Battle of Ridaniya",
+  "mod": "north of Cairo, Egypt",
+  "sides": "Ottomans defeated the Mamluks",
+  "cmd": "Selim I vs. Tuman Bay",
+  "yt": "1st month, 1517",
+  "note": "Selim I crossed the Sinai desert to invade Egypt, defeated Tuman Bay outside Cairo and stormed the city, and the Mamluk Sultanate came to an end."
+ },
+ "battle:金山之役": {
+  "old": "Jinshan campaign",
+  "mod": "around Shuangliao, Jilin (location of Jinshan disputed)",
+  "sides": "Ming defeated Northern Yuan (Naghachu surrendered)",
+  "cmd": "Feng Sheng and Lan Yu vs. Naghachu",
+  "yt": "6th month, 1387",
+  "note": "Feng Sheng led an army of 200,000 out through Songting Pass, built Daning and other cities, and pressed on toward Jinshan, which Naghachu held. Isolated, Naghachu came in person to Lan Yu's camp to surrender, and his more than 200,000 followers came over to Ming."
+ },
+ "battle:釜山之战": {
+  "old": "Siege of Busan",
+  "mod": "Busan, South Korea",
+  "sides": "Japan defeated Joseon (city fell)",
+  "cmd": "Konishi Yukinaga vs. Jeong Bal",
+  "yt": "4th month, 1592",
+  "note": "On the 13th day of the 4th month the Japanese First Division landed at Busan, and the next day it took the fortress of Busanjin; the garrison commander Jeong Bal was killed. The Japanese then took Dongnae and Sangju in quick succession and pushed north toward Hanseong."
  },
  "battle:铁坚古山之战": {
   "cmd": "Khaishan and Chonghur vs. Kaidu and Duwa",
   "mod": "west of the Khangai Mountains, Mongolia (location disputed)",
   "old": "Battle of Tiejiangu",
   "sides": "Yuan defeated Kaidu and Duwa",
-  "yt": "1301"
+  "yt": "1301",
+  "note": "The allied armies of Kaidu and Duwa invaded eastward and fought a great battle around Tiejiangu with the forces of Khaishan. Each side had its successes, but in the end Kaidu withdrew and died of his wounds on the way back; Duwa too was crippled by an arrow."
+ },
+ "battle:闲山岛海战": {
+  "old": "Battle of Hansan Island",
+  "mod": "Hansando, Tongyeong, South Korea",
+  "sides": "Joseon defeated Japan",
+  "cmd": "Yi Sun-sin vs. Wakisaka Yasuharu",
+  "yt": "7th month, 1592",
+  "note": "Yi Sun-sin lured the Japanese fleet into the open sea off Hansan Island and surrounded and destroyed it in a \"crane's wing\" formation, sinking more than fifty Japanese ships. After this the Japanese navy did not dare to advance west, and the plan for a combined advance by land and sea came to nothing."
  },
  "battle:阿卡之围": {
   "cmd": "al-Ashraf Khalil vs. the Kingdom of Jerusalem and the military orders",
   "mod": "Acre, Israel",
   "old": "Siege of Acre",
   "sides": "Mamluks defeated the Crusaders (city fell)",
-  "yt": "3rd–4th month, 1291"
+  "yt": "3rd–4th month, 1291",
+  "note": "The Mamluk sultan al-Ashraf Khalil besieged the city with a great army for six weeks. When it fell, its inhabitants were killed or sold into slavery; Tyre, Sidon and Beirut surrendered soon after, and the Crusader states came to an end."
+ },
+ "battle:阿瑜陀耶之围": {
+  "old": "Siege of Ayutthaya",
+  "mod": "Ayutthaya, Thailand",
+  "sides": "Toungoo defeated Ayutthaya (city fell)",
+  "cmd": "Bayinnaung vs. Mahinthrathirat",
+  "yt": "intercalary 6th month, 1569",
+  "note": "Bayinnaung attacked Ayutthaya with a great army for the second time and took it after a siege of eight or nine months. He made Maha Thammarachathirat king, and Ayutthaya became a vassal of Toungoo."
  },
  "battle:集庆之战": {
   "cmd": "Zhu Yuanzhang vs. Fushou",
   "mod": "Nanjing, Jiangsu",
   "old": "Battle of Jiqing",
   "sides": "Zhu Yuanzhang defeated Yuan (city fell)",
-  "yt": "3rd month, 1356"
+  "yt": "3rd month, 1356",
+  "note": "Zhu Yuanzhang advanced from Taiping on Jiqing, broke Chen Zhaoxian's camp and fought his way into the city. The Yuan censor-in-chief Fushou was killed, and Zhu Yuanzhang renamed Jiqing Yingtian Fu."
+ },
+ "battle:霍尔木兹之战": {
+  "old": "Capture of Hormuz",
+  "mod": "Hormuz Island, Iran",
+  "sides": "Safavids and the English East India Company defeated Portugal (city fell)",
+  "cmd": "Imam-Quli Khan vs. the Portuguese garrison",
+  "yt": "3rd month, 1622",
+  "note": "The Safavids and a fleet of the English East India Company jointly attacked Portuguese-held Hormuz and took it after a two-month siege. Portuguese power in the Persian Gulf declined from then on."
+ },
+ "battle:露梁海战": {
+  "old": "Battle of Noryang",
+  "mod": "Noryang, Namhae, South Korea",
+  "sides": "Ming and Joseon defeated Japan",
+  "cmd": "Chen Lin, Deng Zilong and Yi Sun-sin vs. Shimazu Yoshihiro",
+  "yt": "11th month, 1598",
+  "note": "After the death of Toyotomi Hideyoshi the Japanese army withdrew. Shimazu Yoshihiro led a fleet to rescue Konishi Yukinaga and was intercepted in the Noryang Strait by the combined fleets of Ming and Joseon; more than two hundred Japanese ships were burned, and Deng Zilong and Yi Sun-sin were killed."
+ },
+ "battle:静虏镇之战": {
+  "old": "Battle of Jinglu Town",
+  "mod": "around Hinggan League, Inner Mongolia (location disputed)",
+  "sides": "Ming defeated the Tatars",
+  "cmd": "Zhu Di vs. Arughtai",
+  "yt": "6th month, 1410",
+  "note": "The Yongle Emperor pursued Arughtai east to Jinglu Town and routed him with the firearms of the Shenji Division. Arughtai fled, and in the winter of the same year he sent envoys with tribute horses."
  },
  "battle:韦尔布日德之战": {
   "cmd": "Stefan Dečanski and Dušan vs. Michael III",
   "mod": "Kyustendil, Bulgaria",
   "old": "Battle of Velbazhd",
   "sides": "Serbia defeated Bulgaria",
-  "yt": "7th month, 1330"
+  "yt": "7th month, 1330",
+  "note": "The Bulgarian tsar Michael III was killed. Serbia thereby became the leading power in the Balkans and gained northern Macedonia."
  },
  "battle:马尔吉萨法尔之战": {
   "cmd": "al-Nasir Muhammad vs. Qutlugh-Shah",
   "mod": "south of Damascus, Syria",
   "old": "Battle of Marj al-Saffar",
   "sides": "Mamluks defeated the Ilkhanate",
-  "yt": "4th month, 1303"
+  "yt": "4th month, 1303",
+  "note": "On Ghazan's third invasion of Syria, the great army of the Ilkhanate was routed by the Mamluks south of Damascus. The Ilkhanate never again invaded Syria in force."
+ },
+ "battle:马尔吉达比克之战": {
+  "old": "Battle of Marj Dabiq",
+  "mod": "north of Aleppo, Syria",
+  "sides": "Ottomans defeated the Mamluks",
+  "cmd": "Selim I vs. Qansuh al-Ghawri",
+  "yt": "7th month, 1516",
+  "note": "Selim I crushed the Mamluks north of Aleppo. Sultan Qansuh al-Ghawri was killed, and Syria passed to the Ottomans."
+ },
+ "battle:马里查河之战": {
+  "old": "Battle of the Maritsa",
+  "mod": "Ormenio, Evros, Greece",
+  "sides": "Ottomans defeated the Serbian lords",
+  "cmd": "Lala Şahin vs. Uglješa and Vukašin",
+  "yt": "8th month, 1371",
+  "note": "The brothers Uglješa and Vukašin, lords of southern Serbia, made a night attack on the Ottoman camp but were themselves routed, and both were killed. The lords of Macedonia and Bulgaria then submitted to the Ottomans one after another."
  },
  "battle:高邮之战": {
   "cmd": "Zhang Shicheng vs. Toqto'a",
   "mod": "Gaoyou, Jiangsu",
   "old": "Battle of Gaoyou",
   "sides": "Zhang Shicheng defeated Yuan",
-  "yt": "11th–12th month, 1354"
+  "yt": "11th–12th month, 1354",
+  "note": "Toqto'a besieged Gaoyou with an army said to number a million, and Zhang Shicheng was beaten again and again. The city was about to fall when Emperor Shun of Yuan, listening to the slanders of Hama, issued an edict stripping Toqto'a of his offices and titles. At the news the Yuan army broke up, and Zhang Shicheng was saved. From then on the Yuan never again had the strength to stamp out the risings across the land."
+ },
+ "battle:鸣梁海战": {
+  "old": "Battle of Myeongnyang",
+  "mod": "Myeongnyang Strait, Jindo, South Korea",
+  "sides": "Joseon defeated Japan",
+  "cmd": "Yi Sun-sin vs. Tōdō Takatora and Kurushima Michifusa",
+  "yt": "9th month, 1597",
+  "note": "After the Joseon navy was destroyed at Chilcheollyang in the 7th month, Yi Sun-sin held the Myeongnyang Strait with the ten-odd warships that remained and, making use of the swift current, drove back a Japanese fleet of more than a hundred ships."
+ },
+ "battle:麓川之役": {
+  "old": "Luchuan campaigns",
+  "mod": "Ruili, Yunnan",
+  "sides": "Ming defeated Möng Mao",
+  "cmd": "Wang Ji and Jiang Gui vs. Si Renfa and Si Jifa",
+  "yt": "1441–1449",
+  "note": "From 1441 Ming sent three expeditions against Möng Mao (Luchuan). Wang Ji, with an army of 150,000, defeated Si Renfa at Shangjiang and other stockades; on the third expedition, in 1449, he crossed the Jinsha River (Irrawaddy) and defeated Si Jifa, and the remnants of the Si family withdrew to Mong Yang."
  },
  "battle:龙湾之战": {
   "cmd": "Zhu Yuanzhang vs. Chen Youliang",
   "mod": "Longjiang, Nanjing, Jiangsu",
   "old": "Battle of Longwan",
   "sides": "Zhu Yuanzhang defeated Chen Youliang",
-  "yt": "intercalary 5th month, 1360"
+  "yt": "intercalary 5th month, 1360",
+  "note": "Having killed Xu Shouhui and proclaimed himself emperor, Chen Youliang came down the river with his fleet to take Yingtian. Zhu Yuanzhang had Kang Maocai feign surrender to lure the enemy in, and troops lying in ambush routed the Han army at Longwan; following up the victory, Zhu Yuanzhang recovered Taiping and took Xinzhou."
  },
  "canal:会通河": {
   "mod": "Grand Canal, Liangshan–Linqing section",
-  "old": "Huitong Canal"
+  "old": "Huitong Canal",
+  "note": "Dug in 1289, it ran from southwest of Anshan in Xucheng north to Linqing, where it joined the Yu River. It was more than 250 li long, with more than thirty locks, and Kublai gave it the name Huitong. The channel was shallow and narrow and took only small boats, so the Yuan still shipped most of its tax grain by sea."
  },
  "canal:御河": {
   "mod": "Wei River – South Canal – North Canal",
-  "old": "Yu River"
+  "old": "Yu River",
+  "note": "The old channel of the Sui Yongji Canal. In the Yuan the stretch north of Linqing was called the Yu River; by way of Zhigu and up the Bai River to Tongzhou it formed the northern section of the Grand Canal."
  },
  "canal:楚扬运河": {
   "mod": "Liyun Canal",
-  "old": "Chu–Yang Canal"
+  "old": "Chu–Yang Canal",
+  "note": "The ancient Hangou Canal, from Yangzhou to Huai'an, linking the Yangtze and the Huai; in the Yuan it was a section of the Grand Canal."
+ },
+ "canal:泇河": {
+  "old": "Jia Canal",
+  "mod": "Tai'erzhuang section of the Grand Canal, Shandong",
+  "note": "In 1604 the Jia Canal was opened. It drew water from Lijiakou at Xiazhen (today's Weishan) and flowed southeast past Tai'erzhuang to Zhihekou in Pizhou, where it entered the Yellow River, bypassing more than three hundred li of dangerous Yellow River channel around Xuzhou and the Lüliang Rapids."
  },
  "canal:济州河": {
   "mod": "Grand Canal, Jining–Liangshan section",
-  "old": "Jizhou Canal"
+  "old": "Jizhou Canal",
+  "note": "Dug in 1282–1283, it carried water from the Wen and the Si north from Jizhou (today's Jining) to Anshan in Xucheng, where it joined the Daqing River; grain barges could go out to sea this way or transfer to land transport to Linqing."
  },
  "canal:浙东运河": {
   "mod": "Zhedong Canal",
-  "old": "Zhedong Canal"
+  "old": "Zhedong Canal",
+  "note": "From Xixing to Qingyuan (today's Ningbo)."
  },
  "canal:浙西运河": {
   "mod": "Jiangnan Canal",
-  "old": "Zhexi Canal"
+  "old": "Zhexi Canal",
+  "note": "From Zhenjiang to Hangzhou. In the Yuan the tax grain of Jiangnan either went north along it or was loaded onto ships at Liujiagang in Pingjiang and carried north by sea."
  },
  "canal:灵渠": {
   "mod": "Lingqu Canal",
@@ -296,276 +1089,693 @@
  },
  "canal:通惠河": {
   "mod": "Tonghui Canal",
-  "old": "Tonghui Canal"
+  "old": "Tonghui Canal",
+  "note": "Dug in 1292–1293 under the direction of Guo Shoujing, it brought water from the Baifu Spring in Changping through Wengshan Lake into Dadu and east to Tongzhou, where it joined the Bai River. Twenty-four locks were built, so that grain barges could now sail straight to Jishuitan Lake in Dadu, and Kublai gave it the name Tonghui."
+ },
+ "capital:万丹": {
+  "old": "Banten",
+  "mod": "Banten, Indonesia",
+  "note": "The capital of the Banten Sultanate and a great pepper port; around the turn of the 17th century Dutch (1596) and English (1602) merchant ships came here to trade in turn."
+ },
+ "capital:万象": {
+  "old": "Vientiane",
+  "mod": "Vientiane, Laos",
+  "note": "In 1560 Setthathirath moved the capital from Luang Prabang to Vientiane to escape the Toungoo armies, and built That Luang."
  },
  "capital:上都": {
   "mod": "Shangdu, Zhenglan Banner, Inner Mongolia",
-  "old": "Shangdu"
+  "old": "Shangdu",
+  "note": "In 1256 Liu Bingzhong built the city of Kaiping at Longgang on the upper Luan River; in 1263 it was elevated to become Shangdu, and the Yuan emperors came here every summer. In 1358 the Red Turbans burned its palaces. After Emperor Shun of Yuan fled north in 1368 he stayed here for a time, moving on to Yingchang the next year."
+ },
+ "capital:东京（后黎）": {
+  "old": "Đông Kinh (Later Lê)",
+  "mod": "Hanoi, Vietnam",
+  "note": "After Lê Lợi proclaimed himself emperor in 1428 he made Thăng Long his capital and renamed it Đông Kinh. The Mạc held it from 1527 to 1592, and Trịnh Tùng recovered it in 1592."
+ },
+ "capital:东吁": {
+  "old": "Toungoo",
+  "mod": "Taungoo, Bago Region, Myanmar",
+  "note": "Mingyinyo made himself independent at Toungoo in 1510; his son Tabinshwehti took Pegu in 1539 and moved the capital there."
  },
  "capital:中都（旺兀察都）": {
   "mod": "Mantouying, Zhangbei, Hebei",
-  "old": "Zhongdu (Ongghuchad)"
+  "old": "Zhongdu (Ongghuchad)",
+  "note": "In 1307 Emperor Wuzong began building Zhongdu at Ongghuchad, between Dadu and Shangdu; the work was abandoned after his death in 1311."
  },
  "capital:乃东": {
   "mod": "Nêdong, Lhoka, Tibet",
-  "old": "Nêdong"
+  "old": "Nêdong",
+  "note": "The seat of the Phagmodrupa regime."
  },
  "capital:亳州（宋）": {
   "mod": "Bozhou, Anhui",
-  "old": "Bozhou (Song)"
+  "old": "Bozhou (Song)",
+  "note": "In 1355 Liu Futong enthroned Han Lin'er here as emperor, with the dynastic name Song."
+ },
+ "capital:伊斯克尔": {
+  "old": "Isker",
+  "mod": "southeast of Tobolsk, Russia",
+  "note": "The capital of the Khanate of Sibir (itself also called Sibir). Yermak took it in 1582, and in 1587 Russia built Tobolsk nearby."
+ },
+ "capital:伊斯坦布尔": {
+  "old": "Istanbul",
+  "mod": "Istanbul, Turkey",
+  "note": "Mehmed II took Constantinople in 1453, moved the capital here and built the Topkapı Palace; the Süleymaniye Mosque was built under Suleiman I."
+ },
+ "capital:伊斯法罕": {
+  "old": "Isfahan",
+  "mod": "Isfahan, Iran",
+  "note": "Abbas I moved the capital to Isfahan in 1598 and built on a grand scale (the Imam Square, the Shah Mosque); at the time it was said that \"Isfahan is half the world\"."
+ },
+ "capital:佩努孔达": {
+  "old": "Penukonda",
+  "mod": "Penukonda, Andhra Pradesh, India",
+  "note": "The hill fortress to which the Vijayanagara royal house withdrew after the Battle of Talikota."
  },
  "capital:克拉科夫": {
   "mod": "Kraków, Poland",
-  "old": "Kraków"
+  "old": "Kraków",
+  "note": "The capital of Poland. Władysław I was crowned here in 1320, and Casimir III founded a university here in 1364."
+ },
+ "capital:加兹温": {
+  "old": "Qazvin",
+  "mod": "Qazvin, Iran",
+  "note": "Tahmasp I moved the capital here to escape the Ottoman armies."
+ },
+ "capital:勃固（东吁）": {
+  "old": "Pegu (Toungoo)",
+  "mod": "Bago, Myanmar",
+  "note": "Tabinshwehti and Bayinnaung made Pegu their capital, and under Bayinnaung its palaces were at their most splendid. In 1599 the combined forces of Arakan and Toungoo royal kinsmen took it; Anaukpetlun made it the capital again in 1613, and in 1635 the capital moved to Ava."
+ },
+ "capital:勃固（汉达瓦底）": {
+  "old": "Pegu (Hanthawaddy)",
+  "mod": "Bago, Myanmar",
+  "note": "In 1369 the Mon kingdom moved its capital from Martaban to Pegu; Toungoo took it in 1539."
  },
  "capital:勒克瑙蒂": {
   "mod": "Gaur, Malda, West Bengal, India",
-  "old": "Lakhnauti"
+  "old": "Lakhnauti",
+  "note": "The old capital of Bengal, also called Gaur. Bengal was annexed by the Delhi Sultanate in 1324; after 1338 its provinces broke away, and in 1339 Ala al-Din Ali Shah seized the city and proclaimed himself king."
+ },
+ "capital:北京": {
+  "old": "Beijing",
+  "mod": "Beijing",
+  "note": "In 1403 the Yongle Emperor changed the name of Beiping to Beijing. Work on the palaces began in 1406 and was finished in 1420, and the capital was formally moved here in 1421. In 1425–1441 it was again called the temporary capital; from 1441 it was fixed as the capital, and with Nanjing it made up the Two Capitals."
+ },
+ "capital:北京（大顺）": {
+  "old": "Beijing (Great Shun)",
+  "mod": "Beijing",
+  "note": "The Great Shun army entered Beijing on the 19th day of the 3rd month of 1644. On the 29th day of the 4th month Li Zicheng took the imperial throne in the Wuying Hall, and the next day he set fire to the palace and withdrew west."
+ },
+ "capital:北京（清）": {
+  "old": "Beijing (Qing)",
+  "mod": "Beijing",
+  "note": "The Qing army entered Beijing in the 5th month of 1644, and in the 9th month the Shunzhi Emperor moved the capital here from Mukden."
  },
  "capital:升龙": {
   "mod": "Hanoi, Vietnam",
-  "old": "Thăng Long"
+  "old": "Thăng Long",
+  "note": "The capital of both the Lý and Trần dynasties; Yuan armies entered it twice, in 1285 and 1288."
+ },
+ "capital:升龙（莫朝）": {
+  "old": "Thăng Long (Mạc dynasty)",
+  "mod": "Hanoi, Vietnam",
+  "note": "In 1527 Mạc Đăng Dung usurped the Lê throne and made Thăng Long his capital; Trịnh Tùng took it in 1592."
+ },
+ "capital:华沙": {
+  "old": "Warsaw",
+  "mod": "Warsaw, Poland",
+  "note": "In 1596 Sigismund III moved the capital from Kraków to Warsaw."
+ },
+ "capital:南京（南明）": {
+  "old": "Nanjing (Southern Ming)",
+  "mod": "Nanjing, Jiangsu",
+  "note": "After the capital moved to Beijing, Nanjing remained as the auxiliary capital and kept its own Six Ministries. In the 5th month of 1644 Zhu Yousong, Prince of Fu, took the throne here; in the 5th month of the next year the Qing army crossed the Yangtze and Nanjing fell."
  },
  "capital:卡尔希": {
   "mod": "Karshi, Uzbekistan",
-  "old": "Qarshi"
+  "old": "Qarshi",
+  "note": "The palace city (Mongolian for \"palace\") that Kebek, khan of the Chagatai, built in Transoxiana; with it the khanate's center shifted west into Transoxiana."
+ },
+ "capital:卡斯塔莫努": {
+  "old": "Kastamonu",
+  "mod": "Kastamonu, Turkey",
+  "note": "The capital of the Beylik of Candar; the Ottomans took it in 1461."
  },
  "capital:古尔伯加": {
   "mod": "Kalaburagi, Karnataka, India",
-  "old": "Gulbarga"
+  "old": "Gulbarga",
+  "note": "The first capital of the Bahmani Sultanate."
  },
  "capital:叶密立（窝阔台系）": {
   "mod": "Emin, Xinjiang",
-  "old": "Emil (Ögedeid line)"
+  "old": "Emil (Ögedeid line)",
+  "note": "The center of Ögedei's appanage, which Kaidu made his base after 1269; Chapar met his downfall in 1306."
+ },
+ "capital:叶尔羌": {
+  "old": "Yarkand",
+  "mod": "Yarkant (Shache), Xinjiang",
+  "note": "Said Khan made it his capital after founding the Yarkand Khanate."
  },
  "capital:吉野": {
   "mod": "Yoshino, Nara, Japan",
-  "old": "Yoshino"
+  "old": "Yoshino",
+  "note": "In 1336 Emperor Go-Daigo fled to Yoshino and set up the Southern Court. In 1348 Northern Court forces burned the temporary palace at Yoshino, and the Southern Court moved to Anō."
  },
  "capital:君士坦丁堡": {
   "mod": "Istanbul, Turkey",
-  "old": "Constantinople"
+  "old": "Constantinople",
+  "note": "The Byzantine capital after its recovery in 1261. In the 14th century its population fell sharply, and what remained of its old prosperity depended largely on the Genoese trading station at Galata."
  },
  "capital:吴哥": {
   "mod": "Angkor, Siem Reap, Cambodia",
-  "old": "Angkor"
+  "old": "Angkor",
+  "note": "The capital of the Khmer Empire; the \"great city\" that Zhou Daguan saw was Angkor Thom, built by Jayavarman VII."
+ },
+ "capital:和林（北元）": {
+  "old": "Karakorum (Northern Yuan)",
+  "mod": "Kharkhorin, Övörkhangai, Mongolia",
+  "note": "In 1370 Emperor Shun died at Yingchang and Ayushiridara took the throne; when Yingchang fell he fled north to Karakorum, and the Northern Yuan was centered on it (the khan's court moved with the seasons); after the Battle of Buir Lake in 1388 the Northern Yuan broke apart."
+ },
+ "capital:哈只塔儿罕": {
+  "old": "Hajji Tarkhan",
+  "mod": "Astrakhan, Russia",
+  "note": "The capital of the Astrakhan Khanate, a trading town where the Volga enters the Caspian Sea; Russia took it in 1556."
+ },
+ "capital:喀山": {
+  "old": "Kazan",
+  "mod": "Kazan, Tatarstan, Russia",
+  "note": "The capital of the Khanate of Kazan. Ivan IV took it in 1552, and Russia built the Annunciation Cathedral here."
+ },
+ "capital:喀布尔（巴布尔）": {
+  "old": "Kabul (Babur)",
+  "mod": "Kabul, Afghanistan",
+  "note": "Babur took Kabul in 1504 and made it his base; in 1526 he marched south and founded the Mughal Empire, and after his death he was buried here."
+ },
+ "capital:埃利奇普尔": {
+  "old": "Ellichpur",
+  "mod": "Achalpur, Maharashtra, India",
+  "note": "The capital of the Imad Shahi dynasty."
+ },
+ "capital:埃迪尔内": {
+  "old": "Edirne",
+  "mod": "Edirne, Turkey",
+  "note": "The Ottomans took Adrianople around 1369 and renamed it Edirne. It was their capital for the Balkans until they moved to Istanbul in 1453."
  },
  "capital:多罗萨摩陀罗": {
   "mod": "Halebidu, Karnataka, India",
-  "old": "Dorasamudra"
+  "old": "Dorasamudra",
+  "note": "The capital of the Hoysalas, with exquisite star-shaped temples."
  },
  "capital:大不里士": {
   "mod": "Tabriz, Iran",
-  "old": "Tabriz"
+  "old": "Tabriz",
+  "note": "Abaqa moved the capital here in 1265. Under Ghazan Khan it was built up on a grand scale, and Rashid al-Din built the Rab'-e Rashidi quarter on its outskirts."
  },
  "capital:大不里士（出班）": {
   "mod": "Tabriz, Iran",
-  "old": "Tabriz (Chobanids)"
+  "old": "Tabriz (Chobanids)",
+  "note": "The Chobanids held Tabriz; in 1357 Jani Beg, khan of the Golden Horde, took the city."
  },
  "capital:大不里士（札剌亦儿）": {
   "mod": "Tabriz, Iran",
-  "old": "Tabriz (Jalayirids)"
+  "old": "Tabriz (Jalayirids)",
+  "note": "Uways took Tabriz in 1358 and made it his capital, with Baghdad as his second capital."
+ },
+ "capital:大不里士（白羊）": {
+  "old": "Tabriz (Aq Qoyunlu)",
+  "mod": "Tabriz, Iran",
+  "note": "After destroying the Qara Qoyunlu, Uzun Hasan made Tabriz his capital; Ismail I took it in 1501."
+ },
+ "capital:大不里士（萨法维）": {
+  "old": "Tabriz (Safavids)",
+  "mod": "Tabriz, Iran",
+  "note": "Ismail I proclaimed himself shah here and founded the Safavid dynasty. The Ottomans took the city several times, and in 1555 the capital moved to Qazvin."
+ },
+ "capital:大不里士（黑羊）": {
+  "old": "Tabriz (Qara Qoyunlu)",
+  "mod": "Tabriz, Iran",
+  "note": "The Qara Qoyunlu held Tabriz from 1406 and made it their capital after killing the Jalayirid sultan Ahmad in 1410; the Blue Mosque was built in 1465."
  },
  "capital:大都": {
   "mod": "Beijing",
-  "old": "Dadu"
+  "old": "Dadu",
+  "note": "Yanjing was renamed Zhongdu in 1264; from 1267 Liu Bingzhong built a new city northeast of the Jin Zhongdu, and in 1272 the capital was renamed Dadu. Its walls ran sixty li around, with eleven gates and the palace city in the middle, and Jishuitan Lake was the terminus of the grain transport. The Ming army entered the city in 1368 and renamed it Beiping."
+ },
+ "capital:奇托尔": {
+  "old": "Chittor",
+  "mod": "Chittorgarh, Rajasthan, India",
+  "note": "The hill fortress of the kingdom of Mewar, which fell three times, in 1303, 1535 and 1568; after Akbar took it in 1568 the royal house moved to Udaipur."
+ },
+ "capital:妙乌": {
+  "old": "Mrauk U",
+  "mod": "Mrauk U, Rakhine State, Myanmar",
+  "note": "The capital built by Narameikhla after he restored his kingdom in 1430; in the 16th–17th centuries it was a major trading center on the Bay of Bengal."
  },
  "capital:孙丹尼牙": {
   "mod": "Soltaniyeh, Zanjan, Iran",
-  "old": "Sultaniyya"
+  "old": "Sultaniyya",
+  "note": "The new capital that Öljeitü built on the steppe; the dome of his mausoleum still stands."
  },
  "capital:孟斯瓦": {
   "mod": "Luang Prabang, Laos",
-  "old": "Muang Sua"
+  "old": "Muang Sua",
+  "note": "The capital of the kingdom of Lan Xang founded by Fa Ngum, later called Luang Prabang."
  },
  "capital:安丰（宋）": {
   "mod": "Shou County, Anhui",
-  "old": "Anfeng (Song)"
+  "old": "Anfeng (Song)",
+  "note": "After Bianliang was lost Han Lin'er withdrew here; Lü Zhen took the city in the 2nd month of 1363."
  },
  "capital:尼科西亚": {
   "mod": "Nicosia, Cyprus",
-  "old": "Nicosia"
+  "old": "Nicosia",
+  "note": "The capital of the Lusignan dynasty."
  },
  "capital:巴格达（札剌亦儿）": {
   "mod": "Baghdad, Iraq",
-  "old": "Baghdad (Jalayirids)"
+  "old": "Baghdad (Jalayirids)",
+  "note": "Hasan Buzurg (\"the Great\") made Baghdad his base."
+ },
+ "capital:巴赫奇萨赖": {
+  "old": "Bakhchysarai",
+  "mod": "Bakhchysarai, Crimea, Ukraine",
+  "note": "In 1532 the Crimean Khanate moved its capital here from Salaçıq and built the Khan's Palace."
+ },
+ "capital:巴达维亚": {
+  "old": "Batavia",
+  "mod": "Jakarta, Indonesia",
+  "note": "In 1619 the Dutch East India Company took Jayakarta and renamed it Batavia; it was the Company's headquarters in Asia."
+ },
+ "capital:布哈拉": {
+  "old": "Bukhara",
+  "mod": "Bukhara, Uzbekistan",
+  "note": "From the mid-16th century it was the capital of the Shaybanid house, and afterwards the Khanate of Bukhara had its capital here."
  },
  "capital:布尔萨": {
   "mod": "Bursa, Turkey",
-  "old": "Bursa"
+  "old": "Bursa",
+  "note": "Orhan took Prusa in 1326 and made it his capital; Osman and Orhan are both buried here. The older view is that the Ottomans took Adrianople in 1361 and moved the capital to Edirne in 1365. Most scholars now hold that Adrianople passed to the Ottomans only around 1369 and did not at once become the capital (Murad I moved between Bursa, Didymoteicho and Edirne); this map follows the latter view."
  },
  "capital:布拉格": {
   "mod": "Prague, Czech Republic",
-  "old": "Prague"
+  "old": "Prague",
+  "note": "The capital of Bohemia. Under Charles IV it was the capital of the Holy Roman Empire, and the New Town, the Charles Bridge and Charles University were built."
+ },
+ "capital:布拉迪斯拉发（波若尼）": {
+  "old": "Bratislava (Pozsony)",
+  "mod": "Bratislava, Slovakia",
+  "note": "In 1536, with the Ottomans advancing and Buda in the hands of Zápolya's party, Habsburg Hungary made it its capital and coronation city (Buda fell to the Ottomans in 1541)."
  },
  "capital:布达": {
   "mod": "Budapest, Hungary",
   "note": "After the Mongol invasion Béla IV built a castle on the hill on the right bank of the Danube, which gradually became the royal seat.",
   "old": "Buda"
  },
+ "capital:希瓦": {
+  "old": "Khiva",
+  "mod": "Khiva, Uzbekistan",
+  "note": "The Khanate of Khiva moved its capital here around 1619."
+ },
  "capital:平安京": {
   "mod": "Kyoto, Japan",
-  "old": "Heian-kyō"
+  "old": "Heian-kyō",
+  "note": "The residence of the emperor. In 1336 Ashikaga Takauji set up a rival Northern Court here, and from 1338 the Muromachi shogunate was also based here."
  },
  "capital:平江（吴）": {
   "mod": "Suzhou, Jiangsu",
-  "old": "Pingjiang (Wu)"
+  "old": "Pingjiang (Wu)",
+  "note": "Zhang Shicheng took Pingjiang in 1356 and renamed it Longping Fu, using the Chengtian Temple as his palace; the city fell in the 9th month of 1367."
+ },
+ "capital:库库和屯（归化）": {
+  "old": "Kökeqota (Guihua)",
+  "mod": "Hohhot, Inner Mongolia",
+  "note": "Altan Khan began building the city on the Fengzhou plain in 1572, and in 1575 the Ming gave it the name Guihua. It was the center of the Tümed and of Tibetan Buddhism south of the Gobi; Hong Taiji took it in 1632."
  },
  "capital:应天": {
   "mod": "Nanjing, Jiangsu",
-  "old": "Yingtian"
+  "old": "Yingtian",
+  "note": "Zhu Yuanzhang took Jiqing in 1356 and renamed it Yingtian Fu. He became King of Wu here in 1364 and proclaimed himself emperor in 1368, making Yingtian the Southern Capital."
+ },
+ "capital:康提": {
+  "old": "Kandy",
+  "mod": "Kandy, Sri Lanka",
+  "note": "The capital of the Kingdom of Kandy in the central highlands of Sri Lanka, where the Tooth Relic was enshrined."
  },
  "capital:开京": {
   "mod": "Kaesong, North Korea",
-  "old": "Gaegyeong"
+  "old": "Gaegyeong",
+  "note": "In 1270 Goryeo moved its capital back from Ganghwa Island to Gaegyeong."
+ },
+ "capital:开京（朝鲜）": {
+  "old": "Gaegyeong (Joseon)",
+  "mod": "Kaesong, North Korea",
+  "note": "After the Strife of the Princes in 1398 King Jeongjong took the throne, and the next year he moved the capital back to Gaegyeong; in 1405 King Taejong moved it to Hanyang again."
  },
  "capital:开塞利（埃雷特纳）": {
   "mod": "Kayseri, Turkey",
-  "old": "Kayseri (Eretnids)"
+  "old": "Kayseri (Eretnids)",
+  "note": "Eretna made Kayseri his capital from about 1343. Mehmed I was killed here in 1365; in 1375 Karaman took Kayseri, and Ali withdrew to Sivas."
  },
  "capital:开罗（马穆鲁克）": {
   "mod": "Cairo, Egypt",
-  "old": "Cairo (Mamluks)"
+  "old": "Cairo (Mamluks)",
+  "note": "The Mamluk capital, where the Abbasid caliphs were kept as pensioners; in the 14th century it was the largest city of the Islamic world."
  },
  "capital:弗拉基米尔": {
   "mod": "Vladimir, Russia",
-  "old": "Vladimir"
+  "old": "Vladimir",
+  "note": "The capital of the Grand Principality of Vladimir, where each grand prince had to be enthroned; after 1299 the metropolitan resided here."
  },
  "capital:德瓦吉里": {
   "mod": "Daulatabad, Maharashtra, India",
-  "old": "Devagiri"
+  "old": "Devagiri",
+  "note": "The capital of the Yadavas, a stronghold built on an isolated hill."
  },
  "capital:德里": {
   "mod": "Delhi, India",
-  "old": "Delhi"
+  "old": "Delhi",
+  "note": "The capital of the Delhi Sultanate. Ala al-Din Khalji built the new city of Siri, and Ghiyath al-Din Tughluq built Tughlaqabad."
+ },
+ "capital:戈尔康达": {
+  "old": "Golconda",
+  "mod": "Golconda, Hyderabad, Telangana, India",
+  "note": "The capital of the Qutb Shahi dynasty; in 1591 the new city of Hyderabad was built to its east."
+ },
+ "capital:成都（大西）": {
+  "old": "Chengdu (Great Xi)",
+  "mod": "Chengdu, Sichuan",
+  "note": "Zhang Xianzhong took Chengdu in the 8th month of 1644 and proclaimed himself emperor in the 11th month, making Chengdu the Western Capital; in 1646 he abandoned the city and went north."
  },
  "capital:拉兰达": {
   "mod": "Karaman, Turkey",
-  "old": "Laranda"
+  "old": "Laranda",
+  "note": "The base of the Beylik of Karaman; it was later renamed Karaman after the ruling family."
+ },
+ "capital:拉合尔（莫卧儿）": {
+  "old": "Lahore (Mughals)",
+  "mod": "Lahore, Pakistan",
+  "note": "Akbar moved to Lahore to manage the northwestern frontier; afterwards Lahore, with Agra and Delhi, was one of the empire's main capitals."
+ },
+ "capital:拉萨（甘丹颇章）": {
+  "old": "Lhasa (Ganden Phodrang)",
+  "mod": "Lhasa, Tibet",
+  "note": "After destroying the Tsangpa Khan in 1642, Güshi Khan set up the Ganden Phodrang government at Lhasa with the Fifth Dalai Lama at its head; the rebuilding of the Potala Palace began in 1645."
+ },
+ "capital:撒马尔罕（帖木儿）": {
+  "old": "Samarkand (Timurids)",
+  "mod": "Samarkand, Uzbekistan",
+  "note": "Timur's capital. He carried off craftsmen from far and wide and built on a grand scale here (the Bibi-Khanym Mosque, Timur's mausoleum); from 1409 Ulugh Beg governed it."
+ },
+ "capital:撒马尔罕（昔班尼）": {
+  "old": "Samarkand (Shaybanids)",
+  "mod": "Samarkand, Uzbekistan",
+  "note": "Muhammad Shaybani took Samarkand in 1500 and made it his capital."
+ },
+ "capital:斯利那加": {
+  "old": "Srinagar",
+  "mod": "Srinagar, Indian-administered Kashmir",
+  "note": "The capital of the Kashmir Sultanate."
+ },
+ "capital:斯德哥尔摩": {
+  "old": "Stockholm",
+  "mod": "Stockholm, Sweden",
+  "note": "Founded in the mid-13th century, it was the capital of Sweden. In 1520 the Danish king Christian II massacred Swedish nobles here (the Stockholm Bloodbath), setting off the rising of Gustav Vasa."
  },
  "capital:斯科普里": {
   "mod": "Skopje, North Macedonia",
-  "old": "Skopje"
+  "old": "Skopje",
+  "note": "Stefan Dušan was crowned emperor here in 1346; it was the main seat of the Serbian Empire."
  },
  "capital:新柯沙里": {
   "mod": "Singosari, Malang, East Java, Indonesia",
-  "old": "Singhasari"
+  "old": "Singhasari",
+  "note": "The capital of the Singhasari dynasty, where Kertanegara was killed by Kediri forces in 1292."
  },
  "capital:新萨莱": {
   "mod": "near Tsarev, Volgograd Oblast, Russia (location disputed)",
-  "old": "New Sarai"
+  "old": "New Sarai",
+  "note": "The new capital of the Golden Horde, enlarged under Özbeg and Jani Beg; Timur destroyed it in 1395."
+ },
+ "capital:日喀则（桑珠孜）": {
+  "old": "Shigatse (Samdrubtse)",
+  "mod": "Shigatse, Tibet",
+  "note": "In 1565 Zhingshakpa, a retainer of the Rinpungpa, seized Samdrubtse (today's Shigatse). It became the center of the Tsangpa Khan regime, and Güshi Khan took it in 1642."
+ },
+ "capital:曼杜": {
+  "old": "Mandu",
+  "mod": "Mandu, Madhya Pradesh, India",
+  "note": "The hilltop capital of the Malwa Sultanate."
+ },
+ "capital:果阿": {
+  "old": "Goa",
+  "mod": "Old Goa, Goa, India",
+  "note": "Afonso de Albuquerque took Goa in 1510; it was afterwards the capital of Portuguese India (the Estado da Índia)."
+ },
+ "capital:柔佛": {
+  "old": "Johor",
+  "mod": "Johor Lama, Johor, Malaysia",
+  "note": "The new capital founded by the son of the last sultan of Malacca. Portugal and Aceh took it again and again, and the capital moved many times."
+ },
+ "capital:柯尼斯堡": {
+  "old": "Königsberg",
+  "mod": "Kaliningrad, Russia",
+  "note": "After Marienburg was lost in 1457, the Grand Master of the Teutonic Order moved to Königsberg; after 1525 it was the capital of the Duchy of Prussia."
+ },
+ "capital:武昌（大西）": {
+  "old": "Wuchang (Great Xi)",
+  "mod": "Wuchang, Wuhan, Hubei",
+  "note": "Zhang Xianzhong took Wuchang in the 5th month of 1643 and became King of Great Xi here; in the 8th month he went south to Changsha."
  },
  "capital:武昌（汉）": {
   "mod": "Wuchang, Wuhan, Hubei",
-  "old": "Wuchang (Han)"
+  "old": "Wuchang (Han)",
+  "note": "After proclaiming himself emperor in 1360, Chen Youliang made Jiangzhou and Wuchang his capitals. After the Battle of Lake Poyang, Chen Li fell back to hold Wuchang and surrendered in the 2nd month of 1364."
+ },
+ "capital:比德尔": {
+  "old": "Bidar",
+  "mod": "Bidar, Karnataka, India",
+  "note": "Around 1425 the Bahmani sultan Ahmad Shah moved the capital from Gulbarga to Bidar; it was later the capital of the Barid Shahi dynasty."
+ },
+ "capital:比贾布尔": {
+  "old": "Bijapur",
+  "mod": "Vijayapura (Bijapur), Karnataka, India",
+  "note": "The capital of the Adil Shahi dynasty."
  },
  "capital:毗奢耶那伽罗": {
   "mod": "Hampi, Karnataka, India",
-  "old": "Vijayanagara"
+  "old": "Vijayanagara",
+  "note": "The \"City of Victory\" on the Tungabhadra River, for the next two hundred years the largest city in southern India."
  },
  "capital:毗阇耶": {
   "mod": "An Nhơn, Gia Lai, Vietnam",
-  "old": "Vijaya"
+  "old": "Vijaya",
+  "note": "The capital of Champa (called \"Xinzhou\" in Song and Yuan times); Sogetu took it in 1283."
+ },
+ "capital:汉城": {
+  "old": "Hanseong",
+  "mod": "Seoul, South Korea",
+  "note": "In 1394 Yi Seong-gye moved the capital to Hanyang; the next year it was renamed Hanseong-bu, and Gyeongbokgung Palace was built. In 1399 King Jeongjong moved the capital back to Gaegyeong, and in 1405 King Taejong moved it to Hanyang again. In 1592 the city fell to the Japanese army and its palaces were burned."
  },
  "capital:汉阳（天完）": {
   "mod": "Hanyang, Wuhan, Hubei",
-  "old": "Hanyang (Tianwan)"
+  "old": "Hanyang (Tianwan)",
+  "note": "After taking Hanyang, Ni Wenjun brought Xu Shouhui here and made it the capital."
  },
  "capital:江州（天完）": {
   "mod": "Jiujiang, Jiangxi",
-  "old": "Jiangzhou (Tianwan)"
+  "old": "Jiangzhou (Tianwan)",
+  "note": "In 1359 Chen Youliang, holding Xu Shouhui in his power, moved the capital to Jiangzhou and styled himself King of Han."
+ },
+ "capital:江布尔": {
+  "old": "Jaunpur",
+  "mod": "Jaunpur, Uttar Pradesh, India",
+  "note": "The capital of the Sharqi dynasty, known as \"the Shiraz of India\"; the Atala Mosque and other buildings still stand."
+ },
+ "capital:江户": {
+  "old": "Edo",
+  "mod": "Tokyo, Japan",
+  "note": "Tokugawa Ieyasu entered Edo in 1590 and founded his shogunate here in 1603. It became the political center of Japan, while the emperor still lived in Kyoto."
  },
  "capital:汴梁（宋）": {
   "mod": "Kaifeng, Henan",
-  "old": "Bianliang (Song)"
+  "old": "Bianliang (Song)",
+  "note": "In the 5th month of 1358 Liu Futong took Bianliang and brought Han Lin'er here to make it his capital; in the 8th month of the next year Chaghan Temür took the city."
+ },
+ "capital:法塔赫布尔·西格里": {
+  "old": "Fatehpur Sikri",
+  "mod": "Fatehpur Sikri, Uttar Pradesh, India",
+  "note": "The new capital Akbar built in honor of the holy man Shaikh Salim; for lack of water and other reasons it was abandoned after little more than ten years."
+ },
+ "capital:洛韦": {
+  "old": "Longvek",
+  "mod": "Longvek, Kampong Chhnang, Cambodia",
+  "note": "The Khmer capital in the 16th century; Siam took it in 1594."
+ },
+ "capital:淡目": {
+  "old": "Demak",
+  "mod": "Demak, Central Java, Indonesia",
+  "note": "The capital of the first Islamic sultanate on the north coast of Java; its 15th-century Great Mosque still stands."
+ },
+ "capital:清化（后黎）": {
+  "old": "Thanh Hóa (Later Lê)",
+  "mod": "Thanh Hóa, Vietnam",
+  "note": "In 1533 Nguyễn Kim enthroned Lê Trang Tông in Ai Lao, and around 1543 he recovered Tây Đô in Thanh Hóa. The Later Lê made it their temporary capital, facing the Mạc in the north."
  },
  "capital:清莱": {
   "mod": "Chiang Rai, Thailand",
-  "old": "Chiang Rai"
+  "old": "Chiang Rai",
+  "note": "The capital built by King Mangrai in 1262; it moved to Chiang Mai in 1296."
  },
  "capital:清迈": {
   "mod": "Chiang Mai, Thailand",
-  "old": "Chiang Mai"
+  "old": "Chiang Mai",
+  "note": "The new city built by King Mangrai in 1296; its name means \"new city\"."
  },
  "capital:滁州（宋）": {
   "mod": "Chuzhou, Anhui",
-  "old": "Chuzhou (Song)"
+  "old": "Chuzhou (Song)",
+  "note": "After rescuing Han Lin'er, Zhu Yuanzhang settled him here; in 1366 Han Lin'er drowned while being brought to Yingtian."
+ },
+ "capital:满剌加": {
+  "old": "Malacca",
+  "mod": "Malacca, Malaysia",
+  "note": "Parameswara founded his state here around 1400. Commanding the Strait of Malacca, it was the greatest trading port of Southeast Asia; Portugal took it in 1511."
  },
  "capital:满者伯夷": {
   "mod": "Trowulan, East Java, Indonesia",
-  "old": "Majapahit"
+  "old": "Majapahit",
+  "note": "The capital built by Raden Wijaya in 1293; its red-brick ruins are scattered across the area of today's Trowulan."
  },
  "capital:潘杜阿": {
   "mod": "Pandua, Malda, West Bengal, India",
-  "old": "Pandua"
+  "old": "Pandua",
+  "note": "The capital of the Ilyas Shahi dynasty, where the Adina Mosque was built (1374)."
  },
  "capital:特尔诺沃": {
   "mod": "Veliko Tarnovo, Bulgaria",
-  "old": "Tarnovo"
+  "old": "Tarnovo",
+  "note": "The capital of the Second Bulgarian Empire."
  },
  "capital:特拉比松": {
   "mod": "Trabzon, Turkey",
-  "old": "Trebizond"
+  "old": "Trebizond",
+  "note": "The capital of the Empire of Trebizond, a port on the southern Black Sea coast linked to the trade route to Tabriz."
  },
  "capital:特维尔": {
   "mod": "Tver, Russia",
-  "old": "Tver"
+  "old": "Tver",
+  "note": "The capital of the Principality of Tver, a trading center on the upper Volga."
+ },
+ "capital:玉龙杰赤（希瓦汗国）": {
+  "old": "Urgench (Khanate of Khiva)",
+  "mod": "Konye-Urgench, Turkmenistan",
+  "note": "The capital when Ilbars founded the khanate in 1511; it declined after the Amu Darya changed course."
+ },
+ "capital:班达亚齐": {
+  "old": "Banda Aceh",
+  "mod": "Banda Aceh, Aceh, Indonesia",
+  "note": "The capital of the Aceh Sultanate, in the 16th–17th centuries the center of the pepper trade of northern Sumatra."
  },
  "capital:瑟于特": {
   "mod": "Söğüt, Bilecik, Turkey",
-  "old": "Söğüt"
+  "old": "Söğüt",
+  "note": "The base of Osman I; his father Ertuğrul is buried here."
  },
  "capital:瓦朗加尔": {
   "mod": "Warangal, Telangana, India",
-  "old": "Warangal"
+  "old": "Warangal",
+  "note": "The capital of the Kakatiyas, with two rings of walls, one of stone and one of earth."
  },
  "capital:的黎波里": {
   "mod": "Tripoli, Lebanon",
-  "old": "Tripoli"
+  "old": "Tripoli",
+  "note": "The capital of the County of Tripoli; it fell in 1289 and was razed."
+ },
+ "capital:盛京": {
+  "old": "Mukden (Shengjing)",
+  "mod": "Shenyang, Liaoning",
+  "note": "Nurhaci moved the capital to Shenyang in 1625. It was renamed Mukden (Shengjing) in 1634, and Hong Taiji built his palaces here (today's Shenyang Imperial Palace). In 1644 the Shunzhi Emperor moved the capital to Beijing and kept Mukden as the auxiliary capital."
  },
  "capital:科尼亚": {
   "mod": "Konya, Turkey",
-  "old": "Konya"
+  "old": "Konya",
+  "note": "The capital of the Sultanate of Rum; Rumi died here in 1273."
+ },
+ "capital:科特": {
+  "old": "Kotte",
+  "mod": "Kotte, Sri Lanka",
+  "note": "The capital of the Kingdom of Kotte; in 1565 the royal house moved to Colombo, held by the Portuguese."
  },
  "capital:第比利斯": {
   "mod": "Tbilisi, Georgia",
-  "old": "Tbilisi"
+  "old": "Tbilisi",
+  "note": "The capital of the Kingdom of Georgia, where George V \"the Brilliant\" reunited the country."
+ },
+ "capital:米斯特拉斯": {
+  "old": "Mystras",
+  "mod": "Mystras, Greece",
+  "note": "The capital of the Byzantine Despotate of the Morea. After Constantinople fell it was the last Byzantine stronghold, and it surrendered to the Ottomans in 1460."
  },
  "capital:素可泰": {
   "mod": "Sukhothai, Thailand",
-  "old": "Sukhothai"
+  "old": "Sukhothai",
+  "note": "The capital of the Sukhothai kingdom, whose power is recorded in the Ram Khamhaeng Inscription (1292)."
  },
  "capital:维也纳": {
   "mod": "Vienna, Austria",
-  "old": "Vienna"
+  "old": "Vienna",
+  "note": "The capital of the Duchy of Austria, which passed to the Habsburgs after 1278."
  },
  "capital:维尔纽斯": {
   "mod": "Vilnius, Lithuania",
-  "old": "Vilnius"
+  "old": "Vilnius",
+  "note": "In 1323, when Gediminas wrote to the pope and the Hanseatic towns, he named Vilnius as his capital for the first time."
  },
  "capital:维谢格拉德": {
   "mod": "Visegrád, Hungary",
-  "old": "Visegrád"
+  "old": "Visegrád",
+  "note": "Charles I of the House of Anjou moved the capital here in 1323; in 1335 the kings of Hungary, Poland and Bohemia met here in congress."
  },
  "capital:耶兹德（穆扎法尔）": {
   "mod": "Yazd, Iran",
-  "old": "Yazd (Muzaffarids)"
+  "old": "Yazd (Muzaffarids)",
+  "note": "The base of the Muzaffarid family."
+ },
+ "capital:艾哈迈德讷格尔": {
+  "old": "Ahmadnagar",
+  "mod": "Ahilyanagar (Ahmednagar), Maharashtra, India",
+  "note": "The capital founded by Malik Ahmad in 1494. The Mughals took it in 1600; the regent Chand Bibi was killed by her own men before the city fell."
+ },
+ "capital:艾哈迈达巴德": {
+  "old": "Ahmedabad",
+  "mod": "Ahmedabad, Gujarat, India",
+  "note": "The capital founded in 1411 by Sultan Ahmad Shah on the Sabarmati River, and the commercial center of the Gujarat Sultanate."
  },
  "capital:莫斯科": {
   "mod": "Moscow, Russia",
-  "old": "Moscow"
+  "old": "Moscow",
+  "note": "After Ivan I was made grand prince in 1328, Moscow became the grand prince's seat. The metropolitan moved here in 1325, and in 1367 Dmitry built a stone Kremlin."
+ },
+ "capital:莫斯科（俄国）": {
+  "old": "Moscow (Russia)",
+  "mod": "Moscow, Russia",
+  "note": "The Kremlin was rebuilt under Ivan III, and in 1547 Ivan IV was crowned tsar here. The Crimean Khanate burned the city in 1571, and Polish troops occupied it in 1610–1612."
  },
  "capital:萨布扎瓦尔": {
   "mod": "Sabzevar, Iran",
-  "old": "Sabzevar"
+  "old": "Sabzevar",
+  "note": "The place where the Sarbadars rose, and their capital."
  },
  "capital:萨莱": {
   "mod": "Selitrennoye, north of Astrakhan, Russia",
-  "old": "Sarai"
+  "old": "Sarai",
+  "note": "The capital of the Golden Horde, built by Batu; the princes of Rus' had to come here for investiture. In the mid-14th century the khan's court moved to New Sarai."
  },
  "capital:萨迦": {
   "mod": "Sakya, Shigatse, Tibet",
-  "old": "Sakya"
+  "old": "Sakya",
+  "note": "Home of the mother monastery of the Sakya school; the Sakya ponchen governed Ü-Tsang on behalf of the Yuan. The Phagmodrupa took it in 1354."
  },
  "capital:蒲甘": {
   "mod": "Bagan, Myanmar",
@@ -574,95 +1784,208 @@
  },
  "capital:蕲水（天完）": {
   "mod": "Xishui, Hubei",
-  "old": "Qishui (Tianwan)"
+  "old": "Qishui (Tianwan)",
+  "note": "In 1351 Xu Shouhui proclaimed himself emperor with Qishui as his capital; Yuan forces took it in the 12th month of 1353."
+ },
+ "capital:襄京": {
+  "old": "Xiangjing",
+  "mod": "Xiangyang, Hubei",
+  "note": "In the 12th month of 1642 Li Zicheng took Xiangyang; in the 1st month of the next year he renamed it Xiangjing and became King of New Shun here; in the 10th month he entered Guanzhong."
+ },
+ "capital:西安（大顺）": {
+  "old": "Xi'an (Great Shun)",
+  "mod": "Xi'an, Shaanxi",
+  "note": "Li Zicheng entered Xi'an in the 10th month of 1643, and in the 1st month of the next year he founded his state here with the dynastic name Great Shun, making Xi'an the Western Capital. In the 1st month of 1645 the Qing army broke through Tong Pass, and Li Zicheng abandoned the city and fled south."
  },
  "capital:西斯": {
   "mod": "Kozan, Turkey",
-  "old": "Sis"
+  "old": "Sis",
+  "note": "The capital of the Armenian Kingdom of Cilicia; the Mamluks took it in 1375."
+ },
+ "capital:西都（胡朝）": {
+  "old": "Tây Đô (Hồ dynasty)",
+  "mod": "Tây Đô Citadel, Thanh Hóa, Vietnam",
+  "note": "In 1397 Hồ Quý Ly built the citadel of Tây Đô in Thanh Hóa and forced Emperor Trần Thuận Tông to move the capital here; Hồ Quý Ly usurped the throne in 1400. Ming forces took it in 1407."
  },
  "capital:设拉子（因朱）": {
   "mod": "Shiraz, Iran",
-  "old": "Shiraz (Injuids)"
+  "old": "Shiraz (Injuids)",
+  "note": "The Injuids held Shiraz; the poet Hafez spent his early years at their court."
  },
  "capital:设拉子（穆扎法尔）": {
   "mod": "Shiraz, Iran",
-  "old": "Shiraz (Muzaffarids)"
+  "old": "Shiraz (Muzaffarids)",
+  "note": "Mubariz al-Din took Shiraz in 1353 and made it his capital."
+ },
+ "capital:赫图阿拉": {
+  "old": "Hetu Ala",
+  "mod": "Yongling, Xinbin, Liaoning",
+  "note": "Nurhaci built a city here in 1603, and in 1616 he proclaimed himself khan and founded his state here; he moved the capital to Liaoyang in 1621. In 1634 it was honored with the name Xingjing."
  },
  "capital:赫拉特（卡尔特）": {
   "mod": "Herat, Afghanistan",
-  "old": "Herat (Kartids)"
+  "old": "Herat (Kartids)",
+  "note": "The capital of the Kartids. After the Mongols massacred its people in the early 13th century, the Kart family rebuilt it."
+ },
+ "capital:赫拉特（帖木儿）": {
+  "old": "Herat (Timurids)",
+  "mod": "Herat, Afghanistan",
+  "note": "Shah Rukh made Herat his capital. Later, under Husayn Bayqara, the arts reached their height (the poet Navoi, the painter Behzad); Shaybani took it in 1507."
+ },
+ "capital:辽阳（东京城）": {
+  "old": "Liaoyang (Dongjing City)",
+  "mod": "Liaoyang, Liaoning",
+  "note": "After taking Liaoyang in 1621 the Later Jin moved its capital here. The next year it built a new city, Dongjing City, on the Taizi River east of the town, and in 1625 it moved to Shenyang."
+ },
+ "capital:迪亚巴克尔（白羊）": {
+  "old": "Diyarbakır (Aq Qoyunlu)",
+  "mod": "Diyarbakır, Turkey",
+  "note": "The center of the Aq Qoyunlu tribal confederation; after Uzun Hasan destroyed the Qara Qoyunlu he moved the capital to Tabriz."
  },
  "capital:道拉塔巴德": {
   "mod": "Daulatabad, Maharashtra, India",
-  "old": "Daulatabad"
+  "old": "Daulatabad",
+  "note": "Formerly Devagiri, the capital of the Yadavas. In 1327 Muhammad bin Tughluq moved the capital here and forced the people of Delhi to move south; later the capital was moved back to Delhi."
  },
  "capital:那不勒斯": {
   "mod": "Naples, Italy",
-  "old": "Naples"
+  "old": "Naples",
+  "note": "After losing the island of Sicily the House of Anjou made this its capital; the realm is known as the Kingdom of Naples."
  },
  "capital:邦牙": {
   "mod": "near Inwa, Mandalay Region, Myanmar",
-  "old": "Pinya"
+  "old": "Pinya",
+  "note": "The capital built in 1313 by Thihathu, one of the three Myinsaing brothers."
  },
  "capital:重庆（夏）": {
   "mod": "Chongqing",
-  "old": "Chongqing (Xia)"
+  "old": "Chongqing (Xia)",
+  "note": "Ming Yuzhen proclaimed himself emperor here in 1362, with the dynastic name Xia."
+ },
+ "capital:金边": {
+  "old": "Phnom Penh",
+  "mod": "Phnom Penh, Cambodia",
+  "note": "After the fall of Angkor the Khmer royal house moved, around 1434, to Phnom Penh at the Chaktomuk confluence."
+ },
+ "capital:钱德拉吉里": {
+  "old": "Chandragiri",
+  "mod": "Chandragiri, Andhra Pradesh, India",
+  "note": "The last capital of Vijayanagara."
  },
  "capital:锡瓦斯（埃雷特纳）": {
   "mod": "Sivas, Turkey",
-  "old": "Sivas (Eretnids)"
+  "old": "Sivas (Eretnids)",
+  "note": "Eretna first made Sivas his capital and later moved to Kayseri (the year is uncertain; roughly when he took the title of sultan, around 1343)."
  },
  "capital:镰仓": {
   "mod": "Kamakura, Kanagawa, Japan",
-  "old": "Kamakura"
+  "old": "Kamakura",
+  "note": "The seat of the Kamakura shogunate. Nitta Yoshisada stormed it in 1333, and the Hōjō clan fell."
  },
  "capital:阿力麻里": {
   "mod": "Huocheng, Xinjiang",
-  "old": "Almaliq"
+  "old": "Almaliq",
+  "note": "A city in the Ili valley, the center of the Chagatai Khanate and an important station in the Yuan's dealings with the northwestern princes."
  },
  "capital:阿力麻里（东察合台）": {
   "mod": "Huocheng, Xinjiang",
-  "old": "Almaliq (Eastern Chagatai)"
+  "old": "Almaliq (Eastern Chagatai)",
+  "note": "One of the seats of the khans of the Eastern Chagatai Khanate, whose court moved with the seasons between the Ili valley and Semirechye."
  },
  "capital:阿卡": {
   "mod": "Acre, Israel",
-  "old": "Acre"
+  "old": "Acre",
+  "note": "The de facto capital of the Kingdom of Jerusalem and the busiest port of the eastern Mediterranean coast; it fell in 1291."
  },
  "capital:阿尔塔": {
   "mod": "Arta, Greece",
-  "old": "Arta"
+  "old": "Arta",
+  "note": "The capital of the Despotate of Epirus. Byzantium recovered it in 1340, and it passed to Serbia in 1348; Nikephoros II restored the despotate in 1356, and after 1359 the Albanian chieftain Peter Losha held it."
+ },
+ "capital:阿尔巴尤利亚": {
+  "old": "Alba Iulia",
+  "mod": "Alba Iulia, Romania",
+  "note": "The capital of the Principality of Transylvania."
+ },
+ "capital:阿格拉": {
+  "old": "Agra",
+  "mod": "Agra, Uttar Pradesh, India",
+  "note": "The capital of Babur and Akbar; Akbar built Agra Fort. Shah Jahan built the Taj Mahal here for his late wife (1632–1653), and in 1648 he moved the capital to Delhi."
  },
  "capital:阿瑜陀耶": {
   "mod": "Phra Nakhon Si Ayutthaya, Thailand",
-  "old": "Ayutthaya"
+  "old": "Ayutthaya",
+  "note": "In 1351 King U Thong built his capital on an island ringed by the Menam, Lopburi and Pa Sak rivers."
  },
  "capital:阿瓦": {
   "mod": "Inwa, Mandalay Region, Myanmar",
-  "old": "Ava"
+  "old": "Ava",
+  "note": "The new capital built in 1365 by Thado Minbya where the Myitnge River meets the Irrawaddy; for centuries afterwards Burma was often called \"Ava\"."
+ },
+ "capital:阿瓦（东吁）": {
+  "old": "Ava (Toungoo)",
+  "mod": "Inwa, Mandalay Region, Myanmar",
+  "note": "From 1597 King Nyaungyan rebuilt the dynasty at Ava, and in 1635 King Thalun moved the capital to Ava again."
+ },
+ "capital:顺化（阮主）": {
+  "old": "Huế (Nguyễn lords)",
+  "mod": "around Huế, Vietnam",
+  "note": "Nguyễn Hoàng was sent out to hold Thuận Hóa in 1558, and after returning south in 1600 he made the Thuận Hóa area his seat (the seat moved several times and was fixed at Phú Xuân in 1687)."
+ },
+ "capital:首里": {
+  "old": "Shuri",
+  "mod": "Shuri, Naha, Okinawa, Japan",
+  "note": "Under Shō Hashi, king of Chūzan (early 15th century), the capital moved from Urasoe to Shuri and Shuri Castle was built; after unification it was the capital of the Ryukyu Kingdom."
+ },
+ "capital:马尼拉": {
+  "old": "Manila",
+  "mod": "Manila, Philippines",
+  "note": "In 1571 Legazpi took Manila and made it the capital of the Spanish Philippines."
+ },
+ "capital:马打蓝（哥打格德）": {
+  "old": "Mataram (Kotagede)",
+  "mod": "Kotagede, Yogyakarta, Indonesia",
+  "note": "The early capital of the Mataram kingdom; under Sultan Agung the capital moved to nearby Karta."
  },
  "capital:马杜赖": {
   "mod": "Madurai, Tamil Nadu, India",
-  "old": "Madurai"
+  "old": "Madurai",
+  "note": "The capital of the Pandyas and the site of the Meenakshi Temple."
  },
  "capital:马杜赖（苏丹国）": {
   "mod": "Madurai, Tamil Nadu, India",
-  "old": "Madurai (Sultanate)"
+  "old": "Madurai (Sultanate)",
+  "note": "The capital of the Madurai Sultanate."
  },
  "capital:马林堡": {
   "mod": "Malbork, Poland",
-  "old": "Marienburg"
+  "old": "Marienburg",
+  "note": "In 1309 the Grand Master of the Teutonic Order moved his seat here from Venice; it is the largest brick castle in Europe."
  },
  "capital:马都八": {
   "mod": "Mottama, Mon State, Myanmar",
-  "old": "Martaban"
+  "old": "Martaban",
+  "note": "Where Wareru made himself king, and the capital of the Mon kingdom; the capital moved to Donwun in 1364 and to Pegu in 1369."
+ },
+ "capital:高尔": {
+  "old": "Gaur",
+  "mod": "Gaur, Malda, West Bengal, India",
+  "note": "The Bengal Sultanate moved its capital back from Pandua to Gaur, a city of many brick mosques. After the 16th century it was abandoned because the Ganges changed course and plague broke out."
+ },
+ "capital:高平（莫朝）": {
+  "old": "Cao Bằng (Mạc dynasty)",
+  "mod": "Cao Bằng, Vietnam",
+  "note": "After losing Thăng Long in 1592 the Mạc fell back to hold Cao Bằng, where, backed first by the Ming and then by the Qing, they lasted until 1677."
  },
  "capital:高昌": {
   "mod": "Gaochang ruins, Turpan, Xinjiang",
-  "old": "Qocho"
+  "old": "Qocho",
+  "note": "The royal city of the Uyghur idiquts, also called Qara-Khoja; they wintered at Qocho and summered at Beiting. After 1275 it was besieged again and again by Duwa and others; in the early 1280s the idiqut Qochqar Tegin was killed in battle, and his son Niulin Tegin moved east to Yongchang."
  },
  "capital:高邮（大周）": {
   "mod": "Gaoyou, Jiangsu",
-  "old": "Gaoyou (Great Zhou)"
+  "old": "Gaoyou (Great Zhou)",
+  "note": "In 1354 Zhang Shicheng became King Cheng here, with the dynastic name Great Zhou."
  },
  "desert:内夫得沙漠": {
   "mod": "Nafud Desert",
@@ -686,7 +2009,8 @@
  },
  "desert:叙利亚沙漠": {
   "mod": "Syrian Desert",
-  "old": "Syrian Desert"
+  "old": "Syrian Desert",
+  "note": "The desert between Damascus and Baghdad, the frontier between the Mamluks and the Ilkhanate, roamed by Bedouin tribes."
  },
  "desert:塔尔沙漠": {
   "mod": "Thar Desert",
@@ -695,15 +2019,18 @@
  },
  "desert:大流沙": {
   "mod": "Taklamakan Desert",
-  "old": "Great Flowing Sands"
+  "old": "Great Flowing Sands",
+  "note": "The great desert amid the cities south of the Tian Shan."
  },
  "desert:大漠": {
   "mod": "Gobi Desert",
-  "old": "Gobi"
+  "old": "Gobi",
+  "note": "The Gobi between the steppes south and north of it. Yuan post roads ran across it from Dadu and Shangdu to Karakorum."
  },
  "desert:毛乌素沙地": {
   "mod": "Mu Us Sandy Land",
-  "old": "Mu Us Sandy Land"
+  "old": "Mu Us Sandy Land",
+  "note": "The sandy land of the southern Ordos Plateau; by the Song–Xia period there was already much drifting sand. The name is modern."
  },
  "desert:空旷之地": {
   "mod": "Rub' al Khali",
@@ -712,7 +2039,8 @@
  },
  "desert:红沙漠": {
   "mod": "Kyzylkum Desert",
-  "old": "Kyzylkum"
+  "old": "Kyzylkum",
+  "note": "The desert between the Amu Darya and the Syr Darya."
  },
  "desert:西部沙漠": {
   "mod": "Libyan Desert",
@@ -726,186 +2054,653 @@
  },
  "desert:黑沙漠": {
   "mod": "Karakum Desert",
-  "old": "Karakum"
+  "old": "Karakum",
+  "note": "Between Khorasan and Khwarazm."
+ },
+ "event:《永乐大典》成书": {
+  "old": "Yongle Encyclopedia completed",
+  "mod": "Nanjing, Jiangsu",
+  "yt": "1408",
+  "note": "Compiled on imperial orders by Xie Jin, Yao Guangxiao and others, it gathered seven to eight thousand works in more than 22,000 juan, the largest encyclopedia of premodern China."
  },
  "event:《爪哇史颂》成书": {
   "mod": "Trowulan, East Java, Indonesia",
   "old": "Nagarakretagama completed",
-  "yt": "1365"
+  "yt": "1365",
+  "note": "Prapanca, a court poet of Majapahit, completed the long poem Nagarakretagama, which describes the royal progresses of Hayam Wuruk and lists nearly a hundred tributary lands spread across the Malay Archipelago."
+ },
+ "event:一条鞭法": {
+  "old": "Single Whip reform",
+  "mod": "Beijing",
+  "yt": "1581",
+  "note": "The senior grand secretary Zhang Juzheng extended the Single Whip reform to the whole country, combining the land tax, labor service and miscellaneous levies into a single charge assessed by acreage and paid in silver, so that taxes and service were monetized. Zhang Juzheng died in 1582 and his property was soon confiscated, and most of his reforms were abandoned."
+ },
+ "event:七大恨": {
+  "old": "Seven Grievances",
+  "mod": "Fushun, Liaoning",
+  "yt": "4th month, 1618",
+  "note": "Nurhaci proclaimed the \"Seven Grievances\" to Heaven, rose against the Ming and took Fushun."
+ },
+ "event:东林书院": {
+  "old": "Donglin Academy",
+  "mod": "Wuxi, Jiangsu",
+  "yt": "1604",
+  "note": "Gu Xiancheng, Gao Panlong and others restored the Donglin Academy, where they lectured and debated the affairs of the court; the \"Donglin faction\" that grew out of it later stood against the eunuch faction."
+ },
+ "event:丰臣秀吉统一日本": {
+  "old": "Toyotomi Hideyoshi unifies Japan",
+  "mod": "Odawara, Kanagawa, Japan",
+  "yt": "1590",
+  "note": "Toyotomi Hideyoshi besieged Odawara and the Later Hōjō surrendered; the daimyo of the northeast submitted one after another, and the Sengoku period in Japan came to an end."
  },
  "event:亚历山大港之劫": {
   "mod": "Alexandria, Egypt",
   "old": "Sack of Alexandria",
-  "yt": "9th month, 1365"
+  "yt": "9th month, 1365",
+  "note": "King Peter I of Cyprus led a crusade that broke into Alexandria, plundered it for three days and withdrew. The Mamluks soon retaliated, and crusading in the eastern Mediterranean faded from then on."
+ },
+ "event:仰华寺会见": {
+  "old": "Meeting at Yanghua Temple",
+  "mod": "Gonghe–Guide area, Qinghai (Yanghua Temple)",
+  "yt": "5th month, 1578",
+  "note": "At the Yanghua Temple in Qinghai, Altan Khan met Sonam Gyatso, a great lama of the Gelug school, and the two exchanged honorific titles. Sonam Gyatso received the title \"Dalai Lama\" (he was later counted as the Third Dalai Lama), and Tibetan Buddhism then spread widely among the Mongols."
+ },
+ "event:伊凡四世称沙皇": {
+  "old": "Ivan IV crowned tsar",
+  "mod": "Moscow, Russia",
+  "yt": "12th month, 1546 (January 1547)",
+  "note": "Ivan IV was crowned at Moscow as \"Tsar of All Russia\"."
  },
  "event:伊本·白图泰来华": {
   "mod": "Quanzhou, Fujian",
   "old": "Ibn Battuta in China",
-  "yt": "c. 1345–1346"
+  "yt": "c. 1345–1346",
+  "note": "The Moroccan traveler Ibn Battuta came to China from India by way of Sumatra. His travel account calls Quanzhou \"Zaitun\" and describes more than a hundred large ships and countless small ones in its harbor, one of the greatest ports in the world."
  },
  "event:伯颜罢相": {
   "mod": "Beijing",
   "old": "Fall of Bayan",
-  "yt": "2nd month, 1340"
+  "yt": "2nd month, 1340",
+  "note": "Bayan, the Right Chancellor who had monopolized power, was removed in a plot by his nephew Toqto'a and Emperor Shun, and died on his way into exile. Toqto'a took charge of the government, restored the civil examinations and directed the compilation of the histories of Liao, Jin and Song (completed in 1345)."
+ },
+ "event:俄国取阿斯特拉罕": {
+  "old": "Russia takes Astrakhan",
+  "mod": "Astrakhan, Russia",
+  "yt": "1556",
+  "note": "Ivan IV sent an army to conquer the Astrakhan Khanate. The whole Volga basin passed to Russia, which thereby controlled the waterway to the Caspian Sea."
+ },
+ "event:俺答封贡": {
+  "old": "Altan granted title and tribute trade",
+  "mod": "Datong, Shanxi",
+  "yt": "3rd month, 1571",
+  "note": "The Ming made Altan the \"Obedient and Righteous Prince\" (Shunyi Wang), gave offices to his sons, brothers and commanders, and opened horse markets at Datong, Xuanfu, Zhangjiakou and elsewhere. For decades afterward there was little large-scale fighting on the northern frontier."
+ },
+ "event:兀鲁伯天文台": {
+  "old": "Ulugh Beg Observatory",
+  "mod": "Samarkand, Uzbekistan",
+  "yt": "1420s",
+  "note": "Ulugh Beg built a great observatory at Samarkand. The astronomical tables compiled there, the Zij of Ulugh Beg (Zij-i Jadid-i Gurgani), give the positions of more than a thousand stars."
  },
  "event:元朝恢复科举": {
   "mod": "Beijing",
   "old": "Yuan restores the civil examinations",
-  "yt": "1315"
+  "yt": "1315",
+  "note": "In the 11th month of 1313 Emperor Renzong decreed that the civil examinations be held, and in 1315 the first metropolitan examination took place. Candidates were examined on Zhu Xi's Collected Commentaries on the Four Books, and the successful were posted on two lists, one for Mongols and Semu and one for Han and Southerners."
+ },
+ "event:刘六刘七起义": {
+  "old": "Liu Liu and Liu Qi uprising",
+  "mod": "Bazhou, Hebei",
+  "yt": "1510–1512",
+  "note": "The brothers Liu Liu and Liu Qi of Bazhou rose in revolt and fought their way across Northern Zhili, Shandong, Henan and Huguang. They came close to Beijing three times before they were defeated in 1512."
+ },
+ "event:利玛窦入华": {
+  "old": "Matteo Ricci enters China",
+  "mod": "Zhaoqing, Guangdong",
+  "yt": "1583",
+  "note": "The Jesuits Matteo Ricci and Michele Ruggieri were allowed to live and build a church at Zhaoqing. Ricci later went north and entered Beijing in 1601, spreading Catholicism and Western science; with Xu Guangqi he translated the first six books of Euclid's Elements (1607)."
  },
  "event:加里波利地震": {
   "mod": "Gelibolu, Çanakkale, Turkey",
   "old": "Gallipoli earthquake",
-  "yt": "2nd month, 1354"
+  "yt": "2nd month, 1354",
+  "note": "An earthquake brought down the walls of Gallipoli and its people fled. Orhan's son Süleyman Pasha led the Turks in to occupy it, and the Ottomans thus gained their first foothold in Europe."
  },
  "event:医院骑士团取罗得岛": {
   "mod": "Rhodes, Greece",
   "old": "Hospitallers take Rhodes",
-  "yt": "1306–1310"
+  "yt": "1306–1310",
+  "note": "After the fall of Acre the Knights Hospitaller withdrew to Cyprus. From 1306 they attacked Byzantine Rhodes, and by 1310 they held the whole island, which they used as a maritime base against the Turks."
+ },
+ "event:华县大地震": {
+  "old": "Huaxian earthquake",
+  "mod": "Huazhou District, Weinan, Shaanxi",
+  "yt": "12th month, 1555 (January 1556)",
+  "note": "A great earthquake struck Guanzhong, with its epicenter around Hua County. More than 800,000 people were crushed to death or died in the famine and epidemics that followed, the highest death toll of any recorded earthquake."
  },
  "event:南北朝分立": {
   "mod": "Yoshino, Nara, Japan",
   "old": "Split into Northern and Southern Courts",
-  "yt": "12th month, 1336"
+  "yt": "12th month, 1336",
+  "note": "Emperor Go-Daigo escaped from Kyoto and set up a rival court at Yoshino, facing the Northern Court installed by Ashikaga Takauji. This is known as the period of the Northern and Southern Courts (until 1392)."
  },
  "event:南坡之变": {
   "mod": "south of Shangdu, Zhenglan Banner, Inner Mongolia",
   "old": "Nanpo coup",
-  "yt": "8th month, 1323"
+  "yt": "8th month, 1323",
+  "note": "Returning south from Shangdu, Emperor Yingzong of Yuan halted at Nanpo, where the censor-in-chief Tegshi and others murdered him and his chancellor Baiju; they brought in Yesün Temür, Prince of Jin, to take the throne (the Taiding Emperor)."
+ },
+ "event:卢布林联合": {
+  "old": "Union of Lublin",
+  "mod": "Lublin, Poland",
+  "yt": "6th month, 1569",
+  "note": "The Kingdom of Poland and the Grand Duchy of Lithuania merged into the Polish–Lithuanian Commonwealth, with a jointly elected king and a common diet; the Ukrainian lands were transferred to the Polish Crown."
+ },
+ "event:双屿港之役": {
+  "old": "Raid on Shuangyu",
+  "mod": "around Liuheng Island, Zhoushan, Zhejiang",
+  "yt": "4th month, 1548",
+  "note": "Zhu Wan, grand coordinator of Zhejiang, sent troops to destroy the smuggling base at Shuangyu harbor. The next year Zhu Wan was impeached and killed himself; the maritime ban grew ever stricter and the wokou raids ever fiercer."
  },
  "event:合赞改宗": {
   "mod": "around Firuzkuh, Iran",
   "old": "Conversion of Ghazan",
-  "yt": "5th month, 1295"
+  "yt": "5th month, 1295",
+  "note": "Persuaded by the general Nawruz, Ghazan, a prince of the Ilkhanate, converted to Islam, and the same year he seized the throne. From then on Islam was the state religion of the Ilkhanate."
+ },
+ "event:后金建国": {
+  "old": "Later Jin founded",
+  "mod": "Yongling, Xinbin, Liaoning (Hetu Ala)",
+  "yt": "1st month, 1616",
+  "note": "Nurhaci took the title of khan at Hetu Ala, naming his state Jin (Later Jin) and his era Tianming (some hold that the era name Tianming was applied later, in retrospect)."
  },
  "event:周达观使真腊": {
   "mod": "Angkor, Siem Reap, Cambodia",
   "old": "Zhou Daguan's mission to Angkor",
-  "yt": "1296–1297"
+  "yt": "1296–1297",
+  "note": "Zhou Daguan of Wenzhou went with a Yuan embassy to the Khmer Empire and lived for a year at Angkor. After returning home he wrote A Record of Cambodia, the only firsthand account of the city of Angkor at its height."
+ },
+ "event:壬寅宫变": {
+  "old": "Renyin Palace Plot",
+  "mod": "Beijing",
+  "yt": "10th month, 1542",
+  "note": "A dozen or so palace women led by Yang Jinying tried to strangle the sleeping Jiajing Emperor with a cord, but they mistakenly tied a fixed knot that would not slip, and the attempt failed. The women were put to death by slow slicing. Afterward the Jiajing Emperor moved to the West Park and did not hold court for more than twenty years."
  },
  "event:大德约和": {
   "mod": "Beijing",
   "old": "Peace of Dade",
-  "yt": "1303"
+  "yt": "1303",
+  "note": "Duwa, Chapar and others sent envoys to sue for peace, and Emperor Chengzong of Yuan accepted. The princes laid down their arms and reopened the post roads, and the khanates of the Great Mongol State once again acknowledged the Yuan emperor, in name, as their common sovereign."
+ },
+ "event:大清建号": {
+  "old": "Great Qing proclaimed",
+  "mod": "Shenyang, Liaoning",
+  "yt": "4th month, 1636",
+  "note": "Hong Taiji took the throne as emperor at Mukden (Shengjing) and changed the name of the state to Great Qing and the era to Chongde (the year before, he had renamed his people Manchu)."
+ },
+ "event:大礼议": {
+  "old": "Great Rites Controversy",
+  "mod": "Beijing",
+  "yt": "1521–1524",
+  "note": "The Jiajing Emperor, who had come to the throne from a princely fief, insisted on honoring his natural father, Prince Xian of Xing, as his imperial father, and clashed with Yang Tinghe and other ministers for three years. In 1524 the officials who wept in protest at the Zuoshun Gate were flogged at court, and more than ten of them died."
+ },
+ "event:大西称帝": {
+  "old": "Great Xi empire proclaimed",
+  "mod": "Chengdu, Sichuan",
+  "yt": "11th month, 1644",
+  "note": "Zhang Xianzhong proclaimed himself emperor at Chengdu, naming the state Great Xi and the era Dashun, and made Chengdu his Western Capital."
+ },
+ "event:大顺建国": {
+  "old": "Great Shun founded",
+  "mod": "Xi'an, Shaanxi",
+  "yt": "1st month, 1644",
+  "note": "At Xi'an Li Zicheng proclaimed the state of Great Shun, with the era name Yongchang, and made Xi'an his Western Capital; he then crossed the Yellow River and marched east."
  },
  "event:天历之变": {
   "mod": "Mantouying, Zhangbei, Hebei (Ongghuchad)",
-  "old": "Tianli incident",
-  "yt": "8th month, 1329"
+  "old": "Tianli Incident",
+  "yt": "8th month, 1329",
+  "note": "Emperor Mingzong (Kusala) took the throne north of Hening in the 1st month. On his way south he met Emperor Wenzong at Ongghuchad in the 8th month, and a few days later he died suddenly; Emperor Wenzong resumed the throne. This is known as the Tianli Incident."
+ },
+ "event:夺门之变": {
+  "old": "Duomen Coup",
+  "mod": "Beijing",
+  "yt": "1st month, 1457",
+  "note": "While the Jingtai Emperor lay gravely ill, Shi Heng, Cao Jixiang, Xu Youzhen and others led troops into the Southern Palace and restored Emperor Yingzong to the throne. The era was changed to Tianshun, and Yu Qian was falsely accused and executed."
  },
  "event:室町幕府": {
   "mod": "Kyoto, Japan",
   "old": "Muromachi shogunate",
-  "yt": "8th month, 1338"
+  "yt": "8th month, 1338",
+  "note": "Ashikaga Takauji was appointed shogun and founded the Muromachi shogunate (Ashikaga shogunate), which served the emperors of the Northern Court."
+ },
+ "event:岛原之乱": {
+  "old": "Shimabara Rebellion",
+  "mod": "Shimabara, Nagasaki, Japan",
+  "yt": "11th month, 1637 – 2nd month, 1638",
+  "note": "A rising of Catholic peasants in Shimabara and Amakusa on Kyushu. The shogunate gathered more than 100,000 men to crush it; afterward the ban on Christianity and the closing of the country were enforced more strictly, and in 1639 Portuguese ships were forbidden to come."
+ },
+ "event:崇祯帝自缢": {
+  "old": "Chongzhen Emperor hangs himself",
+  "mod": "Jingshan, Beijing",
+  "yt": "3rd month, 1644",
+  "note": "On the 17th day of the 3rd month the Great Shun army surrounded Beijing, and on the 18th it broke into the outer city. At dawn on the 19th the eunuch Cao Huachun and others opened the gates and surrendered; the Chongzhen Emperor hanged himself on Coal Hill (today's Jingshan), and the Ming came to an end."
+ },
+ "event:己亥东征": {
+  "old": "Gihae Eastern Expedition",
+  "mod": "Tsushima, Nagasaki, Japan",
+  "yt": "6th month, 1419",
+  "note": "Because wokou from Tsushima had raided again and again, Joseon sent Yi Jong-mu with more than two hundred warships to attack Tsushima; the troops withdrew after a little over a month. From then on the Sō clan of Tsushima declared itself a vassal of Joseon and traded with it."
+ },
+ "event:巴达维亚": {
+  "old": "Batavia",
+  "mod": "Jakarta, Indonesia",
+  "yt": "4th month, 1619",
+  "note": "Jan Pieterszoon Coen, governor-general of the Dutch East India Company, took Jayakarta, renamed it Batavia and made it the Company's headquarters in Asia."
+ },
+ "event:帖木儿卒": {
+  "old": "Death of Timur",
+  "mod": "Otrar, Kazakhstan",
+  "yt": "1st month, 1405",
+  "note": "Timur set out east with a great army to invade the Ming, but in winter he fell ill and died at Otrar. The campaign was abandoned, and his sons and grandsons at once began fighting over the succession."
+ },
+ "event:帖木儿据河中": {
+  "old": "Timur takes Transoxiana",
+  "mod": "Balkh, Afghanistan",
+  "yt": "3rd month, 1370",
+  "note": "Timur took Balkh and killed his former ally Husayn. He held a kurultai at Balkh and made himself master of Transoxiana, set up a descendant of Ögedei as puppet khan, and made Samarkand his capital."
+ },
+ "event:应仁之乱": {
+  "old": "Ōnin War",
+  "mod": "Kyoto, Japan",
+  "yt": "1467–1477",
+  "note": "A civil war set off by a dispute over the succession to the Muromachi shogunate and by feuds within the houses of the shogunal deputies (kanrei). Kyoto was destroyed in the fighting and the shogunate's authority collapsed; Japan then entered the Sengoku period."
+ },
+ "event:弃哈密": {
+  "old": "Hami abandoned",
+  "mod": "Hami, Xinjiang",
+  "yt": "1529",
+  "note": "The Minister of War Wang Qiong argued for giving up Hami and allowing Turpan to send tribute. The Ming no longer tried to hold Hami, and the peoples of the Guards West of the Pass, beyond Jiayu Pass, moved inside one after another."
+ },
+ "event:弘光即位": {
+  "old": "Hongguang Emperor enthroned",
+  "mod": "Nanjing, Jiangsu",
+  "yt": "5th month, 1644",
+  "note": "Zhu Yousong, Prince of Fu, took the throne at Nanjing, with the era name Hongguang from the next year; this is known as the Southern Ming. Ma Shiying and Ruan Dacheng held power, while Shi Kefa directed the armies from Yangzhou and set up four garrison commands north of the Yangtze."
  },
  "event:张士诚称吴王": {
   "mod": "Suzhou, Jiangsu",
   "old": "Zhang Shicheng becomes King of Wu",
-  "yt": "9th month, 1363"
+  "yt": "9th month, 1363",
+  "note": "Zhang Shicheng stopped sending grain to the Yuan and made himself King of Wu. By this time he held Zhexi and Huaidong."
  },
  "event:张士诚起兵": {
   "mod": "Taizhou, Jiangsu",
   "old": "Zhang Shicheng rises",
-  "yt": "1st month, 1353"
+  "yt": "1st month, 1353",
+  "note": "Zhang Shicheng, a salt dealer of the Baiju saltworks in Taizhou, rose in revolt with his brothers Zhang Shide and Zhang Shixin, Li Bosheng and others, eighteen men in all. They killed the salt police and the rich and took Taizhou, Xinghua and Gaoyou."
+ },
+ "event:张献忠称大西王": {
+  "old": "Zhang Xianzhong becomes King of Great Xi",
+  "mod": "Wuchang, Wuhan, Hubei",
+  "yt": "5th month, 1643",
+  "note": "Zhang Xianzhong stormed Wuchang, drowned the Prince of Chu in the river, proclaimed himself King of Great Xi and set up six ministries and five chief military commissions; in the 8th month he went south to Changsha."
  },
  "event:忽必烈崩": {
   "mod": "Beijing",
   "old": "Death of Kublai",
-  "yt": "1st month, 1294"
+  "yt": "1st month, 1294",
+  "note": "Kublai died in the Sandalwood Hall at Dadu at the age of eighty and was given the temple name Shizu. His grandson Temür took the throne at Shangdu (Emperor Chengzong) and called off the expeditions against Japan and Annam."
  },
  "event:恭愍王反元": {
   "mod": "Kaesong, North Korea",
   "old": "King Gongmin breaks with the Yuan",
-  "yt": "5th month, 1356"
+  "yt": "5th month, 1356",
+  "note": "King Gongmin of Goryeo put to death the pro-Yuan faction of Gi Cheol (brother of Empress Gi, consort of Emperor Shun of Yuan), abolished the judicial office of the Zhengdong Province, stopped using the Zhizheng era name, and sent troops to recover the Ssangseong Commandery and the post stations west of the Yalu River."
+ },
+ "event:成化犁庭": {
+  "old": "Chenghua expedition against Jianzhou",
+  "mod": "around Xinbin, Liaoning",
+  "yt": "9th month, 1467",
+  "note": "The Jianzhou Jurchens repeatedly raided Liaodong. The Ming first lured Dong Shan, chief of the Jianzhou Left Guard, to Guangning and killed him; then in the 9th month Zhao Fu and others, together with Joseon, attacked Jianzhou by separate routes and burned its villages and stockades. This is known as the Chenghua \"plowing of the courtyard\"."
  },
  "event:方国珍起事": {
   "mod": "Huangyan, Zhejiang",
   "old": "Rising of Fang Guozhen",
-  "yt": "1348"
+  "yt": "1348",
+  "note": "Fang Guozhen of Huangyan in Taizhou was falsely accused by enemies of dealings with pirates. He killed the local police chief, took to the sea with his brothers, gathered several thousand followers and plundered the grain transport ships. The Yuan court offered him terms and gave him office, and from then on he alternately submitted and rebelled."
  },
  "event:明朝建立": {
   "mod": "Nanjing, Jiangsu",
   "old": "Founding of the Ming",
-  "yt": "1st month, 1368"
+  "yt": "1st month, 1368",
+  "note": "Zhu Yuanzhang took the throne as emperor in the southern suburbs of Yingtian. The dynasty was named Great Ming and the era Hongwu; Yingtian became Nanjing, the Southern Capital; Lady Ma was made empress and Zhu Biao heir apparent."
  },
  "event:明玉珍称帝": {
   "mod": "Chongqing",
   "old": "Ming Yuzhen proclaims himself emperor",
-  "yt": "1362"
+  "yt": "1362",
+  "note": "Ming Yuzhen took the throne at Chongqing; the state was named Xia and the era Tiantong. Following the Zhou system he set up six ministers, held examinations to recruit officials, and reduced and remitted taxes."
  },
  "event:朱元璋称吴王": {
   "mod": "Nanjing, Jiangsu",
   "old": "Zhu Yuanzhang becomes King of Wu",
-  "yt": "1st month, 1364"
+  "yt": "1st month, 1364",
+  "note": "Zhu Yuanzhang took the title King of Wu at Yingtian and set up a full government, with Li Shanchang as Right Chancellor and Xu Da as Left Chancellor. People at the time called him \"Western Wu\" and Zhang Shicheng \"Eastern Wu\"."
+ },
+ "event:李自成称新顺王": {
+  "old": "Li Zicheng becomes King of New Shun",
+  "mod": "Xiangyang, Hubei",
+  "yt": "1st month, 1643",
+  "note": "After taking Xiangyang, Li Zicheng renamed it Xiangjing, proclaimed himself King of New Shun and set up a government with appointed officials; afterward he went north into Guanzhong."
  },
  "event:杜尚称帝": {
   "mod": "Skopje, North Macedonia",
   "old": "Dušan crowned emperor",
-  "yt": "3rd month, 1346"
+  "yt": "3rd month, 1346",
+  "note": "King Stefan Dušan of Serbia was crowned at Skopje as \"Emperor of the Serbs and Greeks\", and the same year he raised the Serbian church to a patriarchate."
+ },
+ "event:永乐帝崩": {
+  "old": "Death of the Yongle Emperor",
+  "mod": "around Duolun, Inner Mongolia (Yumuchuan)",
+  "yt": "7th month, 1424",
+  "note": "The Yongle Emperor's fifth northern expedition, against Arughtai, achieved nothing, and on the way back he died of illness at Yumuchuan, aged sixty-five."
+ },
+ "event:江户幕府": {
+  "old": "Edo shogunate",
+  "mod": "Tokyo, Japan",
+  "yt": "2nd month, 1603",
+  "note": "Tokugawa Ieyasu was appointed shogun and set up his shogunate at Edo; in 1615 he destroyed the Toyotomi in the summer campaign at Ōsaka."
+ },
+ "event:渤泥国王来朝": {
+  "old": "King of Brunei visits the Ming court",
+  "mod": "Yuhuatai, Nanjing, Jiangsu",
+  "yt": "8th–10th month, 1408",
+  "note": "Maharaja Karna, king of Brunei, came to court with more than 150 family members and attendants. He died at Nanjing in the 10th month and was buried at Shizigang (his tomb survives at the southern foot of Wugui Hill in today's Yuhuatai District, Nanjing)."
+ },
+ "event:满剌加国王来朝": {
+  "old": "King of Malacca visits the Ming court",
+  "mod": "Nanjing, Jiangsu",
+  "yt": "7th month, 1411",
+  "note": "Parameswara, king of Malacca, came to court with Zheng He's fleet, bringing his wife, children and attendants, more than 540 people in all. The Yongle Emperor sent them home with rich gifts."
+ },
+ "event:燕军入南京": {
+  "old": "Yan army enters Nanjing",
+  "mod": "Nanjing, Jiangsu",
+  "yt": "6th month, 1402",
+  "note": "Li Jinglong and Zhu Hui, Prince of Gu, opened the Jinchuan Gate and surrendered. Fire broke out in the palace and the Jianwen Emperor disappeared. Zhu Di took the throne, put Fang Xiaoru and others to death, and abolished the Jianwen era name."
+ },
+ "event:甘丹颇章": {
+  "old": "Ganden Phodrang",
+  "mod": "Lhasa, Tibet",
+  "yt": "1642",
+  "note": "Güshi Khan destroyed the Tsangpa Khan, recognized the Fifth Dalai Lama as the religious leader of Tibet and established the Ganden Phodrang government, while the court of the Khoshut khans held military and political power."
  },
  "event:白茅决口": {
   "mod": "around Cao County, Shandong",
   "old": "Yellow River breaches the Baimao dike",
-  "yt": "5th month, 1344"
+  "yt": "5th month, 1344",
+  "note": "After more than twenty days of heavy rain the Yellow River burst its banks and broke north through the Baimao dike; in the 6th month it broke north through the Jindi dike as well. Jining, Caozhou, Dongming and other prefectures and counties along the river were all flooded; the waters spread north into the Huitong Canal and threatened the saltworks of Jinan and Hejian, and for seven years the breach could not be closed."
+ },
+ "event:立永宁寺碑": {
+  "old": "Yongning Temple stele erected",
+  "mod": "Tyr, Khabarovsk Krai, Russia",
+  "yt": "1413",
+  "note": "The eunuch Yishiha led more than a thousand officers and men in twenty-five great ships to the Nurgan Regional Military Commission. At Tyr he built the Yongning Temple and set up a stele, the Record of the Imperially Commissioned Yongning Temple of Nurgan, its inscription carved in four scripts: Chinese, Mongolian, Jurchen and Tibetan. In 1433 another stele was set up, the Record of the Rebuilding of the Yongning Temple."
+ },
+ "event:编造黄册": {
+  "old": "Yellow Registers compiled",
+  "mod": "Nanjing, Jiangsu",
+  "yt": "1381",
+  "note": "Yellow Registers of taxes and labor service were compiled for the whole country, with 110 households forming one li and the registers renewed every ten years. In 1387 the \"fish-scale\" land registers were also compiled from a survey of the land, as the basis for assessing taxes and labor service."
+ },
+ "event:罗曼诺夫王朝建立": {
+  "old": "Romanov dynasty founded",
+  "mod": "Moscow, Russia",
+  "yt": "1st month, 1613",
+  "note": "The Zemsky Sobor elected Mikhail Romanov tsar, and Russia's \"Time of Troubles\" came to an end."
+ },
+ "event:罢中书省": {
+  "old": "Central Secretariat abolished",
+  "mod": "Nanjing, Jiangsu",
+  "yt": "1st month, 1380",
+  "note": "The Left Chancellor Hu Weiyong was executed for treason. The Hongwu Emperor seized the occasion to abolish the Central Secretariat and the post of chancellor, making the Six Ministries answer directly to the emperor; no chancellor was appointed again for the rest of the Ming. In all, more than 30,000 people were implicated in the Hu Weiyong case."
+ },
+ "event:罢交趾布政司": {
+  "old": "Jiaozhi Province abolished",
+  "mod": "Hanoi, Vietnam",
+  "yt": "11th month, 1427",
+  "note": "Wang Tong made peace with Lê Lợi, and the Xuande Emperor abolished Jiaozhi Province. The Ming army withdrew the next year, ending twenty years of rule over Jiaozhi as regular prefectures and counties."
+ },
+ "event:苏禄东王来朝": {
+  "old": "Eastern King of Sulu visits the Ming court",
+  "mod": "Dezhou, Shandong",
+  "yt": "8th–9th month, 1417",
+  "note": "The Eastern King, Western King and Cave King of Sulu came to court with more than 340 family members and attendants. On the way home the Eastern King, Paduka Pahala, died of illness at Dezhou and was buried in its northern suburbs, and his descendants stayed on to tend the tomb."
+ },
+ "event:荥阳大会": {
+  "old": "Xingyang Conference",
+  "mod": "Xingyang, Henan",
+  "yt": "1st month, 1635",
+  "note": "According to the History of Ming and other sources, the leaders of the rebel \"thirteen houses and seventy-two camps\" met at Xingyang to confer and then divided their forces to strike out in all directions (scholars doubt whether the meeting really took place). In the same month Gao Yingxiang and Zhang Xianzhong took Fengyang and burned the Ming imperial tombs."
+ },
+ "event:荷兰据大员": {
+  "old": "Dutch take Tayouan",
+  "mod": "Anping, Tainan, Taiwan",
+  "yt": "1624",
+  "note": "After withdrawing from Penghu the Dutch occupied Tayouan in southwestern Taiwan and built Fort Zeelandia, using it as an entrepôt for Chinese silk and porcelain and Japanese silver."
+ },
+ "event:莫登庸降附": {
+  "old": "Mạc Đăng Dung submits",
+  "mod": "Zhennan Pass (Friendship Pass), Pingxiang, Guangxi",
+  "yt": "11th month, 1540",
+  "note": "On the grounds that Mạc Đăng Dung had usurped the Lê throne, the Ming sent Qiu Luan and Mao Bowen to mass troops on the Guangxi border. Mạc Đăng Dung came to Zhennan Pass with his hands bound to offer his surrender, ceding land and handing over his maps and registers. The next year the Ming turned Annam into the Annam Military Commission."
+ },
+ "event:萨摩入琉球": {
+  "old": "Satsuma invasion of Ryukyu",
+  "mod": "Shuri, Naha, Okinawa, Japan",
+  "yt": "3rd–4th month, 1609",
+  "note": "The Shimazu of the Satsuma domain sent 3,000 troops against the Ryukyu Kingdom, took Shuri and captured King Shō Nei. In 1611 the Amami Islands were ceded to Satsuma, and from then on Ryukyu was subject both to the Satsuma domain and to the Ming."
+ },
+ "event:萨法维王朝建立": {
+  "old": "Safavid dynasty founded",
+  "mod": "Tabriz, Iran",
+  "yt": "1501",
+  "note": "Ismail, head of the Safavid order, defeated the Aq Qoyunlu at Sharur, entered Tabriz and took the title of shah, proclaiming Twelver Shi'ism the state religion."
+ },
+ "event:葡人入居澳门": {
+  "old": "Portuguese settle in Macau",
+  "mod": "Macau",
+  "yt": "from 1553",
+  "note": "Claiming that their ships had been caught in a storm and their cargo needed drying, the Portuguese bribed Wang Bo, vice commissioner for coastal defense, and were allowed ashore. From 1557 they built houses and settled at Haojing (Macau); the Ming court appointed officials to administer them and collected ground rent."
+ },
+ "event:葡萄牙人至屯门": {
+  "old": "Portuguese reach Tunmen",
+  "mod": "around Nantou, Shenzhen, Guangdong",
+  "yt": "1517",
+  "note": "A Portuguese fleet under Fernão Pires de Andrade reached Tunmen in Guangdong. The envoy Tomé Pires reached Beijing in 1520 but was not received, and in 1521 he was expelled."
+ },
+ "event:葡萄牙取果阿": {
+  "old": "Portuguese take Goa",
+  "mod": "Old Goa, Goa, India",
+  "yt": "10th month, 1510",
+  "note": "Afonso de Albuquerque took Goa from the Bijapur Sultanate and made it the capital of Portuguese India."
+ },
+ "event:蓝玉案": {
+  "old": "Lan Yu case",
+  "mod": "Nanjing, Jiangsu",
+  "yt": "2nd month, 1393",
+  "note": "The great general Lan Yu was executed for treason. More than 15,000 people were implicated, and the meritorious founders of the dynasty were almost all wiped out."
+ },
+ "event:西班牙据马尼拉": {
+  "old": "Spain takes Manila",
+  "mod": "Manila, Philippines",
+  "yt": "6th month, 1571",
+  "note": "Miguel López de Legazpi took Manila and made it the capital of the Spanish Philippines. From then on galleons sailed each year between Acapulco and Manila, carrying American silver to exchange for Chinese silk and porcelain."
+ },
+ "event:西班牙据鸡笼": {
+  "old": "Spain takes Jilong",
+  "mod": "Keelung, Taiwan",
+  "yt": "1626",
+  "note": "The Spanish came north from Manila, occupied Jilong in northern Taiwan and built Fort San Salvador; they were driven out by the Dutch in 1642."
  },
  "event:西西里晚祷": {
   "mod": "Messina, Italy",
   "old": "Sicilian Vespers",
-  "yt": "1282"
+  "yt": "1282",
+  "note": "On Easter Monday the people of Palermo rose at the bells for Vespers and killed all the French, and the revolt spread across the island. Messina held out and foiled Charles of Anjou, and the islanders invited King Peter III of Aragon to rule them."
+ },
+ "event:训民正音": {
+  "old": "Hunminjeongeum",
+  "mod": "Seoul, South Korea",
+  "yt": "9th month, 1446",
+  "note": "King Sejong of Joseon directed the creation of the Korean script, the Hunminjeongeum (completed in 1443), which was promulgated in 1446."
+ },
+ "event:设郧阳府": {
+  "old": "Yunyang Fu established",
+  "mod": "Yunyang, Shiyan, Hubei",
+  "yt": "1476",
+  "note": "Several hundred thousand refugees had gathered in the mountains of Jing-Xiang, and repeated attempts to drive them out had failed. The Ming court adopted Yuan Jie's proposal to register them where they were, and set up Yunyang Fu and a Yunyang grand coordinator."
  },
  "event:贾鲁治河": {
   "mod": "around Huanglinggang, Cao County, Shandong",
   "old": "Jia Lu's river works",
-  "yt": "4th–11th month, 1351"
+  "yt": "4th–11th month, 1351",
+  "note": "The Yuan court made Jia Lu, Minister of Works, commissioner-general of river control, and called up 150,000 laborers from thirteen routes including Bianliang and Daming, together with 20,000 garrison troops from Luzhou and elsewhere. Dredging and damming at once, after eight months they brought the river back to its old course. A children's rhyme went: \"Don't say the stone man has only one eye: stir up the Yellow River and all under heaven will rebel.\""
+ },
+ "event:达·伽马抵古里": {
+  "old": "Vasco da Gama reaches Calicut",
+  "mod": "Kozhikode, Kerala, India",
+  "yt": "4th month, 1498",
+  "note": "The Portuguese Vasco da Gama rounded the Cape of Good Hope, crossed the Indian Ocean and reached Calicut, opening a new sea route from Europe to India."
+ },
+ "event:迁都北京": {
+  "old": "Capital moved to Beijing",
+  "mod": "Beijing",
+  "yt": "1st month, 1421",
+  "note": "The palaces of Beijing (the Forbidden City) were completed in 1420, and in the 1st month of the next year the court formally moved the capital to Beijing, keeping Nanjing as the auxiliary capital."
+ },
+ "event:郑和下西洋": {
+  "old": "Zheng He's voyages",
+  "mod": "Liuhe, Taicang, Jiangsu (Liujiagang)",
+  "yt": "1405–1433",
+  "note": "Zheng He set out from Liujiagang with more than 20,000 men and over sixty great ships, waiting for the monsoon at Taiping Harbor in Changle, Fujian, before putting out to sea. In seven voyages he visited more than thirty countries, reaching as far as East Africa and the shores of the Red Sea. The route is shown on the \"Campaigns\" layer."
  },
  "event:都实探河源": {
   "mod": "Xingxiuhai, Madoi, Qinghai",
   "old": "Dushi seeks the source of the Yellow River",
-  "yt": "from the 10th month, 1280"
+  "yt": "from the 10th month, 1280",
+  "note": "Kublai ordered the bandit-suppression commissioner Dushi to find the source of the Yellow River. After four months Dushi reached Xingxiuhai (Odon Nor) and reported back with maps; his younger brother Kököchü passed the account on to Pan Angxiao, who wrote it up as the Record of the River's Source."
+ },
+ "event:重开会通河": {
+  "old": "Huitong Canal reopened",
+  "mod": "Nanwang, Wenshang, Shandong",
+  "yt": "1411",
+  "note": "Song Li, Minister of Works, adopted the plan of Bai Ying, an old man of Wenshang: he built the Daicun Dam on the Wen River and led its water to Nanwang, where it was divided to flow north and south, reopening the Huitong Canal of the Yuan. In 1415 sea transport was abolished, and all tax grain was carried north by the canal."
  },
  "event:金玺诏书": {
   "mod": "Prague, Czech Republic (issued at Nuremberg and Metz)",
   "old": "Golden Bull",
-  "yt": "1356"
+  "yt": "1356",
+  "note": "The Holy Roman Emperor Charles IV issued the Golden Bull, which laid down that the emperor was to be elected by seven: the three archbishops of Mainz, Cologne and Trier, the King of Bohemia, the Count Palatine, the Duke of Saxony and the Margrave of Brandenburg. The King of Bohemia ranked first among the secular princes."
  },
  "event:镰仓幕府灭亡": {
   "mod": "Kamakura, Kanagawa, Japan",
   "old": "Fall of the Kamakura shogunate",
-  "yt": "5th month, 1333"
+  "yt": "5th month, 1333",
+  "note": "Emperor Go-Daigo moved to overthrow the shogunate. Ashikaga Takauji took the Rokuhara Tandai in Kyoto, Nitta Yoshisada stormed Kamakura, and Hōjō Takatoki and others took their own lives. The Kamakura shogunate fell, and the Kenmu Restoration began."
+ },
+ "event:闭关绝贡": {
+  "old": "Frontier closed and tribute cut off",
+  "mod": "Jiayuguan, Gansu",
+  "yt": "1524",
+  "note": "Turpan raided Ganzhou and Suzhou again and again, and the Ming closed Jiayu Pass and cut off its tribute trade."
+ },
+ "event:阉党专权": {
+  "old": "Eunuch faction in power",
+  "mod": "Beijing",
+  "yt": "1625–1627",
+  "note": "Wei Zhongxian monopolized power. In 1625 he had the academies of the empire destroyed, and Yang Lian, Zuo Guangdou and other Donglin men died cruel deaths in prison. When the Chongzhen Emperor came to the throne in 1627, Wei Zhongxian, fearing punishment, hanged himself."
  },
  "event:陈友谅称帝": {
   "mod": "Caishi, Ma'anshan, Anhui",
   "old": "Chen Youliang proclaims himself emperor",
-  "yt": "intercalary 5th month, 1360"
+  "yt": "intercalary 5th month, 1360",
+  "note": "Taking Xu Shouhui with him, Chen Youliang came down the river to attack Taiping. At the Wutong Temple at Caishi he had his men beat Xu Shouhui to death with iron hammers and took the throne himself; the state was named Han and the era Dayi."
+ },
+ "event:陕北农民起义": {
+  "old": "Northern Shaanxi peasant uprisings",
+  "mod": "Yan'an, Shaanxi",
+  "yt": "from 1627",
+  "note": "Northern Shaanxi suffered severe drought year after year, made worse by the surtax for the Liaodong armies and the dismissal of post-station workers. In 1627 Wang Er rose at Chengcheng, and Wang Jiayin, Gao Yingxiang and others followed one after another; so began the peasant uprisings of the late Ming."
+ },
+ "event:隆庆开关": {
+  "old": "Longqing opening of maritime trade",
+  "mod": "Haicheng (Yuegang), Zhangzhou, Fujian",
+  "yt": "1567",
+  "note": "After his accession the Longqing Emperor granted the request of Tu Zemin, grand coordinator of Fujian, to open Yuegang in Zhangzhou and allow private merchant ships to sail overseas to trade (voyages to Japan remained banned). American silver flowed into China in great quantities by way of Manila."
  },
  "event:韩林儿沉舟": {
   "mod": "Guabu, Luhe, Nanjing, Jiangsu",
   "old": "Han Lin'er drowns",
-  "yt": "12th month, 1366"
+  "yt": "12th month, 1366",
+  "note": "Zhu Yuanzhang sent Liao Yongzhong to bring Han Lin'er to Yingtian. At Guabu the boat capsized and Han Lin'er drowned. The next year Zhu Yuanzhang named the year Wu 1 and stopped using the Longfeng era name."
  },
  "event:韩林儿称帝": {
   "mod": "Bozhou, Anhui",
   "old": "Han Lin'er enthroned",
-  "yt": "2nd month, 1355"
+  "yt": "2nd month, 1355",
+  "note": "Liu Futong brought Han Lin'er, son of Han Shantong, to Bozhou and made him emperor with the title Young King of Light (Xiao Ming Wang); the state was named Song and the era Longfeng."
+ },
+ "event:顺治迁都北京": {
+  "old": "Shunzhi Emperor moves the capital to Beijing",
+  "mod": "Beijing",
+  "yt": "9th–10th month, 1644",
+  "note": "The Shunzhi Emperor moved the capital from Mukden (Shengjing) to Beijing. On the 1st day of the 10th month he took the throne as emperor at Beijing and proclaimed it to the realm."
  },
  "event:颁授时历": {
   "mod": "Beijing",
   "old": "Shoushi calendar issued",
-  "yt": "11th month, 1280"
+  "yt": "11th month, 1280",
+  "note": "Guo Shoujing, Wang Xun, Xu Heng and others built the simplified armillary sphere and the tall gnomon and set up twenty-seven observation stations across the land (the \"survey of the four seas\"). The resulting Shoushi calendar took the year as 365.2425 days; it came into use in 1281 and remained in force until the end of the Ming (which called it the Datong calendar)."
  },
  "event:颍州起事": {
   "mod": "Fuyang, Anhui",
   "old": "Yingzhou rising",
-  "yt": "5th month, 1351"
+  "yt": "5th month, 1351",
+  "note": "Han Shantong, Liu Futong and others gathered followers at Yingshang in Yingzhou and swore an oath over a sacrificed white horse and black ox. The plot leaked and Han Shantong was caught and killed; Liu Futong led the rebels to take Yingzhou. They wore red turbans as their badge and were called the Red Turban Army (Incense Army), and risings broke out everywhere in response."
+ },
+ "event:额哲降后金": {
+  "old": "Ejei submits to Later Jin",
+  "mod": "south bank of the Yellow River, Ordos, Inner Mongolia",
+  "yt": "4th month, 1635",
+  "note": "After the death of Ligdan Khan his son Ejei led the Chahar people to surrender to Dorgon and other Later Jin commanders, presenting the imperial seal of the Yuan; all the Mongols south of the Gobi were now under Later Jin."
+ },
+ "event:麦哲伦抵宿务": {
+  "old": "Magellan reaches Cebu",
+  "mod": "Cebu, Philippines",
+  "yt": "3rd month, 1521",
+  "note": "Magellan's fleet crossed the Pacific and reached Cebu, and Magellan was killed fighting Lapulapu on Mactan Island. The rest of the fleet returned to Spain in 1522, completing the first voyage around the world."
  },
  "event:黑死病西传": {
   "mod": "Messina, Italy",
   "old": "Black Death reaches Europe",
-  "yt": "8th month, 1347"
+  "yt": "8th month, 1347",
+  "note": "Genoese merchant ships returning from the Black Sea reached Messina in Sicily, and from there the Black Death spread across the Mediterranean and Europe. In 1347–1351 about a third of the population of Europe died, and Egypt and Syria too suffered great epidemics."
  },
  "pass:井陉口": {
   "mod": "Jingxing, Hebei",
-  "old": "Jingxing Pass"
+  "old": "Jingxing Pass",
+  "note": "One of the eight passes of the Taihang, the corridor between Shanxi and Hebei."
+ },
+ "pass:倒马关": {
+  "old": "Daoma Pass",
+  "mod": "Daomaguan, Tang County, Hebei",
+  "note": "One of the three inner passes (with Juyong Pass and Zijing Pass), commanding the corridor from the eastern foot of the Taihang Mountains to Datong."
+ },
+ "pass:偏头关": {
+  "old": "Piantou Pass",
+  "mod": "Pianguan, Shanxi",
+  "note": "The seat of the regional commander of the Shanxi Garrison; with Ningwu Pass and Yanmen Pass it made up the \"three outer passes\". It commanded the east bank of the Yellow River, guarding against the Mongols of the Ordos crossing to the east."
  },
  "pass:剑门关": {
   "mod": "Jiange, Sichuan",
@@ -914,11 +2709,23 @@
  },
  "pass:博斯普鲁斯海峡": {
   "mod": "Istanbul, Turkey",
-  "old": "Bosporus"
+  "old": "Bosporus",
+  "note": "The divide between Europe and Asia; Constantinople commanded its southern mouth, and the Genoese held Galata on the north shore."
  },
  "pass:古北口": {
   "mod": "Miyun, Beijing",
-  "old": "Gubeikou"
+  "old": "Gubeikou",
+  "note": "The pass northeast of Dadu, through which the Shangdu army came south in the War of the Two Capitals."
+ },
+ "pass:喜峰口": {
+  "old": "Xifeng Pass",
+  "mod": "Xifengkou, Qianxi, Hebei",
+  "note": "A key pass of the Great Wall of Ji Garrison, near the Yuan's Songting Pass. In the Ming the Three Uriankhai Guards came here to present tribute and trade; in 1629 Hong Taiji broke through the wall nearby, at Longjing Pass and Da'an Pass."
+ },
+ "pass:嘉峪关": {
+  "old": "Jiayu Pass",
+  "mod": "Jiayuguan, Gansu",
+  "note": "The fortress at the western end of the Ming Great Wall, said to have been first built in 1372 during Feng Sheng's western campaign. It commanded the western mouth of the Hexi Corridor and was the gateway to the Western Regions; in 1524 the Ming closed the pass and cut off Turpan's tribute."
  },
  "pass:大庾岭": {
   "mod": "Dayu, Jiangxi – Nanxiong, Guangdong",
@@ -927,31 +2734,63 @@
  },
  "pass:大散关": {
   "mod": "south of Baoji, Shaanxi",
-  "old": "Dasan Pass"
+  "old": "Dasan Pass",
+  "note": "The northern mouth of the Qinling, commanding the Chencang Road into Hanzhong."
  },
  "pass:奇里乞亚门": {
   "mod": "Gülek Pass, Taurus Mountains, Turkey",
-  "old": "Cilician Gates"
+  "old": "Cilician Gates",
+  "note": "The pass through the Taurus Mountains from the Anatolian plateau down to the Cilician plain."
+ },
+ "pass:娄山关": {
+  "old": "Loushan Pass",
+  "mod": "Loushanguan, Zunyi, Guizhou",
+  "note": "A strategic pass in the Dalou Mountains, commanding the main road between Sichuan and Guizhou; in the Bozhou campaign of 1600 Liu Ting crushed Yang Yinglong's army here."
+ },
+ "pass:宁武关": {
+  "old": "Ningwu Pass",
+  "mod": "Ningwu, Shanxi",
+  "note": "One of the three outer passes, walled in 1450. In 1644 Zhou Yuji held out here against Li Zicheng and was killed when the town fell."
  },
  "pass:居庸关": {
   "mod": "Changping, Beijing",
-  "old": "Juyong Pass"
+  "old": "Juyong Pass",
+  "note": "The northern gate of Dadu, on the route the emperors always took between the two capitals. In 1345 the Cloud Platform, a stupa gateway over the road, was built here, with dharani incantations carved in six scripts inside its archway. In the War of the Two Capitals of 1328 fierce fighting took place here."
+ },
+ "pass:山海关": {
+  "old": "Shanhai Pass",
+  "mod": "Shanhaiguan, Qinhuangdao, Hebei",
+  "note": "Xu Da built a walled town and set up a Guard here in 1381. Backed by the Yan Mountains to the north and facing the Bohai Sea to the south, it was called \"the First Pass Under Heaven\" and commanded the throat of the Liaoxi corridor into the lands inside the pass. In the 4th month of 1644 Wu Sangui brought the Qing army in through the pass here."
  },
  "pass:开伯尔山口": {
   "mod": "west of Peshawar, Pakistan",
-  "old": "Khyber Pass"
+  "old": "Khyber Pass",
+  "note": "The main road from Kabul to the Indus plain, by which the Chagatai Khanate repeatedly invaded the Delhi Sultanate."
+ },
+ "pass:张家口": {
+  "old": "Zhangjiakou",
+  "mod": "Zhangjiakou, Hebei",
+  "note": "The fort of Zhangjiakou was built in 1429. After Altan was granted title and tribute trade in 1571 a horse market opened here, and it grew into the great market of the north for trade with the Mongols."
  },
  "pass:打耳班关": {
   "mod": "Derbent, Dagestan, Russia",
-  "old": "Gates of Derbent"
+  "old": "Gates of Derbent",
+  "note": "The narrow passage between the Caspian Sea and the Caucasus, called the \"Caspian Gates\", fought over again and again by the Golden Horde and the Ilkhanate."
  },
  "pass:昆仑关": {
   "mod": "between Binyang and Xingning, Nanning, Guangxi",
-  "old": "Kunlun Pass"
+  "old": "Kunlun Pass",
+  "note": "The pass north of Yongzhou."
+ },
+ "pass:杀虎口": {
+  "old": "Shahu Pass",
+  "mod": "Shahukou, Youyu, Shanxi",
+  "note": "The pass northwest of the Datong Garrison, where the Ming fought and traded with the Mongols (the Ming called it Shahukou, \"kill the barbarians\"). The Qing renamed it Shahukou (\"kill the tiger\"), and it was a main road of the \"going west of the pass\" migration."
  },
  "pass:松亭关": {
   "mod": "Xifengkou, Kuancheng, Hebei",
-  "old": "Songting Pass"
+  "old": "Songting Pass",
+  "note": "On the main road from Dadu to Daning."
  },
  "pass:武关": {
   "mod": "Wuguan, Danfeng, Shaanxi",
@@ -960,11 +2799,18 @@
  },
  "pass:渝关": {
   "mod": "east of Funing, Hebei",
-  "old": "Yu Pass"
+  "old": "Yu Pass",
+  "note": "Also written with the character 榆 (榆关); the western end of the Liaoxi corridor."
  },
  "pass:潼关": {
   "mod": "Gangkou, Tongguan, Shaanxi",
-  "old": "Tong Pass"
+  "old": "Tong Pass",
+  "note": "The eastern gate of Guanzhong. Feng Sheng took Tong Pass in 1368, opening the way for the Ming army into Shaanxi."
+ },
+ "pass:独石口": {
+  "old": "Dushi Pass",
+  "mod": "Dushikou, Chicheng, Hebei",
+  "note": "The Kaiping Guard moved inward to this place in 1430; it was the key pass of the northern sector of the Xuanfu Garrison."
  },
  "pass:玉门关": {
   "mod": "east of Guazhou, Gansu",
@@ -973,7 +2819,8 @@
  },
  "pass:紫荆关": {
   "mod": "west of Yi County, Hebei",
-  "old": "Zijing Pass"
+  "old": "Zijing Pass",
+  "note": "The Puyin pass of the eight Taihang passes; in the War of the Two Capitals the Shangdu army broke in through it."
  },
  "pass:虎牢关": {
   "mod": "Sishui, Xingyang, Henan",
@@ -982,77 +2829,159 @@
  },
  "pass:达达尼尔海峡": {
   "mod": "Çanakkale, Turkey",
-  "old": "Dardanelles"
+  "old": "Dardanelles",
+  "note": "The strait between the Aegean Sea and the Sea of Marmara. In 1354 the Ottomans took Gallipoli on its north shore and from there entered the Balkans."
  },
  "pass:采石矶": {
   "mod": "Ma'anshan, Anhui",
-  "old": "Caishiji"
+  "old": "Caishiji",
+  "note": "One of the narrowest points of the lower Yangtze. Zhu Yuanzhang crossed the river here in 1355, and in 1360 Chen Youliang killed Xu Shouhui at Caishi and proclaimed himself emperor."
  },
  "pass:野狐岭": {
   "mod": "northwest of Wanquan, Zhangjiakou, Hebei",
-  "old": "Yehuling"
+  "old": "Yehuling",
+  "note": "The strategic heights between the Bashang grasslands and North China, crossed by one of the post roads from Dadu to Shangdu."
  },
  "pass:铁门": {
   "mod": "Darband, south of Boysun, Uzbekistan",
-  "old": "Iron Gate"
+  "old": "Iron Gate",
+  "note": "The gorge leading from Transoxiana to Tokharistan (northern Afghanistan)."
+ },
+ "pass:镇南关": {
+  "old": "Zhennan Pass",
+  "mod": "Friendship Pass, Pingxiang, Guangxi",
+  "note": "The pass from Guangxi into Annam (today's Friendship Pass). Ming armies marching south against Jiaozhi mostly set out through it, and in 1540 Mạc Đăng Dung came here to offer his submission."
  },
  "pass:雁门关": {
   "mod": "Dai County, Shanxi",
-  "old": "Yanmen Pass"
+  "old": "Yanmen Pass",
+  "note": "The key pass of northern Shanxi, between Datong and Taiyuan."
+ },
+ "pass:霍尔木兹海峡": {
+  "old": "Strait of Hormuz",
+  "mod": "between Iran and Oman",
+  "note": "The strait from the Persian Gulf to the Indian Ocean. Zheng He's fleets reached Hormuz Island in the strait; Portugal controlled it in the 16th century, and in 1622 the Safavids and the English took it."
+ },
+ "pass:马六甲海峡": {
+  "old": "Strait of Malacca",
+  "mod": "between the Malay Peninsula and Sumatra",
+  "note": "The chokepoint between the Indian Ocean and the South China Sea, which Zheng He's fleets passed through on every voyage out and back. The Malacca Sultanate, Portugal and the Dutch in turn held Malacca, in the middle of the strait, to control the sea lane."
+ },
+ "people:倭寇": {
+  "old": "Wokou",
+  "note": "Pirate bands that plundered China's southeast coast in the Jiajing era. Besides Japanese rōnin, most were Chinese coastal smugglers and drifters (Wang Zhi, Xu Hai and others). They grew rampant after the Ningbo tribute dispute of 1523 and were put down in the 1560s."
  },
  "people:努比亚（马库里亚）": {
-  "old": "Nubia (Makuria)"
+  "old": "Nubia (Makuria)",
+  "note": "A Christian kingdom on the middle Nile, with its capital at Dongola. After 1276 it became a vassal of the Mamluks, and in the 14th century it gradually declined and disappeared."
+ },
+ "people:吉列迷": {
+  "old": "Gilemi",
+  "note": "Fishing and hunting tribes around the mouth of the Amur (today's Nivkh), for whom the Ming set up the Nangha'er Guard and others."
  },
  "people:土库曼诸部": {
-  "old": "Turkoman tribes"
+  "old": "Turkoman tribes",
+  "note": "Turkoman tribal confederations that rose on the Armenian Highlands after the Ilkhanate broke up: the Qara Qoyunlu held the lands north of Lake Van, and the Aq Qoyunlu the area around Diyarbakır."
+ },
+ "people:埃文基（通古斯）": {
+  "old": "Evenks (Tungus)",
+  "note": "Tungusic-speaking hunting and reindeer-herding tribes of the forests of eastern Siberia; from the 1620s–1630s they were forced to pay a fur tribute in kind (yasak) to the Russians advancing east."
  },
  "people:巴什基尔人": {
-  "old": "Bashkirs"
+  "old": "Bashkirs",
+  "note": "A Turkic-speaking people in the southern foothills of the Urals, under the Golden Horde and later divided between the Nogai and Kazan. From 1557 they submitted to Russia, and in 1574 Russia built the town of Ufa."
+ },
+ "people:布里亚特": {
+  "old": "Buryats",
+  "note": "Mongolic-speaking tribes around Lake Baikal, called Buriyat in the Yuan, who paid tribute to the Khalkha; from the 1630s–1640s they clashed with the Russian Cossacks advancing east."
  },
  "people:库尔德诸部": {
-  "old": "Kurdish tribes"
+  "old": "Kurdish tribes",
+  "note": "Kurdish tribes between the Zagros and Taurus mountains."
+ },
+ "people:扎波罗热哥萨克": {
+  "old": "Zaporozhian Cossacks",
+  "note": "The Cossack communities below the rapids of the Dnieper, based on the \"Sich\"; nominally subjects of the Polish–Lithuanian Commonwealth, they raided Crimea and the Ottoman Black Sea coast again and again."
  },
  "people:拉其普特诸国": {
-  "old": "Rajput kingdoms"
+  "old": "Rajput kingdoms",
+  "note": "The Rajput kingdoms of northern India (Mewar, Marwar, Amber and others). In 1301–1303 Ala al-Din Khalji took Ranthambore and Chittor; from the late 16th century they submitted one after another to the Mughals and married into the imperial house."
  },
  "people:掸人诸部": {
-  "old": "Shan tribes"
+  "old": "Shan tribes",
+  "note": "Shan (Dai) tribes on both banks of the Salween River, where the Yuan set up Luchuan, Hsenwi and other routes; in the mid-14th century Si Kefa of Luchuan grew powerful and fought the Yuan armies again and again."
  },
  "people:撒里畏兀儿": {
-  "old": "Sarig Uyghurs"
+  "old": "Sarig Uyghurs",
+  "note": "Remnant Uyghur groups south of Shazhou and north of the Qaidam (called the Yellow-headed Uyghurs in Song times), ancestors of today's Yugurs."
  },
  "people:斡亦剌": {
-  "old": "Oirats"
+  "old": "Oirats",
+  "note": "A people of the Eight Rivers region on the upper Yenisei who intermarried with the family of Genghis Khan for generations; at the end of the Yuan the Western Mongols (Oirats) rose from among them."
  },
  "people:昔兰尼加": {
-  "old": "Cyrenaica"
+  "old": "Cyrenaica",
+  "note": "Eastern Libya, controlled by Arab nomadic tribes."
  },
  "people:林木中百姓": {
-  "old": "Forest Peoples"
+  "old": "Forest Peoples",
+  "note": "The forest hunting tribes around Lake Baikal (the Barghut, Buryat and others), under Lingbei Province in the Yuan."
  },
  "people:水达达·女真": {
-  "old": "Shui Dada and Jurchens"
+  "old": "Shui Dada and Jurchens",
+  "note": "Jurchen tribes on the lower Songhua River and the lower Amur, governed by the Yuan through the Military and Civil Myriarchy of Shui Dada and Other Routes."
  },
  "people:溪洞诸蛮": {
-  "old": "Xidong tribes"
+  "old": "Xidong tribes",
+  "note": "The Miao, Yao, Tujia and other peoples of the Five Streams region (today's western Hunan and eastern Guizhou), whom the Yuan ruled through pacification commissions and native officials."
  },
  "people:爱沙人": {
-  "old": "Estonians"
+  "old": "Estonians",
+  "note": "A Finno-Ugric people. The north belonged to Denmark and the south to the Livonian Order; the St. George's Night Uprising of 1343 failed, and in 1346 Denmark sold the north to the Teutonic Order."
  },
  "people:罗罗": {
-  "old": "Luoluo"
+  "old": "Luoluo",
+  "note": "The Wuman tribes south of the Dadu River (ancestors of today's Yi), for whom the Yuan set up the Luoluosi Pacification Commission (seated at Jianchang)."
+ },
+ "people:罗罗（凉山）": {
+  "old": "Luoluo (Liangshan)",
+  "note": "Tribes south of the Dadu River, ancestors of the Yi. Under the Ming they belonged to the Sichuan Branch Regional Military Commission and to native prefectures such as Wusa and Dongchuan, ruled by hereditary native chieftains."
+ },
+ "people:苗疆诸族": {
+  "old": "Peoples of the Miao frontier",
+  "note": "Miao tribes of western Hunan and eastern Guizhou. The Ming set up Yongshun, Baojing and other native chieftaincies, and in the late Ming built the Western Hunan Frontier Wall to cut off the \"raw Miao\"."
+ },
+ "people:苦兀": {
+  "old": "Kuwu",
+  "note": "The Ainu of Sakhalin, called Guwei in the Yuan and Kuwu in the Ming, nominally under the Nurgan Regional Military Commission."
  },
  "people:莫尔多瓦人": {
-  "old": "Mordvins"
+  "old": "Mordvins",
+  "note": "A Finno-Ugric people between the Oka and the Volga, under the Golden Horde. After the 15th century they were divided between the Khanate of Kazan and Moscow, and from 1552 they belonged to Russia."
  },
  "people:虾夷": {
-  "old": "Ezo"
+  "old": "Ezo",
+  "note": "Ancestors of the Ainu of Hokkaido, outside the rule of the Japanese court. From the 15th century the Wajin (Japanese) built forts in the south of the Oshima Peninsula; after Koshamain's War of 1457 they came under the leadership of the Kakizaki (Matsumae) clan."
+ },
+ "people:达斡尔·索伦": {
+  "old": "Daur and Solon",
+  "note": "Daur and Evenk tribes on the upper Amur, who in the early 17th century submitted and paid tribute to the Later Jin (Qing); in 1640 the Qing army defeated the Solon chief Bombogor."
+ },
+ "people:野人女真": {
+  "old": "Wild Jurchens",
+  "note": "Jurchen tribes on the lower Amur and Ussuri who lived by fishing and hunting, nominally under the Guards of the Nurgan Regional Military Commission; in the 1630s–1640s most of them were brought under the Later Jin (Qing)."
  },
  "people:阿拉伯诸部": {
-  "old": "Arab tribes"
+  "old": "Arab tribes",
+  "note": "The Bedouin tribes of Najd and the Hejaz; the towns of the Hejaz acknowledged the Mamluks (from 1517 the Ottomans) as their overlords."
+ },
+ "people:顿河哥萨克": {
+  "old": "Don Cossacks",
+  "note": "The Cossack communities of the lower Don, mostly runaway serfs and drifters, who gave military service in return for the tsar's payments and self-rule; in 1637 they seized the Ottoman fortress of Azov, and they gave it up in 1642."
  },
  "people:骨嵬": {
-  "old": "Guwei"
+  "old": "Guwei",
+  "note": "The Ainu of Sakhalin. From 1264 they fought repeatedly with the Yuan's Marshal's Office for the Eastern Expedition, and in 1308 they submitted and paid tribute."
  },
  "people:黎": {
   "note": "The Li communities of central Hainan.",
@@ -1390,7 +3319,7 @@
  },
  "range:陇山": {
   "mod": "Liupan Mountains",
-  "note": "The barrier between Guanzhong and Longyou. In 1227 Genghis Khan spent the summer in the Liupan Mountains and died in the seventh month at his camp at Qingshui.",
+  "note": "The barrier between Guanzhong and Longyou. In 1227 Genghis Khan spent the summer in the Liupan Mountains and died in the 7th month at his camp at Qingshui.",
   "old": "Long Mountains"
  },
  "range:雪山": {
@@ -1545,11 +3474,13 @@
  },
  "river:土兀剌河": {
   "mod": "Tuul River",
-  "old": "Tuul River"
+  "old": "Tuul River",
+  "note": "A river of the central Mongolian Plateau that flows by way of the Orkhon into the Selenge River."
  },
  "river:垂河": {
   "mod": "Chu River",
-  "old": "Chu River"
+  "old": "Chu River",
+  "note": "The main river of Semirechye, and the nomadic heartland of the Chagatai Khanate and the Eastern Chagatai Khanate."
  },
  "river:塔纳湖": {
   "mod": "Lake Tana",
@@ -1581,7 +3512,8 @@
  },
  "river:夷播海": {
   "mod": "Lake Balkhash",
-  "old": "Lake Balkhash"
+  "old": "Lake Balkhash",
+  "note": "The Ili flows into it."
  },
  "river:奥卡河": {
   "mod": "Oka",
@@ -1616,7 +3548,8 @@
  },
  "river:居延海": {
   "mod": "Ejin, Inner Mongolia",
-  "old": "Juyan Lake"
+  "old": "Juyan Lake",
+  "note": "The terminal lake of the Ruoshui; the Yuan's Ejina (Heishui City) lay south of it."
  },
  "river:岷江": {
   "mod": "Min River (Sichuan)",
@@ -1689,7 +3622,8 @@
  },
  "river:怛逻斯河": {
   "mod": "Talas River",
-  "old": "Talas River"
+  "old": "Talas River",
+  "note": "In 751 the Tang fought the Abbasids here. In 1269 Kaidu and others held their kurultai on its banks."
  },
  "river:怯绿连河": {
   "mod": "Kherlen River",
@@ -1741,7 +3675,8 @@
  },
  "river:无定河": {
   "mod": "Wuding River",
-  "old": "Wuding River"
+  "old": "Wuding River",
+  "note": "It flows past Xiazhou, Yinzhou and Suizhou; this valley was fought over again and again by Song and Xia."
  },
  "river:易北河": {
   "mod": "Elbe",
@@ -1761,7 +3696,8 @@
  },
  "river:木鹿河": {
   "mod": "Murghab River",
-  "old": "Murghab River"
+  "old": "Murghab River",
+  "note": "The water source of the oasis of Merv."
  },
  "river:札牙黑河": {
   "mod": "Ural River",
@@ -1791,7 +3727,8 @@
  },
  "river:梁山泊": {
   "mod": "Liangshan–Dongping area, Shandong (silted up)",
-  "old": "Liangshan Marsh"
+  "old": "Liangshan Marsh",
+  "note": "Since the Five Dynasties the Yellow River had repeatedly broken its banks, joining the Ji and Wen rivers to form the \"eight-hundred-li\" Liangshan Marsh; Song–Yuan storytellers' tales and the Water Margin made this marsh the stronghold of Song Jiang and his companions. It silted up gradually after the Yellow River moved south under the Jin, and the Yuan Jizhou and Huitong canals ran along its eastern edge."
  },
  "river:楚德湖": {
   "mod": "Lake Peipus",
@@ -1852,7 +3789,8 @@
  },
  "river:河": {
   "mod": "Yellow River",
-  "old": "Yellow River"
+  "old": "Yellow River",
+  "note": "In the Yuan the Yellow River still flowed south into the Huai: from north of Kaifeng it passed Guide and Xuzhou into the Si River, and at Qingkou it took over the Huai's course to the sea (the Song breached the dikes in 1128; after the breach at Yangwu in 1194 the river split into a northern and a southern branch, and in the late Jin and early Yuan the northern branch gradually dried up, so that the whole river flowed south into the Huai). In the 5th month of 1344 the river broke through the Baimao and Jindi dikes; Shandong and Henan were flooded, and the Huitong Canal, Jinan and the Hejian salt works all suffered. In 1351 Jia Lu was made commissioner-general of river control. He raised 150,000 laborers and 20,000 soldiers, dredging and damming at the same time, and turned the river back into its old channel to flow south; the Red Turbans rose the same year. Not until the Tongwaxiang shift of 1855 did the river move north. The dashed line on the map is the modern lower Yellow River (which took over the Daqing River's channel to the sea after 1855)."
  },
  "river:泗水": {
   "mod": "Si River (the old Si ran along today's Grand Canal)",
@@ -1893,15 +3831,18 @@
  },
  "river:洮水": {
   "mod": "Tao River",
-  "old": "Tao River"
+  "old": "Tao River",
+  "note": "Under the Yuan, Hezhou and Taozhou were the seat of the Pacification Commission for Tibet and Other Places (Amdo), under the Xuanzheng Yuan (Bureau of Buddhist and Tibetan Affairs)."
  },
  "river:洱海": {
   "mod": "Erhai Lake",
-  "old": "Erhai Lake"
+  "old": "Erhai Lake",
+  "note": "The Duan family of Dali served for generations as governors-general of Dali, living in the city of Dali on the west shore of Erhai Lake."
  },
  "river:济水（清河）": {
   "mod": "old Ji River / Daqing River (the Yellow River's present course in Shandong follows it)",
-  "old": "Ji River (Qing River)"
+  "old": "Ji River (Qing River)",
+  "note": "The Ji flowed northeast from Liangshan Marsh past Dongping, Jinan and the Zi and Qing prefectures to the sea; the Song called it the Northern Qing River (Daqing River). In the Yuan, besides transport by sea and by canal, the Jizhou and Huitong canals for a time used the Daqing River as an outlet to the sea for transshipment. Today's Yellow River in Shandong occupies its old channel."
  },
  "river:浙江": {
   "mod": "Qiantang River",
@@ -1923,7 +3864,8 @@
  },
  "river:淮水": {
   "mod": "Huai River",
-  "old": "Huai River"
+  "old": "Huai River",
+  "note": "The Huai. After the Yellow River turned south it took over the Huai at Qingkou (west of today's Huai'an) on its way to the sea, and silt gradually choked the lower course. In Song and Yuan times the Huai still reached the sea past Sizhou and Huai'an; Hongze Lake formed in Ming–Qing times, and the Huai came to flow into the Yangtze by way of the Sanhe."
  },
  "river:淯水": {
   "mod": "Bai River",
@@ -1954,7 +3896,8 @@
  },
  "river:湟水": {
   "mod": "Huangshui",
-  "old": "Huangshui"
+  "old": "Huangshui",
+  "note": "Xining Zhou lay in the Huangshui valley; under the Yuan it belonged to Gansu Province."
  },
  "river:溱水": {
   "mod": "Bei River",
@@ -1962,7 +3905,8 @@
  },
  "river:滇池": {
   "mod": "Lake Dian",
-  "old": "Lake Dian"
+  "old": "Lake Dian",
+  "note": "Zhongqing (today's Kunming), the seat of Yunnan Province, stood on Lake Dian."
  },
  "river:滦河": {
   "mod": "Luan River",
@@ -1998,7 +3942,8 @@
  },
  "river:热海": {
   "mod": "Issyk-Kul",
-  "old": "Issyk-Kul"
+  "old": "Issyk-Kul",
+  "note": "Issyk-Kul in Turkic; the heartland of the Eastern Chagatai Khanate."
  },
  "river:焉耆海": {
   "mod": "Bosten Lake",
@@ -2036,7 +3981,8 @@
  },
  "river:破釜塘": {
   "mod": "Hongze Lake (the present lake formed in Ming–Qing times)",
-  "old": "Pofu Tang"
+  "old": "Pofu Tang",
+  "note": "In Song and Yuan times there were only small lakes such as Pofu Tang on the south bank of the Huai; after the Yellow River captured the Huai the waters backed up, today's Hongze Lake formed in Ming–Qing times, and the city of Sizhou sank beneath it."
  },
  "river:穆列什河": {
   "mod": "Mureș",
@@ -2163,7 +4109,8 @@
  },
  "river:鄱阳湖": {
   "mod": "Poyang Lake",
-  "old": "Poyang Lake"
+  "old": "Poyang Lake",
+  "note": "Anciently called Pengli Marsh. In 1363 Zhu Yuanzhang and Chen Youliang fought on the lake for more than thirty days, and Chen Youliang was killed by a stray arrow."
  },
  "river:镜泊": {
   "mod": "Jingpo Lake",
@@ -2181,7 +4128,8 @@
  },
  "river:阔连海子": {
   "mod": "Lake Hulun",
-  "old": "Lake Hulun"
+  "old": "Lake Hulun",
+  "note": "The appanage land of the Eastern Princes, the descendants of Genghis Khan's brothers."
  },
  "river:阿克苏河": {
   "mod": "Aksu River",
@@ -2223,7 +4171,8 @@
  },
  "river:颍水": {
   "mod": "Ying River",
-  "old": "Ying River"
+  "old": "Ying River",
+  "note": "It flows past Xuzhou, Chenzhou and Yingzhou into the Huai; in 1351 the Red Turbans rose at Yingzhou."
  },
  "river:额尔古涅河": {
   "mod": "Argun",
@@ -2251,6 +4200,54 @@
   "mod": "Dong River",
   "old": "Longchuan River"
  },
+ "road:内长城": {
+  "old": "Inner Great Wall",
+  "mod": "Juyong Pass, Yanqing, Beijing – Zijing Pass, Yi County – Daomaguan, Tang County, Hebei – Pingxing Pass, Fanshi – Yanmen Pass, Dai County – Ningwu Pass – Pianguan, Shanxi",
+  "note": "The second line of defense inside the Outer Great Wall: Juyong, Zijing and Daoma were the \"three inner passes\", and Yanmen, Ningwu and Piantou the \"three outer passes\". It was built on a large scale after the Tumu Crisis to guard the capital and the Shanxi heartland.",
+  "yt": "from 1450"
+ },
+ "road:大同镇长城": {
+  "old": "Great Wall of Datong Garrison",
+  "mod": "Huai'an, Hebei – Tianzhen – Deshengbao, Datong – Shahukou, Youyu – Yajiaoshan, Pianguan, Shanxi",
+  "note": "Building began in the Zhengtong era, and the wall was extended again and again in the Jiajing era; after Altan was granted title and tribute trade in 1571, horse markets opened at Deshengbao, Xinpingbao and elsewhere. In the west it met Piantou Pass of the Shanxi Garrison, and in the east it reached Xiyanghe in Xuanfu.",
+  "yt": "from 1440"
+ },
+ "road:宁夏镇长城": {
+  "old": "Great Wall of Ningxia Garrison",
+  "mod": "Yanchi – Hengcheng, Lingwu; Helan Mountains – Zhongwei, Ningxia",
+  "note": "The Hedong Wall ran from Huamachi to Hengcheng on the east bank of the Yellow River; begun in the Chenghua era, it was rebuilt by Wang Qiong in 1531. The western section had walls and trenches set along the Helan Mountains, and ran south along the Yellow River down to Zhongwei.",
+  "yt": "from 1474"
+ },
+ "road:宣府镇长城": {
+  "old": "Great Wall of Xuanfu Garrison",
+  "mod": "Badaling, Yanqing, Beijing – Dushikou, Chicheng – Zhangjiakou – Xiyanghe, Huai'an, Hebei",
+  "note": "After the Kaiping Guard moved inward to Dushi in 1430, frontier walls were built step by step in the northern and western sectors of the Xuanfu Garrison, and they were greatly extended in the Jiajing era. Xuanfu and Datong, together called \"Xuan-Da\", were the capital's shield to the northwest.",
+  "yt": "from 1430"
+ },
+ "road:延绥镇边墙": {
+  "old": "Yansui Frontier Wall",
+  "mod": "Fugu – Shenmu – Yulin – Hengshan – Jingbian – Dingbian, Shaanxi",
+  "note": "In 1474 Yu Zijun, grand coordinator of Yansui, set soldiers and civilians to building the frontier wall, from Qingshuiying in the east to Huamachi in the west, more than 1,700 li long, with forts, camps and beacon towers; from then on the Ordos lay outside the frontier. The Ming's large-scale wall building began with this wall. The southern line, popularly called the \"second wall\", was an earlier trench wall.",
+  "yt": "from 1474"
+ },
+ "road:甘肃镇长城": {
+  "old": "Great Wall of Gansu Garrison",
+  "mod": "Lanzhou – Yongdeng – Gulang – Wuwei – Yongchang – Shandan – Zhangye – Gaotai – Jiuquan – Jiayuguan, Gansu",
+  "note": "A frontier wall built along the north side of the Hexi Corridor, mostly of rammed earth. From 1539 walls were added on both wings of Jiayu Pass, and there were major repairs again in the Longqing and Wanli eras.",
+  "yt": "from 1539"
+ },
+ "road:蓟镇长城": {
+  "old": "Great Wall of Ji Garrison",
+  "mod": "Shanhaiguan, Qinhuangdao – Xifengkou, Qianxi, Hebei – Huangyaguan, Jizhou, Tianjin – Gubeikou, Miyun – Mutianyu, Huairou – Badaling, Yanqing, Beijing",
+  "note": "In the Hongwu era Xu Da built passes and barriers at Shanhai Pass, Xifeng Pass, Gubeikou, Juyong Pass and elsewhere. From 1568 Qi Jiguang, as regional commander of the Ji Garrison, strengthened the wall with brick and stone and built more than a thousand hollow watchtowers; most of today's Jinshanling, Simatai, Mutianyu and Badaling sections date from this time.",
+  "yt": "from 1381"
+ },
+ "road:辽东镇边墙": {
+  "old": "Liaodong Frontier Wall",
+  "mod": "Suizhong – Beizhen – west of Haicheng – north of Shenyang – Kaiyuan – Fushun – Kuandian, Dandong, Liaoning",
+  "note": "From 1442 Bi Gong and others built the frontier wall west and north of the Liao River, and in 1479–1481 the eastern section from Kaiyuan east to the Yalu River was added. Made mostly of earthen walls, wooden palisades and beacon towers, it encircled the twenty-five Guards of the Liaodong Regional Military Commission.",
+  "yt": "from 1442"
+ },
  "route:元军征爪哇": {
   "mod": "Quanzhou, Fujian – central Vietnam – East Java, Indonesia",
   "old": "Yuan expedition to Java",
@@ -2263,7 +4260,75 @@
    "泉州": "Quanzhou",
    "答哈": "Daha"
   },
-  "yt": "12th month, 1292 – 1293"
+  "yt": "12th month, 1292 – 1293",
+  "note": "In the 12th month of Zhiyuan 29, Shi Bi, Ike Mese and Gao Xing set out from Quanzhou with 20,000 troops from Fujian, Jiangxi and Huguang in a thousand warships. Passing the Qizhou Sea and Champa, they reached Gelam Island in the 1st month of 1293 and landed at Tuban in the 2nd month. Advancing by water and by land in two columns to Bajiejian, they joined forces with Raden Wijaya, and in the 3rd month they took Daha (Kediri), where King Jayakatwang came out and surrendered. In the 4th month Wijaya broke the agreement and attacked the Yuan army, which fought its way back to its ships and sailed home, reaching Quanzhou after sixty-eight days."
+ },
+ "route:土木之变": {
+  "old": "Tumu Crisis",
+  "mod": "Beijing – Juyong Pass – Xuanhua, Hebei – Datong, Shanxi – Tumu, Huailai, Hebei",
+  "p": {
+   "北京": "Beijing",
+   "居庸关": "Juyong Pass",
+   "宣府": "Xuanfu",
+   "大同": "Datong",
+   "土木堡": "Tumu Fortress"
+  },
+  "yt": "7th–8th month, 1449",
+  "note": "On the 16th day of the 7th month Emperor Yingzong, under the control of Wang Zhen, set out on campaign in person. He went out through Juyong Pass and by way of Xuanfu to Datong. Hearing that his vanguard had been destroyed, he turned back early in the 8th month and withdrew east by way of Xuanfu; on the 14th the Oirats caught up with him at Tumu Fortress, on the 15th his whole army was destroyed, and Emperor Yingzong was captured."
+ },
+ "route:岭北之战·东路（李文忠）": {
+  "old": "Battle of Lingbei: eastern column (Li Wenzhong)",
+  "mod": "Juyong Pass, Beijing – Yingchang, Inner Mongolia – Kherlen and Tuul rivers, Mongolia",
+  "p": {
+   "居庸关": "Juyong Pass",
+   "应昌": "Yingchang",
+   "胪朐河": "Kherlen River",
+   "土剌河": "Tuul River"
+  },
+  "yt": "1st–6th month, 1372",
+  "note": "Li Wenzhong led 50,000 horsemen out through Juyong Pass and by way of Yingchang to the Kherlen River, where he left his baggage. With light cavalry he pursued as far as the Tuul and Orkhon rivers and fought a fierce battle with the Northern Yuan grand preceptor Manzi Qarajang, with losses on both sides. When his food ran out he turned back; Cao Liangchen, Marquis of Xuanning, and others were killed."
+ },
+ "route:岭北之战·中路（徐达）": {
+  "old": "Battle of Lingbei: central column (Xu Da)",
+  "mod": "Yanmen Pass, Dai County, Shanxi – Inner Mongolia – Tuul River, Mongolia",
+  "p": {
+   "雁门关": "Yanmen Pass",
+   "野马川": "Yemachuan",
+   "漠北": "north of the Gobi",
+   "岭北": "Lingbei"
+  },
+  "yt": "1st–5th month, 1372",
+  "note": "In the 1st month of 1372 Xu Da, as Grand General Who Subdues the Caitiffs, led the main army of 150,000 out through Yanmen Pass and by way of Yemachuan headed straight for Karakorum. The vanguard under Lan Yu won a minor victory on the Tuul River, but in the 5th month, in Lingbei, Xu Da was attacked by the combined forces of Köke Temür and He Zongzhe and badly defeated, and he fell back inside the frontier."
+ },
+ "route:岭北之战·西路（冯胜）": {
+  "old": "Battle of Lingbei: western column (Feng Sheng)",
+  "mod": "Lanzhou – Wuwei – Zhangye – Jiuquan – Guazhou, Gansu",
+  "p": {
+   "兰州": "Lanzhou",
+   "西凉": "Xiliang",
+   "永昌": "Yongchang",
+   "甘州": "Ganzhou",
+   "肃州": "Suzhou",
+   "瓜州": "Guazhou"
+  },
+  "yt": "1st–11th month, 1372",
+  "note": "Feng Sheng led 50,000 men out from Lanzhou and defeated the Northern Yuan again and again at Xiliang, Yongchang and Mount Saolin; Shangdulü at Ganzhou surrendered. He pursued as far as Guazhou and Shazhou and came back having won seven battles out of seven, but because he had kept many of the captured horses for himself, among other things, he was not rewarded on his return."
+ },
+ "route:己巳之变·后金入塞": {
+  "old": "Jisi Incident: Later Jin raid through the Wall",
+  "mod": "Shenyang, Liaoning – Laoha River, Inner Mongolia – Longjing Pass, Zunhua, Hebei – Beijing – Lulong, Hebei",
+  "p": {
+   "沈阳": "Shenyang",
+   "老哈河": "Laoha River",
+   "龙井关": "Longjing Pass",
+   "遵化": "Zunhua",
+   "蓟州": "Jizhou",
+   "北京": "Beijing",
+   "永平": "Yongping",
+   "冷口": "Leng Pass"
+  },
+  "yt": "10th month, 1629 – 5th month, 1630",
+  "note": "Hong Taiji led 100,000 men around through the lands of the Kharchin Mongols, broke through the Great Wall at Longjing Pass and Da'an Pass, took Zunhua, and by way of Jizhou came right up to the walls of Beijing. Yuan Chonghuan hurried to the rescue, and Later Jin turned to plunder Liangxiang and Gu'an; on the way back it took Yongping, Qian'an and Luanzhou. In the 5th month of 1630 the Ming army recovered the four cities."
  },
  "route:弘安之役·东路军": {
   "mod": "Masan, Changwon, South Korea – Tsushima – Iki – Fukuoka – Takashima, Nagasaki, Japan",
@@ -2275,7 +4340,8 @@
    "志贺岛": "Shikanoshima",
    "鹰岛": "Takashima"
   },
-  "yt": "5th–8th month, 1281"
+  "yt": "5th–8th month, 1281",
+  "note": "In the 5th month of 1281 Hindu and Hong Da-gu set out from Happo with about 40,000 Mongol, Goryeo and Han troops in nine hundred warships. They attacked Tsushima and Iki and entered Hakata Bay early in the 6th month. The Japanese had already built stone walls along the shore (the Genkō Bōrui) and held them; the Eastern Route Army was checked around Shikanoshima and fell back to Iki, later moving to Takashima to join the Jiangnan Army, and on the 1st day of the 8th month it was destroyed by a typhoon."
  },
  "route:弘安之役·江南军": {
   "mod": "Ningbo, Zhejiang – Hirado – Takashima, Nagasaki, Japan",
@@ -2286,7 +4352,8 @@
    "庆元": "Qingyuan",
    "鹰岛": "Takashima"
   },
-  "yt": "6th–8th month, 1281"
+  "yt": "6th–8th month, 1281",
+  "note": "Fan Wenhu led about 100,000 men of the Newly Submitted Army of Jiangnan in 3,500 warships, setting out from Qingyuan and Dinghai in the 6th month. They reached Hirado in the 7th month, joined the Eastern Route Army and moved their anchorage to Takashima. On the 1st day of the 8th month a typhoon struck and more than half the ships sank. Fan Wenhu and others picked the soundest ships and fled home; the rest of the men were stranded on Takashima, and most were killed or captured by the Japanese."
  },
  "route:徐达北伐": {
   "mod": "Nanjing, Jiangsu – Shandong – Henan – Hebei – Beijing",
@@ -2307,7 +4374,65 @@
    "通州": "Tongzhou",
    "长芦": "Changlu"
   },
-  "yt": "10th month, 1367 – 8th month, 1368"
+  "yt": "10th month, 1367 – 8th month, 1368",
+  "note": "In the 10th month of 1367 Xu Da, as Grand General Who Subdues the Caitiffs, with Chang Yuchun as his deputy, led 250,000 men on the northern expedition. They took Shandong first: Jinan and other cities fell that winter, and Dongchang, Dengzhou, Laizhou and other places were pacified in the spring of Hongwu 1. In the spring of 1368 they went west and took Bianliang, defeated the Yuan army at Ta'erwan near Luoyang in the 4th month; Feng Sheng took Tong Pass. In the intercalary 7th month the armies gathered at Linqing and went north along the canal, taking Dezhou, Changlu and Zhigu; on the 28th they took Tongzhou, and Emperor Shun of Yuan fled north by night through the Jiande Gate. On the 2nd day of the 8th month Xu Da entered Dadu."
+ },
+ "route:李自成进军北京": {
+  "old": "Li Zicheng's march on Beijing",
+  "mod": "Xi'an, Shaanxi – Taiyuan – Ningwu – Datong, Shanxi – Xuanhua, Hebei – Beijing",
+  "p": {
+   "西安": "Xi'an",
+   "韩城": "Hancheng",
+   "平阳": "Pingyang",
+   "太原": "Taiyuan",
+   "宁武": "Ningwu",
+   "大同": "Datong",
+   "宣府": "Xuanfu",
+   "居庸关": "Juyong Pass",
+   "北京": "Beijing"
+  },
+  "yt": "1st–3rd month, 1644",
+  "note": "In the 1st month of 1644 Li Zicheng proclaimed the state of Great Shun at Xi'an. In the 2nd month he crossed the Yellow River eastward and took Pingyang and Taiyuan, then broke through at Ningwu Pass; the commanders of Datong and Xuanfu surrendered one after another. In the 3rd month he came south through Juyong Pass, surrounded Beijing on the 17th and entered the city on the 19th."
+ },
+ "route:永乐北征（1410）": {
+  "old": "The Yongle Emperor's northern expedition (1410)",
+  "mod": "Beijing – Zhangbei, Hebei – Kherlen and Onon rivers, Mongolia – Hinggan League, Inner Mongolia",
+  "p": {
+   "北京": "Beijing",
+   "兴和": "Xinghe",
+   "饮马河": "Yinma River",
+   "斡难河": "Onon River",
+   "静虏镇": "Jinglu Town"
+  },
+  "yt": "2nd–7th month, 1410",
+  "note": "On his first personal campaign the Yongle Emperor led an army of 500,000 beyond the frontier to the Kherlen River (which he renamed the Yinma River). He pursued Bunyashiri west to the Onon River and routed him, then pursued Arughtai east to Jinglu Town, and returned to the capital in the 7th month."
+ },
+ "route:永乐北征（1414）": {
+  "old": "The Yongle Emperor's northern expedition (1414)",
+  "mod": "Beijing – Zhangbei, Hebei – east of Ulaanbaatar, Mongolia",
+  "p": {
+   "北京": "Beijing",
+   "兴和": "Xinghe",
+   "漠北": "north of the Gobi",
+   "忽兰忽失温": "Hulan Hushiwen",
+   "土剌河": "Tuul River"
+  },
+  "yt": "3rd–8th month, 1414",
+  "note": "On his second personal campaign, against the Oirats, the Yongle Emperor marched north from Xinghe. In the 6th month he crushed Mahmud and the others with hand cannon at Hulan Hushiwen, and pursued them as far as the Tuul River before turning back."
+ },
+ "route:清军入关": {
+  "old": "Qing army passes Shanhai Pass",
+  "mod": "Shenyang – Fuxin – Lianshan, Huludao, Liaoning – Shanhaiguan, Hebei – Beijing",
+  "p": {
+   "盛京": "Mukden",
+   "翁后": "Wenghou",
+   "连山": "Lianshan",
+   "山海关": "Shanhai Pass",
+   "永平": "Yongping",
+   "北京": "Beijing"
+  },
+  "yt": "4th–5th month, 1644",
+  "note": "Early in the 4th month Dorgon set out from Mukden with the main force of the Eight Banners, intending to go by way of Mongolia and break through the Great Wall. On the way he received Wu Sangui's letter asking for troops, changed course and headed straight for Shanhai Pass. On the 22nd, together with Wu Sangui, he attacked the Great Shun army at Yipianshi, and on the 2nd day of the 5th month he entered Beijing."
  },
  "route:脱欢征安南（1285）": {
   "mod": "Ningming, Guangxi – Lạng Sơn – Hanoi – Nam Định, Ninh Bình, Vietnam",
@@ -2319,7 +4444,8 @@
    "思明": "Siming",
    "谅山": "Lạng Sơn"
   },
-  "yt": "12th month, 1284 – 5th month, 1285"
+  "yt": "12th month, 1284 – 5th month, 1285",
+  "note": "In the winter of 1284 Toghon, Prince of Zhennan, led an army from Siming into Annam. In the 1st month of 1285 he broke through at Vạn Kiếp and entered Thăng Long, and the Trần king and his ministers fell back to Thiên Trường and Thanh Hóa; Sogetu came north from Champa to join forces. With summer came heat and disease, and the Yuan army withdrew north. Trần Hưng Đạo gave chase; Sogetu was killed at Tây Kết, and Li Heng was hit by a poisoned arrow and died on the way."
  },
  "route:脱欢征安南（1287—1288）": {
   "mod": "Ningming, Guangxi – Lạng Sơn – Hanoi – Bạch Đằng River, Quảng Ninh, Vietnam",
@@ -2332,7 +4458,101 @@
    "白藤江": "Bạch Đằng River",
    "谅山": "Lạng Sơn"
   },
-  "yt": "winter 1287 – 3rd month, 1288"
+  "yt": "winter 1287 – 3rd month, 1288",
+  "note": "In the winter of 1287 Toghon invaded Annam again. Omar led the fleet from Qinzhou into the Bạch Đằng River to escort the grain ships, but the grain ships were seized by Trần Khánh Dư. In the 1st month of 1288 the Yuan army entered Thăng Long, but with its food gone it withdrew in the 2nd month. In the 3rd month the fleet ran onto Trần Hưng Đạo's stakes in the Bạch Đằng River and was wiped out, and Omar was captured; Toghon broke out through Nội Bàng Pass and returned north."
+ },
+ "route:萨尔浒之战·东路（刘綎）": {
+  "old": "Battle of Sarhu: eastern column (Liu Ting)",
+  "mod": "Kuandian – Abdari Ridge, Xinbin, Liaoning",
+  "p": {
+   "宽甸": "Kuandian",
+   "阿布达里冈": "Abdari Ridge"
+  },
+  "yt": "2nd–3rd month, 1619",
+  "note": "Liu Ting led the eastern column, joined by Joseon troops, out from Kuandian and deep into the mountains. He was ambushed at Abdari Ridge and killed, and the Joseon commander-in-chief Gang Hong-rip surrendered."
+ },
+ "route:萨尔浒之战·北路（马林）": {
+  "old": "Battle of Sarhu: northern column (Ma Lin)",
+  "mod": "Kaiyuan – Shangjianya, north of Fushun, Liaoning",
+  "p": {
+   "开原": "Kaiyuan",
+   "尚间崖": "Shangjianya"
+  },
+  "yt": "2nd–3rd month, 1619",
+  "note": "Ma Lin led the northern column, together with Yehe troops, out from Kaiyuan. He was defeated by Later Jin at Shangjianya and fled back to Kaiyuan."
+ },
+ "route:萨尔浒之战·南路（李如柏）": {
+  "old": "Battle of Sarhu: southern column (Li Rubai)",
+  "mod": "Qinghe, Benxi – Hulan Ridge, Liaoning",
+  "p": {
+   "清河": "Qinghe",
+   "虎拦岗": "Hulan Ridge"
+  },
+  "yt": "2nd–3rd month, 1619",
+  "note": "Li Rubai led the southern column out from Qinghe through Yahu Pass, advancing slowly. Hearing that the other three columns had been destroyed, he withdrew on Yang Hao's orders; on the way back his men ran into Later Jin scouts, panicked and broke."
+ },
+ "route:萨尔浒之战·西路（杜松）": {
+  "old": "Battle of Sarhu: western column (Du Song)",
+  "mod": "Shenyang – Fushun – around Dahuofang Reservoir, east of Fushun, Liaoning",
+  "p": {
+   "沈阳": "Shenyang",
+   "抚顺": "Fushun",
+   "萨尔浒": "Sarhu"
+  },
+  "yt": "2nd–3rd month, 1619",
+  "note": "Du Song led the main force of about 30,000 men out through Fushun Pass and rashly pushed across the Hun River. At Sarhu and Jilin Cliff he was attacked by converging Later Jin forces; Du Song was killed and his whole army destroyed."
+ },
+ "route:蓝玉北征捕鱼儿海": {
+  "old": "Lan Yu's northern expedition to Lake Buir",
+  "mod": "Ningcheng – Bairin Right Banner, Inner Mongolia – Lake Buir, China–Mongolia border",
+  "p": {
+   "大宁": "Daning",
+   "庆州": "Qingzhou",
+   "百眼井": "Baiyanjing",
+   "捕鱼儿海": "Lake Buir"
+  },
+  "yt": "3rd–5th month, 1388",
+  "note": "Lan Yu set out from Daning with 150,000 horsemen and went by way of Qingzhou. Learning that the Northern Yuan ruler was at Lake Buir, he pressed on by forced marches, and in the 4th month, under cover of a sandstorm, he took the khan's main camp by surprise, returning with more than 70,000 captives."
+ },
+ "route:郑和下西洋": {
+  "old": "Zheng He's voyages",
+  "mod": "Taicang, Jiangsu – Changle, Fujian – Vietnam – Indonesia – Malaysia – Sri Lanka – India – Iran – Yemen – Somalia – Kenya",
+  "p": {
+   "刘家港": "Liujiagang",
+   "太平港": "Taiping Harbor",
+   "占城": "Champa",
+   "爪哇": "Java",
+   "旧港": "Palembang",
+   "满剌加": "Malacca",
+   "苏门答剌": "Samudera",
+   "锡兰山": "Ceylon",
+   "古里": "Calicut",
+   "忽鲁谟斯": "Hormuz",
+   "阿丹": "Aden",
+   "木骨都束": "Mogadishu",
+   "麻林": "Malindi"
+  },
+  "yt": "1405–1433",
+  "note": "Zheng He's fleet made seven voyages to the Western Ocean. The first three went no farther than Calicut; from the fourth (1413–1415) they went west as far as Hormuz; on the fifth and sixth, detached squadrons reached Aden and Mogadishu and Malindi in East Africa; on the seventh (1431–1433) a detached squadron reached Mecca. The map combines the seven voyages into a single route, drawn by the year each place was first reached."
+ },
+ "route:靖难之役": {
+  "old": "Jingnan campaign",
+  "mod": "Beijing – Hebei – Shandong – Anhui – Nanjing, Jiangsu",
+  "p": {
+   "北平": "Beiping",
+   "白沟河": "Baigou River",
+   "济南": "Jinan",
+   "东昌": "Dongchang",
+   "沧州": "Cangzhou",
+   "宿州": "Suzhou",
+   "灵璧": "Lingbi",
+   "泗州": "Sizhou",
+   "扬州": "Yangzhou",
+   "瓜洲": "Guazhou",
+   "南京": "Nanjing"
+  },
+  "yt": "7th month, 1399 – 6th month, 1402",
+  "note": "In the 7th month of 1399 Zhu Di, Prince of Yan, rose in arms at Beiping. In the 4th month of 1400 he defeated Li Jinglong on the Baigou River; he besieged Jinan without success and was defeated at Dongchang in the 12th month. In 1401 he fought back and forth across Hebei. In the 1st month of 1402 he bypassed Shandong and marched south: in the 4th month he defeated the southern army at Lingbi, in the 5th month he crossed the Huai, took Sizhou and Yangzhou and crossed the Yangtze from Guazhou, and in the 6th month he entered Nanjing."
  },
  "route:马可·波罗西归": {
   "mod": "Quanzhou, Fujian – Sumatra – Sri Lanka – Iran – Turkey",
@@ -2348,6 +4568,7 @@
    "锡兰": "Ceylon",
    "马八儿": "Ma'bar"
   },
-  "yt": "1291–1295"
+  "yt": "1291–1295",
+  "note": "Early in 1291 Marco Polo, with his father and uncle, sailed from Quanzhou with the fleet escorting Princess Kököchin to her marriage with the Ilkhan Arghun. By way of Champa, Sumatra (where they waited five months for the monsoon), Ceylon and Ma'bar they reached Hormuz around 1293. Arghun had died in the meantime, and the princess was married instead to his son Ghazan. The three Polos went on by Tabriz, Trebizond and Constantinople and reached Venice in 1295."
  }
 }

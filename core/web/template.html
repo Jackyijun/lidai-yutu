@@ -414,7 +414,8 @@ __SHELL_JS__
   /* ---------------- 时间 ----------------
      各卷时间单位不同（era.toml [web] time）：
        year    节点 y 为年（宋元、唐宋、汉末）
-       ym      节点 y 年 + m 月，条目 y/m、y1/m1（隋唐、两晋）：节点取所标月份之末，条目取所标月份之中（未标月份按年中）
+       ym      节点 y 年 + m 月，条目 y/m、y1/m1（隋唐、两晋、元明）：节点取所标月份之末，条目取所标月份之中（未标月份按年中）；
+               与节点时间（年末节点为 y + 1）直接比的整数年按年初算，要按年比的用 yr，或在第 1 段换成年中（元明卷的路线、诸族）
        t       一律月序号 t = 年 × 12 + 月 − 1（民国）：节点取所标月份之末
        qinhan  节点、条目的 y 即月序号（夏正年 × 12 + 月 − 1），显示从通鉴纪年：太初（前104）以前十月至十二月记在新一年 */
   const TIME = WEB.time || "year";
@@ -661,7 +662,7 @@ __SHELL_JS__
     air: [{ stroke: "var(--c-air)", "stroke-width": 1.5, "stroke-dasharray": "1 5", "stroke-linecap": "round", opacity: .9 }]
   };
   const segsOf = g => Array.isArray(g[0][0]) ? g : [g];
-  const lineTm = it => TIME === "t" ? { y0: it.t0, y1: it.t1 } : it.y != null ? { y0: it.y, y1: Infinity } : null;
+  const lineTm = it => TIME === "t" ? { y0: it.t0, y1: it.t1 } : it.y != null ? { y0: it.y, y1: Infinity, yr: true } : null;   // 长城、铁路等的始筑年按节点的 y 比（ym 卷的 NT 是 y + 1）
   for (const it of ITEMS.filter(i => LSTY[i.c])) {
     const tm = lineTm(it), g = el("g", { "data-cat": it.c });
     for (const seg of segsOf(it.geo)) {
@@ -1652,7 +1653,7 @@ __SHELL_JS__
     root: document.getElementById("tl"), n: SNAPS.length,
     pos: j => TIME === "qinhan" ? (SNAPS[j].y + .5) / 12 : SNAPS[j].y + (SNAPS[j].m ? (SNAPS[j].m - .5) / 12 : .5),
     axis: TIME === "qinhan" || (TIME === "year" && SNAPS[0].y < 0) ? y => yTxt(y) : undefined,
-    label: j => { const s = SNAPS[j]; return TIME === "qinhan" ? sLab(s) : TIME === "t" ? `${s.y}·${s.m}` : yTxt(s.y); },
+    label: j => { const s = SNAPS[j]; return TIME === "qinhan" ? sLab(s) : TIME === "t" ? `${s.y}·${s.m}` : WEB.tick_m && s.m && s.m !== 12 ? `${yTxt(s.y)}·${s.m}` : yTxt(s.y); },
     short: j => { const s = SNAPS[j]; return (LANG === "en" ? s.she || s.sh : s.sh) || ""; },
     era: j => { const s = SNAPS[j]; return !WEB.era_once || j === 0 || SNAPS[j - 1].y !== s.y ? snEra(s) : ""; },
     cls: j => { const s = SNAPS[j], r = (WEB.era_cls || []).find(([f, op, v]) => op === "<" ? s[f] < v : op === ">=" ? s[f] >= v : s[f] === v); return r ? r[3] : ""; },
@@ -2001,7 +2002,7 @@ __SHELL_JS__
       if (it.c === "event") ev.push({ y: IT0(it), yt, t: t0, zh: it.old, kd: pick(WEB.event_kd || ["事件 · 文化", "Event"]), p: note, col: "var(--c-culture)", k });
       if (it.c === "route") ev.push({ y: IT0(it), yt: WEB.route_when_mod ? iF(it, "mod") : yt, t: t0, zh: it.old, kd: pick(WEB.route_kd || ["行军", "Campaign"]), p: note, col: "var(--c-route)", k, end: IT1(it) });
       if (it.c === "canal" && WEB.canal_chron && it.y0 > 0) ev.push({ y: it.y0 + .5, yt: String(it.y0), t: LZ(`开凿${it.old}`, `${t0} dug`), zh: it.old, kd: LZ("运河", "Canal"), p: note, col: "var(--water)", k });
-      if (it.c === "road" && WEB.road_chron && it.y != null && it.y > (DATA.p0 ?? -Infinity)) ev.push({ y: it.y, yt, t: t0, zh: it.old, kd: pick(CATNAME.road), p: note, col: K_OF.road, k });
+      if (it.c === "road" && WEB.road_chron && it.y != null && it.y > (DATA.p0 ?? -Infinity)) ev.push({ y: TIME === "ym" ? it.y + .5 : it.y, yt, t: t0, zh: it.old, kd: pick(CATNAME.road), p: note, col: K_OF.road, k });
       // 都城一行的政权名可在 era.toml [web] cap_st 按都城另写（宋元：忽必烈 1271 年才建号大元，此前的开平、中都仍记在大蒙古国名下）
       const cs = WEB.cap_st && WEB.cap_st[it.old];
       if (it.c === "capital") for (const [a] of it.yrs) if (capIn(a)) ev.push({ y: a, yt: TIME === "t" ? tLong(a) : TIME === "qinhan" ? yLab(a) : yTxt(Math.floor(a)), t: LZ((WEB.cap_text || "{st}都{old}").replace("{st}", cs ? cs[0] : UNITS[it.st].n).replace("{old}", it.old), t0), zh: it.old, kd: LZ("都城", `Capital · ${cs ? cs[1] : uShort(it.st)}`), p: note, col: uVar(it.st), k });

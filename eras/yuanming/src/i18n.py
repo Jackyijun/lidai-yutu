@@ -7,7 +7,7 @@
   labels.json   节点里的当年别名         {"南宋": "Southern Song"}
   seeds.json    州府城邑                 {"开封府": {"mod": 今地, "n": {"开封府": …, "汴州": …}}}
   items.json    条目（键为 类别:古名）    {"battle:高梁河之战": {"old", "mod", "note", "yt", "sides", "cmd", "tag", "g": {分区名: …}, "p": {路线地名: …}}}
-  snaps.json    时间节点（键为年份）      {"979": {"era": 年号, "t": 标题, "d": 说明}}
+  snaps.json    时间节点（键为年份；按月的节点为「年份.月」，如 1644.3）  {"1281": {"era": 年号, "era2": 括注的并行年号（可省）, "t": 标题, "d": 说明}}
   misc.json     海名与今省名              {"sea": {"南海": …}, "prov": {"河南": …}}
 
 zh.lock.json 记着每条英文写成时对应中文的指纹。中文改了而英文没改，就是“过期”。
@@ -39,6 +39,10 @@ def load_lock():
     return json.load(open(LOCK, encoding="utf8")) if LOCK.exists() else {}
 
 
+def snap_key(s):
+    return f"{s['y']}.{s['m']}" if s.get("m") else str(s["y"])
+
+
 def item_key(it):
     return f"{it['c']}:{it['old']}"
 
@@ -67,8 +71,8 @@ def required(geo, data):
         k = item_key(data["items"][R["it"]])
         for p in dict.fromkeys(p[3] for p in R["pts"]): req.append(("items", (k, "p", p), p))
     for s in geo["snaps"]:
-        y = str(s["y"])
-        for f in ("era", "t", "d"):
+        y = snap_key(s)
+        for f in ("era", "era2", "t", "d"):
             if s.get(f): req.append(("snaps", (y, f), s[f]))
     for n, *_ in geo.get("seas", []): req.append(("misc", ("sea", n), n))
     for p in geo.get("prov", []): req.append(("misc", ("prov", p["n"]), p["n"]))
@@ -109,7 +113,7 @@ def attach(geo, data, en=None):
         if s: u["se"] = s
         u["notee"] = g("units", u["k"], "note") or u.get("note", "")
     for s in data["seeds"]:
-        if s["t"] == "r": continue
+        if s["t"] == "r" and s["id"] not in en.get("seeds", {}): continue   # 区域辅助点不显示，只有当治所的写了英文（鄂尔多斯东）
         s["ne"] = g("seeds", s["id"], "n", s["n"]) or s["n"]
         if s.get("nm"): s["nme"] = [g("seeds", s["id"], "n", n) or n for _, n in s["nm"]]
         s["mode"] = g("seeds", s["id"], "mod") or s.get("mod", "")
@@ -123,8 +127,9 @@ def attach(geo, data, en=None):
         k = item_key(data["items"][R["it"]])
         R["pe"] = [g("items", k, "p", p[3]) or p[3] for p in R["pts"]]
     for s in geo["snaps"]:
-        y = str(s["y"])
+        y = snap_key(s)
         s["erae"] = g("snaps", y, "era") or s.get("era", "")
+        if s.get("era2"): s["era2e"] = g("snaps", y, "era2") or s["era2"]
         s["te"] = g("snaps", y, "t") or s["t"]
         s["de"] = g("snaps", y, "d") or s.get("d", "")
         s["labe"] = {u: (g("labels", v) or v) for u, v in s["lab"].items()}

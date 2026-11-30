@@ -1,423 +1,1007 @@
 {
+ "万丹": {
+  "n": "Banten Sultanate",
+  "s": "Banten",
+  "note": "An Islamic sultanate of western Java. In 1527 the Demak commander Fatahillah took Sunda Kelapa (later renamed Jayakarta); Banten destroyed the kingdom of Sunda in 1579 and grew rich on the pepper trade. In 1619 Jayakarta was taken by the Dutch and renamed Batavia."
+ },
+ "万全都司": {
+  "n": "Wanquan Regional Military Commission",
+  "s": "Wanquan",
+  "note": "Set up in 1430 with its seat at Xuanfu (today's Xuanhua, Zhangjiakou, Hebei), it governed the Xuanfu guards and formed the Xuanfu Garrison of the Nine Border Garrisons; before this, from 1403, the area had come directly under the Chief Military Commission of the Rear."
+ },
  "三佛齐": {
   "n": "Srivijaya (Malayu)",
-  "s": "Srivijaya"
+  "s": "Srivijaya",
+  "note": "A port state of southeastern Sumatra. By the 13th century Srivijaya at Palembang had declined and Malayu, at Jambi and Dharmasraya, had risen in its place, but the Song and the Yuan still used the name Sanfoqi. In 1275 Singhasari sent an expedition against Malayu, and in 1286 it sent an image of Amoghapasa to Dharmasraya. In the mid-14th century Adityawarman held Malayu, nominally as a vassal of Majapahit; in the early Ming Palembang and Jambi still sent envoys of their own in the name of Sanfoqi, and only in 1377 were they crushed by Majapahit.\nDestroyed by Majapahit around 1377 (or, some say, in 1397). In the early Ming Palembang was held by the Chinese Liang Daoming, Chen Zuyi and others; in 1407 Zheng He captured Chen Zuyi, and the Ming set up the Palembang Pacification Commission with Shi Jinqing as pacification commissioner (on the map its name for 1410–1435 is \"Palembang Pacification Commission\")."
+ },
+ "东吁": {
+  "n": "Toungoo",
+  "note": "Toungoo in central Burma broke away from Ava in 1510. Tabinshwehti destroyed Hanthawaddy (Pegu) in 1539 and moved his capital to Pegu. Bayinnaung (1550–1581) destroyed Ava in 1555, held the Shan states after 1557, took Lan Na in 1558, took Ayutthaya twice, in 1564 and 1569, and took Lan Xang in 1574, making Toungoo the largest empire of mainland Southeast Asia; in the 1580s it raided the Yunnan frontier to the north. In 1599 Pegu was taken by Arakan and members of the Toungoo royal house. Nyaungyan (1597–1606) rebuilt the kingdom at Ava; Anaukpetlun took Syriam in 1613, and in 1635 Thalun moved the capital to Ava (known to historians as the Nyaungyan dynasty or the Restored Toungoo dynasty)."
  },
  "东察合台": {
   "n": "Eastern Chagatai Khanate",
-  "s": "Eastern Chagatai"
+  "s": "Eastern Chagatai",
+  "note": "In 1347 Bulaji, emir of the Dughlat tribe in the east, raised Tughlugh Timur to the khanship. The khanate held Semirechye, the Ili valley and the lands north and south of the Tian Shan; Persian sources call it \"Moghulistan\". Tughlugh Timur converted to Islam in 1354 and invaded Transoxiana twice, in 1360 and 1361, and Timur submitted to him for a time. When Tughlugh Timur died in 1363, his son Ilyas Khoja was driven back.\nThe Ming called it Beshbaliq, and after Uwais Khan (r. 1418–1428) moved west to Ilibalik (around today's Yining) they also called it Ilibalik. Timur invaded its lands many times between 1370 and 1390. In the mid-15th century it was hard pressed by the Oirats; under Yunus Khan (1462–1487) Turpan in the east gradually became independent (see \"Turpan\"), and in 1514 Said Khan founded the Yarkand Khanate, after which the Eastern Chagatai Khanate survived in name only."
  },
  "东恒伽": {
   "n": "Eastern Gangas (Odisha)",
-  "s": "Eastern Gangas"
+  "s": "Eastern Gangas",
+  "note": "A dynasty of Odisha, with its capital at Cuttack from the 12th century. It built the Sun Temple at Konark (mid-13th century) and the Jagannath Temple at Puri, and repeatedly defeated the Muslim armies of Bengal.\nSucceeded by the Gajapati dynasty in 1434, which was destroyed by the Karrani dynasty of Bengal in 1568."
+ },
+ "乌思藏": {
+  "n": "Ü-Tsang",
+  "note": "In 1373 the Ming set up the Ü-Tsang Guard, raised in 1374 to a branch regional military commission (or, some say, made a regional military commission the next year). The Phagmodrupa desi was made Prince of Chanhua, and the Ming also conferred the titles of Great Treasure Dharma King (the Karmapa), Great Vehicle Dharma King (the Sakya) and Great Compassion Dharma King (Shakya Yeshe), among others; the religious and lay leaders sent tribute at regular intervals. In fact Ü-Tsang was ruled by the Phagmodrupa regime. In the late 15th century the Rinpungpa of Tsang rose in its place, and from 1565 the Tsangpa desi held Tsang (called the Tsangpa Khan after 1618) and contended with the Gelug school, until Güshi Khan of the Khoshuts destroyed the Tsangpa Khan in 1642. The map marks loose-rein rule with hatching and gives the actual rulers in its names for each period."
  },
  "云南": {
   "n": "Yunnan Province",
-  "s": "Yunnan"
+  "s": "Yunnan",
+  "note": "Kublai destroyed Dali in 1253 and kept the Duan family as governors-general of Dali. In 1274 Sayyid Ajjal Shams al-Din established Yunnan Province, with its seat at Zhongqing (today's Kunming), and imperial princes (the Prince of Yunnan, later the Prince of Liang) were posted to hold it. From here Yuan armies marched south against Burma, and from 1287 they garrisoned Tagaung. At the end of the Yuan, Basalawarmi, Prince of Liang, held Yunnan and followed the Northern Yuan calendar until the Ming army entered Yunnan in 1381."
+ },
+ "云南布政司": {
+  "n": "Yunnan Province",
+  "s": "Yunnan",
+  "note": "In 1381 Fu Youde, Lan Yu and Mu Ying led an army into Yunnan. Basalawarmi, Prince of Liang, killed himself in the 12th month of 1381, and in the 2nd month of 1382 Yunnan Province was set up with its seat at Yunnan Fu (today's Kunming). Mu Ying was left to hold the region, and the Mu family guarded Yunnan for generations. For the Shan and Dai native chieftaincies beyond the southwestern frontier, see Pacification Commissions of Southwest Yunnan and Möng Mao (Luchuan)."
  },
  "亚达瓦": {
-  "n": "Yadavas"
+  "n": "Yadavas",
+  "note": "A Hindu dynasty of the northwestern Deccan, with its capital at Devagiri (today's Daulatabad). In 1296 Ala al-Din Khalji made a surprise attack on Devagiri and extorted an enormous treasure; after 1307 the Yadavas paid tribute as vassals, and in 1317–1318 they were destroyed by the Delhi Sultanate."
+ },
+ "亚齐": {
+  "n": "Aceh Sultanate",
+  "s": "Aceh",
+  "note": "An Islamic sultanate at the northern tip of Sumatra, which rose around 1496, absorbed Samudera Pasai in 1524 and contended with Portugal for the trade of the strait. It reached its height under Iskandar Muda (1607–1636), holding northern Sumatra and states of the Malay Peninsula."
+ },
+ "交趾": {
+  "n": "Jiaozhi Province",
+  "s": "Jiaozhi",
+  "note": "In 1406, on the grounds that Hồ Quý Ly and his son had usurped the Trần throne, the Ming sent Zhang Fu and Mu Sheng south by two routes. In 1407 they captured the Hồ father and son, and the Ming made the land Jiaozhi Province, with its seat at Giao Châu (today's Hanoi) and fifteen prefectures under it. Resistance never ceased (Giản Định, Trần Quý Khoáng, Lê Lợi); in 1427 Wang Tong and Liu Sheng were defeated, and in 1428 the Ming withdrew and Lê Lợi founded the Later Lê dynasty."
  },
  "伊庇鲁斯": {
   "n": "Despotate of Epirus",
-  "s": "Epirus"
+  "s": "Epirus",
+  "note": "A successor state founded in northwestern Greece in 1205 by Byzantine nobles, with its capital at Arta. From 1318 it was ruled by the Italian Orsini family; Byzantium recovered it in 1340, and in 1348 it was annexed to Serbia. In 1356 Nikephoros II of the Orsini family briefly restored it; in 1359 he died at the hands of the Albanians at the Battle of Achelous. Thereafter it was divided between Dušan's brother Simeon Uroš and the Albanian chieftains, and Arta went to Peter Losha's Despotate of Arta.\nRuled by the Tocco family from 1411. Ioannina surrendered to the Ottomans in 1430, and with the loss of Arta in 1449 the state came to an end."
+ },
+ "俄国": {
+  "n": "Russia",
+  "note": "The Grand Principality of Moscow. Ivan III annexed Novgorod in 1478, threw off the rule of the Golden Horde after the Great Stand on the Ugra River in 1480, and annexed Tver in 1485; Vasily III annexed Pskov (1510), Smolensk (1514) and Ryazan (1521). Ivan IV was crowned tsar in 1547 and destroyed Kazan in 1552 and Astrakhan in 1556, and in 1582 Yermak took the Khanate of Sibir. Thereafter Cossacks and service men pushed east, building forts: Tobolsk (1587), Tomsk (1604), Yeniseysk (1619) and Yakutsk (1632); they reached the Sea of Okhotsk in 1639, and in 1643 Poyarkov entered the Amur. The Time of Troubles lasted from 1598 to 1613, and the Romanov dynasty was founded in 1613."
  },
  "保加利亚": {
-  "n": "Bulgaria"
+  "n": "Bulgaria",
+  "note": "The Second Bulgarian Empire, with its capital at Tarnovo. At the end of the 13th century it was torn by internal strife and controlled by Nogai; in 1300 Theodore Svetoslav restored the state. It was defeated by Serbia at the Battle of Velbazhd in 1330. Ivan Alexander (1331–1371) gave appanages to his sons, and after 1356 Vidin became a separate state.\nAfter 1371 it was divided into the two states of Tarnovo and Vidin, both acknowledging the Ottomans as overlords; Tarnovo fell in 1393, and Vidin too came to an end after the Battle of Nicopolis in 1396."
  },
  "信德": {
-  "n": "Sindh"
+  "n": "Sindh",
+  "note": "Sindh, on the lower Indus, was ruled from the 11th century by the local Soomra dynasty, which nominally acknowledged Delhi as overlord; in 1351 the Samma dynasty took over, with its capital at Thatta. The Soomra capitals were Thari and Muhammad Tur; on the map the seat is marked schematically at the point of the abandoned city of Mansura.\nFrom the 1520s the Arghun and Tarkhan dynasties took over in turn; annexed by the Mughals in 1591."
  },
  "俱蓝": {
   "n": "Kollam (Venad)",
-  "s": "Kollam"
+  "s": "Kollam",
+  "note": "A port kingdom on the southwest coast of southern India (today's Kollam), called Julan in Yuan times. Apart from Ma'bar it was the southern Indian state in closest contact with the Yuan: in the 1280s Yang Tingbi went there as envoy, and Kollam sent envoys with tribute.\nThe Ming called it Xiao Gelan, and Zheng He's fleet visited it."
+ },
+ "兀良哈三卫": {
+  "n": "Three Uriankhai Guards",
+  "s": "Uriankhai Guards",
+  "note": "In 1389 the Ming set up the three guards of Duoyan, Taining and Fuyu on the Nen and Tao'er rivers, commanded by Uriankhai Mongol chiefs who had submitted. After 1403 they moved south to the former lands of Daning (the basins of the Laoha River and the Xar Moron), serving as a protective screen for the Ming while at times siding with the Mongols. From the 16th century, under pressure from the Chahar and the Khalkha, the Duoyan Guard mostly attached itself to the eastern Mongol tribes. The map marks loose-rein rule with hatching."
  },
  "元": {
-  "n": "Yuan"
+  "n": "Yuan",
+  "note": "In 1260 Kublai took the throne as khan at Kaiping; in 1271 he adopted the dynastic name Great Yuan, and in 1279 he destroyed the Song at Yamen and unified China. The court moved between two capitals: Dadu was the main capital and Shangdu the summer capital. The Central Secretariat ran the government and directly governed the \"Central Region\"; branch secretariats (provinces) were set up in the regions, Tibet was governed by the Xuanzheng Yuan (Bureau of Buddhist and Tibetan Affairs), and Zhengdong Province was set up in Goryeo.\nIn his later years Kublai sent expeditions east against Japan and south against Annam, Champa, Burma and Java, none of them successful; in 1287 he put down Nayan's rebellion. After Kublai died in 1294 the emperors followed one another in quick succession, with the Nanpo coup in 1323 and the War of the Two Capitals in 1328. Kaidu died in 1301, and in 1303 the princes of the northwest made peace, nominally acknowledging the Yuan as overlord.\nUnder Emperor Shun (1333–1368) the government fell into disorder and the paper currency collapsed; in 1344 the Yellow River broke its dikes at Baimao. In 1351 laborers were conscripted to repair the river, the Red Turbans rose at Yingzhou, and rival warlords sprang up across the south. In 1368 the Ming army entered Dadu and Emperor Shun fled north to Shangdu.\nThe Yuan court that fled north in 1368 is known to historians as the Northern Yuan. Emperor Shun died at Yingchang in 1370, and the crown prince Ayushiridara succeeded him at Karakorum; in 1372 Köke Temür crushed Xu Da in Lingbei. In 1388 Lan Yu surprised and overran Toghus Temür's main camp at Lake Buir; Toghus Temür, fleeing west, was killed on the way by Yesüder, a descendant of Ariq Böke, and after that the khanship changed hands frequently. In 1402 Guilichi usurped the throne; the Ming said he dropped the dynastic name, and from then on they called the eastern Mongols the \"Tatars\" (from 1402 the map shows them separately as the \"Tatars\")."
  },
  "克什米尔王国": {
   "n": "Kingdom of Kashmir",
-  "s": "Kashmir"
+  "s": "Kashmir",
+  "note": "The kingdom of the Kashmir Valley. In the later 13th century, in the last years of the Lohara dynasty, power lay with ministers. In 1320 the Mongol Dulucha invaded, and in 1339 Shah Mir founded the Kashmir Sultanate, with which Islam came into the valley.\nRuled from 1339 by the Shah Mir dynasty (the Kashmir Sultanate) and from 1561 by the Chak dynasty; annexed by the Mughal emperor Akbar in 1586."
  },
  "克罗地亚": {
-  "n": "Croatia"
+  "n": "Croatia",
+  "note": "A kingdom in personal union with Hungary from 1102. In the late 13th and early 14th centuries the bans of the Šubić family held power, until they were defeated by Charles I of Hungary in 1322. The Dalmatian coastal cities changed hands between Hungary and Venice.\nStill in personal union with Hungary. After the Battle of Mohács in 1526, the Croatian nobles chose Ferdinand of Habsburg as king in 1527, and the south was gradually taken by the Ottomans."
+ },
+ "克里米亚": {
+  "n": "Crimean Khanate",
+  "s": "Crimea",
+  "note": "Around 1441 Hacı Giray founded the khanate in the Crimea, with its capital at Bakhchysarai (moved there in 1532). In 1475 the Ottomans took Caffa and the other Genoese trading posts, and the khanate accepted Ottoman overlordship. It destroyed the Great Horde in 1502 and burned Moscow in 1571."
  },
  "兰纳": {
-  "n": "Lan Na"
+  "n": "Lan Na",
+  "note": "A Tai kingdom of northern Thailand, called Babai Xifu in Yuan times. King Mangrai founded Chiang Rai in 1262, destroyed the Mon kingdom of Hariphunchai in 1292 (or, some say, in 1291; the Chiang Mai chronicle gives 1281), and built Chiang Mai as his capital in 1296. A Yuan expedition against Babai Xifu in 1301 achieved nothing.\nIt reached its height under Tilokaraj (1441–1487); the Ming called it Babai Dadian. Taken by Toungoo in 1558, it remained a Burmese vassal for a long time thereafter (from around 1600 to 1614 it was for a time a vassal of Siam)."
+ },
+ "关西七卫": {
+  "n": "Seven Guards West of the Pass",
+  "s": "Seven Guards",
+  "note": "Loose-rein guards set up among the Mongol and Sarig Uyghur tribes west of Jiayu Pass: Anding, Aduan, Quxian, Handong, Chijin Mongol, Shazhou and the later Handong Left Guard. Set up one after another in the Hongwu and Yongle eras, they were meant to protect the route to Hami and keep the Mongols and the Tibetans apart. From the mid-15th century they suffered incursions by the Oirats and Turpan; the Shazhou Guard moved inside the frontier in 1446, and in the early 16th century most of the guards were crushed by Turpan and their people moved inside the pass. The map marks loose-rein rule with hatching."
+ },
+ "准噶尔": {
+  "n": "Dzungars",
+  "note": "One of the four Oirat tribes, grazing along the Irtysh and in the Dzungarian Basin. In the 1630s Baatur Khongtaiji led the Oirat tribes, and in 1640 he presided over the drawing up of the Mongol–Oirat Code."
  },
  "出班": {
-  "n": "Chobanids"
+  "n": "Chobanids",
+  "note": "The family of Chupan, a great commander of the Ilkhanate. Chupan was killed by Abu Sa'id in 1327; his grandson Hasan \"the Little\" held Tabriz from 1338 and set up puppet khans to contend with the Jalayirids; Hasan's brother Malik Ashraf (1343–1357) was harsh and lost his followers' support, and in 1357 Jani Beg, khan of the Golden Horde, broke into Tabriz and put him to death."
  },
  "切尔尼戈夫": {
-  "n": "Chernihiv"
+  "n": "Chernihiv",
+  "note": "A principality in southern Rus'. After the Mongol western campaign it broke up into Bryansk and other small principalities, which paid tribute to the Golden Horde; from the mid-14th century they were gradually annexed by Lithuania."
  },
  "加利奇沃伦": {
-  "n": "Galicia–Volhynia"
+  "n": "Galicia–Volhynia",
+  "note": "A kingdom in southwestern Rus', ruled after Danylo by his descendants and paying tribute to the Golden Horde. When the line died out in 1323, Bolesław (Yuri II), son of the Polish duke of Masovia, succeeded; he was poisoned in 1340, after which Poland, Lithuania and Hungary fought over the land: Volhynia went to Lithuania, and Galicia to Poland from 1349."
  },
  "勃固": {
   "n": "Hanthawaddy (Pegu)",
-  "s": "Hanthawaddy"
+  "s": "Hanthawaddy",
+  "note": "The kingdom of the Mon. After Pagan collapsed in 1287, the Shan Wareru made himself king at Martaban, and by about 1296 he held Lower Burma. In 1369 the capital moved to Pegu (Hanthawaddy).\nUnder Razadarit (1384–1421) it fought a long war with Ava. In the 16th century it was a Mon kingdom flourishing on port trade, until Toungoo destroyed it in 1539."
  },
  "匈牙利": {
-  "n": "Hungary"
+  "n": "Hungary",
+  "note": "The Árpád dynasty died out in 1301, and Charles I of the house of Anjou (1308–1342) secured the throne through civil war and developed the gold mines. His son Louis I \"the Great\" (1342–1382) campaigned twice in Naples, took Dalmatia from Venice in 1358, and became king of Poland as well in 1370. Belgrade passed to Dragutin of Serbia in 1284; Charles I recovered it in 1319, and Hungary held it until 1403.\nSigismund (1387–1437) led a crusade that was defeated at Nicopolis in 1396. Matthias I (1458–1490) occupied Vienna for a time (1485–1490). At the Battle of Mohács in 1526 Louis II was killed and the kingdom split: the west and north went to the Habsburgs (Royal Hungary); the Ottomans took Buda in 1541, and the east became the Principality of Transylvania under Ottoman overlordship."
+ },
+ "北直隶": {
+  "n": "Northern Zhili",
+  "note": "In 1368 the Ming army entered Dadu and renamed it Beiping Fu. Beiping Province was set up in 1369 and became the Beiping Provincial Administration Commission in 1376. Zhu Di took the throne in 1402; the next year he renamed Beiping Beijing and abolished the provincial administration commission, placing its prefectures and departments directly under the Beijing Branch Ministry. In 1421 the capital moved to Beijing, which was now styled Jingshi, \"the capital\" (from 1425 to 1441 Beijing was again called the temporary capital); in contrast to the directly administered prefectures and departments of Nanjing, the area was called Northern Zhili. It governed eight prefectures (Shuntian, Baoding, Hejian, Zhending, Shunde, Guangping, Daming and Yongping) and two departments (Yanqing and Bao'an); along the Great Wall in the north were the Jizhou, Xuanfu, Changping and other garrisons."
  },
  "医院骑士团": {
   "n": "Knights Hospitaller (Rhodes)",
-  "s": "Hospitallers"
+  "s": "Hospitallers",
+  "note": "The Knights Hospitaller of St. John of Jerusalem withdrew to Cyprus after the fall of Acre, took Rhodes in 1306–1310, and made it their base against the Turks. In 1344 they took part in seizing the harbor castle of Smyrna, and from 1374 they held the castle on their own, until 1402.\nIn 1402 Smyrna fell to Timur. The knights beat off an Ottoman siege in 1480; in 1522 Suleiman I took Rhodes, and the order withdrew to Malta."
  },
  "十字军诸国": {
-  "n": "Crusader states"
+  "n": "Crusader states",
+  "note": "The Latin states founded in the Levant by the First Crusade in 1098–1099. By the later 13th century only coastal cities such as Acre (the Kingdom of Jerusalem), Tripoli, Tyre and Beirut remained. Tripoli fell to the Mamluks in 1289 and Acre in 1291, ending the Crusader states, and the survivors withdrew to Cyprus."
  },
  "单马令": {
-  "n": "Tambralinga"
+  "n": "Tambralinga",
+  "note": "A port state in the northern Malay Peninsula (today's Nakhon Si Thammarat, Thailand), known to the Song and the Yuan as Danmaling. In the 13th century King Chandrabhanu twice sent expeditions to Ceylon; the state later became by degrees a vassal of Sukhothai and Ayutthaya.\nIt remained a vassal of Ayutthaya thereafter (as Nakhon Si Thammarat); in the Ming snapshots Kedah and Patani in the northern Malay Peninsula are also drawn as part of this unit."
+ },
+ "南直隶": {
+  "n": "Southern Zhili",
+  "note": "Early in the Hongwu reign Yingtian Fu was made the capital. Its prefectures and departments had no provincial administration commission but came directly under the Central Secretariat (after the Central Secretariat was abolished in 1380, directly under the Six Ministries), and the area was called Zhili. When the capital moved to Beijing in 1421, Nanjing became the auxiliary capital, still with its own Six Ministries, and its prefectures and departments were called Southern Zhili. It governed fourteen prefectures (Yingtian, Fengyang, Suzhou, Songjiang, Changzhou, Zhenjiang, Luzhou, Huai'an, Yangzhou, Huizhou, Ningguo, Chizhou, Taiping and Anqing) and four departments (Xu, Chu, He and Guangde), and its revenues were the greatest in the realm."
  },
  "占城": {
-  "n": "Champa"
+  "n": "Champa",
+  "note": "The kingdom of Champa, with its capital at Vijaya. In 1282 the Yuan set up Champa Province there and sent Sogetu to attack; the Yuan army withdrew in 1284. In 1306 the Cham king gave the two prefectures of Ô and Lý as a betrothal gift for Princess Huyền Trân of Đại Việt. Under Chế Bồng Nga (c. 1360–1390) it revived and repeatedly attacked Đại Việt, breaking into Thăng Long in 1371.\nAfter Chế Bồng Nga fell in battle in 1390 the kingdom declined. Đại Việt took its capital twice, in 1446 and 1471; after 1471 only the area of Panduranga (Phan Rang) in the south remained, and in the 17th century the Nguyễn lords went on eating into it (Phú Yên was lost in 1611)."
  },
  "卡卡提亚": {
-  "n": "Kakatiyas"
+  "n": "Kakatiyas",
+  "note": "A dynasty of Andhra in the eastern Deccan, with its capital at Warangal. It was strong under Queen Rudrama Devi (c. 1262–1289); in 1310 Malik Kafur besieged Warangal and forced it to pay tribute, and in 1323 it was destroyed by Ulugh Khan (later Muhammad bin Tughluq)."
  },
  "卡尔特": {
-  "n": "Kartids"
+  "n": "Kartids",
+  "note": "The Tajik Kart family, invested by the Mongols as maliks of Herat from 1245 and nominally subject to the Ilkhanate. After 1335 it became an independent local power: Mu'izz al-Din Husayn (1332–1370) ruled Herat and eastern Khorasan and held off the Sarbadars and the Chagatai emirs.\nIn 1381 Timur took Herat and the Kartid dynasty became his vassal; it was destroyed by Timur in 1389."
  },
  "卡拉曼": {
   "n": "Beylik of Karaman",
-  "s": "Karaman"
+  "s": "Karaman",
+  "note": "A Turkish beylik that from the mid-13th century held Laranda (today's Karaman) in the Taurus Mountains of south-central Anatolia. It repeatedly captured Konya, regarded itself as the successor of the Seljuk sultanate, and long contended with the Ottomans.\nAnnexed by Bayezid I in 1397, it was restored by Timur after the Battle of Ankara in 1402 and afterwards long contended with the Ottomans; it was destroyed by Mehmed II in 1468 (remnants resisted in the Taurus Mountains until 1474, and the last of them fell only in 1487)."
  },
  "卡雷西": {
   "n": "Beylik of Karasi",
-  "s": "Karasi"
+  "s": "Karasi",
+  "note": "A Turkish beylik in the northwestern corner of Anatolia. In the late 13th and early 14th centuries it held the area around Balıkesir; later, centered on Bergama and Balıkesir, it held the lands of ancient Mysia. Around 1345 Orhan took advantage of its internal strife to seize Balıkesir and Bergama, and it was annexed to the Ottoman state."
+ },
+ "古吉拉特": {
+  "n": "Gujarat Sultanate",
+  "s": "Gujarat",
+  "note": "In 1407 the Delhi Sultanate's governor of Gujarat made himself independent, and in 1411 Ahmedabad was built as the capital. Cambay and Diu were great ports of the Indian Ocean trade; in 1509 the combined fleet of Gujarat and the Mamluks was defeated by the Portuguese at Diu. Diu was taken by Portugal in 1535, and in 1573 the sultanate was annexed by Akbar of the Mughals."
+ },
+ "古里": {
+  "n": "Calicut",
+  "note": "A port kingdom on the Malabar Coast of southwestern India, whose king was called the Zamorin; it grew rich on the spice trade. The Ming called it Guli. Zheng He reached Calicut on all seven of his voyages, and by one account he died there in 1433. Vasco da Gama landed there in 1498, and Calicut then fought Portugal for a long time."
+ },
+ "叶尔羌": {
+  "n": "Yarkand Khanate",
+  "s": "Yarkand",
+  "note": "In 1514 Said Khan, a descendant of Chagatai, advanced east from Fergana, took Kashgar and Yarkand, and founded the Yarkand Khanate with Yarkand as its capital (the Ming still mostly called it Turpan or Ilibalik); it held the Tarim Basin. From the 17th century the khojas of the White Mountain and Black Mountain factions gradually took over the government."
  },
  "吐蕃诸部": {
   "n": "Tibetan tribes",
-  "s": "Tibet"
+  "s": "Tibet",
+  "note": "In 1247 Sakya Pandita met Köten at Liangzhou, and Tibet submitted to the Mongols. In 1264 Kublai set up the Supreme Control Commission (renamed the Xuanzheng Yuan, or Bureau of Buddhist and Tibetan Affairs, in 1288) under Phagpa (later Imperial Preceptor). Tibet was divided into three circuit pacification commissions, Ü-Tsang and Ngari Korsum, Dokham, and Amdo; the Sakya ponchen ran the government of Ü-Tsang, and the Yuan took a census of the Tibetan lands and set up post stations.\nIn the mid-14th century Changchub Gyaltsen, the Phagmodrupa myriarch, gradually displaced the Sakya; in 1354 he took Ü-Tsang, and the Yuan court gave him the title of Tai Situ. Dokham and Amdo remained under the Xuanzheng Yuan, the Prince of Zhenxi Wujing and others. The map does not hatch the Tibetan lands under the Xuanzheng Yuan from 1288 on."
+ },
+ "吐鲁番": {
+  "n": "Turpan",
+  "note": "Turpan (the former land of Qara-Khoja) in the east of the Eastern Chagatai Khanate. From the mid-15th century it was ruled separately by descendants of Chagatai, who grew increasingly independent and took the title of sultan. In 1473 Sultan Ali seized Hami, and Turpan then contended with the Ming for Hami and the guards west of the pass. Under Mansur (r. 1503–1545) it repeatedly raided Suzhou; in 1524 the Ming closed the frontier and cut off tribute, and in 1529 the Ming gave up Hami and allowed Turpan to send tribute. In the late 16th century Turpan was part of the Yarkand Khanate (from 1571 the map draws it as belonging to Yarkand)."
+ },
+ "和硕特": {
+  "n": "Khoshuts",
+  "note": "One of the four Oirat tribes, descended from Qasar, younger brother of Genghis Khan. In 1636 their chief Güshi Khan led his people south at the request of the Gelug school; in 1637 he killed Choghtu Khan of the Khalkha in Kokonor and took Kokonor, and in 1640–1642 he took Kham, destroyed the Tsangpa Khan and took Ü-Tsang. He recognized the Fifth Dalai Lama as religious leader, establishing the pattern of rule over Tibet by the Khoshut khans."
+ },
+ "哈密卫": {
+  "n": "Hami Guard",
+  "note": "In 1404 the Ming made Engke Temür, a member of the Yuan imperial clan, Prince of Zhongshun, and in 1406 it set up the Hami Guard as the gateway to the Western Regions. In 1473 Hami was seized by Sultan Ali of Turpan; the Ming restored it several times, but it was lost again in 1513, and in 1529 the Ming gave up Hami and allowed Turpan to send tribute. The map marks loose-rein rule with hatching."
+ },
+ "哈萨克": {
+  "n": "Kazakh Khanate",
+  "s": "Kazakhs",
+  "note": "Around 1456 (or, some say, in 1465) Kerei and Janibek led their followers away from Abu'l-Khayr Khan of the Uzbeks and moved east to the Chu River and Semirechye, where they were called Kazakhs. The khanate reached its height under Kasym Khan (c. 1511–1521), holding the eastern Kipchak Steppe and Semirechye. In the late 16th century it fought Bukhara for the cities of the Syr Darya, and in 1598 it took Tashkent and Turkestan."
+ },
+ "喀尔喀": {
+  "n": "Khalkha",
+  "note": "The descendants of Geresenje, youngest son of Dayan Khan, who held the land north of the Gobi (today's Mongolia). In the late 16th century Abatai Khan converted to Tibetan Buddhism and in 1586 built Erdene Zuu. In the 17th century the Khalkha divided into the three khanates of Tüsheet, Setsen and Zasagt; they exchanged envoys with the Qing and from 1638 sent an annual tribute of the \"nine whites\", while remaining independent (from 1637 the map draws them as an independent state)."
+ },
+ "喀山": {
+  "n": "Khanate of Kazan",
+  "s": "Kazan",
+  "note": "Ulugh Muhammad, khan of the Golden Horde, went north after he was driven out in 1438, and in 1445 his son Mahmud took Kazan and founded the khanate, on the former lands of Bolghar on the middle Volga. It fought Moscow again and again, and in 1552 it was destroyed by Ivan IV."
  },
  "四川": {
   "n": "Sichuan Province",
-  "s": "Sichuan"
+  "s": "Sichuan",
+  "note": "When Shaanxi–Sichuan Province was divided in 1286, Sichuan Province had its seat at Chengdu and administered the circuits of western and eastern Sichuan. Sichuan suffered the worst devastation of the Song–Yuan transition, and its registered population under the Yuan was less than a tenth of that under the Song."
+ },
+ "四川布政司": {
+  "n": "Sichuan Province",
+  "s": "Sichuan",
+  "note": "In 1371 Tang He and Fu Youde invaded Sichuan by two routes and destroyed Xia, and Sichuan Province was set up, becoming a provincial administration commission in 1376, with its seat at Chengdu. It governed the prefectures of western and eastern Sichuan and the native chieftaincies of Bozhou, Yongning, Youyang, Shizhu and others; the native prefectures of Wusa, Wumeng, Dongchuan, Mangbu and others also belonged to Sichuan, while the Jianchang area came under the Sichuan Branch Regional Military Commission. After Bozhou was pacified in 1600, its land was divided into Zunyi Fu (under Sichuan) and Pingyue Fu (under Guizhou). In 1621 She Chongming of Yongning rose in revolt and besieged Chengdu."
+ },
+ "四川行都司": {
+  "n": "Sichuan Branch Regional Military Commission",
+  "s": "Sichuan Branch Commission",
+  "note": "In the Hongwu era the Sichuan Branch Regional Military Commission was set up at Jianchang (today's Xichang, Sichuan). It governed the Jianchang, Ningfan, Yuexi, Yanjing, Huichuan and other guards and administered the Liangshan area."
  },
  "因朱": {
-  "n": "Injuids"
+  "n": "Injuids",
+  "note": "Mahmud Shah, the Ilkhanate's official in Fars, and his sons, who made themselves independent after 1335 and held Shiraz and Isfahan. Abu Ishaq (1343–1357) honored the poet Hafez; in 1353 Shiraz was taken by the Muzaffarids, and in 1357 Abu Ishaq was captured and executed."
+ },
+ "土尔扈特": {
+  "n": "Torghuts",
+  "note": "One of the four Oirat tribes. Around 1628 their chief Kho Örlög led his people west; around 1630 they reached the lower Volga, drove out the Nogais and founded the Torghut Khanate."
+ },
+ "土默特": {
+  "n": "Tümed",
+  "note": "A tümen of the right wing, strongest in the mid-16th century under Altan Khan, which grazed on the Fengzhou plain. In the Gengxu Incident of 1550 its army reached the walls of Beijing; in 1571 Altan was made Prince of Shunyi by the Ming and border markets were opened (Altan granted title and tribute trade); from 1572 he built Guihua City (Kökeqota), and in 1578 he met Sonam Gyatso at Yanghua Temple and gave him the title Dalai Lama. After 1627 the Tümed were crushed by Ligdan Khan, and in 1632 they submitted to Later Jin."
+ },
+ "坎达尔": {
+  "n": "Beylik of Candar",
+  "s": "Candar",
+  "note": "A Turkish beylik on the southern shore of the Black Sea (the Isfendiyarids), holding Kastamonu and Sinop. Independent from the 14th century, it was destroyed by the Ottomans in 1461."
  },
  "埃雷特纳": {
-  "n": "Eretnids"
+  "n": "Eretnids",
+  "note": "Eretna, a commander of Uyghur descent sent by the Ilkhanate to Anatolia, made himself independent after 1335 and took the title of sultan in 1343 (he had already called himself sultan on his coins in 1341). With its capital at Sivas (later Kayseri), his state held central and eastern Anatolia as the successor in Asia Minor of the Sultanate of Rum and the Ilkhanate; in 1381 it was taken over by its minister Burhan al-Din. It lost Ankara to the Ottomans in 1361; in 1362, together with the Dulkadirids, it briefly drove the Mamluks out of Malatya, but the map still gives Malatya to the Mamluks from 1330.\nAround 1381 the judge Burhan al-Din seized power, holding Sivas and Kayseri and calling himself sultan (after 1381 the map gives the state's name for those years as \"Kadi Burhan al-Din\"). In 1398 Burhan al-Din was killed by the Aq Qoyunlu, and his lands passed to the Ottomans."
  },
  "基辅公国": {
   "n": "Principality of Kyiv",
-  "s": "Kyiv"
+  "s": "Kyiv",
+  "note": "The old capital of Rus', which declined after Batu stormed it in 1240 and was ruled by princes installed by the Golden Horde. Taken by Lithuania after the Battle of Blue Waters in 1362."
  },
  "塞尔维亚": {
-  "n": "Serbia"
+  "n": "Serbia",
+  "note": "The kingdom of the Nemanjić dynasty. Milutin (1282–1321) took Skopje in 1282 and expanded into Macedonia; Stefan Dušan (1331–1355) took the title \"Emperor of the Serbs and Greeks\" in 1346, conquered Macedonia, Albania, Epirus and Thessaly, and issued Dušan's Code in 1349. After Dušan died in 1355 the empire was gradually divided among the regional lords.\nAfter the Battle of the Maritsa in 1371 the lords ruled separately. Prince Lazar fell at Kosovo in 1389; his son Stefan acknowledged the Ottomans as overlords and in 1402 received the Byzantine title of despot (the Serbian Despotate). With the fall of Smederevo in 1459 the state came to an end."
  },
  "塞浦路斯王国": {
   "n": "Kingdom of Cyprus",
-  "s": "Cyprus"
+  "s": "Cyprus",
+  "note": "An island kingdom ruled by the Lusignan family from 1192. After 1291 it became the outpost of the Latins in the eastern Mediterranean, and its kings also bore the title of King of Jerusalem. Peter I (1359–1369) took Antalya in 1361 (holding it until 1373) and in 1365 led a crusade that sacked Alexandria.\nIn 1489 the last queen, Caterina Cornaro, ceded the kingdom to Venice (after 1489 the map shows it as a Venetian possession); it was taken by the Ottomans in 1571."
+ },
+ "大宁都司": {
+  "n": "Daning Regional Military Commission",
+  "s": "Daning",
+  "note": "In 1387, on his northern expedition against Naghachu, Feng Sheng built a city at Daning (today's Ningcheng, Inner Mongolia) and set up the Daning Regional Military Commission there; in 1388 it was renamed the Beiping Branch Regional Military Commission, and Zhu Quan, Prince of Ning, was stationed there. In 1403 the Yongle Emperor moved the Prince of Ning to Nanchang; the commission took back the name Daning and moved its seat to Baoding, and its lands were gradually taken over by the Three Uriankhai Guards (some say their move south was not complete until the Xuande and Zhengtong eras)."
+ },
+ "大西": {
+  "n": "Great Xi",
+  "note": "Zhang Xianzhong of Yan'an rose in 1630, calling himself the Eighth Great King, and fought his way across Sichuan, Shaanxi, Huguang and Henan. In the 5th month of 1643 he took Wuchang and proclaimed himself King of Great Xi; in the 8th month he took Changsha, and soon afterwards he entered Jiangxi. In the 1st month of 1644 he entered Sichuan; he took Chongqing in the 6th month and Chengdu in the 8th, and in the 11th month he proclaimed himself emperor, with the dynastic name Great Xi and the reign title Dashun."
  },
  "大越": {
   "n": "Đại Việt (Jiaozhi)",
-  "s": "Đại Việt"
+  "s": "Đại Việt",
+  "note": "Đại Việt under the Trần dynasty, with its capital at Thăng Long (today's Hanoi). It drove back Yuan armies twice, in 1285 and 1288; in 1288 Trần Hưng Đạo crushed the Yuan fleet on the Bạch Đằng River with a field of stakes. Afterwards it kept up tributary relations with the Yuan. In 1306 Trần Anh Tông married Princess Huyền Trân to the Cham king Chế Mân and received the two Cham prefectures of Ô and Lý (renamed Thuận Châu and Hóa Châu).\nIn 1400 the powerful minister Hồ Quý Ly usurped the Trần throne and named the state Đại Ngu (the Hồ dynasty). The Ming destroyed the Hồ dynasty in 1407 and set up Jiaozhi Province. Lê Lợi rose in 1418, crushed the Ming army at Chi Lăng Pass in 1427, and in 1428 founded the Later Lê dynasty, again named Đại Việt, with its capital at Đông Kinh (Thăng Long). Lê Thánh Tông (1460–1497) destroyed the main Cham forces in 1471. In 1527 Mạc Đăng Dung usurped the throne; the Later Lê loyalist Nguyễn Kim enthroned Lê Trang Tông in Ai Lao (1533) and recovered Thanh Hóa around 1543, and north and south confronted each other. In 1592 Trịnh Tùng took Thăng Long, and the Mạc fell back to Cao Bằng. Thereafter the Later Lê emperors were controlled by the Trịnh lords in the north, while in the south the Nguyễn lords of Thuận Hóa grew gradually independent after Nguyễn Hoàng returned south in 1600; from 1627 the Trịnh and the Nguyễn were at war."
+ },
+ "大顺": {
+  "n": "Great Shun",
+  "note": "Li Zicheng of Mizhi joined the peasant uprisings in 1629 and was known as the Dashing King (a title he took over after Gao Yingxiang died in 1636). He took Luoyang in 1641 and killed the Prince of Fu; in 1641–1642 he besieged Kaifeng three times; in the 1st month of 1643 he proclaimed himself King of New Shun at Xiangyang, and in the 10th month he entered Xi'an. In the 1st month of 1644 he founded the state of Great Shun at Xi'an, with the reign title Yongchang. In the 2nd month he marched east, and on the 19th day of the 3rd month he entered Beijing, where the Chongzhen Emperor hanged himself. On the 22nd day of the 4th month he was defeated by Wu Sangui and the Qing army at the Battle of Yipianshi at Shanhai Pass; on the 29th day he proclaimed himself emperor in Beijing and then withdrew west, falling back to Xi'an by the end of the year."
  },
  "天完": {
-  "n": "Tianwan"
+  "n": "Tianwan",
+  "note": "In 1351 Xu Shouhui, a cloth peddler, rose with the Red Turbans at Qizhou and proclaimed himself emperor, with the dynastic name Tianwan and the capital at Qishui; for a time he held Huguang, Jiangxi and western Zhejiang. In the 12th month of 1353 Qishui fell to the Yuan army; he later rose again and moved the capital to Hanyang. In 1359 the capital moved to Jiangzhou. In 1360 his general Chen Youliang killed Xu Shouhui and made himself emperor, with the dynastic name Han, holding Huguang and Jiangxi. At the Battle of Lake Poyang in 1363 Chen Youliang was killed by a stray arrow; his son Chen Li fell back to hold Wuchang and surrendered to Zhu Yuanzhang in 1364."
+ },
+ "奢安": {
+  "n": "She–An rebels",
+  "note": "In 1621 She Chongming, pacification superintendent of Yongning, rose in arms on the pretext of going to the aid of Liaodong, seized Chongqing and besieged Chengdu. In 1622 An Bangyan of Shuixi (the Guizhou Pacification Commission) rose in support and besieged Guiyang for ten months, and the Wusa, Wumeng and other native chieftaincies joined them. The southwest was thrown into turmoil, in what historians call the She–An Rebellion. In 1629 She Chongming and An Bangyan were defeated and killed, and the rebellion was put down."
  },
  "奥地利": {
-  "n": "Austria"
+  "n": "Austria",
+  "note": "It passed to the house of Habsburg after the Battle of the Marchfeld in 1278; in 1282 Rudolf I enfeoffed his sons with Austria and Styria, and thereafter it was the hereditary land of the Habsburgs, with its capital at Vienna.\nThe hereditary land of the Habsburgs. In 1485–1490 Vienna was held by Matthias I of Hungary; in 1526 Ferdinand I gained the crowns of both Bohemia and Hungary, and in 1529 the Ottomans besieged Vienna without taking it."
  },
  "奥斯曼": {
-  "n": "Ottomans"
+  "n": "Ottomans",
+  "note": "A Turkish beylik on the northwestern frontier of Anatolia, named after Osman I (c. 1299–1324), holding the area around Söğüt. It defeated a Byzantine army at the Battle of Bapheus in 1302. Osman's son Orhan took Bursa in 1326 and made it his capital, took Nicaea (İznik) in 1331 and Nicomedia in 1337, and annexed the Beylik of Karasi in 1345. In 1354 the Ottomans seized Gallipoli and entered the Balkans; they took Ankara in 1361 (1362 in Ottoman sources). Murad I (1362–1389) pressed on with the conquest of Thrace and took Philippopolis in 1363; Adrianople passed to the Ottomans around 1369 (an older view says 1361).\nAt the Battle of the Maritsa in 1371 they crushed the Serbian lords, and the Balkan states one after another paid them tribute; at the Battle of Kosovo in 1389 and the Battle of Nicopolis in 1396 they defeated the allied Balkan and crusader armies. In 1402 Bayezid I was captured by Timur at the Battle of Ankara, and his sons fought over the succession for ten years (the Interregnum). Mehmed II took Constantinople in 1453 and moved the capital there (Istanbul); he destroyed Trebizond in 1461, and the Crimean Khanate submitted in 1475.\nSelim I defeated the Safavids at the Battle of Chaldiran in 1514 and destroyed the Mamluks in 1516–1517, taking Syria and Egypt, and the Hejaz submitted. Suleiman I took Belgrade in 1521 and Rhodes in 1522, crushed Hungary at the Battle of Mohács in 1526, besieged Vienna in 1529, took Baghdad in 1534 and Buda in 1541, and gained control of Yemen in 1547 (abandoned in 1635). The Ottomans took Cyprus in 1571 and were defeated at the Battle of Lepanto the same year. In 1590 they won the Caucasus and Azerbaijan from the Safavids, lost them again in 1603–1612, and retook Baghdad in 1638."
+ },
+ "女真诸部": {
+  "n": "Jurchen tribes",
+  "note": "The Jurchen tribes of the northeast in the late Yuan and early Ming, spread along the Songhua, Mudan and Ussuri rivers and the lower Amur. Under the Yuan they belonged to the Helan Fu Shui Dada and other circuits of Liaoyang Province; in the early Ming, while Naghachu held northern Liaodong, the tribes nominally served the Northern Yuan. From 1403 the Ming set up the Jianzhou, Wuzhe and other guards in their lands, and in 1409 the Nurgan Regional Military Commission (on the map from 1410)."
+ },
+ "奴儿干都司": {
+  "n": "Nurgan Regional Military Commission",
+  "s": "Nurgan",
+  "note": "Set up in 1409 at Tyr on the lower Amur (today's Russian Far East), with Kang Wang as vice regional military commissioner. Between 1411 and 1432 Yishiha made several tours of inspection, and in 1413 he erected the Yongning Temple stele. Over the Ming period more than three hundred guards were set up among the Jurchens and the Gilemi under its jurisdiction. From the end of the Xuande era no more envoys were sent and the commission existed only in name, but the Ming court never formally abolished it, and the guards went on sending tribute and receiving gifts. The map marks loose-rein rule with hatching."
  },
  "威尼斯": {
-  "n": "Venice"
+  "n": "Venice",
+  "note": "The merchant republic of the Adriatic, holding Crete and other footholds in the eastern Mediterranean. It competed with Genoa for the Black Sea and Eastern trade, and the two fought repeatedly. In the Treaty of Zadar of 1358 it ceded Dalmatia to Hungary.\nIn the 15th century it expanded into a mainland state in northeastern Italy and held Dalmatia (from 1420), Thessalonica (1423–1430), Cyprus (1489–1571) and ports in Greece, fighting the Ottomans repeatedly; it lost Cyprus in 1571 and held Crete until 1669."
  },
  "孟加拉苏丹国": {
   "n": "Bengal Sultanate",
-  "s": "Bengal"
+  "s": "Bengal",
+  "note": "After Balban died in 1287, his son Bughra Khan made himself independent in Bengal, with his capital at Lakhnauti. In 1324 Ghiyath al-Din Tughluq divided Bengal into three provinces; from 1338 the provinces broke away one after another. Ilyas Shah made Pandua his capital from 1342 (on the map the seat is marked schematically at the Lakhnauti point) and united Bengal in 1352. Ilyas Shah in 1353–1354 and his son Sikandar Shah in 1359 twice beat off attacks by the Delhi sultan Firuz Shah.\nIn the 15th and 16th centuries Bengal was a wealthy maritime trading state (the Ming called it \"Banggela\"); from 1538 it was held in turn by the Sur and Karrani dynasties, and in 1576 it was annexed by the Mughals."
  },
  "察合台兀鲁思": {
-  "n": "Ulus of Chagatai"
+  "n": "Ulus of Chagatai",
+  "note": "The ulus of Genghis Khan's second son, Chagatai, centered on Almaliq and holding Semirechye and Transoxiana. From the 1270s Duwa, backed by Kaidu, opposed the Yuan; after Kaidu's death in 1301 Duwa led the peace settlement, and in 1306 he defeated Chapar and annexed most of the Ögedei Khanate. Kebek (1318–1326) built the palace city of Qarshi in Transoxiana and reformed the coinage.\nIn the 1340s the khanate split into east and west. In the west, Transoxiana was dominated by Turkicized Mongol nobles (emirs); Qazan Khan was killed by the emir Qazaghan in 1346, and the khans were puppets thereafter. In the east the tribes set up Tughlugh Timur as khan (the Eastern Chagatai Khanate). In the 1360s the emir Husayn and Timur held Transoxiana together.\nIn 1370 Timur killed Husayn and took Transoxiana, keeping descendants of Ögedei as puppet khans; after 1370 the map shows Transoxiana as the Timurid Empire."
+ },
+ "察哈尔": {
+  "n": "Chahar",
+  "note": "The tümen of Dayan Khan's senior line, directly under the Great Khan, in the left wing. In the 1540s the Great Khan Darayisung moved east beyond the Liaodong frontier to escape Altan. Ligdan Khan (1604–1634) tried to reunite the Mongols: in 1627–1628 he attacked the right wing in the west and took Guihua, but when Hong Taiji marched west in 1632 he fled west to Kokonor, where he died of illness in 1634."
  },
  "小亚美尼亚": {
   "n": "Armenian Kingdom of Cilicia",
-  "s": "Cilician Armenia"
+  "s": "Cilician Armenia",
+  "note": "The kingdom founded by Armenians in Cilicia, with its capital at Sis. From the time of Hethum I it was a client of the Mongols and joined the Ilkhanate against the Mamluks, and was repeatedly burned and plundered by the Mamluks. After the Ilkhanate broke up it lost its backing: it lost the port of Ayas in 1347 and Adana and Tarsus in 1359, and when Sis fell in 1375 the kingdom was destroyed by the Mamluks."
+ },
+ "山东": {
+  "n": "Shandong Province",
+  "s": "Shandong",
+  "note": "Xu Da took Shandong on his northern expedition of 1367–1368. Shandong Province was set up in 1368 with its seat at Qingzhou; in 1376 it became a provincial administration commission and its seat moved to Jinan. It governed six prefectures (Jinan, Yanzhou, Dongchang, Qingzhou, Dengzhou and Laizhou); at first the civil affairs of the Liaodong Regional Military Commission also came under Shandong."
+ },
+ "山北": {
+  "n": "Hokuzan",
+  "note": "The kingdom of northern Okinawa Island (Hokuzan), with its capital at Nakijin. It sent tribute to the Ming from 1383 and was destroyed by Shō Hashi in 1416."
+ },
+ "山南": {
+  "n": "Nanzan",
+  "note": "The kingdom of southern Okinawa Island (Nanzan), with its capital in the Ōzato and Shimajiri area. It sent tribute to the Ming from 1380 and was destroyed by Shō Hashi in 1429."
+ },
+ "山西": {
+  "n": "Shanxi Province",
+  "s": "Shanxi",
+  "note": "The Ming army took Taiyuan at the end of 1368. Shanxi Province was set up in 1369 with its seat at Taiyuan and became a provincial administration commission in 1376. It governed Taiyuan, Pingyang, Datong, Lu'an (made a prefecture in 1529) and other prefectures and the Ze, Qin, Liao, Fen and other departments; in the north, the area of Datong and Piantou Pass formed the Datong and Shanxi garrisons of the Nine Border Garrisons."
  },
  "岭北": {
   "n": "Lingbei Province",
-  "s": "Lingbei"
+  "s": "Lingbei",
+  "note": "The Mongol homeland, site of Karakorum. Under Kublai it was held by imperial princes (from 1292 by Kammala, Prince of Jin) and was fought over again and again with Kaidu and Duwa; in 1289 Kaidu briefly occupied Karakorum. In 1307 the Branch Secretariat for Karakorum and Other Places was set up; in 1312 it was renamed Lingbei Province, and Karakorum was renamed Hening."
  },
  "巴赫曼尼": {
   "n": "Bahmani Sultanate",
-  "s": "Bahmanis"
+  "s": "Bahmanis",
+  "note": "In 1347 the \"commanders of a hundred\" of the Deccan rebelled against the Delhi sultan and made Ala al-Din Bahman Shah sultan, with his capital at Gulbarga. The sultanate held the northern Deccan and fought Vijayanagara for generations (Battle of Mudkal, 1367).\nFrom the late 15th century the provincial governors broke away one after another (Bijapur, Ahmadnagar and Berar around 1490, Golconda in 1518), and the sultan was left confined to Bidar. After 1527 the state was ruled by the powerful Barid family (the Bidar Sultanate; the map uses this as its name for those years), and in 1619 it was annexed by Bijapur."
  },
  "巽他": {
-  "n": "Sunda"
+  "n": "Sunda",
+  "note": "A Hindu kingdom of western Java, with its capital at Pakuan (today's Bogor), which lived on the pepper trade. In 1357 King Lingga Buana led a party escorting his daughter to Majapahit for a marriage alliance; at Bubat they were surrounded and killed by Gajah Mada's troops.\nDestroyed by the Banten Sultanate in 1579."
  },
  "希尔万": {
-  "n": "Shirvanshahs"
+  "n": "Shirvanshahs",
+  "note": "The Shirvanshahs' state on the western shore of the Caspian, with its capital at Shamakhi. It controlled the pass of Derbent and acknowledged in turn the Seljuks, Georgia and the Mongols as overlords, becoming independent after the Ilkhanate broke up.\nA vassal of Timur in his time, it later revived, and was annexed by the Safavids in 1538."
+ },
+ "希瓦": {
+  "n": "Khanate of Khiva",
+  "s": "Khiva",
+  "note": "In 1511 Ilbars, a descendant of Shiban, took Khwarazm and founded the khanate, with its capital first at Urgench; around 1619 the capital moved to Khiva."
  },
  "帕拉马拉": {
   "n": "Paramaras (Malwa)",
-  "s": "Paramaras"
+  "s": "Paramaras",
+  "note": "A Rajput dynasty of Malwa, with its capital at Dhar (later moved to Mandu). It was at its height under King Bhoja in the 11th century, had declined by the 13th, and was destroyed by Ala al-Din Khalji in 1305."
  },
  "帕木竹巴": {
-  "n": "Phagmodrupa"
+  "n": "Phagmodrupa",
+  "note": "The Phagmodrupa myriarchy of the Kagyu school, centered on Nêdong. Its myriarch Changchub Gyaltsen (1302–1364) already held most of Ü by 1349, advanced on Sakya in 1354, and in 1357 received the title of Tai Situ from the Yuan court, remaining nominally loyal to the Yuan; in 1358 he convened an assembly at Sakya and left troops to garrison it. Displacing the Sakya was a process lasting many years, and this map takes 1354 as the dividing line. The Phagmodrupa desis' actual control lay mainly in Ü-Tsang, and Ngari is still drawn as part of the lands under the Xuanzheng Yuan (Bureau of Buddhist and Tibetan Affairs).\nIn the early Ming the Phagmodrupa desis received Ming titles, and in 1406 Drakpa Gyaltsen was made Prince of Chanhua. From the 1382 snapshot the map draws Ü-Tsang as the Ming Ü-Tsang Branch Regional Military Commission (hatched), with Phagmodrupa given in its name for those years."
+ },
+ "帖木儿": {
+  "n": "Timurid Empire",
+  "s": "Timurids",
+  "note": "Timur, of the Turkicized Barlas tribe, took Transoxiana in 1370, with Samarkand as his capital and descendants of Ögedei as puppet khans. In the 1380s and 1390s he took Khwarazm, Khorasan, Iran and the Caucasus; he crushed Tokhtamysh in 1395, sacked Delhi in 1398, took Damascus and Baghdad in 1401, and captured the Ottoman sultan Bayezid I at the Battle of Ankara in 1402. In 1405 he died at Otrar on his way east to attack the Ming.\nHis son Shah Rukh made Herat his capital and his grandson Ulugh Beg governed Samarkand, while western Iran was gradually taken by the Qara Qoyunlu. After Shah Rukh's death in 1447 the princes fought among themselves; Abu Sa'id (1451–1469) reunited the realm for a time, after which it split into Samarkand and Herat branches. It was destroyed by Shaybani in 1500–1507, and Timur's descendant Babur went south and founded the Mughal Empire."
+ },
+ "广东": {
+  "n": "Guangdong Province",
+  "s": "Guangdong",
+  "note": "Liao Yongzhong took Guangzhou in 1368, and Guangdong Province was set up in 1369; it became a provincial administration commission in 1376, with its seat at Guangzhou, and governed ten prefectures; Qiongzhou Fu on Hainan Island and Lianzhou Fu, formerly part of Guangxi, both belonged to Guangdong. From 1553 the Portuguese moved into Haojing (Macau), and in 1557 they settled there."
+ },
+ "广南": {
+  "n": "Nguyễn lords (Quảng Nam)",
+  "s": "Nguyễn lords",
+  "note": "In 1558 Nguyễn Hoàng, son of the powerful Later Lê minister Nguyễn Kim, went out to hold Thuận Hóa; in 1600 he escaped the control of the Trịnh lords in the north and returned south. Thereafter the Nguyễn held the region of Thuận Hóa and Quảng Nam, nominally still serving the Later Lê emperors but in fact independent (Vietnamese history calls them the Nguyễn lords; Chinese sources call the state Guangnan). In 1611 they took Phú Yên from Champa; from 1627 they fought the Trịnh lords, building long walls at Đồng Hới."
+ },
+ "广西": {
+  "n": "Guangxi Province",
+  "s": "Guangxi",
+  "note": "The Ming took Jingjiang in 1368, made it Jingjiang Fu, and set up Guangxi Province in 1369; Jingjiang Fu was renamed Guilin Fu in 1372, and in 1376 the province became a provincial administration commission, with its seat at Guilin. There were many native chieftaincies along the Zuo and You rivers. In 1465 Han Yong crushed the Yao of Datengxia, and in 1528 Wang Shouren won over Lu Su and Wang Shou of Si'en and Tianzhou."
+ },
+ "康提": {
+  "n": "Kingdom of Kandy",
+  "s": "Kandy",
+  "note": "A Sinhalese kingdom in the central highlands of Sri Lanka, which broke away from the Kingdom of Kotte at the end of the 15th century. After the 1590s it was the only independent Sinhalese kingdom on the island; it resisted the Portuguese, and from 1638 it was allied with the Dutch."
+ },
+ "建州": {
+  "n": "Jianzhou Jurchens",
+  "note": "The Ming set up the Jianzhou Guard (1403), the Jianzhou Left Guard (around 1416) and the Jianzhou Right Guard (1442), together called the Three Jianzhou Guards, around today's Xinbin in Liaoning and southeastern Jilin, with Jurchen chiefs holding the commands by hereditary right. In 1583 Nurhaci of the Left Guard took up arms with thirteen suits of armor left by his father and grandfather. He united the Jianzhou tribes in 1588, routed the allied army of nine tribes at the Battle of Gure Mountain in 1593, received the Ming title of Dragon-Tiger General in 1595, and built the city of Hetu Ala in 1603. The map marks loose-rein rule with hatching."
  },
  "弗拉基米尔": {
-  "n": "Vladimir-Suzdal"
+  "n": "Vladimir-Suzdal",
+  "note": "The Grand Principality of Vladimir in northeastern Rus'. The grand prince had to be invested by the khan of the Golden Horde, and the lines of Tver and Moscow fought over the title. In 1328 Prince Ivan I (\"Moneybag\") of Moscow, who had helped the Golden Horde put down the rising in Tver, was made grand prince and collected the tribute of the Rus' principalities on the khanate's behalf, and Moscow rose from then on; the metropolitan had moved his seat to Moscow in 1325. Dmitry (1359–1389) built the stone Kremlin of Moscow in 1367.\nThe title of grand prince became hereditary in the princes of Moscow; in 1380 Dmitry Donskoy routed Mamai at Kulikovo. Ivan III (1462–1505) annexed Novgorod (1478) and Tver (1485), and after the Great Stand on the Ugra River in 1480 threw off the rule of the Golden Horde (from 1480 the map shows it as \"Russia\")."
  },
  "张吴": {
-  "n": "Wu (Zhang Shicheng)"
+  "n": "Wu (Zhang Shicheng)",
+  "note": "Zhang Shicheng, a salt peddler of Taizhou, rose in 1353 and held Taizhou and Gaoyou; in 1354 he styled himself King Cheng, with the dynastic name Great Zhou. Toqto'a besieged Gaoyou with a great army but was dismissed as chancellor in the middle of the campaign, and the siege was lifted. In 1356 Zhang crossed the Yangtze, took Pingjiang (today's Suzhou) and renamed it Longping Fu. In 1357 he submitted to the Yuan, accepted the post of grand commandant and shipped tax grain north by sea for the Yuan; in 1363 he made himself King of Wu. In 1367 Pingjiang fell; Zhang Shicheng was captured and hanged himself."
  },
  "德里苏丹国": {
-  "n": "Delhi Sultanate"
+  "n": "Delhi Sultanate",
+  "note": "A Turkish sultanate founded in 1206. Balban (1266–1287) repeatedly held off the Mongols in the Punjab and in 1281 put down Tughril's rebellion in Bengal. In 1290 the Khalji dynasty took over; Ala al-Din (1296–1316) repeatedly defeated Chagatai invasions, took Gujarat and Malwa, and sent Malik Kafur south against the Deccan and Ma'bar (1307–1311).\nIn 1320 the Tughluq dynasty took over. Under Muhammad bin Tughluq (1325–1351) the sultanate reached its greatest extent; in 1327 he moved the capital to Devagiri (renamed Daulatabad), and later moved it back. From the 1330s Ma'bar, Vijayanagara and the Bahmanis in the south and Bengal in the east became independent one after another. Firuz Shah (1351–1388) set aside war and turned to civil government.\nIn 1398 Timur sacked Delhi, and the Tughluq dynasty survived in name only; the Sayyid dynasty took over in 1414 and the Lodi dynasty in 1451, and at the First Battle of Panipat in 1526 Ibrahim Lodi was defeated and killed by Babur."
+ },
+ "忽鲁谟斯": {
+  "n": "Kingdom of Hormuz",
+  "s": "Hormuz",
+  "note": "The Kingdom of Hormuz at the mouth of the Persian Gulf. Holding the island of Hormuz and the ports of the east coast of Arabia (Muscat and others), it controlled the trade of the Persian Gulf, and Zheng He's fleets reached it several times (the Ming called it Hulumosi). Afonso de Albuquerque of Portugal took it twice, in 1507 and 1515, and thereafter it was a Portuguese vassal; in 1622 the allied Safavid and English forces took the island of Hormuz."
+ },
+ "戈尔康达": {
+  "n": "Golconda Sultanate",
+  "s": "Golconda",
+  "note": "In 1518 Quli Qutb Shah, the Bahmani governor of Telangana, made himself independent (the Qutb Shahi dynasty), with his capital at Golconda; the city of Hyderabad was built in 1591. The sultanate grew rich on diamonds and the trade of the east coast."
  },
  "拉丁帝国": {
-  "n": "Latin Empire"
+  "n": "Latin Empire",
+  "note": "Founded by the Fourth Crusade in 1204 and destroyed by the Empire of Nicaea in 1261. Latin principalities remained in southern Greece afterwards: the Principality of Achaea in the Peloponnese (under the Villehardouin family, later passing to the Angevins of Naples), the Duchy of Athens and others, which the map shows under this unit.\nThe Principality of Achaea in the northwestern Peloponnese lasted until 1430, when it was annexed by the Byzantine Despotate of the Morea."
  },
  "拉古萨": {
   "n": "Republic of Ragusa",
-  "s": "Ragusa"
+  "s": "Ragusa",
+  "note": "A merchant city-state in southern Dalmatia (today's Dubrovnik), under Venetian overlordship from 1205. After the Treaty of Zadar in 1358 it transferred its allegiance to Hungary and was thereafter self-governing in practice, as the Republic of Ragusa.\nUnder Hungarian overlordship from 1358; from 1458 it paid tribute to the Ottomans while keeping its self-government."
  },
  "拜占庭": {
   "n": "Byzantine Empire",
-  "s": "Byzantium"
+  "s": "Byzantium",
+  "note": "In 1261 Michael VIII recovered Constantinople and restored the empire. In 1282 the Sicilian Vespers removed the threat of an eastern invasion by Charles of Anjou. In the 14th century western Asia Minor was entirely lost to the Turkish beys: Bursa in 1326, Nicaea in 1331 and Nicomedia in 1337 were taken by the Ottomans.\nThere were two civil wars, in 1321–1328 and 1341–1347; in the second, John VI Kantakouzenos brought Ottoman troops into Thrace; in 1354 Gallipoli was seized by the Ottomans (Amadeus of Savoy recovered it in 1366 and returned it to Byzantium, and it was lost again in 1376). Stefan Dušan of Serbia also took Macedonia, Epirus and Thessaly, leaving the empire only Constantinople, Thessalonica and the Morea in the Peloponnese.\nAfter the Battle of the Maritsa in 1371 it became a tributary vassal of the Ottomans. Constantinople was besieged in 1394–1402 and after the Battle of Ankara it was for a time free of tribute; in 1424 it made peace with Murad II and again paid tribute to the Ottomans (the Despotate of the Morea did so too from 1446). In 1423 Thessalonica was ceded to Venice (it fell to the Ottomans in 1430); in the 4th month of 1453 Constantinople fell and the last emperor, Constantine XI, died fighting; the Despotate of the Morea fell in 1460."
  },
  "摩尔达维亚": {
-  "n": "Moldavia"
+  "n": "Moldavia",
+  "note": "A principality east of the Carpathians. Around 1359 Bogdan of Maramureș led his followers east across the Carpathians, drove out the ruler installed by Hungary and founded the Principality of Moldavia.\nStephen the Great (1457–1504) repeatedly defeated the Ottomans, Poland and Hungary, and lost the two ports of Kilia and Akkerman in 1484; from 1538 Moldavia was wholly an Ottoman vassal."
  },
  "斯摩棱斯克": {
-  "n": "Smolensk"
+  "n": "Smolensk",
+  "note": "A principality on the upper Dnieper, caught between Moscow and Lithuania and at times a vassal of Lithuania; it was annexed by Lithuania in 1404.\nTaken by Lithuania in 1395, it briefly regained independence in 1401–1404 and was annexed to Lithuania in 1404; it was taken by Moscow in 1514 and retaken by Poland in 1611."
  },
  "方国珍": {
-  "n": "Fang Guozhen"
+  "n": "Fang Guozhen",
+  "note": "A native of Huangyan in Taizhou. In 1348, falsely accused of dealings with pirates, he and his brothers took to the sea in revolt and raided the grain transports. The Yuan court repeatedly tried to win him over and gave him offices, and he alternately submitted and rebelled. After 1356 he held the three circuits of Qingyuan, Taizhou and Wenzhou, nominally as Left Chancellor of the Yuan's Jiangzhe Province, while also declaring himself a vassal of Zhu Yuanzhang and sending him tribute. In 1367 Zhu Yuanzhang sent Tang He and Liao Yongzhong against him; Fang Guozhen surrendered and later died of illness in Nanjing."
+ },
+ "日军占领区": {
+  "n": "Japanese-occupied area (Korea)",
+  "s": "Japanese-occupied area",
+  "note": "In the 4th month of 1592 the Japanese army landed at Busan; it took Hanseong in the 5th month and Pyongyang in the 6th, while Katō Kiyomasa advanced north into Hamgyeong Province, and by the end of the year it held most of Korea. In the 1st month of 1593 the Ming army took Pyongyang, and the Japanese fell back to the southern coast. They invaded again in 1597 (the Jeongyu War) and withdrew after Toyotomi Hideyoshi's death in 1598. The map marks the occupied area with hatching."
  },
  "日本": {
-  "n": "Japan"
+  "n": "Japan",
+  "note": "Under the Kamakura shogunate the Hōjō ruled as regents; Japan drove back the Yuan twice, in the Bun'ei campaign of 1274 and the Kōan campaign of 1281 (the \"divine wind\"). In 1333 Emperor Go-Daigo overthrew the shogunate and the Hōjō fell. In 1336 Ashikaga Takauji set up Emperor Kōmyō (the Northern Court), while Go-Daigo fled south to Yoshino (the Southern Court), and the two courts confronted each other; in 1338 Ashikaga Takauji became shogun and founded the Muromachi shogunate.\nThe Northern and Southern Courts were reunited in 1392. From 1402 Ashikaga Yoshimitsu was invested by the Ming as \"King of Japan\", and the tally trade began in 1404. After the Ōnin War of 1467–1477 came the Sengoku period. Toyotomi Hideyoshi unified Japan in 1590 and invaded Korea twice, in 1592 and 1597. The Battle of Sekigahara was fought in 1600; in 1603 Tokugawa Ieyasu founded the Edo shogunate, and from the 1630s the country was closed."
  },
  "日本南朝": {
   "n": "Japan (Southern Court)",
-  "s": "Southern Court"
+  "s": "Southern Court",
+  "note": "The court that Emperor Go-Daigo set up after fleeing to Yoshino in 1336, in opposition to the Northern Court in Kyoto. In 1348 Prince Kaneyoshi entered Kyushu as General for Subduing the West, and in 1361 he took Dazaifu, bringing most of Kyushu under the Southern Court; the \"Lianghuai, King of Japan\" whom the Hongwu Emperor's envoys met in the early Ming was Prince Kaneyoshi. After the temporary palace at Yoshino was burned in 1348, the Southern Court moved to Anō and also stayed at Sumiyoshi, Kongō-ji and other places; the map still marks its seat at Yoshino.\nIn 1392 Emperor Go-Kameyama of the Southern Court returned to the capital, and the two courts were reunited."
  },
  "旭烈兀兀鲁思": {
-  "n": "Ulus of Hulagu"
+  "n": "Ulus of Hulagu",
+  "note": "The ulus founded by Hulagu after his western campaign, centered on Tabriz and Maragheh. It is known as the Ilkhanate, and it long fought the Mamluks for Syria. Ghazan Khan (1295–1304) converted to Islam, commissioned Rashid al-Din to compile the Compendium of Chronicles, and carried out tax reforms; Öljeitü (1304–1316) built a new capital at Sultaniyya.\nWhen Abu Sa'id Khan died without an heir in 1335, the commanders each set up puppets of their own, and the khanate broke up into the Jalayirids, Chobanids, Injuids, Muzaffarids, Kartids, Sarbadars and other local regimes."
  },
  "明": {
-  "n": "Ming"
+  "n": "Ming",
+  "note": "Zhu Yuanzhang, a native of Zhongli in Haozhou, joined Guo Zixing's Red Turbans in 1352 and took Chuzhou in 1354; after Guo Zixing died in 1355 he took command of his followers, using Han Lin'er's Longfeng reign title. In 1356 he took Jiqing and renamed it Yingtian Fu, and his generals acclaimed him Duke of Wu. He defeated Chen Youliang at the Battle of Longwan in 1360, destroyed Chen Youliang's main force at the Battle of Lake Poyang in 1363, and became King of Wu in 1364.\nIn 1366–1367 he subdued Zhang Shicheng and Fang Guozhen, and in the 10th month of 1367 he sent Xu Da and Chang Yuchun on the northern expedition. In the 1st month of 1368 he proclaimed himself emperor at Yingtian, with the dynastic name Great Ming and the reign title Hongwu. The same year he took Fujian, Guangdong and Guangxi, and in the 8th month Xu Da entered Dadu and the Yuan emperor fled north to Shangdu.\nIn the Hongwu era Sichuan (1371), Liaodong (1371–1387) and Yunnan (1382) were pacified; provinces, regional military commissions, and guards and battalions were set up; and the Central Secretariat was abolished in 1380. In 1399–1402 Zhu Di, Prince of Yan, rose in arms to \"quell the troubles\" (Jingnan), entered Nanjing and took the throne, and in 1421 he moved the capital to Beijing. The Yongle Emperor led five campaigns in person north of the Gobi and set up the Nurgan Regional Military Commission and Jiaozhi Province, and Zheng He made seven voyages to the Western Ocean (1405–1433). In the Tumu Crisis of 1449 Emperor Yingzong was captured.\nFrom the late 15th century the northern frontier fell back to the line of the Great Wall, and frontier walls were built along the Nine Border Garrisons. The Jiajing era was beset by the \"northern raiders and southern wokou\", and in 1571 Altan was granted a title and tribute trade. In the early Wanli era Zhang Juzheng carried out reforms and put the Single Whip reform into effect; in 1592–1598 the Ming went to the aid of Joseon against Japan; in 1619 the Ming were routed by the Later Jin at the Battle of Sarhu. At the end of the Ming, natural disasters and surtaxes such as the Liaodong levy provoked peasant uprisings. On the 19th day of the 3rd month of 1644 Li Zicheng entered Beijing and the Chongzhen Emperor hanged himself; in the 5th month Zhu Yousong, Prince of Fu, took the throne in Nanjing as the Hongguang Emperor; historians call this the Southern Ming."
  },
  "明夏": {
-  "n": "Xia (Ming Yuzhen)"
+  "n": "Xia (Ming Yuzhen)",
+  "note": "Ming Yuzhen, a native of Suizhou, was a general under Xu Shouhui; in 1357 he entered Sichuan and took Chongqing. When Chen Youliang killed Xu Shouhui in 1360, Ming Yuzhen refused to accept him and styled himself King of Long-Shu; in 1362 he proclaimed himself emperor at Chongqing, with the dynastic name Xia and the reign title Tiantong, and held Sichuan. Ming Yuzhen died in 1366 and his son Ming Sheng succeeded him. In 1371 Ming armies entered Sichuan by two routes; Ming Sheng surrendered, and the Xia came to an end."
+ },
+ "昔班尼": {
+  "n": "Khanate of Bukhara (Shaybanids)",
+  "s": "Bukhara",
+  "note": "Descendants of Shiban, fifth son of Jochi. From 1428 Abu'l-Khayr Khan united the Uzbek tribes of the eastern Kipchak Steppe; from 1446 he held the cities of the middle Syr Darya, and in 1468 he was defeated and killed. His grandson Muhammad Shaybani took Samarkand in 1500 and destroyed the Timurid states in 1505–1507, but in 1510 he was defeated and killed at Merv by Ismail I of the Safavids. The Shaybanid house held Transoxiana with Bukhara as its capital (the Khanate of Bukhara), and in 1599 it was replaced by the Janid (Astrakhanid) dynasty."
  },
  "曷萨拉": {
-  "n": "Hoysalas"
+  "n": "Hoysalas",
+  "note": "A dynasty of Karnataka in the southern Deccan, with its capital at Dorasamudra (today's Halebidu); it built exquisite star-shaped temples. Defeated by Malik Kafur in 1311, it afterwards paid tribute as a vassal. The last king, Ballala III, was killed in 1343 in a war with the Madurai Sultanate; the dynasty came to an end, and its lands passed to Vijayanagara."
+ },
+ "朝鲜": {
+  "n": "Joseon",
+  "note": "In 1392 Yi Seong-gye deposed King Gongyang of Goryeo and took the throne himself; the next year the Ming settled the state's name as Joseon (Ming investiture came only in 1401, under King Taejong). In 1394 the capital moved to Hanyang, renamed Hanseong-bu the next year; in 1399 King Jeongjong moved the capital back to Gaegyeong, and in 1405 King Taejong moved it again to Hanyang. Under King Sejong (1418–1450) the Hunminjeongeum was created, and the frontier was pushed north to the Yalu and Tumen rivers (the Four Commanderies and Six Garrisons). In the Imjin and Jeongyu wars of 1592–1598 Ming armies came to Joseon's aid. In the Jeongmyo War of 1627 Joseon agreed with the Later Jin to be brother states; in the Byeongja War of 1636–1637 King Injo came out of Namhansanseong and surrendered to the Qing, and Joseon thereafter served the Qing as its overlord."
  },
  "木剌夷": {
   "n": "Nizari Ismailis (Assassins)",
-  "s": "Nizaris"
+  "s": "Nizaris",
+  "note": "The Nizari branch of the Ismailis, based in Alamut and other mountain castles. In 1256 Hulagu took Alamut and the other castles, and the last imam, Rukn al-Din, surrendered; he was killed the next year. Girdkuh held out until the 12th month of 1270; the Song–Yuan volume still shows it holding out in 1279, and this volume corrects that from 1281."
  },
  "札剌亦儿": {
-  "n": "Jalayirids"
+  "n": "Jalayirids",
+  "note": "Hasan \"the Great\" (Hasan Buzurg) of the Mongol Jalayir tribe set up a puppet khan in 1336 and after 1340 held Baghdad and Arab Iraq. His son Uways (1356–1374) took Tabriz in 1358 and also ruled Azerbaijan, making the Jalayirids the strongest successor state in the former Ilkhanate lands.\nFrom 1384 Timur repeatedly attacked their lands and took Baghdad twice, in 1393 and 1401; Sultan Ahmad restored the state with the support of the Mamluks and the Qara Qoyunlu. In 1410 Ahmad was killed by the Qara Qoyunlu, and the remnant held southern Iraq until about 1432."
  },
  "术赤兀鲁思": {
-  "n": "Ulus of Jochi"
+  "n": "Ulus of Jochi",
+  "note": "The ulus of Genghis Khan's eldest son, Jochi. After Batu's western campaign it held the Kipchak Steppe, with its capital at Sarai, and is known as the Golden Horde (the Kipchak Khanate); the Rus' principalities paid it tribute as vassals and their princes were invested by the khan. At the end of the 13th century Nogai dominated the state and opposed Toqta Khan; in 1299 Nogai was defeated and killed.\nUnder Özbeg Khan (1313–1341) it converted to Islam and reached its height, and the capital moved to New Sarai. In 1346 Jani Beg besieged Caffa, and from there the Black Death spread west. In 1357 Jani Beg took Tabriz and was then killed, and from 1359 the khanate was in the \"Great Troubles\": in twenty years the throne changed hands more than twenty times, Mamai held power in the west, and in the east the princes of the White Horde set up khans of their own.\nAt the Battle of Kulikovo in 1380 Mamai was defeated by Grand Prince Dmitry of Moscow. The same year Tokhtamysh of the White Horde reunited the Golden Horde, and in 1382 he burned Moscow. Tokhtamysh fell out with Timur and was heavily defeated twice, in 1391 and 1395, and Sarai was destroyed. After that Edigu of the Nogais held power. From the mid-15th century the khanates of Kazan (1438), Crimea (c. 1441), Astrakhan (c. 1466) and others broke away, and the remnant on the lower Volga was called the Great Horde (on the map from 1457). After the Great Stand on the Ugra River in 1480 Rus' threw off its rule, and in 1502 the Great Horde was destroyed by the Crimean Khanate."
+ },
+ "朵甘": {
+  "n": "Dokham",
+  "note": "In 1373 the Ming set up the Dokham Guard, raised in 1374 to a branch regional military commission (or, some say, made a regional military commission the next year). It had jurisdiction over the tribes of Kham (today's western Sichuan, eastern Tibet and southern Qinghai), which were governed by hereditary native officials, and the religious and lay leaders sent tribute at regular intervals. The map marks loose-rein rule with hatching."
  },
  "条顿骑士团": {
-  "n": "Teutonic Order"
+  "n": "Teutonic Order",
+  "note": "A German military order founded in 1190. In the 13th century it conquered Prussia and also held Livonia (Riga). In 1308–1309 it seized Danzig and Pomerelia, and in 1309 the grand master's seat moved to Marienburg; in 1346 it bought northern Estonia from Denmark. It fought Lithuania for many years.\nCrushed by the allied Polish and Lithuanian armies at the Battle of Grunwald in 1410, it ceded West Prussia to Poland in the Second Treaty of Toruń of 1466, and East Prussia acknowledged Polish overlordship. In 1525 Grand Master Albert converted to Protestantism and turned the order's state into the Duchy of Prussia (a Polish fief). Its branch, the Livonian Order, was dissolved in 1561, and its lands went to Poland–Lithuania and Sweden."
+ },
+ "柔佛": {
+  "n": "Johor Sultanate",
+  "s": "Johor",
+  "note": "After the fall of Malacca in 1511, a son of Mahmud, its last sultan, re-established the kingdom around Johor (1528). Johor, Portugal and Aceh contended three ways for the Strait of Malacca, and in 1641 Johor helped the Dutch take Malacca."
+ },
+ "柯枝": {
+  "n": "Cochin",
+  "note": "A port kingdom of the Malabar Coast, called Kezhi by the Ming; in 1416 the Yongle Emperor bestowed a name on a mountain of the kingdom. After 1500 it allied with Portugal against Calicut, and in 1503 the Portuguese built a fort there."
  },
  "格尔米扬": {
   "n": "Beylik of Germiyan",
-  "s": "Germiyan"
+  "s": "Germiyan",
+  "note": "A Turkish beylik that held Kütahya from the late 13th century. In the early 14th century it was the strongest beylik in western Anatolia; later it intermarried with the Ottomans, and its lands were gradually absorbed into the Ottoman state.\nAnnexed by Bayezid I in 1390 and restored in 1402; when the last bey, Yakub II, died in 1429, he left his lands to the Ottomans by will."
  },
  "格鲁吉亚": {
   "n": "Kingdom of Georgia",
-  "s": "Georgia"
+  "s": "Georgia",
+  "note": "The kingdom of the Bagrationi dynasty, with its capital at Tbilisi. It submitted to the Mongols after 1236 and in the later 13th century was split into eastern and western parts. George V \"the Brilliant\" (1314–1346) took advantage of the Ilkhanate's decline to reunite Georgia and throw off Mongol rule.\nTimur invaded eight times in 1386–1403, and the kingdom was gravely weakened. In the later 15th century it broke up into three kingdoms, Kartli, Kakheti and Imereti, and the principality of Samtskhe, caught between the Safavids and the Ottomans (the map does not subdivide it further)."
  },
  "梁赞": {
-  "n": "Ryazan"
+  "n": "Ryazan",
+  "note": "A principality on the southeastern frontier of Rus', directly facing the steppe; it suffered repeated attacks by the Golden Horde and contended with Moscow for Kolomna and other places.\nAnnexed by Moscow in 1521."
+ },
+ "梅瓦尔": {
+  "n": "Mewar",
+  "note": "A Rajput kingdom with its capital at Chittor. Rana Sanga was defeated by Babur at the Battle of Khanwa in 1527; in 1568 Chittor fell to Akbar, but Mewar kept up its resistance until it submitted to the Mughals in 1615."
+ },
+ "比贾布尔": {
+  "n": "Bijapur Sultanate",
+  "s": "Bijapur",
+  "note": "Around 1490 Yusuf Adil Khan, the Bahmani governor of Bijapur, made himself independent (the Adil Shahi dynasty). Goa was seized by Portugal in 1510; in 1565 Bijapur took part in the Battle of Talikota, after which it expanded south, and in 1619 it annexed Bidar."
  },
  "毗奢耶那伽罗": {
-  "n": "Vijayanagara"
+  "n": "Vijayanagara",
+  "note": "A Hindu kingdom founded in 1336 on the banks of the Tungabhadra by the brothers Harihara and Bukka, with its capital at Vijayanagara (today's Hampi). After 1343 it annexed the former Hoysala lands, and it contended with the Bahmani Sultanate to the north for the land between the Krishna and the Tungabhadra.\nIn the 15th and 16th centuries it was the largest Hindu empire of southern India, at its height under Krishnadevaraya (1509–1529). In 1565 it was defeated by the allied Deccan sultanates at the Battle of Talikota and its capital was destroyed; the court then moved to Penukonda and Chandragiri, and the nayakas in the provinces became independent one after another."
+ },
+ "江布尔": {
+  "n": "Jaunpur Sultanate",
+  "s": "Jaunpur",
+  "note": "In 1394 Malik Sarwar, a eunuch governor of the Delhi Sultanate, made himself independent at Jaunpur, holding the middle Ganges and taking the title \"Sultan of the East\" (the Sharqi dynasty); the sultanate was destroyed by the Lodi dynasty in 1479."
  },
  "江浙": {
   "n": "Jiangzhe Province",
-  "s": "Jiangzhe"
+  "s": "Jiangzhe",
+  "note": "The former Southern Song lands of Liangzhe, Jiangdong and Fujian. Jiang-Huai Province was set up in 1276 with its seat at Yangzhou; the seat moved to Hangzhou in 1284, and the province was later named Jiangzhe Province (the treatise on officials of the History of Yuan dates this to 1285; the prefectures north of the Yangtze were transferred to Henan Jiangbei Province in 1291). It was the richest province of the Yuan, supplying more than 30 percent of the empire's tax grain, which was shipped north to Dadu by sea. At the end of the Yuan it was divided among Zhang Shicheng, Fang Guozhen, Zhu Yuanzhang and other warlords. Wang Dayuan's Daoyi Zhilüe says only that the Penghu Inspectorate was set up \"in the Zhiyuan era\"; this map follows the view that this was the later Zhiyuan era of Emperor Shun (1335–1340), and draws it as part of Jiangzhe from 1348. From 1358 Hangzhou was held by Zhang Shicheng (the provincial offices remained in Hangzhou, and in 1364 Zhang Shixin seized the provincial seals); from 1358 the map marks no provincial seat."
  },
  "江西": {
   "n": "Jiangxi Province",
-  "s": "Jiangxi"
+  "s": "Jiangxi",
+  "note": "The former Southern Song circuits of Jiangnan West and Guangnan East. Jiangxi Province was set up in 1277 with its seat at Longxing (renamed in 1284 to a homophone written with different characters; today's Nanchang), and administered Jiangxi and Guangdong."
+ },
+ "江西布政司": {
+  "n": "Jiangxi Province",
+  "s": "Jiangxi",
+  "note": "Zhu Yuanzhang took Longxing in 1362, renamed it Hongdu Fu (Nanchang Fu from 1364) and set up Jiangxi Province, which became a provincial administration commission in 1376, with its seat at Nanchang; it governed thirteen prefectures. In 1519 Zhu Chenhao, Prince of Ning, rose in revolt at Nanchang and was put down by Wang Shouren within some forty days."
+ },
+ "河南": {
+  "n": "Henan Province",
+  "s": "Henan",
+  "note": "Henan Province was set up in 1368 with its seat at Kaifeng (in Hongwu 1 Kaifeng was made the Northern Capital, a status abolished in 1378), and became a provincial administration commission in 1376. It governed eight prefectures (Kaifeng, Henan, Guide, Runing, Nanyang, Huaiqing, Weihui and Zhangde) and Ruzhou. In 1642, while Li Zicheng was besieging Kaifeng, the Yellow River broke its dikes and the city was destroyed."
  },
  "河南江北": {
   "n": "Henan Jiangbei Province",
-  "s": "Henan Jiangbei"
+  "s": "Henan Jiangbei",
+  "note": "The former Jin lands of Henan and the Southern Song lands of Huainan and northern Jinghu, south of the Yellow River and north of the Yangtze. Henan Jiangbei Province was set up in 1291 with its seat at Bianliang (today's Kaifeng); before that Henan belonged to the Central Secretariat and Huainan to Jiang-Huai Province (before 1291 the map shows them schematically as a single region). At the end of the Yuan the Red Turbans rose at Yingzhou in this province."
  },
  "波兰": {
-  "n": "Poland"
+  "n": "Poland",
+  "note": "The Piast dynasty; in the 13th century Poland was divided into duchies. Władysław I \"the Elbow-high\" was crowned at Kraków in 1320 and reunited Poland; his son Casimir III \"the Great\" (1333–1370) made peace with the Teutonic Order and Bohemia, took Galicia (Red Ruthenia) in 1340–1349, and founded the University of Kraków (1364).\nWhen Casimir III died in 1370, King Louis of Hungary became king of Poland as well. In 1386 Queen Jadwiga married Jogaila, Grand Duke of Lithuania, and Poland and Lithuania entered a personal union (the Jagiellonian dynasty); at the Battle of Grunwald in 1410 they crushed the Teutonic Order. The Union of Lublin in 1569 created the Polish–Lithuanian Commonwealth, which for a time occupied Moscow in 1610–1612."
  },
  "波希米亚": {
-  "n": "Bohemia"
+  "n": "Bohemia",
+  "note": "The kingdom of the Přemyslid dynasty, with its capital at Prague. It declined for a time after Ottokar II was defeated and killed in 1278; Wenceslaus II also ruled Poland. The line died out in 1306, and in 1310 John of the house of Luxembourg succeeded; his son Charles IV made Prague the capital of the empire and founded Charles University (1348).\nThe Hussite Wars were fought in 1419–1434. In 1526 the crown passed to the Habsburgs."
  },
  "波斯尼亚": {
-  "n": "Bosnia"
+  "n": "Bosnia",
+  "note": "A banate under Hungarian overlordship. Stephen II of the Kotromanić family (1322–1353) annexed Hum (Herzegovina) and other lands; his nephew Tvrtko I succeeded him in 1353 and took the title of king in 1377.\nUnder Tvrtko I Bosnia was for a time a Balkan power; it was destroyed by the Ottomans in 1463."
  },
  "波洛茨克": {
-  "n": "Polotsk"
+  "n": "Polotsk",
+  "note": "A principality on the Western Dvina, annexed by Lithuania in the early 14th century (around 1307)."
  },
  "泥婆罗": {
-  "n": "Nepal"
+  "n": "Nepal",
+  "note": "The kingdom of the Kathmandu Valley. In 1260 the craftsman Araniko came to the Yuan court with Phagpa and directed the building of the White Stupa in Dadu (at the Miaoying Temple); he later rose to be Grand Master for Splendid Happiness and Grand Minister of Education. In the 14th century the cities of the valley were divided among the Malla kings, and in 1349 Ilyas Shah, sultan of Bengal, raided the valley.\nFrom 1382 Jayasthiti Malla of the Malla dynasty united the valley; at the end of the 15th century it split into the three kingdoms of Kathmandu, Patan and Bhaktapur (the map does not divide it further)."
+ },
+ "浙江": {
+  "n": "Zhejiang Province",
+  "s": "Zhejiang",
+  "note": "After Zhu Yuanzhang took Hangzhou in 1366 he set up Zhejiang Province, which became a provincial administration commission in 1376, with its seat at Hangzhou; it governed eleven prefectures (Hangzhou, Jiaxing, Huzhou, Yanzhou, Jinhua, Quzhou, Chuzhou, Shaoxing, Ningbo, Taizhou and Wenzhou). In the Jiajing era it suffered the worst of the wokou raids; in 1561 Qi Jiguang won nine battles out of nine at Taizhou."
+ },
+ "海西": {
+  "n": "Haixi Jurchens",
+  "note": "The four Hulun tribes of the Haixi Jurchens, Hada, Hoifa, Ula and Yehe, held today's Jilin and northern Liaoning from the mid-16th century and brought tribute and traded at Kaiyuan under Ming patents. In 1593 they joined an alliance of nine tribes to attack Jianzhou and were defeated at Gure Mountain; thereafter Hada (1599), Hoifa (1607) and Ula (1613) were destroyed by Nurhaci one after another, and Yehe fell in 1619. The map marks loose-rein rule with hatching."
+ },
+ "淡目": {
+  "n": "Demak Sultanate",
+  "s": "Demak",
+  "note": "An Islamic sultanate on the north coast of Java, which rose at the end of the 15th century, destroyed Majapahit around 1527 and was the dominant power in Java in the mid-16th century. It declined after Sultan Trenggana was killed in battle in 1546, and was later absorbed by Mataram."
+ },
+ "清": {
+  "n": "Qing",
+  "note": "Nurhaci, a chief of the Jianzhou Jurchens, took up arms in 1583, united Jianzhou in 1588 and annexed Hada, Hoifa and Ula in 1599–1613. In 1616 he proclaimed himself khan at Hetu Ala, with the dynastic name Jin (known to historians as the Later Jin; \"Later Jin\" was what the Ming and Joseon called it). In 1618 he declared the Seven Grievances to Heaven, attacked the Ming and took Fushun; in 1619 he routed the Ming army at Sarhu and destroyed Yehe. In 1621 he took Shenyang and Liaoyang and moved his capital to Liaoyang, moving it again to Shenyang in 1625. After a setback at Ningyuan in 1626 Nurhaci died, and Hong Taiji succeeded him.\nThe state invaded Joseon twice, in 1627 and 1636; in 1635 its people were renamed Manchu, and in 1636 the dynastic name was changed to Great Qing. Between 1629 and 1642 its armies broke through the passes into the Ming five times, and after the Battle of Song-Jin in 1642 they took Jinzhou and Songshan. In the 4th month of 1644 they joined Wu Sangui to attack Li Zicheng at the Battle of Yipianshi; in the 5th month they entered Beijing, and in the 9th month the Shunzhi Emperor moved the capital to Beijing."
  },
  "渤泥": {
-  "n": "Brunei"
+  "n": "Brunei",
+  "note": "A port state of northern Borneo (today's Brunei), which traded with Quanzhou and Guangzhou in Song and Yuan times. It was a vassal of Majapahit in the mid-14th century and sent tribute envoys in the early Ming.\nIn 1408 King Maharaja Karna of Brunei came to the Ming court with his family; he died in Nanjing and was buried at Shizigang in Nanjing. In the 15th century Brunei converted to Islam, and in the early 16th century it was a power along the coasts of Borneo and in the southern Philippines (the Brunei Sultanate)."
  },
  "湖广": {
   "n": "Huguang Province",
-  "s": "Huguang"
+  "s": "Huguang",
+  "note": "The former Southern Song circuits of Jinghu South, Jinghu North and Guangnan West, and Hainan. Jinghu Province was set up in 1274; in 1281 its seat moved to Ezhou (renamed Wuchang in 1301), and it administered Hunan, Guangxi, Hainan and the native chieftaincies of Guizhou."
+ },
+ "湖广布政司": {
+  "n": "Huguang Province",
+  "s": "Huguang",
+  "note": "Zhu Yuanzhang took Wuchang in 1364 and set up Huguang Province, which became a provincial administration commission in 1376, with its seat at Wuchang. It covered Hubei and Hunan, with the native chieftaincies of Yongshun, Baojing, Shizhou and others in the west. In 1476 Yunyang Fu and the office of Grand Coordinator of Yunyang were set up to resettle the refugees of the Jing–Xiang region, and in 1531 Anlu Zhou was raised to Chengtian Fu (the fief of Prince Xian of Xing, natural father of the Jiajing Emperor)."
+ },
+ "滇西南": {
+  "n": "Pacification Commissions of Southwest Yunnan",
+  "s": "Southwest Yunnan commissions",
+  "note": "Beyond the southwestern frontier of Yunnan the Ming set up the Hsenwi, Mong Yang, Cheli and other pacification commissions and the Nandian, Ganya, Longchuan and other pacification superintendencies (together known as the \"three superintendencies and six commissions\"; of the six commissions, Miandian, Babai and Laowo were really kingdoms and are drawn separately on the map as independent states), held hereditarily by Shan and Dai chiefs. From the mid-16th century the Toungoo dynasty pushed north, and after 1557 Hsenwi, Mong Yang and others went over to Burma one after another. The map marks loose-rein rule with hatching."
+ },
+ "满剌加": {
+  "n": "Malacca Sultanate",
+  "s": "Malacca",
+  "note": "Around 1400 Parameswara, a prince of Palembang, founded the state at Malacca. He sent envoys to the Ming in 1405, and in 1411 he came to the Ming court in person with his wife, children and more than 540 attendants; the Ming made him King of Malacca, and Zheng He's fleets used it as a staging post. Converted to Islam in the 15th century, it controlled the Strait of Malacca and was the greatest trading port of Southeast Asia. In 1511 it was taken by Portugal; the royal house fled south and founded Johor."
  },
  "满者伯夷": {
-  "n": "Majapahit"
+  "n": "Majapahit",
+  "note": "A kingdom of eastern Java. Kertanegara, king of Singhasari (1268–1292), sent expeditions against Malayu and Bali, and in 1289 had the face of the Yuan envoy Meng Qi tattooed; in 1292 he was killed by Jayakatwang of Kediri. In 1293 a Yuan army crossed the sea to attack Java. Kertanegara's son-in-law Raden Wijaya used the Yuan army to destroy Kediri, then at once turned on the Yuan forces, drove them out and founded the kingdom of Majapahit.\nIn 1336 the chief minister Gajah Mada swore the Palapa Oath and set about bringing the archipelago under control, taking Bali in 1343. The kingdom reached its height under Hayam Wuruk (1350–1389); the Nagarakretagama, completed in 1365, lists vassals throughout the Malay Archipelago. In 1357, at the Battle of Bubat, the king of Sunda was killed.\nAfter Hayam Wuruk died in 1389 the kingdom gradually declined, and in 1404–1406 the eastern and western kings fought a civil war. In the 15th century the ports of the north coast converted to Islam one after another and Demak rose. Early in the 16th century the Majapahit royal house fell back inland, and around 1527 it was destroyed by Demak."
+ },
+ "漠南蒙古": {
+  "n": "Mongols south of the Gobi",
+  "s": "Southern Mongols",
+  "note": "The Mongol tribes south of the Gobi submitted to Later Jin one after another in the 1620s and 1630s. In 1634 Ligdan Khan died of illness at Dacaotan in Kokonor; in 1635 his son Ejei surrendered with the heirloom seal of the realm; and in 1636 the forty-nine beile of the sixteen tribes south of the Gobi acclaimed Hong Taiji as Bogd Sechen Khan. The Qing organized them under the league-and-banner system."
  },
  "潘地亚": {
   "n": "Pandyas (Ma'bar)",
-  "s": "Pandyas"
+  "s": "Pandyas",
+  "note": "An ancient dynasty of the Tamil country of southern India, with its capital at Madurai. At its height in the mid- and late 13th century, it held the former Chola lands; the Yuan called its land \"Ma'bar\", and the two were in frequent contact (Yang Tingbi went there as envoy several times). In the 1310s the princes fought over the succession, Malik Kafur invaded from the north in 1311, and in 1323 its lands were annexed to the Delhi Sultanate."
  },
  "澜沧": {
-  "n": "Lan Xang"
+  "n": "Lan Xang",
+  "note": "A Tai kingdom in Laos. Fa Ngum, who grew up at Angkor, made himself king at Muang Sua (today's Luang Prabang) in 1353 with Khmer troops, founding the kingdom of Lan Xang (meaning \"a million elephants\"), which followed Theravada Buddhism.\nThe Ming called it Laowo. In 1479 Lê Thánh Tông of Đại Việt took Luang Prabang. In 1560 Setthathirath moved the capital to Vientiane. It was a Toungoo vassal from 1574 to 1591."
+ },
+ "热那亚": {
+  "n": "Genoa",
+  "note": "The Italian merchant republic, which held Caffa, Sudak and other trading posts on the north shore of the Black Sea (Gazaria), with Caffa as its center for the slave, grain and silk trades. The posts were taken by the Ottomans in 1475."
+ },
+ "特兰西瓦尼亚": {
+  "n": "Transylvania",
+  "note": "After the Ottomans took Buda in 1541, eastern Hungary passed to the Zápolya family; from 1570 it was called the Principality of Transylvania and accepted Ottoman overlordship."
  },
  "特拉比松": {
   "n": "Empire of Trebizond",
-  "s": "Trebizond"
+  "s": "Trebizond",
+  "note": "Founded at Trebizond in 1204 by the Komnenos family with Georgian support, it controlled the trade routes of the southeastern Black Sea coast and submitted to the Mongols after 1243. After the Ilkhanate broke up it turned to marriage alliances with the neighboring Turkish tribes and the Ottomans to protect itself.\nDestroyed by Mehmed II in 1461."
  },
  "特维尔": {
-  "n": "Tver"
+  "n": "Tver",
+  "note": "The Principality of Tver in northeastern Rus'. In the late 13th and early 14th centuries its princes Mikhail, Dmitry and Alexander were three times invested as Grand Prince of Vladimir, contending with Moscow. In 1327 the people of Tver rose and killed the envoy of the Golden Horde; the rising was crushed by the combined forces of Moscow and the Golden Horde, and Tver then declined and turned to Lithuania for support.\nAnnexed by Moscow in 1485."
+ },
+ "琉球": {
+  "n": "Ryukyu Kingdom",
+  "s": "Ryukyu",
+  "note": "In the 14th century Okinawa Island was divided into the three kingdoms of Chūzan, Nanzan and Hokuzan (the Sanzan period); in 1372 Satto, king of Chūzan, was the first to answer the Ming summons and send tribute. In 1406 Shō Shishō and his son Shō Hashi seized Chūzan; they destroyed Hokuzan in 1416 and Nanzan in 1429, uniting Ryukyu with its capital at Shuri, and the kingdom grew rich on the entrepôt trade. In 1609 the Shimazu of the Satsuma domain invaded; thereafter Ryukyu was also subject to Satsuma while still sending tribute to the Ming (the map still draws it as an independent state). In 1611 the Amami Islands were ceded to Satsuma."
+ },
+ "瑞典": {
+  "n": "Sweden",
+  "note": "Sweden held Finland from the 13th century. From 1397 to 1523 it was joined with Denmark and Norway in the Kalmar Union, and in 1523 Gustav Vasa made it independent. It took Estonia in 1561 and Narva in 1581; by the Treaty of Stolbovo in 1617 it gained Ingria and cut Russia off from the Baltic; and in 1621–1629 it took Livonia from Poland."
+ },
+ "瓦剌": {
+  "n": "Oirats",
+  "note": "The western Mongols (Oirats). After 1388 they allied with the descendants of Ariq Böke and grew in strength. Under the Yongle Emperor, Mahmud, Taiping and Batu Bolad were made Princes of Shunning, Xianyi and Anle, and in 1414 they were defeated by the Yongle Emperor at the Battle of Hulan Hushiwen. Toghon killed Arughtai in 1434 and united the Mongols. His son Esen succeeded him in 1439, controlled Hami in the west and struck the Uriankhai and the Jurchens in the east; he captured Emperor Yingzong of Ming in the Tumu Crisis of 1449, proclaimed himself Great Yuan Tiansheng Khan in 1453, and was killed by his own men in 1454. The Oirats then withdrew west, and from the 16th century they divided into the Dzungars, Dörbets, Khoshuts, Torghuts and other tribes (from 1637 the map divides them into Dzungars, Khoshuts and Torghuts)."
  },
  "瓦拉几亚": {
-  "n": "Wallachia"
+  "n": "Wallachia",
+  "note": "A principality south of the Carpathians and north of the Danube. Basarab I united the local polities around 1310, crushed King Charles I of Hungary at the Battle of Posada in 1330, and threw off Hungarian control.\nIt paid tribute to the Ottomans from 1417 and rose against them repeatedly afterwards (Vlad III, 1456–1462), but in the end became an Ottoman vassal."
  },
  "瓦格拉": {
   "n": "Vaghelas (Gujarat)",
-  "s": "Vaghelas"
+  "s": "Vaghelas",
+  "note": "A Rajput dynasty of Gujarat, with its capital at Anhilwad Patan. It was destroyed by Ala al-Din Khalji in 1304, and Gujarat was annexed to the Delhi Sultanate."
  },
  "甘肃": {
   "n": "Gansu Province",
-  "s": "Gansu"
+  "s": "Gansu",
+  "note": "The former lands of Western Xia and the Hexi Corridor. A branch secretariat was set up at Ganzhou in 1281 and was abolished and restored several times; in 1286 Zhongxing Province was moved to Ganzhou and named Gansu Province. It administered Ningxia, Ganzhou, Yongchang, Suzhou, Shazhou, Ejina and other circuits."
+ },
+ "白羊": {
+  "n": "Aq Qoyunlu",
+  "note": "A confederation of Turkoman tribes centered on Diyarbakır (Amid). Uzun Hasan destroyed the Qara Qoyunlu in 1467 and held western Iran and Iraq, but was defeated by the Ottomans in 1473. Crushed by Ismail I of the Safavids in 1501, the dynasty came to an end in 1508."
  },
  "的黎波里伯国": {
   "n": "County of Tripoli",
-  "s": "Tripoli"
+  "s": "Tripoli",
+  "note": "A crusader state founded in 1109. In the 4th month of 1289 it was destroyed by the Mamluk sultan Qalawun; the city of Tripoli was razed, and a new city was later built near the old one."
  },
  "真腊": {
   "n": "Khmer Empire (Angkor)",
-  "s": "Khmer"
+  "s": "Khmer",
+  "note": "The Angkorian dynasty of the Khmers, with its capital at Angkor. In 1296 Zhou Daguan came to Angkor with a Yuan embassy and wrote his Record of the Customs of Cambodia. After the 13th century the kingdom declined steadily: in the west Sukhothai and Lavo broke away in turn, and from the mid-14th century it was repeatedly attacked by Ayutthaya.\nAround 1431 Ayutthaya took Angkor, and the Khmer royal house moved to the area of Phnom Penh. In the 16th century the capital was fixed at Longvek, which was taken by Siam in 1594."
  },
  "神圣罗马帝国": {
-  "n": "Holy Roman Empire"
+  "n": "Holy Roman Empire",
+  "note": "The empire dating from the coronation of Otto I in 962; this map shows only its southeastern part, Bohemia and Austria. In 1273 Rudolf of Habsburg was elected king; at the Battle of the Marchfeld in 1278 he defeated and killed King Ottokar II of Bohemia and gained Austria. Charles IV of the house of Luxembourg (1346–1378) made Prague his capital and issued the Golden Bull in 1356.\nFrom 1438 the imperial title was all but hereditary in the house of Habsburg. The Reformation began in 1517, and the Thirty Years' War was fought in 1618–1648."
+ },
+ "福建": {
+  "n": "Fujian Province",
+  "s": "Fujian",
+  "note": "The Ming took Fuzhou in the 1st month of 1368 and set up Fujian Province, which became a provincial administration commission in 1376, with its seat at Fuzhou; it governed eight prefectures (Fuzhou, Xinghua, Quanzhou, Zhangzhou, Yanping, Jianning, Shaowu and Tingzhou) and Funing Zhou. On the southeast coast it was a center of foreign trade and a scene of wokou raids; in 1567 the port of Yuegang at Zhangzhou was opened, and private subjects were allowed to sail overseas."
+ },
+ "科尔沁": {
+  "n": "Khorchin",
+  "note": "Descendants of Qasar, younger brother of Genghis Khan, who in the 16th century grazed along the Nen and Tao'er rivers and absorbed the Fuyu and Taining tribes of the Three Uriankhai Guards. From 1612 they intermarried with Nurhaci's house, and in 1624 they allied with Later Jin against the Chahar; thereafter they were the Mongol tribe closest to the Qing (from 1629 the map draws them as part of the Mongols south of the Gobi)."
  },
  "穆扎法尔": {
-  "n": "Muzaffarids"
+  "n": "Muzaffarids",
+  "note": "The Muzaffarid family, of Arab descent, were the Ilkhanate's governors of Yazd. After 1335 Mubariz al-Din made himself independent, taking Kerman in 1340, Shiraz in 1353 and Isfahan in 1357. In 1358 his son Shah Shuja deposed him and took power himself, holding Fars, Kerman and Iraq-i Ajam.\nDestroyed by Timur in 1393."
  },
  "穆苏努里": {
   "n": "Musunuri Nayakas",
-  "s": "Musunuri"
+  "s": "Musunuri",
+  "note": "Around 1336 the Telugu chiefs of Andhra drove out the Delhi Sultanate's commanders, and Kapaya Nayaka of the Musunuri family held Warangal. He fought the Bahmani Sultanate for many years and in the 1360s ceded Golconda to make peace.\nIn 1368 Kapaya Nayaka was killed fighting the Bahmanis; afterwards the Warangal region was divided among the Recherla and other Telugu chiefs, and around 1425 it was taken by the Bahmanis."
  },
  "窝阔台兀鲁思": {
-  "n": "Ulus of Ögedei"
+  "n": "Ulus of Ögedei",
+  "note": "The ulus of Genghis Khan's third son, Ögedei, at Emil and on the upper Irtysh. Kaidu rebuilt it after the Talas kurultai of 1269, backed the Chagatai khan Duwa and fought the Yuan for more than thirty years, briefly occupying Karakorum in 1289. In 1301 Kaidu died of his wounds after the Battle of Tiejiangu, and his son Chapar succeeded him; in 1306 Chapar was defeated by Duwa and the khanate broke up, and in 1310 Chapar went to the Yuan court and submitted."
+ },
+ "立窝尼亚": {
+  "n": "Livonian Order",
+  "note": "The branch of the Teutonic Order in Livonia (today's Latvia and Estonia). In the early 15th century the Livonian Order, the archbishop of Riga and others formed the Livonian Confederation; after the grand master of the Teutonic Order turned Prussia into a secular duchy in 1525, the Livonian Order remained Catholic. In 1558 Ivan IV launched the Livonian War; in 1561 the Order was dissolved, northern Estonia went to Sweden, and the rest went to Poland–Lithuania (with the Duchy of Courland as its vassal)."
  },
  "立陶宛": {
-  "n": "Lithuania"
+  "n": "Lithuania",
+  "note": "The Grand Duchy of Lithuania. Gediminas (1316–1341) made Vilnius his capital, annexed Polotsk, Minsk, Vitebsk and other Rus' principalities, and invited German merchants and craftsmen; his son Algirdas (1345–1377) defeated princes of the Golden Horde at the Battle of Blue Waters in 1362, took Kyiv and Podolia, then Volhynia and the Chernihiv lands, and attacked Moscow three times (1368–1372).\nUnder Vytautas (1392–1430) it reached the Ugra River in the east and the Black Sea in the south; at the Battle of the Vorskla River in 1399 it was defeated by Edigu of the Golden Horde. In personal union with Poland from 1386, it merged with Poland in the Union of Lublin of 1569 to form the Polish–Lithuanian Commonwealth, and the Ukrainian lands were transferred to the Polish Crown (after 1569 the map draws it as part of the Commonwealth)."
+ },
+ "米南加保": {
+  "n": "Minangkabau (Pagaruyung)",
+  "s": "Minangkabau",
+  "note": "The Minangkabau kingdom (Pagaruyung) of the western Sumatran highlands, founded in the mid-14th century by Adityawarman. It held the mountains west of Dharmasraya and converted to Islam in the 16th century."
  },
  "素可泰": {
   "n": "Sukhothai (Xian)",
-  "s": "Sukhothai"
+  "s": "Sukhothai",
+  "note": "The kingdom founded by the Thai around 1238 after they threw off Angkorian rule, called Xian in Yuan times. It reached its height under Ram Khamhaeng (c. 1279–1298), who created the Thai script; its power extended into the Malay Peninsula, and it repeatedly sent envoys to the Yuan. It then declined.\nIt submitted to Ayutthaya in 1378 and was absorbed into Ayutthaya in 1438."
  },
  "罗姆": {
   "n": "Sultanate of Rum",
-  "s": "Rum"
+  "s": "Rum",
+  "note": "The Seljuk dynasty of Anatolia, with its capital at Konya. Defeated by the Mongols at the Battle of Köse Dağ in 1243, it submitted to the Mongols (later a vassal of the Ilkhanate): its sultans were made and unmade by the Ilkhans, and the government was in the hands of the vizier (the Pervane). Around 1308 the last sultan, Mesud III, died (some say he was killed) and the sultanate came to an end; Anatolia was ruled by governors sent by the Ilkhanate, and Turkish beys set themselves up one after another across the land."
  },
  "耶路撒冷王国": {
   "n": "Kingdom of Jerusalem",
-  "s": "Jerusalem"
+  "s": "Jerusalem",
+  "note": "The crusader kingdom founded in 1099. After losing Jerusalem in 1187 it made Acre its capital, and it is also known as the \"Kingdom of Acre\". With the fall of Acre in 1291 the kingdom came to an end; the kings of Cyprus continued to use the title of King of Jerusalem."
  },
  "腹里": {
   "n": "Central Region (Central Secretariat)",
-  "s": "Central Region"
+  "s": "Central Region",
+  "note": "The \"Central Region\" under the direct rule of the Central Secretariat: today's Hebei, Shandong, Shanxi, Henan north of the Yellow River and southern Inner Mongolia, including both capitals, Dadu and Shangdu. Before 1291 Henan south of the Yellow River also belonged to the Central Secretariat."
+ },
+ "艾哈迈德讷格尔": {
+  "n": "Ahmadnagar Sultanate",
+  "s": "Ahmadnagar",
+  "note": "In 1490 Malik Ahmad, a Bahmani governor, made himself independent (the Nizam Shahi dynasty) and built the city of Ahmadnagar as his capital; Berar was annexed in 1574. The capital fell to the Mughals in 1600; afterwards Malik Ambar, a powerful minister of Ethiopian origin, set up sultans and kept up the resistance, until the Mughals destroyed the sultanate in 1636."
  },
  "艾登": {
   "n": "Beylik of Aydın",
-  "s": "Aydın"
+  "s": "Aydın",
+  "note": "A Turkish beylik that from the early 14th century held the Aegean coast of western Anatolia, with its capitals at Birgi and Ephesus (Ayasoluk). Umur Bey (1334–1348) built a fleet based at Smyrna and raided the Aegean islands; in 1344 a combined crusader fleet seized the harbor castle of Smyrna, which was garrisoned by the crusading league and handed over to the Knights Hospitaller from 1374.\nAnnexed by Bayezid I in 1390, restored in 1402, and destroyed by the Ottomans in 1425."
+ },
+ "苏尔": {
+  "n": "Sur Empire",
+  "s": "Surs",
+  "note": "The Afghan Sher Shah defeated Humayun twice in 1539–1540 and held northern India, with his capital at Delhi. He reformed the land tax and built the Grand Trunk Road, and in 1545 he was killed by a gunpowder explosion while attacking Kalinjar. His successors fought among themselves; Humayun retook Delhi in 1555, and after the Second Battle of Panipat in 1556 the dynasty collapsed."
+ },
+ "苏禄": {
+  "n": "Sulu Sultanate",
+  "s": "Sulu",
+  "note": "An Islamic sultanate in the Sulu Archipelago of the southern Philippines. In 1417 the Eastern King, the Western King and the Cave King of Sulu came to the Ming court with their families; on the way home the Eastern King, Paduka Pahala, died at Dezhou and was buried there (today's Beiying Village, Dezhou, Shandong)."
  },
  "苏门答剌": {
   "n": "Samudera Pasai",
-  "s": "Samudera"
+  "s": "Samudera",
+  "note": "A port state of northern Sumatra (Pasai). In the late 13th century Malik al-Salih converted to Islam, making it one of the earliest Muslim kingdoms of Southeast Asia. The Yuan called it Xuwendala or Sumudula; Ibn Battuta visited it in 1345.\nThe Ming called it Sumendala, and Zheng He's fleets used it as a supply port. Occupied by Portugal in 1521, it was absorbed into Aceh in 1524."
+ },
+ "荷兰": {
+  "n": "Dutch Republic",
+  "s": "Dutch",
+  "note": "The Republic of the United Provinces of the Netherlands, which declared its independence from Spain in 1581. The Dutch East India Company was founded in 1602; it took Ambon in 1605, and in 1619 it made Jakarta into Batavia, its headquarters in Asia. It held Penghu from 1622 to 1624 and, driven out by the Ming army, moved to Tayouan in Taiwan (today's Tainan); in 1642 it drove the Spanish out of Jilong, and in 1641 it took Malacca."
+ },
+ "莫卧儿": {
+  "n": "Mughal Empire",
+  "s": "Mughals",
+  "note": "Babur, a descendant of Timur, took Kabul in 1504, destroyed the Lodi dynasty at the First Battle of Panipat in 1526 and founded the Mughal Empire, with its capital at Agra. His son Humayun was driven out by Sher Shah in 1540 and regained his throne in 1555. Akbar (1556–1605) took Gujarat (1573), Bengal (1576), Kashmir (1586) and Sindh (1591), pushed into the Deccan, and took the city of Ahmadnagar in 1600. The empire was at its height under Jahangir (1605–1627) and Shah Jahan (1628–1658); Shahjahanabad was begun in 1639, and in 1648 the capital moved to Delhi."
+ },
+ "莫朝": {
+  "n": "Mạc dynasty",
+  "note": "In 1527 Mạc Đăng Dung, a powerful minister of the Later Lê dynasty, usurped the throne and held Thăng Long. In 1540 the Ming massed troops on the border, and the next year Mạc Đăng Dung submitted; the Ming reduced Annam to the \"Annam Military Commission\", with the Mạc as military commissioners, though at home the Mạc still called themselves emperors. In 1592 Trịnh Tùng took Thăng Long, and the Mạc fell back to Cao Bằng, where they survived with Ming and Qing support until 1677."
  },
  "萨尔古尔": {
-  "n": "Salghurids"
+  "n": "Salghurids",
+  "note": "Atabegs of the Oghuz Salghur tribe, who held Fars (Shiraz) from 1148 and submitted to the Mongols in the 1230s. The last ruler, Queen Abish Khatun, came to the throne in 1263 and married Hulagu's son Möngke Temür; she was deposed by the Ilkhanate around 1284, and Fars came under the Ilkhanate's direct rule."
  },
  "萨尔巴达尔": {
-  "n": "Sarbadars"
+  "n": "Sarbadars",
+  "note": "Rebels against the Mongols who rose in 1337 around Sabzevar in western Khorasan and called themselves \"Sarbadars\" (\"those who put their heads on the gallows\"). They held Sabzevar and Nishapur; their leaders changed frequently, and the movement also had the character of a Shi'ite religious order. They were defeated by the Kartids at the Battle of Zava in 1342. In 1353 they killed Togha Temür (a descendant of Qasar), who held Gurgan (Jurjan) and Mazandaran and called himself Ilkhan, and for a time held Jurjan; in 1356 it was taken from them by Emir Vali, a former follower of Togha Temür, and they retook it around 1366. On the map the seat is marked schematically at the Nishapur point, and the capital, Sabzevar, is drawn separately.\nSubmitted to Timur in 1381."
+ },
+ "萨法维": {
+  "n": "Safavids",
+  "note": "Ismail I, head of the Safavid order of Ardabil, took Tabriz in 1501, proclaimed himself shah and made Shi'ism the state religion; he took Baghdad in 1508 and defeated and killed Shaybani in 1510. The Safavids were defeated by the Ottomans at the Battle of Chaldiran in 1514 and lost Baghdad in 1534. Abbas I (1587–1629) moved the capital to Isfahan, recovered Azerbaijan in 1603–1612, took Hormuz in 1622 together with the English East India Company, and retook Baghdad in 1623 (it was lost again in 1638)."
+ },
+ "葡萄牙": {
+  "n": "Portugal",
+  "note": "In 1498 Vasco da Gama rounded the Cape of Good Hope and reached Calicut. Afonso de Albuquerque took Goa in 1510 as the capital of Portuguese India, Malacca in 1511 and Hormuz in 1515; the Portuguese also held Diu (1535), Colombo and other ports, and controlled the trade of the Indian Ocean. From 1517 they came to Guangdong several times seeking trade, and in 1553 they moved into Macau. In 1641 they lost Malacca to the Dutch."
  },
  "蒲甘": {
   "n": "Pagan Kingdom",
-  "s": "Pagan"
+  "s": "Pagan",
+  "note": "The Burmese dynasty founded by Anawrahta in 1044, with its capital at Pagan. Defeated by the Yuan at Ngasaunggyan in 1277, it lost Kaungsin in 1283; in 1287 the Yuan army came south, King Narathihapate of Pagan was forced by his son to take poison, and the dynasty collapsed. His son Kyawswa came to the throne in 1289 and was invested by the Yuan, but in 1297 he was deposed by the three Shan brothers of Myinsaing."
+ },
+ "西伯利亚汗国": {
+  "n": "Khanate of Sibir",
+  "s": "Sibir",
+  "note": "A Tatar khanate on the Irtysh and the Tobol, with its capital at Isker (Sibir). In 1563 Kuchum, a descendant of Shiban, seized the throne; in 1582 the Cossack Yermak took Isker, and in 1598 Kuchum was defeated and fled, ending the khanate."
+ },
+ "西班牙": {
+  "n": "Spain",
+  "note": "Castile and Aragon were united in 1479, and Granada was conquered in 1492. Under Charles I (1516–1556, who was also Holy Roman Emperor as Charles V) Spain held Naples, Sicily and the Americas. In 1565 Legazpi occupied Cebu, and in 1571 he took Manila, which became the entrepôt of the galleon trade; from 1580 to 1640 the Spanish king also held the Portuguese crown. From 1626 to 1642 Spain held Jilong and Danshui in northern Taiwan."
  },
  "西西里": {
   "n": "Kingdom of Sicily",
-  "s": "Sicily"
+  "s": "Sicily",
+  "note": "The kingdom seized by Charles of Anjou in 1266; in 1272 he also took the title of king on the Albanian coast (Durazzo). After the Sicilian Vespers uprising of 1282 the island of Sicily passed to Aragon, and the house of Anjou kept only southern Italy, still called the Kingdom of Sicily but known to historians as the Kingdom of Naples, with its capital at Naples.\nIn 1442 Alfonso V of Aragon took Naples (at the 1449 snapshot the map merges it into the \"Kingdom of Sicily (Aragonese)\"); after his death in 1458 Naples passed to his son Ferrante and was separated from Aragon (drawn separately from the 1480 snapshot on). It belonged to Spain from 1504."
  },
  "诺夫哥罗德": {
   "n": "Novgorod Republic",
-  "s": "Novgorod"
+  "s": "Novgorod",
+  "note": "The merchant republic of northwestern Rus', whose town assembly (veche) chose and hired its princes; the Hanseatic League kept a trading post here. It nominally acknowledged the Grand Prince of Vladimir and paid tribute to the Golden Horde. Pskov became independent from 1348.\nAnnexed by Ivan III in 1478; Pskov was annexed to Moscow in 1510."
+ },
+ "诺盖": {
+  "n": "Nogai Horde",
+  "s": "Nogais",
+  "note": "The nomadic khanate of the Nogais, led by the descendants of Edigu, on the steppe between the Volga and the Ural River; it became independent in the mid-15th century. It split in the mid-16th century, and around 1630 it was driven out by the Torghuts moving west; its people migrated west to the North Caucasus and the Crimea."
+ },
+ "贝拉尔": {
+  "n": "Berar Sultanate",
+  "s": "Berar",
+  "note": "In 1490 the Bahmani governor of Berar made himself independent (the Imad Shahi dynasty), with his capital at Ellichpur; the sultanate was annexed by Ahmadnagar in 1574."
+ },
+ "贵州": {
+  "n": "Guizhou Province",
+  "s": "Guizhou",
+  "note": "In 1413, after the Tian clans of the Sizhou and Sinan pacification commissions attacked each other, the Ming abolished the two commissions, divided their lands into eight prefectures (Sizhou, Sinan, Zhenyuan, Tongren, Wuluo, Liping, Xinhua and Shiqian) and set up Guizhou Province with its seat at Guiyang; before this the area had been divided among Sichuan, Huguang and Yunnan. The Guizhou Pacification Commission (the An clan of Shuixi) and other native chieftaincies remained hereditary. After Bozhou was pacified in 1600, Pingyue Fu was set up under Guizhou. In 1622 An Bangyan of Shuixi besieged Guiyang for ten months."
  },
  "贾夫纳": {
   "n": "Jaffna Kingdom",
-  "s": "Jaffna"
+  "s": "Jaffna",
+  "note": "A Tamil kingdom on the Jaffna Peninsula in northern Sri Lanka, founded in the late 13th century by a Pandya general (the Aryacakravarti dynasty). Powerful in the mid-14th century, it controlled the pearl fisheries and for a time levied tribute from the Sinhalese kings to the south.\nHeld by the Kingdom of Kotte in 1450–1467; annexed by Portugal in 1619."
+ },
+ "辽东": {
+  "n": "Liaodong",
+  "note": "In 1371 Liu Yi, manager of governmental affairs of the Yuan's Liaoyang Province, surrendered Liaodong, and the Ming set up the Dingliao Regional Command, which became the Liaodong Regional Military Commission in 1375, with its seat at Liaoyang. There were no prefectures or departments: the land was divided among twenty-five guards, reaching north to Kaiyuan and east to the Yalu River. Later Jin took Shenyang and Liaoyang in 1621, and after Guangning was lost in 1622 the Ming fell back to Shanhai Pass; thereafter it held only the Ningyuan–Jinzhou line (the Guan–Ning–Jin defense line) and Pi Island and other places at sea. In 1642 Songshan fell and Jinzhou surrendered to the Qing; in 1643 Zhonghousuo and Qiantun Guard were lost as well, leaving only the isolated city of Ningyuan."
  },
  "辽阳": {
   "n": "Liaoyang Province",
-  "s": "Liaoyang"
+  "s": "Liaoyang",
+  "note": "Liaodong, the Northeast and the north of the Korean peninsula, home of the appanages of the Eastern Princes (descendants of Genghis Khan's brothers). After Nayan's rebellion was put down in 1287, Liaoyang Province was established for good, with its seat at Liaoyang; it administered Daning, Liaoyang, Kaiyuan and other circuits and reached east to Nurgan. In 1270 (1271 according to the geography treatise of the History of Yuan) the Yuan set up Dongning Fu at Goryeo's Seogyeong (Pyongyang), returning it to Goryeo in 1290; the Ssangseong Commandery, set up by the Mongols at Hwaju in 1258, was recovered by Goryeo in 1356."
+ },
+ "鄂尔多斯": {
+  "n": "Ordos",
+  "note": "A tümen of the right wing, guardians of the Eight White Tents of Genghis Khan, which grazed in the Hetao (which is why the Hetao is also called the Ordos). Under Gün Bilig (the Jinong), a grandson of Dayan Khan, it was ranked with Altan's people as a powerful tribe; it submitted to Later Jin in 1635."
  },
  "锡兰山": {
   "n": "Ceylon (Sinhalese kingdom)",
-  "s": "Ceylon"
+  "s": "Ceylon",
+  "note": "The Sinhalese kingdom of Sri Lanka. From the 13th century it moved south to escape the Tamils, and its capital moved several times: Dambadeniya, Yapahuwa (1272), Kurunegala (1293) and Gampola (1341). The Yuan called the island Sengqiela or Xilan, and Kublai sent envoys to ask for the Buddha's tooth and alms bowl.\nIn 1410 Zheng He fought Alagakkonara, king of Ceylon, and brought him back to the capital as a captive (1411). The Kingdom of Kotte (1412–1597) then held the southwest. The Portuguese arrived from 1505, and when the last king of Kotte died in 1597 the kingdom passed to Portugal; the Kingdom of Kandy in the central highlands became independent."
  },
  "阿尔图格": {
   "n": "Artuqids (Mardin)",
-  "s": "Artuqids"
+  "s": "Artuqids",
+  "note": "The Turkish Artuqid family held Mardin from 1101, acknowledging in turn the Seljuks, the Ayyubids and the Ilkhanate as overlords; after the Ilkhanate broke up they became independent, holding the castles of the Diyarbakır region.\nDestroyed by the Qara Qoyunlu in 1409."
+ },
+ "阿拉干": {
+  "n": "Arakan (Mrauk U)",
+  "s": "Arakan",
+  "note": "The kingdom of the Rakhine on the west coast of Burma. In 1430 Narameikhla restored the kingdom with the backing of the Bengal Sultanate and built his capital at Mrauk U. In the 16th century it held Chittagong, and in 1599, allied with members of the Toungoo royal house, it took Pegu and carried off the white elephant and the Angkorian bronze statues."
  },
  "阿拉贡西西里": {
   "n": "Kingdom of Sicily (Aragonese)",
-  "s": "Sicily"
+  "s": "Sicily",
+  "note": "After the Sicilian Vespers uprising of 1282 the islanders invited King Peter III of Aragon to be their king, and Sicily broke away from the house of Anjou. After twenty years of war, the Treaty of Caltabellotta in 1302 recognized the rule of the house of Aragon over the island (as the Kingdom of Trinacria).\nUnited with Aragon from 1409. In 1442 Alfonso V also took Naples, and after 1504 both kingdoms belonged to Spain (from 1517 the map shows them as \"Spain\")."
+ },
+ "阿斯特拉罕": {
+  "n": "Astrakhan Khanate",
+  "s": "Astrakhan",
+  "note": "Founded in the mid-15th century (c. 1466) by remnants of the Golden Horde at the mouth of the Volga, with its capital at Astrakhan (Hajji Tarkhan). Destroyed by Ivan IV in 1556."
  },
  "阿瑜陀耶": {
-  "n": "Ayutthaya"
+  "n": "Ayutthaya",
+  "note": "A Mon–Khmer city-state around Lavo (Lopburi) on the lower Chao Phraya, which broke away from Angkor at the end of the 13th century; called Luohu in Yuan times, it repeatedly sent envoys to the Yuan. In 1351 King U Thong founded his capital at Ayutthaya, establishing the Ayutthaya Kingdom, and around 1352 he attacked Angkor. In the early Ming it was called Xianluo.\nFrom 1378 Sukhothai was its vassal (absorbed in 1438), and around 1431 it took Angkor. In 1569 it fell to Bayinnaung of Toungoo and became a Toungoo vassal; in 1584 Naresuan declared independence, and after he defeated Toungoo at the Battle of Nong Sarai in the 12th month of 1592 (January 1593) the kingdom flourished again."
  },
  "阿瓦": {
-  "n": "Ava"
+  "n": "Ava",
+  "note": "After the collapse of the Pagan dynasty, the three Shan brothers of Myinsaing held the Kyaukse district of central Burma; they deposed Kyawswa in 1297 and drove back a Yuan army in 1301. In 1313 the youngest brother, Thihathu, made Pinya his capital, and in 1315 his son set up a separate court at Sagaing, forming the two kingdoms of Pinya and Sagaing. In 1364 Thado Minbya of the Sagaing royal house united the two and made Ava his capital.\nFrom 1385 to 1424 Ava fought a long war with the Mon kingdom of Pegu (the Forty Years' War). In the early 16th century it suffered Shan incursions, and in 1527 it was taken by the combined forces of Mong Yang and other Shan states; it was then ruled by Shan kings until Toungoo destroyed it in 1555."
  },
  "陕西": {
   "n": "Shaanxi Province",
-  "s": "Shaanxi"
+  "s": "Shaanxi",
+  "note": "When Shaanxi–Sichuan Province was divided in 1286, Shaanxi Province had its seat at Jingzhao (renamed Anxi in 1272 and Fengyuan in 1312). It administered Guanzhong, northern Shaanxi, Hanzhong and the Chief Military Command of Gongchang and Other Places in Longyou."
  },
  "陕西四川": {
   "n": "Shaanxi–Sichuan Province",
-  "s": "Shaanxi–Sichuan"
+  "s": "Shaanxi–Sichuan",
+  "note": "Shaanxi–Sichuan Province was set up in 1260 with its seat at Jingzhao. It ran the Sichuan front in the war against Song; when Diaoyu Fortress surrendered to the Yuan in 1279, all of Sichuan passed to the Yuan. In 1286 it was divided into the two provinces of Shaanxi and Sichuan."
+ },
+ "陕西布政司": {
+  "n": "Shaanxi Province",
+  "s": "Shaanxi",
+  "note": "Xu Da entered Guanzhong in 1369, and Shaanxi Province was set up with its seat at Xi'an; it became a provincial administration commission in 1376. It covered Guanzhong, northern Shaanxi, Hanzhong and Longyou. On the northern frontier were the Yansui (Yulin), Ningxia, Guyuan and other garrisons; Hexi came under the Shaanxi Branch Regional Military Commission, and the Xining, Tao, He and other guards administered the Tibetan lands. The great Huaxian earthquake struck in the 12th month of 1555 (January 1556). Famine and mutinies in northern Shaanxi at the end of the Ming set off the peasant uprisings of the late Ming."
+ },
+ "陕西行都司": {
+  "n": "Shaanxi Branch Regional Military Commission",
+  "s": "Shaanxi Branch Commission",
+  "note": "A territorial military commission in the Hexi Corridor. In the Hongwu era the Ming army advanced west into Hexi and set up the Liangzhou, Ganzhou, Suzhou and other guards one after another. In 1374 the Xi'an Branch Regional Command was set up at Hezhou; it became the Shaanxi Branch Regional Military Commission the next year, was abolished in 1376 and was re-established at Zhuanglang in 1379. In 1393 its seat moved to Ganzhou; it governed the twelve guards of Hexi and reached west to Jiayu Pass (said to have been first built during Feng Sheng's western campaign of 1372)."
  },
  "雅典公国": {
   "n": "Duchy of Athens (Catalan)",
-  "s": "Athens"
+  "s": "Athens",
+  "note": "In 1311 the Catalan Company wiped out Walter of Brienne, Duke of Athens, and his army at the Battle of the Kephissos and seized the Duchy of Athens. It then acknowledged the Aragonese kings of Sicily as dukes and ruled until 1388.\nTaken by the Florentine Acciaioli family in 1388 and destroyed by the Ottomans in 1456."
+ },
+ "鞑靼": {
+  "n": "Tatars",
+  "note": "The Ming name for the eastern Mongols. In 1402 Guilichi usurped the throne (the Ming said he dropped the dynastic name), and in 1408 Arughtai brought in Bunyashiri and enthroned him. In 1410 the Yongle Emperor led a campaign in person and defeated Bunyashiri on the Onon River and Arughtai at Jinglu Town; in 1434 Arughtai was killed by Toghon of the Oirats. After Esen's death the eastern Mongols revived, and from the 1460s they moved into the Ordos. Around 1480 Mandukhai enthroned Batu Möngke (Dayan Khan), who united the eastern Mongols and organized them into six tümen in a left and a right wing. After Dayan Khan's death his sons divided the land among themselves: the Chahar, under the Great Khan, were in the left wing, and in the right wing Altan Khan of the Tümed was the strongest (from 1541 the map divides them into Chahar, Khalkha, Tümed and Ordos)."
  },
  "韩宋": {
-  "n": "Song (Han Lin'er)"
+  "n": "Song (Han Lin'er)",
+  "note": "Han Shantong, a leader of the White Lotus sect, claimed to be an eighth-generation descendant of Emperor Huizong of Song. In 1351 he plotted a rising at Yingzhou with Liu Futong, but the plot was discovered and he was killed. Liu Futong rose in arms under the emblem of the red turban, and in 1355 he enthroned Han Shantong's son Han Lin'er as emperor, with the dynastic name Song, the reign title Longfeng and the capital at Bozhou.\nIn 1357 they sent armies north in three columns: Mao Gui entered Shandong and threatened Dadu; Guan Xiansheng and Potou Pan sacked Shangdu and fought their way through Liaodong; Li Wu and Cui De entered Guanzhong and Longyou. In 1358 they took Bianliang and made it the capital. In 1359 Chaghan Temür took Bianliang, and Han Lin'er fell back to Anfeng. In 1363 Lü Zhen, a general of Zhang Shicheng, took Anfeng, and Liu Futong was killed (the usual account; the Gengshen Waishi says he drowned with Han Lin'er at Guabu in 1366, and Liu Chen's Guochu Shiji says he withdrew to Chuzhou). Zhu Yuanzhang rescued Han Lin'er and settled him at Chuzhou. In 1366, while being brought to Yingtian, Han Lin'er died when his boat sank at Guabu."
  },
  "马八儿": {
   "n": "Madurai Sultanate",
-  "s": "Madurai"
+  "s": "Madurai",
+  "note": "In 1335 Jalal al-Din Ahsan Shah, the Delhi Sultanate's governor of Ma'bar, made himself independent, with his capital at Madurai; Ibn Battuta visited its court. Destroyed by Vijayanagara around 1378."
+ },
+ "马尔瓦": {
+  "n": "Malwa Sultanate",
+  "s": "Malwa",
+  "note": "In 1401 the Delhi Sultanate's governor of Malwa made himself independent, with his capital at Mandu. The sultanate was annexed by Gujarat in 1531 and absorbed into the Mughal Empire in 1562."
+ },
+ "马打蓝": {
+  "n": "Mataram Sultanate",
+  "s": "Mataram",
+  "note": "An Islamic sultanate of central Java, which rose in the 1580s. Under Sultan Agung (1613–1645) it united central and eastern Java, and in 1628 and 1629 it twice besieged Batavia without success."
  },
  "马穆鲁克": {
   "n": "Mamluk Sultanate",
-  "s": "Mamluks"
+  "s": "Mamluks",
+  "note": "The regime of Turkish slave soldiers in Egypt, with its capital at Cairo; it also held Syria and the Hejaz. Qalawun (1279–1290) destroyed Tripoli in 1289, and his son al-Ashraf Khalil took Acre in 1291, ending the Crusader states. The Mamluks defeated Ilkhanate armies at the Second Battle of Homs in 1281 and the Battle of Marj al-Saffar in 1303, took Malatya in 1315, made peace with the Ilkhanate in 1323, and took Adana and Tarsus in Cilicia in 1359. The sultanate was at its height under al-Nasir Muhammad (1293–1341, three reigns); from 1348 the Black Death raged, and its power gradually declined.\nIt destroyed the Armenian Kingdom of Cilicia in 1375. In 1400–1401 Timur took Aleppo and Damascus. From 1382 it was ruled by sultans of Circassian origin (the Burji dynasty). Defeated twice by the Ottoman Selim I, at the Battle of Marj Dabiq in 1516 and the Battle of Ridaniya in 1517, it lost Cairo, and the dynasty came to an end."
  },
  "高丽": {
-  "n": "Goryeo"
+  "n": "Goryeo",
+  "note": "Founded by Wang Geon in 918, with its capital at Gaegyeong (today's Kaesong). It submitted to the Mongols in 1259 and moved its court back to Gaegyeong in 1270, after which it was a Yuan vassal: its kings married Yuan princesses generation after generation, and the crown prince lived at Dadu as a hostage. In 1280 the Yuan set up Zhengdong Province for the invasion of Japan, with the king of Goryeo serving concurrently as its chancellor, and this later became a fixed arrangement.\nIn 1258 the Mongols set up the Ssangseong Commandery at Hwaju; in 1270 (1271 according to the geography treatise of the History of Yuan) the Yuan set up Dongning Fu at Seogyeong (Pyongyang), returning it in 1290. In 1356, taking advantage of the great disorder of the late Yuan, King Gongmin broke with the Yuan, abolished the Judicial Office of Zhengdong Province and recovered Ssangseong and other lands. A Ming envoy arrived in 1369, and the next year Goryeo adopted the Hongwu reign title.\nIn 1388 Yi Seong-gye, ordered north to attack Liaodong, turned his army back at Wihwa Island and deposed King U; in 1392 he deposed King Gongyang and took the throne himself, and the next year he changed the name of the state to Joseon (after 1392 the map shows it separately as \"Joseon\")."
  },
  "高昌回鹘": {
   "n": "Kingdom of Qocho (Uyghurs)",
-  "s": "Qocho"
+  "s": "Qocho",
+  "note": "A branch of the Uyghurs who moved west in 840, with their capital at Qocho (Qara-Khoja) and their summer capital at Beiting (Beshbaliq). They submitted to Genghis Khan in 1209; under the Mongols their Chinese name became Weiwu'er, and the idiqut was honored generation after generation. After 1275 they were repeatedly besieged by Kaidu and Duwa; the idiqut Qochqar Tegin fell in battle, his son Niulin Tegin moved east to Yongchang, and the old Uyghur lands gradually passed into the Chagatai Khanate."
+ },
+ "麓川": {
+  "n": "Möng Mao (Luchuan)",
+  "s": "Möng Mao",
+  "note": "The Luchuan-Pingmian Pacification Commission, held by the Si clan of the Shan (around today's Ruili, Yunnan), which was already dominant at the end of the Yuan. In 1384 the Ming set up the Pingmian Pacification Commission (later renamed Luchuan-Pingmian). Si Lunfa attacked Jingdong in 1385 and Dingbian in 1388, and was defeated by Mu Ying. In the late 1430s Si Renfa rebelled; the Ming sent three expeditions against Luchuan (1441–1449), Wang Ji and others crushed him, and the remnants of the Si clan fell back to Mong Yang. The map marks loose-rein rule with hatching."
+ },
+ "黑羊": {
+  "n": "Qara Qoyunlu",
+  "note": "A confederation of Turkoman tribes, which held the area around Lake Van in the late 14th century. From 1406 it took Tabriz and Baghdad, and in 1410 it killed the Jalayirid sultan Ahmad (the rest of the Jalayirids held southern Iraq until about 1432), holding Azerbaijan and Iraq. Under Jahan Shah (1438–1467) it took western Iran and part of Khorasan. In 1467 Jahan Shah was killed by the Aq Qoyunlu, and the dynasty came to an end."
  }
 }

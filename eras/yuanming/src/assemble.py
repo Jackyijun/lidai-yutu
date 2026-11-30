@@ -3,7 +3,6 @@
 
   python src/assemble.py           严格：有缺译或过期的英文就报错退出
   python src/assemble.py --draft   草稿：缺译、过期处临时显示中文，只给警告
-第 2 批补齐英文按语以前 config.DRAFT = True：缺译不报错（暂显中文），过期的英文照常报错。
 
 source.json 是旧版页面里内嵌的 GEO、DATA，不含疆域与配色：疆域由统一疆域引擎推算（本卷的 engine.json），
 颜色由单仓的 global/palette.toml 定，新页面由单仓 core/web/ 生成（架构整理第三批起本卷不再出页面）。
@@ -17,7 +16,7 @@ sys.path.insert(0, str(C.ROOT.parent.parent / "core" / "v1"))
 import legacy
 
 def check_english(geo, data, draft):
-    """draft：True 缺译、过期都放过（--draft）；"missing" 只放过缺译（config.DRAFT）；False 都报错"""
+    """draft：True 缺译、过期都放过（--draft）；"missing" 只放过缺译；False 都报错"""
     missing, stale, unlocked = i18n.check(geo, data)
     from collections import Counter
     bad = missing + stale
@@ -58,7 +57,7 @@ def junction_english():
 
 
 def main():
-    draft = True if "--draft" in sys.argv[1:] else "missing" if C.DRAFT else False   # 英文按语第 2 批补齐以前，缺译处暂显中文
+    draft = "--draft" in sys.argv[1:]
     junction_english()
     geo = json.loads((C.BUILD / "geo.json").read_text(encoding="utf8"))
     data = json.loads((C.BUILD / "data.json").read_text(encoding="utf8"))

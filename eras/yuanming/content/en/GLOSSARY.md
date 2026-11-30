@@ -9,7 +9,7 @@
 1. **说真话**：英文只翻译中文已有的内容，不增不减；中文本身有误时先改中文，再改英文（并运行 `python tools/i18n.py lock`）。
 2. **通俗写法，全图统一**：采用英文读者最常见的写法（Genghis Khan、Kublai、Hulagu、Kyiv、Bukhara），不用学术转写（Činggis Qa'an、Qubilai）。
 3. **地名用当时当地的名称**：中国及汉字文化圈的地名用汉语拼音转写中文古名；汉字圈以外的地名用当地当时名称的通行英文写法，而不是把中文译音再转回拼音（八剌沙衮 → Balasagun，不写 Balashagun；亦的勒河 → Itil）。
-4. **今地/今名**用今天的通行英文名和行政区（Kaifeng, Henan；Şanlıurfa, Turkey）。行政区划变了中英文一起改（越南 2025 年 7 月并省：广南并入岘港、平定并入嘉莱、广平并入广治、永福并入富寿、宁顺并入庆和、南定并入宁平）。
+4. **今地/今名**用今天的通行英文名和行政区（Kaifeng, Henan；Şanlıurfa, Turkey）。行政区划变了中英文一起改（越南 2025 年 7 月并省：广南并入岘港、平定并入嘉莱、广平并入广治、永福并入富寿、宁顺并入庆和、南定并入宁平、富安并入多乐）。
 5. **地图注记不加中文里没有的消歧义**：同音的不同地名（郁水、淯水都作 Yu River）照写，靠位置和悬停里的汉字区分；中文自带的区别字样照译（洛水（北）→ Northern Luo River）。“今地 / 今名”一栏是给英文读者定位用的，英文同名时可括注地区（Min River (Fujian)），英文读者更熟悉另一通行名时可括注（Nu River (Salween)）。
 6. **政权全称可括注英文通行的别称**（Western Liao (Qara Khitai)、Gusiluo (Tsongkha)），地图短名不括注。
 7. 英文界面里，地图注记只显示英文；悬停说明、索引、对照表、年表在英文名后附注汉字原名。
@@ -108,3 +108,22 @@
 - **安纳托利亚的贝伊国**：Beylik of X（Beylik of Karaman），地图短名只写专名（Karaman）；奥斯曼 Ottomans。
 - **与他卷共用的山川**：英文用全局统一后的写法（`global/corrections.md` 宋元卷「山川」各行，如 Ob River、Ravi River、Yarlung Zangbo River、Mapam Yumco、Lake Alakol），与宋元卷源文件里的写法不同；宋元卷页面已经按统一后的写法显示。本卷若照宋元卷源文件写，全局多数票会翻过来，民国卷等卷的页面跟着变。同名湖泊、沙地同理（鄱阳湖 Poyang Lake、毛乌素沙地 Mu Us Sandy Land）。全局只统一古名一栏（old），今名一栏各卷自定，本卷取与古名一致。
 - **人名、地名同宋元卷**：忻都 Hindu（蒙古将领，不作 Xindu）；西京（平壤，1290 年还高丽后） Seogyeong；加利奇作为政权写 Galicia（同 Galicia–Volhynia），城名写 Halych。
+
+## 九、明代（第 8 步第 2 批起）
+
+- **两京十三布政司**：布政司作 Province（山东 Shandong Province、湖广 Huguang Province、交趾 Jiaozhi Province），地图短名只写专名；北直隶 Northern Zhili、南直隶 Southern Zhili，直隶 Zhili，直隶（京师） Zhili (capital region)。
+- **都司、卫所**（照 Hucker 的译法）：都指挥使司 Regional Military Commission（万全都司 Wanquan Regional Military Commission），行都司 Branch Regional Military Commission（陕西行都司 Shaanxi Branch Regional Military Commission，地图短名 Shaanxi Branch Commission），明初的都卫自拟作 Regional Command（定辽都卫 Dingliao Regional Command）；卫 Guard（宁夏卫 Ningxia Guard、哈密卫 Hami Guard、平海卫 Pinghai Guard），关西七卫 Seven Guards West of the Pass，兀良哈三卫 Three Uriankhai Guards；宣慰司 Pacification Commission（旧港宣慰司 Palembang Pacification Commission）。辽东都司中文只写「辽东」，英文同样只写 Liaodong。交趾布政司照汉文拼作 Jiaozhi Province，境内城名照越南语写（东关 Đông Quan、东京 Đông Kinh）。
+- **县**作 County，单音节专名也分写（虹县 Hong County、成县 Cheng County），同宋元卷源文件。
+- **关隘**：关 Pass（山海关 Shanhai Pass、居庸关 Juyong Pass），口为关隘的也作 Pass（喜峰口 Xifeng Pass、独石口 Dushi Pass、杀虎口 Shahu Pass、冷口 Leng Pass）；已成城名或专名的照拼 -kou（张家口 Zhangjiakou；宋元卷起的古北口 Gubeikou）。今地一栏：今天是行政区、乡镇名的连写（Shanhaiguan, Qinhuangdao, Hebei；Daomaguan, Tang County, Hebei；Dushikou, Chicheng, Hebei），只是关址的仍写 X Pass（Juyong Pass, Yanqing, Beijing）。
+- **九边与长城**：九边作 Nine Border Garrisons（视野名、按语同）；长城条目带镇名作 Great Wall of X Garrison（蓟镇长城 Great Wall of Ji Garrison）；边墙条目不译「镇」，作 X Frontier Wall（辽东镇边墙 Liaodong Frontier Wall、延绥镇边墙 Yansui Frontier Wall）；内长城 Inner Great Wall。
+- **皇帝称呼**：用年号称皇帝作 the X Emperor（the Yongle Emperor、the Zhengde Emperor；句首、标题首字母大写 The），不单用年号当人名（不写 Yongle's、Death of Yongle）；中文用庙号的照译 Emperor X（英宗 Emperor Yingzong）。北征 northern expedition。称王 becomes King of X（同元代条目「称吴王」）。
+- **年号**：Hongwu 5；同时并行的几个年号写在一对括号里，以分号隔开（Chongzhen 17 (Qing Shunzhi 1; Great Shun Yongchang 1)）；按月的节点在年号后加月序（Chongzhen 17, 3rd month）。
+- **战役称谓**：之役作 campaign（宁夏之役 Ningxia campaign、麓川之役 Luchuan campaigns），之变作 Incident，英文已有通行名称或按性质另译的照用（土木之变 Tumu Crisis、夺门之变 Duomen Coup、壬寅宫变 Renyin Palace Plot、双屿港之役 Raid on Shuangyu；庚戌之变 Gengxu Incident、己巳之变 Jisi Incident）；战役条目照战役写（土木堡之战 Battle of Tumu Fortress）；缩称加连字符的照通行写法（沈辽之战 Battle of Shen-Liao、宁锦之战 Battle of Ning-Jin、松锦之战 Battle of Song-Jin）；英文通行名称是 Fall / Capture / Siege 的照用（君士坦丁堡之战 Fall of Constantinople、满剌加之战 Capture of Malacca、开封之战 Siege of Kaifeng）；第一次、第二次帕尼帕特之战作 First / Second Battle of Panipat。拼写照宋元卷用美式（Defense of Beijing）。
+- **明末诸政权**：后金 Later Jin，清 Qing，大顺 Great Shun，大西 Great Xi，南明 Southern Ming；鞑靼（明人对东部蒙古的称呼） Tatars，瓦剌、卫拉特 Oirats；倭寇 wokou（行文小写，注记 Wokou）；建州女真 Jianzhou Jurchens、海西女真 Haixi Jurchens、野人女真 Wild Jurchens。
+- **人名**：满洲人名用通行英文写法（Nurhaci、Hong Taiji、Daišan、Dorgon）；日本人名用平文式、姓在前（Konishi Yukinaga、Tokugawa Ieyasu）；朝鲜人名用新罗马字，李、朴等姓氏照惯用写法（Yi Sun-sin，不作 I Sun-sin），国王作 King Injo；越南人名保留声调符号（Lê Lợi、Mạc Đăng Dung）；缅甸、泰国君主用通行英文写法（Bayinnaung、Naresuan）。
+- **东南亚、南亚**：阮主 Nguyễn lords，广南（阮主） Nguyễn lords (Quảng Nam)；莫朝 Mạc dynasty；诸苏丹国作 X Sultanate（Bijapur Sultanate、Malacca Sultanate），地图短名只写专名；麓川作为政权（单位名、交战结果）作 Möng Mao (Luchuan)、短名 Möng Mao，作为城名作 Luchuan，战役名照中文作 Luchuan campaigns；掸邦诸土司用掸语通行名（木邦 Hsenwi、孟养 Mong Yang、孟密 Mong Mit、孟艮 Kengtung）。
+- **琉球三山**：山南 Nanzan、山北 Hokuzan、中山 Chūzan（日文通行写法）。
+- **当时通行的他语名**：中文没有而英文添加的别名一般不加（波若尼 Bratislava (Pozsony)，不写 Pressburg）；盛京照当时的满语名与英文通行写法作 Mukden (Shengjing)，路线点也作 Mukden。奢安中文只有两姓，英文作 She–An rebels，按语说明。
+- **括注公历**：农历十二月落在次年一月、英文又通称次年的（伊凡四世加冕、塔利科塔之战、诺沙莱之战、华县大地震、满剌加之围），时间一栏括注公历月份：12th month, 1564 (January 1565)。
+- **全卷统一的写法（第 2 批英文核查定）**：留都 auxiliary capital；泰定帝 the Taiding Emperor（年号称帝，同明代 the X Emperor）；安南都统使司 Annam Military Commission；红夷大炮 hongyi cannon；副总兵 vice regional commander；都指挥同知 vice regional military commissioner；兴献王 Prince Xian of Xing；阿拉丁·卡尔吉 Ala al-Din Khalji；和世㻋 Kusala；索南嘉措 Sonam Gyatso；五世达赖 the Fifth Dalai Lama；漕粮 tax grain；之变作 Incident（天历之变 Tianli Incident）；泰人诸国（兰纳、澜沧）作 Tai，不作 Thai；“节点”在英文里作 snapshot。
+- **虚岁**：英文照中文写虚岁（the six-year-old Fulin），不换算周岁。

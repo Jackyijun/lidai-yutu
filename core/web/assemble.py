@@ -120,8 +120,9 @@ def tokens(b):
     cnt = Counter(base)
     out, seen = [], defaultdict(int)
     pkey = {p["key"]: p["gid"] for p in pols}
-    for o, t in zip(b["items"], base):
+    for k, (o, t) in enumerate(zip(b["items"], base)):
         if cnt[t] > 1:
+            alias.setdefault(t, f"i:{k}")     # 后来才重名的：原来不带 @ 的写法照旧指到第一条（元明卷第 2 批）
             st = o.get("st")
             sg = pols[st]["gid"] if isinstance(st, int) and 0 <= st < len(pols) else pkey.get(st)
             y = item_year(o)
@@ -137,6 +138,24 @@ def tokens(b):
             for _, g2 in g[1:]:
                 alias.setdefault("place:" + g2, f"s:{k}")
     return {"u": u, "s": s, "i": out}, alias
+
+
+def place_alias(gids, alias):
+    """两个已发布的地点组连成一处时丢掉的 ID（global/decisions.toml [places.alias]，记在 places.jsonl 的 alias）：
+    地点 place:<旧 ID> 与以它为全局 ID 的条目（capital:<旧 ID>、capital:<旧 ID>@…）都指到现在那一处"""
+    pa = {}
+    with open(ROOT / "global" / "places.jsonl", encoding="utf-8") as f:
+        for line in f:
+            r = json.loads(line)
+            if r.get("alias"):
+                pa[r["id"]] = r["alias"]
+    toks = [(tok, f"{t}:{k}") for t in ("s", "i") for k, tok in enumerate(gids[t]) if tok] + list(alias.items())
+    for tok, key in toks:                 # 各卷自己的标识与已有的别名（春秋、战国的都城另以 place:<ID> 指到条目）都照办
+        c, _, rest = tok.partition(":")
+        for g, olds in pa.items():
+            if rest == g or rest.startswith(g + "@") or (rest.startswith(g + ".") and rest[len(g) + 1:].isdigit()):
+                for old in olds:
+                    alias.setdefault(f"{c}:{old}{rest[len(g):]}", key)
 
 
 def shorts(b, G):
@@ -164,6 +183,7 @@ def render(slug, b):
     geo.apply(slug, G)
     light = " ".join(f"--u-{i}:{c[0]};" for i, c in enumerate(colors))     # 疆域色写成 --u-<序号>
     dark = " ".join(f"--u-{i}:{c[1]};" for i, c in enumerate(colors))
+    place_alias(gids, alias)
     t = t.replace("__GIDS__", dumps(gids)).replace("__ALIAS__", dumps(alias))
     t = t.replace("__UCSS_LIGHT__", light).replace("__UCSS_DARK__", dark)
     t = t.replace("__GEO__", dumps(G)).replace("__DATA__", dumps(D))

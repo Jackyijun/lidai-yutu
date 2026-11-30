@@ -157,7 +157,7 @@ def item_to_v1(it, clock, slug):
     if "yrs" in it:
         if all(isinstance(v, int) for ab in it["yrs"] for v in ab):
             out["spans"] = [clock.span(a, b) for a, b in it["yrs"]]
-        else:                            # 两晋、隋唐的为都年段带小数（年中迁都）：换算后另存原值
+        else:                            # 两晋、隋唐的为都年段带小数（年中迁都），元明卷的整数年第 1 段换成「年 + 0.999」：换算后另存原值
             out["spans"] = [[round(a * 12, 3), round(b * 12, 3)] for a, b in it["yrs"]]
             out["_yrs"] = it["yrs"]
     if "y0" in it and ("y1" in it or it.get("c") in ("capital", "people", "region", "jun")):
@@ -383,6 +383,8 @@ def node_from_v1(n, form, pool, inline, monthly=False):
         sn.update(y=n["t"] // 12, m=n["t"] % 12 + 1, t=n["title"])
     elif monthly:
         sn.update(y=n["t"], tp=n["tp"], t=n["title"])
+    elif n["tp"] == "m":                 # 按年分节点的卷里个别按月的节点（元明卷 1644 年三月）
+        sn.update(y=n["t"] // 12, m=n["t"] % 12 + 1, t=n["title"])
     else:
         sn.update(y=(n["t"] - 11) // 12, t=n["title"])
     sn["d"], sn["era"] = n["desc"], n["era"]

@@ -4,7 +4,6 @@
   python run.py               底图缺失则下载 → 底图与归属（build/geo.json、data.json）→ 汇编 source.json
   python run.py --html        跳过底图与归属，只重新汇编（只改了英文译文时用）
   python run.py --draft       英文有缺译或过期时也照常汇编（缺译处显示中文）；默认会报错停下
-                              （第 2 批补齐英文按语以前 src/config.py 的 DRAFT = True：缺译不报错，过期照常报错）
 
 疆域由统一疆域引擎推算（单仓根目录 python run.py yuanming），本卷不自己算疆域、配色、出页面。
 归属点与 1279 年衔接节点的归属读宋元卷（eras/songyuan/content/seeds.txt、source.json），宋元卷要先构建过。
