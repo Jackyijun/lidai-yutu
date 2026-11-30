@@ -1,0 +1,489 @@
+{
+ "明": {
+  "n": "Ming"
+ },
+ "奥斯曼": {
+  "n": "Ottomans"
+ },
+ "格鲁吉亚": {
+  "n": "Kingdom of Georgia",
+  "s": "Georgia"
+ },
+ "毗奢耶那伽罗": {
+  "n": "Vijayanagara"
+ },
+ "俱蓝": {
+  "n": "Kollam (Venad)",
+  "s": "Kollam"
+ },
+ "泥婆罗": {
+  "n": "Nepal"
+ },
+ "日本": {
+  "n": "Japan"
+ },
+ "大越": {
+  "n": "Đại Việt (Jiaozhi)",
+  "s": "Đại Việt"
+ },
+ "占城": {
+  "n": "Champa"
+ },
+ "真腊": {
+  "n": "Khmer Empire (Angkor)",
+  "s": "Khmer"
+ },
+ "阿瑜陀耶": {
+  "n": "Ayutthaya"
+ },
+ "兰纳": {
+  "n": "Lan Na"
+ },
+ "澜沧": {
+  "n": "Lan Xang"
+ },
+ "单马令": {
+  "n": "Tambralinga"
+ },
+ "渤泥": {
+  "n": "Brunei"
+ },
+ "北直隶": {
+  "n": "Northern Zhili"
+ },
+ "南直隶": {
+  "n": "Southern Zhili"
+ },
+ "山东": {
+  "n": "Shandong Province",
+  "s": "Shandong"
+ },
+ "山西": {
+  "n": "Shanxi Province",
+  "s": "Shanxi"
+ },
+ "河南": {
+  "n": "Henan Province",
+  "s": "Henan"
+ },
+ "四川布政司": {
+  "n": "Sichuan Province",
+  "s": "Sichuan"
+ },
+ "湖广布政司": {
+  "n": "Huguang Province",
+  "s": "Huguang"
+ },
+ "浙江": {
+  "n": "Zhejiang Province",
+  "s": "Zhejiang"
+ },
+ "江西布政司": {
+  "n": "Jiangxi Province",
+  "s": "Jiangxi"
+ },
+ "福建": {
+  "n": "Fujian Province",
+  "s": "Fujian"
+ },
+ "广东": {
+  "n": "Guangdong Province",
+  "s": "Guangdong"
+ },
+ "广西": {
+  "n": "Guangxi Province",
+  "s": "Guangxi"
+ },
+ "云南布政司": {
+  "n": "Yunnan Province",
+  "s": "Yunnan"
+ },
+ "贵州": {
+  "n": "Guizhou Province",
+  "s": "Guizhou"
+ },
+ "四川行都司": {
+  "n": "Sichuan Branch Regional Military Commission",
+  "s": "Sichuan Branch Commission"
+ },
+ "奴儿干都司": {
+  "n": "Nurgan Regional Military Commission",
+  "s": "Nurgan"
+ },
+ "滇西南": {
+  "n": "Pacification Commissions of Southwest Yunnan",
+  "s": "Southwest Yunnan commissions"
+ },
+ "清": {
+  "n": "Qing"
+ },
+ "漠南蒙古": {
+  "n": "Mongols south of the Gobi",
+  "s": "Southern Mongols"
+ },
+ "大顺": {
+  "n": "Great Shun"
+ },
+ "大西": {
+  "n": "Great Xi"
+ },
+ "喀尔喀": {
+  "n": "Khalkha"
+ },
+ "准噶尔": {
+  "n": "Dzungars"
+ },
+ "和硕特": {
+  "n": "Khoshuts"
+ },
+ "土尔扈特": {
+  "n": "Torghuts"
+ },
+ "吐鲁番": {
+  "n": "Turpan"
+ },
+ "叶尔羌": {
+  "n": "Yarkand Khanate",
+  "s": "Yarkand"
+ },
+ "哈萨克": {
+  "n": "Kazakh Khanate",
+  "s": "Kazakhs"
+ },
+ "昔班尼": {
+  "n": "Khanate of Bukhara (Shaybanids)",
+  "s": "Bukhara"
+ },
+ "希瓦": {
+  "n": "Khanate of Khiva",
+  "s": "Khiva"
+ },
+ "诺盖": {
+  "n": "Nogai Horde",
+  "s": "Nogais"
+ },
+ "萨法维": {
+  "n": "Safavids"
+ },
+ "俄国": {
+  "n": "Russia"
+ },
+ "西班牙": {
+  "n": "Spain"
+ },
+ "葡萄牙": {
+  "n": "Portugal"
+ },
+ "荷兰": {
+  "n": "Dutch Republic",
+  "s": "Dutch"
+ },
+ "莫卧儿": {
+  "n": "Mughal Empire",
+  "s": "Mughals"
+ },
+ "梅瓦尔": {
+  "n": "Mewar"
+ },
+ "比贾布尔": {
+  "n": "Bijapur Sultanate",
+  "s": "Bijapur"
+ },
+ "戈尔康达": {
+  "n": "Golconda Sultanate",
+  "s": "Golconda"
+ },
+ "古里": {
+  "n": "Calicut"
+ },
+ "柯枝": {
+  "n": "Cochin"
+ },
+ "康提": {
+  "n": "Kingdom of Kandy",
+  "s": "Kandy"
+ },
+ "东吁": {
+  "n": "Toungoo"
+ },
+ "阿拉干": {
+  "n": "Arakan (Mrauk U)",
+  "s": "Arakan"
+ },
+ "柔佛": {
+  "n": "Johor Sultanate",
+  "s": "Johor"
+ },
+ "亚齐": {
+  "n": "Aceh Sultanate",
+  "s": "Aceh"
+ },
+ "万丹": {
+  "n": "Banten Sultanate",
+  "s": "Banten"
+ },
+ "马打蓝": {
+  "n": "Mataram Sultanate",
+  "s": "Mataram"
+ },
+ "莫朝": {
+  "n": "Mạc dynasty"
+ },
+ "广南": {
+  "n": "Nguyễn lords (Quảng Nam)",
+  "s": "Nguyễn lords"
+ },
+ "苏禄": {
+  "n": "Sulu Sultanate",
+  "s": "Sulu"
+ },
+ "米南加保": {
+  "n": "Minangkabau (Pagaruyung)",
+  "s": "Minangkabau"
+ },
+ "朝鲜": {
+  "n": "Joseon"
+ },
+ "琉球": {
+  "n": "Ryukyu Kingdom",
+  "s": "Ryukyu"
+ },
+ "陕西布政司": {
+  "n": "Shaanxi Province",
+  "s": "Shaanxi"
+ },
+ "甘肃": {
+  "n": "Gansu Province",
+  "s": "Gansu"
+ },
+ "安徽": {
+  "n": "Anhui Province",
+  "s": "Anhui"
+ },
+ "湖南": {
+  "n": "Hunan Province",
+  "s": "Hunan"
+ },
+ "盛京": {
+  "n": "Shengjing (Mukden)",
+  "s": "Shengjing"
+ },
+ "吉林": {
+  "n": "Jilin"
+ },
+ "黑龙江": {
+  "n": "Heilongjiang"
+ },
+ "西藏": {
+  "n": "Tibet"
+ },
+ "青海": {
+  "n": "Kokonor (Qinghai)",
+  "s": "Kokonor"
+ },
+ "新疆": {
+  "n": "Xinjiang"
+ },
+ "哈密": {
+  "n": "Hami Muslims",
+  "s": "Hami"
+ },
+ "鲁监国": {
+  "n": "Lu regency"
+ },
+ "夔东十三家": {
+  "n": "Thirteen Kuidong Bands",
+  "s": "Kuidong Bands"
+ },
+ "明郑": {
+  "n": "Ming Zheng"
+ },
+ "吴周": {
+  "n": "Zhou (Wu Sangui)",
+  "s": "Zhou"
+ },
+ "王辅臣": {
+  "n": "Wang Fuchen"
+ },
+ "耿精忠": {
+  "n": "Prince Jingnan (Geng Jingzhong)",
+  "s": "Geng Jingzhong"
+ },
+ "大玉兹": {
+  "n": "Kazakh Senior Horde",
+  "s": "Senior Horde"
+ },
+ "中玉兹": {
+  "n": "Kazakh Middle Horde",
+  "s": "Middle Horde"
+ },
+ "小玉兹": {
+  "n": "Kazakh Junior Horde",
+  "s": "Junior Horde"
+ },
+ "布鲁特": {
+  "n": "Burut (Kyrgyz)",
+  "s": "Kyrgyz"
+ },
+ "浩罕": {
+  "n": "Khanate of Kokand",
+  "s": "Kokand"
+ },
+ "霍塔基": {
+  "n": "Hotak dynasty",
+  "s": "Hotaks"
+ },
+ "阿布达里": {
+  "n": "Abdalis (Herat)",
+  "s": "Abdalis"
+ },
+ "阿夫沙尔": {
+  "n": "Afsharid dynasty",
+  "s": "Afsharids"
+ },
+ "赞德": {
+  "n": "Zand dynasty",
+  "s": "Zands"
+ },
+ "恺加": {
+  "n": "Qajar dynasty",
+  "s": "Qajars"
+ },
+ "外高加索诸汗国": {
+  "n": "Transcaucasian khanates"
+ },
+ "卡特利": {
+  "n": "Kingdom of Kartli–Kakheti",
+  "s": "Kartli–Kakheti"
+ },
+ "埃及": {
+  "n": "Egypt (Muhammad Ali)",
+  "s": "Egypt"
+ },
+ "沙特": {
+  "n": "Saudis (Emirate of Diriyah)",
+  "s": "Saudis"
+ },
+ "也门": {
+  "n": "Yemen (Qasimid Imamate)",
+  "s": "Yemen"
+ },
+ "阿曼": {
+  "n": "Oman"
+ },
+ "马拉塔": {
+  "n": "Marathas"
+ },
+ "马拉塔诸邦": {
+  "n": "Maratha states"
+ },
+ "拉其普特诸邦": {
+  "n": "Rajput states"
+ },
+ "海得拉巴": {
+  "n": "Hyderabad (Nizam)",
+  "s": "Hyderabad"
+ },
+ "奥德": {
+  "n": "Awadh"
+ },
+ "孟加拉": {
+  "n": "Bengal"
+ },
+ "卡纳蒂克": {
+  "n": "Carnatic (Arcot)",
+  "s": "Carnatic"
+ },
+ "迈索尔": {
+  "n": "Mysore"
+ },
+ "马杜赖": {
+  "n": "Madurai Nayaks",
+  "s": "Madurai"
+ },
+ "坦焦尔": {
+  "n": "Thanjavur"
+ },
+ "锡克": {
+  "n": "Sikh misls",
+  "s": "Sikhs"
+ },
+ "阿富汗": {
+  "n": "Afghanistan (Durrani Empire)",
+  "s": "Afghanistan"
+ },
+ "赫拉特": {
+  "n": "Herat (Sadozais)",
+  "s": "Herat"
+ },
+ "卡拉特": {
+  "n": "Khanate of Kalat",
+  "s": "Kalat"
+ },
+ "信德": {
+  "n": "Sindh (Talpurs)",
+  "s": "Sindh"
+ },
+ "廓尔喀": {
+  "n": "Gorkha"
+ },
+ "不丹": {
+  "n": "Bhutan"
+ },
+ "阿霍姆": {
+  "n": "Ahom (Assam)",
+  "s": "Ahom"
+ },
+ "曼尼普尔": {
+  "n": "Manipur"
+ },
+ "英国": {
+  "n": "Britain"
+ },
+ "法国": {
+  "n": "France"
+ },
+ "西山": {
+  "n": "Tây Sơn dynasty",
+  "s": "Tây Sơn"
+ },
+ "越南": {
+  "n": "Việt Nam (Nguyễn dynasty)",
+  "s": "Việt Nam"
+ },
+ "河仙": {
+  "n": "Hà Tiên (Mạc family)",
+  "s": "Hà Tiên"
+ },
+ "暹罗": {
+  "n": "Siam"
+ },
+ "琅勃拉邦": {
+  "n": "Luang Prabang"
+ },
+ "万象": {
+  "n": "Vientiane"
+ },
+ "占巴塞": {
+  "n": "Champasak"
+ },
+ "贡榜": {
+  "n": "Konbaung"
+ },
+ "吉打": {
+  "n": "Kedah"
+ },
+ "霹雳": {
+  "n": "Perak"
+ },
+ "日惹": {
+  "n": "Yogyakarta"
+ },
+ "兰芳": {
+  "n": "Lanfang Kongsi",
+  "s": "Lanfang"
+ },
+ "拉达克": {
+  "n": "Ladakh"
+ }
+}

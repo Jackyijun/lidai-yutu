@@ -1,0 +1,2742 @@
+{
+ "river:大金沙江": {
+  "mod": "Irrawaddy",
+  "old": "Great Jinsha River"
+ },
+ "river:汾河": {
+  "mod": "Fen River",
+  "old": "Fen River"
+ },
+ "river:克鲁伦河": {
+  "mod": "Kherlen River",
+  "old": "Kherlen River"
+ },
+ "river:沱江": {
+  "mod": "Tuo River",
+  "old": "Tuo River"
+ },
+ "river:拉维河": {
+  "old": "Ravi River",
+  "mod": "Ravi River"
+ },
+ "river:图们江": {
+  "old": "Tumen River",
+  "mod": "Tumen River"
+ },
+ "river:乌拉尔河": {
+  "mod": "Ural River",
+  "old": "Ural River"
+ },
+ "river:鄂毕河": {
+  "old": "Ob River",
+  "mod": "Ob River"
+ },
+ "river:底格里斯河": {
+  "old": "Tigris",
+  "mod": "Tigris"
+ },
+ "river:怒江": {
+  "old": "Nu River",
+  "mod": "Nu River (Salween)"
+ },
+ "river:通天河": {
+  "mod": "Tongtian River",
+  "old": "Tongtian River"
+ },
+ "river:红水河": {
+  "old": "Hongshui River",
+  "mod": "Hongshui River"
+ },
+ "river:浔江": {
+  "mod": "Xun River",
+  "old": "Xun River"
+ },
+ "river:金沙江": {
+  "mod": "Jinsha River",
+  "old": "Jinsha River"
+ },
+ "river:锡尔河": {
+  "mod": "Syr Darya",
+  "old": "Syr Darya"
+ },
+ "river:托博尔河": {
+  "old": "Tobol River",
+  "mod": "Tobol River"
+ },
+ "river:长江": {
+  "mod": "Yangtze River",
+  "old": "Yangtze River"
+ },
+ "river:阿姆河": {
+  "mod": "Panj (upper Amu Darya)",
+  "old": "Amu Darya"
+ },
+ "river:约旦河": {
+  "old": "Jordan River",
+  "mod": "Jordan River"
+ },
+ "river:叶尔羌河": {
+  "old": "Yarkant River",
+  "mod": "Yarkant River"
+ },
+ "river:辽河": {
+  "mod": "Liao River",
+  "old": "Liao River"
+ },
+ "river:沅江": {
+  "mod": "Yuan River",
+  "old": "Yuan River"
+ },
+ "river:萨特莱杰河": {
+  "old": "Sutlej River",
+  "mod": "Sutlej River"
+ },
+ "river:伊德尔河": {
+  "mod": "Ider River",
+  "old": "Ider River"
+ },
+ "river:汉水": {
+  "old": "Han River",
+  "mod": "Han River"
+ },
+ "river:赣江": {
+  "mod": "Gan River",
+  "old": "Gan River"
+ },
+ "river:色楞格河": {
+  "mod": "Selenge River",
+  "old": "Selenge River"
+ },
+ "river:额尔齐斯河": {
+  "mod": "Irtysh River",
+  "old": "Irtysh River"
+ },
+ "river:赫尔曼德河": {
+  "old": "Helmand River",
+  "mod": "Helmand River"
+ },
+ "river:富良江": {
+  "old": "Phú Lương River",
+  "mod": "Red River"
+ },
+ "river:亚穆纳河": {
+  "mod": "Yamuna River",
+  "old": "Jumna River"
+ },
+ "river:大渡河": {
+  "old": "Dadu River",
+  "mod": "Dadu River"
+ },
+ "river:西拉木伦河": {
+  "mod": "Xar Moron River",
+  "old": "Xar Moron River"
+ },
+ "river:杰纳布河": {
+  "old": "Chenab River",
+  "mod": "Chenab River"
+ },
+ "river:孔雀河": {
+  "old": "Kongque River",
+  "mod": "Kongque River"
+ },
+ "river:塔里木河": {
+  "old": "Tarim River",
+  "mod": "Tarim River"
+ },
+ "river:松花江": {
+  "mod": "Songhua River",
+  "old": "Songhua River"
+ },
+ "river:岷江": {
+  "old": "Min River",
+  "mod": "Min River (Sichuan)"
+ },
+ "river:杰赫勒姆河": {
+  "old": "Jhelum River",
+  "mod": "Jhelum River"
+ },
+ "river:澜沧江": {
+  "mod": "Lancang River",
+  "old": "Lancang River"
+ },
+ "river:伊犁河": {
+  "mod": "Ili River",
+  "old": "Ili River"
+ },
+ "river:桑干河": {
+  "old": "Sanggan River",
+  "mod": "Sanggan River"
+ },
+ "river:雅鲁藏布江": {
+  "old": "Yarlung Zangbo River",
+  "mod": "Yarlung Zangbo River"
+ },
+ "river:乌江": {
+  "mod": "Wu River",
+  "old": "Wu River"
+ },
+ "river:湘江": {
+  "mod": "Xiang River",
+  "old": "Xiang River"
+ },
+ "river:淮河": {
+  "mod": "Huai River",
+  "old": "Huai River"
+ },
+ "river:湄公河": {
+  "old": "Mekong",
+  "mod": "Mekong"
+ },
+ "river:闽江": {
+  "old": "Min River",
+  "mod": "Min River (Fujian)"
+ },
+ "river:克孜勒河": {
+  "mod": "Kızılırmak",
+  "old": "Kızılırmak"
+ },
+ "river:伊希姆河": {
+  "old": "Ishim River",
+  "mod": "Ishim River"
+ },
+ "river:嘉陵江": {
+  "old": "Jialing River",
+  "mod": "Jialing River"
+ },
+ "river:东江": {
+  "mod": "Dong River",
+  "old": "Dong River"
+ },
+ "river:雅砻江": {
+  "mod": "Yalong River",
+  "old": "Yalong River"
+ },
+ "river:右江": {
+  "old": "You River",
+  "mod": "You River"
+ },
+ "river:北江": {
+  "mod": "Bei River",
+  "old": "Bei River"
+ },
+ "river:乌苏里江": {
+  "old": "Ussuri",
+  "mod": "Ussuri"
+ },
+ "river:恒河": {
+  "old": "Ganges",
+  "mod": "Ganges"
+ },
+ "river:印度河": {
+  "mod": "Indus River",
+  "old": "Indus River"
+ },
+ "river:永定河": {
+  "mod": "Yongding River",
+  "old": "Yongding River"
+ },
+ "river:汉江": {
+  "old": "Han River",
+  "mod": "Han River (Korea)"
+ },
+ "river:幼发拉底河": {
+  "old": "Euphrates",
+  "mod": "Euphrates"
+ },
+ "river:河": {
+  "old": "Yellow River",
+  "mod": "Yellow River"
+ },
+ "river:比亚斯河": {
+  "old": "Beas River",
+  "mod": "Beas River"
+ },
+ "river:鸭绿江": {
+  "mod": "Yalu River",
+  "old": "Yalu River"
+ },
+ "river:黑龙江": {
+  "mod": "Heilong River",
+  "old": "Heilong River"
+ },
+ "river:卡尔黑河": {
+  "old": "Karkheh River",
+  "mod": "Karkheh River"
+ },
+ "river:黑水河": {
+  "old": "Black River",
+  "mod": "Đà River (Vietnam)"
+ },
+ "river:鄂嫩河": {
+  "mod": "Onon River",
+  "old": "Onon River"
+ },
+ "river:萨卡里亚河": {
+  "mod": "Sakarya River",
+  "old": "Sakarya River"
+ },
+ "river:库拉河": {
+  "old": "Kura",
+  "mod": "Kura"
+ },
+ "river:洛东江": {
+  "old": "Nakdong River",
+  "mod": "Nakdong River"
+ },
+ "river:左江": {
+  "old": "Zuo River",
+  "mod": "Zuo River"
+ },
+ "river:额尔古纳河": {
+  "mod": "Ergun River",
+  "old": "Ergun River"
+ },
+ "river:渭河": {
+  "mod": "Wei River",
+  "old": "Wei River"
+ },
+ "river:哈里河": {
+  "mod": "Hari River",
+  "old": "Hari River"
+ },
+ "river:玉龙喀什河": {
+  "mod": "Yurungkax River",
+  "old": "Yurungkax River"
+ },
+ "river:泽拉夫尚河": {
+  "mod": "Zeravshan River",
+  "old": "Zeravshan River"
+ },
+ "river:泾河": {
+  "mod": "Jing River",
+  "old": "Jing River"
+ },
+ "river:沁河": {
+  "mod": "Qin River",
+  "old": "Qin River"
+ },
+ "river:托什干河": {
+  "old": "Toxkan River",
+  "mod": "Toxkan River"
+ },
+ "river:漳河": {
+  "mod": "Zhang River",
+  "old": "Zhang River"
+ },
+ "river:鄂尔浑河": {
+  "mod": "Orkhon River",
+  "old": "Orkhon River"
+ },
+ "river:滦河": {
+  "old": "Luan River",
+  "mod": "Luan River"
+ },
+ "river:阿拉斯河": {
+  "old": "Aras River",
+  "mod": "Aras River"
+ },
+ "river:柳江": {
+  "mod": "Liu River",
+  "old": "Liu River"
+ },
+ "river:融江": {
+  "old": "Rong River",
+  "mod": "Rong River"
+ },
+ "river:嫩江": {
+  "mod": "Nen River",
+  "old": "Nen River"
+ },
+ "river:阿克苏河": {
+  "old": "Aksu River",
+  "mod": "Aksu River"
+ },
+ "river:阿拉伯河": {
+  "old": "Shatt al-Arab",
+  "mod": "Shatt al-Arab"
+ },
+ "river:丹江": {
+  "mod": "Dan River",
+  "old": "Dan River"
+ },
+ "river:黄河": {
+  "mod": "Yellow River",
+  "old": "Yellow River"
+ },
+ "river:大清河": {
+  "mod": "old Ji River / Daqing River (the Yellow River's present course in Shandong follows it)",
+  "old": "Daqing River"
+ },
+ "river:洛河": {
+  "mod": "Luo River",
+  "old": "Luo River"
+ },
+ "river:伊河": {
+  "mod": "Yi River",
+  "old": "Yi River"
+ },
+ "river:北洛河": {
+  "mod": "Beiluo River",
+  "old": "Beiluo River"
+ },
+ "river:无定河": {
+  "old": "Wuding River",
+  "mod": "Wuding River"
+ },
+ "river:汝河": {
+  "mod": "Ru River",
+  "old": "Ru River"
+ },
+ "river:颍河": {
+  "mod": "Ying River",
+  "old": "Ying River"
+ },
+ "river:泗河": {
+  "mod": "Si River (the old Si ran along today's Grand Canal)",
+  "old": "Si River"
+ },
+ "river:大汶河": {
+  "mod": "Dawen River",
+  "old": "Dawen River"
+ },
+ "river:滹沱河": {
+  "old": "Hutuo River",
+  "mod": "Hutuo River"
+ },
+ "river:白河": {
+  "mod": "Bai River",
+  "old": "Bai River"
+ },
+ "river:澧水": {
+  "old": "Li River",
+  "mod": "Li River (Hunan)"
+ },
+ "river:资水": {
+  "old": "Zi River",
+  "mod": "Zi River"
+ },
+ "river:钱塘江": {
+  "mod": "Qiantang River",
+  "old": "Qiantang River"
+ },
+ "river:漓江": {
+  "mod": "Li River (Guangxi)",
+  "old": "Li River (Guangxi)"
+ },
+ "river:湟水": {
+  "old": "Huangshui",
+  "mod": "Huangshui"
+ },
+ "river:洮河": {
+  "mod": "Tao River",
+  "old": "Tao River"
+ },
+ "river:黑河": {
+  "mod": "Hei River (Ejin)",
+  "old": "Hei River (Ejin)"
+ },
+ "river:疏勒河": {
+  "old": "Shule River",
+  "mod": "Shule River"
+ },
+ "river:土拉河": {
+  "mod": "Tuul River",
+  "old": "Tuul River"
+ },
+ "river:楚河": {
+  "mod": "Chu River",
+  "old": "Chu River"
+ },
+ "river:塔拉斯河": {
+  "mod": "Talas River",
+  "old": "Talas River"
+ },
+ "river:穆尔加布河": {
+  "mod": "Murghab River",
+  "old": "Murghab River"
+ },
+ "river:喀布尔河": {
+  "old": "Kabul River",
+  "mod": "Kabul River"
+ },
+ "river:贝加尔湖": {
+  "mod": "Lake Baikal"
+ },
+ "river:库苏古尔湖": {
+  "old": "Lake Khövsgöl",
+  "mod": "Lake Khövsgöl"
+ },
+ "river:洞里萨湖": {
+  "old": "Tonlé Sap",
+  "mod": "Tonlé Sap"
+ },
+ "river:太湖": {
+  "old": "Lake Tai",
+  "mod": "Lake Tai"
+ },
+ "river:里海": {
+  "mod": "Namtso"
+ },
+ "river:鄱阳湖": {
+  "old": "Poyang Lake",
+  "mod": "Poyang Lake"
+ },
+ "river:色林错": {
+  "old": "Siling Co",
+  "mod": "Siling Co"
+ },
+ "river:哈尔乌苏湖": {
+  "old": "Khar-Us Lake",
+  "mod": "Khar-Us Lake"
+ },
+ "river:鄂陵湖": {
+  "old": "Ngoring Lake",
+  "mod": "Ngoring Lake"
+ },
+ "river:扎陵湖": {
+  "old": "Gyaring Lake",
+  "mod": "Gyaring Lake"
+ },
+ "river:玛旁雍错": {
+  "old": "Mapam Yumco",
+  "mod": "Mapam Yumco"
+ },
+ "river:羊卓雍错": {
+  "old": "Yamdrok Tso",
+  "mod": "Yamdrok Tso"
+ },
+ "river:巢湖": {
+  "old": "Chao Lake",
+  "mod": "Chao Lake"
+ },
+ "river:塞凡湖": {
+  "old": "Lake Sevan",
+  "mod": "Lake Sevan"
+ },
+ "river:微山湖": {
+  "old": "Weishan Lake",
+  "mod": "Weishan Lake (formed in Ming–Qing times)"
+ },
+ "river:琵琶湖": {
+  "old": "Lake Biwa",
+  "mod": "Lake Biwa"
+ },
+ "river:洞庭湖": {
+  "old": "Dongting Lake",
+  "mod": "Dongting Lake"
+ },
+ "river:艾比湖": {
+  "old": "Ebinur Lake",
+  "mod": "Ebinur Lake"
+ },
+ "river:斋桑泊": {
+  "old": "Lake Zaysan",
+  "mod": "Lake Zaysan"
+ },
+ "river:乌布苏湖": {
+  "old": "Uvs Lake",
+  "mod": "Uvs Lake"
+ },
+ "river:青海": {
+  "old": "Qinghai Lake",
+  "mod": "Qinghai Lake"
+ },
+ "river:死海": {
+  "old": "Dead Sea",
+  "mod": "Dead Sea"
+ },
+ "river:乌鲁米耶湖": {
+  "old": "Lake Urmia",
+  "mod": "Lake Urmia"
+ },
+ "river:阿拉湖": {
+  "old": "Lake Alakol",
+  "mod": "Lake Alakol"
+ },
+ "river:图兹湖": {
+  "old": "Lake Tuz",
+  "mod": "Lake Tuz (salt lake)"
+ },
+ "river:凡湖": {
+  "old": "Lake Van",
+  "mod": "Lake Van"
+ },
+ "river:巴塔伊赫沼泽": {
+  "old": "Batiha Marshes",
+  "mod": "Hammar Lake"
+ },
+ "river:田吉兹湖": {
+  "old": "Lake Tengiz",
+  "mod": "Lake Tengiz"
+ },
+ "river:咸海": {
+  "mod": "Aral Sea (old shoreline)",
+  "old": "Aral Sea"
+ },
+ "river:罗布淖尔": {
+  "old": "Lop Nur",
+  "mod": "Lop Nur"
+ },
+ "river:居延海": {
+  "old": "Juyan Lake",
+  "mod": "Ejin, Inner Mongolia"
+ },
+ "river:滇池": {
+  "old": "Lake Dian",
+  "mod": "Lake Dian"
+ },
+ "river:洱海": {
+  "old": "Erhai Lake",
+  "mod": "Erhai Lake"
+ },
+ "river:镜泊": {
+  "old": "Jingpo Lake",
+  "mod": "Jingpo Lake"
+ },
+ "canal:御河": {
+  "old": "Yu River",
+  "mod": "Wei River – South Canal – North Canal"
+ },
+ "canal:济州河": {
+  "old": "Jizhou Canal",
+  "mod": "Grand Canal, Jining–Liangshan section"
+ },
+ "canal:会通河": {
+  "old": "Huitong Canal",
+  "mod": "Grand Canal, Liangshan–Linqing section"
+ },
+ "canal:通惠河": {
+  "old": "Tonghui Canal",
+  "mod": "Tonghui Canal"
+ },
+ "canal:楚扬运河": {
+  "old": "Chu–Yang Canal",
+  "mod": "Liyun Canal"
+ },
+ "canal:浙西运河": {
+  "old": "Zhexi Canal",
+  "mod": "Jiangnan Canal"
+ },
+ "canal:浙东运河": {
+  "old": "Zhedong Canal",
+  "mod": "Zhedong Canal"
+ },
+ "canal:灵渠": {
+  "old": "Lingqu Canal",
+  "mod": "Lingqu Canal"
+ },
+ "canal:泇河": {
+  "old": "Jia Canal",
+  "mod": "Tai'erzhuang section of the Grand Canal, Shandong"
+ },
+ "range:终南山（秦岭）": {
+  "old": "Zhongnan Mountains (Qinling)",
+  "mod": "Qinling Mountains"
+ },
+ "range:巴山": {
+  "old": "Ba Mountains",
+  "mod": "Daba Mountains"
+ },
+ "range:太行山": {
+  "old": "Taihang Mountains",
+  "mod": "Taihang Mountains"
+ },
+ "range:吕梁山": {
+  "old": "Lüliang Mountains",
+  "mod": "Lüliang Mountains"
+ },
+ "range:中条山": {
+  "old": "Zhongtiao Mountains",
+  "mod": "Zhongtiao Mountains"
+ },
+ "range:恒山": {
+  "old": "Heng Mountains",
+  "mod": "Heng Mountains (Shanxi)"
+ },
+ "range:五台山": {
+  "old": "Mount Wutai",
+  "mod": "Mount Wutai"
+ },
+ "range:燕山": {
+  "old": "Yan Mountains",
+  "mod": "Yan Mountains"
+ },
+ "range:阴山": {
+  "old": "Yin Mountains",
+  "mod": "Yin Mountains (Daqing Mountains)"
+ },
+ "range:横山": {
+  "old": "Hengshan Range",
+  "mod": "Hengshan (Baiyu Mountains)"
+ },
+ "range:贺兰山": {
+  "old": "Helan Mountains",
+  "mod": "Helan Mountains"
+ },
+ "range:天都山": {
+  "old": "Tiandu Mountains",
+  "mod": "Nanhua Mountains"
+ },
+ "range:陇山": {
+  "old": "Long Mountains",
+  "mod": "Liupan Mountains"
+ },
+ "range:祁连山": {
+  "old": "Qilian Mountains",
+  "mod": "Qilian Mountains"
+ },
+ "range:阿尔金山": {
+  "old": "Altyn-Tagh",
+  "mod": "Altyn-Tagh"
+ },
+ "range:昆仑山": {
+  "old": "Kunlun Mountains",
+  "mod": "Kunlun Mountains"
+ },
+ "range:积石山": {
+  "old": "Jishi Mountains",
+  "mod": "Amne Machin"
+ },
+ "range:唐古拉山": {
+  "old": "Tanggula Mountains",
+  "mod": "Tanggula Mountains"
+ },
+ "range:冈底斯山": {
+  "old": "Gangdise Mountains",
+  "mod": "Gangdise and Nyenchen Tanglha ranges"
+ },
+ "range:雪山": {
+  "old": "Himalayas",
+  "mod": "Himalayas"
+ },
+ "range:葱岭": {
+  "old": "Pamirs",
+  "mod": "Pamirs"
+ },
+ "range:天山": {
+  "old": "Tian Shan",
+  "mod": "Tian Shan"
+ },
+ "range:杭爱山": {
+  "old": "Khangai Mountains",
+  "mod": "Khangai Mountains"
+ },
+ "range:大兴安岭": {
+  "old": "Greater Khingan",
+  "mod": "Greater Khingan"
+ },
+ "range:长白山": {
+  "old": "Changbai Mountains",
+  "mod": "Changbai Mountains"
+ },
+ "range:医巫闾山": {
+  "old": "Yiwulü Mountains",
+  "mod": "Yiwulü Mountains"
+ },
+ "range:泰山": {
+  "old": "Mount Tai",
+  "mod": "Mount Tai"
+ },
+ "range:华山": {
+  "old": "Mount Hua",
+  "mod": "Mount Hua"
+ },
+ "range:嵩山": {
+  "old": "Mount Song",
+  "mod": "Mount Song"
+ },
+ "range:伏牛山": {
+  "old": "Funiu Mountains",
+  "mod": "Funiu Mountains"
+ },
+ "range:大别山": {
+  "old": "Dabie Mountains",
+  "mod": "Dabie Mountains"
+ },
+ "range:巫山": {
+  "old": "Wu Mountains",
+  "mod": "Wu Mountains"
+ },
+ "range:武陵山": {
+  "old": "Wuling Mountains",
+  "mod": "Wuling Mountains"
+ },
+ "range:雪峰山": {
+  "old": "Xuefeng Mountains",
+  "mod": "Xuefeng Mountains"
+ },
+ "range:五岭": {
+  "old": "Five Ridges",
+  "mod": "Nanling Mountains"
+ },
+ "range:罗霄山": {
+  "old": "Luoxiao Mountains",
+  "mod": "Luoxiao Mountains"
+ },
+ "range:武夷山": {
+  "old": "Wuyi Mountains",
+  "mod": "Wuyi Mountains"
+ },
+ "range:仙霞岭": {
+  "old": "Xianxia Range",
+  "mod": "Xianxia Range"
+ },
+ "range:庐山": {
+  "old": "Mount Lu",
+  "mod": "Mount Lu"
+ },
+ "range:衡山": {
+  "old": "Mount Heng",
+  "mod": "Mount Heng (Hunan)"
+ },
+ "range:岷山": {
+  "old": "Min Mountains",
+  "mod": "Min Mountains"
+ },
+ "range:邛崃山": {
+  "old": "Qionglai Mountains",
+  "mod": "Qionglai Mountains"
+ },
+ "range:大雪山": {
+  "old": "Daxue Mountains",
+  "mod": "Daxue Mountains"
+ },
+ "range:点苍山": {
+  "old": "Diancang Mountains",
+  "mod": "Cang Mountains"
+ },
+ "range:哀牢山": {
+  "old": "Ailao Mountains",
+  "mod": "Ailao Mountains"
+ },
+ "range:兴都库什山": {
+  "old": "Hindu Kush",
+  "mod": "Hindu Kush"
+ },
+ "range:苏莱曼山": {
+  "old": "Sulaiman Mountains",
+  "mod": "Sulaiman Mountains"
+ },
+ "range:科佩特山": {
+  "old": "Kopet Dag",
+  "mod": "Kopet Dag"
+ },
+ "range:厄尔布尔士山": {
+  "old": "Alborz Mountains",
+  "mod": "Alborz Mountains"
+ },
+ "range:扎格罗斯山": {
+  "old": "Zagros Mountains",
+  "mod": "Zagros Mountains"
+ },
+ "range:托罗斯山": {
+  "old": "Taurus Mountains",
+  "mod": "Taurus Mountains"
+ },
+ "range:本都山": {
+  "old": "Pontic Mountains",
+  "mod": "Eastern Black Sea Mountains"
+ },
+ "range:大高加索山": {
+  "old": "Greater Caucasus",
+  "mod": "Greater Caucasus"
+ },
+ "range:小高加索山": {
+  "old": "Lesser Caucasus",
+  "mod": "Lesser Caucasus"
+ },
+ "range:黎巴嫩山": {
+  "old": "Mount Lebanon",
+  "mod": "Mount Lebanon range"
+ },
+ "range:汉志山地": {
+  "old": "Hejaz Mountains",
+  "mod": "Sarawat Mountains"
+ },
+ "range:乌拉尔山": {
+  "old": "Ural Mountains",
+  "mod": "Ural Mountains"
+ },
+ "range:吉尔吉斯山": {
+  "old": "Kyrgyz Range",
+  "mod": "Kyrgyz Range"
+ },
+ "range:费尔干纳山": {
+  "old": "Fergana Range",
+  "mod": "Fergana Range"
+ },
+ "range:突厥斯坦山": {
+  "old": "Turkestan Range",
+  "mod": "Turkestan and Alay ranges"
+ },
+ "range:塔尔巴哈台山": {
+  "old": "Tarbagatai Mountains",
+  "mod": "Tarbagatai Mountains"
+ },
+ "range:阿拉套山": {
+  "old": "Alatau",
+  "mod": "Dzungarian Alatau"
+ },
+ "range:温迪亚山": {
+  "old": "Vindhya Range",
+  "mod": "Vindhya Range"
+ },
+ "desert:大流沙": {
+  "old": "Great Flowing Sands",
+  "mod": "Taklamakan Desert"
+ },
+ "desert:大漠": {
+  "old": "Gobi",
+  "mod": "Gobi Desert"
+ },
+ "desert:毛乌素沙地": {
+  "old": "Mu Us Sandy Land",
+  "mod": "Mu Us Sandy Land"
+ },
+ "desert:黑沙漠": {
+  "old": "Karakum",
+  "mod": "Karakum Desert"
+ },
+ "desert:红沙漠": {
+  "old": "Kyzylkum",
+  "mod": "Kyzylkum Desert"
+ },
+ "desert:饥饿草原": {
+  "old": "Hungry Steppe",
+  "mod": "Betpak-Dala"
+ },
+ "desert:卡维尔盐漠": {
+  "old": "Dasht-e Kavir",
+  "mod": "Dasht-e Kavir"
+ },
+ "desert:卢特荒漠": {
+  "old": "Dasht-e Lut",
+  "mod": "Dasht-e Lut"
+ },
+ "desert:叙利亚沙漠": {
+  "old": "Syrian Desert",
+  "mod": "Syrian Desert"
+ },
+ "desert:内夫得沙漠": {
+  "old": "Nafud Desert",
+  "mod": "Nafud Desert"
+ },
+ "desert:空旷之地": {
+  "old": "Empty Quarter",
+  "mod": "Rub' al Khali"
+ },
+ "desert:塔尔沙漠": {
+  "old": "Thar Desert",
+  "mod": "Thar Desert"
+ },
+ "capital:北京": {
+  "old": "Beijing",
+  "mod": "Beijing"
+ },
+ "capital:南京（南明）": {
+  "old": "Nanjing (Southern Ming)",
+  "mod": "Nanjing, Jiangsu"
+ },
+ "capital:西安（大顺）": {
+  "old": "Xi'an (Great Shun)",
+  "mod": "Xi'an, Shaanxi"
+ },
+ "capital:成都（大西）": {
+  "old": "Chengdu (Great Xi)",
+  "mod": "Chengdu, Sichuan"
+ },
+ "capital:福州（隆武）": {
+  "mod": "Fuzhou, Fujian",
+  "old": "Fuzhou (Longwu)"
+ },
+ "capital:绍兴（鲁监国）": {
+  "mod": "Shaoxing, Zhejiang",
+  "old": "Shaoxing (Lu regency)"
+ },
+ "capital:肇庆（永历）": {
+  "mod": "Zhaoqing, Guangdong",
+  "old": "Zhaoqing (Yongli)"
+ },
+ "capital:南宁（永历）": {
+  "mod": "Nanning, Guangxi",
+  "old": "Nanning (Yongli)"
+ },
+ "capital:拉萨（甘丹颇章）": {
+  "old": "Lhasa (Ganden Phodrang)",
+  "mod": "Lhasa, Tibet"
+ },
+ "capital:拉萨": {
+  "mod": "Lhasa, Tibet",
+  "old": "Lhasa"
+ },
+ "capital:叶尔羌": {
+  "old": "Yarkand",
+  "mod": "Yarkant (Shache), Xinjiang"
+ },
+ "capital:汉城": {
+  "old": "Hanseong",
+  "mod": "Seoul, South Korea"
+ },
+ "capital:首里": {
+  "old": "Shuri",
+  "mod": "Shuri, Naha, Okinawa, Japan"
+ },
+ "capital:平安京": {
+  "old": "Heian-kyō",
+  "mod": "Kyoto, Japan"
+ },
+ "capital:江户": {
+  "old": "Edo",
+  "mod": "Tokyo, Japan"
+ },
+ "capital:东京（后黎）": {
+  "old": "Đông Kinh (Later Lê)",
+  "mod": "Hanoi, Vietnam"
+ },
+ "capital:高平（莫朝）": {
+  "old": "Cao Bằng (Mạc dynasty)",
+  "mod": "Cao Bằng, Vietnam"
+ },
+ "capital:阿瓦（东吁）": {
+  "old": "Ava (Toungoo)",
+  "mod": "Inwa, Mandalay Region, Myanmar"
+ },
+ "capital:阿瓦（贡榜）": {
+  "mod": "Inwa, Mandalay Region, Myanmar",
+  "old": "Ava (Konbaung)"
+ },
+ "capital:妙乌": {
+  "old": "Mrauk U",
+  "mod": "Mrauk U, Rakhine State, Myanmar"
+ },
+ "capital:阿瑜陀耶": {
+  "old": "Ayutthaya",
+  "mod": "Phra Nakhon Si Ayutthaya, Thailand"
+ },
+ "capital:琅勃拉邦": {
+  "mod": "Luang Prabang, Laos",
+  "old": "Luang Prabang"
+ },
+ "capital:万象": {
+  "old": "Vientiane",
+  "mod": "Vientiane, Laos"
+ },
+ "capital:万象（万象王国）": {
+  "mod": "Vientiane, Laos",
+  "old": "Vientiane (Kingdom of Vientiane)"
+ },
+ "capital:巴达维亚": {
+  "old": "Batavia",
+  "mod": "Jakarta, Indonesia"
+ },
+ "capital:万丹": {
+  "old": "Banten",
+  "mod": "Banten, Indonesia"
+ },
+ "capital:班达亚齐": {
+  "old": "Banda Aceh",
+  "mod": "Banda Aceh, Aceh, Indonesia"
+ },
+ "capital:马尼拉": {
+  "old": "Manila",
+  "mod": "Manila, Philippines"
+ },
+ "capital:德里（沙贾汗纳巴德）": {
+  "mod": "Delhi, India",
+  "old": "Delhi (Shahjahanabad)"
+ },
+ "capital:阿格拉": {
+  "old": "Agra",
+  "mod": "Agra, Uttar Pradesh, India"
+ },
+ "capital:比贾布尔": {
+  "old": "Bijapur",
+  "mod": "Vijayapura (Bijapur), Karnataka, India"
+ },
+ "capital:戈尔康达": {
+  "old": "Golconda",
+  "mod": "Hyderabad, Telangana, India"
+ },
+ "capital:果阿": {
+  "old": "Goa",
+  "mod": "Old Goa, Goa, India"
+ },
+ "capital:拉合尔（锡克）": {
+  "mod": "Lahore, Pakistan",
+  "old": "Lahore (Sikhs)"
+ },
+ "capital:伊斯法罕（霍塔基）": {
+  "mod": "Isfahan, Iran",
+  "old": "Isfahan (Hotaks)"
+ },
+ "capital:喀布尔": {
+  "mod": "Kabul, Afghanistan",
+  "old": "Kabul"
+ },
+ "capital:伊斯坦布尔": {
+  "old": "Istanbul",
+  "mod": "Istanbul, Turkey"
+ },
+ "capital:伊斯法罕": {
+  "old": "Isfahan",
+  "mod": "Isfahan, Iran"
+ },
+ "capital:设拉子": {
+  "old": "Shiraz",
+  "mod": "Shiraz, Iran"
+ },
+ "capital:布哈拉": {
+  "old": "Bukhara",
+  "mod": "Bukhara, Uzbekistan"
+ },
+ "capital:希瓦": {
+  "old": "Khiva",
+  "mod": "Khiva, Uzbekistan"
+ },
+ "capital:康提": {
+  "old": "Kandy",
+  "mod": "Kandy, Sri Lanka"
+ },
+ "battle:宁武关之战": {
+  "old": "Battle of Ningwu Pass",
+  "mod": "Ningwu, Shanxi",
+  "note": "As the Great Shun army marched east, Zhou Yuji, regional commander of Shanxi, held Ningwu Pass and fought to the death. The city fell and Zhou Yuji was killed; Datong and Xuanfu surrendered to Great Shun soon after.",
+  "yt": "3rd month, 1644",
+  "sides": "Great Shun defeated Ming (city fell)",
+  "cmd": "Li Zicheng vs. Zhou Yuji"
+ },
+ "battle:山海关之战": {
+  "old": "Battle of Shanhai Pass",
+  "mod": "Shanhaiguan, Qinhuangdao, Hebei",
+  "note": "Wu Sangui brought the Qing army in through the pass. On the 22nd day of the 4th month they fought a fierce battle with Li Zicheng at Yipianshi and west of the Shi River; under cover of a sandstorm the Qing army charged in on the flank, the Great Shun army was routed, and Li Zicheng fell back to Beijing.",
+  "yt": "4th month, 1644",
+  "sides": "Qing and Wu Sangui defeated Great Shun",
+  "cmd": "Dorgon and Wu Sangui vs. Li Zicheng"
+ },
+ "battle:潼关之战": {
+  "old": "Battle of Tong Pass",
+  "mod": "Tongguan, Shaanxi",
+  "yt": "12th month, 1644 (January 1645) – 1st month, 1645",
+  "sides": "Qing defeated Great Shun",
+  "cmd": "Dodo vs. Li Zicheng"
+ },
+ "battle:扬州之战": {
+  "mod": "Yangzhou, Jiangsu",
+  "sides": "Qing defeated Ming",
+  "old": "Siege of Yangzhou",
+  "yt": "4th month, 1645",
+  "cmd": "Dodo vs. Shi Kefa"
+ },
+ "battle:南昌之战": {
+  "mod": "Nanchang, Jiangxi",
+  "sides": "Qing defeated Ming",
+  "old": "Siege of Nanchang",
+  "yt": "7th month, 1648 – 1st month, 1649",
+  "cmd": "Tantai vs. Jin Shenghuan and Wang Deren"
+ },
+ "battle:湘潭之战": {
+  "sides": "Qing defeated Ming",
+  "old": "Battle of Xiangtan",
+  "mod": "Xiangtan, Hunan",
+  "yt": "1st month, 1649",
+  "cmd": "Jirgalang vs. He Tengjiao"
+ },
+ "battle:信丰之战": {
+  "sides": "Qing defeated Ming",
+  "old": "Battle of Xinfeng",
+  "mod": "Xinfeng, Jiangxi",
+  "yt": "2nd–3rd month, 1649",
+  "cmd": "the Qing army vs. Li Chengdong"
+ },
+ "battle:广州之战（1650）": {
+  "sides": "Qing defeated Ming",
+  "old": "Siege of Guangzhou (1650)",
+  "mod": "Guangzhou, Guangdong",
+  "yt": "2nd–11th month, 1650",
+  "cmd": "Shang Kexi and Geng Jimao vs. Du Yonghe"
+ },
+ "battle:保宁之战": {
+  "sides": "Qing defeated Ming",
+  "old": "Battle of Baoning",
+  "mod": "Langzhong, Sichuan",
+  "yt": "10th month, 1652",
+  "cmd": "Wu Sangui and Li Guoying vs. Liu Wenxiu"
+ },
+ "battle:新会之战": {
+  "sides": "Qing defeated Ming",
+  "old": "Siege of Xinhui",
+  "mod": "Xinhui, Jiangmen, Guangdong",
+  "yt": "6th–12th month, 1654 (January 1655)",
+  "cmd": "Shang Kexi vs. Li Dingguo"
+ },
+ "battle:磨盘山之战": {
+  "sides": "Qing defeated Ming",
+  "old": "Battle of Mount Mopan",
+  "mod": "Mount Mopan, Baoshan, Yunnan (eastern foot of the Gaoligong Mountains)",
+  "yt": "2nd month, 1659",
+  "cmd": "Wu Sangui vs. Li Dingguo"
+ },
+ "battle:南京之战": {
+  "mod": "Nanjing, Jiangsu",
+  "old": "Battle of Nanjing",
+  "yt": "7th month, 1659",
+  "sides": "Qing defeated Ming Zheng",
+  "cmd": "Liang Huafeng and Lang Tingzuo vs. Zheng Chenggong"
+ },
+ "battle:热兰遮城之战": {
+  "mod": "Anping, Tainan, Taiwan",
+  "old": "Siege of Fort Zeelandia",
+  "yt": "4th–12th month, 1661 (February 1662)",
+  "sides": "Ming Zheng defeated the Dutch (fort fell)",
+  "cmd": "Zheng Chenggong vs. Frederick Coyett"
+ },
+ "battle:澎湖之战": {
+  "old": "Battle of Penghu",
+  "mod": "Penghu, Taiwan",
+  "yt": "6th month, 1683",
+  "sides": "Qing defeated Ming Zheng",
+  "cmd": "Shi Lang vs. Liu Guoxuan"
+ },
+ "battle:帕尼帕特之战": {
+  "old": "Third Battle of Panipat",
+  "mod": "Panipat, Haryana, India",
+  "yt": "12th month, 1760 (January 1761)",
+  "sides": "Afghanistan defeated the Marathas",
+  "cmd": "Ahmad Shah vs. Sadashivrao Bhau"
+ },
+ "battle:德里之战": {
+  "old": "Battle of Delhi",
+  "mod": "Delhi, India",
+  "yt": "7th month, 1803",
+  "sides": "Britain defeated the Marathas",
+  "cmd": "Lake vs. Scindia's troops"
+ },
+ "battle:喀什噶尔之战": {
+  "mod": "Kashgar, Xinjiang",
+  "old": "Battle of Kashgar",
+  "yt": "7th month, 1826 – spring 1827",
+  "sides": "Qing defeated Jahangir Khoja",
+  "cmd": "Changling and Yang Fang vs. Jahangir"
+ },
+ "road:辽东镇边墙": {
+  "old": "Liaodong Frontier Wall",
+  "mod": "Suizhong – Beizhen – west of Haicheng – north of Shenyang – Kaiyuan – Fushun – Kuandian, Dandong, Liaoning",
+  "yt": "from 1442"
+ },
+ "road:蓟镇长城": {
+  "old": "Great Wall of Ji Garrison",
+  "mod": "Shanhaiguan, Qinhuangdao – Xifengkou, Qianxi, Hebei – Huangyaguan, Jizhou, Tianjin – Gubeikou, Miyun – Mutianyu, Huairou – Badaling, Yanqing, Beijing",
+  "yt": "from 1381"
+ },
+ "road:宣府镇长城": {
+  "old": "Great Wall of Xuanfu Garrison",
+  "mod": "Badaling, Yanqing, Beijing – Dushikou, Chicheng – Zhangjiakou – Xiyanghe, Huai'an, Hebei",
+  "yt": "from 1430"
+ },
+ "road:大同镇长城": {
+  "old": "Great Wall of Datong Garrison",
+  "mod": "Huai'an, Hebei – Tianzhen – Deshengbao, Datong – Shahukou, Youyu – Yajiaoshan, Pianguan, Shanxi",
+  "yt": "from 1440"
+ },
+ "road:内长城": {
+  "old": "Inner Great Wall",
+  "mod": "Juyong Pass, Yanqing, Beijing – Zijing Pass, Yi County – Daomaguan, Tang County, Hebei – Pingxing Pass, Fanshi – Yanmen Pass, Dai County – Ningwu Pass – Pianguan, Shanxi",
+  "yt": "from 1450"
+ },
+ "road:延绥镇边墙": {
+  "old": "Yansui Frontier Wall",
+  "mod": "Fugu – Shenmu – Yulin – Hengshan – Jingbian – Dingbian, Shaanxi",
+  "yt": "from 1474"
+ },
+ "road:宁夏镇长城": {
+  "old": "Great Wall of Ningxia Garrison",
+  "mod": "Yanchi – Hengcheng, Lingwu; Helan Mountains – Zhongwei, Ningxia",
+  "yt": "from 1474"
+ },
+ "road:甘肃镇长城": {
+  "old": "Great Wall of Gansu Garrison",
+  "mod": "Lanzhou – Yongdeng – Gulang – Wuwei – Yongchang – Shandan – Zhangye – Gaotai – Jiuquan – Jiayuguan, Gansu",
+  "yt": "from 1539"
+ },
+ "pass:山海关": {
+  "old": "Shanhai Pass",
+  "mod": "Shanhaiguan, Qinhuangdao, Hebei"
+ },
+ "pass:居庸关": {
+  "old": "Juyong Pass",
+  "mod": "Juyong Pass, Changping, Beijing"
+ },
+ "pass:古北口": {
+  "old": "Gubeikou",
+  "mod": "Gubeikou, Miyun, Beijing"
+ },
+ "pass:喜峰口": {
+  "old": "Xifeng Pass",
+  "mod": "Xifengkou, Qianxi, Hebei"
+ },
+ "pass:张家口": {
+  "old": "Zhangjiakou",
+  "mod": "Zhangjiakou, Hebei"
+ },
+ "pass:杀虎口": {
+  "old": "Shahu Pass",
+  "mod": "Shahukou, Youyu, Shanxi"
+ },
+ "pass:雁门关": {
+  "old": "Yanmen Pass",
+  "mod": "Yanmen Pass, Dai County, Shanxi"
+ },
+ "pass:紫荆关": {
+  "old": "Zijing Pass",
+  "mod": "Zijingguan, Yi County, Hebei"
+ },
+ "pass:潼关": {
+  "old": "Tong Pass",
+  "mod": "Tongguan, Shaanxi"
+ },
+ "pass:武关": {
+  "old": "Wu Pass",
+  "mod": "Wuguan, Danfeng, Shaanxi"
+ },
+ "pass:剑门关": {
+  "old": "Jianmen Pass",
+  "mod": "Jianmen Pass, Jiange, Sichuan"
+ },
+ "pass:嘉峪关": {
+  "old": "Jiayu Pass",
+  "mod": "Jiayuguan, Gansu"
+ },
+ "pass:娄山关": {
+  "old": "Loushan Pass",
+  "mod": "Loushanguan, Zunyi, Guizhou"
+ },
+ "pass:镇南关": {
+  "old": "Zhennan Pass",
+  "mod": "Friendship Pass, Pingxiang, Guangxi"
+ },
+ "pass:开伯尔山口": {
+  "old": "Khyber Pass",
+  "mod": "Khyber Pass, Pakistan–Afghanistan border"
+ },
+ "event:大顺建国": {
+  "old": "Great Shun founded",
+  "mod": "Xi'an, Shaanxi",
+  "note": "At Xi'an Li Zicheng proclaimed the state of Great Shun, with the era name Yongchang, and made Xi'an his Western Capital; he then crossed the Yellow River and marched east.",
+  "yt": "1st month, 1644"
+ },
+ "event:崇祯帝自缢": {
+  "old": "The Chongzhen Emperor hangs himself",
+  "mod": "Jingshan, Beijing",
+  "note": "On the 17th day of the 3rd month the Great Shun army surrounded Beijing, and on the 18th it broke into the outer city. At dawn on the 19th the eunuch Cao Huachun and others opened the gates and surrendered; the Chongzhen Emperor hanged himself on Coal Hill (today's Jingshan), and the Ming came to an end.",
+  "yt": "3rd month, 1644"
+ },
+ "event:弘光即位": {
+  "old": "The Hongguang Emperor enthroned",
+  "mod": "Nanjing, Jiangsu",
+  "note": "Zhu Yousong, Prince of Fu, took the throne at Nanjing, with the era name Hongguang from the next year; this is known as the Southern Ming. Ma Shiying and Ruan Dacheng held power, while Shi Kefa directed the armies from Yangzhou and set up four garrison commands north of the Yangtze.",
+  "yt": "5th month, 1644"
+ },
+ "event:顺治迁都北京": {
+  "old": "The Shunzhi Emperor moves the capital to Beijing",
+  "mod": "Beijing",
+  "note": "The Shunzhi Emperor moved the capital from Mukden (Shengjing) to Beijing. On the 1st day of the 10th month he took the throne as emperor at Beijing and proclaimed it to the realm.",
+  "yt": "9th–10th month, 1644"
+ },
+ "event:大西称帝": {
+  "old": "Great Xi empire proclaimed",
+  "mod": "Chengdu, Sichuan",
+  "note": "Zhang Xianzhong proclaimed himself emperor at Chengdu, naming the state Great Xi and the era Dashun, and made Chengdu his Western Capital.",
+  "yt": "11th month, 1644"
+ },
+ "event:剃发令": {
+  "mod": "Beijing",
+  "old": "Head-shaving edict",
+  "yt": "6th month, 1645"
+ },
+ "event:隆武即位": {
+  "mod": "Fuzhou, Fujian",
+  "old": "The Longwu Emperor enthroned",
+  "yt": "intercalary 6th month, 1645"
+ },
+ "event:鲁王监国": {
+  "mod": "Shaoxing, Zhejiang",
+  "old": "The Prince of Lu becomes regent",
+  "yt": "7th month, 1645"
+ },
+ "event:郑芝龙降清": {
+  "mod": "Fuzhou, Fujian",
+  "old": "Zheng Zhilong submits to the Qing",
+  "yt": "11th month, 1646"
+ },
+ "event:永历即位": {
+  "mod": "Zhaoqing, Guangdong",
+  "old": "The Yongli Emperor enthroned",
+  "yt": "10th–11th month, 1646"
+ },
+ "event:金声桓反正": {
+  "mod": "Nanchang, Jiangxi",
+  "old": "Jin Shenghuan returns to the Ming",
+  "yt": "1st month, 1648"
+ },
+ "event:五世达赖进京": {
+  "mod": "Beijing",
+  "old": "The Fifth Dalai Lama visits Beijing",
+  "yt": "12th month, 1652 (January 1653)"
+ },
+ "event:擒鳌拜": {
+  "mod": "Beijing",
+  "old": "Arrest of Oboi",
+  "yt": "5th month, 1669"
+ },
+ "event:撤藩": {
+  "mod": "Beijing",
+  "old": "Abolition of the feudatories",
+  "yt": "7th month, 1673"
+ },
+ "event:耿精忠起兵": {
+  "mod": "Fuzhou, Fujian",
+  "old": "Geng Jingzhong rises in revolt",
+  "yt": "3rd month, 1674"
+ },
+ "event:奥朗则布去世": {
+  "mod": "Ahilyanagar (Ahmednagar), Maharashtra, India",
+  "old": "Death of Aurangzeb",
+  "yt": "1st month, 1707"
+ },
+ "event:澜沧分裂": {
+  "mod": "Vientiane, Laos",
+  "old": "Break-up of Lan Xang",
+  "yt": "1707"
+ },
+ "event:拉藏汗被杀": {
+  "mod": "Lhasa, Tibet",
+  "old": "Lhazang Khan killed",
+  "yt": "10th month, 1717"
+ },
+ "event:皇舆全览图": {
+  "mod": "Beijing",
+  "old": "Kangxi Atlas",
+  "yt": "1708–1718"
+ },
+ "event:七世达赖坐床": {
+  "mod": "Lhasa, Tibet",
+  "old": "Enthronement of the Seventh Dalai Lama",
+  "yt": "9th month, 1720"
+ },
+ "event:伊斯法罕陷落": {
+  "mod": "Isfahan, Iran",
+  "old": "Fall of Isfahan",
+  "yt": "2nd–9th month, 1722"
+ },
+ "event:设西宁办事大臣": {
+  "mod": "Xining, Qinghai",
+  "old": "Xining amban appointed",
+  "yt": "1725"
+ },
+ "event:阿尔布巴之乱": {
+  "mod": "Lhasa, Tibet",
+  "old": "Ngapöpa's revolt",
+  "yt": "6th month, 1727 – 5th month, 1728"
+ },
+ "event:纳迪尔沙洗劫德里": {
+  "mod": "Delhi, India",
+  "old": "Nader Shah sacks Delhi",
+  "yt": "2nd–4th month, 1739"
+ },
+ "event:西藏善后章程": {
+  "mod": "Lhasa, Tibet",
+  "old": "Tibet regulations of 1751",
+  "yt": "1751"
+ },
+ "event:勃固陷落": {
+  "mod": "Bago, Myanmar",
+  "old": "Fall of Pegu",
+  "yt": "9th month, 1756 – 3rd month, 1757"
+ },
+ "event:四库开馆": {
+  "mod": "Beijing",
+  "old": "Siku Quanshu commission opened",
+  "yt": "2nd month, 1773"
+ },
+ "event:阮惠受封": {
+  "mod": "Hanoi, Vietnam",
+  "old": "Nguyễn Huệ invested as king",
+  "yt": "6th month, 1789"
+ },
+ "event:金瓶掣签": {
+  "mod": "Lhasa, Tibet",
+  "old": "Golden Urn",
+  "yt": "1793"
+ },
+ "event:白莲教起义": {
+  "mod": "Xiangyang, Hubei",
+  "old": "White Lotus Rebellion",
+  "yt": "1796–1804"
+ },
+ "event:和珅赐死": {
+  "mod": "Beijing",
+  "old": "Heshen ordered to die",
+  "yt": "1st month, 1799"
+ },
+ "event:俄国吞并东格鲁吉亚": {
+  "mod": "Tbilisi, Georgia",
+  "old": "Russia annexes eastern Georgia",
+  "yt": "1801"
+ },
+ "people:布里亚特": {
+  "old": "Buryats"
+ },
+ "people:埃文基（通古斯）": {
+  "old": "Evenks (Tungus)"
+ },
+ "people:苗疆诸族": {
+  "old": "Peoples of the Miao frontier"
+ },
+ "people:黎": {
+  "old": "Li people",
+  "note": "The Li communities of central Hainan."
+ },
+ "people:库尔德诸部": {
+  "old": "Kurdish tribes"
+ },
+ "people:阿拉伯诸部": {
+  "old": "Arab tribes"
+ },
+ "people:土库曼诸部": {
+  "old": "Turkoman tribes"
+ },
+ "people:拉其普特诸国": {
+  "old": "Rajput kingdoms"
+ },
+ "route:多铎南下": {
+  "p": {
+   "泗州": "Sizhou",
+   "扬州": "Yangzhou",
+   "镇江": "Zhenjiang",
+   "南京": "Nanjing",
+   "潼关": "Tong Pass",
+   "洛阳": "Luoyang",
+   "归德": "Guide"
+  },
+  "old": "Dodo's march south",
+  "mod": "Tongguan, Shaanxi – Luoyang and Shangqiu, Henan – Xuyi, Yangzhou and Zhenjiang, Jiangsu – Nanjing",
+  "yt": "2nd–5th month, 1645"
+ },
+ "route:永历西奔": {
+  "p": {
+   "永昌": "Yongchang",
+   "肇庆": "Zhaoqing",
+   "梧州": "Wuzhou",
+   "桂林": "Guilin",
+   "武冈": "Wugang",
+   "柳州": "Liuzhou",
+   "南宁": "Nanning",
+   "安龙": "Anlong",
+   "昆明": "Kunming",
+   "腾越": "Tengyue",
+   "者梗（阿瓦对岸）": "Sagaing (across from Ava)"
+  },
+  "old": "Flight of the Yongli Emperor",
+  "mod": "Zhaoqing, Guangdong – Guilin and Nanning, Guangxi – Anlong, Guizhou – Kunming and Baoshan, Yunnan – Sagaing, Myanmar",
+  "yt": "1646–1661"
+ },
+ "route:郑成功北伐": {
+  "p": {
+   "南京": "Nanjing",
+   "厦门": "Xiamen",
+   "舟山": "Zhoushan",
+   "崇明": "Chongming",
+   "江阴": "Jiangyin",
+   "瓜洲·镇江": "Guazhou and Zhenjiang"
+  },
+  "old": "Zheng Chenggong's northern expedition",
+  "mod": "Xiamen, Fujian – Zhoushan, Zhejiang – Chongming, Shanghai – Zhenjiang, Jiangsu – Nanjing",
+  "yt": "5th month, 1658 – 9th month, 1659"
+ },
+ "route:康熙亲征·中路": {
+  "p": {
+   "北京": "Beijing",
+   "独石口": "Dushi Pass",
+   "科图": "Kotu",
+   "拖诺山": "Mount Tono",
+   "克鲁伦河": "Kherlen River"
+  },
+  "old": "The Kangxi Emperor's campaign: central column",
+  "mod": "Beijing – Dushikou, Chicheng, Hebei – Xilingol, Inner Mongolia – Kherlen River, Mongolia",
+  "yt": "2nd–6th month, 1696"
+ },
+ "route:兆惠南征": {
+  "p": {
+   "喀什噶尔": "Kashgar",
+   "伊犁": "Ili",
+   "阿克苏": "Aksu",
+   "黑水营": "Black Water Camp",
+   "葱岭": "Congling",
+   "阿尔楚尔": "Alchur"
+  },
+  "old": "Joohui's southern campaign",
+  "mod": "Yining – Aksu – Black Water Camp, Shache – Kashgar, Xinjiang – the Pamirs",
+  "yt": "1758 – 8th month, 1759"
+ },
+ "river:柏海儿湖": {
+  "mod": "Lake Baikal",
+  "old": "Lake Baikal"
+ },
+ "river:腾格里海": {
+  "old": "Namtso",
+  "mod": "Namtso"
+ },
+ "river:阿尔丹河": {
+  "old": "Aldan River",
+  "mod": "Aldan River"
+ },
+ "river:叶尼塞河": {
+  "old": "Yenisei River",
+  "mod": "Yenisei River"
+ },
+ "river:科雷马河": {
+  "old": "Kolyma River",
+  "mod": "Kolyma River"
+ },
+ "river:勒拿河": {
+  "old": "Lena River",
+  "mod": "Lena River"
+ },
+ "river:下通古斯卡河": {
+  "old": "Lower Tunguska River",
+  "mod": "Lower Tunguska River"
+ },
+ "river:因迪吉尔卡河": {
+  "old": "Indigirka River",
+  "mod": "Indigirka River"
+ },
+ "river:维柳伊河": {
+  "old": "Vilyuy River",
+  "mod": "Vilyuy River"
+ },
+ "river:安加拉河": {
+  "old": "Angara River",
+  "mod": "Angara River"
+ },
+ "river:阿纳德尔河": {
+  "old": "Anadyr River",
+  "mod": "Anadyr River"
+ },
+ "river:堪察加河": {
+  "old": "Kamchatka River",
+  "mod": "Kamchatka River"
+ },
+ "river:维季姆河": {
+  "old": "Vitim River",
+  "mod": "Vitim River"
+ },
+ "river:精奇里江": {
+  "old": "Jingqili River",
+  "mod": "Zeya River"
+ },
+ "river:奥廖克马河": {
+  "old": "Olyokma River",
+  "mod": "Olyokma River"
+ },
+ "river:石勒喀河": {
+  "old": "Shilka River",
+  "mod": "Shilka River"
+ },
+ "river:邕江": {
+  "old": "Yong River",
+  "mod": "Yong River"
+ },
+ "river:郁江": {
+  "old": "Yu River",
+  "mod": "Yu River"
+ },
+ "river:亚纳河": {
+  "old": "Yana River",
+  "mod": "Yana River"
+ },
+ "river:海拉尔河": {
+  "old": "Hailar River",
+  "mod": "Hailar River"
+ },
+ "river:亨滚河": {
+  "old": "Henggun River",
+  "mod": "Amgun River"
+ },
+ "river:乌第河": {
+  "old": "Udi River",
+  "mod": "Uda River"
+ },
+ "river:西江": {
+  "old": "Xi River",
+  "mod": "Xi River"
+ },
+ "canal:中河": {
+  "old": "Middle Canal",
+  "mod": "Grand Canal, Suqian–Qingjiangpu section (Middle Canal)"
+ },
+ "range:外兴安岭": {
+  "old": "Outer Hinggan Mountains",
+  "mod": "Stanovoy Range"
+ },
+ "range:萨彦岭": {
+  "old": "Sayan Mountains",
+  "mod": "Sayan Mountains"
+ },
+ "range:唐努山": {
+  "old": "Tannu-Ola Mountains",
+  "mod": "Tannu-Ola Mountains"
+ },
+ "range:锡霍特山脉": {
+  "old": "Sikhote-Alin",
+  "mod": "Sikhote-Alin"
+ },
+ "capital:桂林（永历）": {
+  "old": "Guilin (Yongli)",
+  "mod": "Guilin, Guangxi"
+ },
+ "capital:安龙（永历）": {
+  "old": "Anlong (Yongli)",
+  "mod": "Anlong, Guizhou"
+ },
+ "capital:昆明（永历）": {
+  "old": "Kunming (Yongli)",
+  "mod": "Kunming, Yunnan"
+ },
+ "capital:厦门（思明州）": {
+  "old": "Xiamen (Siming Zhou)",
+  "mod": "Xiamen, Fujian"
+ },
+ "capital:承天府（东宁）": {
+  "old": "Chengtian Fu (Dongning)",
+  "mod": "Tainan, Taiwan"
+ },
+ "capital:昆明（吴周）": {
+  "old": "Kunming (Wu's Zhou)",
+  "mod": "Kunming, Yunnan"
+ },
+ "capital:衡州（吴周）": {
+  "old": "Hengzhou (Wu's Zhou)",
+  "mod": "Hengyang, Hunan"
+ },
+ "capital:伊犁（准噶尔）": {
+  "old": "Ili (Dzungars)",
+  "mod": "around Yining, Xinjiang"
+ },
+ "capital:富春（阮主）": {
+  "old": "Phú Xuân (Nguyễn lords)",
+  "mod": "Huế, Vietnam"
+ },
+ "capital:嘉定（阮福映）": {
+  "old": "Gia Định (Nguyễn Ánh)",
+  "mod": "Ho Chi Minh City, Vietnam"
+ },
+ "capital:归仁（西山）": {
+  "old": "Quy Nhơn (Tây Sơn)",
+  "mod": "An Nhơn, Gia Lai, Vietnam"
+ },
+ "capital:富春（西山）": {
+  "old": "Phú Xuân (Tây Sơn)",
+  "mod": "Huế, Vietnam"
+ },
+ "capital:顺化（阮朝）": {
+  "old": "Huế (Nguyễn dynasty)",
+  "mod": "Huế, Vietnam"
+ },
+ "capital:瑞波（贡榜）": {
+  "old": "Shwebo (Konbaung)",
+  "mod": "Shwebo, Sagaing Region, Myanmar"
+ },
+ "capital:阿摩罗补罗": {
+  "old": "Amarapura",
+  "mod": "Amarapura, Mandalay, Myanmar"
+ },
+ "capital:吞武里": {
+  "old": "Thonburi",
+  "mod": "Thonburi, Bangkok, Thailand"
+ },
+ "capital:曼谷": {
+  "old": "Bangkok",
+  "mod": "Bangkok, Thailand"
+ },
+ "capital:占巴塞": {
+  "old": "Champasak",
+  "mod": "Champasak, Laos"
+ },
+ "capital:乌栋": {
+  "old": "Oudong",
+  "mod": "Oudong, Cambodia"
+ },
+ "capital:河仙": {
+  "old": "Hà Tiên",
+  "mod": "Hà Tiên, An Giang, Vietnam"
+ },
+ "capital:卡尔塔苏拉": {
+  "old": "Kartasura",
+  "mod": "Kartasura, Central Java, Indonesia"
+ },
+ "capital:梭罗": {
+  "old": "Solo",
+  "mod": "Surakarta, Central Java, Indonesia"
+ },
+ "capital:日惹": {
+  "old": "Yogyakarta",
+  "mod": "Yogyakarta, Indonesia"
+ },
+ "capital:赖加尔": {
+  "old": "Raigad",
+  "mod": "Raigad, Maharashtra, India"
+ },
+ "capital:浦那": {
+  "old": "Poona",
+  "mod": "Pune, Maharashtra, India"
+ },
+ "capital:奥兰加巴德": {
+  "old": "Aurangabad",
+  "mod": "Chhatrapati Sambhajinagar (Aurangabad), Maharashtra, India"
+ },
+ "capital:海得拉巴": {
+  "old": "Hyderabad",
+  "mod": "Hyderabad, Telangana, India"
+ },
+ "capital:勒克瑙": {
+  "old": "Lucknow",
+  "mod": "Lucknow, Uttar Pradesh, India"
+ },
+ "capital:穆尔希达巴德": {
+  "old": "Murshidabad",
+  "mod": "Murshidabad, West Bengal, India"
+ },
+ "capital:加尔各答": {
+  "old": "Calcutta",
+  "mod": "Kolkata, West Bengal, India"
+ },
+ "capital:本地治里": {
+  "old": "Pondicherry",
+  "mod": "Puducherry, India"
+ },
+ "capital:塞林伽巴丹": {
+  "old": "Seringapatam",
+  "mod": "Srirangapatna, Karnataka, India"
+ },
+ "capital:迈索尔": {
+  "old": "Mysore",
+  "mod": "Mysuru, Karnataka, India"
+ },
+ "capital:阿尔果德": {
+  "old": "Arcot",
+  "mod": "Arcot, Tamil Nadu, India"
+ },
+ "capital:坎大哈（霍塔基）": {
+  "old": "Kandahar (Hotaks)",
+  "mod": "Kandahar, Afghanistan"
+ },
+ "capital:坎大哈（杜兰尼）": {
+  "old": "Kandahar (Durranis)",
+  "mod": "Kandahar, Afghanistan"
+ },
+ "capital:马什哈德": {
+  "old": "Mashhad",
+  "mod": "Mashhad, Iran"
+ },
+ "capital:德黑兰": {
+  "old": "Tehran",
+  "mod": "Tehran, Iran"
+ },
+ "capital:德拉伊耶": {
+  "old": "Diriyah",
+  "mod": "Diriyah, Riyadh, Saudi Arabia"
+ },
+ "capital:利雅得": {
+  "old": "Riyadh",
+  "mod": "Riyadh, Saudi Arabia"
+ },
+ "capital:浩罕": {
+  "old": "Kokand",
+  "mod": "Kokand, Uzbekistan"
+ },
+ "capital:突厥斯坦（亚瑟）": {
+  "old": "Turkistan (Yasy)",
+  "mod": "Turkistan, Kazakhstan"
+ },
+ "capital:加德满都": {
+  "old": "Kathmandu",
+  "mod": "Kathmandu, Nepal"
+ },
+ "capital:廓尔喀": {
+  "old": "Gorkha",
+  "mod": "Gorkha, Nepal"
+ },
+ "capital:普那卡": {
+  "old": "Punakha",
+  "mod": "Punakha, Bhutan"
+ },
+ "capital:加尔冈": {
+  "old": "Garhgaon",
+  "mod": "Sivasagar, Assam, India"
+ },
+ "battle:江阴之战": {
+  "old": "Siege of Jiangyin",
+  "mod": "Jiangyin, Jiangsu",
+  "yt": "intercalary 6th–8th month, 1645",
+  "sides": "Qing defeated the defenders of Jiangyin (city fell)",
+  "cmd": "Liu Liangzuo and Bolo vs. Yan Yingyuan and Chen Mingyu"
+ },
+ "battle:西充之战": {
+  "old": "Battle of Xichong",
+  "mod": "Mount Fenghuang, Xichong, Sichuan",
+  "yt": "11th month, 1646 (January 1647)",
+  "sides": "Qing defeated Great Xi",
+  "cmd": "Hooge and Oboi vs. Zhang Xianzhong"
+ },
+ "battle:广州之战（1646）": {
+  "old": "Battle of Guangzhou (1646)",
+  "mod": "Guangzhou, Guangdong",
+  "yt": "12th month, 1646 (January 1647)",
+  "sides": "Qing defeated the Shaowu court (city fell)",
+  "cmd": "Li Chengdong vs. the Shaowu Emperor"
+ },
+ "battle:桂林保卫战": {
+  "old": "Defense of Guilin",
+  "mod": "Guilin, Guangxi",
+  "yt": "3rd and 5th months, 1647",
+  "sides": "Ming defeated Qing",
+  "cmd": "Qu Shisi and Jiao Lian vs. Li Chengdong's troops"
+ },
+ "battle:桂林之战（1652）": {
+  "old": "Battle of Guilin (1652)",
+  "mod": "Guilin, Guangxi",
+  "yt": "7th month, 1652",
+  "sides": "Ming defeated Qing (city fell)",
+  "cmd": "Li Dingguo vs. Kong Youde"
+ },
+ "battle:衡阳之战": {
+  "old": "Battle of Hengyang",
+  "mod": "Hengyang, Hunan",
+  "yt": "11th month, 1652",
+  "sides": "Ming defeated Qing",
+  "cmd": "Li Dingguo vs. Nikan"
+ },
+ "battle:乌扎拉村之战": {
+  "old": "Battle of Achansk",
+  "mod": "lower Amur, Khabarovsk Krai, Russia (Achansk; exact site disputed)",
+  "yt": "2nd month, 1652",
+  "sides": "Russia defeated Qing",
+  "cmd": "Khabarov vs. Haise"
+ },
+ "battle:漳州之围": {
+  "old": "Siege of Zhangzhou",
+  "mod": "Zhangzhou, Fujian",
+  "yt": "3rd–10th month, 1652",
+  "sides": "Qing defeated Ming Zheng",
+  "cmd": "Jin Li vs. Zheng Chenggong"
+ },
+ "battle:交水之战": {
+  "old": "Battle of Jiaoshui",
+  "mod": "Zhanyi, Yunnan",
+  "yt": "9th month, 1657",
+  "sides": "Ming (Li Dingguo) defeated Sun Kewang",
+  "cmd": "Li Dingguo and Liu Wenxiu vs. Sun Kewang"
+ },
+ "battle:松花江之战": {
+  "old": "Battle of the Songhua River",
+  "mod": "Tongjiang, Heilongjiang (around the mouth of the Songhua)",
+  "yt": "6th month, 1658",
+  "sides": "Qing defeated Russia",
+  "cmd": "Šarhūda vs. Stepanov"
+ },
+ "battle:镇江之战": {
+  "old": "Battle of Zhenjiang",
+  "mod": "Zhenjiang, Jiangsu",
+  "yt": "6th month, 1659",
+  "sides": "Ming Zheng defeated Qing",
+  "cmd": "Zheng Chenggong vs. Guan Xiaozhong"
+ },
+ "battle:茅麓山之战": {
+  "old": "Battle of Mount Maolu",
+  "mod": "Mount Maolu, Xingshan, Hubei",
+  "yt": "8th month, 1664",
+  "sides": "Qing defeated the Thirteen Kuidong Bands",
+  "cmd": "Murma and Tuhai vs. Li Laiheng"
+ },
+ "battle:岳州之战（1674）": {
+  "old": "Battle of Yuezhou (1674)",
+  "mod": "Yueyang, Hunan",
+  "yt": "spring 1674",
+  "sides": "Wu's Zhou defeated Qing",
+  "cmd": "Wu Sangui's troops vs. the Qing army"
+ },
+ "battle:温州之战": {
+  "old": "Battle of Wenzhou",
+  "mod": "Wenzhou, Zhejiang",
+  "yt": "from the 4th month, 1674",
+  "sides": "Geng Jingzhong defeated Qing",
+  "cmd": "Zeng Yangxing vs. the Qing army"
+ },
+ "battle:宁羌之变": {
+  "old": "Ningqiang Mutiny",
+  "mod": "Ningqiang, Shaanxi",
+  "yt": "12th month, 1674",
+  "sides": "Wang Fuchen defeated Qing",
+  "cmd": "Wang Fuchen vs. Molo"
+ },
+ "battle:平凉之战": {
+  "old": "Siege of Pingliang",
+  "mod": "Pingliang, Gansu",
+  "yt": "2nd–6th month, 1676",
+  "sides": "Qing defeated Wang Fuchen",
+  "cmd": "Tuhai vs. Wang Fuchen"
+ },
+ "battle:岳州之战（1679）": {
+  "old": "Battle of Yuezhou (1679)",
+  "mod": "Yueyang, Hunan",
+  "yt": "winter 1678 – 1st month, 1679",
+  "sides": "Qing defeated Wu's Zhou",
+  "cmd": "Lerjin and Cani vs. Wu Yingqi"
+ },
+ "battle:昆明之战": {
+  "old": "Siege of Kunming",
+  "mod": "Kunming, Yunnan",
+  "yt": "2nd–10th month, 1681",
+  "sides": "Qing defeated Wu's Zhou (city fell)",
+  "cmd": "Laita, Jangtai and Zhao Liangdong vs. Wu Shifan"
+ },
+ "battle:雅克萨之战（1685）": {
+  "old": "Siege of Yaksa (1685)",
+  "mod": "Albazino, Amur Oblast, Russia",
+  "yt": "5th month, 1685",
+  "sides": "Qing defeated Russia (fort fell)",
+  "cmd": "Pengcun and Sabsu vs. Tolbuzin"
+ },
+ "battle:雅克萨之战（1686）": {
+  "old": "Siege of Yaksa (1686)",
+  "mod": "Albazino, Amur Oblast, Russia",
+  "yt": "5th month, 1686 – 1687",
+  "sides": "Qing defeated Russia",
+  "cmd": "Sabsu vs. Tolbuzin and Beiton"
+ },
+ "battle:乌兰布通之战": {
+  "old": "Battle of Ulan Butung",
+  "mod": "Ulanbutong, Hexigten Banner, Inner Mongolia",
+  "yt": "1st day of the 8th month, 1690",
+  "sides": "Qing defeated the Dzungars",
+  "cmd": "Fuquan vs. Galdan"
+ },
+ "battle:昭莫多之战": {
+  "old": "Battle of Jao Modo",
+  "mod": "southeast of Ulaanbaatar, Mongolia (upper Tuul River)",
+  "yt": "5th month, 1696",
+  "sides": "Qing defeated the Dzungars",
+  "cmd": "Fiyanggū vs. Galdan"
+ },
+ "battle:喀喇乌苏之战": {
+  "old": "Battle of Kara Usu",
+  "mod": "Nagqu, Tibet",
+  "yt": "9th month, 1718",
+  "sides": "Dzungars defeated Qing",
+  "cmd": "Tsering Dondub vs. Erentei and Seleng"
+ },
+ "battle:齐诺郭勒之战": {
+  "old": "Battle of Chinogol",
+  "mod": "around Nagqu, Tibet",
+  "yt": "8th month, 1720",
+  "sides": "Qing defeated the Dzungars",
+  "cmd": "Yanxin vs. Tsering Dondub"
+ },
+ "battle:罗卜藏丹津之役": {
+  "old": "Lobsang Danjin campaign",
+  "mod": "around Qinghai Lake",
+  "yt": "10th month, 1723 – 2nd month, 1724",
+  "sides": "Qing defeated the Khoshuts",
+  "cmd": "Nian Gengyao and Yue Zhongqi vs. Lobsang Danjin"
+ },
+ "battle:和通泊之战": {
+  "old": "Battle of Khoton Nuur",
+  "mod": "around Khovd, Mongolia (Khoton Nuur; exact site disputed)",
+  "yt": "6th month, 1731",
+  "sides": "Dzungars defeated Qing",
+  "cmd": "the two Tsering Dondubs vs. Furdan"
+ },
+ "battle:光显寺之战": {
+  "old": "Battle of Erdene Zuu",
+  "mod": "Erdene Zuu, Övörkhangai, Mongolia",
+  "yt": "8th month, 1732",
+  "sides": "Qing defeated the Dzungars",
+  "cmd": "Tsering vs. the Lesser Tsering Dondub"
+ },
+ "battle:卡尔纳尔之战": {
+  "old": "Battle of Karnal",
+  "mod": "Karnal, Haryana, India",
+  "yt": "1st month, 1739",
+  "sides": "Afsharids defeated the Mughals",
+  "cmd": "Nader Shah vs. Muhammad Shah"
+ },
+ "battle:金川之战": {
+  "old": "First Jinchuan campaign",
+  "mod": "Jinchuan, Sichuan",
+  "yt": "1747–1749",
+  "sides": "Qing defeated Greater Jinchuan",
+  "cmd": "Zhang Guangsi, Necin, Fuheng and Yue Zhongqi vs. Slob dpon"
+ },
+ "battle:格登山之战": {
+  "old": "Battle of Mount Gedeng",
+  "mod": "Mount Gedeng, Zhaosu, Xinjiang",
+  "yt": "5th month, 1755",
+  "sides": "Qing defeated the Dzungars",
+  "cmd": "Bandi and Ayusi vs. Dawachi"
+ },
+ "battle:普拉西之战": {
+  "old": "Battle of Plassey",
+  "mod": "Palashi, West Bengal, India",
+  "yt": "5th month, 1757",
+  "sides": "Britain defeated Bengal",
+  "cmd": "Clive vs. Siraj ud-Daulah"
+ },
+ "battle:库车之战": {
+  "old": "Siege of Kucha",
+  "mod": "Kuqa, Xinjiang",
+  "yt": "5th–8th month, 1758",
+  "sides": "Qing defeated the Altishahr Khojas (city fell)",
+  "cmd": "Yarhašan vs. Khoja Jihan"
+ },
+ "battle:黑水营之战": {
+  "old": "Siege of the Black Water Camp",
+  "mod": "on the Yarkand River, Shache, Xinjiang",
+  "yt": "10th month, 1758 – 1st month, 1759",
+  "sides": "Qing defeated the Altishahr Khojas",
+  "cmd": "Joohui vs. Khoja Jihan"
+ },
+ "battle:阿尔楚尔之战": {
+  "old": "Battle of Alchur",
+  "mod": "Alichur, Gorno-Badakhshan, Tajikistan",
+  "yt": "7th month, 1759",
+  "sides": "Qing defeated the Altishahr Khojas",
+  "cmd": "Fude and Mingrui vs. the Khoja brothers"
+ },
+ "battle:布克萨尔之战": {
+  "old": "Battle of Buxar",
+  "mod": "Buxar, Bihar, India",
+  "yt": "9th month, 1764",
+  "sides": "Britain defeated the Mughals, Awadh and Bengal",
+  "cmd": "Munro vs. Shuja ud-Daulah and Mir Qasim"
+ },
+ "battle:阿瑜陀耶之战": {
+  "old": "Fall of Ayutthaya",
+  "mod": "Phra Nakhon Si Ayutthaya, Thailand",
+  "yt": "1st month, 1766 – 3rd month, 1767",
+  "sides": "Konbaung defeated Ayutthaya (city fell)",
+  "cmd": "Maha Nawrahta and Ne Myo Thihapate vs. Ekkathat"
+ },
+ "battle:老官屯之战": {
+  "old": "Battle of Kaungton",
+  "mod": "south of Bhamo, Kachin State, Myanmar (Kaungton)",
+  "yt": "10th–11th month, 1769",
+  "sides": "the two sides made peace",
+  "cmd": "Fuheng and Agui vs. Maha Thiha Thura"
+ },
+ "battle:木果木之战": {
+  "old": "Battle of Muguomu",
+  "mod": "Muguomu, Xiaojin, Sichuan",
+  "yt": "6th month, 1773",
+  "sides": "Jinchuan defeated Qing",
+  "cmd": "Wenfu vs. Sonom"
+ },
+ "battle:噶喇依之战": {
+  "old": "Siege of Garai",
+  "mod": "Garai, Jinchuan, Sichuan",
+  "yt": "autumn 1775 – 2nd month, 1776",
+  "sides": "Qing defeated Greater Jinchuan",
+  "cmd": "Agui and Mingliang vs. Sonom"
+ },
+ "battle:诸罗之战": {
+  "old": "Siege of Zhuluo",
+  "mod": "Chiayi, Taiwan",
+  "yt": "3rd–11th month, 1787",
+  "sides": "Qing defeated Lin Shuangwen",
+  "cmd": "Chai Daji and Fukang'an vs. Lin Shuangwen and Zhuang Datian"
+ },
+ "battle:栋多之战": {
+  "old": "Battle of Đống Đa",
+  "mod": "Đống Đa, Hanoi, Vietnam",
+  "yt": "1st month, 1789",
+  "sides": "Tây Sơn defeated Qing",
+  "cmd": "Nguyễn Huệ vs. Sun Shiyi"
+ },
+ "battle:热索桥之战": {
+  "old": "Battle of the Rasuwa Bridge",
+  "mod": "Rasuwagadhi, Nepal (Rasuwa Bridge)",
+  "yt": "5th month, 1792",
+  "sides": "Qing defeated Gorkha",
+  "cmd": "Fukang'an and Hailanca vs. the Gorkha army"
+ },
+ "battle:塞林伽巴丹之战": {
+  "old": "Siege of Seringapatam",
+  "mod": "Srirangapatna, Karnataka, India",
+  "yt": "3rd month, 1799",
+  "sides": "Britain defeated Mysore (city fell)",
+  "cmd": "Harris and Wellesley vs. Tipu Sultan"
+ },
+ "battle:阿萨耶之战": {
+  "old": "Battle of Assaye",
+  "mod": "Assaye, Maharashtra, India",
+  "yt": "8th month, 1803",
+  "sides": "Britain defeated the Marathas",
+  "cmd": "Arthur Wellesley vs. Scindia and Bhonsle"
+ },
+ "battle:禁门之变": {
+  "old": "Forbidden City Incident",
+  "mod": "Forbidden City, Beijing",
+  "yt": "9th month, 1813",
+  "sides": "Qing defeated the Eight Trigrams",
+  "cmd": "Minning vs. Lin Qing's followers"
+ },
+ "battle:滑县之战": {
+  "old": "Siege of Hua County",
+  "mod": "Hua County, Henan",
+  "yt": "9th–12th month, 1813 (January 1814)",
+  "sides": "Qing defeated the Eight Trigrams (city fell)",
+  "cmd": "Nayancheng and Yang Yuchun vs. Li Wencheng"
+ },
+ "battle:仰光之战": {
+  "old": "Battle of Rangoon",
+  "mod": "Yangon, Myanmar",
+  "yt": "4th month, 1824 – 1825",
+  "sides": "Britain defeated Konbaung",
+  "cmd": "Campbell vs. Maha Bandula"
+ },
+ "road:柳条边（老边）": {
+  "old": "Willow Palisade (Old Palisade)",
+  "mod": "Suizhong – Zhangwu – Faku – Weiyuanpu (Kaiyuan) – Xinbin – Fengcheng – Dandong, Liaoning",
+  "yt": "1638–1661"
+ },
+ "road:柳条边（新边）": {
+  "old": "Willow Palisade (New Palisade)",
+  "mod": "Weiyuanpu (Kaiyuan), Liaoning – Yitong – Fate (Shulan), Jilin",
+  "yt": "1670–1681"
+ },
+ "pass:娘子关": {
+  "old": "Niangzi Pass",
+  "mod": "Niangziguan, Pingding, Shanxi"
+ },
+ "pass:星星峡": {
+  "old": "Xingxingxia",
+  "mod": "Xingxingxia, Hami, Xinjiang"
+ },
+ "pass:果子沟": {
+  "old": "Guozigou",
+  "mod": "Guozigou, Huocheng, Xinjiang"
+ },
+ "pass:仙霞关": {
+  "old": "Xianxia Pass",
+  "mod": "Xianxia Pass, Jiangshan, Zhejiang"
+ },
+ "pass:梅关": {
+  "old": "Mei Pass",
+  "mod": "Mei Pass, Nanxiong, Guangdong"
+ },
+ "pass:恰克图": {
+  "old": "Kyakhta",
+  "mod": "Kyakhta, Buryatia, Russia"
+ },
+ "pass:热索桥": {
+  "old": "Rasuwa Bridge",
+  "mod": "Rasuwagadhi, Nepal"
+ },
+ "event:李自成之死": {
+  "old": "Death of Li Zicheng",
+  "mod": "Mount Jiugong, Tongshan, Hubei",
+  "yt": "5th month, 1645"
+ },
+ "event:弘光帝被俘": {
+  "old": "The Hongguang Emperor captured",
+  "mod": "Wuhu, Anhui",
+  "yt": "5th month, 1645"
+ },
+ "event:嘉定三屠": {
+  "old": "Three massacres of Jiading",
+  "mod": "Jiading, Shanghai",
+  "yt": "7th–8th month, 1645"
+ },
+ "event:隆武帝殉国": {
+  "old": "Death of the Longwu Emperor",
+  "mod": "Changting, Fujian",
+  "yt": "8th month, 1646"
+ },
+ "event:郑成功起兵": {
+  "old": "Zheng Chenggong takes up arms",
+  "mod": "Nan'ao, Guangdong",
+  "yt": "12th month, 1646 (January 1647) – 1st month, 1647"
+ },
+ "event:大西军入滇": {
+  "old": "Great Xi army enters Yunnan",
+  "mod": "Kunming, Yunnan",
+  "yt": "4th month, 1647"
+ },
+ "event:李成栋反正": {
+  "old": "Li Chengdong returns to the Ming",
+  "mod": "Guangzhou, Guangdong",
+  "yt": "4th month, 1648"
+ },
+ "event:郑成功取厦门": {
+  "old": "Zheng Chenggong takes Xiamen",
+  "mod": "Xiamen, Fujian",
+  "yt": "8th month, 1650"
+ },
+ "event:孙可望降清": {
+  "old": "Sun Kewang submits to the Qing",
+  "mod": "Changsha, Hunan",
+  "yt": "11th month, 1657"
+ },
+ "event:永历入缅": {
+  "old": "The Yongli Emperor flees into Burma",
+  "mod": "Sagaing, Myanmar",
+  "yt": "2nd–intercalary 3rd month, 1659"
+ },
+ "event:迁界令": {
+  "old": "Coastal evacuation order",
+  "mod": "coast of Fujian",
+  "yt": "from 1661"
+ },
+ "event:咒水之难": {
+  "old": "Massacre of the Water Oath",
+  "mod": "Sagaing, Myanmar",
+  "yt": "7th month, 1661"
+ },
+ "event:永历帝殉国": {
+  "old": "Death of the Yongli Emperor",
+  "mod": "Kunming, Yunnan",
+  "yt": "4th month, 1662"
+ },
+ "event:郑成功卒": {
+  "old": "Death of Zheng Chenggong",
+  "mod": "Tainan, Taiwan",
+  "yt": "5th month, 1662"
+ },
+ "event:李定国卒": {
+  "old": "Death of Li Dingguo",
+  "mod": "around Mengla, Yunnan (Jingxian; some place it in northern Laos)",
+  "yt": "6th month, 1662"
+ },
+ "event:吴三桂起兵": {
+  "old": "Wu Sangui rises in revolt",
+  "mod": "Kunming, Yunnan",
+  "yt": "11th month, 1673"
+ },
+ "event:西瓦吉加冕": {
+  "old": "Coronation of Shivaji",
+  "mod": "Raigad, Maharashtra, India",
+  "yt": "5th month, 1674"
+ },
+ "event:吴三桂称帝": {
+  "old": "Wu Sangui proclaims himself emperor",
+  "mod": "Hengyang, Hunan",
+  "yt": "3rd month, 1678"
+ },
+ "event:郑克塽降清": {
+  "old": "Zheng Keshuang surrenders to the Qing",
+  "mod": "Tainan, Taiwan",
+  "yt": "intercalary 6th–8th month, 1683"
+ },
+ "event:设台湾府": {
+  "old": "Taiwan Fu established",
+  "mod": "Tainan, Taiwan",
+  "yt": "4th month, 1684"
+ },
+ "event:开海设关": {
+  "old": "Maritime ban lifted, customs houses opened",
+  "mod": "Guangzhou, Guangdong",
+  "yt": "1684–1685"
+ },
+ "event:尼布楚条约": {
+  "old": "Treaty of Nerchinsk",
+  "mod": "Nerchinsk, Zabaykalsky Krai, Russia",
+  "yt": "7th month, 1689"
+ },
+ "event:喀尔喀南奔": {
+  "old": "The Khalkha flee south",
+  "mod": "Xilingol, Inner Mongolia",
+  "yt": "1688"
+ },
+ "event:多伦会盟": {
+  "old": "Dolon Nor assembly",
+  "mod": "Duolun, Inner Mongolia",
+  "yt": "5th month, 1691"
+ },
+ "event:噶尔丹之死": {
+  "old": "Death of Galdan",
+  "mod": "around Khovd, Mongolia (Achaa Amtatai)",
+  "yt": "intercalary 3rd month, 1697"
+ },
+ "event:大灾年": {
+  "old": "Years of the Great Disaster",
+  "mod": "southern Kazakhstan",
+  "yt": "1723"
+ },
+ "event:改土归流": {
+  "old": "Native chieftaincies replaced by regular officials",
+  "mod": "Huize, Yunnan",
+  "yt": "1726–1731"
+ },
+ "event:恰克图条约": {
+  "old": "Treaty of Kyakhta",
+  "mod": "Kyakhta, Buryatia, Russia",
+  "yt": "9th month, 1727"
+ },
+ "event:小玉兹归附俄国": {
+  "old": "The Junior Horde submits to Russia",
+  "mod": "western Kazakhstan",
+  "yt": "9th month, 1731"
+ },
+ "event:设乌里雅苏台将军": {
+  "old": "Uliastai general appointed",
+  "mod": "Uliastai, Zavkhan, Mongolia",
+  "yt": "1733"
+ },
+ "event:纳迪尔沙称帝": {
+  "old": "Nader becomes shah",
+  "mod": "around Sabirabad, Azerbaijan (Mughan steppe)",
+  "yt": "1st month, 1736"
+ },
+ "event:中准定界": {
+  "old": "Qing–Dzungar border agreed",
+  "mod": "around the Altai Mountains, Xinjiang",
+  "yt": "2nd month, 1739"
+ },
+ "event:杜兰尼建国": {
+  "old": "Durrani Empire founded",
+  "mod": "Kandahar, Afghanistan",
+  "yt": "1747"
+ },
+ "event:吉扬蒂条约": {
+  "old": "Treaty of Giyanti",
+  "mod": "Giyanti, Central Java, Indonesia",
+  "yt": "1st month, 1755"
+ },
+ "event:阿睦尔撒纳叛清": {
+  "old": "Amursana rebels against the Qing",
+  "mod": "around Emin, Xinjiang",
+  "yt": "8th month, 1755"
+ },
+ "event:大小和卓起兵": {
+  "old": "Revolt of the Khoja brothers",
+  "mod": "Kuqa, Xinjiang",
+  "yt": "4th month, 1757"
+ },
+ "event:一口通商": {
+  "old": "Trade confined to Guangzhou",
+  "mod": "Guangzhou, Guangdong",
+  "yt": "11th month, 1757"
+ },
+ "event:霍集占之死": {
+  "old": "Death of Khoja Jihan",
+  "mod": "Badakhshan, Afghanistan",
+  "yt": "8th–10th month, 1759"
+ },
+ "event:设伊犁将军": {
+  "old": "Ili general appointed",
+  "mod": "Huiyuan, Huocheng, Xinjiang",
+  "yt": "10th month, 1762"
+ },
+ "event:乌什之变": {
+  "old": "Ush Rebellion",
+  "mod": "Uqturpan (Wushi), Xinjiang",
+  "yt": "2nd–8th month, 1765"
+ },
+ "event:郑信复国": {
+  "old": "Taksin restores Siam",
+  "mod": "Thonburi, Bangkok, Thailand",
+  "yt": "9th–11th month, 1767"
+ },
+ "event:土尔扈特东归": {
+  "old": "Return of the Torghuts",
+  "mod": "Ili, Xinjiang",
+  "yt": "winter 1770 – 6th month, 1771"
+ },
+ "event:曼谷王朝建立": {
+  "old": "Chakri dynasty founded",
+  "mod": "Bangkok, Thailand",
+  "yt": "2nd–3rd month, 1782"
+ },
+ "event:林爽文起事": {
+  "old": "Lin Shuangwen rebellion",
+  "mod": "Dali, Taichung, Taiwan",
+  "yt": "11th month, 1786 (January 1787) – 1st month, 1788"
+ },
+ "event:廓尔喀乞降": {
+  "old": "Gorkha sues for peace",
+  "mod": "around Nuwakot, Nepal",
+  "yt": "8th month, 1792"
+ },
+ "event:马戛尔尼使华": {
+  "old": "Macartney embassy",
+  "mod": "Chengde Mountain Resort, Hebei",
+  "yt": "8th month, 1793"
+ },
+ "event:湘黔苗民起义": {
+  "old": "Miao uprising in Hunan and Guizhou",
+  "mod": "Fenghuang, Hunan",
+  "yt": "1795–1797"
+ },
+ "event:越南定名": {
+  "old": "The name Việt Nam adopted",
+  "mod": "Huế, Vietnam",
+  "yt": "1802–1804"
+ },
+ "event:沙特取麦加": {
+  "old": "The Saudis take Mecca",
+  "mod": "Mecca, Saudi Arabia",
+  "yt": "1803"
+ },
+ "event:新加坡开埠": {
+  "old": "Founding of modern Singapore",
+  "mod": "Singapore",
+  "yt": "1st month, 1819"
+ },
+ "event:英荷条约": {
+  "old": "Anglo-Dutch Treaty",
+  "mod": "Singapore",
+  "yt": "1824"
+ },
+ "event:杨达波条约": {
+  "old": "Treaty of Yandabo",
+  "mod": "Yandabo, Myingyan, Mandalay Region, Myanmar",
+  "yt": "1st month, 1826"
+ },
+ "event:擒张格尔": {
+  "old": "Jahangir captured",
+  "mod": "northwest of Artux, Xinjiang (Mount Kartiegai; exact site uncertain)",
+  "yt": "12th month, 1827 (February 1828)"
+ },
+ "event:土库曼恰伊条约": {
+  "old": "Treaty of Turkmenchay",
+  "mod": "Torkamanchay, East Azerbaijan, Iran",
+  "yt": "1st month, 1828"
+ },
+ "people:赫哲·费雅喀": {
+  "old": "Hezhe and Fiyaka"
+ },
+ "people:库页费雅喀": {
+  "old": "Fiyaka of Sakhalin"
+ },
+ "people:达斡尔·索伦·鄂伦春": {
+  "old": "Daur, Solon and Oroqen"
+ },
+ "people:雅库特": {
+  "old": "Yakuts"
+ },
+ "people:楚科奇": {
+  "old": "Chukchi"
+ },
+ "people:科里亚克": {
+  "old": "Koryaks"
+ },
+ "people:伊捷尔缅（堪察加人）": {
+  "old": "Itelmens (Kamchadals)"
+ },
+ "people:阿伊努（虾夷）": {
+  "old": "Ainu (Ezo)"
+ },
+ "people:乌梁海": {
+  "old": "Uriankhai"
+ },
+ "people:凉山彝人": {
+  "old": "Yi of Liangshan"
+ },
+ "people:台湾原住民": {
+  "old": "Taiwanese indigenous peoples"
+ },
+ "people:那加": {
+  "old": "Nagas"
+ },
+ "people:普什图诸部": {
+  "old": "Pashtun tribes"
+ },
+ "people:俾路支诸部": {
+  "old": "Baloch tribes"
+ },
+ "route:郑成功收复台湾": {
+  "old": "Zheng Chenggong's expedition to Taiwan",
+  "mod": "Liaoluo Bay, Kinmen, Fujian – Penghu – Luermen and Anping, Tainan, Taiwan",
+  "yt": "3rd–12th month, 1661",
+  "p": {
+   "金门料罗湾": "Liaoluo Bay, Jinmen",
+   "澎湖": "Penghu",
+   "鹿耳门": "Luermen",
+   "热兰遮城": "Fort Zeelandia"
+  }
+ },
+ "route:费扬古·西路": {
+  "old": "Fiyanggū's western column",
+  "mod": "Hohhot, Inner Mongolia – Ongi River – Tuul River – Jao Modo, Mongolia",
+  "yt": "2nd–5th month, 1696",
+  "p": {
+   "归化城": "Guihua",
+   "戈壁": "Gobi",
+   "翁金河": "Ongi River",
+   "土拉河": "Tuul River",
+   "昭莫多": "Jao Modo"
+  }
+ },
+ "route:入藏·北路（延信）": {
+  "old": "Into Tibet: northern column (Yanxin)",
+  "mod": "Xining, Qinghai – Tongtian River, Yushu – Nagqu, Tibet – Lhasa",
+  "yt": "4th–8th month, 1720",
+  "p": {
+   "西宁": "Xining",
+   "青海草原": "Kokonor grasslands",
+   "木鲁乌苏": "Murui Usu",
+   "喀喇乌苏": "Kara Usu",
+   "拉萨": "Lhasa"
+  }
+ },
+ "route:入藏·南路（噶尔弼）": {
+  "old": "Into Tibet: southern column (Galbi)",
+  "mod": "Kangding, Sichuan – Batang – Chamdo, Tibet – Lhasa",
+  "yt": "4th–8th month, 1720",
+  "p": {
+   "打箭炉": "Dajianlu",
+   "巴塘": "Batang",
+   "察木多": "Chamdo",
+   "拉里": "Lhari",
+   "拉萨": "Lhasa"
+  }
+ },
+ "route:平准·北路（班第）": {
+  "old": "Dzungar campaign: northern column (Bandi)",
+  "mod": "Uliastai – Khovd, Mongolia – Emin, Xinjiang – Ili",
+  "yt": "2nd–5th month, 1755",
+  "p": {
+   "乌里雅苏台": "Uliastai",
+   "科布多": "Khovd",
+   "额尔齐斯河": "Irtysh",
+   "额敏": "Emin",
+   "伊犁": "Ili"
+  }
+ },
+ "route:平准·西路（永常）": {
+  "old": "Dzungar campaign: western column (Yongchang)",
+  "mod": "Barkol – Ürümqi – Bortala – Ili, Xinjiang",
+  "yt": "2nd–5th month, 1755",
+  "p": {
+   "巴里坤": "Barkol",
+   "乌鲁木齐": "Ürümqi",
+   "库尔喀喇乌苏": "Kur Kara Usu",
+   "博尔塔拉": "Bortala",
+   "伊犁": "Ili"
+  }
+ },
+ "route:土尔扈特东归": {
+  "old": "Return of the Torghuts",
+  "mod": "east bank of the Volga, Russia – the Ural and Emba rivers and Turgay, Kazakhstan – Lake Balkhash – Ili, Xinjiang",
+  "yt": "winter 1770 – 6th month, 1771",
+  "p": {
+   "伏尔加河东岸": "east bank of the Volga",
+   "雅伊克河": "Yaik River",
+   "恩巴河": "Emba River",
+   "图尔盖": "Turgay",
+   "萨雷苏河": "Sarysu River",
+   "巴尔喀什湖西": "west of Lake Balkhash",
+   "沙喇伯勒": "Sharabel",
+   "伊犁": "Ili"
+  }
+ },
+ "route:福康安入廓尔喀": {
+  "old": "Fukang'an's invasion of Gorkha",
+  "mod": "Lhasa – Shigatse – Kyirong, Tibet – Rasuwa – Nuwakot, Nepal",
+  "yt": "3rd–8th month, 1792",
+  "p": {
+   "拉萨": "Lhasa",
+   "日喀则": "Shigatse",
+   "济咙": "Kyirong",
+   "热索桥": "Rasuwa Bridge",
+   "帕朗古": "Parangu"
+  }
+ },
+ "capital:富春（阮福映）": {
+  "old": "Phú Xuân (Nguyễn Ánh)",
+  "mod": "Huế, Vietnam"
+ },
+ "capital:升龙（西山）": {
+  "old": "Thăng Long (Tây Sơn)",
+  "mod": "Hanoi, Vietnam"
+ },
+ "capital:贵阳（吴周）": {
+  "old": "Guiyang (Wu's Zhou)",
+  "mod": "Guiyang, Guizhou"
+ },
+ "capital:实皆（贡榜）": {
+  "old": "Sagaing (Konbaung)",
+  "mod": "Sagaing, Sagaing Region, Myanmar"
+ },
+ "capital:建宁（隆武）": {
+  "old": "Jianning (Longwu)",
+  "mod": "Jian'ou, Fujian"
+ },
+ "capital:嘉定（阮主）": {
+  "old": "Gia Định (Nguyễn lords)",
+  "mod": "Ho Chi Minh City, Vietnam"
+ },
+ "capital:金边": {
+  "old": "Phnom Penh",
+  "mod": "Phnom Penh, Cambodia"
+ },
+ "capital:普勒列德": {
+  "old": "Plered",
+  "mod": "Pleret, Bantul, Yogyakarta, Indonesia"
+ },
+ "capital:金吉": {
+  "old": "Gingee",
+  "mod": "Gingee, Tamil Nadu, India"
+ },
+ "capital:萨塔拉": {
+  "old": "Satara",
+  "mod": "Satara, Maharashtra, India"
+ },
+ "capital:约哈特": {
+  "old": "Jorhat",
+  "mod": "Jorhat, Assam, India"
+ },
+ "capital:东万律": {
+  "old": "Mandor",
+  "mod": "Mandor, West Kalimantan, Indonesia"
+ },
+ "river:洪泽湖": {
+  "old": "Hongze Lake",
+  "mod": "Hongze Lake"
+ },
+ "river:高邮湖": {
+  "old": "Gaoyou Lake",
+  "mod": "Gaoyou Lake"
+ },
+ "river:特穆尔图淖尔": {
+  "old": "Issyk-Kul",
+  "mod": "Issyk-Kul"
+ },
+ "river:巴勒喀什淖尔": {
+  "old": "Lake Balkhash",
+  "mod": "Lake Balkhash"
+ },
+ "river:博斯腾淖尔": {
+  "old": "Bosten Lake",
+  "mod": "Bosten Lake"
+ },
+ "river:呼伦池": {
+  "old": "Lake Hulun",
+  "mod": "Lake Hulun"
+ },
+ "river:贝尔池": {
+  "old": "Lake Buir",
+  "mod": "Lake Buir"
+ },
+ "river:兴凯湖": {
+  "old": "Xingkai Lake",
+  "mod": "Xingkai Lake (Khanka)"
+ },
+ "range:阿尔泰山": {
+  "old": "Altai Mountains",
+  "mod": "Altai Mountains"
+ },
+ "range:肯特山": {
+  "old": "Khentii Mountains",
+  "mod": "Khentii Mountains"
+ }
+}

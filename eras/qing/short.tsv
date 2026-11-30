@@ -1,0 +1,24 @@
+# 时间轴短标题（《规范-页面》第六节「时间轴」）：每个节点一行，节点 = 年份（按月的节点写「年份.月」，如 1910.8）。中文不超过 5 字，英文尽量不超过 18 个字母。
+# 由 core/v1/overlay.py 并入 v1 数据；改完重新运行 python run.py --v1 --web。1644 年衔接节点照元明卷。
+节点	标题	短标题	英文
+1644	甲申之变·清军入关	清军入关	Qing in Beijing
+1645	弘光覆亡·剃发令	弘光覆亡	Fall of Hongguang
+1647	隆武覆亡·永历即位	永历即位	Yongli enthroned
+1650	金李反正·广州之屠	广州之屠	Fall of Guangzhou
+1652	两蹶名王	两蹶名王	Li Dingguo
+1659	三路入滇·郑成功北伐	郑成功北伐	Koxinga's Nanjing
+1662	郑成功收复台湾·永历殉国	收复台湾	Taiwan recovered
+1674	三藩之乱	三藩之乱	Three Feudatories
+1681	平定三藩	平定三藩	Feudatories end
+1683	澎湖之战·台湾归清	统一台湾	Taiwan to Qing
+1689	雅克萨·尼布楚条约	尼布楚条约	Nerchinsk
+1697	亲征噶尔丹	昭莫多之战	Jao Modo
+1720	驱准安藏	驱准安藏	Tibet expedition
+1728	平青海·恰克图条约	恰克图条约	Kyakhta
+1739	和通泊·光显寺·中准定界	中准定界	Altai border
+1757	平定准噶尔	平定准噶尔	Dzungars crushed
+1759	平定回部	平定回部	Altishahr taken
+1776	土尔扈特东归·平定两金川	平定两金川	Jinchuan
+1793	廓尔喀之役·马戛尔尼使华	廓尔喀之役	Gurkha war
+1804	白莲教平·越南阮朝	白莲教平	White Lotus ends
+1828	平定张格尔	平定张格尔	Jahangir crushed

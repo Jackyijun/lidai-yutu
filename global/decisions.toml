@@ -207,6 +207,42 @@ merge = [
 "minguo-xinzhongguo:会宁·朝鲜" = "会宁（朝鲜会宁）"                  # 自动取名为「会宁（朝鲜咸镜北道会宁）」
 "liangjin-nanbeichao:鄂州" = "鄂州"                                 # 自动取名为「武昌」（武汉武昌），原来的「武昌」（湖北鄂州）因此改名
 "qinhan:武昌" = "武昌"                                              # 秦汉至两晋的武昌（湖北鄂州），同上
+# 清卷第 3 批加进来以后自动取名会变的，钉回原 ID（2026-11-29）
+"songyuan:戈尔甘" = "戈尔甘（伊朗贡巴德卡武斯）"                                   # 自动取名为「戈尔甘」
+"liangjin-nanbeichao:怛逻斯" = "怛逻斯"                                  # 自动取名为「怛逻斯城」
+"hanmosanguo:莎车" = "莎车"                                            # 自动取名为「叶尔羌」
+"minguo-xinzhongguo:景栋" = "景栋"                                     # 自动取名为「孟艮」
+"minguo-xinzhongguo:洛坤" = "洛坤"                                     # 自动取名为「单马令」
+"minguo-xinzhongguo:盐源" = "盐源"                                     # 自动取名为「盐井」
+"hanmosanguo:西平" = "西平"                                            # 自动取名为「青唐城」
+"liangjin-nanbeichao:鄯州" = "乐都"                                    # 自动取名为「湟州」
+"minguo-xinzhongguo:威宁" = "威宁"                                     # 自动取名为「乌撒」
+"hanmosanguo:阆中" = "阆中"                                            # 自动取名为「阆州」
+"minguo-xinzhongguo:绥和" = "绥和"                                     # 自动取名为「富安」
+"hanmosanguo:夷陵" = "夷陵"                                            # 自动取名为「峡州」
+"songyuan:恩州" = "恩州（广东阳江）"                                         # 自动取名为「恩州」
+"zhanguo:i:新城" = "新城（河南伊川西南）"                                     # 自动取名为「新城」
+"minguo-xinzhongguo:沁县" = "沁州（山西沁县）"                               # 自动取名为「沁州」
+"songyuan:唐州" = "唐州（河南唐河）"                                         # 自动取名为「唐州」
+"minguo-xinzhongguo:大庾" = "大庾"                                     # 自动取名为「南安」
+"songyuan:祁州" = "祁州（河北安国）"                                         # 自动取名为「祁州」
+"hanmosanguo:皖" = "皖"                                              # 自动取名为「舒州」
+"hanmosanguo:吴郡" = "吴"                                             # 自动取名为「苏州」
+"hanmosanguo:辽东郡" = "襄平"                                           # 自动取名为「辽东城」
+"liangjin-nanbeichao:古尔甘" = "戈尔甘"                                  # 自动取名为「戈尔甘（伊朗戈尔甘）」
+"liangjin-nanbeichao:恩州" = "恩州"                                    # 自动取名为「恩州（广东恩平）」
+"liangjin-nanbeichao:沁州" = "沁州"                                    # 自动取名为「沁州（山西沁源）」
+"liangjin-nanbeichao:唐州" = "唐州"                                    # 自动取名为「唐州（河南泌阳）」
+"suitang:祁州" = "祁州"                                                # 自动取名为「祁州（河北无极）」
+"songyuan:苏州·辽" = "苏州"                                             # 自动取名为「苏州（辽宁大连金州）」
+"liangjin-nanbeichao:新城" = "新城"                                    # 自动取名为「抚顺」
+"minguo-xinzhongguo:萨列哈尔德" = "萨列哈尔德"                               # 自动取名为「奥布多尔斯克」
+"minguo-xinzhongguo:槟城" = "槟城"                                     # 自动取名为「槟榔屿」
+"minguo-xinzhongguo:康定" = "康定"                                     # 自动取名为「打箭炉」
+"minguo-xinzhongguo:嘉义" = "嘉义"                                     # 自动取名为「诸罗」
+"minguo-xinzhongguo:定海" = "定海"                                     # 自动取名为「舟山」
+"liangjin-nanbeichao:粟末" = "粟末"                                    # 自动取名为「吉林」
+"liangjin-nanbeichao:交州" = "交州"                                    # 自动取名为「升龙」
 
 [places.alias]
 # 两个已发布的组被新加的卷连成一处时只能留一个 ID，丢掉的 ID 记在这里（旧 ID = 现在那一组里任一条），
@@ -439,7 +475,7 @@ sites = [{lon = 127.18, lat = 37.48, note = "新罗汉山州、汉州治所（�
 
 [[place]]
 id = "汉城"
-refs = ["songyuan:汉州·新罗", "yuanming:i:汉城", "minguo-xinzhongguo:i:京城（朝鲜总督府）", "minguo-xinzhongguo:i:汉城（美军政厅）", "minguo-xinzhongguo:i:汉城（大韩民国）", "minguo-xinzhongguo:汉城"]
+refs = ["songyuan:汉州·新罗", "yuanming:i:汉城", "qing:i:汉城", "minguo-xinzhongguo:i:京城（朝鲜总督府）", "minguo-xinzhongguo:i:汉城（美军政厅）", "minguo-xinzhongguo:i:汉城（大韩民国）", "minguo-xinzhongguo:汉城"]
 mod = "韩国首尔"
 sites = [{lon = 126.98, lat = 37.57, note = "高丽杨州、南京，朝鲜汉阳、汉城，今首尔"}]
 
@@ -959,6 +995,37 @@ anchor = "minguo-xinzhongguo:巴达维亚"
 sites = [{lon = 106.81, lat = -6.13, to = 1808, note = "巽他加拉巴、查雅加达，1619 年起荷兰人的巴达维亚城（今雅加达老城区）"}, {lon = 106.85, lat = -6.21, from = 1809, note = "19 世纪初起城市中心南移韦尔特夫雷登（今雅加达中心）"}]
 
 
+# 清卷第 3 批（2026-11-29）：清卷给宋元卷、元明卷的共用点接了清代的城名（阿力麻里 → 惠远（伊犁）、轮台 → 乌鲁木齐 → 迪化、
+# 西州 → 吐鲁番），城址与民国卷的惠远、迪化、吐鲁番相距 10—30 km；按名字自动归并会把两个已发布的地点连成一处。
+# 定在原来的组里（anchor 写宋元卷的那一条，元明卷、清卷的同一点自动补进 add），民国卷的那几处仍各成一组
+[[place]]
+id = "阿力麻里"
+anchor = "songyuan:阿力麻里"
+add = ["yuanming:i:阿力麻里", "yuanming:i:阿力麻里（东察合台）"]   # 两条都城条目 at 指向这一点
+
+[[place]]
+id = "轮台"
+anchor = "songyuan:轮台"
+
+[[place]]
+id = "高昌"
+anchor = "songyuan:西州"
+add = ["yuanming:i:高昌"]
+
+[[place]]
+id = "大员"
+anchor = "yuanming:大员"                                  # 清卷改名承天府、东宁、台湾府（府城在今台南，大员在安平）；明郑都城条目随民国卷的台南
+
+[[place]]
+id = "伊犁"
+anchor = "qinhan:伊犁"
+add = ["qing:i:伊犁（准噶尔）"]                      # 准噶尔汗廷（伊犁河谷），与同一坐标的唐弓月城不是一处
+
+[[place]]
+id = "毗阇耶"
+anchor = "yuanming:毗阇耶"
+add = ["qing:i:归仁（西山）", "songyuan:i:毗阇耶"]   # 西山朝的都城在阇槃（毗阇耶）故地，不是今归仁市区；宋元卷的占城都城条目 at 指向这一点
+
 # ================================================================ 政权
 
 [polities]
@@ -982,7 +1049,7 @@ merge = [
 
 # 同名、前后两卷首尾相接，却不是同一政权的，不按同名合并（每组两个）
 separate = [
-  ["yuanming:朝鲜", "minguo-xinzhongguo:朝鲜"],                       # 李氏朝鲜（1392—1910）与日据朝鲜（1910—1945）
+  ["qing:朝鲜", "minguo-xinzhongguo:朝鲜"],                           # 李氏朝鲜（1392—1910）与日据朝鲜（1910—1945）；清卷加进来以前写的是元明卷
 ]
 
 # 全局 ID。同名政权的取名原则：统一王朝与南北朝诸朝用本名，同名的先秦诸侯国、十国政权加卷名
@@ -1012,6 +1079,13 @@ separate = [
 "qinhan:朝鲜" = "朝鲜"
 "yuanming:奥斯曼" = "奥斯曼帝国"                  # 第 1 批与民国卷的奥斯曼帝国首尾相接合并，取民国卷的名字；明代节点加进来后元明卷节点多，钉回
 "yuanming:朝鲜" = "朝鲜王朝"                    # 与秦汉卷的古朝鲜同名
+"songyuan:格鲁吉亚" = "格鲁吉亚·宋元"          # 第 3 批清卷接上元明卷，节点多过民国卷的格鲁吉亚，钉回原 ID
+"minguo-xinzhongguo:格鲁吉亚" = "格鲁吉亚"
+"yuanming:希瓦" = "希瓦"                      # 第 3 批清卷接上，元明、清两卷叫「希瓦汗国」的节点多过民国卷，钉回原 ID
+"tangsong:湖南" = "湖南"                      # 第 3 批清卷的湖南省同名（二级单位，所属政权取首见的吴周），各自钉 ID
+"qing:湖南" = "湖南（清）"
+"yuanming:甘肃" = "甘肃"                      # 元甘肃行省与清甘肃省同名
+"qing:甘肃" = "甘肃（清）"
 
 
 # ================================================================ 山川
@@ -1020,7 +1094,8 @@ separate = [
 [physical]
 # 春秋、战国的「泰山·沂山」把泰山和沂山连成一条，与其余各卷单画的泰山不是同一个对象；
 # 春秋卷的菏水（吴王夫差所开，连济、泗）与战国卷的鸿沟是两条运河，原先因今名相同被并在一起
-split = ["chunqiu:i:泰山·沂山", "zhanguo:i:泰山·沂山", "chunqiu:i:菏水"]
+split = ["chunqiu:i:泰山·沂山", "zhanguo:i:泰山·沂山", "chunqiu:i:菏水",
+         "qing:i:咸海", "qing:i:阿姆河"]   # 清卷第 3 批：清卷的咸海、阿姆河自成一组，不把元明卷的花剌子模海、阿母河与民国卷的咸海、阿姆河（都已发布）连成一处
 
 [physical.id]
 # 已发布的全局 ID 不改：秦汉卷并入后自动取名会变的，钉住原 ID
@@ -1083,6 +1158,8 @@ by_era = [
   "汉城|汉城",              # 元明 Hanseong（朝鲜王朝的汉城），民国 Seoul
   "会宁（朝鲜会宁）|会宁",  # 元明 Hoeryeong，民国 Hoeryong（同江界）
   "荷兰|荷兰",              # 元明 Dutch Republic（尼德兰联省共和国），民国 Netherlands
+  "乌里雅苏台|乌里雅苏台",  # 元明、清 Uliastai（今通行），民国 Uliassutai（当时的拼法）
+  "占巴塞|占巴塞",          # 清 Champasak（占巴塞王国），民国 Champassak（法属老挝时的拼法）
 ]
 
 [glossary.unify]

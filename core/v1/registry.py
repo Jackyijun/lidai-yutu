@@ -28,9 +28,9 @@ import legacy
 ROOT = Path(__file__).resolve().parents[2]
 GLOBAL = ROOT / "global"
 REVIEW = GLOBAL / "review"
-ERAS = ["chunqiu", "zhanguo", "qinhan", "hanmosanguo", "liangjin-nanbeichao", "suitang", "tangsong", "songyuan", "yuanming", "minguo-xinzhongguo"]
+ERAS = ["chunqiu", "zhanguo", "qinhan", "hanmosanguo", "liangjin-nanbeichao", "suitang", "tangsong", "songyuan", "yuanming", "qing", "minguo-xinzhongguo"]
 ERA_ZH = {"chunqiu": "春秋", "zhanguo": "战国", "qinhan": "秦汉", "hanmosanguo": "汉末", "liangjin-nanbeichao": "两晋",
-          "suitang": "隋唐", "tangsong": "唐宋", "songyuan": "宋元", "yuanming": "元明", "minguo-xinzhongguo": "民国"}
+          "suitang": "隋唐", "tangsong": "唐宋", "songyuan": "宋元", "yuanming": "元明", "qing": "清", "minguo-xinzhongguo": "民国"}
 
 
 def load_bundles():
@@ -352,16 +352,17 @@ def resolve_decisions(dec, B):
     return {k: walk(v, k == "physical") for k, v in dec.items()}
 
 
-# 元明卷第 1 段直接读宋元卷的 content/seeds.txt，两卷同键的州府是同一个点（元明卷 build.py 不许本卷的点与宋元卷重名）。
-# decisions.toml 里两卷共用的点只写一侧（songyuan:相州 或 yuanming:相州），这里补上另一侧：两卷的这个点同在一个全局地点里
-# （深链接 place: 跨卷通用，坐标改正两卷一起套用；main 里另有硬核对）。条目（卷:i:）各卷各有，不补。
-SHARED_SEEDS = {"songyuan": "yuanming"}
+# 元明卷第 1 段直接读宋元卷的 content/seeds.txt，两卷同键的州府是同一个点（元明卷 build.py 不许本卷的点与宋元卷重名）；
+# 清卷读宋元卷、元明卷的点（明清共用，只取清卷推算范围以内的），同样同键即同点。
+# decisions.toml 里共用的点只写一侧（songyuan:相州、yuanming:相州 或 qing:相州），这里补上其余各卷：这个点在各卷同在一个全局地点里
+# （深链接 place: 跨卷通用，坐标改正各卷一起套用；main 里另有硬核对）。条目（卷:i:）各卷各有，不补。
+SHARED_SEEDS = [("songyuan", "yuanming"), ("yuanming", "qing"), ("songyuan", "qing")]
 
 
 def share_refs(dec, B):
-    """decisions.toml（已换回序号）里宋元卷共用点的引用，补上元明卷的同一点"""
+    """decisions.toml（已换回序号）里共用点的引用，补上共用它的其他卷的同一点（各对卷走两遍，三卷互相补齐）"""
     out = {k: v for k, v in dec.items()}
-    for a, b in SHARED_SEEDS.items():
+    for a, b in SHARED_SEEDS + SHARED_SEEDS:
         if a not in B or b not in B:
             continue
         common = {p["key"] for p in B[a]["places"]} & {p["key"] for p in B[b]["places"]}
@@ -401,8 +402,8 @@ def share_refs(dec, B):
             pl = dict(pl)
             if "refs" in pl:
                 pl["refs"] = with_sibs(pl["refs"])
-            else:
-                pl["add"] = with_sibs(pl.get("add", []))
+            else:                         # 补的是 anchor 的共用点时不能把 anchor 自己补进 add（add 里的不参与自动归并）
+                pl["add"] = [r for r in with_sibs(pl.get("add", [])) if r != pl["anchor"]]
                 if sib(pl["anchor"]) and sib(pl["anchor"]) not in pl["add"]:
                     pl["add"].append(sib(pl["anchor"]))
             place.append(pl)
@@ -421,7 +422,7 @@ def check_shared(B, places, coords):
     gid = {r: p["id"] for p in places for r in p["refs"]}
     fix = {c["ref"]: (c["lon"], c["lat"]) for c in coords}
     bad = []
-    for a, b in SHARED_SEEDS.items():
+    for a, b in SHARED_SEEDS:
         if a not in B or b not in B:
             continue
         for k in sorted({p["key"] for p in B[a]["places"]} & {p["key"] for p in B[b]["places"]}):
@@ -830,7 +831,7 @@ def build_physical(B, dec):
 
 JUNCTIONS = [("chunqiu", "zhanguo"), ("zhanguo", "qinhan"), ("qinhan", "hanmosanguo"), ("hanmosanguo", "liangjin-nanbeichao"),
              ("liangjin-nanbeichao", "suitang"), ("suitang", "tangsong"), ("tangsong", "songyuan"),
-             ("songyuan", "yuanming")]
+             ("songyuan", "yuanming"), ("yuanming", "qing")]
 
 
 def shape_of(b, g):

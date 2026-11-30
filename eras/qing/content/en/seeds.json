@@ -1,0 +1,730 @@
+{
+ "会州": {
+  "n": {
+   "靖远县": "Jingyuan County"
+  }
+ },
+ "兴庆府": {
+  "n": {
+   "宁夏府": "Ningxia Fu"
+  }
+ },
+ "金州": {
+  "n": {
+   "兴安府": "Xing'an Fu"
+  }
+ },
+ "兰州": {
+  "n": {
+   "兰州府": "Lanzhou Fu"
+  }
+ },
+ "青唐": {
+  "n": {
+   "西宁府": "Xining Fu"
+  }
+ },
+ "凉州": {
+  "n": {
+   "凉州府": "Liangzhou Fu"
+  }
+ },
+ "甘州": {
+  "n": {
+   "甘州府": "Ganzhou Fu"
+  }
+ },
+ "沙州": {
+  "n": {
+   "敦煌县": "Dunhuang County"
+  }
+ },
+ "西州": {
+  "n": {
+   "吐鲁番": "Turpan"
+  }
+ },
+ "轮台": {
+  "n": {
+   "乌鲁木齐": "Ürümqi",
+   "迪化": "Dihua"
+  }
+ },
+ "焉耆": {
+  "n": {
+   "喀喇沙尔": "Karashahr"
+  }
+ },
+ "龟兹": {
+  "n": {
+   "库车": "Kucha"
+  }
+ },
+ "拨换城": {
+  "n": {
+   "阿克苏": "Aksu"
+  }
+ },
+ "于阗": {
+  "n": {
+   "和阗": "Khotan"
+  }
+ },
+ "阿力麻里": {
+  "n": {
+   "惠远（伊犁）": "Huiyuan (Ili)"
+  }
+ },
+ "葱岭守捉": {
+  "n": {
+   "色勒库尔": "Sarikol"
+  }
+ },
+ "嶲州": {
+  "n": {
+   "宁远府": "Ningyuan Fu"
+  }
+ },
+ "会川": {
+  "n": {
+   "会理州": "Huili Zhou"
+  }
+ },
+ "施州": {
+  "n": {
+   "施南府": "Shinan Fu"
+  }
+ },
+ "叙州": {
+  "n": {
+   "沅州府": "Yuanzhou Fu"
+  }
+ },
+ "溪州": {
+  "n": {
+   "永顺府": "Yongshun Fu"
+  }
+ },
+ "郢州": {
+  "n": {
+   "安陆府": "Anlu Fu"
+  }
+ },
+ "峡州": {
+  "n": {
+   "宜昌府": "Yichang Fu"
+  }
+ },
+ "颍州": {
+  "n": {
+   "颍州府": "Yingzhou Fu"
+  }
+ },
+ "曹州": {
+  "n": {
+   "曹州府": "Caozhou Fu"
+  }
+ },
+ "沂州": {
+  "n": {
+   "沂州府": "Yizhou Fu"
+  }
+ },
+ "徐州": {
+  "n": {
+   "徐州府": "Xuzhou Fu"
+  }
+ },
+ "棣州": {
+  "n": {
+   "武定府": "Wuding Fu"
+  }
+ },
+ "武州": {
+  "n": {
+   "宣化府": "Xuanhua Fu"
+  }
+ },
+ "交州": {
+  "n": {
+   "北城": "Bắc Thành"
+  }
+ },
+ "和林": {
+  "n": {
+   "额尔德尼召": "Erdene Zuu"
+  }
+ },
+ "宁江州": {
+  "n": {
+   "伯都讷": "Bedune"
+  }
+ },
+ "沈州": {
+  "n": {
+   "奉天府": "Fengtian Fu",
+   "盛京": "Shengjing"
+  }
+ },
+ "会宁府": {
+  "n": {
+   "阿勒楚喀": "Alchuka"
+  }
+ },
+ "五国城": {
+  "n": {
+   "三姓": "Sanxing"
+  }
+ },
+ "天津": {
+  "n": {
+   "天津州": "Tianjin Zhou",
+   "天津府": "Tianjin Fu"
+  }
+ },
+ "榆林": {
+  "n": {
+   "榆林府": "Yulin Fu"
+  }
+ },
+ "庄浪": {
+  "n": {
+   "平番县": "Pingfan County"
+  }
+ },
+ "赤斤": {
+  "n": {
+   "赤金": "Chijin"
+  }
+ },
+ "乌蒙": {
+  "n": {
+   "昭通府": "Zhaotong Fu"
+  }
+ },
+ "乌撒": {
+  "n": {
+   "威宁府": "Weining Fu"
+  }
+ },
+ "盐井": {
+  "n": {
+   "盐源县": "Yanyuan County"
+  }
+ },
+ "安顺": {
+  "n": {
+   "安顺府": "Anshun Fu"
+  }
+ },
+ "水西": {
+  "n": {
+   "大定府": "Dading Fu"
+  }
+ },
+ "泗城": {
+  "n": {
+   "泗城府": "Sicheng Fu"
+  }
+ },
+ "宁远": {
+  "n": {
+   "宁远州": "Ningyuan Zhou"
+  }
+ },
+ "乌拉": {
+  "n": {
+   "打牲乌拉": "Butha Ula"
+  }
+ },
+ "大员": {
+  "n": {
+   "承天府": "Chengtian Fu",
+   "东宁": "Dongning",
+   "台湾府": "Taiwan Fu"
+  }
+ },
+ "奥布多尔斯克": {
+  "mod": "Salekhard, Russia",
+  "n": {
+   "奥布多尔斯克": "Obdorsk"
+  }
+ },
+ "曼加泽亚": {
+  "mod": "Mangazeya ruins, Tazovsky, Russia",
+  "n": {
+   "曼加泽亚": "Mangazeya"
+  }
+ },
+ "图鲁汉斯克": {
+  "mod": "Turukhansk, Russia",
+  "n": {
+   "图鲁汉斯克": "Turukhansk"
+  }
+ },
+ "维柳伊斯克": {
+  "mod": "Vilyuysk, Sakha, Russia",
+  "n": {
+   "维柳伊斯克": "Vilyuysk"
+  }
+ },
+ "雅库茨克": {
+  "mod": "Yakutsk, Russia",
+  "n": {
+   "雅库茨克": "Yakutsk"
+  }
+ },
+ "维尔霍扬斯克": {
+  "mod": "Verkhoyansk, Sakha, Russia",
+  "n": {
+   "维尔霍扬斯克": "Verkhoyansk"
+  }
+ },
+ "中科雷姆斯克": {
+  "mod": "Srednekolymsk, Sakha, Russia",
+  "n": {
+   "中科雷姆斯克": "Srednekolymsk"
+  }
+ },
+ "鄂霍次克": {
+  "mod": "Okhotsk, Khabarovsk Krai, Russia",
+  "n": {
+   "鄂霍次克": "Okhotsk"
+  }
+ },
+ "塔乌伊斯克": {
+  "mod": "Tauysk, Magadan Oblast, Russia",
+  "n": {
+   "塔乌伊斯克": "Tauysk"
+  }
+ },
+ "阿纳德尔斯克": {
+  "mod": "around Markovo, Chukotka, Russia",
+  "n": {
+   "阿纳德尔斯克": "Anadyrsk"
+  }
+ },
+ "下堪察茨克": {
+  "mod": "southwest of Ust-Kamchatsk, Kamchatka, Russia (site of Nizhnekamchatsk)",
+  "n": {
+   "下堪察茨克": "Nizhnekamchatsk"
+  }
+ },
+ "博利舍列茨克": {
+  "mod": "east of Ust-Bolsheretsk, Kamchatka, Russia (site of Bolsheretsk)",
+  "n": {
+   "博利舍列茨克": "Bolsheretsk"
+  }
+ },
+ "彼得罗巴甫洛夫斯克": {
+  "mod": "Petropavlovsk-Kamchatsky, Russia",
+  "n": {
+   "彼得罗巴甫洛夫斯克": "Petropavlovsk"
+  }
+ },
+ "伊尔库茨克": {
+  "mod": "Irkutsk, Russia",
+  "n": {
+   "伊尔库茨克": "Irkutsk"
+  }
+ },
+ "上乌丁斯克": {
+  "mod": "Ulan-Ude, Russia",
+  "n": {
+   "上乌丁斯克": "Verkhneudinsk"
+  }
+ },
+ "恰克图": {
+  "mod": "Kyakhta, Buryatia, Russia",
+  "n": {
+   "恰克图": "Kyakhta"
+  }
+ },
+ "赤塔": {
+  "mod": "Chita, Russia",
+  "n": {
+   "赤塔": "Chita"
+  }
+ },
+ "尼布楚": {
+  "mod": "Nerchinsk, Zabaykalsky Krai, Russia",
+  "n": {
+   "尼布楚": "Nerchinsk"
+  }
+ },
+ "雅克萨": {
+  "mod": "Albazino, Amur Oblast, Russia",
+  "n": {
+   "雅克萨": "Yaksa (Albazin)"
+  }
+ },
+ "瑷珲": {
+  "mod": "Aihui, Heihe, Heilongjiang",
+  "n": {
+   "瑷珲": "Aigun"
+  }
+ },
+ "墨尔根": {
+  "mod": "Nenjiang, Heilongjiang",
+  "n": {
+   "墨尔根": "Mergen"
+  }
+ },
+ "齐齐哈尔": {
+  "mod": "Qiqihar, Heilongjiang",
+  "n": {
+   "齐齐哈尔": "Qiqihar"
+  }
+ },
+ "吉林": {
+  "mod": "Jilin City, Jilin",
+  "n": {
+   "吉林": "Jilin"
+  }
+ },
+ "鄂木斯克": {
+  "mod": "Omsk, Russia",
+  "n": {
+   "鄂木斯克": "Omsk"
+  }
+ },
+ "塞米巴拉金斯克": {
+  "mod": "Semey, Kazakhstan",
+  "n": {
+   "塞米巴拉金斯克": "Semipalatinsk"
+  }
+ },
+ "乌斯季卡缅诺戈尔斯克": {
+  "mod": "Öskemen, Kazakhstan",
+  "n": {
+   "乌斯季卡缅诺戈尔斯克": "Ust-Kamenogorsk"
+  }
+ },
+ "比斯克": {
+  "mod": "Biysk, Altai Krai, Russia",
+  "n": {
+   "比斯克": "Biysk"
+  }
+ },
+ "彼得罗巴甫洛夫斯克·哈萨克": {
+  "mod": "Petropavl, Kazakhstan",
+  "n": {
+   "彼得罗巴甫洛夫斯克": "Petropavlovsk"
+  }
+ },
+ "奥尔斯克": {
+  "mod": "Orsk, Orenburg Oblast, Russia",
+  "n": {
+   "奥尔斯克": "Orsk"
+  }
+ },
+ "突厥斯坦": {
+  "mod": "Turkistan (Yasy), Kazakhstan",
+  "n": {
+   "突厥斯坦": "Turkistan"
+  }
+ },
+ "浩罕": {
+  "mod": "Kokand, Uzbekistan",
+  "n": {
+   "浩罕": "Kokand"
+  }
+ },
+ "巴里坤": {
+  "mod": "Barkol, Xinjiang",
+  "n": {
+   "巴里坤": "Barkol"
+  }
+ },
+ "塔尔巴哈台": {
+  "mod": "Tacheng, Xinjiang",
+  "n": {
+   "塔尔巴哈台": "Tarbagatai"
+  }
+ },
+ "乌什": {
+  "mod": "Uqturpan (Wushi), Xinjiang",
+  "n": {
+   "乌什": "Ush"
+  }
+ },
+ "安龙": {
+  "mod": "Anlong, Guizhou",
+  "n": {
+   "安隆所": "Anlong Battalion",
+   "安龙府": "Anlong Fu",
+   "安笼所": "Anlong Battalion",
+   "南笼厅": "Nanlong Subprefecture",
+   "南笼府": "Nanlong Fu",
+   "兴义府": "Xingyi Fu",
+   "安龙": "Anlong"
+  }
+ },
+ "打箭炉": {
+  "mod": "Kangding, Sichuan",
+  "n": {
+   "打箭炉": "Dajianlu"
+  }
+ },
+ "理塘": {
+  "mod": "Litang, Sichuan",
+  "n": {
+   "理塘": "Litang"
+  }
+ },
+ "巴塘": {
+  "mod": "Batang, Sichuan",
+  "n": {
+   "巴塘": "Batang"
+  }
+ },
+ "中甸": {
+  "mod": "Shangri-La, Yunnan",
+  "n": {
+   "中甸": "Zhongdian"
+  }
+ },
+ "维西": {
+  "mod": "Weixi, Yunnan",
+  "n": {
+   "维西": "Weixi"
+  }
+ },
+ "阿墩子": {
+  "mod": "Deqin, Yunnan",
+  "n": {
+   "阿墩子": "Adunzi"
+  }
+ },
+ "舟山": {
+  "mod": "Dinghai, Zhoushan, Zhejiang",
+  "n": {
+   "舟山": "Zhoushan"
+  }
+ },
+ "厦门": {
+  "mod": "Xiamen, Fujian",
+  "n": {
+   "厦门": "Xiamen"
+  }
+ },
+ "诸罗": {
+  "mod": "Chiayi, Taiwan",
+  "n": {
+   "诸罗": "Zhuluo"
+  }
+ },
+ "凤山": {
+  "mod": "Zuoying, Kaohsiung, Taiwan",
+  "n": {
+   "凤山": "Fengshan"
+  }
+ },
+ "彰化": {
+  "mod": "Changhua, Taiwan",
+  "n": {
+   "半线": "Banxian",
+   "彰化": "Zhanghua"
+  }
+ },
+ "淡水": {
+  "mod": "Tamsui, New Taipei, Taiwan",
+  "n": {
+   "淡水": "Danshui"
+  }
+ },
+ "噶玛兰": {
+  "mod": "Yilan, Taiwan",
+  "n": {
+   "蛤仔难": "Gezainan",
+   "噶玛兰": "Gamalan"
+  }
+ },
+ "廓尔喀": {
+  "mod": "Gorkha, Nepal",
+  "n": {
+   "廓尔喀": "Gorkha"
+  }
+ },
+ "不丹": {
+  "mod": "Thimphu–Punakha, Bhutan",
+  "n": {
+   "不丹": "Bhutan"
+  }
+ },
+ "阿萨姆": {
+  "mod": "Sivasagar (Garhgaon), Assam, India",
+  "n": {
+   "阿萨姆": "Assam"
+  }
+ },
+ "曼尼普尔": {
+  "mod": "Imphal, Manipur, India",
+  "n": {
+   "曼尼普尔": "Manipur"
+  }
+ },
+ "加尔各答": {
+  "mod": "Kolkata, West Bengal, India",
+  "n": {
+   "加尔各答": "Calcutta"
+  }
+ },
+ "马德拉斯": {
+  "mod": "Chennai, Tamil Nadu, India",
+  "n": {
+   "马德拉斯": "Madras"
+  }
+ },
+ "孟买": {
+  "mod": "Mumbai, Maharashtra, India",
+  "n": {
+   "孟买": "Bombay"
+  }
+ },
+ "本地治里": {
+  "mod": "Puducherry, India",
+  "n": {
+   "本地治里": "Pondicherry"
+  }
+ },
+ "浦那": {
+  "mod": "Pune, Maharashtra, India",
+  "n": {
+   "浦那": "Poona"
+  }
+ },
+ "那格浦尔": {
+  "mod": "Nagpur, Maharashtra, India",
+  "n": {
+   "那格浦尔": "Nagpur"
+  }
+ },
+ "塞林伽巴丹": {
+  "mod": "Srirangapatna, Karnataka, India",
+  "n": {
+   "塞林伽巴丹": "Seringapatam"
+  }
+ },
+ "勒克瑙": {
+  "mod": "Lucknow, Uttar Pradesh, India",
+  "n": {
+   "勒克瑙": "Lucknow"
+  }
+ },
+ "斋浦尔": {
+  "mod": "Jaipur, Rajasthan, India",
+  "n": {
+   "斋浦尔": "Jaipur"
+  }
+ },
+ "焦特布尔": {
+  "mod": "Jodhpur, Rajasthan, India",
+  "n": {
+   "焦特布尔": "Jodhpur"
+  }
+ },
+ "卡拉特": {
+  "mod": "Kalat, Balochistan, Pakistan",
+  "n": {
+   "卡拉特": "Kalat"
+  }
+ },
+ "嘉定": {
+  "mod": "Ho Chi Minh City, Vietnam",
+  "n": {
+   "嘉定": "Gia Định"
+  }
+ },
+ "河仙": {
+  "mod": "Hà Tiên, An Giang, Vietnam",
+  "n": {
+   "河仙": "Hà Tiên"
+  }
+ },
+ "占巴塞": {
+  "mod": "Champasak, Laos",
+  "n": {
+   "占巴塞": "Champasak"
+  }
+ },
+ "呵叻": {
+  "mod": "Nakhon Ratchasima (Khorat), Thailand",
+  "n": {
+   "呵叻": "Khorat"
+  }
+ },
+ "吞武里": {
+  "mod": "Bangkok, Thailand",
+  "n": {
+   "吞武里": "Thonburi",
+   "曼谷": "Bangkok"
+  }
+ },
+ "丹那沙林": {
+  "mod": "Myeik (Mergui), Tanintharyi, Myanmar",
+  "n": {
+   "丹那沙林": "Tenasserim"
+  }
+ },
+ "土瓦": {
+  "mod": "Dawei, Tanintharyi, Myanmar",
+  "n": {
+   "土瓦": "Tavoy"
+  }
+ },
+ "槟榔屿": {
+  "mod": "Penang, Malaysia",
+  "n": {
+   "槟榔屿": "Penang"
+  }
+ },
+ "新加坡": {
+  "mod": "Singapore",
+  "n": {
+   "新加坡": "Singapore"
+  }
+ },
+ "坤甸": {
+  "mod": "Pontianak, West Kalimantan, Indonesia",
+  "n": {
+   "坤甸": "Pontianak"
+  }
+ },
+ "帝汶": {
+  "mod": "Dili, Timor-Leste",
+  "n": {
+   "帝汶": "Timor"
+  }
+ },
+ "德拉伊耶": {
+  "mod": "Diriyah, Riyadh, Saudi Arabia",
+  "n": {
+   "德拉伊耶": "Diriyah"
+  }
+ },
+ "霹雳": {
+  "mod": "Perak, Malaysia",
+  "n": {
+   "霹雳": "Perak"
+  }
+ },
+ "列城": {
+  "mod": "Leh, Ladakh, India",
+  "n": {
+   "列城": "Leh"
+  }
+ },
+ "阿尔莫拉": {
+  "mod": "Almora, Uttarakhand, India",
+  "n": {
+   "阿尔莫拉": "Almora"
+  }
+ },
+ "东万律": {
+  "mod": "Mandor, West Kalimantan, Indonesia",
+  "n": {
+   "东万律": "Mandor"
+  }
+ }
+}

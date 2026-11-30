@@ -604,6 +604,7 @@ def apply(slug, b, strict=True, log=print):
                 if k in geoms:
                     members.setdefault(str(p), []).append(k)
             import shapely
+            opk = None
             for p, ks in sorted(members.items()):
                 if len(ks) < 2 and ks[0] == p:
                     continue
@@ -612,7 +613,21 @@ def apply(slug, b, strict=True, log=print):
                 if rr:
                     pu[p] = put(rr)
                     big = max(ks, key=lambda k: geoms[k][0].area)
-                    L = engine_label(slug, b, g) if p in split else ul.get(big)
+                    if p in split:
+                        L = engine_label(slug, b, g)
+                    else:
+                        # 多半在对方范围内的政权：照搬对方同键政权的注记（同单位层），落在合并后的疆域以外的不用；多半在范围外的：用本卷的；
+                        # 都没有再取面积最大的单位的。原先一律取最后这个：元明卷 1644 年的明（南明）面积最大的是奴儿干都司，注记落到黑龙江下游，
+                        # 波兰立陶宛联邦落在波兰；隋唐卷 755 年的唐落在北庭
+                        if opk is None:                   # 对方的政权表（键 → 序号）：多单位政权本身不直接占点，引擎结果的 keys 里没有
+                            import legacy
+                            opk = {q["key"]: str(j) for j, q in enumerate(legacy.bundle_of(owner)["polities"])}
+                        op = opk.get(b["polities"][int(p)]["key"])
+                        a_in, a_out = sum(geoms[k][1] for k in ks), sum(geoms[k][2] for k in ks)
+                        L = (on["pul"].get(op) if op is not None else None) if a_in >= a_out else en["pul"].get(p)
+                        if L and not g.contains(shapely.Point(L[0], L[1])):
+                            L = None
+                        L = L or ul.get(big)
                     if L:
                         pul[p] = L
             n["u"], n["ul"], n["pu"], n["pul"] = u, ul, pu, pul

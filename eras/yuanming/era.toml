@@ -53,9 +53,9 @@ at = "1279"
 note = "共用节点，以宋元卷为准（global/junctions.toml）：本卷 1279 年节点在宋元卷的推算范围内照搬它的疆域；元代各节点读宋元卷的归属点，1279 年各点的归属与标题、概述照宋元卷末节点"
 
 [junction.next]
-era = "minguo-xinzhongguo"
-at = "空档 1644 — 1911"
-note = "清卷 qing 待补（第 8 步第 3—5 批）；1644 年节点将与清卷共用，以清卷为准"
+era = "qing"
+at = "1644"
+note = "共用节点，以清卷为准（global/junctions.toml）：本卷 1644 年节点在清卷的推算范围内照搬它的疆域；清卷读本卷的归属点，1644 年各点的归属与标题、概述照本卷末节点"
 
 [web]                         # 新页面（core/web/template.html）各卷不同的文字与开关，说明见 core/web/README.md
 # 时间单位：ym 年 + 月（节点多数按年，1644 年三月一个节点按月）

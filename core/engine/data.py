@@ -24,7 +24,7 @@ from shapely.geometry import shape, box
 ROOT = Path(__file__).resolve().parents[2]
 V1 = ROOT / "build" / "v1"
 NE = ROOT / "geodata" / "ne"
-ERAS = ["chunqiu", "zhanguo", "qinhan", "hanmosanguo", "liangjin-nanbeichao", "suitang", "tangsong", "songyuan", "yuanming", "minguo-xinzhongguo"]   # 同 core/v1/registry.py 的 ERAS（引擎不 import v1 的模块；加卷时两处同改，根 run.py 的 ERAS 另带图名）
+ERAS = ["chunqiu", "zhanguo", "qinhan", "hanmosanguo", "liangjin-nanbeichao", "suitang", "tangsong", "songyuan", "yuanming", "qing", "minguo-xinzhongguo"]   # 同 core/v1/registry.py 的 ERAS（引擎不 import v1 的模块；加卷时两处同改，根 run.py 的 ERAS 另带图名）
 
 try:
     import tomllib
@@ -227,7 +227,7 @@ def reach_mult(slug, s):
     「点 经 纬 归属 …」后面的 R=倍数（唐宋、宋元、民国），或 Python 文件里的 RM 字典（汉末、秦汉）；也可以写成几个文件的列表
     （元明卷读宋元卷的 seeds.txt 加本卷的），路径相对本卷目录。不写 seeds、也没有 content/seeds.txt 的卷一律取 1"""
     out = {}
-    if isinstance(s.get("seeds"), list):           # 几个文件（元明卷：宋元卷的点 + 本卷补的点；两份不许重名，元明卷第 1 段查过）
+    if isinstance(s.get("seeds"), list):           # 几个文件（元明卷：宋元卷的点 + 本卷补的点；清卷：宋元卷、元明卷的点 + 本卷补的点；各份不许重名，两卷第 1 段查过）
         for one in s["seeds"]:
             out.update(reach_mult(slug, dict(s, seeds=one)))
         return out

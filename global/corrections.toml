@@ -2,7 +2,7 @@
 # 两者都汇总进 global/corrections.md。改完一条就删一条。
 # era 卷短名；at 年份或节点；what 改什么；why 依据。
 # 标 step = 3 和 id 的由 core/v1/overlay.py 在新页面上改（id 对应其中的改正函数，第 3 步起）。
-# 元明卷直接读宋元卷的 seeds.txt：改宋元卷州府（共用的点）的条目，era 要把两卷都列上（songyuan、yuanming）。
+# 元明卷、清卷直接读宋元卷的 seeds.txt（清卷还读元明卷的）：改共用点的条目，era 要把读它的各卷都列上（songyuan、yuanming、qing）。
 
 [[fix]]
 id = "tangsong-zhancheng"
@@ -23,7 +23,7 @@ why = "802 年阇耶跋摩二世统一陆、水真腊，建吴哥王朝。979 �
 [[fix]]
 id = "songyuan-indrapura"
 step = 3
-era = "songyuan、yuanming"
+era = "songyuan、yuanming、qing"
 at = "1000 年以后各节点"
 what = "州府「因陀罗补罗」1000 年改名「毗阇耶（迁都）」不对：迁都的是占城朝廷，因陀罗补罗这个点没动，名字应保留；毗阇耶另有一点"
 why = "1000 年占城迁都毗阇耶（今平定），因陀罗补罗仍是占城北部的城邑。"

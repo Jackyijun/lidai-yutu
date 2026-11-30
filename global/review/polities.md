@@ -29,25 +29,32 @@
 | 唐（春秋）↔ 唐（唐宋） | Tang | 1261 |
 | 西魏（秦汉）↔ 西魏（两晋） | Western Wei | 740 |
 | 朝鲜（秦汉）↔ 朝鲜（元明） | Joseon | 1513 |
+| 朝鲜（秦汉）↔ 朝鲜（清） | Joseon | 1755 |
 | 亚美尼亚（两晋）↔ 亚美尼亚（民国） | Armenia | 1491 |
 
 ## 同一政权、各卷英文名不同
 
 | 全局 ID | 各卷英文名 |
 | --- | --- |
-| 占城 | 汉末 Linyi (Champa)；两晋 Linyi (Champa)；隋唐 Linyi (Champa)；唐宋 Huanwang (Champa)；宋元 Champa；元明 Champa |
-| 真腊 | 两晋 Chenla；隋唐 Chenla；唐宋 Wendan (Land Chenla)；宋元 Khmer Empire (Angkor)；元明 Khmer Empire (Angkor) |
+| 占城 | 汉末 Linyi (Champa)；两晋 Linyi (Champa)；隋唐 Linyi (Champa)；唐宋 Huanwang (Champa)；宋元 Champa；元明 Champa；清 Champa |
+| 真腊 | 两晋 Chenla；隋唐 Chenla；唐宋 Wendan (Land Chenla)；宋元 Khmer Empire (Angkor)；元明 Khmer Empire (Angkor)；清 Khmer Empire (Angkor) |
 | 辽 | 两晋 Khitan；隋唐 Khitan；唐宋 Khitan；宋元 Liao |
 | 于阗 | 两晋 Khotan；隋唐 Khotan；唐宋 Kingdom of Khotan；宋元 Kingdom of Khotan |
-| 大越 | 唐宋 Annan；宋元 Đại Việt (Jiaozhi)；元明 Đại Việt (Jiaozhi) |
-| 荷兰 | 元明 Dutch Republic；民国 Netherlands |
+| 大越 | 唐宋 Annan；宋元 Đại Việt (Jiaozhi)；元明 Đại Việt (Jiaozhi)；清 Đại Việt (Jiaozhi) |
+| 荷兰 | 元明 Dutch Republic；清 Dutch Republic；民国 Netherlands |
+| 也门 | 清 Yemen (Qasimid Imamate)；民国 Yemen |
+| 马斯喀特和阿曼 | 清 Oman；民国 Muscat and Oman |
+| 西藏地方政府（噶厦） | 清 Tibet；民国 Local Government of Xizang (Kashag) |
+| 沙特（内志） | 清 Saudis (Emirate of Diriyah)；民国 Saudi State (Nejd) |
+| 阿富汗 | 清 Afghanistan (Durrani Empire)；民国 Afghanistan |
+| 埃及 | 清 Egypt (Muhammad Ali)；民国 Egypt |
 | 晋（西晋·东晋） | 汉末 Western Jin；两晋 Jin (Western and Eastern Jin) |
+| 奥斯曼帝国 | 元明 Ottomans；清 Ottomans；民国 Ottoman Empire |
 | 东汉 | 秦汉 Han；汉末 Eastern Han |
 | 西夏 | 唐宋 Dingnan Jun；宋元 Western Xia |
+| 希瓦 | 元明 Khanate of Khiva；清 Khanate of Khiva；民国 Khiva |
 | 韩 | 战国 Han；秦汉 Han (韓) |
-| 奥斯曼帝国 | 元明 Ottomans；民国 Ottoman Empire |
 | 安西 | 隋唐 Anxi Protectorate；唐宋 Anxi |
-| 希瓦 | 元明 Khanate of Khiva；民国 Khiva |
 | 凉州六谷部 | 唐宋 Liangzhou Tibetan tribes；宋元 Six Valleys tribes of Liangzhou |
 | 韩遂·马腾 | 秦汉 Liang Province rebels；汉末 Han Sui & Ma Teng |
 | 北庭 | 隋唐 Beiting Protectorate；唐宋 Beiting |

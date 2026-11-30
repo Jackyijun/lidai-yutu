@@ -3,7 +3,7 @@
 
   python run.py                    各卷全部构建：各卷第 1 段 → 统一引擎推算疆域 → v1 数据 → 新页面，再更新首页；产物收进 docs/
   python run.py zhanguo songyuan   只构建这几卷（短名见 python run.py --list）；照搬它们衔接节点的卷也一并重出 v1 与页面，
-                                   第 1 段读它们整套归属的卷（宋元卷 → 元明卷）连第 1 段、疆域一起重算
+                                   第 1 段读它们整套归属的卷（宋元卷 → 元明卷 → 清卷）连第 1 段、疆域一起重算
   python run.py --html             各卷第 1 段只重新汇编、不重算疆域（须先完整构建过一次）
   python run.py --draft            英文有缺译或过期时也照常生成（缺译处显示中文），只供预览
   python run.py --web              不重算各卷，只由 eras/<短名>/source.json 与 engine.json 重建全局表、v1 数据和新页面
@@ -42,6 +42,7 @@ ERAS = [
     ("tangsong",            "唐宋之际形势图",             "755—979"),
     ("songyuan",            "宋辽夏金元形势图",           "979—1279"),
     ("yuanming",            "元明形势图",                 "1279—1644"),
+    ("qing",                "清代形势图",                 "1644—1911"),
     ("minguo-xinzhongguo",  "民国至新中国初期形势图",     "1911—1954"),
 ]
 SLUGS = [e[0] for e in ERAS]
@@ -52,11 +53,11 @@ def sha(p):
 
 
 # 第 1 段要读邻卷 source.json 的卷 → 读哪几卷：秦汉卷照搬战国卷末节点、汉末卷首节点的文字；元明卷读宋元卷的归属点与
-# 1279 年节点的整套归属。这些卷放在所读的卷之后构建
-READS = {"qinhan": ("zhanguo", "hanmosanguo"), "yuanming": ("songyuan",)}
+# 1279 年节点的整套归属；清卷读元明卷（连同它读的宋元卷）的归属点与 1644 年节点的整套归属。这些卷放在所读的卷之后构建
+READS = {"qinhan": ("zhanguo", "hanmosanguo"), "yuanming": ("songyuan",), "qing": ("yuanming",)}
 # 所读的卷重建时，这几卷第 1 段也跟着重跑。秦汉卷读邻卷的文字、汉末卷 184 年的所属政权与点、战国卷的秦郡，暂不跟
-# （衔接审定只查得出疆域）；元明卷读宋元卷整套归属，跟着重跑，--check 另有 stale_reader 核对
-RERUN_WITH = ("yuanming",)
+# （衔接审定只查得出疆域）；元明卷读宋元卷、清卷读元明卷整套归属，跟着重跑，--check 另有 stale_reader 核对
+RERUN_WITH = ("yuanming", "qing")
 
 
 def build_order(slugs):
@@ -78,34 +79,65 @@ def build_order(slugs):
     return out
 
 
+# stale_reader 核对的读卷：读者 → (所读的卷, 衔接年份, 只比读者推算范围以内的点)
+STALE = {"yuanming": ("songyuan", 1279, False), "qing": ("yuanming", 1644, True)}
+STALE_ZH = {"songyuan": "宋元", "yuanming": "元明", "qing": "清"}
+
+
 def stale_reader(slug):
-    """元明卷第 1 段读宋元卷：宋元卷的归属点、1279 年节点（归属、所属政权、别名、治所、斜线、标题、概述）与元明卷 1279 年
-    对不上的（宋元卷改了，元明卷第 1 段没重跑），返回说明；对得上返回 None"""
-    if slug != "yuanming" or not all((ROOT / "eras" / s / "source.json").exists() for s in ("songyuan", "yuanming")):
+    """元明卷第 1 段读宋元卷、清卷读元明卷：所读的卷的归属点、衔接节点（归属、所属政权、别名、治所、斜线、标题、概述）与本卷
+    首节点对不上的（所读的卷改了，本卷第 1 段没重跑），返回说明；对得上返回 None。清卷只取它推算范围以内的点，按点 ID 对"""
+    if slug not in STALE:
+        return None
+    src, year, by_id = STALE[slug]
+    zs, zr = STALE_ZH[src], STALE_ZH[slug]
+    if not all((ROOT / "eras" / s / "source.json").exists() for s in (src, slug)):
         return None
     import json
-    sy, ym = (json.loads((ROOT / "eras" / s / "source.json").read_text(encoding="utf8")) for s in ("songyuan", "yuanming"))
+    sy, ym = (json.loads((ROOT / "eras" / s / "source.json").read_text(encoding="utf8")) for s in (src, slug))
     a, b = sy["geo"]["snaps"][-1], ym["geo"]["snaps"][0]
     ka, kb = [u["k"] for u in sy["data"]["units"]], [u["k"] for u in ym["data"]["units"]]
     sa, sb = sy["data"]["seeds"], ym["data"]["seeds"]
-    def early(x):                                 # 1280 年以前的名称沿革（元明卷 names.txt 只在其后接写）
+    def early(x):                                 # 衔接年份以前的名称沿革（读者的 names.txt 只在其后接写）
         nm, nme = x.get("nm") or [[0, x["n"]]], x.get("nme") or [x.get("ne")]
-        k = len([n for n in nm if n[0] < 1280])
+        k = len([n for n in nm if n[0] <= year])
         return nm[:k], nme[:k]
-    pt = lambda x: (x["id"], x["lon"], x["lat"], x.get("t"), x.get("mod"), x.get("mode"), x.get("ne"), early(x))
-    own = [l.split()[0] for l in (ROOT / "eras" / "yuanming" / "content" / "seeds.txt").read_text(encoding="utf8").splitlines()
+    def pt(x):                                    # 区域辅助点（r）只当治所时显示，英文可由读者一卷补上（元明卷补了宋元卷几个），不比英文
+        if x.get("t") == "r":
+            return (x["id"], x["lon"], x["lat"], x["t"], x.get("mod"), early(x)[0])
+        return (x["id"], x["lon"], x["lat"], x.get("t"), x.get("mod"), x.get("mode"), x.get("ne"), early(x))
+    own = [l.split()[0] for l in (ROOT / "eras" / slug / "content" / "seeds.txt").read_text(encoding="utf8").splitlines()
            if l.strip() and not l.lstrip().startswith("#")]
-    if [pt(x) for x in sa] != [pt(x) for x in sb[:len(sa)]] or [x["id"] for x in sb[len(sa):]] != own:
-        return "宋元卷的归属点改了，元明卷第 1 段没重跑（python run.py yuanming）"
-    units = {ka[int(u)] for u in a["pol"]} | {ka[v] for v in a["pol"].values()}   # 占点的单位与它们的所属政权
+    ib = {x["id"]: i for i, x in enumerate(sb)}
+    if by_id:                                     # 清卷：元明卷的点里本卷推算范围以内的（同第 1 段 src/build.py 的 REGION），依次排在本卷前面
+        import tomllib
+        from shapely.geometry import Point, Polygon, box
+        from shapely.ops import unary_union
+        E = tomllib.loads((ROOT / "eras" / slug / "era.toml").read_text(encoding="utf8"))["engine"]
+        x0, x1, y0, y1 = E["box"]
+        reg = box(x0, y0, x1, y1)
+        if E.get("exclude"):
+            reg = reg.difference(unary_union([Polygon(q) for q in E["exclude"]]))
+        keep = [i for i, x in enumerate(sa) if reg.contains(Point(x["lon"], x["lat"]))]
+        n = len(keep)
+        if [pt(sa[i]) for i in keep] != [pt(x) for x in sb[:n]] or [x["id"] for x in sb[n:]] != own:
+            return f"{zs}卷的归属点改了，{zr}卷第 1 段没重跑（python run.py {slug}）"
+    else:
+        keep = list(range(len(sa)))
+        if [pt(x) for x in sa] != [pt(x) for x in sb[:len(sa)]] or [x["id"] for x in sb[len(sa):]] != own:
+            return f"{zs}卷的归属点改了，{zr}卷第 1 段没重跑（python run.py {slug}）"
+    units = {ka[a["own"][i]] for i in keep if a["own"][i] >= 0}   # 本卷范围以内占点的单位与它们的所属政权
+    units |= {ka[v] for k, v in a["pol"].items() if ka[int(k)] in units}
     sub = lambda d, ks, f=lambda v: v: {ks[int(k)]: f(v) for k, v in d.items() if ks[int(k)] in units}
-    same = ([ka[u] if u >= 0 else None for u in a["own"]] == [kb[u] if u >= 0 else None for u in b["own"][:len(sa)]]
+    seat_ok = lambda d, ks, ss: {ks[int(k)]: ss[v]["id"] for k, v in d.items() if ks[int(k)] in units and ss[v]["id"] in ib}
+    same = ((a["y"], a.get("m")) == (b["y"], b.get("m")) == (year, None)
+            and [ka[a["own"][i]] if a["own"][i] >= 0 else None for i in keep] == [kb[u] if u >= 0 else None for u in b["own"][:len(keep)]]
             and sub(a["pol"], ka, lambda v: ka[v]) == sub(b["pol"], kb, lambda v: kb[v])
             and sub(a["lab"], ka) == sub(b["lab"], kb) and sub(a.get("labe", {}), ka) == sub(b.get("labe", {}), kb)
-            and sub(a["seat"], ka, lambda v: sa[v]["id"]) == sub(b["seat"], kb, lambda v: sb[v]["id"])
-            and {ka[i] for i in a["h"]} == {kb[i] for i in b["h"] if kb[i] in units}
+            and seat_ok(a["seat"], ka, sa) == seat_ok(b["seat"], kb, sb)
+            and {ka[i] for i in a["h"] if ka[i] in units} == {kb[i] for i in b["h"] if kb[i] in units}
             and all(a.get(k) == b.get(k) for k in ("t", "d", "te", "de")))
-    return None if same else "宋元卷 1279 年节点改了，元明卷第 1 段没重跑（python run.py yuanming）"
+    return None if same else f"{zs}卷 {year} 年节点改了，{zr}卷第 1 段没重跑（python run.py {slug}）"
 
 
 def build_era(slug, html=False, draft=False):

@@ -1,0 +1,210 @@
+# 第十卷 清：卷的基本信息。统一前端、总页时间轴和全局表都从这里读。
+# 字段说明见 core/v1/FORMAT.md「era.toml」一节。
+# 第 8 步第 3 批做清前期（1644 衔接节点与 1645—1828 共 20 个节点，中文、疆域与英文名称），第 4 批补清后期至 1910 年 8 月
+# （13 个节点，改用民国卷的点、国界墙、租界铁路），第 5 批补英文按语与概述、上首页。
+
+slug = "qing"
+volume = 10
+title = "清代形势图"
+title_en = "Qing"
+short = "清"                    # 总页与时间轴上的短名
+short_en = "Qing"
+
+years = [1644, 1911]          # 起止年（含）
+time = "year"                 # 节点的时间精度：按年；1910 年 8 月末节点按月（第 4 批；页面时间轴用年 + 月，见 [web] time）
+first = 1759                  # 打开页面时停在哪一年的节点（平定回部，疆域定型；方案第一节第 9 项）
+nodes = 21                    # 节点数（构建时核对；第 3 批到 1828 年，第 4 批补到 1910 年 8 月）
+
+[coloring]                    # 着色切换：按钮文字与内部代号
+modes = [{ label = "省·藩部", key = "zhen" }, { label = "政权", key = "pol" }]
+default = "政权"
+
+[layers]                      # 本卷用到的条目类别及条数（核对用）
+river = 178
+capital = 100
+event = 86
+range = 69
+battle = 64
+pass = 22
+people = 22
+route = 13
+desert = 12
+canal = 10
+road = 10
+
+[projection]                  # 新页面的投影：第 4 步起各卷统一，参数以 core/geo/config.toml 为准
+kind = "albers"
+parallels = [25, 47]
+origin_lat = 35
+central_lon = 105
+seam = -30                    # 接缝经度，小于它的经度加 360°
+legacy = [32, 103]            # 第 1 段 source.json 记的原点纬线、中央经线（同民国卷）
+
+[engine]                      # 统一疆域引擎（core/engine/）的外缘设置；归属点与节点取 v1 数据包
+outer = "reach"               # 按可达代价定外缘（参数见 core/engine/config.toml 的 [outer]），同元明卷
+geometry = "engine"           # 页面疆域由统一引擎出：eras/qing/engine.json（构建时重算，入库），生成 v1 时换进去
+simplify = 0.25               # 覆盖简化容差（格），同元明卷、民国卷
+box = [26.0, 180.0, -11.0, 72.0]  # 推算范围 [西, 东, 南, 北]：同民国卷
+exclude = [   # 推算范围里剔除的多边形：同民国卷（欧洲、非洲）
+    [[25.0, 73.0], [68.5, 73.0], [66.2, 68.5], [60.3, 65.0], [59.4, 61.0], [59.2, 57.0], [58.8, 54.5], [58.2, 51.8], [55.0, 51.2], [52.5, 51.0], [51.4, 49.0], [51.6, 47.1], [49.8, 46.4], [48.3, 45.0], [47.6, 43.0], [46.4, 42.2], [45.0, 42.6], [43.5, 42.9], [41.8, 43.3], [40.0, 43.4], [38.0, 44.5], [36.6, 45.2], [34.0, 44.5], [31.0, 43.9], [28.8, 42.4], [28.0, 42.0], [27.0, 42.1], [26.3, 41.75], [26.0, 40.6], [25.0, 40.6]],
+    [[25.0, 31.62], [32.25, 31.3], [32.4, 30.4], [32.6, 29.9], [33.5, 27.5], [35.6, 23.8], [38.3, 18.5], [41.6, 14.6], [43.3, 12.65], [44.0, 11.8], [51.6, 12.0], [52.5, -12.0], [25.0, -12.0]],
+]
+seeds = ["../songyuan/content/seeds.txt", "../yuanming/content/seeds.txt", "content/seeds.txt"]   # 各点可达倍数（R=）：明清共用的点照宋元卷、元明卷，本卷补的点写在这里
+
+[junction.prev]
+era = "yuanming"
+at = "1644"
+note = "共用节点，以本卷为准（global/junctions.toml）：元明卷 1644 年节点在本卷的推算范围内照搬本卷的疆域；本卷各节点读元明卷（与宋元卷）的归属点，1644 年各点的归属与标题、概述照元明卷末节点"
+
+[junction.next]
+era = "minguo-xinzhongguo"
+at = "空档 1828 — 1911"
+note = "清卷后期（1842—1910.8）待补（第 8 步第 4 批）；1910 年 8 月节点将与民国卷共用，以民国卷为准"
+
+[web]                         # 新页面（core/web/template.html）各卷不同的文字与开关，说明见 core/web/README.md
+# 时间单位：ym 年 + 月（节点多数按年，末节点 1910 年 8 月按月）
+time = "ym"
+# 记界面语言用的键
+lang_key = "qing-map:lang"
+# 标签页标题 [中, 英]
+doc_title = ["清代形势图", "Qing, 1644–1911"]
+# 顶栏标题
+h1 = ["清代形势图", "Qing"]
+# 顶栏副题
+sub = ["1644 — 1911 · 清军入关至辛亥前夕 · 古今地名对照", "1644–1911 · from the Qing entry into Beijing to the eve of the 1911 Revolution · historical and modern place names"]
+# 地图的无障碍名称
+map_label = ["清代形势图", "Map of the Qing"]
+# 视野：[代号, 中文名, 英文名, [西, 东, 南, 北]]，第一项为默认
+fits = [
+  ["cn", "中国", "China", [73, 135, 17, 54]],
+  ["all", "全图", "Whole map", [26, 180, -11, 72]],
+  ["hb", "华北", "North China", [110, 123, 34, 42.5]],
+  ["db", "东北", "Manchuria", [115, 142, 38.5, 55.5]],
+  ["hd", "华东", "East China", [114, 123, 26, 35.5]],
+  ["cjz", "长江中下游", "Middle and Lower Yangtze", [110, 122.5, 27, 33.5]],
+  ["hz", "华中", "Central China", [108, 118.5, 25.5, 34.5]],
+  ["hn", "华南", "South China", [104, 120, 17.5, 26.5]],
+  ["tw", "台湾海峡", "Taiwan Strait", [115.5, 122.5, 21.5, 27]],
+  ["xn", "西南", "Southwest", [97, 110, 21, 33]],
+  ["xb", "西北", "Northwest", [100, 112, 33, 41.5]],
+  ["xbxj", "西北·新疆", "Northwest and Xinjiang", [73, 108, 34, 50]],
+  ["xj", "新疆", "Xinjiang", [73, 97, 34, 49.5]],
+  ["xz", "西藏·青海", "Tibet and Qinghai", [78, 104, 26, 39]],
+  ["mg", "蒙古", "Mongolia", [86, 122, 40, 53]],
+  ["cj", "朝鲜·日本", "Korea and Japan", [124, 146, 30, 46]],
+  ["sib", "西伯利亚", "Siberia", [60, 180, 45, 72]],
+  ["dny", "东南亚", "Mainland Southeast Asia", [92, 110, 0, 28]],
+  ["ny", "南洋", "Malay Archipelago", [94, 142, -11, 20]],
+  ["nyy", "南亚", "South Asia", [60, 98, 5, 37]],
+  ["zy", "中亚·伊朗", "Central Asia and Iran", [44, 82, 25, 52]],
+  ["xy", "西亚", "West Asia", [26, 62, 12, 43]],
+]
+# 打开页面时的视野
+fit0 = "cn"
+# 打开页面时的着色：zhen（二级单位）或 pol（政权）
+cmode = "pol"
+# 图例里的图层开关：[代号, 中文名, 英文名]，按显示次序
+layers = [
+  ["terr", "疆域", "Territories"],
+  ["relief", "地形", "Relief"],
+  ["capital", "都城行在", "Capitals"],
+  ["seat", "省治·驻地", "Provincial seats"],
+  ["pref", "府州城邑", "Prefectures"],
+  ["battle", "本期战役", "Battles"],
+  ["route", "行军路线", "Campaigns"],
+  ["pass", "关隘", "Passes"],
+  ["event", "本期事件", "Events"],
+  ["people", "诸族", "Peoples"],
+  ["range", "山脉", "Mountains"],
+  ["river", "水系湖泽", "Rivers & lakes"],
+  ["canal", "运河", "Canals"],
+  ["road", "边墙", "Walls & palisades"],
+  ["desert", "荒漠", "Deserts"],
+  ["sea", "海名", "Seas"],
+  ["prov", "今省界", "Modern provinces"],
+  ["border", "今国界", "Modern borders"],
+]
+# 图例的斜线说明
+key2 = ["藩属·保护国·占领区", "Vassal, protectorate or occupied"]
+# 图例是否列「行军路线」
+key_route = true
+# 图例脚注 [中, 英]
+foot = ["疆域据《清史稿》《清实录》《大清一统志》及谭其骧《中国历史地图集》第八册大意推定；中亚、西亚、南亚、东南亚与西伯利亚部分据通行史地图集大意推定。以府州城邑为单位、沿山川划界，仅为示意。1644 年节点与《元明形势图》末节点共用，两卷在此衔接。斜线为藩属、保护国与外国占领区；朝贡国画作独立政权，西藏、蒙古、青海、新疆入清以后不加斜线。节点画年末形势（1840 年以前取农历年末）。战役、事件与行军路线只显示当前节点所涵盖的时段（上一节点之后至本节点）。", "Borders are reconstructed from the Draft History of Qing, the Qing Veritable Records and the Comprehensive Gazetteer of the Great Qing, following in outline vol. 8 of Tan Qixiang’s Historical Atlas of China; Central, West, South and Southeast Asia and Siberia follow standard historical atlases. Territory is assigned prefecture by prefecture and bounded along mountains and rivers, so it is only indicative. The 1644 snapshot is shared with the last snapshot of the Yuan and Ming map, where the two maps join. Hatching marks vassals, protectorates and zones under foreign occupation; tributary states are shown as independent, and Tibet, Mongolia, Qinghai and Xinjiang are not hatched once they come under the Qing. Snapshots show the situation at the end of each year (the end of the Chinese lunar year before 1840). Battles, events and campaign routes are shown only for the period covered by the current snapshot (after the previous snapshot, up to this one)."]
+# 索引图高度（宽 140）
+inset_h = 84
+# 索引图范围 [西, 东, 南, 北]
+inset_box = [26, 180, -11, 72]
+# 推算范围以外罩一层薄纸色并以虚线标出
+veil = true
+# 斜线单位当作藩属：政权着色下加虚线轮廓与名称，说明标「藩属·附庸 / 宗主」，索引另列一组
+vassal = true
+# 索引里藩属一组的名称
+vassal_group = ["藩属 · 保护国 · 占领区（斜线）", "Vassals, protectorates and occupied zones (hatched)"]
+# 顶栏计数里二级单位的说法 [中, 英单数, 英复数]
+count_zhen = ["个省·藩部·属地", "subdivision", "subdivisions"]
+# 顶栏计数不算斜线单位
+count_skip_h = true
+# 政权说明里「领 N 州」的说法 [中（{n} 为数）, 英单数, 英复数]
+holds = ["领 {n} 府州（处）", "prefecture", "prefectures"]
+# 所领地点一行的标题
+holds_label = ["领府州", "Prefectures"]
+# 诸族年代：[起界, 起界文字, 止界, 止界文字, 「约」放最前]
+people = [1645, ["清初", "early Qing"], 1911, ["清末", "late Qing"], true]
+people_open = true            # 到卷末的诸族止年写 9999：对照表写「起—」，说明里仍写「清末」
+# 运河开凿年份：[此年以前不写年份, 那时的说法, 「本期尚未开凿」加括号]
+canal = [1644, false, true]
+# 年表收运河开凿
+canal_chron = true
+# 索引里边墙一组的名称；年表收边墙修筑
+road_group = ["边墙", "Walls and palisades"]
+road_chron = true
+# 时间轴刻度的样式：[字段, 比较, 值, 样式名]，取第一条符合的（1840 年起用虚线圆点，同民国卷清末）
+era_cls = [["y", ">=", 1840, "era-s"]]
+# 按月的节点（1910 年 8 月）刻度写「1910·8」
+tick_m = true
+# 索引里默认收起的组
+closed = ["pref", "people", "other", "range", "zhen"]
+# 索引里其他时期一组的名称
+other_group = ["其他时期的政权与省·藩部", "States and subdivisions of other periods"]
+# 索引里二级单位一组的名称
+zhen_group = ["省 · 将军辖区 · 藩部", "Provinces, military governorates and dependencies"]
+# 英文对照表、年表里关于日期的说明
+date_note_en = "Before 1840, dates give the month of the Chinese lunar calendar (“5th month, 1645”), for events outside East Asia too; the year is the Western year in which most of that lunar year falls, so a 12th month can reach into January or February of the next year."
+# 对照表导语（{n} 为节点数，{date_note} 为上一项）
+table_intro = ["<p>图中全部府州城邑与地物，一名一行。州府的“归属沿革”取自地图上 {n} 个时间节点，连续相同的归属合并显示。经纬度取今日遗址或所在城市，可在任意地图应用中定位；点击任一行回到地图并定位。</p>", "<p>Every prefecture, town and feature on the map, one name per row. A prefecture’s allegiance is taken from the map’s {n} snapshots, with consecutive identical entries merged. Coordinates are those of the modern site or city and work in any map app; click a row to return to the map.</p><p>{date_note}</p>"]
+# 年表导语
+chron_intro = ["<p>把战役、事件、行军、都城迁移、边墙修筑、灭国、归附与地图上的 {n} 个时间节点排成一条线。灰底为地图节点；点击任一事件，地图会跳到该事件之后最近的节点并定位。</p>", "<p>Battles, events, campaigns, capital moves, walls and palisades, the fall or submission of states and the map’s {n} snapshots on a single line. Shaded entries are map snapshots; click any entry to jump to the nearest snapshot after it and locate it on the map.</p><p>{date_note}</p>"]
+# 年表收哪些年份的都城迁移 [起, 止, 起是否不含]（起为 false 取首节点，止为 false 不设上限）
+chron_cap = [1644, false, true]
+# 本卷专属样式
+css = """
+html[lang="en"] .row { grid-template-columns:fit-content(62%) minmax(0,1fr); }
+"""
+
+[web.kind_txt]  # 单位种类的称呼
+state = ["政权", "State"]
+zhen = ["下属单位", "Subdivision"]
+tribe = ["部族", "Tribe"]
+
+[web.subkind]  # 二级单位按所属政权的称呼
+"清" = ["省·藩部", "Province or dependency"]
+"明" = ["布政司·行朝", "Province or court"]
+"大越" = ["割据", "Domain"]
+
+[web.cm]  # 着色按钮：zhen 名称与提示、pol 提示
+zhen = ["省·藩部", "Provinces"]
+zhen_title = ["清的直省、将军辖区与藩部，南明诸政权与各国下属单位分色", "Color by Qing provinces, military governorates and dependencies, the Southern Ming courts and other subdivisions"]
+pol_title = ["按政权分色", "Color by state"]
+
+[web.catname]  # 对照表的类别名
+capital = ["都城", "Capital"]
+battle = ["战役", "Battle"]
+route = ["行军", "Campaign"]
+pass = ["关隘", "Pass"]
+event = ["事件", "Event"]
+range = ["山脉", "Mountains"]
+river = ["水系", "Water"]
+canal = ["运河", "Canal"]
+desert = ["荒漠", "Desert"]
+people = ["诸族", "People"]
+road = ["边墙", "Wall"]

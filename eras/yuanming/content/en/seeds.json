@@ -5739,5 +5739,35 @@
    "曲先": "Küsen",
    "龟兹": "Kucha"
   }
+ },
+ "乌里雅苏台": {
+  "mod": "Zavkhan, Mongolia",
+  "n": {
+   "乌里雅苏台": "Uliastai"
+  }
+ },
+ "金山": {
+  "mod": "Altai Mountains, Khovd, Mongolia",
+  "n": {
+   "金山": "Jinshan (Altai)"
+  }
+ },
+ "奴儿干": {
+  "mod": "Tyr, lower Amur, Russia",
+  "n": {
+   "奴儿干": "Nurgan"
+  }
+ },
+ "押亦河": {
+  "mod": "lower Ural River, Kazakhstan",
+  "n": {
+   "押亦河": "Yaik River"
+  }
+ },
+ "锡兰山": {
+  "mod": "central Sri Lanka",
+  "n": {
+   "锡兰山": "Ceylon"
+  }
  }
 }

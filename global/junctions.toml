@@ -85,8 +85,16 @@ owner = "songyuan"
 compare = "unit"            # 两卷 1279 年用同一套单位（行省、汗国），逐个单位比
 note = "第 8 步元明卷：以宋元卷为准，元明卷 1279 年节点在宋元卷的推算范围内照搬它的引擎几何；元明卷元代各节点读宋元卷的归属点（eras/yuanming/src/build.py 读 eras/songyuan/content/seeds.txt），1279 年各点的归属、别名、治所、斜线与标题、概述照宋元卷末节点（读它的 source.json），本卷只给本卷补的点（10°N 以南、小亚、南印度、元的开平与高邮等）定归属"
 
+[[junction]]
+from = "yuanming"
+to = "qing"
+year = 1644
+kind = "shared"
+owner = "qing"
+compare = "unit"            # 两卷 1644 年用同一套单位（清、大顺、大西、南明与各布政司），逐个单位比
+note = "第 8 步清卷：以清卷为准，元明卷 1644 年节点在清卷的推算范围内照搬它的引擎几何；明清共用元明卷的归属点（清卷 eras/qing/src/build.py 读宋元卷、元明卷的 seeds.txt，只取清卷推算范围以内的），1644 年各点的归属、别名、治所、斜线与标题、概述照元明卷末节点（读它的 source.json），清卷只给本卷补的点（西伯利亚东北、堪察加、黑龙江北岸诸城等）定归属"
 [[gap]]
-after = "yuanming"
+after = "qing"
 before = "minguo-xinzhongguo"
-years = [1644, 1911]
-plan = "清卷 qing（第 8 步第 3—5 批）；1644 年节点与元明卷共用，以清卷为准"
+years = [1828, 1911]
+plan = "清卷后期（第 8 步第 4 批，1842—1910.8）；1910 年 8 月节点与民国卷共用，以民国卷为准"

@@ -68,7 +68,8 @@ def fix_songyuan_indrapura(b):
         if p["key"] == "因陀罗补罗":
             p["names"] = [x for x in p["names"] if x[1] != "毗阇耶（迁都）"]
             p["en"]["names"] = [x for x in p["en"]["names"] if x != "Vijaya (capital moved)"]
-            return f"{'元明卷（点取自宋元卷）' if b['era'] == 'yuanming' else '宋元卷'}州府「因陀罗补罗」：去掉 1000 年改名「毗阇耶（迁都）」"
+            who = {"yuanming": "元明卷（点取自宋元卷）", "qing": "清卷（点取自宋元卷）"}.get(b["era"], "宋元卷")
+            return f"{who}州府「因陀罗补罗」：去掉 1000 年改名「毗阇耶（迁都）」"
     raise KeyError("因陀罗补罗")
 
 
@@ -343,7 +344,7 @@ def apply_sands(slug, b):
         keep = [d for d in base if d.get("it") not in ids]
         new = [{"r": engine_geom.enc_ring(r), "it": its[0]["i"]} for r in eras[slug]]
         b["base"]["deserts"] = keep[:at] + new + keep[at:]
-        zh, en = (SANDS_NOTE_MODERN if slug == "minguo-xinzhongguo" else {}).get(gid) or SANDS_NOTE.get(gid, SANDS_NOTE_DEFAULT)
+        zh, en = (SANDS_NOTE_MODERN if slug in ("qing", "minguo-xinzhongguo") else {}).get(gid) or SANDS_NOTE.get(gid, SANDS_NOTE_DEFAULT)
         for it in its:
             it["anc"] = list(eras["label"][slug])
             it["note"] = (it.get("note") or "") + zh
