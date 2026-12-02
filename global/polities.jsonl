@@ -1056,6 +1056,7 @@
 {"id":"土库曼诸部","n":"土库曼诸部","kind":"state","eras":["qing"],"refs":["qing:土库曼诸部"],"colors":{"qing":["#6481B0","#7093CC"]},"en":"Turkmen tribes"}
 {"id":"坦焦尔","n":"坦焦尔","kind":"state","eras":["qing"],"refs":["qing:坦焦尔"],"colors":{"qing":["#E6A9C5","#FFB9D9"]},"en":"Thanjavur"}
 {"id":"埃及","n":"埃及","kind":"state","eras":["qing","minguo-xinzhongguo"],"refs":["qing:埃及","minguo-xinzhongguo:埃及"],"colors":{"qing":["#9FCAAC","#AAE0BA"],"minguo-xinzhongguo":["#9FCAAC","#AAE0BA"]},"en":"Egypt (Muhammad Ali)","names":["埃及","埃及（穆罕默德·阿里）"],"kinds":{"qing":"zhen","minguo-xinzhongguo":"state"}}
+{"id":"塔什干","n":"塔什干","kind":"state","eras":["qing"],"refs":["qing:塔什干"],"colors":{"qing":["#A4754E","#BD8454"]},"en":"Tashkent"}
 {"id":"塞浦路斯","n":"塞浦路斯","kind":"zhen","eras":["qing","minguo-xinzhongguo"],"refs":["qing:塞浦路斯","minguo-xinzhongguo:塞浦路斯"],"colors":{"qing":["#C9BD9D","#E0D0A5"],"minguo-xinzhongguo":["#C9BD9D","#E0D0A5"]},"en":"Cyprus"}
 {"id":"夔东十三家","n":"夔东十三家","kind":"zhen","eras":["qing"],"refs":["qing:夔东十三家"],"colors":{"qing":["#708A56","#7E9E5E"]},"en":"Thirteen Kuidong Bands"}
 {"id":"外高加索诸汗国","n":"外高加索诸汗国","kind":"state","eras":["qing"],"refs":["qing:外高加索诸汗国"],"colors":{"qing":["#D2BC82","#E9CF88"]},"en":"Transcaucasian khanates"}

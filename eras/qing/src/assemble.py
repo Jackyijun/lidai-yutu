@@ -49,7 +49,7 @@ def junction_english():
 
 
 def main():
-    draft = "--draft" in sys.argv[1:] or ("missing" if getattr(C, "DRAFT_MISSING", False) else False)
+    draft = "--draft" in sys.argv[1:]
     junction_english()
     geo = json.loads((C.BUILD / "geo.json").read_text(encoding="utf8"))
     data = json.loads((C.BUILD / "data.json").read_text(encoding="utf8"))

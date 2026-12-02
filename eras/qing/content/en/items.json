@@ -1,7 +1,8 @@
 {
  "river:大金沙江": {
   "mod": "Irrawaddy",
-  "old": "Great Jinsha River"
+  "old": "Great Jinsha River",
+  "note": "In the Qing the Irrawaddy was called the Great Jinsha River. It was the main theater of the Sino-Burmese War of 1765–1769, and in 1769 the Qing and Burmese armies made peace at Kaungton."
  },
  "river:汾河": {
   "mod": "Fen River",
@@ -9,7 +10,8 @@
  },
  "river:克鲁伦河": {
   "mod": "Kherlen River",
-  "old": "Kherlen River"
+  "old": "Kherlen River",
+  "note": "In 1696, when the Kangxi Emperor campaigned in person against Galdan, the central army advanced west along the Kherlen River."
  },
  "river:沱江": {
   "mod": "Tuo River",
@@ -21,7 +23,8 @@
  },
  "river:图们江": {
   "old": "Tumen River",
-  "mod": "Tumen River"
+  "mod": "Tumen River",
+  "note": "The boundary river between the Qing and Joseon."
  },
  "river:乌拉尔河": {
   "mod": "Ural River",
@@ -53,7 +56,8 @@
  },
  "river:金沙江": {
   "mod": "Jinsha River",
-  "old": "Jinsha River"
+  "old": "Jinsha River",
+  "note": "In the boundary settlement of 1725–1727 among Sichuan, Yunnan and Tibet, the line of the Ningjing Mountains and the Jinsha River was made the boundary between Sichuan and Tibet and between Yunnan and Tibet."
  },
  "river:锡尔河": {
   "mod": "Syr Darya",
@@ -105,11 +109,13 @@
  },
  "river:色楞格河": {
   "mod": "Selenge River",
-  "old": "Selenge River"
+  "old": "Selenge River",
+  "note": "After the Treaty of Kyakhta of 1727 its lower course belonged to Russia and its upper course to the Khalkha, and the two countries traded at Kyakhta."
  },
  "river:额尔齐斯河": {
   "mod": "Irtysh River",
-  "old": "Irtysh River"
+  "old": "Irtysh River",
+  "note": "In the 18th century Russia advanced up the river, building the forts of Omsk (1716), Semipalatinsk (1718) and Ust-Kamenogorsk (1720)."
  },
  "river:赫尔曼德河": {
   "old": "Helmand River",
@@ -117,7 +123,8 @@
  },
  "river:富良江": {
   "old": "Phú Lương River",
-  "mod": "Red River"
+  "mod": "Red River",
+  "note": "In the 11th month of 1788 Sun Shiyi led the Qing army across the Phú Lương River and into Thăng Long."
  },
  "river:亚穆纳河": {
   "mod": "Yamuna River",
@@ -145,7 +152,8 @@
  },
  "river:松花江": {
   "mod": "Songhua River",
-  "old": "Songhua River"
+  "old": "Songhua River",
+  "note": "In 1658 Šarhūda, the commander at Ningguta, defeated the Russians around the mouth of the Songhua; Stepanov was killed."
  },
  "river:岷江": {
   "old": "Min River",
@@ -161,7 +169,8 @@
  },
  "river:伊犁河": {
   "mod": "Ili River",
-  "old": "Ili River"
+  "old": "Ili River",
+  "note": "The seat of the Dzungar khan's court. In 1762 the Qing appointed an Ili general, stationed at Huiyuan on the north bank of the river, to govern the lands north and south of the Tian Shan."
  },
  "river:桑干河": {
   "old": "Sanggan River",
@@ -181,7 +190,8 @@
  },
  "river:淮河": {
   "mod": "Huai River",
-  "old": "Huai River"
+  "old": "Huai River",
+  "note": "After the Yellow River captured the Huai, the bed of the lower Huai silted up and rose; in the Ming the Gaojiayan dike was built, impounding Hongze Lake. In the early and middle Qing the policy was to \"store the clear water to scour the Yellow\": most of the Huai's water flowed out at Qingkou to join the Yellow River and flush away its silt, while in high floods it was let off into the Yangtze through the Gaoyou, Baoying and other lakes and the Guijiang dams. After the Li Dam burst in 1851, the main stream reached the Yangtze by way of the Sanhe River instead."
  },
  "river:湄公河": {
   "old": "Mekong",
@@ -229,11 +239,13 @@
  },
  "river:印度河": {
   "mod": "Indus River",
-  "old": "Indus River"
+  "old": "Indus River",
+  "note": "In 1739 Nader Shah forced the Mughal Empire to cede the lands west of the Indus."
  },
  "river:永定河": {
   "mod": "Yongding River",
-  "old": "Yongding River"
+  "old": "Yongding River",
+  "note": "Originally called the Lugou River or the Hun River, it flooded again and again. In 1698 the Kangxi Emperor ordered dikes built and the channel dredged, and gave it the name Yongding River."
  },
  "river:汉江": {
   "old": "Han River",
@@ -253,11 +265,13 @@
  },
  "river:鸭绿江": {
   "mod": "Yalu River",
-  "old": "Yalu River"
+  "old": "Yalu River",
+  "note": "The boundary river between the Qing and Joseon."
  },
  "river:黑龙江": {
   "mod": "Heilong River",
-  "old": "Heilong River"
+  "old": "Heilong River",
+  "note": "The great river contested with Russia in the early Qing. In the 1650s the Cossacks of Khabarov and Stepanov plundered their way down the river, and Qing forces met them at Achansk and at the mouth of the Songhua; in 1685–1686 the Qing twice attacked Yaksa (Albazin), and the Treaty of Nerchinsk of 1689 fixed the border along the Outer Hinggan Mountains, so that both banks of the Heilong River belonged to China."
  },
  "river:卡尔黑河": {
   "old": "Karkheh River",
@@ -289,7 +303,8 @@
  },
  "river:额尔古纳河": {
   "mod": "Ergun River",
-  "old": "Ergun River"
+  "old": "Ergun River",
+  "note": "The Treaty of Nerchinsk of 1689 made this river the boundary between China and Russia, with the south (right) bank belonging to China."
  },
  "river:渭河": {
   "mod": "Wei River",
@@ -325,7 +340,8 @@
  },
  "river:鄂尔浑河": {
   "mod": "Orkhon River",
-  "old": "Orkhon River"
+  "old": "Orkhon River",
+  "note": "Erdene Zuu (the Guangxian Monastery) stands on its upper reaches; in 1732 the Khalkha imperial son-in-law Tsering crushed the Dzungar army here."
  },
  "river:滦河": {
   "old": "Luan River",
@@ -361,11 +377,13 @@
  },
  "river:黄河": {
   "mod": "Yellow River",
-  "old": "Yellow River"
+  "old": "Yellow River",
+  "note": "In the Qing the Yellow River still flowed south in the bed of the Huai: from Lanyang and Yifeng in Henan it ran east past Guide, Xuzhou and Suqian to Qingkou, where it met the Huai and the Grand Canal, and then turned northeast to the sea. Silt built up where the Yellow River, the Huai and the Grand Canal met, and floods were frequent. In the Kangxi era the director-general of river control Jin Fu and Chen Huang \"confined the water to attack the silt\": they built the Gaojiayan dike so that the clear water stored in Hongze Lake would scour the Yellow River, and dug the Middle Canal to avoid the dangers of the Yellow River. Managing the Yellow River, grain transport and the Huai together was the Qing court's foremost affair of state. In August 1855 (Xianfeng 5, 6th month) the Yellow River broke its dikes at Tongwaxiang in Lanyang and turned northeast, taking over the Daqing River to enter the Bohai Sea at Lijin; this is today's lower Yellow River, and the old southern course ran dry. Before that date the map shows today's course below Tongwaxiang as a dashed line."
  },
  "river:大清河": {
   "mod": "old Ji River / Daqing River (the Yellow River's present course in Shandong follows it)",
-  "old": "Daqing River"
+  "old": "Daqing River",
+  "note": "The lower course of the ancient Ji River, called the Daqing River in the Qing; it flowed past Dongping, Jinan and Lijin to the sea. After the Yellow River changed course at Tongwaxiang in 1855 it took over this river's channel to the sea: this is today's Yellow River in Shandong."
  },
  "river:洛河": {
   "mod": "Luo River",
@@ -445,7 +463,8 @@
  },
  "river:楚河": {
   "mod": "Chu River",
-  "old": "Chu River"
+  "old": "Chu River",
+  "note": "The main river of the Semirechye region. After the fall of the Dzungars it was inhabited by the Kazakhs and the Burut (Kyrgyz); in the 1820s the Khanate of Kokand built Pishpek and other forts on its banks."
  },
  "river:塔拉斯河": {
   "mod": "Talas River",
@@ -595,7 +614,8 @@
  },
  "canal:御河": {
   "old": "Yu River",
-  "mod": "Wei River – South Canal – North Canal"
+  "mod": "Wei River – South Canal – North Canal",
+  "note": "The Wei River, South Canal and North Canal: the northern section of the Grand Canal, running by way of Linqing and Tianjin to Tongzhou."
  },
  "canal:济州河": {
   "old": "Jizhou Canal",
@@ -603,7 +623,8 @@
  },
  "canal:会通河": {
   "old": "Huitong Canal",
-  "mod": "Grand Canal, Liangshan–Linqing section"
+  "mod": "Grand Canal, Liangshan–Linqing section",
+  "note": "The Shandong section of the Grand Canal, supplied with water divided at Nanwang; in the Qing 4 million shi of tax grain went north along it every year."
  },
  "canal:通惠河": {
   "old": "Tonghui Canal",
@@ -623,7 +644,8 @@
  },
  "canal:灵渠": {
   "old": "Lingqu Canal",
-  "mod": "Lingqu Canal"
+  "mod": "Lingqu Canal",
+  "note": "It linked the Xiang River and the Li River."
  },
  "canal:泇河": {
   "old": "Jia Canal",
@@ -711,11 +733,13 @@
  },
  "range:葱岭": {
   "old": "Pamirs",
-  "mod": "Pamirs"
+  "mod": "Pamirs",
+  "note": "In the Qing the Pamirs were called Congling. In 1759 the Qing army pursued the Khoja brothers this far."
  },
  "range:天山": {
   "old": "Tian Shan",
-  "mod": "Tian Shan"
+  "mod": "Tian Shan",
+  "note": "The Qing governed the Northern and Southern Routes of the Tian Shan from a center at Ili."
  },
  "range:杭爱山": {
   "old": "Khangai Mountains",
@@ -727,7 +751,8 @@
  },
  "range:长白山": {
   "old": "Changbai Mountains",
-  "mod": "Changbai Mountains"
+  "mod": "Changbai Mountains",
+  "note": "Regarded by the Qing as the place where their dynasty arose; in the Kangxi era officials were sent to offer sacrifices to it and to survey it."
  },
  "range:医巫闾山": {
   "old": "Yiwulü Mountains",
@@ -931,171 +956,213 @@
  },
  "capital:北京": {
   "old": "Beijing",
-  "mod": "Beijing"
+  "mod": "Beijing",
+  "note": "The Qing army entered Beijing in the 5th month of 1644. In the 9th month the Shunzhi Emperor moved the capital here from Shengjing (Mukden), and on the 1st day of the 10th month he took the throne as emperor. The Ming palace city remained in use; the Eight Banners lived in the Inner City, and the Han Chinese were moved to the Outer City. From the Kangxi era on, the emperors mostly lived at the Changchun Garden and the Old Summer Palace in the western suburbs, and in summer stayed at the Mountain Resort in Rehe."
  },
  "capital:南京（南明）": {
   "old": "Nanjing (Southern Ming)",
-  "mod": "Nanjing, Jiangsu"
+  "mod": "Nanjing, Jiangsu",
+  "note": "In the 5th month of 1644 Zhu Yousong, Prince of Fu, took the throne here, with the era name Hongguang from the next year. In the 5th month of 1645 the Qing army crossed the Yangtze; the Hongguang Emperor fled, Nanjing fell, and the city was renamed Jiangning Fu."
  },
  "capital:西安（大顺）": {
   "old": "Xi'an (Great Shun)",
-  "mod": "Xi'an, Shaanxi"
+  "mod": "Xi'an, Shaanxi",
+  "note": "In the 1st month of 1644 Li Zicheng founded the state of Great Shun here, making Xi'an his Western Capital. In the 1st month of 1645 the Qing army broke through Tong Pass, and Li Zicheng abandoned the city and fled south."
  },
  "capital:成都（大西）": {
   "old": "Chengdu (Great Xi)",
-  "mod": "Chengdu, Sichuan"
+  "mod": "Chengdu, Sichuan",
+  "note": "Zhang Xianzhong took Chengdu in the 8th month of 1644 and proclaimed himself emperor in the 11th month, making Chengdu his Western Capital. In the 7th month of 1646 he abandoned the city and marched north, having burned and plundered it bare."
  },
  "capital:福州（隆武）": {
   "mod": "Fuzhou, Fujian",
-  "old": "Fuzhou (Longwu)"
+  "old": "Fuzhou (Longwu)",
+  "note": "In the intercalary 6th month of 1645 Zhu Yujian, Prince of Tang, took the throne here with the era name Longwu, and made Fuzhou into Tianxing Fu. In the 12th month of 1645 (January 1646) he set out on campaign in person and moved to Jianning."
  },
  "capital:绍兴（鲁监国）": {
   "mod": "Shaoxing, Zhejiang",
-  "old": "Shaoxing (Lu regency)"
+  "old": "Shaoxing (Lu regency)",
+  "note": "In the 7th month of 1645 Zhu Yihai, Prince of Lu, became regent here. In the 6th month of the next year the Qing army crossed the Qiantang River, and the Prince of Lu fled to sea."
  },
  "capital:肇庆（永历）": {
   "mod": "Zhaoqing, Guangdong",
-  "old": "Zhaoqing (Yongli)"
+  "old": "Zhaoqing (Yongli)",
+  "note": "The Yongli Emperor took the throne at Zhaoqing in the 11th month of 1646. After Li Chengdong returned to the Ming in 1648 the emperor moved back to Zhaoqing; in 1650, as the Qing army came south, he fled west to Wuzhou."
  },
  "capital:南宁（永历）": {
   "mod": "Nanning, Guangxi",
-  "old": "Nanning (Yongli)"
+  "old": "Nanning (Yongli)",
+  "note": "The Yongli Emperor stayed at Nanning for a time from the 2nd to the 8th month of 1648. After Guangzhou and Guilin were lost in 1650 he came to Nanning again by way of Wuzhou and Xunzhou, and in 1652 he moved to Anlong."
  },
  "capital:拉萨（甘丹颇章）": {
   "old": "Lhasa (Ganden Phodrang)",
-  "mod": "Lhasa, Tibet"
+  "mod": "Lhasa, Tibet",
+  "note": "In 1642 Güshi Khan set up the Ganden Phodrang government with the Fifth Dalai Lama at its head, and from 1645 the Potala Palace was rebuilt; the court of the Khoshut khans lay in the northern outskirts of Lhasa. In 1717 the Dzungars broke into Lhasa, and Lhazang Khan was killed fighting."
  },
  "capital:拉萨": {
   "mod": "Lhasa, Tibet",
-  "old": "Lhasa"
+  "old": "Lhasa",
+  "note": "In 1720 the Qing army drove out the Dzungars, and the Seventh Dalai Lama was enthroned in the Potala Palace. From 1728 the ambans were stationed here, and in 1751 the Kashag was set up."
  },
  "capital:叶尔羌": {
   "old": "Yarkand",
-  "mod": "Yarkant (Shache), Xinjiang"
+  "mod": "Yarkant (Shache), Xinjiang",
+  "note": "The capital of the Yarkand Khanate. After 1680 it was held by the Khoja family; in the intercalary 6th month of 1759 Khoja Jihan abandoned the city and fled west."
  },
  "capital:汉城": {
   "old": "Hanseong",
-  "mod": "Seoul, South Korea"
+  "mod": "Seoul, South Korea",
+  "note": "The capital of the Joseon dynasty. In the Byeongja War of 1636–1637 it fell to the Qing army; King Injo withdrew to hold Namhansanseong, and in the 1st month of 1637 he came out and surrendered at Samjeondo. In 1897 it became the capital of the Korean Empire; in August 1910 Japan annexed Korea."
  },
  "capital:首里": {
   "old": "Shuri",
-  "mod": "Shuri, Naha, Okinawa, Japan"
+  "mod": "Shuri, Naha, Okinawa, Japan",
+  "note": "The capital of the Ryukyu Kingdom, where Qing envoys came to confer investiture on its kings."
  },
  "capital:平安京": {
   "old": "Heian-kyō",
-  "mod": "Kyoto, Japan"
+  "mod": "Kyoto, Japan",
+  "note": "The residence of the emperor."
  },
  "capital:江户": {
   "old": "Edo",
-  "mod": "Tokyo, Japan"
+  "mod": "Tokyo, Japan",
+  "note": "The seat of the Tokugawa shogunate; in the 18th century its population exceeded a million."
  },
  "capital:东京（后黎）": {
   "old": "Đông Kinh (Later Lê)",
-  "mod": "Hanoi, Vietnam"
+  "mod": "Hanoi, Vietnam",
+  "note": "The capital of the Later Lê dynasty, where the Trịnh lords also had their palace. The Qing army entered the city in the 11th month of 1788, and Nguyễn Huệ retook it in the 1st month of the following year."
  },
  "capital:高平（莫朝）": {
   "old": "Cao Bằng (Mạc dynasty)",
-  "mod": "Cao Bằng, Vietnam"
+  "mod": "Cao Bằng, Vietnam",
+  "note": "After losing Thăng Long the Mạc fell back to hold Cao Bằng, which the Trịnh lords of the Later Lê took in 1677."
  },
  "capital:阿瓦（东吁）": {
   "old": "Ava (Toungoo)",
-  "mod": "Inwa, Mandalay Region, Myanmar"
+  "mod": "Inwa, Mandalay Region, Myanmar",
+  "note": "The capital of the Toungoo dynasty in its later years; in 1752 it was taken by the Mon of Pegu."
  },
  "capital:阿瓦（贡榜）": {
   "mod": "Inwa, Mandalay Region, Myanmar",
-  "old": "Ava (Konbaung)"
+  "old": "Ava (Konbaung)",
+  "note": "Hsinbyushin moved the capital to Ava in 1765. In 1783 Bodawpaya moved it to Amarapura; in 1823 Bagyidaw moved it back to Ava, and in 1842 Tharrawaddy moved it to Amarapura again."
  },
  "capital:妙乌": {
   "old": "Mrauk U",
-  "mod": "Mrauk U, Rakhine State, Myanmar"
+  "mod": "Mrauk U, Rakhine State, Myanmar",
+  "note": "The capital of the Kingdom of Arakan; it fell to Konbaung in the 11th month of 1784 (January 1785)."
  },
  "capital:阿瑜陀耶": {
   "old": "Ayutthaya",
-  "mod": "Phra Nakhon Si Ayutthaya, Thailand"
+  "mod": "Phra Nakhon Si Ayutthaya, Thailand",
+  "note": "The capital of the Ayutthaya Kingdom; in 1767 the Burmese army took it and burned it."
  },
  "capital:琅勃拉邦": {
   "mod": "Luang Prabang, Laos",
-  "old": "Luang Prabang"
+  "old": "Luang Prabang",
+  "note": "The capital of the Kingdom of Luang Prabang after Lan Xang split up in 1707. After the Franco-Siamese Treaty of October 1893 it passed to French Laos; the kingdom came under French protection, and the royal family continued to live in the city."
  },
  "capital:万象": {
   "old": "Vientiane",
-  "mod": "Vientiane, Laos"
+  "mod": "Vientiane, Laos",
+  "note": "The capital of the Kingdom of Lan Xang."
  },
  "capital:万象（万象王国）": {
   "mod": "Vientiane, Laos",
-  "old": "Vientiane (Kingdom of Vientiane)"
+  "old": "Vientiane (Kingdom of Vientiane)",
+  "note": "The capital of the Kingdom of Vientiane after Lan Xang split up in 1707; the Siamese army destroyed it in 1827–1828."
  },
  "capital:巴达维亚": {
   "old": "Batavia",
-  "mod": "Jakarta, Indonesia"
+  "mod": "Jakarta, Indonesia",
+  "note": "The Asian headquarters of the Dutch East India Company. In 1740 the \"Red Creek Massacre\" of the Chinese took place here."
  },
  "capital:万丹": {
   "old": "Banten",
-  "mod": "Banten, Indonesia"
+  "mod": "Banten, Indonesia",
+  "note": "The capital of the Banten Sultanate and a great port of the pepper trade; after 1682 it was under Dutch control."
  },
  "capital:班达亚齐": {
   "old": "Banda Aceh",
-  "mod": "Banda Aceh, Aceh, Indonesia"
+  "mod": "Banda Aceh, Aceh, Indonesia",
+  "note": "The capital of the Aceh Sultanate. In January 1874, in the Second Aceh Expedition, Dutch forces took the palace; the sultan withdrew into the interior and surrendered in 1903. The Dutch renamed the city Kutaraja."
  },
  "capital:马尼拉": {
   "old": "Manila",
-  "mod": "Manila, Philippines"
+  "mod": "Manila, Philippines",
+  "note": "The capital of the Spanish Philippines and the starting point of the Manila galleons; the Parián (Jiannei) outside the walls was where the Chinese lived. US forces took it in August 1898."
  },
  "capital:德里（沙贾汗纳巴德）": {
   "mod": "Delhi, India",
-  "old": "Delhi (Shahjahanabad)"
+  "old": "Delhi (Shahjahanabad)",
+  "note": "The new capital built by Shah Jahan in 1639–1648, where he built the Red Fort and in 1656 completed the Jama Masjid; it was sacked by Nader Shah in 1739."
  },
  "capital:阿格拉": {
   "old": "Agra",
-  "mod": "Agra, Uttar Pradesh, India"
+  "mod": "Agra, Uttar Pradesh, India",
+  "note": "The capital of the Mughal Empire, where Shah Jahan built the Taj Mahal; in 1648 he moved the capital to Delhi."
  },
  "capital:比贾布尔": {
   "old": "Bijapur",
-  "mod": "Vijayapura (Bijapur), Karnataka, India"
+  "mod": "Vijayapura (Bijapur), Karnataka, India",
+  "note": "The capital of the Adil Shahi dynasty; Aurangzeb took it in 1686."
  },
  "capital:戈尔康达": {
   "old": "Golconda",
-  "mod": "Hyderabad, Telangana, India"
+  "mod": "Hyderabad, Telangana, India",
+  "note": "The capital of the Qutb Shahi dynasty; Aurangzeb took it in 1687."
  },
  "capital:果阿": {
   "old": "Goa",
-  "mod": "Old Goa, Goa, India"
+  "mod": "Old Goa, Goa, India",
+  "note": "The capital of Portuguese India; from 1759 the viceroy resided at Nova Goa (Panjim)."
  },
  "capital:拉合尔（锡克）": {
   "mod": "Lahore, Pakistan",
-  "old": "Lahore (Sikhs)"
+  "old": "Lahore (Sikhs)",
+  "note": "Ranjit Singh took Lahore in 1799 and proclaimed himself king here in 1801."
  },
  "capital:伊斯法罕（霍塔基）": {
   "mod": "Isfahan, Iran",
-  "old": "Isfahan (Hotaks)"
+  "old": "Isfahan (Hotaks)",
+  "note": "In 1722 Mahmud took Isfahan after a six-month siege; in 1729 Ashraf was driven out by Nader."
  },
  "capital:喀布尔": {
   "mod": "Kabul, Afghanistan",
-  "old": "Kabul"
+  "old": "Kabul",
+  "note": "In 1776 Timur Shah moved the capital from Kandahar to Kabul, with Peshawar as his winter capital."
  },
  "capital:伊斯坦布尔": {
   "old": "Istanbul",
-  "mod": "Istanbul, Turkey"
+  "mod": "Istanbul, Turkey",
+  "note": "The capital of the Ottoman Empire."
  },
  "capital:伊斯法罕": {
   "old": "Isfahan",
-  "mod": "Isfahan, Iran"
+  "mod": "Isfahan, Iran",
+  "note": "The capital of the Safavids; in 1722 it fell to the Afghan Hotak tribe."
  },
  "capital:设拉子": {
   "old": "Shiraz",
-  "mod": "Shiraz, Iran"
+  "mod": "Shiraz, Iran",
+  "note": "From 1765 Karim Khan Zand made Shiraz his capital and built a citadel, a bazaar and a mosque. In 1791 Hajji Ibrahim changed sides within the city and went over to the Qajar dynasty."
  },
  "capital:布哈拉": {
   "old": "Bukhara",
-  "mod": "Bukhara, Uzbekistan"
+  "mod": "Bukhara, Uzbekistan",
+  "note": "The capital of the Khanate (Emirate) of Bukhara."
  },
  "capital:希瓦": {
   "old": "Khiva",
-  "mod": "Khiva, Uzbekistan"
+  "mod": "Khiva, Uzbekistan",
+  "note": "The capital of the Khanate of Khiva."
  },
  "capital:康提": {
   "old": "Kandy",
-  "mod": "Kandy, Sri Lanka"
+  "mod": "Kandy, Sri Lanka",
+  "note": "The capital of the Kingdom of Kandy, where the Tooth Relic was enshrined; British forces took it in 1815."
  },
  "battle:宁武关之战": {
   "old": "Battle of Ningwu Pass",
@@ -1118,205 +1185,243 @@
   "mod": "Tongguan, Shaanxi",
   "yt": "12th month, 1644 (January 1645) – 1st month, 1645",
   "sides": "Qing defeated Great Shun",
-  "cmd": "Dodo vs. Li Zicheng"
+  "cmd": "Dodo vs. Li Zicheng",
+  "note": "The Qing attacked Shaanxi in two columns: Ajige went out beyond the frontier and came south by the northern route, while Dodo attacked Tong Pass from Henan. Li Zicheng led his main army in person to meet them and was defeated again and again; on the 12th day of the 1st month Tong Pass fell, and Li Zicheng abandoned Xi'an and fled south."
  },
  "battle:扬州之战": {
   "mod": "Yangzhou, Jiangsu",
   "sides": "Qing defeated Ming",
   "old": "Siege of Yangzhou",
   "yt": "4th month, 1645",
-  "cmd": "Dodo vs. Shi Kefa"
+  "cmd": "Dodo vs. Shi Kefa",
+  "note": "The supreme commander Shi Kefa held out in the isolated city. On the 25th day of the 4th month the city fell and he gave his life, and the Qing army massacred the people of the city for ten days (Wang Xiuchu, An Account of Ten Days in Yangzhou)."
  },
  "battle:南昌之战": {
   "mod": "Nanchang, Jiangxi",
   "sides": "Qing defeated Ming",
   "old": "Siege of Nanchang",
   "yt": "7th month, 1648 – 1st month, 1649",
-  "cmd": "Tantai vs. Jin Shenghuan and Wang Deren"
+  "cmd": "Tantai vs. Jin Shenghuan and Wang Deren",
+  "note": "Jin Shenghuan and Wang Deren returned to the Ming at Nanchang in the 1st month of 1648, then besieged Ganzhou without success. The Qing army besieged Nanchang for half a year; the city fell in the 1st month of 1649, Jin Shenghuan drowned himself, and Wang Deren was killed in battle."
  },
  "battle:湘潭之战": {
   "sides": "Qing defeated Ming",
   "old": "Battle of Xiangtan (1649)",
   "mod": "Xiangtan, Hunan",
   "yt": "1st month, 1649",
-  "cmd": "Jirgalang vs. He Tengjiao"
+  "cmd": "Jirgalang vs. He Tengjiao",
+  "note": "He Tengjiao was captured by the Qing army at Xiangtan and died refusing to submit, and the Southern Ming offensive in Hunan collapsed."
  },
  "battle:信丰之战": {
   "sides": "Qing defeated Ming",
   "old": "Battle of Xinfeng",
   "mod": "Xinfeng, Jiangxi",
   "yt": "2nd–3rd month, 1649",
-  "cmd": "the Qing army vs. Li Chengdong"
+  "cmd": "the Qing army vs. Li Chengdong",
+  "note": "Li Chengdong marched north again to attack Ganzhou; he was defeated at Xinfeng and fell into the river and drowned while crossing."
  },
  "battle:广州之战（1650）": {
   "sides": "Qing defeated Ming",
   "old": "Siege of Guangzhou (1650)",
   "mod": "Guangzhou, Guangdong",
   "yt": "2nd–11th month, 1650",
-  "cmd": "Shang Kexi and Geng Jimao vs. Du Yonghe"
+  "cmd": "Shang Kexi and Geng Jimao vs. Du Yonghe",
+  "note": "The Qing army besieged Guangzhou for nine months. On the 2nd day of the 11th month the city fell and its people were massacred (the \"Gengyin Catastrophe\")."
  },
  "battle:保宁之战": {
   "sides": "Qing defeated Ming",
   "old": "Battle of Baoning",
   "mod": "Langzhong, Sichuan",
   "yt": "10th month, 1652",
-  "cmd": "Wu Sangui and Li Guoying vs. Liu Wenxiu"
+  "cmd": "Wu Sangui and Li Guoying vs. Liu Wenxiu",
+  "note": "Liu Wenxiu entered Sichuan and took Xuzhou and Chongqing one after the other, then attacked Baoning to the north, but he was defeated by Wu Sangui and fell back to Guizhou."
  },
  "battle:新会之战": {
   "sides": "Qing defeated Ming",
   "old": "Siege of Xinhui",
   "mod": "Xinhui, Jiangmen, Guangdong",
   "yt": "6th–12th month, 1654 (January 1655)",
-  "cmd": "Shang Kexi vs. Li Dingguo"
+  "cmd": "Shang Kexi vs. Li Dingguo",
+  "note": "Li Dingguo came out into Guangdong a second time and besieged Xinhui for half a year. His plan to join forces with Zheng Chenggong came to nothing, and he was defeated by Qing relief forces and fell back to Guangxi."
  },
  "battle:磨盘山之战": {
   "sides": "Qing defeated Ming",
   "old": "Battle of Mount Mopan",
   "mod": "Mount Mopan, Baoshan, Yunnan (eastern foot of the Gaoligong Mountains)",
   "yt": "2nd month, 1659",
-  "cmd": "Wu Sangui vs. Li Dingguo"
+  "cmd": "Wu Sangui vs. Li Dingguo",
+  "note": "Li Dingguo laid a triple ambush at Mount Mopan on the west bank of the Nu River, but a turncoat officer betrayed the plan. The Qing army counterattacked, the Ming army was badly defeated, and the Yongli Emperor soon fled into Burma."
  },
  "battle:南京之战": {
   "mod": "Nanjing, Jiangsu",
   "old": "Battle of Nanjing",
   "yt": "7th month, 1659",
   "sides": "Qing defeated Ming Zheng",
-  "cmd": "Liang Huafeng and Lang Tingzuo vs. Zheng Chenggong"
+  "cmd": "Liang Huafeng and Lang Tingzuo vs. Zheng Chenggong",
+  "note": "Zheng Chenggong surrounded Nanjing but did not attack, waiting for the city to surrender. The Qing army sallied out in a surprise attack; the Zheng army was badly defeated, Gan Hui and others were captured, and the Zheng forces withdrew from the Yangtze."
  },
  "battle:热兰遮城之战": {
   "mod": "Anping, Tainan, Taiwan",
   "old": "Siege of Fort Zeelandia",
   "yt": "4th–12th month, 1661 (February 1662)",
   "sides": "Ming Zheng defeated the Dutch (fort fell)",
-  "cmd": "Zheng Chenggong vs. Frederick Coyett"
+  "cmd": "Zheng Chenggong vs. Frederick Coyett",
+  "note": "Zheng Chenggong led his army across the sea to attack Taiwan. He first forced the surrender of Fort Provintia, then besieged Fort Zeelandia for nine months; in the 12th month (1 February 1662) Frederick Coyett, the Dutch governor of Taiwan, surrendered the fort."
  },
  "battle:澎湖之战": {
   "old": "Battle of Penghu",
   "mod": "Penghu, Taiwan",
   "yt": "6th month, 1683",
   "sides": "Qing defeated Ming Zheng",
-  "cmd": "Shi Lang vs. Liu Guoxuan"
+  "cmd": "Shi Lang vs. Liu Guoxuan",
+  "note": "Shi Lang attacked Penghu with more than 300 warships. The first engagement, on the 16th, went against him, but on the 22nd he attacked in several divisions at once and heavily defeated the Zheng forces; Liu Guoxuan fled back to Taiwan."
  },
  "battle:帕尼帕特之战": {
   "old": "Third Battle of Panipat",
   "mod": "Panipat, Haryana, India",
   "yt": "12th month, 1760 (January 1761)",
   "sides": "Afghanistan defeated the Marathas",
-  "cmd": "Ahmad Shah vs. Sadashivrao Bhau"
+  "cmd": "Ahmad Shah vs. Sadashivrao Bhau",
+  "note": "In the Third Battle of Panipat the great Maratha army was destroyed and Maratha expansion to the north was checked; Mughal north India then became an arena contested by many powers."
  },
  "battle:德里之战": {
   "old": "Battle of Delhi",
   "mod": "Delhi, India",
   "yt": "7th month, 1803",
   "sides": "Britain defeated the Marathas",
-  "cmd": "Lake vs. Scindia's troops"
+  "cmd": "Lake vs. Scindia's troops",
+  "note": "The British defeated Scindia's army and entered Delhi, and the Mughal emperor Shah Alam II passed under British protection."
  },
  "battle:喀什噶尔之战": {
   "mod": "Kashgar, Xinjiang",
   "old": "Battle of Kashgar",
   "yt": "7th month, 1826 – spring 1827",
   "sides": "Qing defeated Jahangir Khoja",
-  "cmd": "Changling and Yang Fang vs. Jahangir"
+  "cmd": "Changling and Yang Fang vs. Jahangir",
+  "note": "Jahangir crossed the frontier posts from Kokand and in the 7th and 8th months of 1826 took Khotan, Kashgar and the rest of the Four Western Cities. In spring 1827 Changling and others defeated Jahangir in succession at Yang Arbat, Shabdur and Awabat and recovered Kashgar, and then Yengisar, Yarkand and Khotan."
  },
  "road:辽东镇边墙": {
   "old": "Liaodong Frontier Wall",
   "mod": "Suizhong – Beizhen – west of Haicheng – north of Shenyang – Kaiyuan – Fushun – Kuandian, Dandong, Liaoning",
-  "yt": "from 1442"
+  "yt": "from 1442",
+  "note": "A frontier wall of the Nine Border Garrisons of the Ming, built in stages from 1442. After the Qing came in through the pass, the lands inside and outside the Great Wall belonged to one state; the wall was no longer repaired or manned, and troops were stationed only at the passes, to garrison them and collect taxes."
  },
  "road:蓟镇长城": {
   "old": "Great Wall of Ji Garrison",
   "mod": "Shanhaiguan, Qinhuangdao – Xifengkou, Qianxi, Hebei – Huangyaguan, Jizhou, Tianjin – Gubeikou, Miyun – Mutianyu, Huairou – Badaling, Yanqing, Beijing",
-  "yt": "from 1381"
+  "yt": "from 1381",
+  "note": "A frontier wall of the Nine Border Garrisons of the Ming, built in stages from 1381. After the Qing came in through the pass, the lands inside and outside the Great Wall belonged to one state; the wall was no longer repaired or manned, and troops were stationed only at the passes, to garrison them and collect taxes."
  },
  "road:宣府镇长城": {
   "old": "Great Wall of Xuanfu Garrison",
   "mod": "Badaling, Yanqing, Beijing – Dushikou, Chicheng – Zhangjiakou – Xiyanghe, Huai'an, Hebei",
-  "yt": "from 1430"
+  "yt": "from 1430",
+  "note": "A frontier wall of the Nine Border Garrisons of the Ming, built in stages from 1430. After the Qing came in through the pass, the lands inside and outside the Great Wall belonged to one state; the wall was no longer repaired or manned, and troops were stationed only at the passes, to garrison them and collect taxes."
  },
  "road:大同镇长城": {
   "old": "Great Wall of Datong Garrison",
   "mod": "Huai'an, Hebei – Tianzhen – Deshengbao, Datong – Shahukou, Youyu – Yajiaoshan, Pianguan, Shanxi",
-  "yt": "from 1440"
+  "yt": "from 1440",
+  "note": "A frontier wall of the Nine Border Garrisons of the Ming, built in stages from 1440. After the Qing came in through the pass, the lands inside and outside the Great Wall belonged to one state; the wall was no longer repaired or manned, and troops were stationed only at the passes, to garrison them and collect taxes."
  },
  "road:内长城": {
   "old": "Inner Great Wall",
   "mod": "Juyong Pass, Yanqing, Beijing – Zijing Pass, Yi County – Daomaguan, Tang County, Hebei – Pingxing Pass, Fanshi – Yanmen Pass, Dai County – Ningwu Pass – Pianguan, Shanxi",
-  "yt": "from 1450"
+  "yt": "from 1450",
+  "note": "A frontier wall of the Nine Border Garrisons of the Ming, built in stages from 1450. After the Qing came in through the pass, the lands inside and outside the Great Wall belonged to one state; the wall was no longer repaired or manned, and troops were stationed only at the passes, to garrison them and collect taxes."
  },
  "road:延绥镇边墙": {
   "old": "Yansui Frontier Wall",
   "mod": "Fugu – Shenmu – Yulin – Hengshan – Jingbian – Dingbian, Shaanxi",
-  "yt": "from 1474"
+  "yt": "from 1474",
+  "note": "A frontier wall of the Nine Border Garrisons of the Ming, built in stages from 1474. After the Qing came in through the pass, the lands inside and outside the Great Wall belonged to one state; the wall was no longer repaired or manned, and troops were stationed only at the passes, to garrison them and collect taxes."
  },
  "road:宁夏镇长城": {
   "old": "Great Wall of Ningxia Garrison",
   "mod": "Yanchi – Hengcheng, Lingwu; Helan Mountains – Zhongwei, Ningxia",
-  "yt": "from 1474"
+  "yt": "from 1474",
+  "note": "A frontier wall of the Nine Border Garrisons of the Ming, built in stages from 1474. After the Qing came in through the pass, the lands inside and outside the Great Wall belonged to one state; the wall was no longer repaired or manned, and troops were stationed only at the passes, to garrison them and collect taxes."
  },
  "road:甘肃镇长城": {
   "old": "Great Wall of Gansu Garrison",
   "mod": "Lanzhou – Yongdeng – Gulang – Wuwei – Yongchang – Shandan – Zhangye – Gaotai – Jiuquan – Jiayuguan, Gansu",
-  "yt": "from 1539"
+  "yt": "from 1539",
+  "note": "A frontier wall of the Nine Border Garrisons of the Ming, built in stages from 1539. After the Qing came in through the pass, the lands inside and outside the Great Wall belonged to one state; the wall was no longer repaired or manned, and troops were stationed only at the passes, to garrison them and collect taxes."
  },
  "pass:山海关": {
   "old": "Shanhai Pass",
-  "mod": "Shanhaiguan, Qinhuangdao, Hebei"
+  "mod": "Shanhaiguan, Qinhuangdao, Hebei",
+  "note": "Backed by the Yan Mountains to the north and facing the Bohai Sea to the south, it guarded the narrow neck where the Liaoxi corridor enters China proper. In 1644 Wu Sangui brought the Qing army in through the pass here. In the Qing it marked the boundary between Zhili and Shengjing (Mukden), and a deputy lieutenant-general was stationed here with a garrison."
  },
  "pass:居庸关": {
   "old": "Juyong Pass",
-  "mod": "Juyong Pass, Changping, Beijing"
+  "mod": "Juyong Pass, Changping, Beijing",
+  "note": "The northern gateway to the capital; the walled pass stands in the Guangou gorge, hemmed in by mountains on both sides."
  },
  "pass:古北口": {
   "old": "Gubeikou",
-  "mod": "Gubeikou, Miyun, Beijing"
+  "mod": "Gubeikou, Miyun, Beijing",
+  "note": "The key pass northeast of the capital on the road to Rehe; in the Kangxi and Qianlong eras the emperors mostly went out through this pass on their northern tours to Rehe."
  },
  "pass:喜峰口": {
   "old": "Xifeng Pass",
-  "mod": "Xifengkou, Qianxi, Hebei"
+  "mod": "Xifengkou, Qianxi, Hebei",
+  "note": "A pass in the eastern Yan Mountains, leading to the Kharachin and Tümed banners."
  },
  "pass:张家口": {
   "old": "Zhangjiakou",
-  "mod": "Zhangjiakou, Hebei"
+  "mod": "Zhangjiakou, Hebei",
+  "note": "The key pass on the road from the capital to the lands north of the Gobi; in the Qing it was a trading town for commerce with Mongolia and Russia (the starting point of the Zhangjiakou–Urga road)."
  },
  "pass:杀虎口": {
   "old": "Shahu Pass",
-  "mod": "Shahukou, Youyu, Shanxi"
+  "mod": "Shahukou, Youyu, Shanxi",
+  "note": "The key pass from Shanxi to Guihua City and the Ordos; when the Kangxi Emperor campaigned in person against Galdan, grain was shipped out through it."
  },
  "pass:雁门关": {
   "old": "Yanmen Pass",
-  "mod": "Yanmen Pass, Dai County, Shanxi"
+  "mod": "Yanmen Pass, Dai County, Shanxi",
+  "note": "A key pass of the Inner Great Wall, commanding the road south from the Datong Basin to Taiyuan."
  },
  "pass:紫荆关": {
   "old": "Zijing Pass",
-  "mod": "Zijingguan, Yi County, Hebei"
+  "mod": "Zijingguan, Yi County, Hebei",
+  "note": "A pass of the Inner Great Wall, on the main road from Baoding to Xuanhua and Datong."
  },
  "pass:潼关": {
   "old": "Tong Pass",
-  "mod": "Tongguan, Shaanxi"
+  "mod": "Tongguan, Shaanxi",
+  "note": "A natural stronghold on the south bank of the Yellow River, commanding the eastern entrance to Guanzhong; in 1645 the Qing army inflicted a heavy defeat on Li Zicheng here."
  },
  "pass:武关": {
   "old": "Wu Pass",
-  "mod": "Wuguan, Danfeng, Shaanxi"
+  "mod": "Wuguan, Danfeng, Shaanxi",
+  "note": "On the main road from Guanzhong to Nanyang and Xiangyang; in 1645 Li Zicheng fled south through it to Huguang."
  },
  "pass:剑门关": {
   "old": "Jianmen Pass",
-  "mod": "Jianmen Pass, Jiange, Sichuan"
+  "mod": "Jianmen Pass, Jiange, Sichuan",
+  "note": "The natural stronghold of the Shu roads, commanding the way into Sichuan from the north."
  },
  "pass:嘉峪关": {
   "old": "Jiayu Pass",
-  "mod": "Jiayuguan, Gansu"
+  "mod": "Jiayuguan, Gansu",
+  "note": "The western end of the Ming Great Wall; in the Qing it was the gateway between the interior and Xinjiang, from which the road ran west to Hami and Barkol."
  },
  "pass:娄山关": {
   "old": "Loushan Pass",
-  "mod": "Loushanguan, Zunyi, Guizhou"
+  "mod": "Loushanguan, Zunyi, Guizhou",
+  "note": "A natural stronghold in northern Guizhou, on the main road between Sichuan and Guizhou."
  },
  "pass:镇南关": {
   "old": "Zhennan Pass",
-  "mod": "Friendship Pass, Pingxiang, Guangxi"
+  "mod": "Friendship Pass, Pingxiang, Guangxi",
+  "note": "A pass on the border between China and Việt Nam, through which the tribute envoys of Annam entered; in 1788 Sun Shiyi led the Qing army out through it into Việt Nam."
  },
  "pass:开伯尔山口": {
   "old": "Khyber Pass",
-  "mod": "Khyber Pass, Pakistan–Afghanistan border"
+  "mod": "Khyber Pass, Pakistan–Afghanistan border",
+  "note": "A pass through the Spin Ghar (Safed Koh) range, on the main road from Kabul to Peshawar and the plains of India; Nader Shah in the winter of 1738 and Ahmad Shah in the winter of 1756 entered India through it."
  },
  "event:大顺建国": {
   "old": "Great Shun founded",
@@ -1339,7 +1444,7 @@
  "event:顺治迁都北京": {
   "old": "The Shunzhi Emperor moves the capital to Beijing",
   "mod": "Beijing",
-  "note": "The Shunzhi Emperor moved the capital from Mukden (Shengjing) to Beijing. On the 1st day of the 10th month he took the throne as emperor at Beijing and proclaimed it to the realm.",
+  "note": "The Shunzhi Emperor moved the capital from Shengjing (Mukden) to Beijing. On the 1st day of the 10th month he took the throne as emperor at Beijing and proclaimed it to the realm.",
   "yt": "9th–10th month, 1644"
  },
  "event:大西称帝": {
@@ -1351,162 +1456,196 @@
  "event:剃发令": {
   "mod": "Beijing",
   "old": "Head-shaving edict",
-  "yt": "6th month, 1645"
+  "yt": "6th month, 1645",
+  "note": "The Qing court decreed \"Keep your head and lose your hair, or keep your hair and lose your head\": within ten days everyone was to shave the head and change dress. From the intercalary 6th month, places across Jiangnan rose in arms one after another to resist."
  },
  "event:隆武即位": {
   "mod": "Fuzhou, Fujian",
   "old": "The Longwu Emperor enthroned",
-  "yt": "intercalary 6th month, 1645"
+  "yt": "intercalary 6th month, 1645",
+  "note": "Zheng Zhilong, Zheng Hongkui and others put Zhu Yujian, Prince of Tang, on the throne at Fuzhou, with the era name Longwu."
  },
  "event:鲁王监国": {
   "mod": "Shaoxing, Zhejiang",
   "old": "The Prince of Lu becomes regent",
-  "yt": "7th month, 1645"
+  "yt": "7th month, 1645",
+  "note": "Zhang Guowei, Qian Suyue and others installed Zhu Yihai, Prince of Lu, as regent at Shaoxing. The regency and the Longwu court did not acknowledge each other's authority."
  },
  "event:郑芝龙降清": {
   "mod": "Fuzhou, Fujian",
   "old": "Zheng Zhilong submits to the Qing",
-  "yt": "11th month, 1646"
+  "yt": "11th month, 1646",
+  "note": "Ignoring the attempts of his son Zheng Chenggong to dissuade him, Zheng Zhilong surrendered to the Qing and was carried off to Beijing."
  },
  "event:永历即位": {
   "mod": "Zhaoqing, Guangdong",
   "old": "The Yongli Emperor enthroned",
-  "yt": "10th–11th month, 1646"
+  "yt": "10th–11th month, 1646",
+  "note": "Qu Shisi, Ding Kuichu and others made Zhu Youlang, Prince of Gui, regent at Zhaoqing; in the 11th month he took the throne, with the era name Yongli."
  },
  "event:金声桓反正": {
   "mod": "Nanchang, Jiangxi",
   "old": "Jin Shenghuan returns to the Ming",
-  "yt": "1st month, 1648"
+  "yt": "1st month, 1648",
+  "note": "Jin Shenghuan, provincial military commander of Jiangxi, and his deputy general Wang Deren, who had surrendered to the Qing, rose against the Qing at Nanchang and adopted the Yongli calendar."
  },
  "event:五世达赖进京": {
   "mod": "Beijing",
   "old": "The Fifth Dalai Lama visits Beijing",
-  "yt": "12th month, 1652 (January 1653)"
+  "yt": "12th month, 1652 (January 1653)",
+  "note": "At the invitation of the Shunzhi Emperor, the Fifth Dalai Lama came to Beijing and stayed at the Yellow Temple. The next year he received the title \"Most Excellent Self-Existent Buddha of the Western Heaven, Overseer of the Buddhist Faith under Heaven, Universal Vajradhara Dalai Lama\"."
  },
  "event:擒鳌拜": {
   "mod": "Beijing",
   "old": "Arrest of Oboi",
-  "yt": "5th month, 1669"
+  "yt": "5th month, 1669",
+  "note": "Using a band of young buku wrestlers, the Kangxi Emperor seized the regent Oboi and began to rule in person."
  },
  "event:撤藩": {
   "mod": "Beijing",
   "old": "Abolition of the feudatories",
-  "yt": "7th month, 1673"
+  "yt": "7th month, 1673",
+  "note": "Shang Kexi, Prince Pingnan, asked to retire to Liaodong. The Kangxi Emperor seized the opportunity to order the abolition of all three feudatories, Pingnan, Pingxi and Jingnan, whereupon Wu Sangui rebelled."
  },
  "event:耿精忠起兵": {
   "mod": "Fuzhou, Fujian",
   "old": "Geng Jingzhong rises in revolt",
-  "yt": "3rd month, 1674"
+  "yt": "3rd month, 1674",
+  "note": "Geng Jingzhong, Prince Jingnan, imprisoned the governor-general Fan Chengmo and rose in support of Wu Sangui, inviting Zheng Jing to bring his troops across the sea."
  },
  "event:奥朗则布去世": {
   "mod": "Ahilyanagar (Ahmednagar), Maharashtra, India",
   "old": "Death of Aurangzeb",
-  "yt": "1st month, 1707"
+  "yt": "1st month, 1707",
+  "note": "Aurangzeb died in camp with his army in the Deccan. His sons fought over the succession, and the Mughal Empire passed from its height into decline."
  },
  "event:澜沧分裂": {
   "mod": "Vientiane, Laos",
   "old": "Break-up of Lan Xang",
-  "yt": "1707"
+  "yt": "1707",
+  "note": "After the death of Sourigna Vongsa, a struggle for the throne split Lan Xang into two kingdoms, Luang Prabang and Vientiane; in 1713 Champasak broke away in the south as well."
  },
  "event:拉藏汗被杀": {
   "mod": "Lhasa, Tibet",
   "old": "Lhazang Khan killed",
-  "yt": "10th month, 1717"
+  "yt": "10th month, 1717",
+  "note": "The Greater Tsering Dondub of the Dzungars took a roundabout route through Ngari, seized Lhasa in a surprise attack, killed Lhazang Khan of the Khoshuts and plundered the monasteries."
  },
  "event:皇舆全览图": {
   "mod": "Beijing",
   "old": "Kangxi Atlas",
-  "yt": "1708–1718"
+  "yt": "1708–1718",
+  "note": "The Kangxi Emperor sent the missionaries Jean-Baptiste Régis, Pierre Jartoux and others, together with Chinese scholars, to every part of the realm to measure latitudes and longitudes, and from their surveys the Kangxi Atlas (Huangyu Quanlan Tu) was drawn."
  },
  "event:七世达赖坐床": {
   "mod": "Lhasa, Tibet",
   "old": "Enthronement of the Seventh Dalai Lama",
-  "yt": "9th month, 1720"
+  "yt": "9th month, 1720",
+  "note": "Qing troops escorted Kelzang Gyatso from Kumbum Monastery to Lhasa, where he was enthroned in the Potala Palace (the Qing court called him the Sixth when it invested him; later he was counted as the Seventh)."
  },
  "event:伊斯法罕陷落": {
   "mod": "Isfahan, Iran",
   "old": "Fall of Isfahan",
-  "yt": "2nd–9th month, 1722"
+  "yt": "2nd–9th month, 1722",
+  "note": "Mahmud of the Afghan Hotaks besieged Isfahan for half a year, and great numbers in the city starved to death. Sultan Husayn came out and surrendered, and the Safavids collapsed."
  },
  "event:设西宁办事大臣": {
   "mod": "Xining, Qinghai",
   "old": "Xining amban appointed",
-  "yt": "1725"
+  "yt": "1725",
+  "note": "After putting down Lobsang Danjin, the Qing court created the post of amban for the affairs of the Mongols and Tibetans of Kokonor (Qinghai), stationed at Xining, and the Kokonor Mongols were organized into twenty-nine banners."
  },
  "event:阿尔布巴之乱": {
   "mod": "Lhasa, Tibet",
   "old": "Ngapöpa's revolt",
-  "yt": "6th month, 1727 – 5th month, 1728"
+  "yt": "6th month, 1727 – 5th month, 1728",
+  "note": "The kalön Ngapöpa killed Khangchenné, the chief kalön, and Pholhané raised troops in Tsang and put the revolt down. The Qing court executed Ngapöpa and left two ambans, a senior and a junior, stationed in Tibet."
  },
  "event:纳迪尔沙洗劫德里": {
   "mod": "Delhi, India",
   "old": "Nader Shah sacks Delhi",
-  "yt": "2nd–4th month, 1739"
+  "yt": "2nd–4th month, 1739",
+  "note": "After the Battle of Karnal, Nader Shah entered Delhi. When disturbances broke out in the city he ordered a massacre; he carried off the Peacock Throne and forced the Mughal Empire to cede the lands west of the Indus River."
  },
  "event:西藏善后章程": {
   "mod": "Lhasa, Tibet",
   "old": "Tibet regulations of 1751",
-  "yt": "1751"
+  "yt": "1751",
+  "note": "After the revolt of Gyurme Namgyal was put down, the Qing court issued the Regulations for the Settlement of Tibetan Affairs. Rule by a prince (junwang) was abolished and the Kashag was set up, with four kalöns jointly conducting the government under the authority of the Dalai Lama and the ambans."
  },
  "event:勃固陷落": {
   "mod": "Bago, Myanmar",
   "old": "Fall of Pegu",
-  "yt": "9th month, 1756 – 3rd month, 1757"
+  "yt": "9th month, 1756 – 3rd month, 1757",
+  "note": "Alaungpaya besieged Pegu for about seven months. The city fell in the 3rd month of 1757, the Restored Hanthawaddy Kingdom came to an end, and Burma was unified under the Konbaung dynasty."
  },
  "event:四库开馆": {
   "mod": "Beijing",
   "old": "Siku Quanshu commission opened",
-  "yt": "2nd month, 1773"
+  "yt": "2nd month, 1773",
+  "note": "The Qianlong Emperor ordered the opening of the Siku Quanshu commission, with Ji Yun and others in charge of the compilation, which took ten years; at the same time books deemed \"objectionable\" were banned and destroyed."
  },
  "event:阮惠受封": {
   "mod": "Hanoi, Vietnam",
   "old": "Nguyễn Huệ invested as king",
-  "yt": "6th month, 1789"
+  "yt": "6th month, 1789",
+  "note": "After the Battle of Đống Đa, Nguyễn Huệ sent envoys to make peace, and the Qianlong Emperor invested him as King of Annam. The Later Lê emperor Lê Chiêu Thống lived in exile in Beijing."
  },
  "event:金瓶掣签": {
   "mod": "Lhasa, Tibet",
   "old": "Golden Urn",
-  "yt": "1793"
+  "yt": "1793",
+  "note": "The twenty-nine articles of the Imperially Approved Regulations for the Settlement of Tibetan Affairs were issued. They laid down that the reincarnations of the Dalai Lama, the Panchen Lama and other great living Buddhas must be confirmed by drawing lots from the Golden Urn, and that the ambans held equal standing with the Dalai Lama and the Panchen Lama."
  },
  "event:白莲教起义": {
   "mod": "Xiangyang, Hubei",
   "old": "White Lotus Rebellion",
-  "yt": "1796–1804"
+  "yt": "1796–1804",
+  "note": "White Lotus followers rose in the five provinces of Hubei, Sichuan, Shaanxi, Henan and Gansu. The Qing court committed several hundred thousand troops and spent 200 million taels of silver, and it took nine years to put the rising down; the strength of the Qing state was gravely weakened."
  },
  "event:和珅赐死": {
   "mod": "Beijing",
   "old": "Heshen ordered to die",
-  "yt": "1st month, 1799"
+  "yt": "1st month, 1799",
+  "note": "After the death of the Qianlong Emperor, the Jiaqing Emperor proclaimed twenty great crimes of Heshen, ordered him to take his own life and confiscated his property."
  },
  "event:俄国吞并东格鲁吉亚": {
   "mod": "Tbilisi, Georgia",
   "old": "Russia annexes eastern Georgia",
-  "yt": "1801"
+  "yt": "1801",
+  "note": "Tsars Paul I and Alexander I issued successive decrees abolishing the Kingdom of Kartli–Kakheti and annexing it to Russia."
  },
  "people:布里亚特": {
-  "old": "Buryats"
+  "old": "Buryats",
+  "note": "Mongolic-speaking tribes around Lake Baikal. From the mid-17th century they were gradually conquered by Russia, and after the Treaty of Kyakhta of 1727 most of them came under Russia."
  },
  "people:埃文基（通古斯）": {
-  "old": "Evenks (Tungus)"
+  "old": "Evenks (Tungus)",
+  "note": "Tungusic-speaking hunting and reindeer-herding tribes of the forests of eastern Siberia, who paid fur tribute in kind (yasak) to Russia."
  },
  "people:苗疆诸族": {
-  "old": "Peoples of the Miao frontier"
+  "old": "Peoples of the Miao frontier",
+  "note": "The \"raw Miao\" around Mount Leigong in southeastern Guizhou. In the Yongzheng era Ortai and Zhang Guangsi opened up the Miao frontier and set up Guzhou and other subprefectures. In 1735 Bao Li and Hong Yin rose in revolt, and the following year Zhang Guangsi suppressed them."
  },
  "people:黎": {
   "old": "Li people",
   "note": "The Li communities of central Hainan."
  },
  "people:库尔德诸部": {
-  "old": "Kurdish tribes"
+  "old": "Kurdish tribes",
+  "note": "Kurdish tribes between the Zagros and Taurus mountains, lying between the Ottomans and Iran."
  },
  "people:阿拉伯诸部": {
-  "old": "Arab tribes"
+  "old": "Arab tribes",
+  "note": "The Bedouin tribes of Najd and the Hejaz."
  },
  "people:土库曼诸部": {
-  "old": "Turkoman tribes"
+  "old": "Turkoman tribes",
+  "note": "Turkoman nomadic tribes of the Karakum Desert east of the Caspian (the Teke, Yomut and others), lying between Khiva, Bukhara and Iran."
  },
  "people:拉其普特诸国": {
-  "old": "Rajput kingdoms"
+  "old": "Rajput kingdoms",
+  "note": "The Rajput kingdoms of northern India (Mewar, Marwar, Amber and others), which acknowledged the Mughal Empire as overlord; from 1757 the map shows them separately as the Rajput states."
  },
  "route:多铎南下": {
   "p": {
@@ -1520,7 +1659,8 @@
   },
   "old": "Dodo's march south",
   "mod": "Tongguan, Shaanxi – Luoyang and Shangqiu, Henan – Xuyi, Yangzhou and Zhenjiang, Jiangsu – Nanjing",
-  "yt": "2nd–5th month, 1645"
+  "yt": "2nd–5th month, 1645",
+  "note": "After taking Tong Pass, Dodo was ordered to move his army east. He went out through Hulao, took Guide in the 3rd month, crossed the Huai River in the 4th month and besieged Yangzhou; on the 25th the city fell, the supreme commander Shi Kefa gave his life, and the Qing army massacred the people for ten days. On the 9th day of the 5th month he crossed the Yangtze from Guazhou and took Zhenjiang, and on the 15th he entered Nanjing; the Hongguang Emperor fled to Wuhu and was captured."
  },
  "route:永历西奔": {
   "p": {
@@ -1538,7 +1678,8 @@
   },
   "old": "Flight of the Yongli Emperor",
   "mod": "Zhaoqing, Guangdong – Guilin and Nanning, Guangxi – Anlong, Guizhou – Kunming and Baoshan, Yunnan – Sagaing, Myanmar",
-  "yt": "1646–1661"
+  "yt": "1646–1661",
+  "note": "After taking the throne at Zhaoqing in the 11th month of 1646, the Yongli Emperor moved from place to place in Guangdong and Guangxi as the war turned: in 1647 he went to Wuzhou, Guilin, Quanzhou, Wugang and Liuzhou; in 1648, after Li Chengdong returned to the Ming, he went back to Zhaoqing; in 1650, after Guangzhou and Guilin fell, he went to Nanning. In 1652 Sun Kewang received him and installed him at Anlong, and in 1656 Li Dingguo brought him to Kunming. In 1659, after the Qing army entered Yunnan, he fled west through Yongchang and Tengyue into Burma and lived at Sagaing, across the river from Ava; in the 12th month of 1661 (January 1662) the Burmese king handed him over to Wu Sangui."
  },
  "route:郑成功北伐": {
   "p": {
@@ -1551,7 +1692,8 @@
   },
   "old": "Zheng Chenggong's northern expedition",
   "mod": "Xiamen, Fujian – Zhoushan, Zhejiang – Chongming, Shanghai – Zhenjiang, Jiangsu – Nanjing",
-  "yt": "5th month, 1658 – 9th month, 1659"
+  "yt": "5th month, 1658 – 9th month, 1659",
+  "note": "In the 5th month of 1658 Zheng Chenggong and Zhang Huangyan sailed north with their fleet; in the 8th month they met a typhoon at Yangshan and fell back to Zhoushan. In the 5th month of 1659 they entered the Yangtze again, took Guazhou and Zhenjiang in the 6th month and surrounded Nanjing in the 7th month, but, underestimating the enemy, they were caught by a surprise sally of the Qing army from the city and badly defeated. They withdrew from the Yangtze and returned to Xiamen in the 9th month."
  },
  "route:康熙亲征·中路": {
   "p": {
@@ -1563,7 +1705,8 @@
   },
   "old": "The Kangxi Emperor's campaign: central column",
   "mod": "Beijing – Dushikou, Chicheng, Hebei – Xilingol, Inner Mongolia – Kherlen River, Mongolia",
-  "yt": "2nd–6th month, 1696"
+  "yt": "2nd–6th month, 1696",
+  "note": "In 1696 the Kangxi Emperor campaigned against Galdan in three columns. Leading the central column himself, he went out through Dushi Pass and crossed the Gobi northward, reaching the Kherlen River in the 5th month; on hearing of his approach Galdan fled west, straight into the western column."
  },
  "route:兆惠南征": {
   "p": {
@@ -1571,12 +1714,13 @@
    "伊犁": "Ili",
    "阿克苏": "Aksu",
    "黑水营": "Black Water Camp",
-   "葱岭": "Congling",
+   "葱岭": "Pamirs",
    "阿尔楚尔": "Alchur"
   },
   "old": "Joohui's southern campaign",
   "mod": "Yining – Aksu – Black Water Camp, Shache – Kashgar, Xinjiang – the Pamirs",
-  "yt": "1758 – 8th month, 1759"
+  "yt": "1758 – 8th month, 1759",
+  "note": "In 1758 Joohui, General Who Settles the Frontier, came south from Ili and by way of Aksu attacked Yarkand. In the 10th month the Khoja brothers surrounded him at the Black Water Camp outside the city, and he held out for three months; in the 1st month of the following year Fude's relief army arrived and lifted the siege. In the intercalary 6th month Joohui and Fude took Kashgar and Yarkand respectively, and in the 7th month Fude and Mingrui pursued from Yarkand as far as Alchur and Lake Yashilkul in the Pamirs."
  },
  "river:柏海儿湖": {
   "mod": "Lake Baikal",
@@ -1600,7 +1744,8 @@
  },
  "river:勒拿河": {
   "old": "Lena River",
-  "mod": "Lena River"
+  "mod": "Lena River",
+  "note": "In 1632 the Russians founded Yakutsk on its middle reaches, and from this base they afterwards pushed east to the Sea of Okhotsk and north to the Arctic Ocean."
  },
  "river:下通古斯卡河": {
   "old": "Lower Tunguska River",
@@ -1632,7 +1777,8 @@
  },
  "river:精奇里江": {
   "old": "Jingqili River",
-  "mod": "Zeya River"
+  "mod": "Zeya River",
+  "note": "A major left-bank tributary of the Heilong River, home to the Daur in the early Qing. In 1643–1644 the Russian party of Poyarkov came south down this river, the first Russian incursion into the Heilong River region."
  },
  "river:奥廖克马河": {
   "old": "Olyokma River",
@@ -1664,7 +1810,8 @@
  },
  "river:乌第河": {
   "old": "Udi River",
-  "mod": "Uda River"
+  "mod": "Uda River",
+  "note": "Under the Treaty of Nerchinsk of 1689, the land between the Udi River and the Outer Hinggan Mountains was left undetermined, to be settled later."
  },
  "river:西江": {
   "old": "Xi River",
@@ -1672,11 +1819,13 @@
  },
  "canal:中河": {
   "old": "Middle Canal",
-  "mod": "Grand Canal, Suqian–Qingjiangpu section (Middle Canal)"
+  "mod": "Grand Canal, Suqian–Qingjiangpu section (Middle Canal)",
+  "note": "Dug in 1686–1688 by the director-general of river control Jin Fu, from Luoma Lake in the north to Qingkou in the south; from then on the grain boats avoided 180 li of dangerous rapids on the Yellow River."
  },
  "range:外兴安岭": {
   "old": "Outer Hinggan Mountains",
-  "mod": "Stanovoy Range"
+  "mod": "Stanovoy Range",
+  "note": "The Treaty of Nerchinsk of 1689 made the Outer Hinggan Mountains the eastern section of the border between China and Russia; the land south of the range, whose rivers flow into the Heilong River, belonged to China."
  },
  "range:萨彦岭": {
   "old": "Sayan Mountains",
@@ -1692,866 +1841,1036 @@
  },
  "capital:桂林（永历）": {
   "old": "Guilin (Yongli)",
-  "mod": "Guilin, Guangxi"
+  "mod": "Guilin, Guangxi",
+  "note": "In 1647 the Yongli Emperor stayed at Guilin several times; Qu Shisi, as custodian of the city, twice drove back the Qing army."
  },
  "capital:安龙（永历）": {
   "old": "Anlong (Yongli)",
-  "mod": "Anlong, Guizhou"
+  "mod": "Anlong, Guizhou",
+  "note": "In the 2nd month of 1652 Sun Kewang brought the Yongli Emperor to the Anlong Battalion and renamed it Anlong Fu. It was nominally the temporary capital, but the emperor was in fact under Sun Kewang's control. In 1656 Li Dingguo escorted the emperor into Yunnan."
  },
  "capital:昆明（永历）": {
   "old": "Kunming (Yongli)",
-  "mod": "Kunming, Yunnan"
+  "mod": "Kunming, Yunnan",
+  "note": "In the 3rd month of 1656 Li Dingguo brought the Yongli Emperor to Kunming, and Yunnan Fu was renamed Diandu. In the 12th month of 1658 (January 1659) the Yongli Emperor fled west to Yongchang, and in the 1st month of 1659 the Qing army entered the city."
  },
  "capital:厦门（思明州）": {
   "old": "Xiamen (Siming Zhou)",
-  "mod": "Xiamen, Fujian"
+  "mod": "Xiamen, Fujian",
+  "note": "Zheng Chenggong seized Xiamen in a surprise attack in 1650 and renamed it Siming Zhou in 1655. He made Xiamen and Jinmen his bases of resistance against the Qing, and set up the Six Offices and the Hall for Storing Worthies."
  },
  "capital:承天府（东宁）": {
   "old": "Chengtian Fu (Dongning)",
-  "mod": "Tainan, Taiwan"
+  "mod": "Tainan, Taiwan",
+  "note": "In 1661 Zheng Chenggong took Fort Provintia and made it Chengtian Fu. In 1664 Zheng Jing renamed it Dongning and made it his capital; in 1683 Zheng Keshuang surrendered to the Qing."
  },
  "capital:昆明（吴周）": {
   "old": "Kunming (Wu's Zhou)",
-  "mod": "Kunming, Yunnan"
+  "mod": "Kunming, Yunnan",
+  "note": "Wu Sangui rose in revolt with Kunming as his base. In the 3rd month of 1678 he proclaimed himself emperor at Hengzhou, and he died in the 8th month; his grandson Wu Shifan succeeded him at Guiyang. In the 10th month of 1680 Wu Shifan fell back from Guiyang to Kunming, and in the 10th month of 1681, as the city fell, he killed himself."
  },
  "capital:衡州（吴周）": {
   "old": "Hengzhou (Wu's Zhou)",
-  "mod": "Hengyang, Hunan"
+  "mod": "Hengyang, Hunan",
+  "note": "In the 3rd month of 1678 Wu Sangui proclaimed himself emperor at Hengzhou and renamed it Dingtian Fu. He died of illness here in the 8th month, and his grandson Wu Shifan succeeded him at Guiyang."
  },
  "capital:伊犁（准噶尔）": {
   "old": "Ili (Dzungars)",
-  "mod": "around Yining, Xinjiang"
+  "mod": "around Yining, Xinjiang",
+  "note": "The Dzungar khan's court was in the Ili valley; under Galdan Tseren temples and walled towns were built around Ghulja. In 1755 the Qing army entered Ili."
  },
  "capital:富春（阮主）": {
   "old": "Phú Xuân (Nguyễn lords)",
-  "mod": "Huế, Vietnam"
+  "mod": "Huế, Vietnam",
+  "note": "In 1687 the Nguyễn lords fixed their seat at Phú Xuân (today's Huế); in 1774 the Trịnh lords came south, and the Nguyễn lords fled."
  },
  "capital:嘉定（阮福映）": {
   "old": "Gia Định (Nguyễn Ánh)",
-  "mod": "Ho Chi Minh City, Vietnam"
+  "mod": "Ho Chi Minh City, Vietnam",
+  "note": "In 1788 Nguyễn Ánh recovered Gia Định and built the Bát Quái Citadel, making it his base for the northern campaign against the Tây Sơn dynasty."
  },
  "capital:归仁（西山）": {
   "old": "Quy Nhơn (Tây Sơn)",
-  "mod": "An Nhơn, Gia Lai, Vietnam"
+  "mod": "An Nhơn, Gia Lai, Vietnam",
+  "note": "Nguyễn Nhạc proclaimed himself king at Quy Nhơn in 1776 and emperor in 1778 (era name Thái Đức), with his capital here."
  },
  "capital:富春（西山）": {
   "old": "Phú Xuân (Tây Sơn)",
-  "mod": "Huế, Vietnam"
+  "mod": "Huế, Vietnam",
+  "note": "In 1788 Nguyễn Huệ proclaimed himself emperor (era name Quang Trung) and made Phú Xuân his capital. Nguyễn Ánh took it in the 5th month of 1801, and the Cảnh Thịnh Emperor, Nguyễn Quang Toản, fled north to Thăng Long."
  },
  "capital:顺化（阮朝）": {
   "old": "Huế (Nguyễn dynasty)",
-  "mod": "Huế, Vietnam"
+  "mod": "Huế, Vietnam",
+  "note": "In 1802 Nguyễn Ánh made Huế his capital, and from 1804 the capital citadel (the Huế Imperial City) was built."
  },
  "capital:瑞波（贡榜）": {
   "old": "Shwebo (Konbaung)",
-  "mod": "Shwebo, Sagaing Region, Myanmar"
+  "mod": "Shwebo, Sagaing Region, Myanmar",
+  "note": "Moksobo, the home village of Alaungpaya. After he rose in arms in 1752 he made it his capital and renamed it Shwebo."
  },
  "capital:阿摩罗补罗": {
   "old": "Amarapura",
-  "mod": "Amarapura, Mandalay, Myanmar"
+  "mod": "Amarapura, Mandalay, Myanmar",
+  "note": "The new capital built by Bodawpaya in 1783; in 1795 the British envoy Symes came here for an audience with Bodawpaya. Tharrawaddy moved the capital back here in 1842, and in 1859 King Mindon moved it to Mandalay."
  },
  "capital:吞武里": {
   "old": "Thonburi",
-  "mod": "Thonburi, Bangkok, Thailand"
+  "mod": "Thonburi, Bangkok, Thailand",
+  "note": "In 1767 Taksin restored the kingdom at Thonburi, on the west bank of the Menam, and made himself king."
  },
  "capital:曼谷": {
   "old": "Bangkok",
-  "mod": "Bangkok, Thailand"
+  "mod": "Bangkok, Thailand",
+  "note": "In 1782 Rama I built the new capital of Bangkok on the east bank of the Menam, with the Grand Palace."
  },
  "capital:占巴塞": {
   "old": "Champasak",
-  "mod": "Champasak, Laos"
+  "mod": "Champasak, Laos",
+  "note": "The capital of the Kingdom of Champasak, which split off from Vientiane in 1713. In the 19th century it was a vassal of Siam, and in 1904 it passed to French Laos."
  },
  "capital:乌栋": {
   "old": "Oudong",
-  "mod": "Oudong, Cambodia"
+  "mod": "Oudong, Cambodia",
+  "note": "The capital of the Kingdom of Cambodia from 1618, at the foot of Mount Oudong north of Phnom Penh; it was burned when the Siamese army invaded in 1812. After Việt Nam withdrew in 1841, Ang Duong again made Oudong his royal capital, and in 1866 King Norodom moved the capital to Phnom Penh."
  },
  "capital:河仙": {
   "old": "Hà Tiên",
-  "mod": "Hà Tiên, An Giang, Vietnam"
+  "mod": "Hà Tiên, An Giang, Vietnam",
+  "note": "A port city developed by Mạc Cửu and his son Mạc Thiên Tứ, where Chinese merchants gathered in large numbers."
  },
  "capital:卡尔塔苏拉": {
   "old": "Kartasura",
-  "mod": "Kartasura, Central Java, Indonesia"
+  "mod": "Kartasura, Central Java, Indonesia",
+  "note": "The Mataram Sultanate moved its capital here in 1680. In 1742 it was taken by an insurgent army of Chinese and Javanese (the Chinese War)."
  },
  "capital:梭罗": {
   "old": "Solo",
-  "mod": "Surakarta, Central Java, Indonesia"
+  "mod": "Surakarta, Central Java, Indonesia",
+  "note": "In 1745 the Mataram Sultanate moved its capital to Surakarta on the Solo River; after the partition of 1755 it was the capital of the Susuhunan of Surakarta (the king of Solo)."
  },
  "capital:日惹": {
   "old": "Yogyakarta",
-  "mod": "Yogyakarta, Indonesia"
+  "mod": "Yogyakarta, Indonesia",
+  "note": "The new capital built by Hamengkubuwono I after the partition of 1755."
  },
  "capital:赖加尔": {
   "old": "Raigad",
-  "mod": "Raigad, Maharashtra, India"
+  "mod": "Raigad, Maharashtra, India",
+  "note": "Shivaji was crowned at this hill fort in 1674; it fell to the Mughal Empire in 1689."
  },
  "capital:浦那": {
   "old": "Poona",
-  "mod": "Pune, Maharashtra, India"
+  "mod": "Pune, Maharashtra, India",
+  "note": "From 1728 the Peshwa Baji Rao made Poona his seat and built the Shaniwar Wada palace; it was the center of the Maratha Confederacy. Britain annexed it in 1818."
  },
  "capital:奥兰加巴德": {
   "old": "Aurangabad",
-  "mod": "Chhatrapati Sambhajinagar (Aurangabad), Maharashtra, India"
+  "mod": "Chhatrapati Sambhajinagar (Aurangabad), Maharashtra, India",
+  "note": "The seat of the Mughal viceroy of the Deccan, and the capital of the Nizam after he made himself independent; in 1763 the capital moved to Hyderabad."
  },
  "capital:海得拉巴": {
   "old": "Hyderabad",
-  "mod": "Hyderabad, Telangana, India"
+  "mod": "Hyderabad, Telangana, India",
+  "note": "In 1763 the Nizam moved his capital to Hyderabad."
  },
  "capital:勒克瑙": {
   "old": "Lucknow",
-  "mod": "Lucknow, Uttar Pradesh, India"
+  "mod": "Lucknow, Uttar Pradesh, India",
+  "note": "In 1775 Asaf-ud-Daula, Nawab of Awadh, moved his capital here from Faizabad. Britain annexed Awadh in February 1856, and in the uprising of 1857 the British Residency was besieged for five months."
  },
  "capital:穆尔希达巴德": {
   "old": "Murshidabad",
-  "mod": "Murshidabad, West Bengal, India"
+  "mod": "Murshidabad, West Bengal, India",
+  "note": "The capital of the Nawabs of Bengal; in 1772 the British moved the revenue and judicial offices to Calcutta."
  },
  "capital:加尔各答": {
   "old": "Calcutta",
-  "mod": "Kolkata, West Bengal, India"
+  "mod": "Kolkata, West Bengal, India",
+  "note": "A trading station founded on the Hooghly by the English East India Company in 1690; Fort William was built from 1696 (and rebuilt after 1757). From 1773 it was the seat of the governor-general of Bengal (who oversaw British India)."
  },
  "capital:本地治里": {
   "old": "Pondicherry",
-  "mod": "Puducherry, India"
+  "mod": "Puducherry, India",
+  "note": "The capital of French India. British forces took it in the 12th month of 1760 (January 1761) and demolished it; it was returned in 1765. It was occupied twice more by British forces, in 1778 and 1793, and returned in 1816."
  },
  "capital:塞林伽巴丹": {
   "old": "Seringapatam",
-  "mod": "Srirangapatna, Karnataka, India"
+  "mod": "Srirangapatna, Karnataka, India",
+  "note": "The capital of the Kingdom of Mysore, an island city in the Kaveri River. British forces took it in 1799, and Tipu Sultan was killed in the fighting."
  },
  "capital:迈索尔": {
   "old": "Mysore",
-  "mod": "Mysuru, Karnataka, India"
+  "mod": "Mysuru, Karnataka, India",
+  "note": "In 1799 Britain restored the Wodeyar royal house, with Mysore as its capital."
  },
  "capital:阿尔果德": {
   "old": "Arcot",
-  "mod": "Arcot, Tamil Nadu, India"
+  "mod": "Arcot, Tamil Nadu, India",
+  "note": "The capital of the Nawab of the Carnatic. In 1751 Clive held the city for fifty days, turning the tide of the Anglo-French struggle in southern India."
  },
  "capital:坎大哈（霍塔基）": {
   "old": "Kandahar (Hotaks)",
-  "mod": "Kandahar, Afghanistan"
+  "mod": "Kandahar, Afghanistan",
+  "note": "Mirwais rose in revolt here in 1709; Nader Shah took the city in 1738."
  },
  "capital:坎大哈（杜兰尼）": {
   "old": "Kandahar (Durranis)",
-  "mod": "Kandahar, Afghanistan"
+  "mod": "Kandahar, Afghanistan",
+  "note": "In 1747 Ahmad Shah proclaimed himself king at Kandahar and built a new city, Ahmad Shahi."
  },
  "capital:马什哈德": {
   "old": "Mashhad",
-  "mod": "Mashhad, Iran"
+  "mod": "Mashhad, Iran",
+  "note": "Nader Shah made Mashhad his capital. After 1747 his grandson Shahrukh held it, and in 1796 it was taken by the Qajar dynasty."
  },
  "capital:德黑兰": {
   "old": "Tehran",
-  "mod": "Tehran, Iran"
+  "mod": "Tehran, Iran",
+  "note": "In 1786 Agha Mohammad Khan made Tehran his capital, and it was the capital of Iran from then on."
  },
  "capital:德拉伊耶": {
   "old": "Diriyah",
-  "mod": "Diriyah, Riyadh, Saudi Arabia"
+  "mod": "Diriyah, Riyadh, Saudi Arabia",
+  "note": "The capital of the First Saudi State; in 1818 the Egyptian army took it and razed it."
  },
  "capital:利雅得": {
   "old": "Riyadh",
-  "mod": "Riyadh, Saudi Arabia"
+  "mod": "Riyadh, Saudi Arabia",
+  "note": "In 1824 Turki ibn Abdullah restored the state and made Riyadh his capital. In 1887 the city was seized by the Rashidi family, and in January 1902 Abdulaziz Ibn Saud took it back in a night raid."
  },
  "capital:浩罕": {
   "old": "Kokand",
-  "mod": "Kokand, Uzbekistan"
+  "mod": "Kokand, Uzbekistan",
+  "note": "A new city built by the Ming tribe in the mid-18th century, and the capital of the Khanate of Kokand; Russia annexed Kokand in February 1876."
  },
  "capital:突厥斯坦（亚瑟）": {
   "old": "Turkistan (Yasy)",
-  "mod": "Turkistan, Kazakhstan"
+  "mod": "Turkistan, Kazakhstan",
+  "note": "The political center of the Kazakh Khanate, with the Mausoleum of Khoja Ahmed Yasawi built by Timur. It was taken by the Dzungars in 1723."
  },
  "capital:加德满都": {
   "old": "Kathmandu",
-  "mod": "Kathmandu, Nepal"
+  "mod": "Kathmandu, Nepal",
+  "note": "In 1768–1769 Prithvi Narayan Shah took the cities of the valley and moved his capital to Kathmandu (called Yambu by the Qing)."
  },
  "capital:廓尔喀": {
   "old": "Gorkha",
-  "mod": "Gorkha, Nepal"
+  "mod": "Gorkha, Nepal",
+  "note": "The old hill-town capital of the Gorkha Kingdom."
  },
  "capital:普那卡": {
   "old": "Punakha",
-  "mod": "Punakha, Bhutan"
+  "mod": "Punakha, Bhutan",
+  "note": "In 1637 Zhabdrung Ngawang Namgyal built the Punakha Dzong here; it was the winter capital of Bhutan."
  },
  "capital:加尔冈": {
   "old": "Garhgaon",
-  "mod": "Sivasagar, Assam, India"
+  "mod": "Sivasagar, Assam, India",
+  "note": "The capital of the Ahom kingdom (alternating as capital with nearby Rangpur); in 1794 the capital moved to Jorhat."
  },
  "battle:江阴之战": {
   "old": "Siege of Jiangyin",
   "mod": "Jiangyin, Jiangsu",
   "yt": "intercalary 6th–8th month, 1645",
   "sides": "Qing defeated the defenders of Jiangyin (city fell)",
-  "cmd": "Liu Liangzuo and Bolo vs. Yan Yingyuan and Chen Mingyu"
+  "cmd": "Liu Liangzuo and Bolo vs. Yan Yingyuan and Chen Mingyu",
+  "note": "After the head-shaving edict was issued, the gentry and people of Jiangyin held the city against the Qing. The jail warden Yan Yingyuan directed the defense for eighty-one days; on the 21st day of the 8th month the city fell, and tens of thousands of soldiers and civilians died."
  },
  "battle:西充之战": {
   "old": "Battle of Xichong",
   "mod": "Mount Fenghuang, Xichong, Sichuan",
   "yt": "11th month, 1646 (January 1647)",
   "sides": "Qing defeated Great Xi",
-  "cmd": "Hooge and Oboi vs. Zhang Xianzhong"
+  "cmd": "Hooge and Oboi vs. Zhang Xianzhong",
+  "note": "Zhang Xianzhong abandoned Chengdu and marched north. At Mount Fenghuang in Xichong (the History of Ming has Fenghuang Slope) he was caught by a surprise Qing attack and killed by an arrow; his followers fled south to Guizhou."
  },
  "battle:广州之战（1646）": {
   "old": "Battle of Guangzhou (1646)",
   "mod": "Guangzhou, Guangdong",
   "yt": "12th month, 1646 (January 1647)",
   "sides": "Qing defeated the Shaowu court (city fell)",
-  "cmd": "Li Chengdong vs. the Shaowu Emperor"
+  "cmd": "Li Chengdong vs. the Shaowu Emperor",
+  "note": "While the Shaowu court was feuding with the Yongli court at Zhaoqing, Li Chengdong's Qing troops, disguised as Ming soldiers, slipped into Guangzhou. The city fell and the Shaowu Emperor hanged himself; his regime had lasted only a little over forty days."
  },
  "battle:桂林保卫战": {
   "old": "Defense of Guilin",
   "mod": "Guilin, Guangxi",
   "yt": "3rd and 5th months, 1647",
   "sides": "Ming defeated Qing",
-  "cmd": "Qu Shisi and Jiao Lian vs. Li Chengdong's troops"
+  "cmd": "Qu Shisi and Jiao Lian vs. Li Chengdong's troops",
+  "note": "The Qing army attacked Guilin twice; the custodian Qu Shisi and the regional commander Jiao Lian held the city, fought hard and drove them off, and Guilin became the base of the Yongli court."
  },
  "battle:桂林之战（1652）": {
   "old": "Battle of Guilin (1652)",
   "mod": "Guilin, Guangxi",
   "yt": "7th month, 1652",
   "sides": "Ming defeated Qing (city fell)",
-  "cmd": "Li Dingguo vs. Kong Youde"
+  "cmd": "Li Dingguo vs. Kong Youde",
+  "note": "Li Dingguo came out of Guizhou and attacked eastward. In the 7th month he took Guilin, and the Qing Prince Dingnan, Kong Youde, burned himself to death."
  },
  "battle:衡阳之战": {
   "old": "Battle of Hengyang",
   "mod": "Hengyang, Hunan",
   "yt": "11th month, 1652",
   "sides": "Ming defeated Qing",
-  "cmd": "Li Dingguo vs. Nikan"
+  "cmd": "Li Dingguo vs. Nikan",
+  "note": "Outside Hengzhou Li Dingguo feigned defeat and laid an ambush, killing Nikan, the Qing Prince Jingjin. Together with the victory at Guilin this is known as \"twice felling famous princes\"."
  },
  "battle:乌扎拉村之战": {
   "old": "Battle of Achansk",
   "mod": "lower Amur, Khabarovsk Krai, Russia (Achansk; exact site disputed)",
   "yt": "2nd month, 1652",
   "sides": "Russia defeated Qing",
-  "cmd": "Khabarov vs. Haise"
+  "cmd": "Khabarov vs. Haise",
+  "note": "Khabarov's Cossacks built a stockade at the village of Wuzhala (Achansk) to pass the winter. Haise, the commander at Ningguta, led troops against it and was defeated. This was the first armed clash between the Qing and Russia."
  },
  "battle:漳州之围": {
   "old": "Siege of Zhangzhou",
   "mod": "Zhangzhou, Fujian",
   "yt": "3rd–10th month, 1652",
   "sides": "Qing defeated Ming Zheng",
-  "cmd": "Jin Li vs. Zheng Chenggong"
+  "cmd": "Jin Li vs. Zheng Chenggong",
+  "note": "Zheng Chenggong besieged Zhangzhou for half a year, and many in the city starved to death. When a Qing relief army under Jin Li arrived, the Zheng forces lifted the siege."
  },
  "battle:交水之战": {
   "old": "Battle of Jiaoshui",
   "mod": "Zhanyi, Yunnan",
   "yt": "9th month, 1657",
   "sides": "Ming (Li Dingguo) defeated Sun Kewang",
-  "cmd": "Li Dingguo and Liu Wenxiu vs. Sun Kewang"
+  "cmd": "Li Dingguo and Liu Wenxiu vs. Sun Kewang",
+  "note": "Sun Kewang led his troops against Yunnan, but his officers, Bai Wenxuan among them, turned against him and he was heavily defeated. In the 11th month he surrendered to the Qing and revealed everything about the strengths and weaknesses of Yunnan and Guizhou."
  },
  "battle:松花江之战": {
   "old": "Battle of the Songhua River",
   "mod": "Tongjiang, Heilongjiang (around the mouth of the Songhua)",
   "yt": "6th month, 1658",
   "sides": "Qing defeated Russia",
-  "cmd": "Šarhūda vs. Stepanov"
+  "cmd": "Šarhūda vs. Stepanov",
+  "note": "Šarhūda, the commander at Ningguta, with Qing troops and Joseon musketeers, surrounded and attacked the Russian boats near the confluence of the Songhua and Heilong rivers. Stepanov was killed, and the Russians withdrew from the middle and lower Heilong River."
  },
  "battle:镇江之战": {
   "old": "Battle of Zhenjiang (1659)",
   "mod": "Zhenjiang, Jiangsu",
   "yt": "6th month, 1659",
   "sides": "Ming Zheng defeated Qing",
-  "cmd": "Zheng Chenggong vs. Guan Xiaozhong"
+  "cmd": "Zheng Chenggong vs. Guan Xiaozhong",
+  "note": "Zheng Chenggong took Guazhou and heavily defeated the Qing army at Yinshan outside Zhenjiang. Zhenjiang surrendered, and all Jiangnan was thrown into alarm."
  },
  "battle:茅麓山之战": {
   "old": "Battle of Mount Maolu",
   "mod": "Mount Maolu, Xingshan, Hubei",
   "yt": "8th month, 1664",
   "sides": "Qing defeated the Thirteen Kuidong Bands",
-  "cmd": "Murma and Tuhai vs. Li Laiheng"
+  "cmd": "Murma and Tuhai vs. Li Laiheng",
+  "note": "Qing forces from four provinces converged on Kuidong to suppress the resistance there. Li Laiheng held out under siege on Mount Maolu; when his food ran out he burned himself to death with his whole family, and the resistance to the Qing in Kuidong came to an end."
  },
  "battle:岳州之战（1674）": {
   "old": "Battle of Yuezhou (1674)",
   "mod": "Yueyang, Hunan",
   "yt": "spring 1674",
   "sides": "Wu's Zhou defeated Qing",
-  "cmd": "Wu Sangui's troops vs. the Qing army"
+  "cmd": "Wu Sangui's troops vs. the Qing army",
+  "note": "After rising in revolt Wu Sangui came east into Hunan, and around the 2nd month he took Changde, Changsha, Hengzhou and Yuezhou in quick succession. Holding the mouth of Dongting Lake, he faced the Qing army across the river."
  },
  "battle:温州之战": {
   "old": "Battle of Wenzhou",
   "mod": "Wenzhou, Zhejiang",
   "yt": "from the 4th month, 1674",
   "sides": "Geng Jingzhong defeated Qing",
-  "cmd": "Zeng Yangxing vs. the Qing army"
+  "cmd": "Zeng Yangxing vs. the Qing army",
+  "note": "Geng Jingzhong's general Zeng Yangxing came north from Fujian and took Wenzhou, then advanced to besiege Chuzhou and Quzhou, throwing eastern Zhejiang into turmoil."
  },
  "battle:宁羌之变": {
   "old": "Ningqiang Mutiny",
   "mod": "Ningqiang, Shaanxi",
   "yt": "12th month, 1674",
   "sides": "Wang Fuchen defeated Qing",
-  "cmd": "Wang Fuchen vs. Molo"
+  "cmd": "Wang Fuchen vs. Molo",
+  "note": "Wang Fuchen, provincial military commander of Shaanxi, mutinied at Ningqiang, killed the military commissioner Molo and declared for Wu Sangui, and Shaanxi and Gansu fell into chaos."
  },
  "battle:平凉之战": {
   "old": "Siege of Pingliang",
   "mod": "Pingliang, Gansu",
   "yt": "2nd–6th month, 1676",
   "sides": "Qing defeated Wang Fuchen",
-  "cmd": "Tuhai vs. Wang Fuchen"
+  "cmd": "Tuhai vs. Wang Fuchen",
+  "note": "The grand secretary Tuhai besieged Pingliang, seized Hushandun north of the city and cut off its water supply. Wang Fuchen surrendered, and Shaanxi and Gansu were pacified."
  },
  "battle:岳州之战（1679）": {
   "old": "Battle of Yuezhou (1679)",
   "mod": "Yueyang, Hunan",
   "yt": "winter 1678 – 1st month, 1679",
   "sides": "Qing defeated Wu's Zhou",
-  "cmd": "Lerjin and Cani vs. Wu Yingqi"
+  "cmd": "Lerjin and Cani vs. Wu Yingqi",
+  "note": "After Wu Sangui's death the Qing army surrounded Yuezhou by land and water and cut its supply line. The garrison commander Wu Yingqi abandoned the city, and the Qing army went on to recover Changsha and Hengzhou."
  },
  "battle:昆明之战": {
   "old": "Siege of Kunming",
   "mod": "Kunming, Yunnan",
   "yt": "2nd–10th month, 1681",
   "sides": "Qing defeated Wu's Zhou (city fell)",
-  "cmd": "Laita, Jangtai and Zhao Liangdong vs. Wu Shifan"
+  "cmd": "Laita, Jangtai and Zhao Liangdong vs. Wu Shifan",
+  "note": "The Qing army entered Yunnan in three columns and besieged Kunming for eight months. In the 10th month the food in the city ran out; Wu Shifan killed himself, the rest came out and surrendered, and the Three Feudatories were put down."
  },
  "battle:雅克萨之战（1685）": {
   "old": "Siege of Yaksa (1685)",
   "mod": "Albazino, Amur Oblast, Russia",
   "yt": "5th month, 1685",
   "sides": "Qing defeated Russia (fort fell)",
-  "cmd": "Pengcun and Sabsu vs. Tolbuzin"
+  "cmd": "Pengcun and Sabsu vs. Tolbuzin",
+  "note": "The Qing army advanced by water and by land, surrounded Yaksa and bombarded the fort. The Russians surrendered and withdrew to Nerchinsk; the Qing army burned the fort and pulled back, but the Russians soon returned and rebuilt it."
  },
  "battle:雅克萨之战（1686）": {
   "old": "Siege of Yaksa (1686)",
   "mod": "Albazino, Amur Oblast, Russia",
   "yt": "5th month, 1686 – 1687",
   "sides": "Qing defeated Russia",
-  "cmd": "Sabsu vs. Tolbuzin and Beiton"
+  "cmd": "Sabsu vs. Tolbuzin and Beiton",
+  "note": "The Qing army besieged Yaksa again. Tolbuzin was killed by cannon fire, and few of the Russians in the fort were left; Russia sent envoys to negotiate peace, and the Qing army lifted the siege."
  },
  "battle:乌兰布通之战": {
   "old": "Battle of Ulan Butung",
   "mod": "Ulanbutong, Hexigten Banner, Inner Mongolia",
   "yt": "1st day of the 8th month, 1690",
   "sides": "Qing defeated the Dzungars",
-  "cmd": "Fuquan vs. Galdan"
+  "cmd": "Fuquan vs. Galdan",
+  "note": "Galdan came south to Ulan Butung, 700 li from Beijing, and held his position behind a \"camel fortress\". Qing artillery broke through the camel fortress, and Galdan fled by night."
  },
  "battle:昭莫多之战": {
   "old": "Battle of Jao Modo",
   "mod": "southeast of Ulaanbaatar, Mongolia (upper Tuul River)",
   "yt": "5th month, 1696",
   "sides": "Qing defeated the Dzungars",
-  "cmd": "Fiyanggū vs. Galdan"
+  "cmd": "Fiyanggū vs. Galdan",
+  "note": "The Kangxi Emperor took the field in person with his army in three columns. Galdan avoided the central column and fled west, ran into an ambush laid by the western column at Jao Modo, and his followers were scattered; his wife Anu was killed in battle."
  },
  "battle:喀喇乌苏之战": {
   "old": "Battle of Kara Usu",
   "mod": "Nagqu, Tibet",
   "yt": "9th month, 1718",
   "sides": "Dzungars defeated Qing",
-  "cmd": "Tsering Dondub vs. Erentei and Seleng"
+  "cmd": "Tsering Dondub vs. Erentei and Seleng",
+  "note": "On the first Qing expedition into Tibet, the army was surrounded by the Dzungars at Kara Usu for more than a month and was wiped out when its food ran out."
  },
  "battle:齐诺郭勒之战": {
   "old": "Battle of Chinogol",
   "mod": "around Nagqu, Tibet",
   "yt": "8th month, 1720",
   "sides": "Qing defeated the Dzungars",
-  "cmd": "Yanxin vs. Tsering Dondub"
+  "cmd": "Yanxin vs. Tsering Dondub",
+  "note": "The northern Qing column defeated the Dzungars three times, at the Buke River, Chinogol and Chomala, and Tsering Dondub fled back to Ili."
  },
  "battle:罗卜藏丹津之役": {
   "old": "Lobsang Danjin campaign",
   "mod": "around Qinghai Lake",
   "yt": "10th month, 1723 – 2nd month, 1724",
   "sides": "Qing defeated the Khoshuts",
-  "cmd": "Nian Gengyao and Yue Zhongqi vs. Lobsang Danjin"
+  "cmd": "Nian Gengyao and Yue Zhongqi vs. Lobsang Danjin",
+  "note": "Yue Zhongqi led 5,000 picked cavalry in a surprise drive by day and night and in fifteen days swept away the tribes of Kokonor; Lobsang Danjin disguised himself as a woman and fled to the Dzungars."
  },
  "battle:和通泊之战": {
   "old": "Battle of Khoton Nuur",
   "mod": "around Khovd, Mongolia (Khoton Nuur; exact site disputed)",
   "yt": "6th month, 1731",
   "sides": "Dzungars defeated Qing",
-  "cmd": "the two Tsering Dondubs vs. Furdan"
+  "cmd": "the two Tsering Dondubs vs. Furdan",
+  "note": "Furdan, Grand General Who Pacifies the Frontier, too readily believed reports about the enemy and pushed deep to Khoton Nuur, where the Dzungars lured him into an ambush; the Qing army was almost entirely destroyed."
  },
  "battle:光显寺之战": {
   "old": "Battle of Erdene Zuu",
   "mod": "Erdene Zuu, Övörkhangai, Mongolia",
   "yt": "8th month, 1732",
   "sides": "Qing defeated the Dzungars",
-  "cmd": "Tsering vs. the Lesser Tsering Dondub"
+  "cmd": "Tsering vs. the Lesser Tsering Dondub",
+  "note": "The Dzungar army pushed deep into Khalkha and seized Tsering's family. Tsering turned back and heavily defeated the Dzungars at Erdene Zuu (Guangxian Monastery), and from then on the Dzungars did not dare to raid eastward."
  },
  "battle:卡尔纳尔之战": {
   "old": "Battle of Karnal",
   "mod": "Karnal, Haryana, India",
   "yt": "1st month, 1739",
   "sides": "Afsharids defeated the Mughals",
-  "cmd": "Nader Shah vs. Muhammad Shah"
+  "cmd": "Nader Shah vs. Muhammad Shah",
+  "note": "Nader Shah's musket-armed cavalry routed the great Mughal army. He entered Delhi, massacred its people and carried off the Peacock Throne and the Koh-i-Noor diamond."
  },
  "battle:金川之战": {
   "old": "First Jinchuan campaign",
   "mod": "Jinchuan, Sichuan",
   "yt": "1747–1749",
   "sides": "Qing defeated Greater Jinchuan",
-  "cmd": "Zhang Guangsi, Necin, Fuheng and Yue Zhongqi vs. Slob dpon"
+  "cmd": "Zhang Guangsi, Necin, Fuheng and Yue Zhongqi vs. Slob dpon",
+  "note": "Slob dpon, native chieftain of Greater Jinchuan, raided neighboring territories. The Qing army found his stone towers and fortified posts hard to take and was repeatedly worsted, and Zhang Guangsi and Necin were executed; in 1749 Fuheng and Yue Zhongqi induced Slob dpon to submit."
  },
  "battle:格登山之战": {
   "old": "Battle of Mount Gedeng",
   "mod": "Mount Gedeng, Zhaosu, Xinjiang",
   "yt": "5th month, 1755",
   "sides": "Qing defeated the Dzungars",
-  "cmd": "Bandi and Ayusi vs. Dawachi"
+  "cmd": "Bandi and Ayusi vs. Dawachi",
+  "note": "The Qing army entered Ili, and Dawachi fell back to hold Mount Gedeng. The imperial guardsman Ayusi made a night raid on the enemy camp with twenty-five horsemen, 10,000 Dzungar troops broke and scattered, and Dawachi fled south and was captured."
  },
  "battle:普拉西之战": {
   "old": "Battle of Plassey",
   "mod": "Palashi, West Bengal, India",
   "yt": "5th month, 1757",
   "sides": "Britain defeated Bengal",
-  "cmd": "Clive vs. Siraj ud-Daulah"
+  "cmd": "Clive vs. Siraj ud-Daulah",
+  "note": "With 3,000 men against the 50,000 of the Nawab of Bengal, the British East India Company's army bribed Mir Jafar to change sides on the battlefield and won a great victory; from then on the company controlled Bengal."
  },
  "battle:库车之战": {
   "old": "Siege of Kucha",
   "mod": "Kuqa, Xinjiang",
   "yt": "5th–8th month, 1758",
   "sides": "Qing defeated the Altishahr Khojas (city fell)",
-  "cmd": "Yarhašan vs. Khoja Jihan"
+  "cmd": "Yarhašan vs. Khoja Jihan",
+  "note": "The Qing army besieged Kucha for three months. Khoja Jihan broke out and escaped, and the commander in the city, Abdukerim, also got away; Yarhašan was executed for this."
  },
  "battle:黑水营之战": {
   "old": "Siege of the Black Water Camp",
   "mod": "on the Yarkand River, Shache, Xinjiang",
   "yt": "10th month, 1758 – 1st month, 1759",
   "sides": "Qing defeated the Altishahr Khojas",
-  "cmd": "Joohui vs. Khoja Jihan"
+  "cmd": "Joohui vs. Khoja Jihan",
+  "note": "Joohui attacked Yarkand with 4,000 men and was surrounded at the Black Water Camp on the river outside the city. Digging up grain from the ground and sinking wells for water, he held out for three months until Fude's relief army arrived and lifted the siege."
  },
  "battle:阿尔楚尔之战": {
   "old": "Battle of Alchur",
   "mod": "Alichur, Gorno-Badakhshan, Tajikistan",
   "yt": "7th month, 1759",
   "sides": "Qing defeated the Altishahr Khojas",
-  "cmd": "Fude and Mingrui vs. the Khoja brothers"
+  "cmd": "Fude and Mingrui vs. the Khoja brothers",
+  "note": "The Khoja brothers fled west into the Pamirs. The Qing army caught up with them at Alchur and fought them again at Lake Yashilkul; their Muslim followers surrendered, and the Khoja brothers fled into Badakhshan."
  },
  "battle:布克萨尔之战": {
   "old": "Battle of Buxar",
   "mod": "Buxar, Bihar, India",
   "yt": "9th month, 1764",
   "sides": "Britain defeated the Mughals, Awadh and Bengal",
-  "cmd": "Munro vs. Shuja ud-Daulah and Mir Qasim"
+  "cmd": "Munro vs. Shuja ud-Daulah and Mir Qasim",
+  "note": "The British East India Company defeated the combined forces of the Mughal emperor, the Nawab of Awadh and the former Nawab of Bengal, and the next year it obtained fiscal authority over Bengal, Bihar and Orissa."
  },
  "battle:阿瑜陀耶之战": {
   "old": "Fall of Ayutthaya",
   "mod": "Phra Nakhon Si Ayutthaya, Thailand",
   "yt": "1st month, 1766 – 3rd month, 1767",
   "sides": "Konbaung defeated Ayutthaya (city fell)",
-  "cmd": "Maha Nawrahta and Ne Myo Thihapate vs. Ekkathat"
+  "cmd": "Maha Nawrahta and Ne Myo Thihapate vs. Ekkathat",
+  "note": "Burmese armies converging from north and south besieged Ayutthaya for fourteen months. The city fell and was burned and stripped bare, and the Ayutthaya kingdom came to an end."
  },
  "battle:老官屯之战": {
   "old": "Battle of Kaungton",
   "mod": "south of Bhamo, Kachin State, Myanmar (Kaungton)",
   "yt": "10th–11th month, 1769",
   "sides": "the two sides made peace",
-  "cmd": "Fuheng and Agui vs. Maha Thiha Thura"
+  "cmd": "Fuheng and Agui vs. Maha Thiha Thura",
+  "note": "In its fourth campaign against Burma the Qing army advanced by water and by land and besieged Kaungton, but could not take it. Disease spread, the commander-in-chief Fuheng himself fell ill, and the two sides made peace and withdrew."
  },
  "battle:木果木之战": {
   "old": "Battle of Muguomu",
   "mod": "Muguomu, Xiaojin, Sichuan",
   "yt": "6th month, 1773",
   "sides": "Jinchuan defeated Qing",
-  "cmd": "Wenfu vs. Sonom"
+  "cmd": "Wenfu vs. Sonom",
+  "note": "When Senggesang, native chieftain of Lesser Jinchuan, rebelled, the Qing army campaigned in Jinchuan again. Wenfu, General Who Settles the Frontier, encamped at Muguomu; Jinchuan troops overran his main camp in a surprise attack, and Wenfu was killed."
  },
  "battle:噶喇依之战": {
   "old": "Siege of Garai",
   "mod": "Garai, Jinchuan, Sichuan",
   "yt": "autumn 1775 – 2nd month, 1776",
   "sides": "Qing defeated Greater Jinchuan",
-  "cmd": "Agui and Mingliang vs. Sonom"
+  "cmd": "Agui and Mingliang vs. Sonom",
+  "note": "Agui advanced tower by tower on Garai, the last stronghold of Greater Jinchuan. In the 2nd month of 1776 Sonom came out and surrendered; both Jinchuans were pacified, and the area was reorganized as Meinuo Subprefecture and A'ergu Subprefecture (later merged into a single subprefecture, renamed Maogong)."
  },
  "battle:诸罗之战": {
   "old": "Siege of Zhuluo",
   "mod": "Chiayi, Taiwan",
   "yt": "3rd–11th month, 1787",
   "sides": "Qing defeated Lin Shuangwen",
-  "cmd": "Chai Daji and Fukang'an vs. Lin Shuangwen and Zhuang Datian"
+  "cmd": "Chai Daji and Fukang'an vs. Lin Shuangwen and Zhuang Datian",
+  "note": "After Lin Shuangwen's Heaven and Earth Society rose in revolt, the rebels besieged the city of Zhuluo from the 3rd month of 1787, and the regional commander Chai Daji held out for more than eight months. In the 11th month Fukang'an crossed to Taiwan and lifted the siege, and the Qianlong Emperor renamed Zhuluo Jiayi."
  },
  "battle:栋多之战": {
   "old": "Battle of Đống Đa",
   "mod": "Đống Đa, Hanoi, Vietnam",
   "yt": "1st month, 1789",
   "sides": "Tây Sơn defeated Qing",
-  "cmd": "Nguyễn Huệ vs. Sun Shiyi"
+  "cmd": "Nguyễn Huệ vs. Sun Shiyi",
+  "note": "Taking advantage of the Qing army's slackness over the New Year, Nguyễn Huệ (the Quang Trung Emperor) crushed it at Đống Đa and Ngọc Hồi outside Thăng Long on the 5th day of the 1st month. Sun Shiyi fled north across the Phú Lương River, and the provincial military commander Xu Shiheng was killed."
  },
  "battle:热索桥之战": {
   "old": "Battle of the Rasuwa Bridge",
   "mod": "Rasuwagadhi, Nepal (Rasuwa Bridge)",
   "yt": "5th month, 1792",
   "sides": "Qing defeated Gorkha",
-  "cmd": "Fukang'an and Hailanca vs. the Gorkha army"
+  "cmd": "Fukang'an and Hailanca vs. the Gorkha army",
+  "note": "The Qing army crossed the Himalayas southward and took the Rasuwa Bridge in a night attack. Fighting battle after battle, it pressed on to Parangu and approached Yambu, and Gorkha sued for peace."
  },
  "battle:塞林伽巴丹之战": {
   "old": "Siege of Seringapatam",
   "mod": "Srirangapatna, Karnataka, India",
   "yt": "3rd month, 1799",
   "sides": "Britain defeated Mysore (city fell)",
-  "cmd": "Harris and Wellesley vs. Tipu Sultan"
+  "cmd": "Harris and Wellesley vs. Tipu Sultan",
+  "note": "In the Fourth Anglo-Mysore War the British besieged the capital of Mysore. The city fell on the 30th day of the 3rd month (4 May), and Tipu Sultan was killed in the fighting."
  },
  "battle:阿萨耶之战": {
   "old": "Battle of Assaye",
   "mod": "Assaye, Maharashtra, India",
   "yt": "8th month, 1803",
   "sides": "Britain defeated the Marathas",
-  "cmd": "Arthur Wellesley vs. Scindia and Bhonsle"
+  "cmd": "Arthur Wellesley vs. Scindia and Bhonsle",
+  "note": "The decisive battle of the Second Anglo-Maratha War: Wellesley (later the Duke of Wellington), heavily outnumbered, routed the allied Maratha armies."
  },
  "battle:禁门之变": {
   "old": "Forbidden City Incident",
   "mod": "Forbidden City, Beijing",
   "yt": "9th month, 1813",
   "sides": "Qing defeated the Eight Trigrams",
-  "cmd": "Minning vs. Lin Qing's followers"
+  "cmd": "Minning vs. Lin Qing's followers",
+  "note": "With eunuchs helping from inside, followers of the Eight Trigrams attacked the Donghua Gate and the Xihua Gate of the Forbidden City. The eastern party was stopped outside the gate, while the western party broke in as far as the Longzong Gate, where the emperor's second son, Minning (the Daoguang Emperor), drove them back with a musket. Lin Qing was captured, and the Jiaqing Emperor issued an edict blaming himself."
  },
  "battle:滑县之战": {
   "old": "Siege of Hua County",
   "mod": "Hua County, Henan",
   "yt": "9th–12th month, 1813 (January 1814)",
   "sides": "Qing defeated the Eight Trigrams (city fell)",
-  "cmd": "Nayancheng and Yang Yuchun vs. Li Wencheng"
+  "cmd": "Nayancheng and Yang Yuchun vs. Li Wencheng",
+  "note": "Li Wencheng, leader of the Eight Trigrams, rose in revolt and held Hua County, and the Qing army besieged the city for three months. Li Wencheng broke out and made for Sizhai in Hui County, where he was surrounded in the 11th month and burned himself to death; in the 12th month the city of Hua County fell."
  },
  "battle:仰光之战": {
   "old": "Battle of Rangoon",
   "mod": "Yangon, Myanmar",
   "yt": "4th month, 1824 – 1825",
   "sides": "Britain defeated Konbaung",
-  "cmd": "Campbell vs. Maha Bandula"
+  "cmd": "Campbell vs. Maha Bandula",
+  "note": "In the First Anglo-Burmese War the British took Rangoon from the sea. Maha Bandula led the Burmese army in a counterattack that failed, and in 1825 he was killed at Danubyu; the Treaty of Yandabo was signed in 1826."
  },
  "road:柳条边（老边）": {
   "old": "Willow Palisade (Old Palisade)",
   "mod": "Suizhong – Zhangwu – Faku – Weiyuanpu (Kaiyuan) – Xinbin – Fengcheng – Dandong, Liaoning",
-  "yt": "1638–1661"
+  "yt": "1638–1661",
+  "note": "The \"Shengjing Frontier Wall\", built around Shengjing (Mukden) in the early Qing: a ditch was dug and the earth heaped into a bank topped with willow branches. The eastern section enclosed \"the land where the dynasty arose\", and the western section shut off the Mongols; there were sixteen gates, and the movement of Han Chinese and Mongols in and out was restricted."
  },
  "road:柳条边（新边）": {
   "old": "Willow Palisade (New Palisade)",
   "mod": "Weiyuanpu (Kaiyuan), Liaoning – Yitong – Fate (Shulan), Jilin",
-  "yt": "1670–1681"
+  "yt": "1670–1681",
+  "note": "The \"Jilin Frontier Wall\", added in the Kangxi era from Weiyuanpu Gate northeast to Fateha Gate. It separated Jilin from the Khorchin Mongol banners, and had four gates."
  },
  "pass:娘子关": {
   "old": "Niangzi Pass",
-  "mod": "Niangziguan, Pingding, Shanxi"
+  "mod": "Niangziguan, Pingding, Shanxi",
+  "note": "A pass in the Taihang Mountains, the corridor between Shanxi and Zhili."
  },
  "pass:星星峡": {
   "old": "Xingxingxia",
-  "mod": "Xingxingxia, Hami, Xinjiang"
+  "mod": "Xingxingxia, Hami, Xinjiang",
+  "note": "The pass between Gansu and Xinjiang, a passage through the outlying spurs of the eastern Tian Shan."
  },
  "pass:果子沟": {
   "old": "Guozigou",
-  "mod": "Guozigou, Huocheng, Xinjiang"
+  "mod": "Guozigou, Huocheng, Xinjiang",
+  "note": "A route on the northern slopes of the western Tian Shan, leading from Bortala over the Talki Pass south into Ili; in 1755 the Qing army entered Ili this way."
  },
  "pass:仙霞关": {
   "old": "Xianxia Pass",
-  "mod": "Xianxia Pass, Jiangshan, Zhejiang"
+  "mod": "Xianxia Pass, Jiangshan, Zhejiang",
+  "note": "A key pass between Zhejiang and Fujian; in 1646 the Qing army entered Fujian through it, as Zheng Zhilong withdrew his troops and left it undefended."
  },
  "pass:梅关": {
   "old": "Mei Pass",
-  "mod": "Mei Pass, Nanxiong, Guangdong"
+  "mod": "Mei Pass, Nanxiong, Guangdong",
+  "note": "The pass on the Dayu Ridge, the main road from Jiangxi to Guangdong."
  },
  "pass:恰克图": {
   "old": "Kyakhta",
-  "mod": "Kyakhta, Buryatia, Russia"
+  "mod": "Kyakhta, Buryatia, Russia",
+  "note": "After the Treaty of Kyakhta of 1727, the place where China and Russia traded: the Russians built Kyakhta and the Chinese built Maimaicheng, and the trade in tea and furs flourished."
  },
  "pass:热索桥": {
   "old": "Rasuwa Bridge",
-  "mod": "Rasuwagadhi, Nepal"
+  "mod": "Rasuwagadhi, Nepal",
+  "note": "An iron-chain bridge in the Kyirong valley, on the main road from Tsang to Nepal; in 1792 the Qing army crushed the Gorkha army here."
  },
  "event:李自成之死": {
   "old": "Death of Li Zicheng",
   "mod": "Mount Jiugong, Tongshan, Hubei",
-  "yt": "5th month, 1645"
+  "yt": "5th month, 1645",
+  "note": "Li Zicheng fled south into Huguang and was killed by local militia at Mount Jiugong in Tongshan (according to Ajige's report to the Qing throne; the History of Ming gives the 9th month, and other accounts place his death at Mount Jiugong in Tongcheng or have him living as a hermit monk at Jiashan in Shimen)."
  },
  "event:弘光帝被俘": {
   "old": "The Hongguang Emperor captured",
   "mod": "Wuhu, Anhui",
-  "yt": "5th month, 1645"
+  "yt": "5th month, 1645",
+  "note": "After the Qing army crossed the Yangtze, the Hongguang Emperor fled to Wuhu and took refuge with Huang Degong. Huang Degong was killed in battle, and the emperor was handed over to the Qing army by turncoat generals; he was put to death in Beijing the following year."
  },
  "event:嘉定三屠": {
   "old": "Three massacres of Jiading",
   "mod": "Jiading, Shanghai",
-  "yt": "7th–8th month, 1645"
+  "yt": "7th–8th month, 1645",
+  "note": "Led by Hou Tongzeng and Huang Chunyao, the gentry and people of Jiading resisted the head-shaving edict. When the city fell, the Qing general Li Chengdong massacred its people three times (on the 4th and 26th days of the 7th month and the 16th day of the 8th month)."
  },
  "event:隆武帝殉国": {
   "old": "Death of the Longwu Emperor",
   "mod": "Changting, Fujian",
-  "yt": "8th month, 1646"
+  "yt": "8th month, 1646",
+  "note": "The Qing army crossed Xianxia Pass into Fujian, and Zheng Zhilong withdrew his troops without making a stand. The Longwu Emperor fled to Tingzhou, where he was captured and killed by the Qing army."
  },
  "event:郑成功起兵": {
   "old": "Zheng Chenggong takes up arms",
   "mod": "Nan'ao, Guangdong",
-  "yt": "12th month, 1646 (January 1647) – 1st month, 1647"
+  "yt": "12th month, 1646 (January 1647) – 1st month, 1647",
+  "note": "Zheng Chenggong burned his scholar's blue robe at the Confucian temple, styled himself \"Earl of Loyalty and Filial Piety, Grand General for Suppression, the Guilty Subject Bearing the Imperial Surname\", and raised troops at Nan'ao to resist the Qing."
  },
  "event:大西军入滇": {
   "old": "Great Xi army enters Yunnan",
   "mod": "Kunming, Yunnan",
-  "yt": "4th month, 1647"
+  "yt": "4th month, 1647",
+  "note": "Sun Kewang and Li Dingguo led the remnants of the Great Xi army from Guizhou into Yunnan, took Kunming, put down the rebellion of Sha Dingzhou and made Yunnan their base."
  },
  "event:李成栋反正": {
   "old": "Li Chengdong returns to the Ming",
   "mod": "Guangzhou, Guangdong",
-  "yt": "4th month, 1648"
+  "yt": "4th month, 1648",
+  "note": "Li Chengdong, provincial military commander of Guangdong, brought the whole province back to the Ming and welcomed the Yongli Emperor back to Zhaoqing; for a time the fortunes of the Southern Ming revived."
  },
  "event:郑成功取厦门": {
   "old": "Zheng Chenggong takes Xiamen",
   "mod": "Xiamen, Fujian",
-  "yt": "8th month, 1650"
+  "yt": "8th month, 1650",
+  "note": "Catching his clan cousin Zheng Lian off guard, Zheng Chenggong seized Xiamen in a surprise attack and absorbed his forces, making Xiamen and Jinmen his base."
  },
  "event:孙可望降清": {
   "old": "Sun Kewang submits to the Qing",
   "mod": "Changsha, Hunan",
-  "yt": "11th month, 1657"
+  "yt": "11th month, 1657",
+  "note": "After his defeat at Jiaoshui, Sun Kewang went over to Hong Chengchou, the Qing military commissioner. He was made Prince Yi and presented maps of Yunnan and Guizhou."
  },
  "event:永历入缅": {
   "old": "The Yongli Emperor flees into Burma",
   "mod": "Sagaing, Myanmar",
-  "yt": "2nd–intercalary 3rd month, 1659"
+  "yt": "2nd–intercalary 3rd month, 1659",
+  "note": "After the Qing army entered Yunnan, the Yongli Emperor fled west to Tengyue and on into Burma, where the Burmese king settled him at Sagaing, across the river from Ava; most of his followers were disarmed."
  },
  "event:迁界令": {
   "old": "Coastal evacuation order",
   "mod": "coast of Fujian",
-  "yt": "from 1661"
+  "yt": "from 1661",
+  "note": "To cut off supplies to the Zheng family, the Qing court ordered the coastal population of Jiangnan, Zhejiang, Fujian and Guangdong to move 30 to 50 li inland; villages were burned and putting out to sea was forbidden. The coast was gradually restored after 1683."
  },
  "event:咒水之难": {
   "old": "Massacre of the Water Oath",
   "mod": "Sagaing, Myanmar",
-  "yt": "7th month, 1661"
+  "yt": "7th month, 1661",
+  "note": "After usurping the throne, the Burmese king Pye Min lured more than forty officials in the Yongli Emperor's following to \"drink the oath water\" and had them killed."
  },
  "event:永历帝殉国": {
   "old": "Death of the Yongli Emperor",
   "mod": "Kunming, Yunnan",
-  "yt": "4th month, 1662"
+  "yt": "4th month, 1662",
+  "note": "In the 12th month of 1661 (January 1662) the Burmese king handed the Yongli Emperor over to Wu Sangui. In the 4th month of the following year the emperor and his heir were strangled at Kunming (at Bizi Slope), and the Southern Ming came to an end."
  },
  "event:郑成功卒": {
   "old": "Death of Zheng Chenggong",
   "mod": "Tainan, Taiwan",
-  "yt": "5th month, 1662"
+  "yt": "5th month, 1662",
+  "note": "Zheng Chenggong died of illness four months after recovering Taiwan, aged thirty-nine. His son Zheng Jing crossed from Xiamen to Taiwan to succeed him."
  },
  "event:李定国卒": {
   "old": "Death of Li Dingguo",
   "mod": "around Mengla, Yunnan (Jingxian; some place it in northern Laos)",
-  "yt": "6th month, 1662"
+  "yt": "6th month, 1662",
+  "note": "On hearing of the Yongli Emperor's death, Li Dingguo fell ill from grief and anger and died at Jingxian. His last order to his son was: \"Better to die in the wilds of the frontier than surrender.\""
  },
  "event:吴三桂起兵": {
   "old": "Wu Sangui rises in revolt",
   "mod": "Kunming, Yunnan",
-  "yt": "11th month, 1673"
+  "yt": "11th month, 1673",
+  "note": "Wu Sangui killed Zhu Guozhi, governor of Yunnan, and rose against the Qing. He let his hair grow, changed his dress and rallied support with the slogan \"Revive the Ming and punish the Tartars\"."
  },
  "event:西瓦吉加冕": {
   "old": "Coronation of Shivaji",
   "mod": "Raigad, Maharashtra, India",
-  "yt": "5th month, 1674"
+  "yt": "5th month, 1674",
+  "note": "The Maratha leader Shivaji was crowned Chhatrapati (\"lord of the parasol\", that is, king) at the hill fort of Raigad, founding the Maratha kingdom."
  },
  "event:吴三桂称帝": {
   "old": "Wu Sangui proclaims himself emperor",
   "mod": "Hengyang, Hunan",
-  "yt": "3rd month, 1678"
+  "yt": "3rd month, 1678",
+  "note": "Wu Sangui proclaimed himself emperor at Hengzhou, naming his state Zhou and the era Zhaowu; he died of illness in the 8th month."
  },
  "event:郑克塽降清": {
   "old": "Zheng Keshuang surrenders to the Qing",
   "mod": "Tainan, Taiwan",
-  "yt": "intercalary 6th–8th month, 1683"
+  "yt": "intercalary 6th–8th month, 1683",
+  "note": "After the defeat at Penghu, Zheng Keshuang and Liu Guoxuan shaved their heads and asked to surrender. In the 8th month Shi Lang entered Taiwan, and the Zheng family's rule over Taiwan, which had lasted three generations and twenty-two years, came to an end."
  },
  "event:设台湾府": {
   "old": "Taiwan Fu established",
   "mod": "Tainan, Taiwan",
-  "yt": "4th month, 1684"
+  "yt": "4th month, 1684",
+  "note": "Shi Lang argued strongly for keeping Taiwan. The Qing court set up Taiwan Fu under Fujian, governing the three counties of Taiwan, Fengshan and Zhuluo."
  },
  "event:开海设关": {
   "old": "Maritime ban lifted, customs houses opened",
   "mod": "Guangzhou, Guangdong",
-  "yt": "1684–1685"
+  "yt": "1684–1685",
+  "note": "After Taiwan was pacified, the Qing court lifted the maritime ban and set up, one after another, four customs houses, for Guangdong, Fujian, Zhejiang and Jiangnan, to manage foreign trade."
  },
  "event:尼布楚条约": {
   "old": "Treaty of Nerchinsk",
   "mod": "Nerchinsk, Zabaykalsky Krai, Russia",
-  "yt": "7th month, 1689"
+  "yt": "7th month, 1689",
+  "note": "Songgotu and Golovin concluded a treaty at Nerchinsk. The border was set along the Ergun River, the Gerbichi River and the Outer Hinggan Mountains, with the Udi River area left for later negotiation; the town of Yaksa (Albazin) was to be demolished, and the people of both countries could travel and trade with passes."
  },
  "event:喀尔喀南奔": {
   "old": "The Khalkha flee south",
   "mod": "Xilingol, Inner Mongolia",
-  "yt": "1688"
+  "yt": "1688",
+  "note": "Galdan invaded Khalkha. The Tüsheet Khan and the Jebtsundamba Khutughtu fled south of the Gobi with several hundred thousand followers and asked to come under the Qing."
  },
  "event:多伦会盟": {
   "old": "Dolon Nor assembly",
   "mod": "Duolun, Inner Mongolia",
-  "yt": "5th month, 1691"
+  "yt": "5th month, 1691",
+  "note": "At Dolon Nor the Kangxi Emperor held an assembly with the princes of the three Khalkha khanates and of the forty-nine banners of Inner Mongolia. The Khalkha were organized into banners on the same system as Inner Mongolia and placed under Qing rule."
  },
  "event:噶尔丹之死": {
   "old": "Death of Galdan",
   "mod": "around Khovd, Mongolia (Achaa Amtatai)",
-  "yt": "intercalary 3rd month, 1697"
+  "yt": "intercalary 3rd month, 1697",
+  "note": "After his defeat at Jao Modo, Galdan was deserted by his followers and kin. He died on the 13th day of the intercalary 3rd month; the Qing side reported to the throne that he had \"taken poison\", while another account says he died of illness."
  },
  "event:大灾年": {
   "old": "Years of the Great Disaster",
   "mod": "southern Kazakhstan",
-  "yt": "1723"
+  "yt": "1723",
+  "note": "The Dzungars launched a massive attack on the Kazakh Khanate and took Tashkent, Sayram and Turkistan. The Kazakh people scattered and fled: these were the years of the Great Disaster, known as the \"Barefoot Flight\"."
  },
  "event:改土归流": {
   "old": "Native chieftaincies replaced by regular officials",
   "mod": "Huize, Yunnan",
-  "yt": "1726–1731"
+  "yt": "1726–1731",
+  "note": "Ortai, governor-general of Yunnan and Guizhou, memorialized the throne proposing to replace native chieftaincies with regular officials. In Yunnan, Guizhou, Guangxi, Hunan and Sichuan the native chieftains were abolished and regular officials appointed in their place, and Dongchuan, Wumeng and Zhenxiong were transferred to Yunnan."
  },
  "event:恰克图条约": {
   "old": "Treaty of Kyakhta",
   "mod": "Kyakhta, Buryatia, Russia",
-  "yt": "9th month, 1727"
+  "yt": "9th month, 1727",
+  "note": "China and Russia concluded the Treaty of Bura and the Treaty of Kyakhta, which fixed the border east and west of Kyakhta and made Kyakhta and Tsurukhaitu (in the Nerchinsk district) the places for trade between the two countries."
  },
  "event:小玉兹归附俄国": {
   "old": "The Junior Horde submits to Russia",
   "mod": "western Kazakhstan",
-  "yt": "9th month, 1731"
+  "yt": "9th month, 1731",
+  "note": "To hold off the Dzungars, Abulkhair Khan of the Kazakh Junior Horde swore allegiance to Russia before a Russian envoy."
  },
  "event:设乌里雅苏台将军": {
   "old": "Uliastai general appointed",
   "mod": "Uliastai, Zavkhan, Mongolia",
-  "yt": "1733"
+  "yt": "1733",
+  "note": "The Qing court created the post of Assistant General of the Left for Settling the Frontier, stationed at Uliastai, to command the Khalkha tribes and guard against the Dzungars; after 1758 it also had charge of Tannu Uriankhai."
  },
  "event:纳迪尔沙称帝": {
   "old": "Nader becomes shah",
   "mod": "around Sabirabad, Azerbaijan (Mughan steppe)",
-  "yt": "1st month, 1736"
+  "yt": "1st month, 1736",
+  "note": "Nader called a great assembly on the Mughan steppe, deposed the child Safavid ruler, made himself shah and founded the Afsharid dynasty."
  },
  "event:中准定界": {
   "old": "Qing–Dzungar border agreed",
   "mod": "around the Altai Mountains, Xinjiang",
-  "yt": "2nd month, 1739"
+  "yt": "2nd month, 1739",
+  "note": "Galdan Tseren of the Dzungars asked for the Altai Mountains to be the border. The Qing court agreed, and the two states ended the war and opened trade."
  },
  "event:杜兰尼建国": {
   "old": "Durrani Empire founded",
   "mod": "Kandahar, Afghanistan",
-  "yt": "1747"
+  "yt": "1747",
+  "note": "After Nader Shah was assassinated, Ahmad, chief of the Abdali tribe, was chosen king at Kandahar. He took the title Durr-i-Durran (\"pearl of pearls\") and founded the Durrani Empire."
  },
  "event:吉扬蒂条约": {
   "old": "Treaty of Giyanti",
   "mod": "Giyanti, Central Java, Indonesia",
-  "yt": "1st month, 1755"
+  "yt": "1st month, 1755",
+  "note": "The Dutch East India Company mediated the succession dispute in the Mataram Sultanate and divided Mataram into two states, Solo and Yogyakarta."
  },
  "event:阿睦尔撒纳叛清": {
   "old": "Amursana rebels against the Qing",
   "mod": "around Emin, Xinjiang",
-  "yt": "8th month, 1755"
+  "yt": "8th month, 1755",
+  "note": "Amursana, a taiji of the Khoid, had helped the Qing conquer the Dzungars and now wanted to be supreme khan of the Oirats. Summoned to court, he broke away on the journey and rebelled, and Bandi, the Qing general at Ili, killed himself."
  },
  "event:大小和卓起兵": {
   "old": "Revolt of the Khoja brothers",
   "mod": "Kuqa, Xinjiang",
-  "yt": "4th month, 1757"
+  "yt": "4th month, 1757",
+  "note": "The Khoja brothers, Burhan al-Din (the Elder Khoja) and Khoja Jihan (the Younger Khoja), who had been freed by the Qing army, rose in southern Xinjiang and killed the deputy lieutenant-general Amindao."
  },
  "event:一口通商": {
   "old": "Trade confined to Guangzhou",
   "mod": "Guangzhou, Guangdong",
-  "yt": "11th month, 1757"
+  "yt": "11th month, 1757",
+  "note": "After the British merchant James Flint and others had sailed north to trade at Ningbo several times, the Qing court ordered that Western merchant ships might trade only at the single port of Guangzhou, through the merchants of the Thirteen Hongs."
  },
  "event:霍集占之死": {
   "old": "Death of Khoja Jihan",
   "mod": "Badakhshan, Afghanistan",
-  "yt": "8th–10th month, 1759"
+  "yt": "8th–10th month, 1759",
+  "note": "The Khoja brothers fled into Badakhshan, where Sultan Shah captured and killed them; in the 10th month he presented Khoja Jihan's head to the Qing army."
  },
  "event:设伊犁将军": {
   "old": "Ili general appointed",
   "mod": "Huiyuan, Huocheng, Xinjiang",
-  "yt": "10th month, 1762"
+  "yt": "10th month, 1762",
+  "note": "The Qing court created the post of General of Ili and Other Places, with Mingrui as the first general, in command of all the garrisons north and south of the Tian Shan; the city of Huiyuan was built in 1764."
  },
  "event:乌什之变": {
   "old": "Ush Rebellion",
   "mod": "Uqturpan (Wushi), Xinjiang",
-  "yt": "2nd–8th month, 1765"
+  "yt": "2nd–8th month, 1765",
+  "note": "The beg of Ush and the officials of the Qing garrison oppressed the people, and the Muslims rose in revolt. The Qing army besieged the city for half a year and carried out a massacre when it fell; afterward the administration of southern Xinjiang was overhauled."
  },
  "event:郑信复国": {
   "old": "Taksin restores Siam",
   "mod": "Thonburi, Bangkok, Thailand",
-  "yt": "9th–11th month, 1767"
+  "yt": "9th–11th month, 1767",
+  "note": "After the fall of Ayutthaya, Taksin (Zheng Xin), a man of Chinese descent, gathered followers and drove out the Burmese army. In the 9th month he stormed the Burmese camp, and in the 11th month he made himself king at Thonburi."
  },
  "event:土尔扈特东归": {
   "old": "Return of the Torghuts",
   "mod": "Ili, Xinjiang",
-  "yt": "winter 1770 – 6th month, 1771"
+  "yt": "winter 1770 – 6th month, 1771",
+  "note": "Ubashi led the Torghuts of the lower Volga back east; of the 170,000 who set out, only about 70,000 reached Ili. In the 9th month Ubashi was received by the Qianlong Emperor at Chengde."
  },
  "event:曼谷王朝建立": {
   "old": "Chakri dynasty founded",
   "mod": "Bangkok, Thailand",
-  "yt": "2nd–3rd month, 1782"
+  "yt": "2nd–3rd month, 1782",
+  "note": "Taksin was deposed and killed. In the 2nd month Chao Phraya Chakri took the throne (Rama I), and in the 3rd month he began building a new capital, Bangkok, on the east bank of the Menam, founding the Chakri dynasty."
  },
  "event:林爽文起事": {
   "old": "Lin Shuangwen rebellion",
   "mod": "Dali, Taichung, Taiwan",
-  "yt": "11th month, 1786 (January 1787) – 1st month, 1788"
+  "yt": "11th month, 1786 (January 1787) – 1st month, 1788",
+  "note": "Lin Shuangwen, a leader of the Heaven and Earth Society, rose at Daliyi and took Zhanghua; in the south Zhuang Datian rose in support, and all Taiwan was shaken. In the winter of 1787 Fukang'an crossed to Taiwan and put down the rising."
  },
  "event:廓尔喀乞降": {
   "old": "Gorkha sues for peace",
   "mod": "around Nuwakot, Nepal",
-  "yt": "8th month, 1792"
+  "yt": "8th month, 1792",
+  "note": "Fukang'an's army advanced to Parangu, not far from Yambu, and Rana Bahadur, King of Gorkha, sent envoys to sue for peace. Gorkha returned the plunder it had taken and agreed to send tribute every five years."
  },
  "event:马戛尔尼使华": {
   "old": "Macartney embassy",
   "mod": "Chengde Mountain Resort, Hebei",
-  "yt": "8th month, 1793"
+  "yt": "8th month, 1793",
+  "note": "King George III of Britain sent Macartney to China. On the 10th day of the 8th month Macartney was received by the Qianlong Emperor in the Garden of Ten Thousand Trees at Rehe, but his requests concerning trade, a resident envoy and other matters were all refused."
  },
  "event:湘黔苗民起义": {
   "old": "Miao uprising in Hunan and Guizhou",
   "mod": "Fenghuang, Hunan",
-  "yt": "1795–1797"
+  "yt": "1795–1797",
+  "note": "The Miao on the Hunan–Guizhou border, led by Shi Liudeng, Wu Bayue and others, rose against the seizure of their land by incoming settlers. The Qing court brought in troops from seven provinces to suppress them, and Fukang'an and Heling both died in the field."
  },
  "event:越南定名": {
   "old": "The name Việt Nam adopted",
   "mod": "Huế, Vietnam",
-  "yt": "1802–1804"
+  "yt": "1802–1804",
+  "note": "After destroying the Tây Sơn dynasty, Nguyễn Ánh asked to take \"Nam Việt\" as the name of his state; the Qing court changed it to \"Việt Nam\", and early in 1804 it sent Qi Busen, judicial commissioner of Guangxi, to invest him."
  },
  "event:沙特取麦加": {
   "old": "The Saudis take Mecca",
   "mod": "Mecca, Saudi Arabia",
-  "yt": "1803"
+  "yt": "1803",
+  "note": "The Wahhabi army of the First Saudi State broke into Mecca and took Medina the following year; the Hejaz passed out of the hands of the Ottomans."
  },
  "event:新加坡开埠": {
   "old": "Founding of modern Singapore",
   "mod": "Singapore",
-  "yt": "1st month, 1819"
+  "yt": "1st month, 1819",
+  "note": "Raffles of the British East India Company made a treaty with a claimant to the throne of the Johor Sultanate and set up a trading post at Singapore, which quickly became the entrepôt of Southeast Asia."
  },
  "event:英荷条约": {
   "old": "Anglo-Dutch Treaty",
   "mod": "Singapore",
-  "yt": "1824"
+  "yt": "1824",
+  "note": "The Anglo-Dutch Treaty of London divided the two countries' spheres of influence along the Strait of Malacca; the Dutch gave up Malacca in exchange for British Bencoolen."
  },
  "event:杨达波条约": {
   "old": "Treaty of Yandabo",
   "mod": "Yandabo, Myingyan, Mandalay Region, Myanmar",
-  "yt": "1st month, 1826"
+  "yt": "1st month, 1826",
+  "note": "The First Anglo-Burmese War came to an end. Burma ceded Arakan and Tenasserim, gave up its claims to Assam and Manipur, and paid an indemnity of 10 million rupees."
  },
  "event:擒张格尔": {
   "old": "Jahangir captured",
   "mod": "northwest of Artux, Xinjiang (Mount Kartiegai; exact site uncertain)",
-  "yt": "12th month, 1827 (February 1828)"
+  "yt": "12th month, 1827 (February 1828)",
+  "note": "Jahangir attacked Kashgar again but withdrew on finding the Qing army prepared. Yang Fang and Hu Chao pursued him to Mount Kartiegai and took him alive on the 27th day of the 12th month; in 1828 he was sent to Beijing and executed."
  },
  "event:土库曼恰伊条约": {
   "old": "Treaty of Turkmenchay",
   "mod": "Torkamanchay, East Azerbaijan, Iran",
-  "yt": "1st month, 1828"
+  "yt": "1st month, 1828",
+  "note": "The Second Russo-Persian War came to an end. Iran ceded the khanates of Erivan and Nakhichevan, the Aras River became the border, and Iran paid an indemnity of 20 million rubles."
  },
  "people:赫哲·费雅喀": {
-  "old": "Hezhe and Fiyaka"
+  "old": "Hezhe and Fiyaka",
+  "note": "Fishing and hunting tribes of the lower Heilong and Ussuri rivers (the Hezhe, Fiyaka, Kiler and others). In the early Qing they were entered in the registers and paid sable tribute to Ningguta and Sanxing; they were called \"frontier people\"."
  },
  "people:库页费雅喀": {
-  "old": "Fiyaka of Sakhalin"
+  "old": "Fiyaka of Sakhalin",
+  "note": "The Ainu and the Fiyaka (Nivkh) of Sakhalin. From 1732 they paid tribute to the deputy lieutenant-general at Sanxing (offering sables and receiving ulin gifts in return)."
  },
  "people:达斡尔·索伦·鄂伦春": {
-  "old": "Daur, Solon and Oroqen"
+  "old": "Daur, Solon and Oroqen",
+  "note": "Tribes of the upper Heilong River and the Nen River basin. In the early Qing they moved south to the Nen River and were organized as the Butha Eight Banners; skilled horsemen and archers, they were repeatedly called up for campaigns."
  },
  "people:雅库特": {
-  "old": "Yakuts"
+  "old": "Yakuts",
+  "note": "Turkic-speaking pastoralists of the middle Lena, who lived by raising horses and cattle; from the 1630s they were forced to pay tax to Russia."
  },
  "people:楚科奇": {
-  "old": "Chukchi"
+  "old": "Chukchi",
+  "note": "Reindeer herders and sea hunters of the far northeast of Siberia. In the 18th century they repeatedly defeated Russian forces, and in 1764 Russia abandoned Anadyrsk."
  },
  "people:科里亚克": {
-  "old": "Koryaks"
+  "old": "Koryaks",
+  "note": "Reindeer herders and sea hunters north of Kamchatka."
  },
  "people:伊捷尔缅（堪察加人）": {
-  "old": "Itelmens (Kamchadals)"
+  "old": "Itelmens (Kamchadals)",
+  "note": "The indigenous people of the Kamchatka Peninsula. Russia began conquering them in 1697, and after their great uprising of 1731 failed their numbers fell sharply."
  },
  "people:阿伊努（虾夷）": {
-  "old": "Ainu (Ezo)"
+  "old": "Ainu (Ezo)",
+  "note": "The indigenous people of Hokkaido and the Kurils, who traded with the Matsumae domain. After the failure of Shakushain's revolt in 1669 and the Kunashiri–Menashi rising of 1789, they gradually came under the control of the Wajin (Japanese)."
  },
  "people:乌梁海": {
-  "old": "Uriankhai"
+  "old": "Uriankhai",
+  "note": "Forest and steppe tribes, the Tuvans among them, between the Tannu-Ola and Sayan mountains. Once subject to the Dzungars, after 1757 they were organized as the three Uriankhai of Tannu, Altai and Altai Nor, under the jurisdiction of Uliastai and Khovd."
  },
  "people:凉山彝人": {
-  "old": "Yi of Liangshan"
+  "old": "Yi of Liangshan",
+  "note": "Yi tribes south of the Dadu River, under hereditary native chieftains. In the Qing the heart of Liangshan was still home to many \"raw Yi\", who did not submit to government authority."
  },
  "people:台湾原住民": {
-  "old": "Taiwanese indigenous peoples"
+  "old": "Taiwanese indigenous peoples",
+  "note": "The indigenous villages of Taiwan's central mountains and east, called \"raw aborigines\" in the Qing. The earth-ox ditches and the aboriginal boundary marked the limit, and Han Chinese were not allowed to cross it to clear land."
  },
  "people:那加": {
-  "old": "Nagas"
+  "old": "Nagas",
+  "note": "Tribes of the hills between Assam and Burma."
  },
  "people:普什图诸部": {
-  "old": "Pashtun tribes"
+  "old": "Pashtun tribes",
+  "note": "Pashtun tribes on both sides of the Sulaiman Mountains; after the rise of the Durrani dynasty they formed the core of Afghanistan."
  },
  "people:俾路支诸部": {
-  "old": "Baloch tribes"
+  "old": "Baloch tribes",
+  "note": "Nomadic tribes of the Baluchistan plateau, who acknowledged the Khan of Kalat as their overlord."
  },
  "route:郑成功收复台湾": {
   "old": "Zheng Chenggong's expedition to Taiwan",
@@ -2562,31 +2881,34 @@
    "澎湖": "Penghu",
    "鹿耳门": "Luermen",
    "热兰遮城": "Fort Zeelandia"
-  }
+  },
+  "note": "On the 23rd day of the 3rd month of 1661 Zheng Chenggong set out from Liaoluo Bay on Jinmen with 25,000 men. Passing by way of Penghu, on the 1st day of the 4th month he used the spring tide to enter the Taijiang through the Luermen channel and landed at Beixianwei. He first forced the surrender of Fort Provintia and then besieged Fort Zeelandia; in the 12th month (February 1662) Frederick Coyett, the Dutch governor of Taiwan, surrendered."
  },
  "route:费扬古·西路": {
   "old": "Fiyanggū's western column",
   "mod": "Hohhot, Inner Mongolia – Ongi River – Tuul River – Jao Modo, Mongolia",
   "yt": "2nd–5th month, 1696",
   "p": {
-   "归化城": "Guihua",
+   "归化城": "Guihua City",
    "戈壁": "Gobi",
    "翁金河": "Ongi River",
    "土拉河": "Tuul River",
    "昭莫多": "Jao Modo"
-  }
+  },
+  "note": "Fiyanggū, Grand General Who Pacifies Distant Lands, set out from Guihua City with the western column, crossed the Gobi and advanced north along the Ongi River to the Tuul River. On the 13th day of the 5th month he took position on the heights at Jao Modo and laid an ambush, heavily defeating Galdan as he fled west."
  },
  "route:入藏·北路（延信）": {
   "old": "Into Tibet: northern column (Yanxin)",
   "mod": "Xining, Qinghai – Tongtian River, Yushu – Nagqu, Tibet – Lhasa",
-  "yt": "4th–8th month, 1720",
+  "yt": "4th–9th month, 1720",
   "p": {
    "西宁": "Xining",
    "青海草原": "Kokonor grasslands",
    "木鲁乌苏": "Murui Usu",
    "喀喇乌苏": "Kara Usu",
    "拉萨": "Lhasa"
-  }
+  },
+  "note": "Yanxin, General Who Quells the Rebels, set out from Xining with the northern column, escorting the new Dalai Lama. Passing through the Kokonor grasslands and the Murui Usu (Tongtian River), in the 8th month he defeated the Dzungar Tsering Dondub three times around Nagqu, and he reached Lhasa in the 9th month."
  },
  "route:入藏·南路（噶尔弼）": {
   "old": "Into Tibet: southern column (Galbi)",
@@ -2598,7 +2920,8 @@
    "察木多": "Chamdo",
    "拉里": "Lhari",
    "拉萨": "Lhasa"
-  }
+  },
+  "note": "Galbi, General Who Settles the West, set out from Dajianlu with the southern column of Sichuan and Yunnan troops. Passing through Batang, Chamdo, Lhorong Dzong and Lhari, he was the first to enter Lhasa, on the 23rd day of the 8th month, and the Dzungar army fled north."
  },
  "route:平准·北路（班第）": {
   "old": "Dzungar campaign: northern column (Bandi)",
@@ -2610,7 +2933,8 @@
    "额尔齐斯河": "Irtysh",
    "额敏": "Emin",
    "伊犁": "Ili"
-  }
+  },
+  "note": "Bandi, General Who Settles the North, led the northern column west from Uliastai, with Amursana, who had gone over to the Qing, leading the way as assistant general. Along the route the Dzungar people came out to surrender in great numbers, and in the 5th month he joined the western column at Ili."
  },
  "route:平准·西路（永常）": {
   "old": "Dzungar campaign: western column (Yongchang)",
@@ -2622,7 +2946,8 @@
    "库尔喀喇乌苏": "Kur Kara Usu",
    "博尔塔拉": "Bortala",
    "伊犁": "Ili"
-  }
+  },
+  "note": "Yongchang, General Who Settles the West, led the western column west from Barkol, with Saral leading the way, and reached Ili by way of Ürümqi. In the 5th month, together with the northern column, he surrounded Mount Gedeng, and Dawachi was routed and fled."
  },
  "route:土尔扈特东归": {
   "old": "Return of the Torghuts",
@@ -2637,7 +2962,8 @@
    "巴尔喀什湖西": "west of Lake Balkhash",
    "沙喇伯勒": "Sharabel",
    "伊犁": "Ili"
-  }
+  },
+  "note": "In winter 1770 (January 1771) Ubashi set out from the east bank of the Volga with the Torghut people, more than 30,000 households or 170,000 people. Breaking through attempts by Russian troops and the Kazakhs to intercept them, they traveled for half a year and more than 10,000 li, and reached the banks of the Ili River in the 6th month of 1771, having lost more than half their number. The Qing court gave them relief and settled them at Yulduz, Khoboksar and elsewhere."
  },
  "route:福康安入廓尔喀": {
   "old": "Fukang'an's invasion of Gorkha",
@@ -2649,55 +2975,68 @@
    "济咙": "Kyirong",
    "热索桥": "Rasuwa Bridge",
    "帕朗古": "Parangu"
-  }
+  },
+  "note": "In 1791 Gorkha invaded Tsang for the second time and sacked Tashilhunpo Monastery. In 1792 the grand general Fukang'an and the councilor Hailanca marched west from Lhasa, recovered Kyirong in the 5th month and crossed the Himalayas southward. Winning battle after battle at the Rasuwa Bridge, Xiebulu and Parangu, they closed in on Yambu (Kathmandu), and Gorkha sued for peace."
  },
  "capital:富春（阮福映）": {
   "old": "Phú Xuân (Nguyễn Ánh)",
-  "mod": "Huế, Vietnam"
+  "mod": "Huế, Vietnam",
+  "note": "Nguyễn Ánh took Phú Xuân in the 5th month of 1801 and moved here from Gia Định; he proclaimed himself emperor the following year."
  },
  "capital:升龙（西山）": {
   "old": "Thăng Long (Tây Sơn)",
-  "mod": "Hanoi, Vietnam"
+  "mod": "Hanoi, Vietnam",
+  "note": "After Phú Xuân was lost in 1801, the Cảnh Thịnh Emperor, Nguyễn Quang Toản, fell back to hold Thăng Long (Bắc Thành); the city fell in the 6th month of 1802 and he was captured."
  },
  "capital:贵阳（吴周）": {
   "old": "Guiyang (Wu's Zhou)",
-  "mod": "Guiyang, Guizhou"
+  "mod": "Guiyang, Guizhou",
+  "note": "After Wu Sangui died in the 8th month of 1678, his grandson Wu Shifan succeeded him at Guiyang and changed the era name to Honghua. In the 10th month of 1680 he fell back to Kunming."
  },
  "capital:实皆（贡榜）": {
   "old": "Sagaing (Konbaung)",
-  "mod": "Sagaing, Sagaing Region, Myanmar"
+  "mod": "Sagaing, Sagaing Region, Myanmar",
+  "note": "After Alaungpaya died in 1760 his son Naungdawgyi moved the capital to Sagaing; in 1765 Hsinbyushin moved it back to Ava."
  },
  "capital:建宁（隆武）": {
   "old": "Jianning (Longwu)",
-  "mod": "Jian'ou, Fujian"
+  "mod": "Jian'ou, Fujian",
+  "note": "In the 12th month of 1645 (January 1646) the Longwu Emperor set out from Fuzhou on campaign in person and stayed at Jianning. In the 2nd month of the next year he moved to Yanping, and in the 8th month he fled from Yanping to Tingzhou, where he was captured and killed by the Qing army."
  },
  "capital:嘉定（阮主）": {
   "old": "Gia Định (Nguyễn lords)",
-  "mod": "Ho Chi Minh City, Vietnam"
+  "mod": "Ho Chi Minh City, Vietnam",
+  "note": "In 1775 the Trịnh lords took Phú Xuân, and the Nguyễn lord Định Vương fled south to Gia Định and made it his base. In 1777 the Tây Sơn army took Gia Định, and Định Vương and Tân Chính Vương were killed."
  },
  "capital:金边": {
   "old": "Phnom Penh",
-  "mod": "Phnom Penh, Cambodia"
+  "mod": "Phnom Penh, Cambodia",
+  "note": "In 1813 Việt Nam escorted Ang Chan II back to his kingdom; since Oudong had been destroyed, Phnom Penh became the royal residence instead, and Lê Văn Duyệt built a citadel and stationed troops here. After Ang Chan died in 1834, Việt Nam set up Trấn Tây Thành here. In 1866 King Norodom moved the capital from Oudong to Phnom Penh, and from then on it was the royal capital of Cambodia under French protection."
  },
  "capital:普勒列德": {
   "old": "Plered",
-  "mod": "Pleret, Bantul, Yogyakarta, Indonesia"
+  "mod": "Pleret, Bantul, Yogyakarta, Indonesia",
+  "note": "From Sultan Agung's time the Mataram Sultanate had its capital at Karta; in 1647 Amangkurat I moved the capital to nearby Plered, which Trunajaya took in 1677."
  },
  "capital:金吉": {
   "old": "Gingee",
-  "mod": "Gingee, Tamil Nadu, India"
+  "mod": "Gingee, Tamil Nadu, India",
+  "note": "After Raigad was lost in 1689, Rajaram fell back to hold the hill fort of Gingee, which fell to the Mughal Empire in the 11th month of 1697 (January 1698)."
  },
  "capital:萨塔拉": {
   "old": "Satara",
-  "mod": "Satara, Maharashtra, India"
+  "mod": "Satara, Maharashtra, India",
+  "note": "After Gingee was lost, Rajaram and Shahu made Satara their capital. From 1728 the Peshwa made Poona the center, while Satara remained the seat of the king."
  },
  "capital:约哈特": {
   "old": "Jorhat",
-  "mod": "Jorhat, Assam, India"
+  "mod": "Jorhat, Assam, India",
+  "note": "In 1794 Gaurinath Singha moved the capital to Jorhat. After 1817 the Ahom kingdom was occupied by the Burmese army, and in 1826 it passed to Britain."
  },
  "capital:东万律": {
   "old": "Mandor",
-  "mod": "Mandor, West Kalimantan, Indonesia"
+  "mod": "Mandor, West Kalimantan, Indonesia",
+  "note": "In 1777 Luo Fangbo set up the headquarters of the Lanfang Kongsi at Mandor, and the kongsi maneuvered between the Pontianak Sultanate and the Dutch; it was destroyed by the Dutch in 1884."
  },
  "river:洪泽湖": {
   "old": "Hongze Lake",
@@ -2733,7 +3072,8 @@
  },
  "range:阿尔泰山": {
   "old": "Altai Mountains",
-  "mod": "Altai Mountains"
+  "mod": "Altai Mountains",
+  "note": "In 1739 the Qing and the Dzungars agreed on the Altai Mountains as their border; the Dzungars were not to graze their herds east of the range."
  },
  "range:肯特山": {
   "old": "Khentii Mountains",
@@ -2741,601 +3081,704 @@
  },
  "capital:天京（太平天国）": {
   "old": "Tianjing (Taiping)",
-  "mod": "Nanjing, Jiangsu"
+  "mod": "Nanjing, Jiangsu",
+  "note": "In March 1853 the Taiping army took Jiangning, renamed it Tianjing and made it their capital, building the Heavenly King's Palace on the site of the former office of the governor-general of Liangjiang. In July 1864 the Hunan Army took Tianjing."
  },
  "capital:秀京（大成国）": {
   "old": "Xiujing (Dacheng)",
-  "mod": "Guiping, Guangxi"
+  "mod": "Guiping, Guangxi",
+  "note": "In September 1855 Chen Kai and Li Wenmao took Xunzhou, renamed it Xiujing and founded the Dacheng Kingdom. It fell to the Qing army in August 1861."
  },
  "capital:大理（杜文秀）": {
   "old": "Dali (Du Wenxiu)",
-  "mod": "Dali, Yunnan"
+  "mod": "Dali, Yunnan",
+  "note": "In September 1856 Du Wenxiu took Dali, styled himself Generalissimo in Supreme Command of the Armies, and made Dali his capital; the city fell in December 1872."
  },
  "capital:喀什噶尔（阿古柏）": {
   "old": "Kashgar (Yakub Beg)",
-  "mod": "Kashgar, Xinjiang"
+  "mod": "Kashgar, Xinjiang",
+  "note": "In 1865 Yakub Beg entered Kashgar with Buzurg Khan and built a new city on the site of the old Chinese city; from 1867 it was the capital of the so-called \"Yettishar Khanate\" (Yakub Beg's regime). Yakub Beg died at Korla in May 1877; his son Beg Quli held out here, and the Qing army recovered the city in December."
  },
  "capital:东京": {
   "old": "Tokyo",
-  "mod": "Tokyo, Japan"
+  "mod": "Tokyo, Japan",
+  "note": "In September 1868 Edo was renamed Tokyo. In 1869 Emperor Meiji moved from Kyoto to Tokyo Castle (the former Edo Castle), and from then on it was the capital of Japan."
  },
  "capital:曼德勒": {
   "old": "Mandalay",
-  "mod": "Mandalay, Myanmar"
+  "mod": "Mandalay, Myanmar",
+  "note": "In 1857 King Mindon began building the new capital of Mandalay, and he moved there in 1859. In November 1885 British forces entered the city; King Thibaw was captured, and the Konbaung dynasty came to an end."
  },
  "capital:马尼拉（美属）": {
   "old": "Manila (US)",
-  "mod": "Manila, Philippines"
+  "mod": "Manila, Philippines",
+  "note": "US forces took Manila in August 1898, and it was afterwards the capital of the US-ruled Philippines. The Philippine–American War was fought in 1899–1902."
  },
  "capital:万象（法属老挝）": {
   "old": "Vientiane (French Laos)",
-  "mod": "Vientiane, Laos"
+  "mod": "Vientiane, Laos",
+  "note": "In 1899 France merged Upper and Lower Laos and made Vientiane the seat of its Resident."
  },
  "capital:哈伊勒": {
   "old": "Ha'il",
-  "mod": "Ha'il, Saudi Arabia"
+  "mod": "Ha'il, Saudi Arabia",
+  "note": "In 1836 Abdullah ibn Rashid gained control of Jabal Shammar and made Ha'il his capital. After the Battle of Mulayda in 1891 the Rashidi family dominated Najd."
  },
  "battle:虎门之战": {
   "old": "Battle of the Bogue",
   "mod": "Humen, Dongguan, Guangdong",
   "yt": "February 1841",
   "sides": "Britain defeated Qing",
-  "cmd": "Bremer vs. Guan Tianpei"
+  "cmd": "Bremer vs. Guan Tianpei",
+  "note": "The British attacked the forts of Humen. The provincial naval commander Guan Tianpei fought hard at the Jingyuan Fort and died for his country, and the British then sailed up the Pearl River and closed in on Guangzhou."
  },
  "battle:定海之战（1841）": {
   "old": "Battle of Dinghai (1841)",
   "mod": "Dinghai, Zhoushan, Zhejiang",
   "yt": "September–October 1841",
   "sides": "Britain defeated Qing",
-  "cmd": "Gough and Parker vs. Ge Yunfei, Wang Xipeng and Zheng Guohong"
+  "cmd": "Gough and Parker vs. Ge Yunfei, Wang Xipeng and Zheng Guohong",
+  "note": "The British attacked Dinghai again. The regional commanders Ge Yunfei, Wang Xipeng and Zheng Guohong led the garrison in six days and nights of desperate fighting; all three were killed one after another, and Dinghai fell for the second time."
  },
  "battle:镇江之战（1842）": {
   "old": "Battle of Zhenjiang (1842)",
   "mod": "Zhenjiang, Jiangsu",
   "yt": "July 1842",
   "sides": "Britain defeated Qing",
-  "cmd": "Gough vs. Hailing"
+  "cmd": "Gough vs. Hailing",
+  "note": "The British sailed up the Yangtze and stormed Zhenjiang on 21 July. The deputy lieutenant-general Hailing led the Eight Banner troops in street fighting and killed himself when the city fell. The British cut off tax-grain shipments on the Grand Canal and advanced on Jiangning."
  },
  "battle:喀布尔撤退": {
   "old": "Retreat from Kabul",
   "mod": "Gandamak, Nangarhar, Afghanistan",
   "yt": "January 1842",
   "sides": "Afghanistan defeated Britain",
-  "cmd": "Akbar Khan vs. Elphinstone"
+  "cmd": "Akbar Khan vs. Elphinstone",
+  "note": "In the First Anglo-Afghan War more than 16,000 British troops and camp followers withdrew in winter from Kabul toward Jalalabad. Afghan tribesmen attacked them all along the way, and they were finally wiped out at Gandamak; only one man, the army surgeon Brydon, escaped to Jalalabad."
  },
  "battle:米亚尼之战": {
   "old": "Battle of Miani",
   "mod": "north of Hyderabad, Sindh, Pakistan",
   "yt": "February 1843",
   "sides": "Britain defeated Sindh",
-  "cmd": "Napier vs. the Talpur emirs"
+  "cmd": "Napier vs. the Talpur emirs",
+  "note": "Charles Napier led a British Indian army to victory over the emirs of Sindh, won again at Dubba in March, and Britain annexed Sindh."
  },
  "battle:古吉拉特之战": {
   "old": "Battle of Gujrat",
   "mod": "Gujrat, Punjab, Pakistan",
   "yt": "February 1849",
   "sides": "Britain defeated the Sikhs",
-  "cmd": "Gough vs. Sher Singh"
+  "cmd": "Gough vs. Sher Singh",
+  "note": "The decisive battle of the Second Anglo-Sikh War: the British, with superior artillery, routed the Sikh army, and in March Britain annexed the Punjab."
  },
  "battle:长沙之战（1852）": {
   "old": "Siege of Changsha (1852)",
   "mod": "Changsha, Hunan",
   "yt": "September–November 1852",
   "sides": "Qing defeated Taiping",
-  "cmd": "Luo Bingzhang and Zhang Liangji vs. Xiao Chaogui and Hong Xiuquan"
+  "cmd": "Luo Bingzhang and Zhang Liangji vs. Xiao Chaogui and Hong Xiuquan",
+  "note": "The Taiping army besieged Changsha for more than eighty days. Xiao Chaogui, the West King, was killed by cannon fire; after repeated assaults failed, the Taipings lifted the siege and marched north, soon taking Yuezhou and Wuchang."
  },
  "battle:武昌之战（1853）": {
   "old": "Capture of Wuchang (1853)",
   "mod": "Wuchang, Wuhan, Hubei",
   "yt": "January 1853",
   "sides": "Taiping defeated Qing",
-  "cmd": "Yang Xiuqing vs. Chang Dachun"
+  "cmd": "Yang Xiuqing vs. Chang Dachun",
+  "note": "The Taipings dug tunnels and blew down the city wall, taking Wuchang; Chang Dachun, governor of Hubei, killed himself. It was the first provincial capital the Taipings captured."
  },
  "battle:江宁之战（1853）": {
   "old": "Capture of Jiangning (1853)",
   "mod": "Nanjing, Jiangsu",
   "yt": "March 1853",
   "sides": "Taiping defeated Qing",
-  "cmd": "Yang Xiuqing vs. Lu Jianying"
+  "cmd": "Yang Xiuqing vs. Lu Jianying",
+  "note": "The Taiping army came east down the Yangtze by water and by land and besieged Jiangning for more than ten days, then blew down the wall at the Yifeng Gate from a tunnel and broke in; Lu Jianying, governor-general of Liangjiang, was killed. The Taiping Heavenly Kingdom renamed Jiangning Tianjing and made it its capital."
  },
  "battle:湘潭之战（1854）": {
   "old": "Battle of Xiangtan (1854)",
   "mod": "Xiangtan, Hunan",
   "yt": "April–May 1854",
   "sides": "Qing defeated Taiping",
-  "cmd": "Taqibu and Peng Yulin vs. Lin Shaozhang"
+  "cmd": "Taqibu and Peng Yulin vs. Lin Shaozhang",
+  "note": "The Hunan Army lost its first battle, at Jinggang, where Zeng Guofan threw himself into the water and was rescued. At the same time Taqibu's force won victory after victory at Xiangtan, and the Hunan Army's fleet burned the Taiping boats; from then on the Hunan Army had a firm footing."
  },
  "battle:湖口之战": {
   "old": "Battle of Hukou",
   "mod": "Hukou, Jiangxi",
   "yt": "January–February 1855",
   "sides": "Taiping defeated Qing",
-  "cmd": "Shi Dakai vs. Zeng Guofan"
+  "cmd": "Shi Dakai vs. Zeng Guofan",
+  "note": "Shi Dakai lured the Hunan Army's light, fast warboats into Poyang Lake and sealed off the mouth of the lake at Hukou, cutting off the boats on the inner lake from those on the outer river and destroying them separately. Zeng Guofan's flagship was captured; he threw himself into the water and was rescued. The Hunan Army's fleet was crippled."
  },
  "battle:破江南大营（1856）": {
   "old": "Rout of the Jiangnan Grand Camp (1856)",
   "mod": "Xiaolingwei, Nanjing, Jiangsu",
   "yt": "June 1856",
   "sides": "Taiping defeated Qing",
-  "cmd": "Qin Rigang and Shi Dakai vs. Xiang Rong"
+  "cmd": "Qin Rigang and Shi Dakai vs. Xiang Rong",
+  "note": "The Taipings first broke the Jiangbei Grand Camp and relieved the siege of Zhenjiang, then turned back and broke the Jiangnan Grand Camp; the imperial commissioner Xiang Rong fell back to Danyang and soon died of illness."
  },
  "battle:德里之围": {
   "old": "Siege of Delhi",
   "mod": "Delhi, India",
   "yt": "June–September 1857",
   "sides": "Britain defeated the Indian rebels",
-  "cmd": "Wilson and Nicholson vs. Bakht Khan"
+  "cmd": "Wilson and Nicholson vs. Bakht Khan",
+  "note": "In May the sepoys at Meerut rose and marched to Delhi, where they took the Mughal emperor Bahadur Shah II as their leader. The British besieged Delhi for more than three months and stormed it in September, and Bahadur Shah was captured."
  },
  "battle:广州之战（1857）": {
   "old": "Battle of Guangzhou (1857)",
   "mod": "Guangzhou, Guangdong",
   "yt": "December 1857",
   "sides": "Anglo-French forces defeated Qing",
-  "cmd": "Seymour and Rigault de Genouilly vs. Ye Mingchen"
+  "cmd": "Seymour and Rigault de Genouilly vs. Ye Mingchen",
+  "note": "The British plenipotentiary Elgin and the French plenipotentiary Gros led the Anglo-French forces in bombarding Guangzhou and broke into the city. In January the next year Ye Mingchen, governor-general of Liangguang, was captured and taken to Calcutta in India, where he died in captivity in 1859."
  },
  "battle:三河之战": {
   "old": "Battle of Sanhe",
   "mod": "Sanhe, Feixi, Anhui",
   "yt": "November 1858",
   "sides": "Taiping defeated Qing",
-  "cmd": "Chen Yucheng and Li Xiucheng vs. Li Xubin"
+  "cmd": "Chen Yucheng and Li Xiucheng vs. Li Xubin",
+  "note": "Li Xubin, one of the Hunan Army's fiercest generals, drove deep into central Anhui with an isolated force and was surrounded at Sanhe by Chen Yucheng and Li Xiucheng. His whole force of 6,000 was destroyed, and Li Xubin killed himself."
  },
  "battle:大沽口之战（1859）": {
   "old": "Battle of the Dagu Forts (1859)",
   "mod": "Tanggu, Binhai, Tianjin",
   "yt": "June 1859",
   "sides": "Qing defeated Anglo-French forces",
-  "cmd": "Sengge Rinchen vs. Hope"
+  "cmd": "Sengge Rinchen vs. Hope",
+  "note": "The British and French ministers came north to exchange treaty ratifications, and their fleet tried to force its way into the mouth of the river at Dagu. Sengge Rinchen directed the forts in returning fire, sinking or damaging several British ships, and the Anglo-French force fell back defeated."
  },
  "battle:八里桥之战": {
   "old": "Battle of Baliqiao",
   "mod": "Baliqiao, Tongzhou, Beijing",
   "yt": "September 1860",
   "sides": "Anglo-French forces defeated Qing",
-  "cmd": "Cousin-Montauban and Grant vs. Sengge Rinchen"
+  "cmd": "Cousin-Montauban and Grant vs. Sengge Rinchen",
+  "note": "The Anglo-French forces advanced west from Tianjin. Sengge Rinchen met them at Baliqiao with his Mongol cavalry, but the charge failed with heavy losses; the next day the Xianfeng Emperor fled to Rehe."
  },
  "battle:安庆之战": {
   "old": "Siege of Anqing",
   "mod": "Anqing, Anhui",
   "yt": "June 1860 – September 1861",
   "sides": "Qing defeated Taiping",
-  "cmd": "Zeng Guoquan vs. Ye Yunlai and Chen Yucheng"
+  "cmd": "Zeng Guoquan vs. Ye Yunlai and Chen Yucheng",
+  "note": "Zeng Guoquan's army besieged Anqing for a long time, and Chen Yucheng's repeated attempts to relieve it failed. On 5 September the Hunan Army stormed Anqing and massacred its people, and the Taiping Heavenly Kingdom lost its shield upstream of Tianjing."
  },
  "battle:苏州之战": {
   "old": "Battle of Suzhou",
   "mod": "Suzhou, Jiangsu",
   "yt": "December 1863",
   "sides": "Qing defeated Taiping",
-  "cmd": "Li Hongzhang and Gordon vs. Tan Shaoguang"
+  "cmd": "Li Hongzhang and Gordon vs. Tan Shaoguang",
+  "note": "The Huai Army and the Ever-Victorious Army besieged Suzhou. The Taiping Na King, Gao Yongkuan, and others killed the Mu King, Tan Shaoguang, and surrendered the city; Li Hongzhang then had the surrendered commanders executed."
  },
  "battle:天京之战（1864）": {
   "old": "Fall of Tianjing (1864)",
   "mod": "Nanjing, Jiangsu",
   "yt": "May 1862 – July 1864",
   "sides": "Qing defeated Taiping",
-  "cmd": "Zeng Guoquan vs. Li Xiucheng"
+  "cmd": "Zeng Guoquan vs. Li Xiucheng",
+  "note": "Zeng Guoquan's army closed in on Yuhuatai in 1862 and besieged Tianjing for two years. On 19 July 1864 it blew down the wall at the Taiping Gate and broke in, and the troops were let loose to burn, kill and loot. Li Xiucheng broke out escorting the Young Heavenly King, but was later captured and killed."
  },
  "battle:高楼寨之战": {
   "old": "Battle of Gaolouzhai",
   "mod": "Gaolouzhai, Heze, Shandong",
   "yt": "May 1865",
   "sides": "Nian defeated Qing",
-  "cmd": "Lai Wenguang and Zhang Zongyu vs. Sengge Rinchen"
+  "cmd": "Lai Wenguang and Zhang Zongyu vs. Sengge Rinchen",
+  "note": "The Nian lured Sengge Rinchen's cavalry into days of pursuit, then ambushed and surrounded it at Gaolouzhai in Caozhou. Sengge Rinchen was killed, and the Qing court sent Zeng Guofan instead to take command of the campaign against the Nian."
  },
  "battle:塔什干之战": {
   "old": "Capture of Tashkent",
   "mod": "Tashkent, Uzbekistan",
   "yt": "May–June 1865",
   "sides": "Russia defeated Kokand",
-  "cmd": "Chernyayev vs. Alimqul"
+  "cmd": "Chernyayev vs. Alimqul",
+  "note": "The Russian general Chernyayev attacked Tashkent on his own authority. Alimqul, regent of Kokand, was killed outside the city, and in June the Russians broke into the city; in 1866 Tashkent was formally annexed to Russia."
  },
  "battle:金积堡之战": {
   "old": "Siege of Jinjipu",
   "mod": "Jinji, Wuzhong, Ningxia",
   "yt": "September 1869 – January 1871",
   "sides": "Qing defeated the Shaanxi–Gansu Muslim rebels",
-  "cmd": "Liu Songshan and Liu Jintang vs. Ma Hualong"
+  "cmd": "Liu Songshan and Liu Jintang vs. Ma Hualong",
+  "note": "Zuo Zongtang sent part of his forces to attack Ningxia. Liu Songshan, commander of the Old Hunan Army, was shot and killed; his nephew Liu Jintang took over the command and besieged Jinjipu for more than a year, and Ma Hualong came out to surrender and was put to death."
  },
  "battle:希瓦之役": {
   "old": "Khiva campaign",
   "mod": "Khiva, Uzbekistan",
   "yt": "May–June 1873",
   "sides": "Russia defeated Khiva",
-  "cmd": "Kaufman vs. Muhammad Rahim Khan II"
+  "cmd": "Kaufman vs. Muhammad Rahim Khan II",
+  "note": "Russian forces crossed the desert in several columns to attack Khiva. The khan came out and surrendered, and in August a treaty made Khiva a Russian vassal and ceded the lands on the right bank of the Amu Darya."
  },
  "battle:古牧地之战": {
   "old": "Battle of Gumudi",
   "mod": "Midong, Ürümqi, Xinjiang",
   "yt": "August 1876",
   "sides": "Qing defeated Yakub Beg and Bai Yanhu",
-  "cmd": "Liu Jintang and Jinshun vs. Bai Yanhu"
+  "cmd": "Liu Jintang and Jinshun vs. Bai Yanhu",
+  "note": "Liu Jintang and Jinshun took Gumudi and followed up the victory by recovering Ürümqi, and Bai Yanhu fled south. In November they took the southern city of Manas, and all of northern Xinjiang except Ili was recovered."
  },
  "battle:达坂城之战": {
   "old": "Battle of Dabancheng",
   "mod": "Dabancheng, Ürümqi, Xinjiang",
   "yt": "April 1877",
   "sides": "Qing defeated Yakub Beg",
-  "cmd": "Liu Jintang vs. Aidar Quli"
+  "cmd": "Liu Jintang vs. Aidar Quli",
+  "note": "Liu Jintang's force made a night attack on Dabancheng, flooding the moat with diverted water and shelling the powder magazine inside the city, and the garrison broke and surrendered. At the same time Zhang Yao and Xu Zhanbiao took Turpan, and the gateway to southern Xinjiang lay wide open."
  },
  "battle:迈万德之战": {
   "old": "Battle of Maiwand",
   "mod": "Maiwand, Kandahar, Afghanistan",
   "yt": "July 1880",
   "sides": "Afghanistan defeated Britain",
-  "cmd": "Ayub Khan vs. Burrows"
+  "cmd": "Ayub Khan vs. Burrows",
+  "note": "In the Second Anglo-Afghan War Ayub Khan routed a British Indian force at Maiwand and besieged Kandahar; in September Roberts hurried from Kabul to its relief and lifted the siege."
  },
  "battle:格奥克捷佩之战": {
   "old": "Siege of Geok Tepe",
   "mod": "Gökdepe, Turkmenistan",
   "yt": "December 1880 – January 1881",
   "sides": "Russia defeated the Tekke Turkmens",
-  "cmd": "Skobelev vs. the Tekke chiefs"
+  "cmd": "Skobelev vs. the Tekke chiefs",
+  "note": "Skobelev besieged Geok Tepe, the fortress of the Akhal Tekke, blew a breach in its walls and then massacred its defenders, soldiers and civilians alike, and Russia took the Akhal oasis."
  },
  "battle:马江海战": {
   "old": "Battle of Fuzhou",
   "mod": "Mawei, Fuzhou, Fujian",
   "yt": "August 1884",
   "sides": "France defeated Qing",
-  "cmd": "Courbet vs. Zhang Peilun and He Ruzhang"
+  "cmd": "Courbet vs. Zhang Peilun and He Ruzhang",
+  "note": "The French Far East Squadron entered the port of Mawei on the Min River. On 23 August it suddenly opened fire, sinking many ships of the Fujian Fleet within half an hour, and shelled and wrecked the Fuzhou Navy Yard."
  },
  "battle:淡水之战": {
   "old": "Battle of Danshui",
   "mod": "Tamsui, New Taipei, Taiwan",
   "yt": "October 1884",
   "sides": "Qing defeated France",
-  "cmd": "Sun Kaihua and Liu Mingchuan vs. Lespès"
+  "cmd": "Sun Kaihua and Liu Mingchuan vs. Lespès",
+  "note": "French troops landed at Huwei (Danshui) and were ambushed and driven back by the forces of the provincial military commander Sun Kaihua; France turned instead to blockading Taiwan."
  },
  "battle:镇南关之战": {
   "old": "Battle of Zhennan Pass",
   "mod": "Youyi Pass, Pingxiang, Guangxi",
   "yt": "March 1885",
   "sides": "Qing defeated France",
-  "cmd": "Feng Zicai vs. Négrier"
+  "cmd": "Feng Zicai vs. Négrier",
+  "note": "After breaking through Zhennan Pass the French fell back to hold Văn Uyên. Feng Zicai built a long wall at Guanqian'ai in front of the pass, and when the French attacked in several columns on 23 March, two days of fierce fighting ended in their heavy defeat; the Qing army followed up its victory by recovering Lạng Sơn. The Ferry cabinet in France fell as a result."
  },
  "battle:彭杰之战": {
   "old": "Panjdeh Incident",
   "mod": "Tagtabazar, Turkmenistan",
   "yt": "March 1885",
   "sides": "Russia defeated Afghanistan",
-  "cmd": "Komarov vs. the Afghan garrison"
+  "cmd": "Komarov vs. the Afghan garrison",
+  "note": "Russian troops routed the Afghan garrison in the Panjdeh oasis, and Britain and Russia came close to war; after the boundary was later demarcated, Panjdeh went to Russia."
  },
  "battle:北榄之战": {
   "old": "Paknam Incident",
   "mod": "Samut Prakan (Paknam), Thailand",
   "yt": "July 1893",
   "sides": "France defeated Siam",
-  "cmd": "French gunboats vs. the Siamese garrison"
+  "cmd": "French gunboats vs. the Siamese garrison",
+  "note": "French gunboats forced their way past the Paknam forts at the mouth of the Menam and sailed straight up to Bangkok, and Siam was forced to cede the Lao lands east of the Mekong."
  },
  "battle:丰岛海战": {
   "old": "Battle of Pungdo",
   "mod": "off Pungdo, Gyeonggi, South Korea",
   "yt": "July 1894",
   "sides": "Japan defeated Qing",
-  "cmd": "Tsuboi Kōzō vs. Fang Boqian"
+  "cmd": "Tsuboi Kōzō vs. Fang Boqian",
+  "note": "A Japanese squadron made a surprise attack on Beiyang ships off Pungdo, damaging the Jiyuan and sinking the Kowshing, a British merchant ship carrying troops, and the First Sino-Japanese War broke out."
  },
  "battle:平壤之战": {
   "old": "Battle of Pyongyang",
   "mod": "Pyongyang, North Korea",
   "yt": "September 1894",
   "sides": "Japan defeated Qing",
-  "cmd": "Nozu Michitsura vs. Ye Zhichao and Zuo Baogui"
+  "cmd": "Nozu Michitsura vs. Ye Zhichao and Zuo Baogui",
+  "note": "The Japanese army attacked Pyongyang in four columns. Zuo Baogui was killed at the Hyeonmu Gate, the commander-in-chief Ye Zhichao abandoned the city and fled north, and the Qing army fell back across the Yalu River."
  },
  "battle:黄海海战": {
   "old": "Battle of the Yalu River (1894)",
   "mod": "off Dalu Island, Donggang, Liaoning",
   "yt": "September 1894",
   "sides": "Japan defeated Qing",
-  "cmd": "Itō Sukeyuki vs. Ding Ruchang"
+  "cmd": "Itō Sukeyuki vs. Ding Ruchang",
+  "note": "On its way back from escort duty the Beiyang Fleet fought the Japanese Combined Fleet off Dadonggou for more than five hours. The Zhiyuan, the Jingyuan and other ships were sunk, and Deng Shichang died for his country; afterward the Beiyang Fleet avoided battle and stayed at Weihai."
  },
  "battle:旅顺之战（1894）": {
   "old": "Battle of Port Arthur (1894)",
   "mod": "Lüshunkou, Dalian, Liaoning",
   "yt": "November 1894",
   "sides": "Japan defeated Qing",
-  "cmd": "Ōyama Iwao vs. Jiang Guiti and Xu Bangdao"
+  "cmd": "Ōyama Iwao vs. Jiang Guiti and Xu Bangdao",
+  "note": "The Japanese army landed at Huayuankou and took Jinzhou and Dalian Bay; Gong Zhaoyu, director of the Port Arthur dockyard, had already fled. On 21 November the Japanese took Port Arthur and massacred its people for four days; about 20,000 were killed."
  },
  "battle:威海卫之战": {
   "old": "Battle of Weihaiwei",
   "mod": "Liugong Island, Weihai, Shandong",
   "yt": "January–February 1895",
   "sides": "Japan defeated Qing",
-  "cmd": "Ōyama Iwao and Itō Sukeyuki vs. Ding Ruchang"
+  "cmd": "Ōyama Iwao and Itō Sukeyuki vs. Ding Ruchang",
+  "note": "The Japanese army landed at Rongcheng and took the forts on the southern and northern shores at Weihai, then attacked Liugong Island from land and sea. The Beiyang Fleet was destroyed, and Ding Ruchang took poison."
  },
  "battle:马尼拉湾海战": {
   "old": "Battle of Manila Bay",
   "mod": "Manila Bay, Philippines",
   "yt": "May 1898",
   "sides": "United States defeated Spain",
-  "cmd": "Dewey vs. Montojo"
+  "cmd": "Dewey vs. Montojo",
+  "note": "In the Spanish–American War the US Asiatic Squadron sailed into Manila Bay and destroyed the Spanish fleet; in August American troops took Manila."
  },
  "battle:廊坊之战": {
   "old": "Battle of Langfang",
   "mod": "Langfang, Hebei",
   "yt": "June 1900",
   "sides": "Boxers and Qing defeated the Eight-Nation Alliance",
-  "cmd": "Dong Fuxiang and Nie Shicheng vs. Seymour"
+  "cmd": "Dong Fuxiang and Nie Shicheng vs. Seymour",
+  "note": "The British Vice Admiral Seymour set out by train from Tianjin for Beijing with an allied force of more than 2,000 men, but was blocked by the Boxers and Qing troops around Langfang and fell back to Tianjin."
  },
  "battle:大沽口之战（1900）": {
   "old": "Battle of the Dagu Forts (1900)",
   "mod": "Tanggu, Binhai, Tianjin",
   "yt": "June 1900",
   "sides": "Eight-Nation Alliance defeated Qing",
-  "cmd": "the Allied squadron vs. Luo Rongguang"
+  "cmd": "the Allied squadron vs. Luo Rongguang",
+  "note": "The allied squadron demanded the surrender of the Dagu Forts and was refused. Fighting began in the early hours of 17 June and the forts fell; Luo Rongguang, regional commander of Tianjin, died at his post. The Qing court then declared war on the powers."
  },
  "battle:天津之战（1900）": {
   "old": "Battle of Tianjin (1900)",
   "mod": "Tianjin",
   "yt": "June–July 1900",
   "sides": "Eight-Nation Alliance defeated Qing and the Boxers",
-  "cmd": "the Allied forces vs. Nie Shicheng and Yulu"
+  "cmd": "the Allied forces vs. Nie Shicheng and Yulu",
+  "note": "The allied forces fought fierce battles with the Qing army and the Boxers at Zizhulin, Balitai and elsewhere in Tianjin. Nie Shicheng was killed at Balitai, and on 14 July the city of Tianjin fell."
  },
  "battle:北京之战（1900）": {
   "old": "Battle of Beijing (1900)",
   "mod": "Beijing",
   "yt": "August 1900",
   "sides": "Eight-Nation Alliance defeated Qing",
-  "cmd": "Gaselee and Linevich vs. Dong Fuxiang"
+  "cmd": "Gaselee and Linevich vs. Dong Fuxiang",
+  "note": "The allied forces advanced north from Tianjin along the canal, broke into Beijing on 14 August and lifted the siege of the legations. The next day Empress Dowager Cixi fled, taking the Guangxu Emperor with her, and the allied troops burned, killed and looted in the city."
  },
  "battle:旅顺口之战（1904）": {
   "old": "Siege of Port Arthur (1904)",
   "mod": "Lüshunkou, Dalian, Liaoning",
   "yt": "February 1904 – January 1905",
   "sides": "Japan defeated Russia",
-  "cmd": "Nogi Maresuke vs. Stessel"
+  "cmd": "Nogi Maresuke vs. Stessel",
+  "note": "A Japanese squadron made a surprise attack on the harbor of Port Arthur, and the Russo-Japanese War broke out. Nogi Maresuke's army besieged the fortress of Port Arthur for five months; with tens of thousands killed and wounded, it took 203 Meter Hill in December, and in January 1905 the Russians surrendered."
  },
  "battle:奉天会战": {
   "old": "Battle of Mukden",
   "mod": "Shenyang, Liaoning",
   "yt": "February–March 1905",
   "sides": "Japan defeated Russia",
-  "cmd": "Ōyama Iwao vs. Kuropatkin"
+  "cmd": "Ōyama Iwao vs. Kuropatkin",
+  "note": "More than 600,000 Japanese and Russian troops fought a great battle south of Fengtian. The Russians fell back in defeat to Tieling and the Japanese occupied Fengtian. The battlefield lay on Chinese soil, and the local people suffered terribly."
  },
  "battle:对马海战": {
   "old": "Battle of Tsushima",
   "mod": "Tsushima Strait, Nagasaki, Japan",
   "yt": "May 1905",
   "sides": "Japan defeated Russia",
-  "cmd": "Tōgō Heihachirō vs. Rozhestvensky"
+  "cmd": "Tōgō Heihachirō vs. Rozhestvensky",
+  "note": "The Russian Second Pacific Squadron, which had come a very long way, was almost entirely destroyed by the Japanese Combined Fleet in the Tsushima Strait, and Russia was forced to seek peace."
  },
  "event:虎门销烟": {
   "old": "Destruction of opium at Humen",
   "mod": "Humen, Dongguan, Guangdong",
-  "yt": "June 1839"
+  "yt": "June 1839",
+  "note": "The imperial commissioner Lin Zexu confiscated more than 2.37 million jin of opium from British and American opium merchants and destroyed it in public on the beach at Humen, a task that took twenty-three days."
  },
  "event:南京条约": {
   "old": "Treaty of Nanjing",
   "mod": "Nanjing, Jiangsu",
-  "yt": "August 1842"
+  "yt": "August 1842",
+  "note": "On 29 August Qiying and Yilibu signed the Treaty of Nanjing with Pottinger aboard the British warship HMS Cornwallis, anchored in the river off Nanjing. It was the first of modern China's unequal treaties."
  },
  "event:金田起义": {
   "old": "Jintian Uprising",
   "mod": "Jintian, Guiping, Guangxi",
-  "yt": "January 1851"
+  "yt": "January 1851",
+  "note": "Hong Xiuquan, Yang Xiuqing and others led the God Worshippers in a rising at Jintian village in Guiping, proclaiming the Taiping Heavenly Kingdom. In September they took Yong'an, and in December they enfeoffed the kings."
  },
  "event:小刀会起义": {
   "old": "Small Swords Uprising",
   "mod": "Shanghai",
-  "yt": "September 1853"
+  "yt": "September 1853",
+  "note": "Liu Lichuan, leader of the Small Swords Society, an offshoot of the Heaven and Earth Society, rose in Shanghai, took the county town and killed the magistrate of Shanghai; he later declared allegiance to the Taiping Heavenly Kingdom. In February 1855 an attempt to break out failed."
  },
  "event:雉河集会盟": {
   "old": "Nian assembly at Zhiheji",
   "mod": "Guoyang, Anhui",
-  "yt": "1855"
+  "yt": "1855",
+  "note": "The Nian bands of northern Anhui assembled at Zhiheji and swore an alliance. They chose Zhang Lexing as leader of the alliance, with the title King Yong of Great Han, and set up a military system of five banners."
  },
  "event:铜瓦厢改道": {
   "old": "Yellow River changes course at Tongwaxiang",
   "mod": "Dongbatou, Lankao, Henan",
-  "yt": "August 1855"
+  "yt": "August 1855",
+  "note": "The Yellow River burst its banks at Tongwaxiang in Lanyang, took over the course of the Daqing River and entered the sea at Lijin, ending more than 700 years of flowing south through the Huai. Preoccupied with the Taiping armies, the Qing court let it flood unchecked for more than twenty years."
  },
  "event:天京事变": {
   "old": "Tianjing Incident",
   "mod": "Nanjing, Jiangsu",
-  "yt": "September–November 1856"
+  "yt": "September–November 1856",
+  "note": "Yang Xiuqing, the East King, forced the grant of the title \"Ten Thousand Years\". Acting on a secret edict of the Heavenly King, Wei Changhui, the North King, returned to the capital and killed Yang Xiuqing and more than 20,000 of his followers; in November Hong Xiuquan had Wei Changhui put to death. In 1857 Shi Dakai, the Wing King, left with his troops, and the Taiping Heavenly Kingdom passed from its height into decline."
  },
  "event:亚罗号事件": {
   "old": "Arrow Incident",
   "mod": "Guangzhou, Guangdong",
-  "yt": "October 1856"
+  "yt": "October 1856",
+  "note": "The Guangdong navy seized pirates aboard the lorcha Arrow on the Pearl River. Claiming that the British flag had been insulted, Britain bombarded Guangzhou in October, and the Second Opium War broke out."
  },
  "event:密拉特起义": {
   "old": "Meerut Uprising",
   "mod": "Meerut, Uttar Pradesh, India",
-  "yt": "May 1857"
+  "yt": "May 1857",
+  "note": "The sepoys at Meerut mutinied because the new cartridges were greased with beef and pork fat. They marched on Delhi and acclaimed the Mughal emperor Bahadur Shah II as their leader. The uprising spread rapidly across northern India and was suppressed by 1859."
  },
  "event:瑷珲条约": {
   "old": "Treaty of Aigun",
   "mod": "Aihui, Heihe, Heilongjiang",
-  "yt": "May 1858"
+  "yt": "May 1858",
+  "note": "Signed by Yishan, the Heilongjiang general, under duress from Muravyov, governor-general of Eastern Siberia. It ceded more than 600,000 square kilometers north of the Heilong River to Russia and placed the land east of the Ussuri under the joint administration of the two countries."
  },
  "event:天津条约": {
   "old": "Treaties of Tianjin",
   "mod": "Tianjin",
-  "yt": "June 1858"
+  "yt": "June 1858",
+  "note": "The Qing court concluded separate treaties with Russia, the United States, Britain and France. Foreign ministers were to reside in Beijing, and Niuzhuang, Dengzhou, Taiwan, Danshui, Chaozhou and Qiongzhou, together with Hankou, Jiujiang, Nanjing and Zhenjiang on the Yangtze, were opened as treaty ports. The trade regulations concluded afterward legalized the opium trade."
  },
  "event:咸丰帝出奔热河": {
   "old": "The Xianfeng Emperor flees to Rehe",
   "mod": "Chengde Mountain Resort, Hebei",
-  "yt": "September 1860"
+  "yt": "September 1860",
+  "note": "After the defeat at Baliqiao, the Xianfeng Emperor fled to the Mountain Resort at Rehe on the pretext of the \"autumn hunt\", leaving Prince Gong (Yixin) in Beijing to negotiate peace. He died at Rehe in August 1861."
  },
  "event:火烧圆明园": {
   "old": "Burning of the Old Summer Palace",
   "mod": "Yuanmingyuan, Haidian, Beijing",
-  "yt": "October 1860"
+  "yt": "October 1860",
+  "note": "The Anglo-French forces reached the northwestern outskirts of Beijing and from 6 October looted the Old Summer Palace; on 18 October the British plenipotentiary Elgin ordered it set on fire, and the blaze burned for three days."
  },
  "event:北京条约": {
   "old": "Conventions of Beijing",
   "mod": "Beijing",
-  "yt": "October–November 1860"
+  "yt": "October–November 1860",
+  "note": "Prince Gong (Yixin) concluded conventions with Britain and France, opening Tianjin as a treaty port, ceding part of Kowloon to Britain and paying each an indemnity of 8 million taels. In November he concluded a convention with Russia, ceding about 400,000 square kilometers east of the Ussuri to Russia."
  },
  "event:辛酉政变": {
   "old": "Xinyou Coup",
   "mod": "Beijing",
-  "yt": "November 1861"
+  "yt": "November 1861",
+  "note": "After the death of the Xianfeng Emperor, Empress Dowager Cixi joined with Prince Gong (Yixin) to arrest the eight regents and had Sushun executed. The two empresses dowager took charge of the government \"from behind the curtain\", and the era name was changed to Tongzhi."
  },
  "event:石达开兵败大渡河": {
   "old": "Shi Dakai's defeat at the Dadu River",
   "mod": "Anshunchang, Shimian, Sichuan",
-  "yt": "June 1863"
+  "yt": "June 1863",
+  "note": "Shi Dakai, the Wing King, fought his way to Zidadi on the Dadu River (today's Anshunchang). Blocked by the river and by the native chieftains, his whole army was destroyed, and Shi Dakai was put to death in Chengdu."
  },
  "event:库车起事": {
   "old": "Kucha Rising",
   "mod": "Kuqa, Xinjiang",
-  "yt": "June 1864"
+  "yt": "June 1864",
+  "note": "The Muslims of Kucha rose and killed Qing officials. Risings followed one after another at Ürümqi, Ili, Kashgar, Khotan and elsewhere, and Qing rule north and south of the Tian Shan all but collapsed."
  },
  "event:勘分西北界约记": {
   "old": "Protocol of Tarbagatai",
   "mod": "Tacheng, Xinjiang",
-  "yt": "October 1864"
+  "yt": "October 1864",
+  "note": "Citing the 1860 Convention of Beijing, Russia forced the Qing court to sign it at Tarbagatai, ceding about 440,000 square kilometers east and south of Lake Balkhash."
  },
  "event:阿古柏入侵": {
   "old": "Yakub Beg's invasion",
   "mod": "Kashgar, Xinjiang",
-  "yt": "January 1865"
+  "yt": "January 1865",
+  "note": "Yakub Beg, an officer of the Khanate of Kokand, entered Kashgar with Buzurg Khan, a descendant of the khojas. In 1867 he styled himself \"Badaulet Khan\" and set up the so-called \"Yettishar Khanate\" (Yakub Beg's regime); by 1870 he held southern Xinjiang and the eastern part of northern Xinjiang."
  },
  "event:明治维新": {
   "old": "Meiji Restoration",
   "mod": "Tokyo, Japan",
-  "yt": "1868"
+  "yt": "1868",
+  "note": "The Tokugawa shogunate returned power to the throne, and the Meiji Emperor proclaimed the restoration of imperial rule. The anti-shogunate side won the Boshin War, the capital moved to Tokyo in 1869, and the government carried out the abolition of the domains in favor of prefectures, the promotion of industry, and \"enrich the country, strengthen the army\"."
  },
  "event:天津教案": {
   "old": "Tianjin Massacre",
   "mod": "Tianjin",
-  "yt": "June 1870"
+  "yt": "June 1870",
+  "note": "Crowds gathered in Tianjin over rumors about the foundling home. The French consul Fontanier fired a gun and wounded someone, and was beaten to death; the crowd burned the churches and killed twenty foreigners. Zeng Guofan had twenty of the townspeople executed and sent an envoy to France to apologize."
  },
  "event:俄占伊犁": {
   "old": "Russian occupation of Ili",
   "mod": "Yining, Xinjiang",
-  "yt": "July 1871"
+  "yt": "July 1871",
+  "note": "On the pretext of \"recovering and holding it on the Qing's behalf\", Russia sent troops to occupy the Nine Cities of Ili, claiming that it would return them once the Qing had recovered Ürümqi and other places."
  },
  "event:牡丹社事件": {
   "old": "Japanese expedition to Taiwan (Mudan Incident)",
   "mod": "Mudan, Pingtung, Taiwan",
-  "yt": "May–December 1874"
+  "yt": "May–December 1874",
+  "note": "Using as a pretext the killing in Taiwan in 1871 of seafarers from the Ryukyu Kingdom, Japan sent troops to invade Taiwan. The Qing court sent Shen Baozhen to Taiwan to organize its defense; in the end the Qing paid 500,000 taels of silver and the Japanese troops withdrew."
  },
  "event:江华条约": {
   "old": "Treaty of Ganghwa",
   "mod": "Ganghwa, Incheon, South Korea",
-  "yt": "February 1876"
+  "yt": "February 1876",
+  "note": "Using the Un'yō Incident as a pretext, Japan forced Joseon to sign a treaty opening Busan and two other ports. The treaty declared Joseon an \"independent state\", denying the suzerain–vassal relationship between the Qing and Joseon; it marked the beginning of Japanese aggression against Joseon."
  },
  "event:烟台条约": {
   "old": "Yantai (Chefoo) Convention",
   "mod": "Yantai, Shandong",
-  "yt": "September 1876"
+  "yt": "September 1876",
+  "note": "Using the Margary Incident as a pretext, Britain forced Li Hongzhang to sign the Yantai (Chefoo) Convention. Yichang, Wuhu, Wenzhou and Beihai were opened as treaty ports, and Britain gained the right to send people into Tibet to \"explore routes\"."
  },
  "event:伊犁条约": {
   "old": "Treaty of Saint Petersburg (1881)",
   "mod": "Yining, Xinjiang",
-  "yt": "February 1881"
+  "yt": "February 1881",
+  "note": "Zeng Jize went to Russia and renegotiated the treaty signed by Chonghou. The Qing recovered the Tekes River valley in southern Ili but still ceded the land west of the Khorgos River, and paid an indemnity of 9 million rubles. The Qing took over Ili in March 1882."
  },
  "event:新疆建省": {
   "old": "Xinjiang becomes a province",
   "mod": "Ürümqi, Xinjiang",
-  "yt": "November 1884"
+  "yt": "November 1884",
+  "note": "The Qing court set up Xinjiang Province with Dihua as its capital and Liu Jintang as its first governor, and the lands north and south of the Tian Shan were brought under the system of departments and counties."
  },
  "event:甲申政变": {
   "old": "Gapsin Coup",
   "mod": "Seoul, South Korea",
-  "yt": "December 1884"
+  "yt": "December 1884",
+  "note": "Kim Ok-gyun and others of Joseon's Enlightenment Party staged a coup with the backing of the Japanese minister. The Qing troops stationed in Joseon entered the palace and put it down, and the coup collapsed after three days. In April 1885 China and Japan concluded the Tianjin Convention, agreeing to withdraw their troops at the same time."
  },
  "event:中法新约": {
   "old": "Treaty of Tianjin (1885)",
   "mod": "Tianjin",
-  "yt": "June 1885"
+  "yt": "June 1885",
+  "note": "Li Hongzhang concluded a treaty with the French minister Patenôtre, recognizing the French protectorate over Việt Nam and opening the border between China and Việt Nam to trade."
  },
  "event:台湾建省": {
   "old": "Taiwan becomes a province",
   "mod": "Taipei, Taiwan",
-  "yt": "October 1885"
+  "yt": "October 1885",
+  "note": "After the Sino-French War the Qing court set up Taiwan Province, with Liu Mingchuan as its first governor. He built railways and telegraph lines, opened up the mountains and pacified the indigenous peoples."
  },
  "event:马关条约": {
   "old": "Treaty of Shimonoseki",
   "mod": "Shimonoseki, Yamaguchi, Japan",
-  "yt": "April 1895"
+  "yt": "April 1895",
+  "note": "Signed by Li Hongzhang and Itō Hirobumi. The treaty recognized the \"full independence and autonomy\" of Joseon, ceded the Liaodong Peninsula, Taiwan and the Penghu Islands, imposed an indemnity of 200 million taels of silver, opened Shashi, Chongqing, Suzhou and Hangzhou as treaty ports, and allowed Japan to set up factories in the treaty ports."
  },
  "event:公车上书": {
   "old": "Petition of the Examination Candidates",
   "mod": "Beijing",
-  "yt": "May 1895"
+  "yt": "May 1895",
+  "note": "Kang Youwei joined with more than 1,300 provincial graduates in Beijing for the metropolitan examination in a joint petition to the throne, calling for rejection of the peace, moving the capital and reform."
  },
  "event:台湾民主国": {
   "old": "Republic of Formosa",
   "mod": "Taipei, Taiwan",
-  "yt": "May–October 1895"
+  "yt": "May–October 1895",
+  "note": "Opposing the cession of Taiwan, the gentry and people of Taiwan set up the \"Republic of Formosa\" with Tang Jingsong as president. After the Japanese landed, Tang Jingsong fled back to the mainland, while Liu Yongfu held out at Tainan until October."
  },
  "event:德占胶州湾": {
   "old": "German seizure of Jiaozhou Bay",
   "mod": "Qingdao, Shandong",
-  "yt": "November 1897"
+  "yt": "November 1897",
+  "note": "Two German missionaries were killed at Juye in Shandong. Using this as a pretext, Germany sent troops to seize Jiaozhou Bay, and in March 1898 it forced the Qing court to sign a lease treaty for a term of 99 years."
  },
  "event:戊戌变法": {
   "old": "Hundred Days' Reform",
   "mod": "Beijing",
-  "yt": "June–September 1898"
+  "yt": "June–September 1898",
+  "note": "The Guangxu Emperor issued an edict \"clearly establishing the state policy\", and over a little more than a hundred days decreed reforms such as abolishing the eight-legged essay, founding modern schools and cutting superfluous offices. On 21 September Empress Dowager Cixi staged a coup and confined the Guangxu Emperor on Yingtai; Tan Sitong and five others were executed."
  },
  "event:义和团围攻使馆": {
   "old": "Siege of the Legations",
   "mod": "Dongjiaominxiang, Beijing",
-  "yt": "June–August 1900"
+  "yt": "June–August 1900",
+  "note": "The Boxers and Qing troops besieged the legation quarter at Dongjiaominxiang and the Xishiku Church for nearly two months; the German minister von Ketteler was killed in the street."
  },
  "event:东南互保": {
   "old": "Mutual Protection of the Southeast",
   "mod": "Shanghai",
-  "yt": "June 1900"
+  "yt": "June 1900",
+  "note": "Liu Kunyi, governor-general of Liangjiang, Zhang Zhidong, governor-general of Huguang, Li Hongzhang, governor-general of Liangguang, and others refused to obey the edict declaring war. With Sheng Xuanhuai as intermediary, they agreed on mutual protection regulations with the foreign consuls in Shanghai, and the Yangtze valley and the southeastern provinces were spared the fighting."
  },
  "event:海兰泡惨案": {
   "old": "Blagoveshchensk Massacre",
   "mod": "Blagoveshchensk, Amur Oblast, Russia",
-  "yt": "July 1900"
+  "yt": "July 1900",
+  "note": "At Blagoveshchensk, Russian troops drove several thousand Chinese residents into the Heilong River to drown, then massacred the Sixty-Four Villages East of the River, and afterward sent columns to invade and occupy the three northeastern provinces."
  },
  "event:辛丑条约": {
   "old": "Boxer Protocol",
   "mod": "Beijing",
-  "yt": "September 1901"
+  "yt": "September 1901",
+  "note": "Signed by Yikuang and Li Hongzhang with eleven countries: Britain, the United States, Russia, Germany, Japan, Austria-Hungary, France, Italy, Spain, the Netherlands and Belgium. It imposed an indemnity of 450 million taels of silver, made Dongjiaominxiang the Legation Quarter, required the Dagu Forts to be demolished and allowed the powers to station troops along the railway from Beijing to Shanhaiguan."
  },
  "event:英军入拉萨": {
   "old": "British troops enter Lhasa",
   "mod": "Lhasa, Tibet",
-  "yt": "August–September 1904"
+  "yt": "August–September 1904",
+  "note": "Younghusband led British troops into Lhasa, and the Thirteenth Dalai Lama fled to Urga. In September Britain forced the local government of Tibet to sign the Treaty of Lhasa; the Qing amban refused to sign it."
  },
  "event:中国同盟会成立": {
   "old": "Founding of the Tongmenghui",
   "mod": "Tokyo, Japan",
-  "yt": "August 1905"
+  "yt": "August 1905",
+  "note": "Sun Yat-sen brought together the Revive China Society, the China Arise Society and other groups to found the Tongmenghui in Tokyo, with the program \"Expel the Tartars, restore China, establish a republic, equalize land rights\"."
  },
  "event:废科举": {
   "old": "Abolition of the imperial examinations",
   "mod": "Beijing",
-  "yt": "September 1905"
+  "yt": "September 1905",
+  "note": "Accepting a memorial from Yuan Shikai, Zhang Zhidong and others, the Qing court abolished the imperial examinations from 1906 and promoted new-style schools."
  },
  "event:乙巳条约": {
   "old": "Eulsa Treaty",
   "mod": "Seoul, South Korea",
-  "yt": "November 1905"
+  "yt": "November 1905",
+  "note": "Japan forced the Korean Empire to sign a protectorate treaty, took control of its foreign affairs and set up the Residency-General, with Itō Hirobumi as the first Resident-General."
  },
  "event:预备立宪": {
   "old": "Preparation for constitutional government",
   "mod": "Beijing",
-  "yt": "September 1906"
+  "yt": "September 1906",
+  "note": "The Qing court announced that it would \"emulate constitutional government\". In 1908 it issued the Outline of the Imperial Constitution, setting a nine-year period of preparation, and in 1909 the provincial assemblies met."
  },
  "event:赵尔丰经营川边": {
   "old": "Zhao Erfeng's administration of the Sichuan Frontier",
   "mod": "Batang, Sichuan",
-  "yt": "1906–1911"
+  "yt": "1906–1911",
+  "note": "The Qing court created the post of Sichuan–Yunnan frontier commissioner. Zhao Erfeng replaced native chieftaincies with regular officials at Batang, Litang and elsewhere, set up prefectures, departments and counties, and proposed the creation of Xikang Province."
  },
  "event:光绪帝、慈禧太后去世": {
   "old": "Deaths of the Guangxu Emperor and Empress Dowager Cixi",
   "mod": "Beijing",
-  "yt": "November 1908"
+  "yt": "November 1908",
+  "note": "The Guangxu Emperor died on 14 November and Empress Dowager Cixi the next day. The three-year-old Puyi came to the throne, with the era name Xuantong from the following year, and his father Zaifeng became prince regent."
  },
  "event:川军入拉萨": {
   "old": "Sichuan Army enters Lhasa",
   "mod": "Lhasa, Tibet",
-  "yt": "February 1910"
+  "yt": "February 1910",
+  "note": "Two thousand Sichuan troops, brought in at the request of the amban Lianyu, entered Lhasa, and the Thirteenth Dalai Lama fled to India."
  },
  "event:日本吞并朝鲜": {
   "old": "Japan annexes Korea",
   "mod": "Seoul, South Korea",
-  "yt": "August 1910"
+  "yt": "August 1910",
+  "note": "On 22 August Japan forced the Korean Empire to sign the Japan–Korea Annexation Treaty, which was promulgated on the 29th. Korea was reduced to a Japanese colony, and the Government-General of Korea was set up."
  },
  "route:英军北犯": {
   "old": "British advance north",
@@ -3351,7 +3794,8 @@
    "吴淞": "Wusong",
    "镇江": "Zhenjiang",
    "江宁": "Jiangning"
-  }
+  },
+  "note": "After Pottinger took up his post in August 1841, the British sailed north from Hong Kong and took Xiamen, Dinghai, Zhenhai and Ningbo in succession. In May 1842 they attacked Zhapu, in June they took Wusong and Shanghai, in July they sailed up the Yangtze and took Zhenjiang, and in August they reached Jiangning. The Qing court sued for peace."
  },
  "route:太平军进军天京": {
   "old": "Taiping march to Tianjing",
@@ -3371,7 +3815,8 @@
    "安庆": "Anqing",
    "芜湖": "Wuhu",
    "江宁": "Jiangning"
-  }
+  },
+  "note": "In January 1851 the Taipings rose at Jintian, and in September they took Yong'an. In April 1852 they broke out and marched north; failing to take Guilin after a siege, they entered Hunan by way of Quanzhou, besieged Changsha for more than eighty days and took Yuezhou in December. In January 1853 they took Wuchang; in February they abandoned it and sailed east down the Yangtze, taking Jiujiang, Anqing and Wuhu in succession, and in March they captured Jiangning."
  },
  "route:太平军北伐": {
   "old": "Taiping Northern Expedition",
@@ -3391,7 +3836,8 @@
    "冯官屯": "Fengguantun",
    "开封": "Kaifeng",
    "巩县": "Gongxian"
-  }
+  },
+  "note": "In May 1853 Lin Fengxiang and Li Kaifang set out from Yangzhou on the Northern Expedition with more than 20,000 men. Marching west through northern Anhui and eastern Henan, they failed to take Kaifeng, crossed the Yellow River around Gongxian in June, besieged Huaiqing without success, and went around through Shanxi into Zhili, reaching Jinghai and Duliu near Tianjin in October. Isolated and without support, they withdrew south in 1854; in 1855 Lin Fengxiang at Lianzhen and Li Kaifang at Fengguantun were defeated and captured one after the other, and the Northern Expedition army was destroyed."
  },
  "route:英法联军进京": {
   "old": "Anglo-French advance on Beijing",
@@ -3404,7 +3850,8 @@
    "张家湾": "Zhangjiawan",
    "八里桥": "Baliqiao",
    "北京": "Beijing"
-  }
+  },
+  "note": "In August more than 17,000 Anglo-French troops landed at Beitang, took the Dagu Forts from the flank and rear and occupied Tianjin. In September they advanced west and defeated Sengge Rinchen at Zhangjiawan and Baliqiao; in October they entered Beijing and burned down the Old Summer Palace."
  },
  "route:收复新疆": {
   "old": "Qing reconquest of Xinjiang",
@@ -3424,7 +3871,8 @@
    "叶尔羌": "Yarkand",
    "和阗": "Khotan",
    "济木萨": "Jimsar"
-  }
+  },
+  "note": "Zuo Zongtang directed operations from Suzhou on the principle of \"advance slowly, fight swiftly\". In 1876 Liu Jintang led the Hunan Army out beyond the pass, and in August he took Gumudi and recovered Ürümqi. In April 1877 he took Dabancheng and Turpan, and in May Yakub Beg died at Korla. In the autumn and winter the Qing army advanced west along the road south of the Tian Shan, taking Kashgar in December and Khotan in January 1878."
  },
  "route:八国联军进京": {
   "old": "Eight-Nation Alliance advance on Beijing",
@@ -3437,7 +3885,8 @@
    "杨村": "Yangcun",
    "通州": "Tongzhou",
    "北京": "Beijing"
-  }
+  },
+  "note": "In June the allied forces took the Dagu Forts, and on 14 July they stormed Tianjin. On 4 August about 20,000 allied troops advanced north along the North Canal, breaking through at Beicang and Yangcun; they occupied Tongzhou on the 12th and broke into Beijing on the 14th."
  },
  "route:英军侵藏": {
   "old": "British invasion of Tibet",
@@ -3451,7 +3900,8 @@
    "浪卡子": "Nangartse",
    "曲水": "Chushul",
    "拉萨": "Lhasa"
-  }
+  },
+  "note": "Younghusband and Macdonald led more than 3,000 British Indian troops from Sikkim into Tibet over the Jelep La. In March 1904 they massacred Tibetan troops at Chumik Shenko, in April they reached Gyantse, in July they stormed the Gyantse Dzong, and on 3 August they entered Lhasa."
  },
  "conc:香港岛": {
   "old": "Hong Kong Island",
@@ -3621,7 +4071,7 @@
  "conc:江孜商务代表处": {
   "old": "British Trade Agency, Gyantse",
   "mod": "Gyantse, Tibet",
-  "note": "After British forces invaded Lhasa in 1904, a trade agency with a guard was set up at Gyangze under the Treaty of Lhasa, and Yadong was also opened as a trading post; after India's independence in August 1947, India took them over."
+  "note": "After British forces invaded Lhasa in 1904, a trade agency with a guard was set up at Gyantse under the Treaty of Lhasa, and Yadong was also opened as a trading post; after India's independence in August 1947, India took them over."
  },
  "conc:牯岭": {
   "old": "Guling",
@@ -3640,15 +4090,18 @@
  },
  "conc:上海英租界": {
   "old": "British Settlement, Shanghai",
-  "mod": "the Bund, Huangpu, Shanghai"
+  "mod": "the Bund, Huangpu, Shanghai",
+  "note": "In November 1845 the Shanghai daotai and the British consul agreed on the Shanghai Land Regulations, marking out a British settlement north of the Yangjingbang and south of Lijiachang; it was enlarged in 1848. In 1863 it merged with the American Settlement to form the International Settlement."
  },
  "conc:上海美租界": {
   "old": "American Settlement, Shanghai",
-  "mod": "Hongkou, Shanghai"
+  "mod": "Hongkou, Shanghai",
+  "note": "In 1848 the American Episcopal Church built a church in Hongkou, and the area gradually became an American settlement. Its boundaries were formally drawn in 1863, and it soon merged with the British Settlement to form the International Settlement."
  },
  "conc:旅大租地（俄）": {
   "old": "Port Arthur and Dalny Leased Territory (Russian)",
-  "mod": "Dalian, Liaoning"
+  "mod": "Dalian, Liaoning",
+  "note": "In March 1898 Russia forcibly leased Port Arthur, Dalian Bay and the adjacent waters for a term of 25 years. It set up the Kwantung Leased Territory, made Port Arthur a naval base and built the commercial port of Dalny (Dalian). After the Russo-Japanese War the lease was transferred to Japan in 1905."
  },
  "rail:京汉铁路": {
   "old": "Beijing–Hankou Railway",
@@ -3772,117 +4225,140 @@
  },
  "rail:吴淞铁路": {
   "old": "Woosung Road (Shanghai–Wusong Railway)",
-  "mod": "Shanghai – Wusong (dismantled)"
+  "mod": "Shanghai – Wusong (dismantled)",
+  "note": "China's first commercial railway, built without permission by the British firm Jardine, Matheson & Co.; it opened in July 1876. The Qing court bought it back for 285,000 taels, and it was dismantled in October 1877."
  },
  "rail:唐胥铁路": {
   "old": "Tangshan–Xugezhuang Railway",
-  "mod": "Tangshan – Xugezhuang, Fengnan, Hebei"
+  "mod": "Tangshan – Xugezhuang, Fengnan, Hebei",
+  "note": "Built by the Kaiping Mining Bureau to carry coal, it opened in November 1881, the first standard-gauge railway built by China itself. It was extended to Lutai in 1887 and to Tianjin in August 1888."
  },
  "rail:津榆铁路": {
   "old": "Tianjin–Yuguan Railway",
-  "mod": "Tianjin – Tangshan – Shanhaiguan, Qinhuangdao, Hebei"
+  "mod": "Tianjin – Tangshan – Shanhaiguan, Qinhuangdao, Hebei",
+  "note": "The Tangshan–Xugezhuang Railway was extended section by section, reaching Tianjin in 1888, Guye in 1890, Luanzhou in 1892 and Shanhaiguan in 1894, and was called the Tianjin–Yuguan Railway. It was then extended beyond the pass, reaching Fengtian in 1907, and called the Beijing–Fengtian Railway."
  },
  "rail:津卢铁路": {
   "old": "Tianjin–Lugou Bridge Railway",
-  "mod": "Tianjin – Fengtai, Beijing"
+  "mod": "Tianjin – Fengtai, Beijing",
+  "note": "Opened in 1897; the next year it was extended to Majiapu outside the Yongding Gate of Beijing, and in 1901 it was carried in to the Zhengyang Gate. It was later combined with the Tianjin–Yuguan Railway to form the Beijing–Fengtian Railway."
  },
  "rail:外里海铁路": {
   "old": "Transcaspian Railway",
-  "mod": "Uzun-Ada (abandoned) – Ashgabat – Mary, Turkmenistan – Samarkand, Uzbekistan"
+  "mod": "Uzun-Ada (abandoned) – Ashgabat – Mary, Turkmenistan – Samarkand, Uzbekistan",
+  "note": "A military railway built by Russia to conquer the Turkomans. Work began on the east shore of the Caspian in 1880; it reached Ashkhabad in 1885 and Samarkand in May 1888. In 1896 its starting point was moved to Krasnovodsk; it was extended to Tashkent in 1899 and linked with the Orenburg–Tashkent Railway in 1906."
  },
  "capital:西贡（法属）": {
-  "old": "Saigon (French)",
-  "mod": "Ho Chi Minh City, Vietnam"
+  "old": "Sài Gòn (French)",
+  "mod": "Ho Chi Minh City, Vietnam",
+  "note": "French forces took Gia Định (Sài Gòn) in February 1859; it was ceded under the First Treaty of Sài Gòn in June 1862 and was afterwards the capital of French Cochinchina. In 1887–1902 it was also the capital of the Union of French Indochina (in 1902 the governor-general's seat moved to Hà Nội)."
  },
  "capital:仰光（英属）": {
   "old": "Rangoon (British)",
-  "mod": "Yangon, Myanmar"
+  "mod": "Yangon, Myanmar",
+  "note": "British forces took Rangoon in the Second Anglo-Burmese War of 1852, and in December Britain proclaimed the annexation of Pegu, with Rangoon as its seat of government. In 1862 Arakan, Tenasserim and Pegu were combined into the Province of British Burma, with Rangoon as its capital; from 1886 it was the capital of all Burma."
  },
  "capital:新加坡（英属）": {
   "old": "Singapore (British)",
-  "mod": "Singapore"
+  "mod": "Singapore",
+  "note": "In 1819 Raffles opened Singapore as a port. In 1826 Penang, Malacca and Singapore were combined into the Straits Settlements; the capital moved from Penang to Singapore in 1832, and in 1867 they became a British crown colony."
  },
  "capital:台北（日据）": {
   "old": "Taipei (Japanese occupation)",
-  "mod": "Taipei, Taiwan"
+  "mod": "Taipei, Taiwan",
+  "note": "In June 1895 Japan set up the Government-General of Taiwan at Taipei, which was thereafter the center of Japanese colonial rule in Taiwan."
  },
  "battle:吴淞之战": {
   "old": "Battle of Wusong",
   "mod": "Wusong, Baoshan, Shanghai",
   "yt": "June 1842",
   "sides": "Britain defeated Qing",
-  "cmd": "Parker and Gough vs. Chen Huacheng and Niu Jian"
+  "cmd": "Parker and Gough vs. Chen Huacheng and Niu Jian",
+  "note": "The British attacked the mouth of the Wusong. Chen Huacheng, provincial military commander of Jiangnan, held the West Battery with his men and died fighting; Niu Jian, governor-general of Liangjiang, abandoned the city and fled, and the British went on to occupy Baoshan and Shanghai."
  },
  "battle:破江南大营（1860）": {
   "old": "Rout of the Jiangnan Grand Camp (1860)",
   "mod": "Xiaolingwei, Nanjing, Jiangsu",
   "yt": "May 1860",
   "sides": "Taiping defeated Qing",
-  "cmd": "Li Xiucheng and Chen Yucheng vs. He Chun and Zhang Guoliang"
+  "cmd": "Li Xiucheng and Chen Yucheng vs. He Chun and Zhang Guoliang",
+  "note": "Li Xiucheng made a surprise attack on Hangzhou, luring the Jiangnan Grand Camp into sending troops to its relief; he then swiftly turned back and, together with Chen Yucheng and others, broke the Jiangnan Grand Camp again. The imperial commissioner He Chun and his deputy Zhang Guoliang were both defeated and died, and the Taipings followed up their victory by taking Changzhou and Suzhou to the east."
  },
  "battle:隆吐山之战": {
   "old": "Battle of Lingtu",
   "mod": "Lingtu, Sikkim, India (or Yadong, Tibet)",
   "yt": "March 1888",
   "sides": "Britain defeated Tibet",
-  "cmd": "Graham vs. the Tibetan garrison"
+  "cmd": "Graham vs. the Tibetan garrison",
+  "note": "In 1886 the Tibetan authorities set up a post at Lingtu on the Tibet–Sikkim border to guard against the British. Britain called this a \"border violation\" and in March 1888 sent troops to attack; the Tibetan troops resisted with stones, swords and spears, and homemade guns but were defeated and fell back to Yadong. This was Britain's first war of invasion against Tibet. In 1890 the Qing court and Britain signed the Sino-British Convention relating to Sikkim and Tibet, which recognized Sikkim as a British protectorate and placed Lingtu within Sikkim."
  },
  "battle:江孜保卫战": {
-  "old": "Defence of Gyantse",
+  "old": "Defense of Gyantse",
   "mod": "Gyantse, Shigatse, Tibet",
   "yt": "April–July 1904",
   "sides": "Britain defeated Tibet",
-  "cmd": "Younghusband and Macdonald vs. the Gyantse garrison"
+  "cmd": "Younghusband and Macdonald vs. the Gyantse garrison",
+  "note": "The British invaded Tibet and in March massacred Tibetan troops at Chumik Shenko. The soldiers and people of Gyantse held the Dzong and resisted for three months; in July the Dzong fell, and the British pushed on toward Lhasa."
  },
  "event:三元里抗英": {
   "old": "Sanyuanli resistance against the British",
   "mod": "Sanyuanli, Guangzhou, Guangdong",
-  "yt": "May 1841"
+  "yt": "May 1841",
+  "note": "British troops harassed and plundered the area around Sanyuanli in the northern outskirts of Guangzhou. On 30 May the local villagers, joined by the people of 103 neighboring villages and rallying under a three-star banner, surrounded the British troops at Niulangang, and the next day they surrounded the Sifang Fort. Yu Baochun, prefect of Guangzhou, stepped in to lift the siege, and the British withdrew."
  },
  "event:森巴战争": {
   "old": "Dogra–Tibetan War",
   "mod": "Burang, Ngari, Tibet",
-  "yt": "May–December 1841"
+  "yt": "May–December 1841",
+  "note": "Zorawar Singh, a general of the Dogras of Jammu (called Singpa by the Tibetans), led an army from Ladakh into Ngari and occupied Gartok and Burang. In winter the Tibetan army counterattacked, and in December it killed Zorawar Singh at Toyo. In September 1842 the two sides concluded a treaty keeping the old border."
  },
  "event:望厦条约、黄埔条约": {
   "old": "Treaties of Wangxia and Whampoa",
   "mod": "Wangxia, Macao",
-  "yt": "July–October 1844"
+  "yt": "July–October 1844",
+  "note": "In 1843 Britain forced the Qing court to accept the General Regulations of Trade for the Five Ports and the Treaty of Humen (Bogue), gaining consular jurisdiction, unilateral most-favored-nation treatment and the right to lease land and build houses in the treaty ports. In July 1844 the United States forced the Qing to sign the Treaty of Wangxia, and in October France forced the Treaty of Whampoa on it at Whampoa (Huangpu); both gained the same privileges and extended consular jurisdiction further."
  },
  "event:佩里叩关": {
   "old": "Perry's expedition to Japan",
   "mod": "Uraga, Yokosuka, Kanagawa, Japan",
-  "yt": "July 1853"
+  "yt": "July 1853",
+  "note": "Commodore Perry of the US Navy led a squadron into Edo Bay at Uraga and pressed Japan by force of arms to open the country. In March 1854 the Japan–US Treaty of Peace and Amity (Convention of Kanagawa) was signed, opening the two ports of Shimoda and Hakodate, and Japan's system of national seclusion collapsed."
  },
  "event:丁戊奇荒": {
   "old": "Great North China Famine",
   "mod": "Taiyuan, Shanxi",
-  "yt": "1876–1879"
+  "yt": "1876–1879",
+  "note": "Five provinces of north China, Shanxi, Henan, Shaanxi, Zhili and Shandong, suffered severe drought year after year, worst in Guangxu 3 (dingchou) and Guangxu 4 (wuyin). About 10 million people starved to death; Shanxi and Henan suffered most."
  },
  "event:壬午兵变": {
   "old": "Imo Mutiny",
   "mod": "Seoul, South Korea",
-  "yt": "July 1882"
+  "yt": "July 1882",
+  "note": "Joseon soldiers in Hanseong mutinied over arrears of pay and attacked the Japanese legation, and the Daewongun returned to power. The Qing court sent Wu Changqing with an army into Joseon to put down the mutiny; he seized the Daewongun and sent him to live under detention at Baoding. Japan forced Joseon to sign the Treaty of Chemulpo and gained the right to station troops there."
  },
  "event:萍浏醴起义": {
   "old": "Pingliuli Uprising",
   "mod": "Pingxiang, Jiangxi",
-  "yt": "December 1906"
+  "yt": "December 1906",
+  "note": "Liu Daoyi, Cai Shaonan and other members of the Tongmenghui joined with the Hongjiang Society to launch a rising at Pingxiang, Liuyang and Liling. It grew to 30,000 men but was soon crushed by Qing troops. It was the first large-scale armed rising after the founding of the Tongmenghui."
  },
  "event:东三省建省": {
   "old": "The three northeastern provinces established",
   "mod": "Shenyang, Liaoning",
-  "yt": "April 1907"
+  "yt": "April 1907",
+  "note": "The Qing court abolished the three generals of Shengjing (Mukden), Jilin and Heilongjiang and created instead a governor-general of the three northeastern provinces and governors of the three provinces of Fengtian, Jilin and Heilongjiang. Xu Shichang was the first governor-general, and the northeast came under the provincial system."
  },
  "event:镇南关起义": {
   "old": "Zhennan Pass Uprising",
   "mod": "Youyi Pass, Pingxiang, Guangxi",
-  "yt": "December 1907"
+  "yt": "December 1907",
+  "note": "Directed by Sun Yat-sen and Huang Xing, revolutionaries allied with secret societies seized the forts on Youfu Hill at Zhennan Pass. Sun Yat-sen came to the front line in person and fired a cannon; after holding out for seven days and nights they withdrew into Việt Nam."
  },
  "event:图们江中韩界务条款": {
   "old": "Tumen River Boundary Agreement (1909)",
   "mod": "Yanji, Jilin",
-  "yt": "September 1909"
+  "yt": "September 1909",
+  "note": "Using the \"Jiandao question\" as a pretext, Japan coveted Yanbian. After negotiations China and Japan concluded the Tumen River Boundary Agreement: Japan recognized the Tumen River as the boundary between China and Korea and Yanbian as Chinese territory, while the Qing court allowed Japan to open trading posts and set up consulates at Longjingcun and other places, and to extend the Jilin–Changchun Railway to Hoeryeong."
  },
  "route:两宫西逃": {
   "old": "Flight of the court to Xi'an",
@@ -3897,7 +4373,8 @@
    "平阳": "Pingyang",
    "潼关": "Tong Pass",
    "西安": "Xi'an"
-  }
+  },
+  "note": "On 15 August, the day after the allied forces broke into Beijing, Empress Dowager Cixi fled west through the Desheng Gate, taking the Guangxu Emperor with her. Traveling by way of Huailai, Xuanhua and Datong, they reached Taiyuan in September and Xi'an on 26 October. In October 1901 the court left Xi'an to return, and it arrived back in Beijing in January 1902."
  },
  "conc:卡来卡尔": {
   "old": "Karikal",
@@ -3936,7 +4413,8 @@
  },
  "conc:澳门（葡人租居）": {
   "old": "Macao (Portuguese lease)",
-  "mod": "Macao"
+  "mod": "Macao",
+  "note": "In the Jiajing era of the Ming the Portuguese, on the pretext of drying their goods, rented land at Macao and settled there, paying an annual ground rent in silver; sovereignty remained with China, and Macao was administered by Xiangshan County. In 1849 the governor of Macao, Amaral, expelled the Qing officials and stopped paying the rent. In December 1887 the Qing court was forced to sign the Sino-Portuguese Treaty of Amity and Commerce, recognizing Portugal's \"perpetual occupation and government\" of Macao."
  },
  "rail:京奉铁路": {
   "old": "Beijing–Fengtian Railway",
@@ -3950,42 +4428,51 @@
  },
  "rail:津唐铁路": {
   "old": "Tianjin–Tangshan Railway",
-  "mod": "Tianjin – Tangshan, Hebei"
+  "mod": "Tianjin – Tangshan, Hebei",
+  "note": "The Tangshan–Xugezhuang Railway was extended to Lutai in 1887, reached Dagu in March 1888 and Tianjin in August, and was then called the Tianjin–Tangshan Railway. In 1894 it was carried on to Shanhaiguan and renamed the Tianjin–Yuguan Railway."
  },
  "rail:关外铁路（山海关—中后所）": {
   "old": "Guanwai Railway (Shanhaiguan–Zhonghousuo)",
-  "mod": "Shanhaiguan, Qinhuangdao, Hebei – Suizhong, Liaoning"
+  "mod": "Shanhaiguan, Qinhuangdao, Hebei – Suizhong, Liaoning",
+  "note": "The Tianjin–Yuguan Railway was extended northeast beyond Shanhaiguan, reaching Zhonghousuo (today's Suizhong) in 1896."
  },
  "rail:关外铁路（山海关—沟帮子）": {
   "old": "Guanwai Railway (Shanhaiguan–Goubangzi)",
-  "mod": "Shanhaiguan, Qinhuangdao, Hebei – Jinzhou – Goubangzi, Beizhen, Liaoning"
+  "mod": "Shanhaiguan, Qinhuangdao, Hebei – Jinzhou – Goubangzi, Beizhen, Liaoning",
+  "note": "Construction of the Guanwai Railway continued with British loans, reaching Jinzhou and Goubangzi in 1899. When Russian forces invaded and occupied the three northeastern provinces in 1900, the section beyond the pass was held by the Russian army for a time; it was handed back in 1902, and in 1907 it was merged into the Beijing–Fengtian Railway."
  },
  "rail:营口支线": {
   "old": "Yingkou Branch",
-  "mod": "Goubangzi, Beizhen – Yingkou, Liaoning"
+  "mod": "Goubangzi, Beizhen – Yingkou, Liaoning",
+  "note": "The Guanwai Railway was extended south from Goubangzi to Yingkou (Hebei Station on the north bank of the Liao River) and opened in June 1900; from 1907 it was the Yingkou branch of the Beijing–Fengtian Railway."
  },
  "rail:关外铁路（沟帮子—新民）": {
   "old": "Guanwai Railway (Goubangzi–Xinmin)",
-  "mod": "Goubangzi, Beizhen – Xinmin, Liaoning"
+  "mod": "Goubangzi, Beizhen – Xinmin, Liaoning",
+  "note": "Because of the Russo-Japanese War, the Guanwai Railway was extended only as far as Xinmin in 1904. The section from Xinmin to Fengtian was a light railway built by the Japanese army during the war; in 1907 the Qing court bought it back and rebuilt it, and the whole line was renamed the Beijing–Fengtian Railway."
  },
  "rail:台湾铁路（基隆—新竹）": {
-  "old": "Taiwan Railway (Keelung–Hsinchu)",
-  "mod": "Keelung – Taipei – Hsinchu, Taiwan"
+  "old": "Taiwan Railway (Jilong–Hsinchu)",
+  "mod": "Keelung – Taipei – Hsinchu, Taiwan",
+  "note": "Built under the direction of Liu Mingchuan, governor of Taiwan: the line from Jilong to Taipei opened in 1891 and was extended to Hsinchu in 1893, one of the early railways built and run by China itself. After Japan seized Taiwan in 1895 it took over and rebuilt the line, which was merged into the Taiwan Western Trunk Line in 1908."
  },
  "rail:外里海铁路（里海—阿什哈巴德）": {
-  "old": "Transcaspian Railway (Caspian–Ashgabat)",
-  "mod": "Uzun-Ada (abandoned), Balkan – Ashgabat, Turkmenistan"
+  "old": "Transcaspian Railway (Caspian–Ashkhabad)",
+  "mod": "Uzun-Ada (abandoned), Balkan – Ashgabat, Turkmenistan",
+  "note": "A military railway built by Russia to conquer the Turkomans. Work began in 1880 at Mikhailovsk on the east shore of the Caspian; it reached Kizil Arvat in 1881 and Ashkhabad in December 1885. Its starting point was later moved to Uzun-Ada."
  },
  "rail:外里海铁路（撒马尔罕—塔什干）": {
   "old": "Transcaspian Railway (Samarkand–Tashkent)",
-  "mod": "Samarkand – Tashkent, Uzbekistan"
+  "mod": "Samarkand – Tashkent, Uzbekistan",
+  "note": "The Transcaspian Railway was extended northeast from Samarkand, reaching Tashkent in 1899, with a branch to Andijan. In 1906 it was linked with the Orenburg–Tashkent Railway, and the whole was called the Central Asian Railway."
  },
  "battle:纸桥之战（1883）": {
   "old": "Battle of Paper Bridge (1883)",
   "mod": "Cầu Giấy, Hà Nội, Việt Nam",
   "yt": "May 1883",
   "sides": "the Black Flag Army defeated France",
-  "cmd": "Liu Yongfu vs. Rivière"
+  "cmd": "Liu Yongfu vs. Rivière",
+  "note": "After occupying Hà Nội the French expanded outward. Liu Yongfu led the Black Flag Army in an ambush at Paper Bridge west of Hà Nội and killed the French commander Rivière. France promptly sent reinforcements and in August forced Việt Nam to sign the first Treaty of Huế."
  },
  "conc:上海英美租界（公共租界）": {
   "old": "Anglo-American Settlement, Shanghai (International Settlement)",
@@ -3994,6 +4481,7 @@
  },
  "rail:外里海铁路（克拉斯诺沃茨克段）": {
   "old": "Transcaspian Railway (Krasnovodsk section)",
-  "mod": "Türkmenbaşy – Uzun-Ada (abandoned), Turkmenistan"
+  "mod": "Türkmenbaşy – Uzun-Ada (abandoned), Turkmenistan",
+  "note": "In 1894–1896 the Transcaspian Railway was extended from around Uzun-Ada to Krasnovodsk, which became its starting point; Uzun-Ada was abandoned soon afterwards."
  }
 }

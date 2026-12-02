@@ -1467,7 +1467,7 @@
 {"id":"西贡","kind":"place","zh":"西贡","en":"Sài Gòn"}
 {"id":"西贡","kind":"place","zh":"嘉定（阮主）","en":"Gia Định (Nguyễn lords)"}
 {"id":"西贡","kind":"place","zh":"嘉定（阮福映）","en":"Gia Định (Nguyễn Ánh)"}
-{"id":"西贡","kind":"place","zh":"西贡（法属）","en":"Saigon (French)"}
+{"id":"西贡","kind":"place","zh":"西贡（法属）","en":"Sài Gòn (French)"}
 {"id":"西贡","kind":"place","zh":"嘉定","en":"Gia Định"}
 {"id":"沔阳","kind":"place","zh":"沔阳","en":"Mianyang"}
 {"id":"贵阳","kind":"place","zh":"贵阳","en":"Guiyang"}
@@ -4709,6 +4709,7 @@
 {"id":"坦焦尔","kind":"polity","zh":"坦焦尔","en":"Thanjavur"}
 {"id":"埃及","kind":"polity","zh":"埃及（穆罕默德·阿里）","en":"Egypt (Muhammad Ali)"}
 {"id":"埃及","kind":"polity","zh":"埃及","en":"Egypt"}
+{"id":"塔什干","kind":"polity","zh":"塔什干","en":"Tashkent"}
 {"id":"塞浦路斯","kind":"polity","zh":"塞浦路斯","en":"Cyprus"}
 {"id":"夔东十三家","kind":"polity","zh":"夔东十三家","en":"Thirteen Kuidong Bands"}
 {"id":"外高加索诸汗国","kind":"polity","zh":"外高加索诸汗国","en":"Transcaucasian khanates"}

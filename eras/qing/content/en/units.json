@@ -1,744 +1,963 @@
 {
  "明": {
-  "n": "Ming"
+  "n": "Ming",
+  "note": "In the 3rd month of 1644 the Chongzhen Emperor hanged himself, and in the 5th month Zhu Yousong, Prince of Fu, took the throne at Nanjing, with the era name Hongguang from the following year; historians call this the Southern Ming. In the 5th month of 1645 the Qing army entered Nanjing and the Hongguang Emperor was captured. In the intercalary 6th month Zhu Yujian, Prince of Tang, took the throne at Fuzhou (Longwu), and in the 7th month Zhu Yihai, Prince of Lu, became regent at Shaoxing. In the 8th month of 1646 the Longwu Emperor died at Tingzhou, and in the 11th month Zhu Youlang, Prince of Gui, took the throne at Zhaoqing (Yongli). He fought his way across Guangdong, Guangxi, Yunnan and Guizhou, entered Burma in 1659, and in the 4th month of 1662 was put to death by Wu Sangui at Kunming; the Southern Ming came to an end."
  },
  "奥斯曼": {
-  "n": "Ottomans"
+  "n": "Ottomans",
+  "note": "The Ottoman Empire, spanning Asia, Europe and Africa, with its capital at Istanbul (Constantinople). From the mid-17th century the Köprülü family held power; after the failed siege of Vienna in 1683 and the Treaty of Karlowitz in 1699 the empire went over to the defensive in Europe. In Asia it held Anatolia, Syria, Mesopotamia and the Hejaz; in 1723–1736 it occupied northwestern Iran for a time, and from 1747 Iraq was ruled by hereditary Mamluk pashas. The map shows only the Asian part. In 1803–1813 the Hejaz was held by the Saudis, after which it was recovered by Muhammad Ali, governor of Egypt. The Tanzimat reforms began in 1839; in 1871 the Ottomans took Asir and Hasa; after the Russo-Turkish War of 1877–1878 they ceded Kars, Ardahan and Batum to Russia, and Britain acquired Cyprus; in 1908 came the Young Turk Revolution."
  },
  "格鲁吉亚": {
   "n": "Kingdom of Georgia",
-  "s": "Georgia"
+  "s": "Georgia",
+  "note": "On the map this is the western Georgian kingdom of Imereti, with its capital at Kutaisi, which from the 16th century was repeatedly an Ottoman vassal. It came under Russian protection in 1804 (hatched) and was annexed by Russia in 1810. For Kartli and Kakheti in eastern Georgia, see \"Kingdom of Kartli–Kakheti\"."
  },
  "毗奢耶那伽罗": {
-  "n": "Vijayanagara"
+  "n": "Vijayanagara",
+  "note": "The Hindu empire of southern India, which declined after the Battle of Talikota in 1565. Its last ruler, Sriranga III, was repeatedly defeated by Bijapur and Golconda in the 1640s; the nayakas in the provinces made themselves independent, and the empire fell apart between 1646 and 1652."
  },
  "俱蓝": {
   "n": "Kollam (Venad)",
-  "s": "Kollam"
+  "s": "Kollam",
+  "note": "The kingdom of Venad (Quilon) at the southwestern tip of India. Between 1729 and 1758 Marthanda Varma annexed the neighboring states and built up the kingdom of Travancore, defeating the Dutch at Colachel in 1741. In 1795 it concluded a treaty with Britain, and thereafter it was under British protection."
  },
  "泥婆罗": {
-  "n": "Nepal"
+  "n": "Nepal",
+  "note": "The Newar states of the Kathmandu Valley (the three kingdoms of Kathmandu, Patan and Bhaktapur, which had split off from the Malla dynasty), known for their Buddhist and Hindu art and their trade with Tibet. Destroyed by Gorkha in 1768–1769."
  },
  "日本": {
-  "n": "Japan"
+  "n": "Japan",
+  "note": "Japan in the period of the Edo (Tokugawa) shogunate, with its capital at Kyoto and the shogunate at Edo. From the 1630s the country was closed, with only Chinese and Dutch ships allowed to trade at Nagasaki; the Tsushima domain handled relations with Joseon, the Satsuma domain controlled Ryukyu, and the Matsumae domain administered Ezo. As Russian ships came south at the end of the 18th century, the shogunate took East Ezo under its direct rule in 1799 and West Ezo in 1807 (returned to the Matsumae domain in 1821), and in 1798 it set up a boundary marker on Etorofu. Perry's American squadron arrived in 1853, and the next year Japan opened the country. The Meiji Restoration came in 1868; the capital moved to Tokyo in 1869, and in 1871 the domains were abolished and prefectures set up. Japan sent troops to Taiwan in 1874; in 1875 it concluded a treaty with Russia, giving up Sakhalin in exchange for the Kuril Islands; and in 1879 it annexed Ryukyu. Victorious in the First Sino-Japanese War, it took Taiwan and Penghu in 1895; victorious in the Russo-Japanese War, it gained the Port Arthur and Dalny Leased Territory and southern Sakhalin in 1905; and in 1910 it annexed Korea."
  },
  "大越": {
   "n": "Đại Việt (Jiaozhi)",
-  "s": "Đại Việt"
+  "s": "Đại Việt",
+  "note": "Đại Việt under the Later Lê dynasty, with real power in the hands of the Trịnh lords in the north (the Trịnh's hereditary princely government), who confronted the Nguyễn lords in the south; the two sides fought seven times between 1627 and 1672. In 1677 the Trịnh destroyed the remnants of the Mạc holding out at Cao Bằng. After the Tây Sơn brothers rose in 1771, the Trịnh lords took Phú Xuân in the south in 1774; in 1786 Nguyễn Huệ marched north and destroyed the Trịnh lords, and in 1789 Emperor Lê Chiêu Thống fled north with the Qing army, and the Later Lê came to an end."
  },
  "占城": {
-  "n": "Champa"
+  "n": "Champa",
+  "note": "What remained of Champa, with its capital at Panduranga (Phan Rang). It lost Khánh Hòa in 1653; in 1693–1694 it was crushed by the Nguyễn lords, who made it the Thuận Thành Garrison, and the Cham king was reduced to a vassal (hatched). It was annexed by the Minh Mạng Emperor in 1832."
  },
  "真腊": {
   "n": "Khmer Empire (Angkor)",
-  "s": "Khmer"
+  "s": "Khmer",
+  "note": "The kingdom of Cambodia, with its capital around Oudong and Phnom Penh from the 17th century, lay between Siam and Việt Nam, and its kings were repeatedly set up by one or the other. From 1698 Gia Định on the lower Mekong, and from 1757 the lands of the delta, were taken in turn by the Nguyễn lords; in the 1770s Cambodia came under Siamese control (hatched), and in 1794 it ceded Battambang and Angkor to Siam; after 1811–1813 it was under Vietnamese protection (hatched). After the Vietnamese withdrew in 1841 it was a vassal of Siam; in 1863 King Norodom signed a treaty with France and Cambodia became a French protectorate (hatched), which Siam recognized in 1867; in 1907 France recovered Battambang and Siem Reap from Siam."
  },
  "阿瑜陀耶": {
-  "n": "Ayutthaya"
+  "n": "Ayutthaya",
+  "note": "The Ayutthaya dynasty of Siam, with its capital at Ayutthaya. In 1688 Phetracha seized power in a coup and expelled the French. A Burmese army attacked in 1760, and in 1767 the city fell and the dynasty came to an end."
  },
  "兰纳": {
-  "n": "Lan Na"
+  "n": "Lan Na",
+  "note": "The kingdom of Lan Na in northern Thailand, with its capital at Chiang Mai. From 1558 it was held by the Toungoo dynasty of Burma (hatched); Chiang Mai broke away for a time in 1727, but the Burmese retook it in 1763. In 1774–1775 Kawila joined forces with Taksin of Siam to drive out the Burmese, and thereafter Lan Na was a vassal of Siam (hatched). In 1899 Siam set up Phayap Province, and the kings of Lan Na lost their real power."
  },
  "澜沧": {
-  "n": "Lan Xang"
+  "n": "Lan Xang",
+  "note": "The kingdom of Lan Xang in Laos, at its height under Sourigna Vongsa (1637–1694), with its capital at Vientiane. After Sourigna Vongsa's death a struggle for the throne split it in 1707 into the two kingdoms of Luang Prabang and Vientiane, and in 1713 Champasak broke away in the south."
  },
  "单马令": {
-  "n": "Tambralinga"
+  "n": "Tambralinga",
+  "note": "The ports of Nakhon Si Thammarat and Patani in the northern Malay Peninsula, which acknowledged Siam as overlord (hatched). After the fall of Ayutthaya in 1767 Nakhon Si Thammarat broke away for a time, but it was subdued by Taksin in 1769; Patani was crushed by the Chakri dynasty in 1786. In 1896 Siam set up Nakhon Si Thammarat Province, ending the hereditary rule of Nakhon Si Thammarat."
  },
  "渤泥": {
-  "n": "Brunei"
+  "n": "Brunei",
+  "note": "The Brunei Sultanate on the north coast of Borneo. After civil war in the mid-17th century it declined: northern Sabah passed to Sulu, and Sarawak was controlled by local chiefs. Between the 1840s and the 1880s it ceded or leased Sarawak, Labuan and Sabah to the Brookes, Britain and the British North Borneo Company, and in 1888 it became a British protectorate (hatched)."
  },
  "北直隶": {
-  "n": "Northern Zhili"
+  "n": "Northern Zhili",
+  "note": "Northern Zhili under the Ming, renamed Zhili early in the Qing; the capital, Shuntian Fu, lay here. In 1669 the governor of Zhili moved from Zhending to Baoding, and in 1724 the post was raised to governor-general. It governed the prefectures of Shuntian, Baoding, Hejian, Zhengding, Shunde, Guangping, Daming, Yongping, Xuanhua, Chengde and others and the Rehe subprefectures beyond the passes; in the Chahar and Rehe areas north of the Great Wall, subprefectures and counties were gradually set up from the mid-Qing. In 1860 the Anglo-French forces entered Beijing and Tianjin was opened as a trading port; from 1870 Li Hongzhang was governor-general of Zhili and commissioner for the northern ports, based at Tianjin. In 1900 the Eight-Nation Alliance occupied Beijing, Tianjin and Baoding, and after the Boxer Protocol the Powers stationed troops around Beijing and Tianjin."
  },
  "南直隶": {
-  "n": "Southern Zhili"
+  "n": "Southern Zhili",
+  "note": "Southern Zhili under the Ming. In 1645 the Qing army conquered Jiangnan; Nanjing was renamed Jiangning Fu, and Southern Zhili became Jiangnan Province. From 1661 it had separate Left and Right Provincial Administration Commissioners, and in 1667 the names Jiangsu and Anhui were fixed (Draft History of Qing). The governor of Jiangsu was based at Suzhou and the governor-general of Liangjiang at Jiangning; it governed the prefectures of Jiangning, Suzhou, Songjiang, Changzhou, Zhenjiang, Yangzhou, Huai'an and Xuzhou and the departments of Haizhou, Tongzhou and Taicang. The Treaty of Nanjing of 1842 opened Shanghai as a trading port, and the foreign concessions there grew ever more prosperous; in 1853–1864 Jiangning was Tianjing, the capital of the Taiping Heavenly Kingdom, and southern Jiangsu was also held by the Taipings for a time."
  },
  "山东": {
   "n": "Shandong Province",
-  "s": "Shandong"
+  "s": "Shandong",
+  "note": "Early in the Qing it kept the Ming arrangement, with the governor at Jinan; it governed the six prefectures of Jinan, Dongchang, Yanzhou, Qingzhou, Dengzhou and Laizhou, and in the Yongzheng period the prefectures of Tai'an, Wuding, Yizhou and Caozhou were added. The Yellow River still flowed south, taking over the course of the Huai, and southwestern Shandong was where the Yellow River and the Grand Canal met. In 1855 the Yellow River changed course at Tongwaxiang and took over the Daqing River to reach the sea; in 1897 Germany seized Jiaozhou Bay and leased it the following year, when Britain leased Weihaiwei; from 1899 the Boxers arose."
  },
  "山西": {
   "n": "Shanxi Province",
-  "s": "Shanxi"
+  "s": "Shanxi",
+  "note": "Early in the Qing it kept the Ming arrangement, with the governor at Taiyuan; it governed the prefectures of Taiyuan, Pingyang, Lu'an, Fenzhou and Datong and the departments of Ze, Qin and Liao. In 1645 the Great Shun army withdrew from southern Shanxi. North of the Great Wall, in the area of the Tümed of Guihua City, the Qing court set up the Guihua City deputy lieutenant-general; from the mid-Qing subprefectures were set up there and placed under Shanxi."
  },
  "河南": {
   "n": "Henan Province",
-  "s": "Henan"
+  "s": "Henan",
+  "note": "After the Great Shun army was driven out in 1645 the whole province came under the Qing. The governor was based at Kaifeng; it governed the prefectures of Kaifeng, Guide, Zhangde, Weihui, Huaiqing, Henan, Nanyang and Runing and the departments of Chen, Xu, Ru, Guang and Shan."
  },
  "四川布政司": {
   "n": "Sichuan Province",
-  "s": "Sichuan"
+  "s": "Sichuan",
+  "note": "Sichuan suffered repeated wars at the end of the Ming and the beginning of the Qing: in 1644 Zhang Xianzhong entered Sichuan and founded Great Xi; in the winter of 1646 the Qing army entered Sichuan and Zhang Xianzhong died. After this the Qing army held only northern Sichuan; southern and western Sichuan were divided among Ming commanders and the remnants of Great Xi, and the Kuizhou area of eastern Sichuan was held by the Thirteen Kuidong Bands; only after 1659 was the province gradually pacified. The governor was based first at Baoning and moved to Chengdu in the 1660s. In 1674–1680 it came under Zhou (Wu Sangui). Early in the Qing migrants from Huguang and Shaanxi were brought in to settle Sichuan (\"Huguang fills Sichuan\"). In the Yongzheng period Batang and Litang were placed under Sichuan, and Jianchang was made Ningyuan Fu. In 1863 Shi Dakai was defeated at the Dadu River; from 1906 Zhao Erfeng administered the Sichuan Frontier, replacing native chieftaincies with regular officials (on the map it appears separately as the Sichuan Frontier in 1910)."
  },
  "湖广布政司": {
   "n": "Huguang Province",
-  "s": "Huguang"
+  "s": "Huguang",
+  "note": "Early in the Qing it kept the Ming arrangement as Huguang, with the governor at Wuchang. In 1664 the Right Provincial Administration Commissioner of Huguang moved to Changsha, and in 1667 the name Hunan was fixed; what remained under the Huguang provincial administration commissioner then came to be called Hubei. It governed the prefectures of Wuchang, Hanyang, Huangzhou, Anlu, De'an, Jingzhou, Xiangyang and Yunyang, and in the Yongzheng period the two prefectures of Yichang and Shinan were added. In 1853–1855 the Taipings took Wuchang three times; Hankou was opened as a trading port in 1861, and from 1889 Zhang Zhidong, as governor-general of Huguang, set up the Hanyang Iron Works and the Hubei Arsenal."
  },
  "浙江": {
   "n": "Zhejiang Province",
-  "s": "Zhejiang"
+  "s": "Zhejiang",
+  "note": "In the 6th month of 1645 the Qing army took Hangzhou, while the land east of the Qiantang River was held by the Lu regency; in the 6th month of 1646 the Qing army crossed the river, and the whole province came under the Qing. The governor was based at Hangzhou; it governed the eleven prefectures of Hangzhou, Jiaxing, Huzhou, Ningbo, Shaoxing, Taizhou, Jinhua, Quzhou, Yanzhou, Wenzhou and Chuzhou. Zhoushan came under the Qing in 1651, and Dinghai County was set up there in 1688. In 1841–1846 British forces occupied Zhoushan; in 1860 the Taipings entered Zhejiang several times, and in 1861–1864 they held most of the province."
  },
  "江西布政司": {
   "n": "Jiangxi Province",
-  "s": "Jiangxi"
+  "s": "Jiangxi",
+  "note": "The Qing army took Nanchang in 1645 and Ganzhou in 1646; in 1648 Jin Shenghuan and Wang Deren returned to the Ming, and in the 1st month of the following year Nanchang fell. The governor was based at Nanchang; it governed the thirteen prefectures of Nanchang, Raozhou, Guangxin, Nankang, Jiujiang, Jianchang, Fuzhou, Linjiang, Ji'an, Ruizhou, Yuanzhou, Ganzhou and Nan'an. In 1853–1858 it was fought over again and again by the Taipings and the Hunan Army; Jiujiang was opened as a trading port in 1861."
  },
  "福建": {
   "n": "Fujian Province",
-  "s": "Fujian"
+  "s": "Fujian",
+  "note": "In the intercalary 6th month of 1645 the Prince of Tang took the throne at Fuzhou (Longwu); in the 8th month of the following year the Qing army entered Fujian, and the Longwu Emperor died at Tingzhou. Thereafter Zheng Chenggong held Xiamen and Jinmen, and in 1674–1676 Geng Jingzhong held the whole province against the Qing. The governor-general of Fujian and Zhejiang was based at Fuzhou. In 1684 Taiwan Fu was set up under Fujian, governing the three counties of Taiwan, Fengshan and Zhuluo; later Zhanghua County, Danshui Subprefecture (1723) and Gamalan Subprefecture (1812) were added. In 1842 Fuzhou and Xiamen were opened as trading ports; in 1884 the Fujian Fleet was wiped out at the Battle of Fuzhou; in 1885 Taiwan was separated from Fujian and made a province."
  },
  "广东": {
   "n": "Guangdong Province",
-  "s": "Guangdong"
+  "s": "Guangdong",
+  "note": "In the 12th month of 1646 (January 1647) the Qing army took Guangzhou by surprise and the Shaowu Emperor died; in 1648 Li Chengdong returned to the Ming, and in the 11th month of 1650 Shang Kexi and Geng Jimao took Guangzhou again. Shang Kexi, Prince Pingnan, held Guangdong; his son Shang Zhixin rebelled against the Qing in 1676 and surrendered the following year. The governor-general of Liangguang was based at Zhaoqing and later moved to Guangzhou. It governed the prefectures of Guangzhou, Shaozhou, Huizhou, Chaozhou, Zhaoqing, Gaozhou, Lianzhou, Leizhou and Qiongzhou. In 1841 British forces occupied Hong Kong Island, which was ceded the following year; Kowloon was ceded in 1860, and the New Territories were leased in 1898; in 1857 the Anglo-French forces took Guangzhou; in 1899 France leased Guangzhouwan."
  },
  "广西": {
   "n": "Guangxi Province",
-  "s": "Guangxi"
+  "s": "Guangxi",
+  "note": "A base of the Southern Ming in the early years of the Yongli court: from 1647 Qu Shisi held Guilin; Kong Youde took Guilin in 1650, Li Dingguo retook it in 1652, and the Qing army took it again in 1653. After the death of Kong Youde, Prince Dingnan, his son-in-law Sun Yanling held the province, and in 1674 he rose in support of Wu Sangui. The governor was based at Guilin; it governed the prefectures of Guilin, Liuzhou, Qingyuan, Si'en, Pingle, Wuzhou, Xunzhou, Nanning, Taiping, Zhen'an and Sicheng, and the west was largely held by native chieftains. In 1851 the Taiping Heavenly Kingdom rose at Jintian; in 1855–1861 the Heaven and Earth Society set up the Dacheng Kingdom at Xunzhou; in 1885, during the Sino-French War, the Qing won a great victory at Zhennan Pass."
  },
  "云南布政司": {
   "n": "Yunnan Province",
-  "s": "Yunnan"
+  "s": "Yunnan",
+  "note": "At the end of 1645 the native chieftain Sha Dingzhou rebelled, and Mu Tianbo, Duke of Qian, fled. In 1647 the Great Xi army under Sun Kewang and Li Dingguo entered Yunnan, put down Sha Dingzhou and made the province its base; in 1656 it brought the Yongli Emperor to Kunming. In the 1st month of 1659 the Qing army took Kunming, and Wu Sangui, Prince Pingxi, was left to hold Yunnan; he rose against the Qing here in 1673, and Kunming fell in 1681. In the Yongzheng period Ortai carried out the replacement of native chieftaincies with regular officials; Dongchuan, Wumeng and Zhenxiong were transferred from Sichuan to Yunnan, and Zhongdian, Weixi and Adunzi were transferred from Tibet to Yunnan. In 1856–1872 Du Wenxiu held Dali against the Qing; in 1875 came the Margary Incident; in 1910 the Yunnan–Vietnam Railway was opened."
  },
  "贵州": {
   "n": "Guizhou Province",
-  "s": "Guizhou"
+  "s": "Guizhou",
+  "note": "The Great Xi army entered Guizhou in 1647; in 1650 Sun Kewang seized Guizhou, and in 1652 he brought the Yongli Emperor to stay at Anlong. The Qing army took Guiyang in 1658. In 1664–1665 Wu Sangui destroyed An Kun of Shuixi and An Chongsheng of Wusa and set up the four prefectures of Dading, Pingyuan, Qianxi and Weining in their place. In 1673–1680 it was held by Zhou (Wu Sangui). In the Yongzheng period native chieftaincies were replaced by regular officials, the \"Miao frontier\" of southeastern Guizhou was opened up, and Zunyi Fu was transferred from Sichuan to Guizhou. In 1855–1872 Zhang Xiumei led the Miao uprising in eastern Guizhou."
  },
  "四川行都司": {
   "n": "Sichuan Branch Regional Military Commission",
-  "s": "Sichuan Branch Commission"
+  "s": "Sichuan Branch Commission",
+  "note": "The Ming branch regional military commission set up at Jianchang (today's Xichang), governing the Jianchang, Ningfan, Yuexi, Yanjing, Huichuan and other guards and administering the Yi areas south of the Dadu River. Early in the Qing it was held by the Southern Ming; after 1659 it came under the Qing and the branch commission was abolished, and in 1728 the guards were reorganized as Ningyuan Fu."
  },
  "奴儿干都司": {
   "n": "Nurgan Regional Military Commission",
-  "s": "Nurgan"
+  "s": "Nurgan",
+  "note": "The loose-rein regional military commission set up by the Ming on the lower Heilong River, with its seat at Tyr; after the Xuande period it existed only in name. At the end of the Ming the tribes of the Heilong and Ussuri rivers were brought under the Later Jin (Qing) one after another; on the map the area belongs to the Qing from 1645, under the jurisdiction of Shengjing and Ningguta."
  },
  "滇西南": {
   "n": "Pacification Commissions of Southwest Yunnan",
-  "s": "Southwest Yunnan commissions"
+  "s": "Southwest Yunnan commissions",
+  "note": "Cheli, Menglian, Gengma, Mengding, Nandian, Ganya, Longchuan and the other pacification commissions and pacification superintendencies of southwestern Yunnan were loose-rein native chieftaincies under the Ming. After the Qing army took Yongchang and Tengyue in 1659 they submitted to the Qing, their chieftains keeping their hereditary offices; some of them, such as Cheli and Menglian, also paid tribute to Burma at the same time, and the hatching shows that nominal allegiance and actual control did not coincide. The Sino-British convention on the Yunnan–Burma boundary and trade of 1894 and the supplementary articles of 1897 to the Burma convention fixed the China–Burma border south of Jiangao Mountain: Namkham was \"perpetually leased\" to Britain, and Kokang was ceded to Burma (British India); the annex to the Sino-French supplementary boundary convention of 1895 ceded Mengwu and Wude to French Laos. On the map, from 1842 the undemarcated border zone north of Jiangao Mountain (25°35′ N), with Pianma, Jiangxinpo, Hkamti and Hukawng, is also drawn here."
  },
  "清": {
-  "n": "Qing"
+  "n": "Qing",
+  "note": "In 1616 Nurhaci founded a state named Jin (known to historians as the Later Jin), and in 1636 Hong Taiji changed the dynastic name to Great Qing. In the 4th month of 1644 the Qing army came in through the passes, in the 5th month it entered Beijing, and in the 9th month the Shunzhi Emperor moved the capital to Beijing. Rallying support with the call to \"avenge the Ming\", the Qing destroyed Great Shun, Great Xi and the Southern Ming regimes one after another; the Yongli Emperor was put to death in 1662, the Three Feudatories were put down in 1681, and Taiwan was brought under Qing rule in 1683.\nUnder the Kangxi, Yongzheng and Qianlong emperors the Qing held off Russia in the north (the Treaty of Nerchinsk in 1689 and the Treaty of Kyakhta in 1727), subdued the Dzungars and Altishahr, and took in Khalkha, Kokonor and Tibet. By 1759 its territory had taken its settled shape: the eighteen provinces of China proper; the three generals of Shengjing, Jilin and Heilongjiang; Inner and Outer Mongolia; Kokonor; Tibet; and Xinjiang. In the Jiaqing and Daoguang periods the White Lotus and the Eight Trigrams rose at home and Jahangir harried the frontier, and the state's power gradually declined.\nFrom the Daoguang period on, the Qing was repeatedly defeated by the Powers: the Treaty of Nanjing of 1842 ceded Hong Kong Island; the Treaty of Aigun of 1858 and the Convention of Beijing of 1860 ceded the lands north of the Heilong River and east of the Ussuri; and in 1864 the lands east and south of Lake Balkhash were ceded. In 1851–1864 the Taiping Heavenly Kingdom held Jiangnan, and the Nian and the Muslims and Miao of various regions rose one after another; the Hunan Army and the Huai Army put them down in turn, and in the Tongzhi and Guangxu periods the Self-Strengthening Movement was pursued. In 1871–1882 Russia occupied Ili; Xinjiang became a province in 1884 and Taiwan in 1885. After the Sino-French War the Qing gave up its suzerainty over Việt Nam; defeated in the First Sino-Japanese War in 1895, it ceded Taiwan and Penghu and lost Joseon. In 1898 the Powers forcibly leased harbors; in 1900 the Eight-Nation Alliance entered Beijing, and in 1901 the Boxer Protocol was signed. Thereafter the New Policies and the preparation for constitutional government were carried out, and in 1907 the three northeastern provinces were established."
  },
  "漠南蒙古": {
   "n": "Mongols south of the Gobi",
-  "s": "Southern Mongols"
+  "s": "Southern Mongols",
+  "note": "The tribes of the Mongols south of the Gobi submitted to the Later Jin one after another in the 1630s; in 1634 Ligdan Khan died of illness at Dacaotan while moving west to Kokonor, and the Chahar fell. The Qing court organized the tribes into forty-nine banners, which met in the six leagues of Jirim, Josotu, Juu Uda, Shilingol, Ulanqab and Ikh Juu and were known as the Inner Jasagh Mongols; the Eight Chahar Banners and the Tümed of Guihua City came directly under the Qing court. Mongol princes intermarried with the Qing imperial house for generations. From 1902 the Qing court opened Mongol lands to cultivation, and Han Chinese immigration rose sharply."
  },
  "大顺": {
-  "n": "Great Shun"
+  "n": "Great Shun",
+  "note": "In the 1st month of 1644 Li Zicheng founded the state of Great Shun at Xi'an; in the 3rd month he entered Beijing, and in the 4th month he was defeated at Shanhai Pass and withdrew west. In the 1st month of 1645 the Qing army broke through Tong Pass; Li Zicheng abandoned Xi'an and fled south through Shangluo into Huguang, and in the 5th month he died at Mount Jiugong in Tongshan, Hubei (some say in the 9th month, and other accounts place his death at Tongcheng or at Mount Jia in Shimen). His remaining forces under Li Guo, Gao Yigong and others took the name \"Zhongzhen Battalion\" and joined the Southern Ming in resisting the Qing; most of them later went to Kuidong."
  },
  "大西": {
-  "n": "Great Xi"
+  "n": "Great Xi",
+  "note": "In 1644 Zhang Xianzhong entered Sichuan; in the 8th month he took Chengdu, and in the 11th month he proclaimed himself emperor, with the dynastic name Great Xi and the era name Dashun. In the 11th month of 1646 (January 1647) he was shot dead by Qing troops at Mount Fenghuang in Xichong (Fenghuang Slope in the History of Ming). His generals Sun Kewang, Li Dingguo, Liu Wenxiu and Ai Nengqi led the remnants into Guizhou and Yunnan, took Kunming in 1647 and made Yunnan their base; from 1649 they negotiated with the Yongli court, in 1651 Sun Kewang was made Prince of Qin, and in 1652 he brought the Yongli Emperor to Anlong, and the Great Xi army adopted the Ming calendar (on the map it is merged into the Ming from 1652)."
  },
  "喀尔喀": {
-  "n": "Khalkha"
+  "n": "Khalkha",
+  "note": "The Mongols north of the Gobi, divided into the three aimags of the Tüsheet Khan, the Setsen Khan and the Zasagt Khan (the Sain Noyon aimag was split off in 1725). In the early Qing they sent the Qing court the \"tribute of the Nine Whites\" but were not under its rule. In 1688 Galdan of the Dzungars crossed the Khangai Mountains and attacked; the tribes fled south of the Gobi, and at the Dolon Nor assembly of 1691 they were organized into banners and submitted to the Qing; after the Battle of Jao Modo in 1696 they returned to their old lands. In 1733 the post of Assistant General of the Left for Settling the Frontier (the Uliastai general) was created to govern the Khalkha tribes, and after 1758 it also governed Tannu Uriankhai; the Treaty of Kyakhta of 1727 fixed Khalkha's northern border. In the 1720s and 1730s the Khalkha fought the Dzungars repeatedly (the Battle of Erdene Zuu). In 1910 Sanduo, the Urga amban, pushed through the New Policies, provoking discontent among the princes and lamas."
  },
  "准噶尔": {
-  "n": "Dzungars"
+  "n": "Dzungars",
+  "note": "One of the four Oirat (Ölöd) tribes, it rose in the Irtysh and Ili River region in the early 17th century under Baatur Khongtaiji. In 1676–1678 Galdan united the Oirats; in 1679–1680 he took Hami, Turpan and Yarkand, and in 1688 he attacked the Khalkha; he was defeated by the Qing army at Ulan Butung in 1690 and at Jao Modo in 1696, and died the following year. Tsewang Rabtan and his son Galdan Tseren held Ili; they seized Lhasa in a surprise attack in 1717, raided the Kazakhs in 1723, defeated the Qing army at Khoton Nuur in 1731, and in 1739 agreed with the Qing on the Altai Mountains as the border. After 1745 the Dzungars fell into internal strife, and in 1755–1757 they were destroyed by the Qing."
  },
  "和硕特": {
-  "n": "Khoshuts"
+  "n": "Khoshuts",
+  "note": "One of the four Oirat tribes. From 1636 Güshi Khan led his people into Kokonor; in 1642 he destroyed the Tsangpa Khan and set up the Ganden Phodrang government under the Fifth Dalai Lama, with the khan's court near Lhasa, ruling Kokonor, Kham and Tibet. In 1717 the Dzungars made a surprise attack and killed Lhazang Khan, and Khoshut rule in Tibet came to an end. The Khoshut taijis of Kokonor came to pay homage at the Qing court from 1697; after Lobsang Danjin's rising failed in 1723, Kokonor was organized into banners and came under the Qing."
  },
  "土尔扈特": {
-  "n": "Torghuts"
+  "n": "Torghuts",
+  "note": "One of the four Oirat tribes. In 1628–1630, led by Kho Örlög, they migrated west to the lower Volga and founded the Kalmyk Khanate; they concluded several treaties with Russia and were nominally its subjects. In the winter of 1770 (January 1771) Ubashi Khan led 170,000 people back east; passing through the Kazakh Steppe, they reached Ili in the summer of 1771, and the Qing court settled them at Yulduz, Khoboksar and other places. The map shows only their pastures east of the Volga."
  },
  "吐鲁番": {
-  "n": "Turpan"
+  "n": "Turpan",
+  "note": "At the end of the Ming it was the Turpan Khanate of the descendants of Chagatai, which acknowledged Yarkand as its overlord; around 1679 it was annexed by the Dzungars. In 1720 the Qing army took Turpan, and the beg Emin Khoja submitted to the Qing; in 1732 the Qing court abandoned Turpan, and Emin Khoja moved with his people to Guazhou. He returned to Turpan in 1757 as a hereditary jasagh prince of the second rank, and in 1759 Turpan was merged into Xinjiang."
  },
  "叶尔羌": {
   "n": "Yarkand Khanate",
-  "s": "Yarkand"
+  "s": "Yarkand",
+  "note": "A khanate founded in the Tarim Basin by descendants of Chagatai, with its capital at Yarkand; at the end of the Ming it was acknowledged as master of the cities south of the Tian Shan and of Turpan. The khojas of the White Mountain and Black Mountain factions contended with each other. In 1680 Galdan of the Dzungars took Yarkand at the invitation of Afaq Khoja of the White Mountain faction; thereafter the khoja family ruled southern Xinjiang (\"Altishahr\") under Dzungar overlordship, and around 1705 the line of the Chagatai khans came to an end. In 1755 the Qing army subdued the Dzungars and released the Khoja brothers, who had been held at Ili; in 1757 the brothers Burhan al-Din and Khoja Jihan rose in arms, and in 1759 they were destroyed by the Qing army."
  },
  "哈萨克": {
   "n": "Kazakh Khanate",
-  "s": "Kazakhs"
+  "s": "Kazakhs",
+  "note": "A nomadic khanate that broke away from the Uzbek Khanate in the mid-15th century. In the late 17th century, under Tauke Khan (r. c. 1680–1718), its capital was at Turkistan (Yasy), and its pastures stretched from Semirechye in the east to the Ural River in the west. After Tauke Khan's death it split into three hordes: the Senior Horde (Semirechye and the Tashkent area), the Middle Horde (the central steppe) and the Junior Horde (the west); on the map it is divided into the three from 1728."
  },
  "昔班尼": {
   "n": "Khanate of Bukhara (Shaybanids)",
-  "s": "Bukhara"
+  "s": "Bukhara",
+  "note": "The Khanate of Bukhara in Transoxiana. From 1599 it was ruled by the Janid (Astrakhanid) dynasty, with its capital at Bukhara; in the mid-17th century it lost the lands south of the Amu Darya other than Balkh. In 1740 Nader Shah invaded and the Janid khan submitted; after 1747 power passed to Rahim Biy, a magnate of the Manghit tribe, who took the title of khan in 1756. In 1785 Shah Murad took the title of emir, and the state was thereafter called the Emirate of Bukhara; it took Merv. In 1868 Russian forces took Samarkand, and Bukhara became a Russian protectorate (hatched)."
  },
  "希瓦": {
   "n": "Khanate of Khiva",
-  "s": "Khiva"
+  "s": "Khiva",
+  "note": "The Uzbek khanate of Khwarazm, which moved its capital to Khiva around 1619. In 1740 it was crushed by Nader Shah. In the 18th century power was held by the inaqs, powerful ministers; in 1804 Eltuzar of the Qungrat tribe took the title of khan, and thereafter the khanate recovered its strength, controlling the land south of the Aral Sea and the Turkmen tribes. In 1873 Russian forces stormed Khiva; the khan ceded the land on the right bank of the Amu Darya, and Khiva became a Russian protectorate (hatched)."
  },
  "诺盖": {
   "n": "Nogai Horde",
-  "s": "Nogais"
+  "s": "Nogais",
+  "note": "A nomadic khanate that broke away from the Golden Horde. It split in the mid-16th century, and in the 1630s it was driven out by the Kalmyks (Torghuts) moving west; most of its people went west to the Kuban and the Crimea. On the map only a corner at the Ustyurt remains, which belongs to the Torghuts from 1645."
  },
  "萨法维": {
-  "n": "Safavids"
+  "n": "Safavids",
+  "note": "The Shi'ite dynasty of Iran, founded in 1501, with its capital at Isfahan. Abbas II retook Kandahar in the 1st month of 1649. In 1709 the Ghilzai Afghans (the Hotak tribe) of Kandahar rose up, and in 1722 Mahmud took Isfahan and the Safavid state collapsed; Tahmasp II held Mazandaran and Khorasan and restored the dynasty with the help of Nader, but in 1736 Nader made himself ruler, and the Safavids came to an end."
  },
  "俄国": {
-  "n": "Russia"
+  "n": "Russia",
+  "note": "Russia crossed the Ural Mountains into Siberia at the end of the 16th century, founded Yakutsk in 1632, reached the Sea of Okhotsk in 1639, founded Anadyrsk in 1649; from 1643 it pushed into the Heilong River basin, coming south in force in the 1650s; the Treaty of Nerchinsk of 1689 fixed the border at the Outer Hinggan Mountains, and Russia withdrew from the Heilong River. From 1697 into the 1700s it occupied Kamchatka, and the Treaty of Kyakhta of 1727 fixed its border with the Khalkha. In the 18th century it built lines of forts along the Irtysh and Ural rivers, pressing on the Kazakh Steppe; it annexed Transcaucasia in 1801–1813, and in the 1820s it abolished the khanships of the Kazakh Middle and Junior Hordes. The map shows only the Asian part east of the Ural Mountains. In 1847–1854 Russia invaded Semirechye, building forts at Kopal and Verny; by the Treaty of Aigun of 1858 and the Convention of Beijing of 1860 it took the land north of the Heilong River and east of the Ussuri, and in 1864 the land east and south of Lake Balkhash. In 1865–1876 it took Tashkent and Samarkand, made Bukhara and Khiva protectorates and annexed Kokand; in 1881–1885 it took the Turkmen lands, and in 1891–1892 it seized the Pamirs west of the Sarikol Range. In 1898 it leased Port Arthur and Dalny, and in 1900 it occupied the three northeastern provinces; after its defeat in the Russo-Japanese War of 1904–1905, Port Arthur and Dalny and southern Sakhalin passed to Japan."
  },
  "西班牙": {
-  "n": "Spain"
+  "n": "Spain",
+  "note": "The Spanish Philippines, with their capital at Manila, were governed under the Viceroy of New Spain (Mexico) and linked to the Americas by the Manila galleons. In 1642 the Spanish were driven out of northern Taiwan by the Dutch. During the Seven Years' War Manila was occupied by the British from 1762 to 1764. The Muslim sultanates of Mindanao and Sulu in the south long resisted Spain. Spain took Davao in 1848, and in 1878 the Sultan of Sulu submitted; defeated in the Spanish–American War of 1898, Spain ceded the Philippines and Guam to the United States by the Treaty of Paris, and the next year it sold the Caroline and Mariana Islands to Germany."
  },
  "葡萄牙": {
-  "n": "Portugal"
+  "n": "Portugal",
+  "note": "Portugal's eastern possessions (Portuguese India), with their capital at Goa. In the mid-17th century, under Dutch attack, Portugal lost Malacca (1641), Ceylon (1656–1658) and Cochin (1663); Muscat was taken by Oman in 1650, Bombay was given to Britain as a dowry in 1661, and Bassein was taken by the Marathas in 1739. Thereafter Portugal kept only Goa, Damão, Diu, Macao and Timor. In 1849 the governor of Macao, Ferreira do Amaral, expelled the Qing officials, and in the Sino-Portuguese Treaty of 1887 the Qing court recognized Portugal's \"perpetual occupation and government\" of Macao."
  },
  "荷兰": {
   "n": "Dutch Republic",
-  "s": "Dutch"
+  "s": "Dutch",
+  "note": "The Dutch East India Company made Batavia (Jakarta) its Asian headquarters in 1619, took Malacca in 1641, seized the coast of Portuguese Ceylon in 1656–1658, took Cochin in 1663, subdued Makassar in 1667, controlled Mataram from 1677 and Banten from 1682, took the north coast of Java in 1743 and in 1755 divided Mataram into the two states of Solo and Yogyakarta. In 1799 the Company was dissolved and its possessions passed to the Dutch government; Java was occupied by Britain from 1811 to 1816, and the Anglo-Dutch Treaty of 1824 exchanged Malacca for Bencoolen. From 1624 to 1662 the Dutch held southern Taiwan (Tayouan). In the mid- and late 19th century they expanded into the Outer Islands: they took Siak in 1858, fought the Aceh War from 1873 to 1903, destroyed the Lanfang Kongsi in 1884, and took Lombok in 1894 and Bali in 1906–1908, so that by about 1910 they controlled most of today's Indonesia."
  },
  "莫卧儿": {
   "n": "Mughal Empire",
-  "s": "Mughals"
+  "s": "Mughals",
+  "note": "The Mughal Empire of India. Shah Jahan moved the capital to the new city of Delhi (Shahjahanabad) in 1648; Aurangzeb came to the throne in 1658, destroyed Bijapur and Golconda in 1686 and 1687, and brought the empire to its greatest extent. He campaigned against the Marathas for many years; after his death in 1707 the empire broke up, the provincial governors became independent, and the Marathas pushed north. In 1739 Nader Shah stormed Delhi, and the lands west of the Indus were ceded to him; the Afghan Durrani dynasty invaded repeatedly (entering Delhi in the 12th month of 1756, that is January 1757, and fighting the Third Battle of Panipat in the 12th month of 1760, that is January 1761). Thereafter the emperors were protected first by the Marathas (1771–1803) and then by Britain (from 1803), ruling only a corner around Delhi (hatched). In the great Indian uprising of 1857 Bahadur Shah II was proclaimed emperor; in 1858 Britain deposed him, and the Mughal Empire came to an end."
  },
  "梅瓦尔": {
-  "n": "Mewar"
+  "n": "Mewar",
+  "note": "A Rajput kingdom of southern Rajasthan, with its capital at Udaipur. In 1615 it made peace with the Mughals and acknowledged them as overlords (hatched); from 1757 the map merges it into the Rajput states."
  },
  "比贾布尔": {
   "n": "Bijapur Sultanate",
-  "s": "Bijapur"
+  "s": "Bijapur",
+  "note": "The Adil Shahi sultanate of the Deccan, with its capital at Bijapur. In the mid-17th century it expanded south into the Carnatic; it was destroyed by Aurangzeb in 1686."
  },
  "戈尔康达": {
   "n": "Golconda Sultanate",
-  "s": "Golconda"
+  "s": "Golconda",
+  "note": "The Qutb Shahi sultanate of the Deccan, with its capital at Golconda (Hyderabad), famed for its diamond trade. It was destroyed by Aurangzeb in 1687."
  },
  "古里": {
-  "n": "Calicut"
+  "n": "Calicut",
+  "note": "The kingdom of Calicut on the Malabar Coast (ruled by the Zamorin), which Zheng He's fleets visited several times. It was annexed by Hyder Ali of Mysore in 1766, and in 1792 it was ceded to Britain along with Malabar."
  },
  "柯枝": {
-  "n": "Cochin"
+  "n": "Cochin",
+  "note": "The kingdom of Cochin in the south of the Malabar Coast. In 1663 the Dutch took the Portuguese fort at Cochin, and the kingdom became a Dutch vassal (hatched); from 1791 it paid tribute to Britain, and from 1800 it was under British protection."
  },
  "康提": {
   "n": "Kingdom of Kandy",
-  "s": "Kandy"
+  "s": "Kandy",
+  "note": "The Sinhalese kingdom of the central highlands of Ceylon, with its capital at Kandy. Having driven out the Portuguese with Dutch help, it then faced the Dutch along the coasts. From 1739 it was ruled by the Nayak royal house, of South Indian origin. It was destroyed by Britain in 1815, and the whole of Ceylon became British."
  },
  "东吁": {
-  "n": "Toungoo"
+  "n": "Toungoo",
+  "note": "The Toungoo dynasty of Burma (the Nyaungyan dynasty), with its capital at Ava from 1635. In 1659 the Yongli Emperor fled into Burma; in 1661 Pye Min usurped the throne, and in the 12th month of that year (January 1662) he handed the Yongli Emperor over to Wu Sangui. In the early 18th century Manipur attacked repeatedly; in 1740 the Mon of Lower Burma revived Pegu, and in 1752 they took Ava, and the Toungoo dynasty came to an end."
  },
  "阿拉干": {
   "n": "Arakan (Mrauk U)",
-  "s": "Arakan"
+  "s": "Arakan",
+  "note": "The kingdom of Arakan on the west coast of Burma, with its capital at Mrauk U, which dominated the eastern shores of the Bay of Bengal with Portuguese mercenaries and the slave trade. In 1660 the Mughal prince Shah Shuja fled there, and he was killed the next year; in 1666 the Mughals took Chittagong. Torn by civil strife in the 18th century, Arakan was destroyed by Konbaung in the 11th month of 1784 (January 1785), and it passed to Britain in 1826."
  },
  "柔佛": {
   "n": "Johor Sultanate",
-  "s": "Johor"
+  "s": "Johor",
+  "note": "The successor of the Malacca Sultanate, with its capital on the Johor River and later at Riau. In 1641 it helped the Dutch take Malacca, and thereafter it also ruled Pahang. In 1699 Sultan Mahmud II was killed, ending the Malacca royal line, and the family of the chief minister (bendahara) took the throne; in 1718 Raja Kecil, a Minangkabau, seized the throne for a time, and from 1722 the Bugis held real power. Britain took Singapore in 1819, and after the Anglo-Dutch Treaty of 1824 Johor and Riau fell into the spheres of the two powers respectively. In 1855 the temenggong's family obtained mainland Johor; in 1885 Abu Bakar took the title of sultan and signed a treaty placing Johor under British protection (hatched). On the map it is merged into the Unfederated Malay States in 1910."
  },
  "亚齐": {
   "n": "Aceh Sultanate",
-  "s": "Aceh"
+  "s": "Aceh",
+  "note": "The Aceh Sultanate at the northern tip of Sumatra, which dominated the Strait of Malacca under Iskandar Muda (1607–1636). From 1641 to 1699 four sultanas reigned in succession; the state grew weaker and lost its dependencies in the Malay Peninsula and on the west coast of Sumatra. The Dutch launched the Aceh War in 1873 and took the capital in 1874, and the sultan surrendered in 1903."
  },
  "万丹": {
   "n": "Banten Sultanate",
-  "s": "Banten"
+  "s": "Banten",
+  "note": "The Banten Sultanate of western Java, famed for its pepper trade. In 1682 the Dutch backed Sultan Haji in seizing the throne, and thereafter Banten was a Dutch vassal (hatched); it was abolished in 1813, during the British occupation."
  },
  "马打蓝": {
   "n": "Mataram Sultanate",
-  "s": "Mataram"
+  "s": "Mataram",
+  "note": "The Mataram Sultanate of central Java. After the death of Sultan Agung (1645) it declined; from 1677 it relied on the Dutch to put down the Trunajaya rebellion, becoming a Dutch vassal (hatched) and ceding the north coast of Java piece by piece. The Treaty of Giyanti of 1755 divided it into the two states of Solo (Surakarta) and Yogyakarta; from 1757 this unit on the map is Solo. The Diponegoro rising (the Java War) lasted from 1825 to 1830."
  },
  "莫朝": {
-  "n": "Mạc dynasty"
+  "n": "Mạc dynasty",
+  "note": "In 1527 Mạc Đăng Dung usurped the Later Lê throne and founded the Mạc dynasty. When the Later Lê were restored in 1592, the remnants of the Mạc withdrew to Cao Bằng, where they survived under the protection of the Ming and the Qing until they were destroyed by the Trịnh lords of the Later Lê in 1677."
  },
  "广南": {
   "n": "Nguyễn lords (Quảng Nam)",
-  "s": "Nguyễn lords"
+  "s": "Nguyễn lords",
+  "note": "The Nguyễn lords (the Nguyễn family, hereditary Dukes of Quảng Nam), who held the land south of Huế, nominally following the Later Lê calendar but in fact independent. In the 17th century they kept pushing south: they took northern Champa (Khánh Hòa) in 1653; in 1693–1694 Champa was reduced to the Thuận Thành Garrison; in 1698 they set up the prefecture of Gia Định on the lower Mekong; in 1708 they accepted Mạc Cửu of Hà Tiên as a vassal; and in 1757 Cambodia ceded the Mekong Delta. The Tây Sơn rose in 1771, and in 1777 the Nguyễn lords and princes were killed; Nguyễn Ánh fell back to Gia Định, and from 1788 he used it as his base to campaign north. In 1802 he destroyed the Tây Sơn and founded the Nguyễn dynasty (Việt Nam)."
  },
  "苏禄": {
   "n": "Sulu Sultanate",
-  "s": "Sulu"
+  "s": "Sulu",
+  "note": "The Sulu Sultanate of the Sulu Archipelago, with its capital at Jolo. It fought Spain for a long time, and in the Yongzheng and Qianlong periods it several times sent tribute missions (from 1726); in the late 17th century, after the civil war in Brunei, it gained northern Sabah. In 1878 it signed a treaty with Spain acknowledging Spanish sovereignty (hatched), and in 1899 the Bates Treaty recognized American sovereignty."
  },
  "米南加保": {
   "n": "Minangkabau (Pagaruyung)",
-  "s": "Minangkabau"
+  "s": "Minangkabau",
+  "note": "The Minangkabau kingdom (Pagaruyung) of the western highlands of Sumatra. Royal power waned from the 18th century; from 1803 Islamic reformists rose, and from 1821 the Dutch intervened (the Padri War)."
  },
  "朝鲜": {
-  "n": "Joseon"
+  "n": "Joseon",
+  "note": "Joseon under the Yi dynasty, with its capital at Hanseong. After the Byeongja War it accepted the Qing as overlord in 1637, and the crown prince was held hostage at Mukden until he returned home in 1645. In the mid-17th century, under King Hyojong, there were plans for a northern expedition, but later Joseon lived at peace with the Qing court; in 1654 and 1658, at the Qing court's request, it twice sent troops to the Heilong River to fight the Russians alongside Qing forces (the Naseon campaigns). In the 18th century, under Kings Yeongjo and Jeongjo, politics were stable and the Silhak (Practical Learning) movement arose; in the early 19th century power passed to the queens' kin (sedo politics), and in 1811 Hong Gyeong-nae rose in revolt. The Treaty of Ganghwa of 1876 opened the country; then came the Imo Mutiny of 1882 and the Gapsin Coup of 1884. The Donghak uprising of 1894 set off the First Sino-Japanese War, and after the Treaty of Shimonoseki of 1895 Joseon no longer acknowledged the Qing as overlord. In 1897 the state was renamed the Korean Empire; in 1905 it became a Japanese protectorate (hatched), and in August 1910 it was annexed by Japan."
  },
  "琉球": {
   "n": "Ryukyu Kingdom",
-  "s": "Ryukyu"
+  "s": "Ryukyu",
+  "note": "The Ryukyu Kingdom, with its capital at Shuri. After the Shimazu of the Satsuma domain invaded in 1609, the Amami Islands in the north were ceded to Satsuma; thereafter the kingdom was controlled by Satsuma while still sending tribute to the Ming and the Qing and receiving their investiture. It sent tribute to the Qing from 1654, and in 1663 the Qing court sent Zhang Xueli to invest Shō Shitsu. In 1872 Japan unilaterally made it the Ryukyu Domain, and in 1875 forbade it to send tribute to the Qing, which the Qing court refused to recognize; in 1879 the domain was abolished and replaced by Okinawa Prefecture, and Ryukyu came to an end."
  },
  "陕西布政司": {
   "n": "Shaanxi Province",
-  "s": "Shaanxi"
+  "s": "Shaanxi",
+  "note": "In the 1st month of 1645 the Qing army broke through Tong Pass and took Xi'an, and all of Shaanxi came under the Qing; the Shaanxi provincial administration commissioner and the governor-general of Sichuan and Shaanxi were based at Xi'an. Between 1663 and 1668 a Right Provincial Administration Commissioner was split off, moved to Gongchang and then to Lanzhou, and given the name Gansu, leaving Shaanxi with only Guanzhong, northern Shaanxi and Hanzhong. In 1674 Wang Fuchen rebelled at Ningqiang, and Hanzhong and Longnan came under Zhou (Wu Sangui) for a time. From 1862 the Muslims rose up, and in 1867–1868 the Western Nian entered Shaanxi; Zuo Zongtang put them down. In 1900 Empress Dowager Cixi and the Guangxu Emperor fled west to Xi'an."
  },
  "甘肃": {
   "n": "Gansu Province",
-  "s": "Gansu"
+  "s": "Gansu",
+  "note": "The western half split off from Shaanxi: in 1663 the Right Provincial Administration Commissioner of Shaanxi moved to Gongchang, and between 1666 and 1668 the province was renamed Gansu and its seat moved to Lanzhou (the Draft History of Qing gives Kangxi 7). It governed the prefectures of Lanzhou (formerly Lintao), Gongchang, Pingliang, Qingyang, Ningxia, Xining, Liangzhou and Ganzhou and the independent departments of Suzhou and Anxi. West of Jiayu Pass, guards and battalions were set up at Anxi and Dunhuang from the 1720s, and in the Ürümqi and Barkol area the Zhendi Circuit was set up from the 1770s; these too came under Gansu. In 1862–1873 the Muslims of Shaanxi and Gansu rose up, and Zuo Zongtang directed the campaign that put them down; when Xinjiang became a province in 1884, the Zhendi Circuit was transferred to Xinjiang."
  },
  "安徽": {
   "n": "Anhui Province",
-  "s": "Anhui"
+  "s": "Anhui",
+  "note": "The western half split off from Jiangnan Province. In 1661 the Left Provincial Administration Commissioner of Jiangnan (based at Jiangning) took charge of Anqing, Huizhou and other prefectures, and in 1667 the name Anhui was fixed, taken from the first characters of the two prefectures of Anqing and Huizhou. The governor of Anhui was based at Anqing, but the provincial administration commissioner moved there from Jiangning only in 1760. It governed the prefectures of Anqing, Huizhou, Ningguo, Chizhou, Taiping, Luzhou, Fengyang and Yingzhou and the independent departments of Chu, He, Guangde, Lu'an and Si. In 1853–1864 it was fought over again and again by the Taipings and the Hunan and Huai armies; the Hunan Army took Anqing in 1861, and northern Anhui was the base of the Nian."
  },
  "湖南": {
   "n": "Hunan Province",
-  "s": "Hunan"
+  "s": "Hunan",
+  "note": "The southern half split off from Huguang: in 1664 the Right Provincial Administration Commissioner of Huguang moved to Changsha, and in 1667 the name Hunan was fixed; the Pianyuan governor also moved to Changsha (renamed governor of Hunan in 1723). It governed the prefectures of Changsha, Hengzhou, Yongzhou, Baoqing, Yuezhou, Changde, Chenzhou and Yuanzhou and the departments of Chen, Jing, Li and Guiyang. In 1674–1679 it was held by Wu Sangui, and Hengzhou was for a time the capital of Zhou (Wu Sangui); the native chieftaincies of Yongshun, Baojing and others in western Hunan were replaced by regular officials in 1728. In 1852 the Taipings besieged Changsha without success; Zeng Guofan raised and trained the Hunan Army here."
  },
  "盛京": {
   "n": "Shengjing (Mukden)",
-  "s": "Shengjing"
+  "s": "Shengjing",
+  "note": "The heartland of the Qing before it entered the passes. After the Qing court moved the capital to Beijing in 1644, a grand minister was left as custodian of Shengjing; in 1646 an amban janggin was appointed instead, the post being renamed Liaodong general in 1662 and Fengtian general in 1665 (Shengjing general from 1747); Fengtian Fu was set up in 1657. It governed Liaodong, Liaoxi and the lands south of Jilin; just after the Qing entered the passes it reached north to the Heilong River, but Ningguta was split off in 1653 and Heilongjiang in 1683. From 1668 the northeast was closed off: the Willow Palisade was built and Han Chinese were restricted from going beyond the passes to clear and settle land. The Treaties of Tianjin of 1858 opened Niuzhuang as a trading port; after 1860 the closure was gradually relaxed, and Han Chinese moved in to settle in great numbers. In 1900 it was occupied by Russian forces, in 1904–1905 Japan and Russia fought here, and in 1907 it became Fengtian Province."
  },
  "吉林": {
-  "n": "Jilin"
+  "n": "Jilin",
+  "note": "In 1653 the amban janggin of Ningguta was appointed; the post was renamed Ningguta general in 1662, moved to Jilin Ula in 1676 and was renamed Jilin general in 1757. It governed the middle and lower Songhua River, the Ussuri basin and the lower Heilong River down to the sea, and the tribes of Sakhalin also brought tribute to the Sanxing deputy lieutenant-general. The Treaty of Nerchinsk of 1689 made the Outer Hinggan Mountains the border, the land south of the range belonging to Jilin, while the land south of the Udi River and north of the Outer Hinggan Mountains was left to be settled later. The Convention of Beijing of 1860 ceded the land east of the Ussuri (together with Sakhalin) to Russia; in 1900 Jilin was occupied by Russian forces, and in 1907 it became a province."
  },
  "黑龙江": {
-  "n": "Heilongjiang"
+  "n": "Heilongjiang",
+  "note": "In 1683 the Heilongjiang general was appointed to resist Russia, based at Old Aigun on the left bank of the Heilong River; the seat moved to a new town on the right bank in 1685, to Mergen in 1690 and to Qiqihar in 1699. It governed the Nen River basin and the upper and middle Heilong River, reaching north to the Outer Hinggan Mountains, with Hulunbuir to the west (where Solon and Barga garrisons were set up in 1732), and had charge of the Solon, Daur, Oroqen and other tribes (Butha). The Treaty of Aigun of 1858 ceded the land north of the Heilong River to Russia; in 1900, after the massacres at Blagoveshchensk and the Sixty-Four Villages East of the River, Russian forces occupied the whole region, and in 1907 it became a province."
  },
  "西藏": {
-  "n": "Tibet"
+  "n": "Tibet",
+  "note": "In 1642 Güshi Khan of the Khoshuts set up the Ganden Phodrang government under the Fifth Dalai Lama. In 1717 the Dzungars made a surprise attack and killed Lhazang Khan; in 1720 the Qing army drove the Dzungars out and entered Tibet, escorting the Seventh Dalai Lama to his enthronement, and Tibet came under the Qing. Ambans were sent in 1727, and after Ngapöpa's revolt was put down in 1728 the system was settled; in 1751 the Regulations for the Settlement of Tibetan Affairs were issued and the Kashag was set up; in 1793 the Imperially Approved Regulations for the Settlement of Tibetan Affairs were issued, instituting the Golden Urn. On the map Tibet comprises Ü, Tsang, Ngari and Chamdo; in 1725–1727 Batang and Litang were transferred to Sichuan and the Zhongdian area to Yunnan. In 1841 the Dogra army invaded Ngari, and peace was made the following year; in 1888 British troops stormed Lingtu, and the Sino-British Convention relating to Sikkim and Tibet of 1890 recognized Sikkim as a British protectorate; in 1903–1904 British troops under Younghusband invaded Lhasa, and the Thirteenth Dalai Lama fled; in 1910 the Sichuan Army entered Lhasa, and the Dalai Lama fled again, to India."
  },
  "青海": {
   "n": "Kokonor (Qinghai)",
-  "s": "Kokonor"
+  "s": "Kokonor",
+  "note": "The pastures of the Kokonor Khoshut Mongols (descendants of Güshi Khan). In 1723 Lobsang Danjin rose in arms, and in 1724 Nian Gengyao and Yue Zhongqi put him down; the following year the Xining amban (Kokonor amban) was appointed, the Khoshuts and other tribes were organized into twenty-nine banners, and the Tibetan tribes of Yushu and elsewhere were also placed under his jurisdiction. In 1862–1872 the Muslims of the Xining area rose up, and Zuo Zongtang put them down."
  },
  "新疆": {
-  "n": "Xinjiang"
+  "n": "Xinjiang",
+  "note": "In 1755–1757 the Qing army subdued the Dzungars (the Dzungar lands), and in 1758–1759 the Khoja brothers (Altishahr); the \"newly opened territory\" north and south of the Tian Shan was together called Xinjiang. In 1762 the post of General of Ili and Other Places (the Ili general) was created, based at Huiyuan City (completed in 1764); under him were the Ürümqi lieutenant-general and the councilors at Tarbagatai and Kashgar, and each city had an amban or a commandant; in the cities of Altishahr the people were governed by begs, and the two Muslim princes of Hami and Turpan were hereditary jasaghs. In 1771 the Torghuts who had returned east were settled here. In 1820–1828 Jahangir repeatedly invaded southern Xinjiang. In 1864 the Muslims rose up across the region; from 1865 Yakub Beg, an officer from Kokand, set up the so-called \"Yettishar Khanate\" (the Yakub Beg regime), and in 1871 Russia occupied Ili. In 1876–1878 Zuo Zongtang and Liu Jintang recovered the region; the Treaty of Saint Petersburg of 1881 recovered Ili; in 1884 Xinjiang became a province, with the governor at Dihua."
  },
  "哈密": {
   "n": "Hami Muslims",
-  "s": "Hami"
+  "s": "Hami",
+  "note": "In 1696 Abdullah, the Muslim prince of Hami, captured Galdan's son and handed him over to the Qing; in 1697 his people were organized into a banner and he submitted to the Qing, becoming a hereditary jasagh. Hami was the Qing's forward post in the Western Regions, and Qing troops were stationed at Barkol. After Altishahr was subdued in 1759 it was merged into Xinjiang (from 1759 the map does not show it separately)."
  },
  "鲁监国": {
-  "n": "Lu regency"
+  "n": "Lu regency",
+  "note": "In the 7th month of 1645 Zhu Yihai, Prince of Lu, became regent at Shaoxing and held eastern Zhejiang, independent of the Longwu court at Fuzhou. In the 6th month of 1646 the Qing army crossed the Qiantang River and the regent put out to sea; relying on Zheng Cai, he fought up and down the coasts of Fujian and Zhejiang, and in 1649–1651 he was based on Zhoushan. After Zhoushan was lost he relied on Zheng Chenggong at Xiamen and Jinmen; he gave up the title of regent in 1653 and died on Jinmen in 1662."
  },
  "夔东十三家": {
   "n": "Thirteen Kuidong Bands",
-  "s": "Kuidong Bands"
+  "s": "Kuidong Bands",
+  "note": "Great Shun remnants such as Li Laiheng, Hao Yaoqi, Liu Tichun and Yuan Zongdi, together with Ming commanders, held the mountains around Kuizhou, Wushan, Fang County and Zhushan on the Sichuan–Hubei border in the 1650s; they followed the Yongli calendar and were called the \"Thirteen Kuidong Bands\". They kept up their resistance to the Qing after the Yongli Emperor's death; in 1664 the Qing army closed in on them along four routes, Li Laiheng burned himself to death on Mount Maolu, and the Kuidong resistance came to an end."
  },
  "明郑": {
-  "n": "Ming Zheng"
+  "n": "Ming Zheng",
+  "note": "Zheng Chenggong rose against the Qing at Nan'ao in 1647, took Xiamen in 1650 and made Xiamen and Jinmen his base; the Yongli Emperor made him Prince of Yanping, and in 1659 his northern expedition against Nanjing failed. In 1661 he crossed the sea to attack Taiwan, held by the Dutch, and took Chikan; he renamed Taiwan Dongdu, made Chikan into Chengtian Fu, set up the two counties of Tianxing and Wannian, and renamed Tayouan Anping Zhen. In the 12th month (February 1662) the Dutch surrendered and left, and in the 5th month of 1662 Zheng Chenggong died. His son Zheng Jing changed the name to Dongning and kept the Yongli era name; in 1674 he responded to the Three Feudatories and held Quanzhou and Zhangzhou, and in 1680 he fell back to Taiwan. In 1683 Shi Lang took Penghu, and Zheng Keshuang surrendered to the Qing."
  },
  "吴周": {
   "n": "Zhou (Wu Sangui)",
-  "s": "Zhou"
+  "s": "Zhou",
+  "note": "Wu Sangui, Prince Pingxi, held Yunnan from 1659. In the autumn of 1673 the Qing court approved the abolition of his feudatory, and in the 11th month Wu Sangui rose in arms at Kunming, styling himself Grand Marshal of All the Armies of the Realm for Punitive Campaigns; he named his state Zhou and made the following year Prince of Zhou 1. Yunnan, Guizhou, Hunan, Sichuan and Guangxi went over to Wu one after another, and Geng Jingzhong in Fujian, Wang Fuchen in Shaanxi and Shang Zhixin in Guangdong rose in support in turn. In the 3rd month of 1678 he proclaimed himself emperor at Hengzhou, with the era name Zhaowu, and in the 8th month he died of illness; his grandson Wu Shifan succeeded him and changed the era name to Honghua. In the 10th month of 1681 Kunming fell, and Wu Shifan killed himself."
  },
  "王辅臣": {
-  "n": "Wang Fuchen"
+  "n": "Wang Fuchen",
+  "note": "Wang Fuchen, provincial military commander of Shaanxi, killed the military commissioner Molo at Ningqiang in the 12th month of 1674 and rebelled against the Qing. Accepting a title from Wu Sangui, he held the area of Pingliang, Qinzhou and Hanzhong; in 1676 he was besieged at Pingliang by Tuhai and surrendered."
  },
  "耿精忠": {
   "n": "Prince Jingnan (Geng Jingzhong)",
-  "s": "Geng Jingzhong"
+  "s": "Geng Jingzhong",
+  "note": "In the 3rd month of 1674 Geng Jingzhong, Prince Jingnan, rose at Fuzhou in support of Wu Sangui, styling himself Grand General in Supreme Command of the Armies. He attacked Wenzhou and Chuzhou in Zhejiang to the north and pushed west into Guangxin and Jianchang in Jiangxi, and he also fought Zheng Jing for Zhangzhou and Quanzhou. In the 9th month of 1676 the Qing army entered Fujian; in the 10th month Geng Jingzhong surrendered, and in 1682 he was executed."
  },
  "大玉兹": {
   "n": "Kazakh Senior Horde",
-  "s": "Senior Horde"
+  "s": "Senior Horde",
+  "note": "One of the three Kazakh hordes, with pastures in Semirechye, the Chu River valley and the Tashkent area. From 1723 it was conquered by the Dzungars and paid them tribute; after the fall of the Dzungars in 1757 it regained its freedom, and in 1758 it declared itself a vassal of the Qing. In the early 19th century Tashkent, Turkistan and other cities were taken by Kokand; in Semirechye some sultans had already asked for Russian subjecthood in 1818–1824, and in 1846–1848 its clans submitted to Russia one after another. In 1847 Russia built the fort of Kopal in Semirechye, and in 1854 the fort of Verny (today's Almaty). Semirechye lay outside the Qing guard posts (karun) but inside the Qing boundary. On the map the Senior Horde of Semirechye and the lower Ili is drawn as a Qing dependency (hatched) from 1759, while the Tashkent cities in the west appear separately as Tashkent; in 1853–1860 it is drawn as Russian encroachment, and the Protocol of Tarbagatai of 1864 ceded it to Russia."
  },
  "中玉兹": {
   "n": "Kazakh Middle Horde",
-  "s": "Middle Horde"
+  "s": "Middle Horde",
+  "note": "One of the three Kazakh hordes, with pastures from the central Kazakh Steppe to the Irtysh. In 1740 it nominally submitted to Russia; in 1757 Ablai declared himself a vassal of the Qing and received the title of khan, and the horde served as a buffer between the Qing and Russia. In 1822 Russia issued the Statute on the Siberian Kirghiz, abolished the khanship of the Middle Horde and set up districts to govern it."
  },
  "小玉兹": {
   "n": "Kazakh Junior Horde",
-  "s": "Junior Horde"
+  "s": "Junior Horde",
+  "note": "One of the three Kazakh hordes, with pastures between the Ural River, the Emba River and the Aral Sea. In 1731 Abulkhair Khan swore allegiance to Russia, and thereafter the horde was under Russian protection (hatched); in 1735 Russia built Orenburg and Orsk on its northern edge. After the return of the Torghuts in 1771, much of the old Kalmyk pasture east of the Volga passed to the Junior Horde. In 1824 Russia abolished the khanship of the Junior Horde."
  },
  "布鲁特": {
   "n": "Burut (Kyrgyz)",
-  "s": "Kyrgyz"
+  "s": "Kyrgyz",
+  "note": "The Kyrgyz nomadic tribes of the western Tian Shan, called Burut by the Qing. They were divided into eastern and western groups, grazing around Lake Issyk-Kul, the Naryn River and the Chu and Talas rivers, and had once been subject to the Dzungars. In 1758 the Eastern Burut tribes declared themselves vassals of the Qing. From 1825 Kokand built Pishpek (today's Bishkek) and other forts in the Chu valley, and some of the Burut came under Kokand's rule. From 1855 the tribes around Lake Issyk-Kul submitted to Russia one after another, and the Protocol of Tarbagatai of 1864 assigned them to Russia; the southern tribes belonged to Kokand and were absorbed into Russia along with Kokand in 1876. On the map, from 1759 the Eastern Burut are drawn as a Qing dependency (hatched); from 1828 the Chu valley is drawn as part of Kokand."
  },
  "浩罕": {
   "n": "Khanate of Kokand",
-  "s": "Kokand"
+  "s": "Kokand",
+  "note": "In 1709 Shahrukh of the Ming tribe made himself independent in the Fergana Valley; around 1740 the city of Kokand was built as the capital, and from 1798 its rulers took the title of khan. In 1759 Irdana Bek declared himself a vassal of the Qing. In the early 19th century, under Alim Khan and Umar Khan, it expanded, taking Tashkent in 1809 (some say 1808) and Turkistan around 1815 and controlling the middle Syr Darya and the Chu valley to the north; it also sheltered Jahangir, a descendant of the khojas, and repeatedly backed his invasions of southern Xinjiang. Russia took Ak-Mechet in 1853; Kokand lost Tashkent in 1865, became a Russian vassal in 1868 (hatched), and was annexed by Russia in 1876."
  },
  "霍塔基": {
   "n": "Hotak dynasty",
-  "s": "Hotaks"
+  "s": "Hotaks",
+  "note": "The Ghilzai Afghans of Kandahar. In 1709 Mirwais rose up and broke away from the Safavids; his son Mahmud took Isfahan in 1722 and proclaimed himself shah of Iran. Ashraf succeeded him and was driven out by Nader in 1729; in 1738 Nader took Kandahar, and the Hotaks came to an end."
  },
  "阿布达里": {
   "n": "Abdalis (Herat)",
-  "s": "Abdalis"
+  "s": "Abdalis",
+  "note": "The Abdali Afghans of the Herat area (forerunners of the Durranis). They broke away from the Safavids in 1716–1717, submitted to Nader in 1732, and were enrolled in Nader's army."
  },
  "阿夫沙尔": {
   "n": "Afsharid dynasty",
-  "s": "Afsharids"
+  "s": "Afsharids",
+  "note": "In 1736 Nader, of the Turkic Afshar tribe, proclaimed himself shah on the Mughan Plain and founded the Afsharid dynasty, with its capital at Mashhad. He took Kandahar in 1738, entered Delhi in 1739, and forced Bukhara and Khiva to submit in 1740. After Nader was assassinated in 1747 his empire fell apart; his grandson Shahrukh held only Khorasan, acknowledging the Afghan Durrani dynasty as overlord (hatched), and in 1796 the Afsharids were destroyed by the Qajars."
  },
  "赞德": {
   "n": "Zand dynasty",
-  "s": "Zands"
+  "s": "Zands",
+  "note": "From 1751 Karim Khan Zand gradually united Iran (except Khorasan) from his base in western Iran; from 1765 he made Shiraz his capital and styled himself \"regent\" (vakil). After Karim Khan's death in 1779 his sons fought each other, and in 1794 the Qajars took Kerman; the last ruler, Lotf Ali Khan, fled to Bam and was captured there."
  },
  "恺加": {
   "n": "Qajar dynasty",
-  "s": "Qajars"
+  "s": "Qajars",
+  "note": "The Turkic Qajar tribe of Astarabad, on the southeastern shore of the Caspian. In the mid-18th century Mohammad Hasan Khan contended with the Zands for supremacy and was defeated and killed in 1759; his son Agha Mohammad Khan escaped home in 1779, made Tehran his capital in 1786, destroyed the Zands in 1794, and in 1796 took Khorasan and was crowned shah. In the reign of Fath-Ali Shah Iran fought Russia twice, ceding the Transcaucasian khanates in the Treaty of Gulistan of 1813 and the Treaty of Turkmenchay of 1828. It took Herat in 1856 and withdrew the next year under British pressure; in 1881 it fixed the northern border of Khorasan with Russia; in 1906 came the Constitutional Revolution, in 1907 the Anglo-Russian Convention divided the country into northern and southern spheres of influence, and in 1909 Russian troops moved into the north."
  },
  "外高加索诸汗国": {
-  "n": "Transcaucasian khanates"
+  "n": "Transcaucasian khanates",
+  "note": "After the death of Nader Shah in 1747 the khanates of eastern Transcaucasia—Ganja, Shirvan (Shamakhi), Quba (Derbent), Baku, Karabakh, Shaki, Erivan and Nakhichevan—went their own ways, nominally acknowledging Iran as overlord. Most were annexed by Russia during the Russo-Persian War of 1804–1813 and ceded in the Treaty of Gulistan of 1813; in 1828 Erivan and Nakhichevan also passed to Russia."
  },
  "卡特利": {
   "n": "Kingdom of Kartli–Kakheti",
-  "s": "Kartli–Kakheti"
+  "s": "Kartli–Kakheti",
+  "note": "The two eastern Georgian kingdoms of Kartli and Kakheti, formerly vassals of the Safavids and of Nader Shah, became independent after 1747, and in 1762 Erekle II united them. In 1783 the Treaty of Georgievsk placed the kingdom under Russian protection (hatched); in 1795 a Qajar army stormed Tbilisi, and in 1801 Russia annexed Kartli–Kakheti."
  },
  "埃及": {
   "n": "Egypt (Muhammad Ali)",
-  "s": "Egypt"
+  "s": "Egypt",
+  "note": "Nominally an Ottoman province, from 1805 it was in practice ruled autonomously by its governor, Muhammad Ali. In 1811–1818, on the sultan's orders, he sent armies into the Hejaz and Najd and destroyed the First Saudi State, and thereafter, until 1840, he held the Hejaz (hatched). Egypt proper lies outside the area this map covers and is not drawn. After the Treaty of London of 1840 Egypt withdrew from the Hejaz and Syria; in 1882 British forces occupied Egypt."
  },
  "沙特": {
   "n": "Saudis (Emirate of Diriyah)",
-  "s": "Saudis"
+  "s": "Saudis",
+  "note": "In 1744 Muhammad ibn Saud, emir of Diriyah, allied with the religious reformer Muhammad ibn Abd al-Wahhab and founded the First Saudi State; it took Riyadh in 1773, Hasa in 1793, and Mecca and Medina in 1803–1805. In 1818 the Egyptian army took Diriyah, and the First Saudi State came to an end; in 1824 Turki restored it with Riyadh as capital (the Second Saudi State). In 1837–1843 the Egyptian army again held Najd; after 1865 the ruler's sons fought among themselves, in 1887 the Rashidi family took Riyadh, and after the Battle of Mulayda in 1891 the Second Saudi State came to an end; in 1902 Ibn Saud retook Riyadh."
  },
  "也门": {
   "n": "Yemen (Qasimid Imamate)",
-  "s": "Yemen"
+  "s": "Yemen",
+  "note": "The imamate of the Qasimi family of the Zaydi school. In 1635 it drove out the Ottoman army and united the Yemeni highlands and the coast; around 1645 it took Aden, and its capital was in the Sanaa area. It declined in the 18th century: between 1728 and 1735 Aden was taken by the Sultan of Lahej, and from 1803 Saudi power reached into the Tihama."
  },
  "阿曼": {
-  "n": "Oman"
+  "n": "Oman",
+  "note": "In 1624 the Yaruba dynasty united inland Oman; in 1650 it drove the Portuguese out of Muscat and afterwards extended its power to the coast of East Africa. In the 1740s there was civil war, and a Persian army invaded for a time; from 1744 the Al Bu Said dynasty ruled, and in the early 19th century Said bin Sultan built a maritime commercial empire centered on Muscat and Zanzibar."
  },
  "马拉塔": {
-  "n": "Marathas"
+  "n": "Marathas",
+  "note": "The Maratha state of the western Deccan. Shivaji was crowned at Raigad in 1674 and died in 1680; his son Sambhaji was captured and killed by the Mughals in 1689, and Sambhaji's younger brother Rajaram fell back to hold Gingee, returning to Satara after Gingee fell in the 11th month of 1697 (January 1698). After 1707 Shahu reigned, while power lay with the Peshwas (chief ministers) Balaji Vishwanath and his son Baji Rao, based at Poona; pushing north, they took Malwa, Gujarat and Orissa, and formed the Maratha Confederacy, headed by the Peshwa and supported by the houses of Scindia (Gwalior), Holkar (Indore), Bhonsle (Nagpur) and Gaekwad (Baroda). In the 12th month of 1760 (January 1761) the Marathas were defeated by Afghanistan at the Third Battle of Panipat; in the three Anglo-Maratha Wars of 1775–1818 they were defeated by Britain."
  },
  "马拉塔诸邦": {
-  "n": "Maratha states"
+  "n": "Maratha states",
+  "note": "After the Third Anglo-Maratha War of 1817–1818 the Peshwa's territory was annexed to Britain's Bombay Presidency, and the houses of Scindia (Gwalior), Holkar (Indore), Bhonsle (Nagpur) and Gaekwad (Baroda) became princely states under British protection (hatched). In 1853 the Bhonsle line died out, and Nagpur was annexed by Britain."
  },
  "拉其普特诸邦": {
-  "n": "Rajput states"
+  "n": "Rajput states",
+  "note": "The Rajput kingdoms of Rajasthan in northwestern India: Mewar (Udaipur), Marwar (Jodhpur), Amber–Jaipur (the city of Jaipur was founded in 1727), Bikaner and others. In the 17th century they acknowledged the Mughals as overlords (Mewar made peace only in 1615); in the 18th century, as the Mughals declined, they became independent and paid tribute to the Marathas; in 1817–1818 they concluded treaties with Britain one after another and became protectorates (hatched)."
  },
  "海得拉巴": {
   "n": "Hyderabad (Nizam)",
-  "s": "Hyderabad"
+  "s": "Hyderabad",
+  "note": "Nizam-ul-Mulk, the Mughal governor of the Deccan, defeated his rival at Shakar Kheda in 1724 and made himself independent in the Deccan while still acknowledging Mughal sovereignty (hatched); his capital was at Aurangabad and later moved to Hyderabad. From the 1740s Hyderabad contended with the Marathas, Mysore, the British and the French, and in 1798 it entered into a subsidiary alliance with Britain, becoming a princely state under British protection (hatched)."
  },
  "奥德": {
-  "n": "Awadh"
+  "n": "Awadh",
+  "note": "The Mughal province of Awadh. Saadat Khan became governor in 1722, after which the office became hereditary; its holders were nominally Mughal viziers but in fact independent (hatched). After its defeat by Britain at the Battle of Buxar in 1764 Awadh came under British control; it took Rohilkhand in 1774, ceded Benares in 1775, and in 1801 ceded Rohilkhand and the Doab as well, half of its territory. Its capital was Lucknow. It was annexed by Britain in 1856; in the uprising of 1857 the British Residency at Lucknow was besieged for five months."
  },
  "孟加拉": {
-  "n": "Bengal"
+  "n": "Bengal",
+  "note": "The Mughal province of Bengal (which also governed Bihar and Orissa). From 1717 it was held hereditarily by nawabs, beginning with Murshid Quli Khan, with their capital at Murshidabad, nominally under the Mughals (hatched). Orissa was ceded to the Marathas in 1751. After the Battle of Plassey in 1757 the nawabs were controlled by the British East India Company; in 1765 the Company acquired the fiscal rights of Bengal, Bihar and Orissa, and from 1772 it governed directly (on the map it belongs to Britain from 1776)."
  },
  "卡纳蒂克": {
   "n": "Carnatic (Arcot)",
-  "s": "Carnatic"
+  "s": "Carnatic",
+  "note": "The nawabate of the Carnatic on the southeastern coast of India, with its capital at Arcot, nominally subject to Hyderabad. After 1736 it annexed the Madurai Nayaks. From the 1740s to the 1760s Britain and France each backed a claimant in the struggle for the post of nawab (the Carnatic Wars); Muhammad Ali, backed by Britain, prevailed, and thereafter the Carnatic was under British control (hatched); it was annexed by Britain in 1801."
  },
  "迈索尔": {
-  "n": "Mysore"
+  "n": "Mysore",
+  "note": "The kingdom of Mysore in southern India. Its Wodeyar royal house made Seringapatam its capital from 1610, and from the mid-17th century it broke away from Vijayanagara and expanded. Hyder Ali took power in 1761, and he and his son Tipu Sultan fought Britain four times; Mysore took Calicut in 1766 and ceded Malabar to Britain in 1792. In 1799 Seringapatam fell and Tipu was killed in battle; Britain restored the Wodeyar royal house, and Mysore became a protectorate (hatched)."
  },
  "马杜赖": {
   "n": "Madurai Nayaks",
-  "s": "Madurai"
+  "s": "Madurai",
+  "note": "One of the nayakas (provincial governors) of Vijayanagara, with its capital at Madurai (later moved to Tiruchirappalli); it became independent after the fall of Vijayanagara in the mid-17th century. It was destroyed by the Carnatic in 1736."
  },
  "坦焦尔": {
-  "n": "Thanjavur"
+  "n": "Thanjavur",
+  "note": "Originally a nayaka of Vijayanagara, it became independent in the mid-17th century. In 1674–1676 the Maratha general Ekoji (Shivaji's younger brother) seized Thanjavur and founded the Maratha kingdom of Thanjavur, independent of the Marathas of Poona. After 1787 it was under British protection (hatched), and in 1799 it handed the administration of the kingdom over to Britain (on the map it belongs to Britain from 1804)."
  },
  "锡克": {
   "n": "Sikh misls",
-  "s": "Sikhs"
+  "s": "Sikhs",
+  "note": "The Sikhs of the Punjab. In the mid-18th century, amid the Afghan invasions and the decline of the Mughals, they formed twelve misls (bands), and from 1765 they held Lahore. In 1799 Ranjit Singh took Lahore; in 1801 he proclaimed himself king and founded the Sikh Empire. He took Multan in 1818 and Kashmir in 1819, and in 1823 Peshawar paid him tribute. After Ranjit Singh's death in 1839 the state fell into internal strife; after the two Anglo-Sikh Wars of 1845–1846 and 1848–1849 Britain annexed the Punjab in 1849, and the Sikh state came to an end."
  },
  "阿富汗": {
   "n": "Afghanistan (Durrani Empire)",
-  "s": "Afghanistan"
+  "s": "Afghanistan",
+  "note": "After Nader Shah was assassinated in 1747, Ahmad Shah Durrani of the Abdali tribe proclaimed himself king at Kandahar and founded the Durrani dynasty. He took Kabul, Herat, the Punjab and Kashmir and suzerainty over Sindh, stormed Delhi in the 12th month of 1756 (January 1757), and crushed the Marathas at Panipat in the 12th month of 1760 (January 1761). Timur Shah moved the capital to Kabul in 1776. After 1793 his sons fought one another, and after 1818 the state split apart: in 1826 Dost Mohammad of the Barakzai tribe held Kabul, Kandahar was held by his brothers, and Herat remained with the Sadozai royal house. In the First Anglo-Afghan War of 1839–1842 the British were defeated and withdrew; in 1863 Dost Mohammad took Herat; in the Second Anglo-Afghan War of 1878–1880, after the Treaty of Gandamak in 1879, Afghanistan's foreign relations came under British control (hatched); in 1893 it agreed on the Durand Line with Britain, and in 1895 Britain and Russia marked out the Wakhan Corridor."
  },
  "赫拉特": {
   "n": "Herat (Sadozais)",
-  "s": "Herat"
+  "s": "Herat",
+  "note": "After the Durrani state broke up, Mahmud Shah and Kamran of the Sadozai royal house held Herat (1818–1842), in opposition to the Barakzai regime at Kabul. In 1842 the vizier Yar Mohammad killed Kamran Shah and took power himself; in 1856 Iran took Herat and withdrew the next year; in 1863 it was merged into Afghanistan."
  },
  "卡拉特": {
   "n": "Khanate of Kalat",
-  "s": "Kalat"
+  "s": "Kalat",
+  "note": "The Brahui khanate of Baluchistan, founded around 1666, with its capital at Kalat. In 1758 it concluded a treaty with Ahmad Shah, acknowledging the Durrani dynasty as overlord and sending troops on its campaigns, but paying no tribute and keeping its internal autonomy; it was at its height under Nasir Khan I (1749–1794). It concluded a treaty with Britain in 1854, and after the Treaty of Jacobabad of 1876 it became a British protectorate (hatched)."
  },
  "信德": {
   "n": "Sindh (Talpurs)",
-  "s": "Sindh"
+  "s": "Sindh",
+  "note": "The emirs of the Talpur family of Sindh, who overthrew the Kalhora dynasty in 1783 and divided the country between them, holding Hyderabad, Khairpur and Mirpur; they nominally acknowledged the Durrani Empire of Afghanistan as their overlord. Annexed by Britain in 1843."
  },
  "廓尔喀": {
-  "n": "Gorkha"
+  "n": "Gorkha",
+  "note": "The Gorkha kingdom in the central hills of Nepal. From 1744 Prithvi Narayan Shah pushed east; in 1768–1769 he destroyed the states of the Kathmandu Valley, moved his capital to Kathmandu and unified Nepal, and Gorkha went on to take Kumaon and Garhwal in the west and to invade Sikkim in the east. It invaded Tsang twice, in 1788 and 1791; defeated by Fukang'an in 1792, it sued for peace and sent tribute. In the Anglo-Nepalese War of 1814–1816 it signed the Treaty of Sugauli, ceding Kumaon, Garhwal and part of the Terai to Britain. From 1846 the Rana family held the office of prime minister by inheritance and wielded real power; in 1855–1856 Nepal invaded Tibet and concluded the Treaty of Thapathali; in 1860 Britain returned the western Terai."
  },
  "不丹": {
-  "n": "Bhutan"
+  "n": "Bhutan",
+  "note": "In 1616 the Zhabdrung Ngawang Namgyal came south from Tibet and founded a state of the Drukpa Kagyu school that united religious and secular rule; in the 1640s it repeatedly beat off attacks by the Tibetan Ganden Phodrang and the Khoshuts. In 1772–1774 it fought Britain over Cooch Behar, was defeated and made peace. After the Duar War of 1865 it ceded its southern plains to Britain; in 1907 Ugyen Wangchuck was chosen as hereditary king, and after the Treaty of Punakha of 1910 its foreign relations were guided by Britain (hatched)."
  },
  "阿霍姆": {
   "n": "Ahom (Assam)",
-  "s": "Ahom"
+  "s": "Ahom",
+  "note": "The Ahom kingdom of the Brahmaputra valley, founded by the Tai in the 13th century, with its capital at Garhgaon (for a time at Rangpur, and from 1794 at Jorhat). In 1662 a Mughal army broke into the capital for a time, but in 1671 the Ahom crushed the Mughals at the Battle of Saraighat, and in 1682 they retook Guwahati. From 1769 the Moamoria rebellion sent the kingdom into decline; it was occupied by Burma from 1817 to 1826 and passed to Britain after the Treaty of Yandabo in 1826."
  },
  "曼尼普尔": {
-  "n": "Manipur"
+  "n": "Manipur",
+  "note": "The Meitei kingdom in the hills south of Assam. In the early 18th century, under King Garib Niwaz, it repeatedly attacked Burma, but after 1758 it was itself invaded by Burma, and from 1819 to 1825 it was under Burmese occupation. Restored after the Treaty of Yandabo in 1826, it came under British protection; after the Anglo-Manipur War of 1891 it became a princely state of British India (hatched)."
  },
  "英国": {
-  "n": "Britain"
+  "n": "Britain",
+  "note": "The English East India Company was founded in 1600; it built Madras (Fort St George) in 1639–1640, acquired Bombay in 1668 and founded Calcutta in 1690. After the Battle of Plassey in 1757 it controlled Bengal; in 1765 it obtained the fiscal rights of Bengal, Bihar and Orissa, and in 1773 a governor-general of Bengal was appointed with authority over all three presidencies. It then fought Mysore and the Marathas repeatedly, destroying Tipu Sultan in 1799, taking Delhi in 1803 and defeating the Marathas in 1818, so that most of India came under its direct rule or became its protectorates. In Southeast Asia it took Penang in 1786 and Singapore in 1819, obtained Malacca in exchange under the Anglo-Dutch Treaty of 1824, and in the First Anglo-Burmese War of 1824–1826 took Assam, Arakan and Tenasserim; it took the coast of Dutch Ceylon in 1796 and destroyed Kandy in 1815. Britain took Hong Kong in 1842, annexed Sindh in 1843 and the Punjab in 1849, took Lower Burma in 1852 and annexed Awadh in 1856; after the Indian uprising of 1857 was put down in 1858, the East India Company's territories passed under the direct rule of the Crown, and in 1877 Queen Victoria took the additional title of Empress of India. Britain destroyed Konbaung in 1885, formed the Federated Malay States in 1895, leased the New Territories and Weihaiwei in 1898 and invaded Tibet in 1904."
  },
  "法国": {
-  "n": "France"
+  "n": "France",
+  "note": "The French East India Company founded Pondicherry in 1674. In the 1740s and 1750s Governor Dupleix expanded in the Carnatic and the Deccan, contending with Britain for supremacy; in the Seven Years' War Pondicherry fell to the British in the 12th month of 1760 (January 1761), and thereafter France kept only Pondicherry and a few other trading posts, which were occupied by Britain and handed back several times. From 1858 France sent troops to Việt Nam, taking Cochinchina in 1862 and 1867; it made Cambodia a protectorate in 1863 and Annam and Tonkin in 1884, which the Qing recognized in 1885 after the Sino-French War; it formed the Indochinese Union in 1887, took Laos in 1893 and leased Guangzhouwan in 1899."
  },
  "西山": {
   "n": "Tây Sơn dynasty",
-  "s": "Tây Sơn"
+  "s": "Tây Sơn",
+  "note": "In 1771 the brothers Nguyễn Nhạc, Nguyễn Lữ and Nguyễn Huệ rose at Tây Sơn in Quy Nhơn. Nguyễn Nhạc proclaimed himself king in 1776 and emperor in 1778, with his capital at Quy Nhơn. In 1786 Nguyễn Huệ marched north and destroyed the Trịnh lords; in 1788 he proclaimed himself emperor (Quang Trung), and in the 1st month of 1789 he routed the Qing army at Đống Đa. Soon afterwards he was invested by the Qing as King of Annam, with his capital at Phú Xuân (Huế). Nguyễn Huệ died in 1792 and was succeeded by his son Nguyễn Quang Toản, who was destroyed by Nguyễn Ánh in 1802."
  },
  "越南": {
   "n": "Việt Nam (Nguyễn dynasty)",
-  "s": "Việt Nam"
+  "s": "Việt Nam",
+  "note": "In 1802 Nguyễn Ánh destroyed the Tây Sơn and unified Việt Nam, adopting the era name Gia Long, with his capital at Huế. He asked for \"Nam Việt\" as the name of the state; in 1803 the Qing court settled on \"Việt Nam\" instead, and early in 1804 he was invested as King of Việt Nam. From 1813 Việt Nam held Cambodia as a protectorate (hatched); under the Minh Mạng Emperor (1820–1841) power was centralized, and in 1832 Việt Nam annexed what remained of Champa. In 1858 France and Spain sent troops; in 1862 Việt Nam ceded the three eastern provinces of Cochinchina, and in 1867 it lost the three western provinces as well. By the two Treaties of Huế of 1883 and 1884 it became a French protectorate (hatched; from 1885 the map calls it Annam), while Tonkin was placed under direct French administration; by the Treaty of Tianjin (1885) the Qing gave up its suzerainty."
  },
  "河仙": {
   "n": "Hà Tiên (Mạc family)",
-  "s": "Hà Tiên"
+  "s": "Hà Tiên",
+  "note": "In 1708 Mạc Cửu, a native of Leizhou in Guangdong, founded a port polity at Hà Tiên on the eastern shore of the Gulf of Siam, acknowledging the Nguyễn lords as overlords (hatched); it was at its height under his son Mạc Thiên Tứ. In 1771 it was crushed by Taksin of Siam; in 1777 Mạc Thiên Tứ fled to Siam, after which Hà Tiên was absorbed into Gia Định, and in 1802 it passed to Việt Nam."
  },
  "暹罗": {
-  "n": "Siam"
+  "n": "Siam",
+  "note": "After the fall of Ayutthaya in 1767, Taksin restored the kingdom at Thonburi, unified Siam in 1770, took Chiang Mai in the 12th month of 1774 (January 1775) and took Vientiane in 1778–1779. In 1782 Chao Phraya Chakri founded the Chakri dynasty (as Rama I) and moved the capital across the river to Bangkok; Siam took Patani in 1786 and Battambang and Angkor in 1794. In 1827–1828 it put down the revolt of Chao Anouvong of Vientiane and razed the city. In 1855 it signed the Bowring Treaty with Britain, opening the country to trade; Chulalongkorn (Rama V) carried out reforms and kept Siam independent between Britain and France. After the Franco-Siamese War of 1893 Siam ceded the Lao lands east of the Mekong; in 1904 it ceded Sayaboury and Champasak on the right bank of the Mekong, and in 1907 Battambang and Siem Reap; and in 1909 it transferred its suzerainty over Kedah, Kelantan and the other Malay states to Britain."
  },
  "琅勃拉邦": {
-  "n": "Luang Prabang"
+  "n": "Luang Prabang",
+  "note": "The northern kingdom formed when Lan Xang split in 1707, with its capital at Luang Prabang. It was a vassal of Burma from 1765 (hatched) and of Siam from 1778–1779 (hatched). After the Franco-Siamese Treaty of 1893 the royal capital and the lands east of the Mekong passed to French Laos; Sayaboury on the right bank remained Siamese until it too was ceded to France in 1904."
  },
  "万象": {
-  "n": "Vientiane"
+  "n": "Vientiane",
+  "note": "The central kingdom formed when Lan Xang split in 1707, with its capital at Vientiane. It was a vassal of Burma from 1765 (hatched); in 1778–1779 Taksin sent Chao Phraya Chakri to take Vientiane, carrying off the Emerald Buddha, and thereafter the kingdom was a vassal of Siam (hatched). In 1826 Chao Anouvong rose against Siam; he was defeated in 1827–1828, the city of Vientiane was razed, and the kingdom was annexed by Siam."
  },
  "占巴塞": {
-  "n": "Champasak"
+  "n": "Champasak",
+  "note": "The southern kingdom that broke away from Vientiane in 1713, with its capital at Champasak. It was a vassal of Siam from 1778 (hatched). The Franco-Siamese Treaty of 1893 ceded the area of Pakse and Stung Treng on the left bank of the Mekong to France, and in 1904 Champasak on the right bank was also ceded to France and joined to French Laos."
  },
  "贡榜": {
-  "n": "Konbaung"
+  "n": "Konbaung",
+  "note": "In 1752 Alaungpaya, headman of the village of Moksobo, rose against the Mon and founded the Konbaung dynasty; he destroyed Pegu in 1757 and unified Burma. Its capitals were Shwebo, Sagaing (1760), Ava (1765) and Amarapura (1783). Konbaung took Ayutthaya in 1767, fought the Qing from 1765 to 1769 and made peace at Kaungton in 1769, and destroyed Arakan in the 11th month of 1784 (January 1785). From 1817 it held Assam, and from 1819 Manipur, which led to the First Anglo-Burmese War (1824–1826); by the Treaty of Yandabo it ceded Arakan and Tenasserim and gave up Assam and Manipur. It lost Lower Burma in the Second Anglo-Burmese War of 1852, and in 1857 King Mindon built Mandalay; in the Third Anglo-Burmese War of 1885 King Thibaw was captured and exiled, ending the Konbaung dynasty, and the next year Burma was incorporated into British India."
  },
  "吉打": {
-  "n": "Kedah"
+  "n": "Kedah",
+  "note": "The Kedah Sultanate in the northwest of the Malay Peninsula, which sent gold and silver flowers as tribute to Siam, off and on. It leased Penang to Britain in 1786, and from the early years of the Chakri dynasty it was under Siamese control (hatched); in 1821 Siam occupied it and the sultan fled. The sultan was restored in 1842, still as a vassal of Siam (hatched); after the Anglo-Siamese Treaty of 1909 it passed under British protection, and the map merges it into the Unfederated Malay States."
  },
  "霹雳": {
-  "n": "Perak"
+  "n": "Perak",
+  "note": "The tin-producing Perak Sultanate on the west coast of the Malay Peninsula. In the early 17th century it was under Aceh's control, and after 1650 it concluded a treaty with the Dutch giving them a monopoly of its tin. By the Pangkor Treaty of 1874 it accepted a British Resident (hatched), and in 1895 it joined the Federated Malay States."
  },
  "日惹": {
-  "n": "Yogyakarta"
+  "n": "Yogyakarta",
+  "note": "The Yogyakarta Sultanate, separated from Mataram by the Treaty of Giyanti of 1755; its first sultan was Hamengkubuwono I. A Dutch vassal (hatched)."
  },
  "兰芳": {
   "n": "Lanfang Kongsi",
-  "s": "Lanfang"
+  "s": "Lanfang",
+  "note": "A Chinese gold-mining kongsi (a kongsi republic) founded in 1777 at Mandor in western Borneo by Luo Fangbo of Jiaying Zhou in Guangdong; its head bore the title Datang Zongzhang (Chief of the Great Tang). It maneuvered between the Pontianak Sultanate and the Dutch, and was destroyed by the Dutch in 1884."
  },
  "拉达克": {
-  "n": "Ladakh"
+  "n": "Ladakh",
+  "note": "The kingdom of Ladakh (Namgyal dynasty) in western Tibet, with its capital at Leh. Around 1630 Sengge Namgyal destroyed Guge and took Ngari; in 1679–1684 Ladakh fought a Mongol and Tibetan army led by Galdan Tsewang and was relieved with the help of the Mughal army in Kashmir; in 1684 it concluded the Treaty of Tingmosgang, returning Ngari and undertaking to send regular tribute missions to Lhasa. After 1834 it was annexed by the Dogras of Jammu, and from 1846 it belonged to the princely state of Jammu and Kashmir."
  },
  "科布多参赞": {
-  "n": "Khovd (Qing)"
+  "n": "Khovd (Qing)",
+  "note": "The jurisdiction of the Khovd councilor (set up in 1762), under the Uliastai general, governing the Dörbet, Zakhchin, Myangad, Altai Uriankhai and other tribes of western Outer Mongolia from the city of Khovd. The Protocol of Tarbagatai of 1864 ceded part of its northwest to Russia, and in 1906 a separate Altay amban was set up."
  },
  "唐努乌梁海": {
-  "n": "Tannu Uriankhai"
+  "n": "Tannu Uriankhai",
+  "note": "The Uriankhai tribes north of the Tannu-Ola Mountains, organized into banners after the conquest of the Dzungars in 1757–1758 and placed directly under the Uliastai general; the Qing counted them as part of Outer Mongolia. After the boundary survey of 1864 Russian merchants and settlers gradually moved in."
  },
  "台湾省": {
-  "n": "Taiwan Province"
+  "n": "Taiwan Province",
+  "note": "Taiwan was originally Taiwan Fu of Fujian. Japan sent troops to Taiwan in 1874, and in the Sino-French War of 1884–1885 French forces attacked Jilong and Danshui. In October 1885 the Qing court made Taiwan a province, with Liu Mingchuan as its first governor. The provincial capital was first fixed at Taiwan Fu (today's Taichung), but it was never finished, and the governor sat at Taipei, to which the capital was formally moved in 1894; in 1895 it was ceded to Japan by the Treaty of Shimonoseki."
  },
  "阿尔泰区": {
-  "n": "Altay (Amban)"
+  "n": "Altay (Amban)",
+  "note": "In 1906 the Altai Uriankhai, the New Torghuts and the New Khoshuts were separated from the jurisdiction of the Khovd councilor and placed under a newly created Altay amban, who resided at Chenghuasi (today's Altay, Xinjiang)."
  },
  "川边": {
-  "n": "Sichuan Frontier"
+  "n": "Sichuan Frontier",
+  "note": "The jurisdiction of the Sichuan–Yunnan frontier commissioner. After the Batang Incident of 1905, Zhao Erfeng was made Sichuan–Yunnan frontier commissioner in 1906 and replaced the native chieftaincies with regular officials at Batang, Litang, Dege and elsewhere; in 1909–1910 he advanced to Chamdo, Drayab and other places."
  },
  "太平天国": {
   "n": "Taiping Heavenly Kingdom",
-  "s": "Taiping"
+  "s": "Taiping",
+  "note": "In January 1851 Hong Xiuquan rose at Jintian in Guiping, Guangxi, and proclaimed the Taiping Heavenly Kingdom. In March 1853 the Taipings took Nanjing, renamed it Tianjing and made it their capital; they launched the Northern and Western Expeditions, and for a time swept the middle and lower Yangtze. After the Tianjing Incident of 1856 the kingdom went into decline; in 1860 it broke the Jiangnan Grand Camp and took Suzhou and Changzhou, but it lost Anqing in 1861, and in July 1864 Tianjing fell. The remnants fought on in Fujian and Guangdong until their defeat in 1866."
  },
  "小刀会": {
   "n": "Small Swords Society (Shanghai)",
-  "s": "Small Swords"
+  "s": "Small Swords",
+  "note": "The Small Swords Uprising in Shanghai, led by Liu Lichuan in September 1853, which took the walled county town of Shanghai and adopted the calendar of the Taiping Heavenly Kingdom; in February 1855 Qing forces, aided by French troops, took the town."
  },
  "大成国": {
   "n": "Dacheng Kingdom",
-  "s": "Dacheng"
+  "s": "Dacheng",
+  "note": "In 1855 Chen Kai and Li Wenmao of the Heaven and Earth Society of Guangdong led their forces into Guangxi and took Xunzhou (today's Guiping), which they renamed Xiujing, proclaiming the Dacheng Kingdom. For a time they took Wuzhou, Liuzhou and other places; Xunzhou fell in 1861, and the last of their forces were wiped out in 1864."
  },
  "捻军": {
-  "n": "Nian"
+  "n": "Nian",
+  "note": "The Nian bands north of the Huai, who rose from 1853 in response to the Taiping army. In 1855 the Nian leaders met at Zhiheji (today's Guoyang) and chose Zhang Lexing as their chief, with northern Anhui as their base. After Zhiheji fell and Zhang Lexing was killed in 1863, the remnants joined forces with the Taiping leader Lai Wenguang and turned to mobile warfare; in 1865 they wiped out Sengge Rinchen and his army at Caozhou, and in 1868 the Eastern and Western Nian were destroyed one after the other."
  },
  "杜文秀": {
   "n": "Dali (Du Wenxiu)",
-  "s": "Dali"
+  "s": "Dali",
+  "note": "In 1856 the Hui Muslims of Yunnan rose in revolt. Du Wenxiu held Dali, styling himself Generalissimo of All Forces, acknowledged the Taiping Heavenly Kingdom and held out against the Qing court for more than ten years; at his height he held more than fifty cities in western Yunnan. Dali fell in winter 1872; Du Wenxiu took poison, came out to surrender and was put to death."
  },
  "苗民军": {
   "n": "Miao rebels of eastern Guizhou",
-  "s": "Miao rebels"
+  "s": "Miao rebels",
+  "note": "In 1855 Zhang Xiumei rose at Taigong in southeastern Guizhou, and rebel forces of various peoples held the area of Taigong, Qingjiang, Kaili (Lushan) and Zhenyuan. Zhang Xiumei was captured in 1872, and the rising failed."
  },
  "陕甘回民军": {
   "n": "Shaanxi–Gansu Muslim rebels",
-  "s": "Muslim rebels"
+  "s": "Muslim rebels",
+  "note": "In 1862 the Hui Muslims of Shaanxi rose in revolt, and the rising soon spread to Gansu: Ma Hualong held Jinjipu, Ma Zhan'ao held Hezhou, Ma Guiyuan held Xining and Ma Wenlu held Suzhou. Zuo Zongtang campaigned against them from 1869; Jinjipu fell in 1871, Ma Zhan'ao surrendered and Xining was pacified in 1872, and Suzhou fell in 1873."
  },
  "新疆回民军": {
   "n": "Muslim regimes of Xinjiang",
-  "s": "Muslim regimes"
+  "s": "Muslim regimes",
+  "note": "In summer 1864 Hui Muslims and Uyghurs rose one after another at Kucha, Ürümqi, Yarkand, Khotan and elsewhere; Rashidin at Kucha, Tuo Ming at Ürümqi (who styled himself the Muslim King) and others each held a region, and Ili fell in 1866. Amid the turmoil Yakub Beg, an officer of Kokand, entered Kashgar in 1865."
  },
  "阿古柏": {
   "n": "Yettishar (Yakub Beg)",
-  "s": "Yettishar"
+  "s": "Yettishar",
+  "note": "Yakub Beg, an officer of Kokand, entered Kashgar in 1865 with Jahangir's son and soon seized power; in 1867 he founded the so-called \"Yettishar Khanate\" (\"land of seven cities\"), took Ürümqi in 1870, and was recognized by Britain, Russia and the Ottomans. In 1876 Zuo Zongtang's forces recovered northern Xinjiang; in May 1877 Yakub Beg died at Korla, in December the Qing army retook Kashgar, and early the next year it pacified Khotan."
  },
  "香港": {
-  "n": "Hong Kong"
+  "n": "Hong Kong",
+  "note": "British forces occupied Hong Kong Island in January 1841, and it was ceded to Britain by the Treaty of Nanjing in 1842; the Convention of Beijing of 1860 ceded the southern tip of the Kowloon Peninsula, and in 1898 the Convention for the Extension of Hong Kong Territory leased the New Territories south of the Shenzhen River for ninety-nine years."
  },
  "英占舟山": {
   "n": "Zhoushan (British occupation)",
-  "s": "Zhoushan"
+  "s": "Zhoushan",
+  "note": "In the Opium War British forces first took Dinghai in July 1840, and took it again in October 1841. The Treaty of Nanjing provided that British troops would remain on Zhoushan and Gulangyu until the indemnity was paid and then hand them back; they withdrew in 1846."
  },
  "台湾": {
-  "n": "Taiwan (under Japanese occupation)"
+  "n": "Taiwan (under Japanese occupation)",
+  "note": "The Treaty of Shimonoseki of 1895 ceded Taiwan and Penghu to Japan. Officials and people in Taiwan set up the \"Republic of Formosa\" to resist, and Liu Yongfu held Tainan until it fell in October; resistance to Japan continued across the island thereafter. Japan set up the Office of the Governor-General of Taiwan at Taipei."
  },
  "胶州湾": {
-  "n": "Jiaozhou Bay"
+  "n": "Jiaozhou Bay",
+  "note": "In November 1897 Germany, using the Juye Incident as a pretext, sent troops to occupy Jiaozhou Bay, and in March 1898 the Sino-German Jiao'ao lease treaty leased it for ninety-nine years. Germany made Qingdao a naval port and obtained the right to build the Qingdao–Jinan Railway."
  },
  "威海卫": {
-  "n": "Weihaiwei"
+  "n": "Weihaiwei",
+  "note": "Base of the Beiyang Fleet. Japanese forces took it in February 1895 and held it as security for the indemnity under the Treaty of Shimonoseki (hatched), withdrawing in May 1898; in July of that year Britain leased it, for the same term as the Russian lease of Port Arthur."
  },
  "关东州": {
-  "n": "Kwantung Leased Territory"
+  "n": "Kwantung Leased Territory",
+  "note": "Port Arthur (Lüshun) and Dalny (Dalian), at the southern tip of the Liaodong Peninsula. Russia leased them in 1898 for twenty-five years and built the South Manchuria branch line; after the Russo-Japanese War they passed to Japan under the Treaty of Portsmouth of 1905, becoming the Kwantung Leased Territory, and the Government-General of Kwantung was set up."
  },
  "广州湾": {
-  "n": "Guangzhouwan"
+  "n": "Guangzhouwan",
+  "note": "Guangzhouwan, on the east coast of the Leizhou Peninsula. French troops landed in April 1898, and in November 1899 the Sino-French Guangzhouwan lease convention leased it for ninety-nine years; it was attached to French Indochina."
  },
  "八国联军": {
   "n": "Eight-Nation Alliance occupation zone",
-  "s": "Allied occupation"
+  "s": "Allied occupation",
+  "note": "In June 1900 eight powers (Britain, France, Germany, Russia, the United States, Japan, Italy and Austria) formed the Eight-Nation Alliance, which took Dagu, and Tianjin in July, and entered Beijing on 14 August; Empress Dowager Cixi and the Guangxu Emperor fled west to Xi'an. The allies set up the Tianjin Provisional Government, occupied Beijing in sectors, and in October took Baoding and Shanhai Pass (hatched). After the Boxer Protocol was signed in September 1901 they withdrew from Beijing; Tianjin was handed back in August 1902."
  },
  "草原": {
-  "n": "Kazakh Steppe (Kazakh)"
+  "n": "Kazakh Steppe (Kazakh)",
+  "note": "The former lands of the Kazakh Middle and Junior Hordes. Russia abolished the khanships of the Middle Horde in 1822 and the Junior Horde in 1824, placing them under Western Siberia and Orenburg respectively; from the 1840s the Senior Horde also submitted. Kenesary Kasymov led a revolt from 1837 to 1847. In 1868 the region was reorganized into the provinces of Akmolinsk, Semipalatinsk, Turgay and Uralsk; in 1882 Akmolinsk, Semipalatinsk and Semirechye were combined as the Steppe Governorate-General (Semirechye was detached in 1899)."
  },
  "高加索": {
-  "n": "Caucasus Viceroyalty"
+  "n": "Caucasus Viceroyalty",
+  "note": "Russia's possessions in Transcaucasia. Russia annexed eastern Georgia in 1801; through two Russo-Persian wars, ending in 1813 and 1828, it gained Baku, Ganja and Shusha, and Erivan and Nakhichevan; in 1844 it created the office of viceroy of the Caucasus, seated at Tiflis; and the Treaty of Berlin of 1878 added Kars, Ardahan and Batum."
  },
  "突厥斯坦": {
-  "n": "Russian Turkestan (Uzbek)"
+  "n": "Russian Turkestan (Uzbek)",
+  "note": "Russia's Governorate-General of Turkestan in Central Asia (created in 1867, seated at Tashkent). From 1864 Russian troops took Chimkent, Tashkent (1865), Khujand (1866) and Samarkand (1868), and in 1876 Russia annexed the Khanate of Kokand as Fergana Province. In the Transcaspian region Russia built Krasnovodsk in 1869, took the Akhal-Teke lands in 1881, Merv in 1884 and Panjdeh in 1885."
  },
  "俄占伊犁": {
   "n": "Ili (Russian occupation)",
-  "s": "Ili"
+  "s": "Ili",
+  "note": "In July 1871 Russia sent troops to occupy Ili on the pretext of \"recovering and holding it on the Qing's behalf\" (hatched). In 1879 Chonghou signed the Treaty of Livadia without authority, and the Qing court refused to ratify it; in 1881 Zeng Jize negotiated a revised treaty, the Treaty of Saint Petersburg (1881), and in 1882 Russia returned Ili, though the land west of the Khorgos River remained ceded to Russia."
  },
  "北伊朗占领区": {
-  "n": "Northern Iran (Russian occupation)"
+  "n": "Northern Iran (Russian occupation)",
+  "note": "During the Iranian Constitutional Revolution Russian troops entered Tabriz and Qazvin in 1909, and thereafter northern Iran long remained under Russian occupation (hatched). The Anglo-Russian Convention of 1907 assigned northern Iran to Russia's sphere of influence."
  },
  "桦太": {
-  "n": "Karafuto"
+  "n": "Karafuto",
+  "note": "Southern Sakhalin. The Russo-Japanese Treaty of Shimoda of 1855 did not divide Sakhalin, and Japanese and Russians lived there side by side; the Convention of Beijing of 1860 ceded the land east of the Ussuri, together with Sakhalin, to Russia (the map draws it as Russian for 1860–1871, with hatching to show joint Russo-Japanese settlement and an undecided status), and under the Treaty for the Exchange of Sakhalin for the Kuril Islands of 1875 the whole island went to Russia. The part south of 50° N was ceded to Japan by the Treaty of Portsmouth of 1905 and named Karafuto, and the Karafuto Agency was set up in 1907."
  },
  "美国": {
-  "n": "United States"
+  "n": "United States",
+  "note": "The United States. It bought Alaska in 1867, gained the Philippines and Guam in the Spanish–American War of 1898, occupied Wake Island in 1899, and in the same year proposed the \"Open Door\" in China to the Powers."
  },
  "阿拉斯加": {
-  "n": "Alaska (United States)"
+  "n": "Alaska (United States)",
+  "note": "Russian America, which Russia sold to the United States in 1867 for $7.2 million; the map covers only the western Aleutian Islands."
  },
  "菲律宾": {
-  "n": "Philippines (US)"
+  "n": "Philippines (US)",
+  "note": "In the Spanish–American War of 1898 American forces took Manila, and by the Treaty of Paris in December Spain ceded the Philippines to the United States; the Philippine Republic led by Aguinaldo resisted the Americans in the Philippine–American War of 1899–1902. In 1899 the Sultan of Sulu accepted American protection."
  },
  "关岛": {
-  "n": "Guam"
+  "n": "Guam",
+  "note": "Guam, at the southern end of the Mariana Islands, was occupied by American forces in the Spanish–American War of 1898 and ceded to the United States by the Treaty of Paris."
  },
  "威克岛": {
-  "n": "Wake Island"
+  "n": "Wake Island",
+  "note": "Wake Island in the North Pacific, claimed by the United States in 1899."
  },
  "德国": {
-  "n": "Germany"
+  "n": "Germany",
+  "note": "The German Empire (unified in 1871). From 1884 it acquired colonies in the Pacific such as northeastern New Guinea, and in 1898 it leased Jiaozhou Bay."
  },
  "德属新几内亚": {
-  "n": "German New Guinea"
+  "n": "German New Guinea",
+  "note": "Germany's colonies in the Pacific: it declared protectorates over northeastern New Guinea (Kaiser-Wilhelmsland) and the Bismarck Archipelago in 1884, the Marshall Islands in 1885, the northern Solomon Islands in 1886 and Nauru in 1888, and in 1899 it bought the Caroline, Palau and Northern Mariana Islands from Spain."
  },
  "锡兰": {
-  "n": "Ceylon"
+  "n": "Ceylon",
+  "note": "The island of Ceylon. Britain took the coast from the Dutch in 1796; it became a British crown colony in 1802, and with the destruction of the Kingdom of Kandy in 1815 the whole island was British."
  },
  "锡金": {
-  "n": "Sikkim"
+  "n": "Sikkim",
+  "note": "The kingdom of Sikkim on the southern slopes of the Himalayas. It ceded Darjeeling to the British East India Company in 1835; after the Treaty of Tumlong of 1861 it became a British protectorate (hatched), which the Sino-British Convention relating to Sikkim and Tibet of 1890 recognized."
  },
  "克什米尔": {
-  "n": "Jammu and Kashmir"
+  "n": "Jammu and Kashmir",
+  "note": "After the First Anglo-Sikh War of 1846 Britain sold the Kashmir Valley to Gulab Singh, the Dogra raja of Jammu, who joined it with Jammu, Ladakh and Baltistan as the princely state of Jammu and Kashmir, a British vassal (hatched); in 1860 it took Gilgit again."
  },
  "马尔代夫": {
-  "n": "Maldives"
+  "n": "Maldives",
+  "note": "The Maldives Sultanate in the Indian Ocean, which in 1887 concluded a treaty with British Ceylon and became a British protectorate (hatched)."
  },
  "安达曼": {
-  "n": "Andaman and Nicobar Islands"
+  "n": "Andaman and Nicobar Islands",
+  "note": "The Andaman and Nicobar Islands in the Bay of Bengal. In 1858 Britain set up a penal colony at Port Blair to hold participants in the Indian uprising of 1857; the Nicobar Islands were acquired from Denmark in 1869."
  },
  "英属缅甸": {
-  "n": "Burma (British India)"
+  "n": "Burma (British India)",
+  "note": "The parts of Burma that passed to Britain: Arakan and Tenasserim, gained in the First Anglo-Burmese War in 1826, and Pegu (Lower Burma), taken in the Second Anglo-Burmese War in 1852, were combined in 1862 as the province of British Burma, seated at Rangoon and part of British India. In the Third Anglo-Burmese War of 1885 the Konbaung dynasty was destroyed, and Upper Burma too passed to Britain."
  },
  "掸邦": {
-  "n": "Shan States"
+  "n": "Shan States",
+  "note": "The Shan chieftaincies of eastern Burma, which had acknowledged the Konbaung dynasty as overlord. After the fall of Konbaung in 1885 they were independent for a time; between 1887 and 1890 they submitted to Britain one after another, keeping self-rule under their chieftains as British vassals (hatched). Under the Sino-British supplementary articles of 1897 to the Burma convention, Namkham passed to Britain on \"perpetual lease\"."
  },
  "海峡殖民地": {
-  "n": "Straits Settlements"
+  "n": "Straits Settlements",
+  "note": "In 1826 the British East India Company combined Penang, Malacca and Singapore as the Straits Settlements, which became a British crown colony in 1867, seated at Singapore; Labuan, a British colony from 1848, was incorporated in 1907."
  },
  "马来联邦": {
-  "n": "Federated Malay States"
+  "n": "Federated Malay States",
+  "note": "After the Pangkor Treaty of 1874 Britain placed a Resident in Perak, soon extending the system to Selangor and Sungai Ujong, and in 1888 to Pahang. In 1895 the four states of Perak, Selangor, Negeri Sembilan and Pahang were combined as the Federated Malay States, with their capital at Kuala Lumpur, under the overall control of British Residents (hatched)."
  },
  "马来属邦": {
-  "n": "Unfederated Malay States"
+  "n": "Unfederated Malay States",
+  "note": "The four states of Kedah, Kelantan, Terengganu and Perlis in the northern Malay Peninsula, formerly vassals of Siam, passed to Britain under the Anglo-Siamese Treaty of 1909 and received British advisers (hatched); Johor, under British protection from 1885, accepted a British General Adviser in 1910."
  },
  "雪兰莪": {
-  "n": "Selangor"
+  "n": "Selangor",
+  "note": "The Selangor Sultanate on the west coast of the Malay Peninsula. In 1857 Chinese miners opened the tin mines of Kuala Lumpur, and civil war followed in 1867–1874; in 1874 Britain placed a Resident there (hatched), and in 1895 Selangor joined the Federated Malay States."
  },
  "森美兰": {
-  "n": "Negeri Sembilan"
+  "n": "Negeri Sembilan",
+  "note": "The Minangkabau states north of Malacca (Sungai Ujong, Rembau and others), later known together as Negeri Sembilan. In 1874 Britain placed a Resident in Sungai Ujong (hatched), and in 1895 Negeri Sembilan joined the Federated Malay States."
  },
  "沙捞越": {
-  "n": "Sarawak (Brooke Raj)"
+  "n": "Sarawak (Brooke Raj)",
+  "note": "In 1841 the Sultan of Brunei made the Englishman James Brooke Rajah of Sarawak, and the Brooke family ruled by inheritance (the \"White Rajahs\"), extracting from Brunei the Rajang basin (1853), the Baram River (1882), Limbang (1890) and other lands; in 1888 Sarawak became a British protectorate (hatched)."
  },
  "北婆罗洲": {
-  "n": "British North Borneo"
+  "n": "British North Borneo",
+  "note": "Sabah in northeastern Borneo, formerly belonging to Brunei and Sulu. In 1877–1878 the Austrian Overbeck and the British merchant Dent leased the territory from the two sultanates; in 1881 the British North Borneo Company received a charter, and in 1888 the territory became a British protectorate (hatched)."
  },
  "澳大利亚": {
-  "n": "Australia"
+  "n": "Australia",
+  "note": "Britain's colonies in Australia. The area of Cape York originally belonged to New South Wales, and Queensland was separated from it in 1859; in 1901 the colonies federated as the Commonwealth of Australia."
  },
  "巴布亚": {
-  "n": "Papua (Australian)"
+  "n": "Papua (Australian)",
+  "note": "Southeastern New Guinea. Britain declared a protectorate in 1884, which became the colony of British New Guinea in 1888, seated at Port Moresby; in 1906 it was transferred to the Commonwealth of Australia and renamed the Territory of Papua."
  },
  "所罗门": {
-  "n": "British Solomon Islands"
+  "n": "British Solomon Islands",
+  "note": "The southern Solomon Islands, declared a British protectorate in 1893 and extended in 1898–1900 to Santa Isabel and other islands (obtained from Germany in exchange); seated at Tulagi."
  },
  "吉尔伯特": {
-  "n": "Gilbert and Ellice Islands"
+  "n": "Gilbert and Ellice Islands",
+  "note": "The Gilbert and Ellice Islands, declared a British protectorate in 1892; Ocean Island was added in 1900."
  },
  "南圻": {
-  "n": "Cochinchina (Nam Kỳ)"
+  "n": "Cochinchina (Nam Kỳ)",
+  "note": "Cochinchina (Nam Kỳ in Việt Nam). France invaded Việt Nam from 1858; the first Treaty of Sài Gòn of 1862 ceded the three eastern provinces of Biên Hòa, Gia Định and Định Tường and Côn Lôn Island, and in 1867 France also seized the three western provinces of Vĩnh Long, An Giang and Hà Tiên. It became a colony under direct French rule, seated at Sài Gòn."
  },
  "北圻": {
-  "n": "Tonkin (Bắc Kỳ)"
+  "n": "Tonkin (Bắc Kỳ)",
+  "note": "Tonkin (Bắc Kỳ in Việt Nam). French forces took Hà Nội twice, in 1873 and 1882; the two Treaties of Huế of 1883 and 1884 made Việt Nam a French protectorate, and Tonkin was ruled by a French resident-superior. After the Sino-French War, the Treaty of Tianjin (1885) recognized France's protectorate over Việt Nam."
  },
  "老挝": {
-  "n": "Laos"
+  "n": "Laos",
+  "note": "The Lao states of the middle Mekong (Luang Prabang, the former lands of Vientiane, Xieng Khouang and Champasak). After the Franco-Siamese War of 1893 Siam ceded the left bank of the Mekong; in 1895 the Sino-French Supplementary Boundary Convention gave France Mengwu and Wude, and in 1904 France also gained Sayaboury and Champasak on the right bank. Together they formed French Laos, part of the Indochinese Union."
  },
  "巴厘": {
   "n": "Balinese kingdoms",
-  "s": "Bali"
+  "s": "Bali",
+  "note": "The Hindu kingdoms of Bali, such as Klungkung and Badung, together with Lombok, which they ruled. The Dutch sent three expeditions in 1846–1849 that conquered northern Bali, and took Lombok in 1894; in 1906–1908 the royal houses of Badung and Klungkung died together in the \"puputan\" (ritual self-sacrifice), and the whole of Bali passed to the Dutch."
  },
  "亚丁": {
-  "n": "Aden"
+  "n": "Aden",
+  "note": "In 1839 the British East India Company seized the port of Aden, which was placed under the Bombay Presidency; after the Suez Canal opened (1869) it became a coaling station at the mouth of the Red Sea."
  },
  "亚丁保护地": {
-  "n": "Aden Protectorate"
+  "n": "Aden Protectorate",
+  "note": "The sultanates and tribes of the Aden hinterland, such as Lahej, Hadhramaut and Mahra, which from the 1880s concluded protection treaties with Britain one after another (hatched)."
  },
  "特鲁西尔": {
-  "n": "Trucial States"
+  "n": "Trucial States",
+  "note": "The sheikhdoms of Abu Dhabi, Sharjah, Dubai and others on the southern shore of the Persian Gulf. Britain concluded truces with them from 1820, a Perpetual Maritime Truce in 1853 and exclusive agreements in 1892, making them British protectorates (hatched)."
  },
  "巴林": {
-  "n": "Bahrain"
+  "n": "Bahrain",
+  "note": "The island of Bahrain, ruled by the Al Khalifa family, which accepted British protection by a treaty of 1861 (hatched) and concluded further exclusive agreements in 1880 and 1892."
  },
  "卡塔尔": {
-  "n": "Qatar"
+  "n": "Qatar",
+  "note": "The Qatar Peninsula, led by the Al Thani family from the mid-19th century. In 1871 the Ottoman Empire sent troops to Hasa, and Qatar accepted Ottoman suzerainty (hatched)."
  },
  "科威特": {
-  "n": "Kuwait"
+  "n": "Kuwait",
+  "note": "Kuwait, ruled by the Al Sabah family, which nominally acknowledged the Ottoman Empire as overlord (hatched); in 1899 Mubarak concluded a secret agreement with Britain and accepted British protection."
  },
  "拉希德": {
-  "n": "Jabal Shammar (Rashidi)"
+  "n": "Jabal Shammar (Rashidi)",
+  "note": "The Rashidi emirate of Jabal Shammar, founded in 1836 by Abdullah ibn Rashid at Ha'il. At first a dependency of the Second Saudi State, it became independent after the Saudi civil wars of the 1860s; in 1891 it defeated the Saudis at the Battle of Mulayda and ruled Najd, but after Ibn Saud retook Riyadh in 1902 it gradually declined."
  },
  "阿西尔": {
-  "n": "Asir (Idrisi)"
+  "n": "Asir (Idrisi)",
+  "note": "Asir in the southwest of the Arabian Peninsula, where local chiefs took power after the Egyptian withdrawal in 1840; it was conquered by the Ottoman Empire in 1871. In 1909 the Idrisi family rose at Sabya against the Ottomans."
  },
  "萨摩斯": {
-  "n": "Principality of Samos"
+  "n": "Principality of Samos",
+  "note": "The island of Samos in the eastern Aegean, an autonomous principality under the Ottoman Empire from 1834 (hatched), ruled by a Greek prince appointed by the sultan."
  },
  "塞浦路斯": {
-  "n": "Cyprus"
+  "n": "Cyprus",
+  "note": "In 1878 Britain concluded a secret agreement with the Ottoman Empire and obtained the administration of Cyprus, which nominally remained part of the Ottoman Empire (hatched); seated at Nicosia."
  },
  "英法联军": {
   "n": "Anglo-French occupation zone",
-  "s": "Anglo-French occupation"
+  "s": "Anglo-French occupation",
+  "note": "The zone occupied by Anglo-French forces in the Second Opium War. The allies took Guangzhou in December 1857 and captured Ye Mingchen, governor-general of Liangguang, in January 1858; they set up an \"Allied Commission\" that governed Guangzhou through the coerced governor Bogui, and did not withdraw until October 1861. In August 1860 the allies took Dagu and Tianjin, and after the Conventions of Beijing they still kept troops at Tianjin, Dagu and elsewhere, withdrawing gradually as the indemnity was paid."
  },
  "俄占七河": {
   "n": "Semirechye (Russian encroachment)",
-  "s": "Semirechye"
+  "s": "Semirechye",
+  "note": "The Semirechye region south of Lake Balkhash, from the lower Ili River to north of Lake Issyk-Kul: pastures of the Kazakh Senior Horde lying beyond the guard posts of the Qing Ili general but within the boundary. Some sultans of the Senior Horde had already asked for Russian subjecthood in 1818–1824, and its clans submitted to Russia one after another in 1846–1848; Russia built Fort Kopal in 1847 and Fort Verny (today's Almaty) in 1854, encroaching step by step, and the Protocol of Tarbagatai of 1864 ceded about 440,000 square kilometers east and south of Lake Balkhash to Russia."
  },
  "俄占庙街": {
   "n": "Nikolayevsk (seized by Russia)",
-  "s": "Nikolayevsk"
+  "s": "Nikolayevsk",
+  "note": "Miaojie, at the mouth of the Heilong River, within the jurisdiction of the Qing deputy lieutenant-general of Sanxing in Jilin. In 1850 the Russian naval officer Nevelskoy raised the flag there on his own authority and founded the post of Nikolayevsk; in 1854–1855 Muravyov led troops down the Heilong River and forcibly occupied the area around its mouth. It was ceded to Russia by the Treaty of Aigun of 1858 and the Convention of Beijing of 1860."
  },
  "俄占帕米尔": {
   "n": "Pamirs (seized by Russia)",
-  "s": "Pamirs"
+  "s": "Pamirs",
+  "note": "The Pamirs west of the Sarikol Range, which under the Qing belonged to Kashgar in Xinjiang. Russian troops entered in 1891–1892, seized more than 20,000 square kilometers west of the Sarikol Range and built the Pamirsky Post (today's Murghob); in 1895 Britain and Russia partitioned the Pamirs between themselves, which the Qing government never recognized."
  },
  "南坎": {
   "n": "Namkham (perpetual British lease)",
-  "s": "Namkham"
+  "s": "Namkham",
+  "note": "The Mengmao Triangle (the area around Namkham), south of the Ruili River and north of the Nanwan River. The Sino-British supplementary articles of 1897 to the Burma convention provided that Britain would hold this area on \"perpetual lease\", with China retaining sovereignty; the Sino-Burmese Boundary Treaty of 1960 assigned it to Burma, and in return Burma gave back to China Pianma, Gulang and Gangfang and the tribal areas of Banhong and Banlao."
  },
  "法占尖竹汶": {
   "n": "Chanthaburi (French occupation)",
-  "s": "Chanthaburi"
+  "s": "Chanthaburi",
+  "note": "Chanthaburi in southeastern Siam. After the Franco-Siamese War of 1893 French troops occupied Chanthaburi as a guarantee that Siam would carry out the treaty; after France and Siam concluded a new treaty in February 1904, the French withdrew in 1905 but occupied Trat instead, and in 1907, when Siam ceded Battambang, Siem Reap and Sisophon to Cambodia, they withdrew from Trat."
  },
  "英占春丕": {
   "n": "Chumbi (British occupation)",
-  "s": "Chumbi"
+  "s": "Chumbi",
+  "note": "The Chumbi Valley at Yadong in Tibet. British forces invaded Tibet in 1904 and compelled the Tibetan local authorities to sign the Treaty of Lhasa, which made the Chumbi Valley security for the indemnity, and stationed troops there; the Qing court refused to recognize the Treaty of Lhasa and in 1906 concluded instead the Sino-British Supplementary Convention on Tibet and India. In 1908 the Qing court paid the indemnity on Tibet's behalf, and the British troops withdrew from Chumbi."
  },
  "巴达赫尚": {
-  "n": "Badakhshan"
+  "n": "Badakhshan",
+  "note": "The mirs of Badakhshan on the upper Amu Darya (with their capital at Faizabad), who also ruled small mountain states such as Wakhan. In 1859 the Afghan emir Dost Mohammad made Badakhshan a vassal (hatched), and in 1873 an Anglo-Russian agreement fixed the Amu Darya as Afghanistan's northern border, after which Badakhshan and Wakhan came under direct Afghan rule."
  },
  "土库曼诸部": {
   "n": "Turkmen tribes",
-  "s": "Turkmens"
+  "s": "Turkmens",
+  "note": "The nomadic Turkmen tribes east of the Caspian Sea and north of the Kopet Dag (the Teke, Yomut, Sarik and others), nominally divided between Khiva and Iran but in fact autonomous. Around 1856 the Teke took Merv. Russia built Krasnovodsk in 1869; in January 1881 Skobelev took Geok Tepe and seized the Akhal oasis, and in February 1884 the Turkmens of Merv submitted to Russia."
  },
  "俄占江东": {
   "n": "Sixty-Four Villages East of the River (seized by Russia)",
-  "s": "Sixty-Four Villages"
+  "s": "Sixty-Four Villages",
+  "note": "The Sixty-Four Villages East of the River, on the left bank of the Heilong River south of the mouth of the Jingqili River; the Treaty of Aigun provided that their Manchu and Han residents would remain under Qing jurisdiction. In July 1900 Russian troops carried out the massacres at Blagoveshchensk and the Sixty-Four Villages East of the River, killing and driving out the residents and seizing the land; neither the Qing government nor the government of the Republic of China ever recognized this."
  },
  "吉兰丹": {
-  "n": "Kelantan and Terengganu"
+  "n": "Kelantan and Terengganu",
+  "note": "The sultanates of Kelantan and Terengganu on the northeast coast of the Malay Peninsula, which sent gold and silver flowers as tribute to Siam and were Siamese vassals (hatched). By the Anglo-Siamese Treaty of 1909 Siam transferred its suzerainty over the two states, together with Kedah and Perlis, to Britain; the map merges them into the Unfederated Malay States in 1910."
+ },
+ "塔什干": {
+  "n": "Tashkent",
+  "note": "Tashkent on the middle Syr Darya and the cities to its north, Sayram (Isfijab) and Talas. After the fall of the Dzungars, Tashkent was divided among the khojas of its quarters (in 1758 Turzhan sent envoys to declare himself a vassal of the Qing); around it lay the clans of the Senior Horde, and Turkistan was the seat of the khan of the Middle Horde. From 1784 Yunus Khoja united Tashkent; around 1798 he subdued the nearby clans of the Senior Horde, and in 1799 he took Turkistan (which returned to the khan of the Middle Horde around 1805). Kokand annexed Tashkent in 1809 (some say 1808), and the Turkistan cities by about 1815. On the map it lies outside the Qing boundary in 1759–1804 and, like Kokand, is drawn as an independent state that had declared itself a vassal of the Qing."
  }
 }

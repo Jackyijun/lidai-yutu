@@ -6,6 +6,8 @@ An interactive historical map of China and all of Asia from the 1911 Revolution 
 
 The map has 319 states, factions, base areas and colonial divisions; the allegiance over time of 1,467 cities and towns; 471 battles, 499 events and 82 campaign routes (the four Long March routes and the Western Route Army, the Korean War, the advance into Xizang and the Indochina War are marked stage by stage with arrival dates); 134 capitals and seats, 84 railways, 49 concessions and leased territories and 33 passes.
 
+It continues the *Qing* map (1644–1911): the two maps share the August 1910 snapshot, and this map is authoritative for it. The Qing map copies its territories (the Qing's outline as is, its interior divided into the Qing map's provinces and dependencies), and every point must belong to the same state in both. From 1842 the Qing map reads this map's allegiance points (`content/seeds/`) and the concessions and railways opened before 1911 (`content/items/`), so when `python run.py minguo-xinzhongguo` rebuilds this volume in the monorepo, the Qing volume's stage 1 and territories are recomputed as well.
+
 ---
 
 ## 1. Just look

@@ -152,3 +152,13 @@
 - **人名**：僧格林沁 Sengge Rinchen；满洲、蒙古人名连写（Jinshun、Hailing、Yulu、Taqibu）；外国将领、使节用通行英文写法（Elgin、Gros、Seymour、Rigault de Genouilly、Younghusband、Courbet）。
 - **地名**：本卷西藏一律作 Tibet（照抄民国卷的条目也改，如江孜 Gyantse）；越南地名保留声调（Hà Nội、Sài Gòn、Việt Nam；今地一栏作 Vietnam）；荷属东印度的地名用今名（茂物 Bogor）；台湾古名用拼音（鸡笼、基隆 Jilong，诸罗、嘉义 Zhuluo、Jiayi，艋舺 Mengjia，竹堑 Zhuqian，卑南 Beinan；今地一栏作 Keelung、Chiayi、Taipei）；多音节专名的州分写 Zhou（郁林州 Yulin Zhou、嘉应州 Jiaying Zhou）；香港、九龙、新界 Hong Kong、Kowloon、New Territories。
 - **铁路**：X–Y Railway（Tianjin–Yuguan Railway）；外里海铁路 Transcaspian Railway（同民国卷）；吴淞铁路照当时的英文名 Woosung Road，括注 Shanghai–Wusong Railway。
+
+## 十二、清卷按语与概述（第 8 步第 5 批起）
+
+第 5 批补齐全卷按语（单位 `note`、条目 `note`）与节点概述（`d`），以后改写照此：
+
+- **官职**：总督 governor-general（两江总督 governor-general of Liangjiang；民国卷作 Viceroy，两卷不强求一致）、巡抚 governor、提督 provincial military commander（水师提督 provincial naval commander）、总兵 regional commander、副将 deputy general、副都统 deputy lieutenant-general、经略 military commissioner、钦差大臣 imperial commissioner、参赞大臣 councilor（科布多参赞大臣 Khovd councilor）、川滇边务大臣 Sichuan–Yunnan frontier commissioner、宁古塔章京 the commander at Ningguta、昂邦章京 amban janggin；将军名号作 General Who Settles the West（定西将军）、Grand General Who Pacifies Distant Lands（抚远大将军），平逆将军 General Who Quells the Rebels，定边左副将军 Assistant General of the Left for Settling the Frontier，总管伊犁等处将军 General of Ili and Other Places（the Ili general）。
+- **地名**：金门照拼音作 Jinmen（今地一栏作 Kinmen）；旅顺、大连在清代行文作 Port Arthur、Dalny（同条目名 Battle of Port Arthur (1894)），大连湾 Dalian Bay；台湾诸城照页面上的地名（Jilong、Taipei、Hsinchu）；阳布（加德满都）Yambu；越南在按语里一律作 Việt Nam（今地一栏 Vietnam）；西贡条约 Treaty of Sài Gòn，顺化条约 Treaty of Huế。
+- **书名与章程**：西藏善后章程 Regulations for the Settlement of Tibetan Affairs（1751），钦定藏内善后章程 Imperially Approved Regulations for the Settlement of Tibetan Affairs（1793）。
+- **教门与会党**：天理教 Eight Trigrams（同战役交战方）、天地会 Heaven and Earth Society、小刀会 Small Swords Society、拜上帝会 God Worshippers。
+- **引号**：一律用直引号 "…"（同元明卷）。照搬民国卷的 1910 年 8 月概述与租界、铁路按语保留民国卷的弯引号，与民国卷逐字相同。
