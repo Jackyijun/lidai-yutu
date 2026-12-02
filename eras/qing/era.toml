@@ -13,7 +13,7 @@ short_en = "Qing"
 years = [1644, 1911]          # 起止年（含）
 time = "year"                 # 节点的时间精度：按年；1910 年 8 月末节点按月（第 4 批；页面时间轴用年 + 月，见 [web] time）
 first = 1759                  # 打开页面时停在哪一年的节点（平定回部，疆域定型；方案第一节第 9 项）
-nodes = 21                    # 节点数（构建时核对；第 3 批到 1828 年，第 4 批补到 1910 年 8 月）
+nodes = 34                    # 节点数（构建时核对）
 
 [coloring]                    # 着色切换：按钮文字与内部代号
 modes = [{ label = "省·藩部", key = "zhen" }, { label = "政权", key = "pol" }]
@@ -21,16 +21,18 @@ default = "政权"
 
 [layers]                      # 本卷用到的条目类别及条数（核对用）
 river = 178
-capital = 100
-event = 86
+capital = 113
+event = 144
 range = 69
-battle = 64
+battle = 115
 pass = 22
 people = 22
-route = 13
+route = 21
 desert = 12
 canal = 10
 road = 10
+conc = 47
+rail = 38
 
 [projection]                  # 新页面的投影：第 4 步起各卷统一，参数以 core/geo/config.toml 为准
 kind = "albers"
@@ -51,6 +53,13 @@ exclude = [   # 推算范围里剔除的多边形：同民国卷（欧洲、非�
 ]
 seeds = ["../songyuan/content/seeds.txt", "../yuanming/content/seeds.txt", "content/seeds.txt"]   # 各点可达倍数（R=）：明清共用的点照宋元卷、元明卷，本卷补的点写在这里
 
+[[engine.pass]]               # 1842 年起另算一遍：改用民国卷的点（content/late.txt），国界墙、今省界弱墙、远洋小岛照民国卷；此前的节点逐字节不变
+from = "1842.01"
+walls = true                  # 国界墙（global/walls.toml，各段按起止年月生效：黑龙江 1858、乌苏里江 1860、西北 1864 等）
+prov_walls = true             # 今中国省界弱墙
+far_islands = true            # 远洋小岛也并入最近的一方
+seeds = ["../minguo-xinzhongguo/content/seeds", "content/late.txt"]   # 可达倍数照民国卷，接着用本卷的点与改键的点按 late.txt 换键
+
 [junction.prev]
 era = "yuanming"
 at = "1644"
@@ -58,12 +67,14 @@ note = "共用节点，以本卷为准（global/junctions.toml）：元明卷 16
 
 [junction.next]
 era = "minguo-xinzhongguo"
-at = "空档 1828 — 1911"
-note = "清卷后期（1842—1910.8）待补（第 8 步第 4 批）；1910 年 8 月节点将与民国卷共用，以民国卷为准"
+at = "1910.8"
+note = "共用节点，以民国卷为准（global/junctions.toml）：本卷 1910 年 8 月节点在民国卷的推算范围内照搬民国卷的疆域，清照搬外廓、内部按本卷的省与藩部细分；1842 年起本卷改用民国卷的归属点（content/late.txt），1910 年 8 月各点所属政权与民国卷首节点相同（src/build.py 核对），标题、概述照民国卷"
 
 [web]                         # 新页面（core/web/template.html）各卷不同的文字与开关，说明见 core/web/README.md
 # 时间单位：ym 年 + 月（节点多数按年，末节点 1910 年 8 月按月）
 time = "ym"
+# 这一年起月份按公历写（1910 年 8 月 / August 1910，同民国卷）；此前是农历月（八月 / 8th month）
+greg_from = 1840
 # 记界面语言用的键
 lang_key = "qing-map:lang"
 # 标签页标题 [中, 英]
@@ -115,6 +126,8 @@ layers = [
   ["pass", "关隘", "Passes"],
   ["event", "本期事件", "Events"],
   ["people", "诸族", "Peoples"],
+  ["conc", "租界·租借地", "Concessions"],
+  ["rail", "铁路", "Railways"],
   ["range", "山脉", "Mountains"],
   ["river", "水系湖泽", "Rivers & lakes"],
   ["canal", "运河", "Canals"],
@@ -129,7 +142,7 @@ key2 = ["藩属·保护国·占领区", "Vassal, protectorate or occupied"]
 # 图例是否列「行军路线」
 key_route = true
 # 图例脚注 [中, 英]
-foot = ["疆域据《清史稿》《清实录》《大清一统志》及谭其骧《中国历史地图集》第八册大意推定；中亚、西亚、南亚、东南亚与西伯利亚部分据通行史地图集大意推定。以府州城邑为单位、沿山川划界，仅为示意。1644 年节点与《元明形势图》末节点共用，两卷在此衔接。斜线为藩属、保护国与外国占领区；朝贡国画作独立政权，西藏、蒙古、青海、新疆入清以后不加斜线。节点画年末形势（1840 年以前取农历年末）。战役、事件与行军路线只显示当前节点所涵盖的时段（上一节点之后至本节点）。", "Borders are reconstructed from the Draft History of Qing, the Qing Veritable Records and the Comprehensive Gazetteer of the Great Qing, following in outline vol. 8 of Tan Qixiang’s Historical Atlas of China; Central, West, South and Southeast Asia and Siberia follow standard historical atlases. Territory is assigned prefecture by prefecture and bounded along mountains and rivers, so it is only indicative. The 1644 snapshot is shared with the last snapshot of the Yuan and Ming map, where the two maps join. Hatching marks vassals, protectorates and zones under foreign occupation; tributary states are shown as independent, and Tibet, Mongolia, Qinghai and Xinjiang are not hatched once they come under the Qing. Snapshots show the situation at the end of each year (the end of the Chinese lunar year before 1840). Battles, events and campaign routes are shown only for the period covered by the current snapshot (after the previous snapshot, up to this one)."]
+foot = ["疆域据《清史稿》《清实录》《大清一统志》及谭其骧《中国历史地图集》第八册大意推定；中亚、西亚、南亚、东南亚与西伯利亚部分据通行史地图集大意推定。以府州城邑为单位、沿山川划界，仅为示意。1644 年节点与《元明形势图》末节点共用，1910 年 8 月节点与《民国至新中国初期形势图》首节点共用，三卷在此衔接；1842 年起的归属点照《民国至新中国初期形势图》。斜线为藩属、保护国与外国占领区；朝贡国画作独立政权，西藏、蒙古、青海、新疆入清以后不加斜线。节点画年末形势（1840 年以前取农历年末，末节点画 1910 年 8 月末）；1840 年起日期一律公历。战役、事件与行军路线只显示当前节点所涵盖的时段（上一节点之后至本节点）。", "Borders are reconstructed from the Draft History of Qing, the Qing Veritable Records and the Comprehensive Gazetteer of the Great Qing, following in outline vol. 8 of Tan Qixiang’s Historical Atlas of China; Central, West, South and Southeast Asia and Siberia follow standard historical atlases. Territory is assigned prefecture by prefecture and bounded along mountains and rivers, so it is only indicative. The 1644 snapshot is shared with the last snapshot of the Yuan and Ming map, and the August 1910 snapshot with the first snapshot of the map of Republican China to the Early PRC, where the maps join; from 1842 the assignment points follow that map. Hatching marks vassals, protectorates and zones under foreign occupation; tributary states are shown as independent, and Tibet, Mongolia, Qinghai and Xinjiang are not hatched once they come under the Qing. Snapshots show the situation at the end of each year (the end of the Chinese lunar year before 1840; the last snapshot shows the end of August 1910); from 1840 all dates are Gregorian. Battles, events and campaign routes are shown only for the period covered by the current snapshot (after the previous snapshot, up to this one)."]
 # 索引图高度（宽 140）
 inset_h = 84
 # 索引图范围 [西, 东, 南, 北]
@@ -162,6 +175,8 @@ road_chron = true
 era_cls = [["y", ">=", 1840, "era-s"]]
 # 按月的节点（1910 年 8 月）刻度写「1910·8」
 tick_m = true
+# 州府城邑退出分区以后不再画：1842 年起改用民国卷的点，原有的点（宋元、元明共用与本卷补的）此后不显示（content/late.txt）
+seed_end = true
 # 索引里默认收起的组
 closed = ["pref", "people", "other", "range", "zhen"]
 # 索引里其他时期一组的名称
@@ -208,3 +223,5 @@ canal = ["运河", "Canal"]
 desert = ["荒漠", "Desert"]
 people = ["诸族", "People"]
 road = ["边墙", "Wall"]
+conc = ["租界", "Concession"]
+rail = ["铁路", "Railway"]

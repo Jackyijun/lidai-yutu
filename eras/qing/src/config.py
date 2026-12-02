@@ -3,7 +3,8 @@
 
 改这里会影响底图的范围与精度；史料内容（归属、节点、条目等）在 content/ 目录。改完参数后重新运行 `python run.py`。
 疆域由单仓的统一疆域引擎推算（era.toml 的 [engine]），颜色由单仓的 global/palette.toml 定。
-归属点读宋元卷、元明卷（eras/songyuan/、eras/yuanming/，只读），1644 年衔接节点的归属照元明卷末节点。
+归属点读宋元卷、元明卷（eras/songyuan/、eras/yuanming/，只读），1644 年衔接节点的归属照元明卷末节点；
+1842 年起改用民国卷的点（eras/minguo-xinzhongguo/content/seeds/，只读），1910 年 8 月衔接节点与民国卷首节点核对。
 """
 import tomllib
 from pathlib import Path
@@ -18,6 +19,7 @@ PROV_JSON = GEODATA / "prov.json"   # 今中国省界（简化）
 BUILD = ROOT / "build"              # 中间产物 geo.json / data.json；本卷的产物是 ROOT / "source.json"
 SONGYUAN = REPO / "eras" / "songyuan"   # 宋元卷：它的归属点（content/seeds.txt）元明卷共用，本卷也读
 YUANMING = REPO / "eras" / "yuanming"   # 元明卷：明清共用它的点（content/seeds.txt、names.txt），1644 年节点照它（source.json）
+MINGUO = REPO / "eras" / "minguo-xinzhongguo"   # 民国卷：1842 年起用它的点（content/seeds/*.txt），1910 年 8 月节点照它（source.json）
 
 # ---------------------------------------------------------------- 底图来源（同宋元卷，固定到一个提交）
 NE_COMMIT = "ca96624a56bd078437bca8184e78163e5039ad19"

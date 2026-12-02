@@ -93,8 +93,12 @@ kind = "shared"
 owner = "qing"
 compare = "unit"            # 两卷 1644 年用同一套单位（清、大顺、大西、南明与各布政司），逐个单位比
 note = "第 8 步清卷：以清卷为准，元明卷 1644 年节点在清卷的推算范围内照搬它的引擎几何；明清共用元明卷的归属点（清卷 eras/qing/src/build.py 读宋元卷、元明卷的 seeds.txt，只取清卷推算范围以内的），1644 年各点的归属、别名、治所、斜线与标题、概述照元明卷末节点（读它的 source.json），清卷只给本卷补的点（西伯利亚东北、堪察加、黑龙江北岸诸城等）定归属"
-[[gap]]
-after = "qing"
-before = "minguo-xinzhongguo"
-years = [1828, 1911]
-plan = "清卷后期（第 8 步第 4 批，1842—1910.8）；1910 年 8 月节点与民国卷共用，以民国卷为准"
+
+[[junction]]
+from = "qing"
+to = "minguo-xinzhongguo"
+year = 1910
+kind = "shared"
+owner = "minguo-xinzhongguo"
+split = true
+note = "第 8 步清卷第 4 批：以民国卷为准，清卷 1910 年 8 月节点在民国卷的推算范围内照搬它的引擎几何，清照搬外廓、内部按本卷的省与藩部细分；清卷 1842 年起改用民国卷的点（eras/qing/content/late.txt），1910 年 8 月各点所属政权与民国卷首节点相同（清卷第 1 段核对；伊朗、尼泊尔清卷沿用恺加、廓尔喀的键），标题、概述照民国卷"

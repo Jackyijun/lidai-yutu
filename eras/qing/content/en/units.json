@@ -485,5 +485,260 @@
  },
  "拉达克": {
   "n": "Ladakh"
+ },
+ "科布多参赞": {
+  "n": "Khovd (Qing)"
+ },
+ "唐努乌梁海": {
+  "n": "Tannu Uriankhai"
+ },
+ "台湾省": {
+  "n": "Taiwan Province"
+ },
+ "阿尔泰区": {
+  "n": "Altay (Amban)"
+ },
+ "川边": {
+  "n": "Sichuan Frontier"
+ },
+ "太平天国": {
+  "n": "Taiping Heavenly Kingdom",
+  "s": "Taiping"
+ },
+ "小刀会": {
+  "n": "Small Swords Society (Shanghai)",
+  "s": "Small Swords"
+ },
+ "大成国": {
+  "n": "Dacheng Kingdom",
+  "s": "Dacheng"
+ },
+ "捻军": {
+  "n": "Nian"
+ },
+ "杜文秀": {
+  "n": "Dali (Du Wenxiu)",
+  "s": "Dali"
+ },
+ "苗民军": {
+  "n": "Miao rebels of eastern Guizhou",
+  "s": "Miao rebels"
+ },
+ "陕甘回民军": {
+  "n": "Shaanxi–Gansu Muslim rebels",
+  "s": "Muslim rebels"
+ },
+ "新疆回民军": {
+  "n": "Muslim regimes of Xinjiang",
+  "s": "Muslim regimes"
+ },
+ "阿古柏": {
+  "n": "Yettishar (Yakub Beg)",
+  "s": "Yettishar"
+ },
+ "香港": {
+  "n": "Hong Kong"
+ },
+ "英占舟山": {
+  "n": "Zhoushan (British occupation)",
+  "s": "Zhoushan"
+ },
+ "台湾": {
+  "n": "Taiwan (under Japanese occupation)"
+ },
+ "胶州湾": {
+  "n": "Jiaozhou Bay"
+ },
+ "威海卫": {
+  "n": "Weihaiwei"
+ },
+ "关东州": {
+  "n": "Kwantung Leased Territory"
+ },
+ "广州湾": {
+  "n": "Guangzhouwan"
+ },
+ "八国联军": {
+  "n": "Eight-Nation Alliance occupation zone",
+  "s": "Allied occupation"
+ },
+ "草原": {
+  "n": "Kazakh Steppe (Kazakh)"
+ },
+ "高加索": {
+  "n": "Caucasus Viceroyalty"
+ },
+ "突厥斯坦": {
+  "n": "Russian Turkestan (Uzbek)"
+ },
+ "俄占伊犁": {
+  "n": "Ili (Russian occupation)",
+  "s": "Ili"
+ },
+ "北伊朗占领区": {
+  "n": "Northern Iran (Russian occupation)"
+ },
+ "桦太": {
+  "n": "Karafuto"
+ },
+ "美国": {
+  "n": "United States"
+ },
+ "阿拉斯加": {
+  "n": "Alaska (United States)"
+ },
+ "菲律宾": {
+  "n": "Philippines (US)"
+ },
+ "关岛": {
+  "n": "Guam"
+ },
+ "威克岛": {
+  "n": "Wake Island"
+ },
+ "德国": {
+  "n": "Germany"
+ },
+ "德属新几内亚": {
+  "n": "German New Guinea"
+ },
+ "锡兰": {
+  "n": "Ceylon"
+ },
+ "锡金": {
+  "n": "Sikkim"
+ },
+ "克什米尔": {
+  "n": "Jammu and Kashmir"
+ },
+ "马尔代夫": {
+  "n": "Maldives"
+ },
+ "安达曼": {
+  "n": "Andaman and Nicobar Islands"
+ },
+ "英属缅甸": {
+  "n": "Burma (British India)"
+ },
+ "掸邦": {
+  "n": "Shan States"
+ },
+ "海峡殖民地": {
+  "n": "Straits Settlements"
+ },
+ "马来联邦": {
+  "n": "Federated Malay States"
+ },
+ "马来属邦": {
+  "n": "Unfederated Malay States"
+ },
+ "雪兰莪": {
+  "n": "Selangor"
+ },
+ "森美兰": {
+  "n": "Negeri Sembilan"
+ },
+ "沙捞越": {
+  "n": "Sarawak (Brooke Raj)"
+ },
+ "北婆罗洲": {
+  "n": "British North Borneo"
+ },
+ "澳大利亚": {
+  "n": "Australia"
+ },
+ "巴布亚": {
+  "n": "Papua (Australian)"
+ },
+ "所罗门": {
+  "n": "British Solomon Islands"
+ },
+ "吉尔伯特": {
+  "n": "Gilbert and Ellice Islands"
+ },
+ "南圻": {
+  "n": "Cochinchina (Nam Kỳ)"
+ },
+ "北圻": {
+  "n": "Tonkin (Bắc Kỳ)"
+ },
+ "老挝": {
+  "n": "Laos"
+ },
+ "巴厘": {
+  "n": "Balinese kingdoms",
+  "s": "Bali"
+ },
+ "亚丁": {
+  "n": "Aden"
+ },
+ "亚丁保护地": {
+  "n": "Aden Protectorate"
+ },
+ "特鲁西尔": {
+  "n": "Trucial States"
+ },
+ "巴林": {
+  "n": "Bahrain"
+ },
+ "卡塔尔": {
+  "n": "Qatar"
+ },
+ "科威特": {
+  "n": "Kuwait"
+ },
+ "拉希德": {
+  "n": "Jabal Shammar (Rashidi)"
+ },
+ "阿西尔": {
+  "n": "Asir (Idrisi)"
+ },
+ "萨摩斯": {
+  "n": "Principality of Samos"
+ },
+ "塞浦路斯": {
+  "n": "Cyprus"
+ },
+ "英法联军": {
+  "n": "Anglo-French occupation zone",
+  "s": "Anglo-French occupation"
+ },
+ "俄占七河": {
+  "n": "Semirechye (Russian encroachment)",
+  "s": "Semirechye"
+ },
+ "俄占庙街": {
+  "n": "Nikolayevsk (seized by Russia)",
+  "s": "Nikolayevsk"
+ },
+ "俄占帕米尔": {
+  "n": "Pamirs (seized by Russia)",
+  "s": "Pamirs"
+ },
+ "南坎": {
+  "n": "Namkham (perpetual British lease)",
+  "s": "Namkham"
+ },
+ "法占尖竹汶": {
+  "n": "Chanthaburi (French occupation)",
+  "s": "Chanthaburi"
+ },
+ "英占春丕": {
+  "n": "Chumbi (British occupation)",
+  "s": "Chumbi"
+ },
+ "巴达赫尚": {
+  "n": "Badakhshan"
+ },
+ "土库曼诸部": {
+  "n": "Turkmen tribes",
+  "s": "Turkmens"
+ },
+ "俄占江东": {
+  "n": "Sixty-Four Villages East of the River (seized by Russia)",
+  "s": "Sixty-Four Villages"
+ },
+ "吉兰丹": {
+  "n": "Kelantan and Terengganu"
  }
 }

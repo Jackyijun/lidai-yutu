@@ -37,6 +37,10 @@ split = [
   "minguo-xinzhongguo:铁原",     # 元明卷铁圆 1369 年起名铁原、溪州明代名永顺、伊斯克尔 1587 年起名托博尔斯克，会把民国卷的铁原（旧邑）、
   "minguo-xinzhongguo:永顺",     # 永顺（今县城）、托博尔斯克并进前代的一组，城址各相距 7—17 km，三个已发布的 ID 也会丢；仍分两组
   "minguo-xinzhongguo:托博尔斯克", # （2026-11-29，元明清第 2 批）
+  "qing:永顺", "qing:托博尔斯克", "qing:铁原", "qing:南宁",   # 清卷 1842 年起用的民国卷四点，按名称并进前代的一组；同上，随民国卷另成一组（2026-12-01，元明清第 4 批）
+  "qing:新义州", "minguo-xinzhongguo:新义州",   # 新义州是 20 世纪初新起的城，与义州（保州）相距 7 km，另成一组
+  "minguo-xinzhongguo:东京", "minguo-xinzhongguo:i:东京", "qing:东京",   # 民国卷东京的点取在新宿一带，与江户城相距 6 km；照第 1 批南宁的办法仍分两组，民国卷一批再议
+  "yuanming:马打蓝", "yuanming:i:马打蓝（哥打格德）", "qing:马打蓝",   # 马打蓝（哥打格德）与 1755 年新建的日惹相距 6 km，是两城
 ]
 merge = [
   ["qinhan:单于庭（漠南）", "qinhan:i:单于庭（漠南）"],   # 拆出后两者仍是一处
@@ -44,6 +48,13 @@ merge = [
   ["liangjin-nanbeichao:汉州", "suitang:汉州", "tangsong:汉州"],   # 拆出后仍与唐宋以后各卷的汉州是一处
   ["liangjin-nanbeichao:汾州", "suitang:汾州", "tangsong:汾州"],   # 同上，汾州
   ["yuanming:渝州", "yuanming:i:重庆（夏）"],   # 夏（明玉珍）的都城在渝州（重庆府），仍与民国卷的重庆分开（2026-11-28，元明清第 1 批）
+  ["minguo-xinzhongguo:永顺", "qing:永顺"],   # 拆出后与民国卷同一点合为一组（2026-12-01，元明清第 4 批）
+  ["minguo-xinzhongguo:托博尔斯克", "qing:托博尔斯克"],
+  ["minguo-xinzhongguo:铁原", "qing:铁原"],
+  ["minguo-xinzhongguo:南宁", "qing:南宁"],
+  ["minguo-xinzhongguo:新义州", "qing:新义州"],
+  ["minguo-xinzhongguo:东京", "minguo-xinzhongguo:i:东京", "qing:东京"],
+  ["yuanming:马打蓝", "yuanming:i:马打蓝（哥打格德）", "qing:马打蓝"],
 ]
 
 [places.keep]
@@ -244,6 +255,52 @@ merge = [
 "liangjin-nanbeichao:粟末" = "粟末"                                    # 自动取名为「吉林」
 "liangjin-nanbeichao:交州" = "交州"                                    # 自动取名为「升龙」
 
+# 清卷第 4 批 1842 年起改用民国卷的点：本卷的同一点加进各组，按名称的多寡自动取名会变，钉回已发布的 ID
+"minguo-xinzhongguo:彼罗夫斯克"    = "克孜勒奥尔达"
+"minguo-xinzhongguo:汉特曼西斯克"   = "汉特曼西斯克"
+"minguo-xinzhongguo:维尔内"      = "阿拉木图"
+"minguo-xinzhongguo:新西伯利亚"    = "新西伯利亚"
+"minguo-xinzhongguo:戈尔诺阿尔泰斯克" = "戈尔诺阿尔泰斯克"
+"minguo-xinzhongguo:承化"       = "承化"
+"minguo-xinzhongguo:夏河"       = "夏河"
+"minguo-xinzhongguo:马德望"      = "洞里萨西"
+"minguo-xinzhongguo:江油"       = "江油（四川江油）"
+"minguo-xinzhongguo:龙州"       = "左江"
+"minguo-xinzhongguo:西峡口"      = "析"
+"minguo-xinzhongguo:垣曲"       = "垣"
+"minguo-xinzhongguo:归绥"       = "厚和"
+"minguo-xinzhongguo:阳城"       = "阳城（山西阳城）"
+"minguo-xinzhongguo:修水"       = "艾"
+"minguo-xinzhongguo:新余"       = "新余"
+"minguo-xinzhongguo:金寨"       = "金寨"
+"minguo-xinzhongguo:高雄"       = "高雄"
+"minguo-xinzhongguo:威海"       = "威海"
+"minguo-xinzhongguo:黑山"       = "黑山（辽宁黑山）"
+"minguo-xinzhongguo:长春"       = "新京"
+"minguo-xinzhongguo:斯沃博德内"    = "斯沃博德内"
+"minguo-xinzhongguo:大邱"       = "大丘"
+"minguo-xinzhongguo:比罗比詹"     = "比罗比詹"
+"minguo-xinzhongguo:共青城"      = "共青城"
+"minguo-xinzhongguo:苏维埃港"     = "苏维埃港"
+"minguo-xinzhongguo:马加丹"      = "马加丹"
+"minguo-xinzhongguo:威克"       = "威克"
+"minguo-xinzhongguo:阿纳德尔"     = "阿纳德尔"
+"minguo-xinzhongguo:怡保"       = "怡保"
+"hanmosanguo:i:江油"            = "江油"
+"chunqiu:i:阳城"                = "阳城"
+"hanmosanguo:黑山0"             = "黑山"
+# 同上，本卷后期的点按年代起名（late.txt 的 N=，如南通 1842 年叫通州）以后自动取名又变的，一并钉回
+"liangjin-nanbeichao:文单"      = "文单"                                    # 自动取名为「万象」
+"minguo-xinzhongguo:钦县"       = "钦县"                                    # 自动取名为「钦州（广西钦州）」
+"minguo-xinzhongguo:崖县"       = "崖县"                                    # 自动取名为「崖州（海南三亚）」
+"minguo-xinzhongguo:儋县"       = "儋县"                                    # 自动取名为「儋州（海南儋州）」
+"minguo-xinzhongguo:宝安"       = "宝安"                                    # 自动取名为「新安」
+"minguo-xinzhongguo:寻乌"       = "寻乌"                                    # 自动取名为「长宁」
+"minguo-xinzhongguo:邳县"       = "邳县"                                    # 自动取名为「邳州」
+"minguo-xinzhongguo:南通"       = "南通"                                    # 自动取名为「通州（江苏南通）」
+"minguo-xinzhongguo:海原"       = "海原"                                    # 自动取名为「海城」，占了辽宁海城的 ID
+"minguo-xinzhongguo:海城"       = "海城"                                    # 自动取名为「海城（辽宁海城）」
+"songyuan:保州·鸭绿"            = "保州（辽宁丹东—朝鲜义州一带）"            # 自动取名为「义州」
 [places.alias]
 # 两个已发布的组被新加的卷连成一处时只能留一个 ID，丢掉的 ID 记在这里（旧 ID = 现在那一组里任一条），
 # 写进 places.jsonl 的 alias，页面深链接照旧认得（core/web/assemble.py 的 place_alias）（2026-11-29，元明卷第 2 批）
@@ -252,6 +309,20 @@ merge = [
 "开原" = "minguo-xinzhongguo:开原"                                  # 并入「咸州」
 "狼林" = "suitang:狼林"                                            # 并入「江界」
 "南巫里" = "yuanming:南巫里"                                        # 元明卷第 1 批的南巫里与民国卷的亚齐并为「亚齐」
+"霹雳" = "minguo-xinzhongguo:怡保"                                  # 清卷前期霹雳苏丹国的区域点与民国卷的怡保同在一处，清卷第 4 批两点并见于本卷，并为「怡保」
+# 清卷第 4 批：本卷前期的点与民国卷的点在 1842 年起合为一点（late.txt），两组连成一处
+"吉尔吉特" = "minguo-xinzhongguo:吉尔吉特"                          # 并入「小勃律」
+"斯卡都" = "minguo-xinzhongguo:斯卡都"                              # 并入「大勃律」
+"卡利卡特" = "minguo-xinzhongguo:卡利卡特"                          # 并入「古里」
+"曼尼普尔" = "qing:曼尼普尔"                                        # 并入「英帕尔」
+"密支那" = "minguo-xinzhongguo:密支那"                              # 并入「丽水城」
+"毛淡棉" = "minguo-xinzhongguo:毛淡棉"                              # 并入「马都八」
+"丹老" = "minguo-xinzhongguo:丹老"                                  # 并入「丹那沙林」
+"定远营" = "minguo-xinzhongguo:定远营"                              # 并入「白马强镇」
+"茂物" = "minguo-xinzhongguo:茂物"                                  # 并入「巽他」
+"基隆" = "minguo-xinzhongguo:基隆"                                  # 并入「鸡笼」
+"那霸" = "minguo-xinzhongguo:那霸"                                  # 并入「首里」
+"大阪" = "minguo-xinzhongguo:大阪"                                  # 并入「大坂」
 
 
 # ================================================================ 地点：人工定组
@@ -1050,11 +1121,15 @@ merge = [
 # 同名、前后两卷首尾相接，却不是同一政权的，不按同名合并（每组两个）
 separate = [
   ["qing:朝鲜", "minguo-xinzhongguo:朝鲜"],                           # 李氏朝鲜（1392—1910）与日据朝鲜（1910—1945）；清卷加进来以前写的是元明卷
+  ["qing:新疆", "minguo-xinzhongguo:新疆"],                           # 清的新疆（1759—1911）与民国杨增新、金树仁等主政的新疆（第 4 批清卷延到 1910 年以后两者相接）
+  ["qing:台湾省", "minguo-xinzhongguo:台湾省"],                       # 清的台湾省（1885—1895）与 1945 年后的台湾省
 ]
 
 # 全局 ID。同名政权的取名原则：统一王朝与南北朝诸朝用本名，同名的先秦诸侯国、十国政权加卷名
 [polities.id]
 "tangsong:安西" = "安西"            # 第 8 步隋唐卷延到 755 年后，隋唐卷的「安西都护府」节点更多，钉回原 ID
+"minguo-xinzhongguo:台湾省" = "台湾省"      # 清卷第 4 批加了 1885—1895 年的台湾省（与它分开），民国卷的照旧
+"qing:台湾省" = "台湾省（清）"
 "songyuan:宋" = "宋"
 "chunqiu:宋" = "宋·春秋"
 "liangjin-nanbeichao:陈" = "陈"
@@ -1160,6 +1235,7 @@ by_era = [
   "荷兰|荷兰",              # 元明 Dutch Republic（尼德兰联省共和国），民国 Netherlands
   "乌里雅苏台|乌里雅苏台",  # 元明、清 Uliastai（今通行），民国 Uliassutai（当时的拼法）
   "占巴塞|占巴塞",          # 清 Champasak（占巴塞王国），民国 Champassak（法属老挝时的拼法）
+  "科布多（清）|科布多（清）",  # 清 Khovd (Qing)（今通行，同乌里雅苏台），民国 Kobdo (Qing)（当时的拼法）
 ]
 
 [glossary.unify]

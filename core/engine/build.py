@@ -290,84 +290,10 @@ def run(slug, log=None):
     S, N = DA.view(slug)
     sp, win, inner_g, clip, _ = setup(slug, log)
     log("窗口", win.ni, "×", win.nj, f"（格 {win.km():.2f} km，起点 {win.i0}, {win.j0}）；外缘", sp["outer"])
-
-    sx, sy = geo.proj(np.array([s[0] for s in S]), np.array([s[1] for s in S]))
-    pts = list(zip(sx, sy))
-    bb = CO.bbox_ll(win)
-    W = DA.walls(slug, sp, [n[0] for n in N])
-    C = CO.build(win, DA.land(bb), DA.lakes(b), DA.ranges(), DA.rivers(b, cfg()["cost"]["river"]["weights"]), W, pts, log)
-    log("代价", f"{C['cost'][C['land']].min():.2f}—{C['cost'][C['land']].max():.2f}，陆地均值 {C['cost'][C['land']].mean():.2f}")
-    inner = CO.mask_of(win, [inner_g])
-    reach = None
-    if sp["outer"] == "reach":
-        R = DA.reach_mult(slug, sp)
-        reach = np.array([cfg()["outer"]["reach"] * R.get(s[2], 1.0) for s in S])
-        log("可达倍数", len(R), "个点")
-
-    def group(t, act):                              # 本节点生效的有时效墙、参与分区的点
-        return (tuple(i for i, v in enumerate(C["var"]) if v[3] <= t < v[4]),
-                None if act is None else tuple(i for i, a in enumerate(act) if a))
-
-    labs, where, costs, wh = {}, {}, {}, {}
-    for t, _, _, act in N:
-        k = group(t, act)
-        if k in labs:
-            continue
-        cost = C["cost"].copy()
-        for i in k[0]:
-            cost += C["var"][i][1]
-        costs[k] = cost
-        labs[k], dist, w = PA.run(win, C, pts, inner, cost, reach, act, log, far_islands=sp.get("far_islands", False))
-        where.update(w)
-        wh[k] = w
-        log("最短路完成", "墙", [C["var"][i][0] for i in k[0]] or "常设", "" if act is None else f"参与分区 {sum(act)} 点")
-    pins = sorted(set(where.values()))
-    wallm = C["wall"].copy()
-    for v in C["var"]:
-        wallm |= v[2]
-    warp = TR.Warp(win, C["river"] | wallm, pins)
-    # 护点：缺省取本卷任一节点参与过分区的点（各节点共用一组）；[engine] 写 pins = "active" 的卷，每个节点只护本节点参与分区的点，
-    # 位移场也按这组点另算。给已发布的卷补「^年份」才加入的点时用它，补点以前的节点逐字节不变（隋唐卷 670 年起补的点）。
-    pin_mode = sp.get("pins", "all")
-    if pin_mode not in ("all", "active"):
-        sys.exit(f"{slug}：era.toml [engine] pins 只能是 all 或 active")
-    warps = {}
-
-    def pins_of(t, act):
-        if pin_mode == "all":
-            return pins, warp
-        pk = tuple(sorted(set(wh[group(t, act)].values())))
-        if pk not in warps:
-            warps[pk] = (list(pk), TR.Warp(win, C["river"] | wallm, list(pk)))
-        return warps[pk]
-
-    Z = DA.zones(slug, sp, b, N)                    # 二级区划块（汉末卷的州）：按「单位 × 区划块」分类，描完再按单位合并
-    SUB = DA.sub(slug, sp, b)                          # 按治所细分一个单位的格子（战国卷的秦郡）：同样按「单位 × 块」分类
-    if Z is not None and SUB is not None:
-        sys.exit(f"{slug}：[engine] 的 zones 与 sub 只能写一个")
-    SEP = "\x1f"
-    if Z is not None:
-        log("区划块", len({z for row in Z for z in row if z}), "个")
-    cls = [own if Z is None else [None if u is None else u if z is None else u + SEP + z for u, z in zip(own, Z[ni])]
-           for ni, (_, own, _, _) in enumerate(N)]
-    units = {u for own in cls for u in own if u is not None}
-    if SUB is not None:
-        s_unit, s_hosts, s_near, seats, s_fixed = SUB
-        sidx = {s[2]: i for i, s in enumerate(S)}
-        s_fixed = [(sidx[p], k) for p, k in s_fixed]     # (归属点序号, 块键)：这个点的势力格整块归这一块
-        s_fired = set()
-        units |= {s_unit + SEP + k for k, _, _, _ in seats}
-        qx, qy = geo.proj(np.array([q[1] for q in seats]), np.array([q[2] for q in seats]))
-        s_pts = list(zip(qx, qy))
-        s_rc = [tuple(int(round(float(v))) for v in win.rc(x, y)) for x, y in s_pts]
-        s_labs = {}
-        log("细分", s_unit, len(seats), "个治所")
-    units = sorted(units, key=lambda u: (len(u), u))
-    code = {u: i for i, u in enumerate(units)}
-    ukeys = sorted({u for _, own, _, _ in N for u in own if u is not None}, key=lambda u: (len(u), u))
+    P = DA.passes(slug, sp, N)                       # 分段（[[engine.pass]]）：卷中从某月起换一组设置另算一遍；没写的卷一遍
+    if len(P) > 1 and (sp.get("zones") or sp.get("sub") or DA.regions(b)):
+        sys.exit(f"{slug}：[[engine.pass]] 暂不能与区划块（zones）、细分（sub）、重要地域同用")
     pool, poolk = [], {}
-    zg_labels = sp.get("labels") == "zhanguo"        # 战国式页面的单位注记（春秋、战国）
-    land_u = shapely.union_all(C["land_xy"]) if zg_labels else None
 
     def put(rr):
         k = json.dumps(rr, separators=(",", ":"))
@@ -375,127 +301,226 @@ def run(slug, log=None):
             poolk[k] = len(pool); pool.append(rr)
         return poolk[k]
 
-    cache = {}
-    out_nodes = []
-    for ni, (t, own0, pol, act) in enumerate(N):
-        own = cls[ni]
-        lab = labs[group(t, act)]
-        sc = np.array([-1 if u is None or (act is not None and not act[i]) else code[u] for i, u in enumerate(own)] + [-1], np.int32)   # 末位给 -1
-        U = sc[np.where(lab >= 0, lab, len(own))]
-        if SUB is not None and s_unit in code:           # 细分：治所落在 HOSTS 疆域里、已始置的参与，就近分走这个单位的格子
-            hc = {code[h] for h in s_hosts if h in code}
-            near = ndimage.distance_transform_edt(~np.isin(U, list(hc))) <= s_near
-            on = tuple(q for q, (_, _, _, y0) in enumerate(seats) if y0 <= t // 12 and 0 <= s_rc[q][0] < win.nj
-                       and 0 <= s_rc[q][1] < win.ni and near[s_rc[q]])
-            m = U == code[s_unit]
-            if on and m.any():
-                gk = (group(t, act)[0], on)
-                if gk not in s_labs:
-                    s_labs[gk] = PA.run(win, C, s_pts, inner, costs[group(t, act)], None,
-                                        [q in on for q in range(len(seats))], lambda *a: None)[0]
-                sl = s_labs[gk]
-                zc = np.array([code[s_unit + SEP + q[0]] for q in seats], np.int32)
-                hit = m & (sl >= 0)
-                U = U.copy(); U[hit] = zc[sl[hit]]
-                own_u = own
-                own = [s_unit + SEP + seats[sl[where[i]]][0] if u == s_unit and i in where and sl[where[i]] >= 0 else u
-                       for i, u in enumerate(own)]
-                live = {seats[q][0] for q in on}
-                for pi, bk in s_fixed:                   # sub.fixed：这个点参与分区、属被细分的单位、那一块已有治所时，势力格整块归它
-                    if bk in live and own_u[pi] == s_unit and (act is None or act[pi]):
-                        fm = m & (lab == pi)
-                        if fm.any():
-                            U[fm] = code[s_unit + SEP + bk]
-                            own = [s_unit + SEP + bk if own_u[i] == s_unit and i in where and fm[where[i]] else o
-                                   for i, o in enumerate(own)]
-                            own[pi] = s_unit + SEP + bk          # 点自己的格子总在 fm 里，不靠 where（各节点共用一张）
-                            s_fired.add(pi)
-        npins, nwarp = pins_of(t, act)
-        h = hashlib.sha1(U.tobytes() + (b"" if pin_mode == "all" else repr(npins).encode())).hexdigest()
-        if h not in cache:
-            g0, _ = TR.polygons(win, U, nwarp, clip=clip, pins=npins, log=log, simplify=sp.get("simplify"))
-            cache[h] = (g0, keep_points(g0, own if act is None else [u if a else None for u, a in zip(own, act)], code, pts, clip, win, units))
-            if cache[h][1]:
-                log("护点", "、".join(S[i][2] for i in cache[h][1]))
-        geoms = cache[h][0]
-        if Z is not None or SUB is not None:              # 区划块按单位合并（用一般的并：护点、去碎块后共享边未必逐点重合）
-            by_u, by_z = {}, {}
-            for k, g in geoms.items():
-                uk, _, zk = units[k].partition(SEP)
-                by_u.setdefault(uk, []).append(g)
-                if zk:
-                    by_z.setdefault(zk, []).append(g)
-            merged = {uk: (shapely.union_all(gs) if len(gs) > 1 else gs[0]) for uk, gs in by_u.items()}
-        else:
-            merged = {units[k]: g for k, g in geoms.items()}
-        u, ul, g_u = {}, {}, {}
-        for key in sorted(merged, key=lambda u: (len(u), u)):
-            rr = rings_of(merged[key])
-            if not rr:
+    def one(sp, S, N):
+        """一遍：本遍的设置 sp、参与的点 S、节点 N（只含本遍的）。返回 (各节点结果, 各点起点格, 单位键, 末节点的分区与陆地, 重要地域)"""
+        sx, sy = geo.proj(np.array([s[0] for s in S]), np.array([s[1] for s in S]))
+        pts = list(zip(sx, sy))
+        bb = CO.bbox_ll(win)
+        W = DA.walls(slug, sp, [n[0] for n in N])
+        C = CO.build(win, DA.land(bb), DA.lakes(b), DA.ranges(), DA.rivers(b, cfg()["cost"]["river"]["weights"]), W, pts, log)
+        log("代价", f"{C['cost'][C['land']].min():.2f}—{C['cost'][C['land']].max():.2f}，陆地均值 {C['cost'][C['land']].mean():.2f}")
+        inner = CO.mask_of(win, [inner_g])
+        reach = None
+        if sp["outer"] == "reach":
+            R = DA.reach_mult(slug, sp)
+            reach = np.array([cfg()["outer"]["reach"] * R.get(s[2], 1.0) for s in S])
+            log("可达倍数", len(R), "个点")
+
+        def group(t, act):                              # 本节点生效的有时效墙、参与分区的点
+            return (tuple(i for i, v in enumerate(C["var"]) if v[3] <= t < v[4]),
+                    None if act is None else tuple(i for i, a in enumerate(act) if a))
+
+        labs, where, costs, wh = {}, {}, {}, {}
+        for t, _, _, act in N:
+            k = group(t, act)
+            if k in labs:
                 continue
-            g_u[key] = merged[key]
-            u[key] = put(rr)
-            L = labels_zhanguo(merged[key], land_u) if zg_labels else label_of(merged[key], C["land_xy"])
-            if L:
-                ul[key] = L
-        # 政权层：有两个以上单位，或唯一的单位不是政权自己（宋元先例）
-        multi = {}
-        for k, p in pol.items():
-            if k in g_u:
-                multi.setdefault(p, []).append(k)
-        pu, pul = {}, {}
-        for p, ks in sorted(multi.items()):
-            if len(ks) < 2 and ks[0] == p:
-                continue
-            g = shapely.coverage_union_all([g_u[k] for k in ks]) if len(ks) > 1 else g_u[ks[0]]
-            rr = rings_of(g)
-            if rr:
-                pu[p] = put(rr)
-                L = label_of(g, C["land_xy"])
+            cost = C["cost"].copy()
+            for i in k[0]:
+                cost += C["var"][i][1]
+            costs[k] = cost
+            labs[k], dist, w = PA.run(win, C, pts, inner, cost, reach, act, log, far_islands=sp.get("far_islands", False))
+            where.update(w)
+            wh[k] = w
+            log("最短路完成", "墙", [C["var"][i][0] for i in k[0]] or "常设", "" if act is None else f"参与分区 {sum(act)} 点")
+        pins = sorted(set(where.values()))
+        wallm = C["wall"].copy()
+        for v in C["var"]:
+            wallm |= v[2]
+        warp = TR.Warp(win, C["river"] | wallm, pins)
+        # 护点：缺省取本卷任一节点参与过分区的点（各节点共用一组）；[engine] 写 pins = "active" 的卷，每个节点只护本节点参与分区的点，
+        # 位移场也按这组点另算。给已发布的卷补「^年份」才加入的点时用它，补点以前的节点逐字节不变（隋唐卷 670 年起补的点）。
+        pin_mode = sp.get("pins", "all")
+        if pin_mode not in ("all", "active"):
+            sys.exit(f"{slug}：era.toml [engine] pins 只能是 all 或 active")
+        warps = {}
+
+        def pins_of(t, act):
+            if pin_mode == "all":
+                return pins, warp
+            pk = tuple(sorted(set(wh[group(t, act)].values())))
+            if pk not in warps:
+                warps[pk] = (list(pk), TR.Warp(win, C["river"] | wallm, list(pk)))
+            return warps[pk]
+
+        Z = DA.zones(slug, sp, b, N)                    # 二级区划块（汉末卷的州）：按「单位 × 区划块」分类，描完再按单位合并
+        SUB = DA.sub(slug, sp, b)                          # 按治所细分一个单位的格子（战国卷的秦郡）：同样按「单位 × 块」分类
+        if Z is not None and SUB is not None:
+            sys.exit(f"{slug}：[engine] 的 zones 与 sub 只能写一个")
+        SEP = "\x1f"
+        if Z is not None:
+            log("区划块", len({z for row in Z for z in row if z}), "个")
+        cls = [own if Z is None else [None if u is None else u if z is None else u + SEP + z for u, z in zip(own, Z[ni])]
+               for ni, (_, own, _, _) in enumerate(N)]
+        units = {u for own in cls for u in own if u is not None}
+        if SUB is not None:
+            s_unit, s_hosts, s_near, seats, s_fixed = SUB
+            sidx = {s[2]: i for i, s in enumerate(S)}
+            s_fixed = [(sidx[p], k) for p, k in s_fixed]     # (归属点序号, 块键)：这个点的势力格整块归这一块
+            s_fired = set()
+            units |= {s_unit + SEP + k for k, _, _, _ in seats}
+            qx, qy = geo.proj(np.array([q[1] for q in seats]), np.array([q[2] for q in seats]))
+            s_pts = list(zip(qx, qy))
+            s_rc = [tuple(int(round(float(v))) for v in win.rc(x, y)) for x, y in s_pts]
+            s_labs = {}
+            log("细分", s_unit, len(seats), "个治所")
+        units = sorted(units, key=lambda u: (len(u), u))
+        code = {u: i for i, u in enumerate(units)}
+        ukeys = sorted({u for _, own, _, _ in N for u in own if u is not None}, key=lambda u: (len(u), u))
+        zg_labels = sp.get("labels") == "zhanguo"        # 战国式页面的单位注记（春秋、战国）
+        land_u = shapely.union_all(C["land_xy"]) if zg_labels else None
+
+        cache = {}
+        out_nodes = []
+        for ni, (t, own0, pol, act) in enumerate(N):
+            own = cls[ni]
+            lab = labs[group(t, act)]
+            sc = np.array([-1 if u is None or (act is not None and not act[i]) else code[u] for i, u in enumerate(own)] + [-1], np.int32)   # 末位给 -1
+            U = sc[np.where(lab >= 0, lab, len(own))]
+            if SUB is not None and s_unit in code:           # 细分：治所落在 HOSTS 疆域里、已始置的参与，就近分走这个单位的格子
+                hc = {code[h] for h in s_hosts if h in code}
+                near = ndimage.distance_transform_edt(~np.isin(U, list(hc))) <= s_near
+                on = tuple(q for q, (_, _, _, y0) in enumerate(seats) if y0 <= t // 12 and 0 <= s_rc[q][0] < win.nj
+                           and 0 <= s_rc[q][1] < win.ni and near[s_rc[q]])
+                m = U == code[s_unit]
+                if on and m.any():
+                    gk = (group(t, act)[0], on)
+                    if gk not in s_labs:
+                        s_labs[gk] = PA.run(win, C, s_pts, inner, costs[group(t, act)], None,
+                                            [q in on for q in range(len(seats))], lambda *a: None)[0]
+                    sl = s_labs[gk]
+                    zc = np.array([code[s_unit + SEP + q[0]] for q in seats], np.int32)
+                    hit = m & (sl >= 0)
+                    U = U.copy(); U[hit] = zc[sl[hit]]
+                    own_u = own
+                    own = [s_unit + SEP + seats[sl[where[i]]][0] if u == s_unit and i in where and sl[where[i]] >= 0 else u
+                           for i, u in enumerate(own)]
+                    live = {seats[q][0] for q in on}
+                    for pi, bk in s_fixed:                   # sub.fixed：这个点参与分区、属被细分的单位、那一块已有治所时，势力格整块归它
+                        if bk in live and own_u[pi] == s_unit and (act is None or act[pi]):
+                            fm = m & (lab == pi)
+                            if fm.any():
+                                U[fm] = code[s_unit + SEP + bk]
+                                own = [s_unit + SEP + bk if own_u[i] == s_unit and i in where and fm[where[i]] else o
+                                       for i, o in enumerate(own)]
+                                own[pi] = s_unit + SEP + bk          # 点自己的格子总在 fm 里，不靠 where（各节点共用一张）
+                                s_fired.add(pi)
+            npins, nwarp = pins_of(t, act)
+            h = hashlib.sha1(U.tobytes() + (b"" if pin_mode == "all" else repr(npins).encode())).hexdigest()
+            if h not in cache:
+                g0, _ = TR.polygons(win, U, nwarp, clip=clip, pins=npins, log=log, simplify=sp.get("simplify"))
+                cache[h] = (g0, keep_points(g0, own if act is None else [u if a else None for u, a in zip(own, act)], code, pts, clip, win, units))
+                if cache[h][1]:
+                    log("护点", "、".join(S[i][2] for i in cache[h][1]))
+            geoms = cache[h][0]
+            if Z is not None or SUB is not None:              # 区划块按单位合并（用一般的并：护点、去碎块后共享边未必逐点重合）
+                by_u, by_z = {}, {}
+                for k, g in geoms.items():
+                    uk, _, zk = units[k].partition(SEP)
+                    by_u.setdefault(uk, []).append(g)
+                    if zk:
+                        by_z.setdefault(zk, []).append(g)
+                merged = {uk: (shapely.union_all(gs) if len(gs) > 1 else gs[0]) for uk, gs in by_u.items()}
+            else:
+                merged = {units[k]: g for k, g in geoms.items()}
+            u, ul, g_u = {}, {}, {}
+            for key in sorted(merged, key=lambda u: (len(u), u)):
+                rr = rings_of(merged[key])
+                if not rr:
+                    continue
+                g_u[key] = merged[key]
+                u[key] = put(rr)
+                L = labels_zhanguo(merged[key], land_u) if zg_labels else label_of(merged[key], C["land_xy"])
                 if L:
-                    pul[p] = L
-        nd = {"t": t, "u": u, "ul": ul, "pu": pu, "pul": pul}
-        if SUB is not None:                               # 细分块（秦郡）：各块多边形与注记
-            zp, zpl = {}, {}
-            for zk, gs in sorted(by_z.items()):
-                g = shapely.union_all(gs) if len(gs) > 1 else gs[0]
+                    ul[key] = L
+            # 政权层：有两个以上单位，或唯一的单位不是政权自己（宋元先例）
+            multi = {}
+            for k, p in pol.items():
+                if k in g_u:
+                    multi.setdefault(p, []).append(k)
+            pu, pul = {}, {}
+            for p, ks in sorted(multi.items()):
+                if len(ks) < 2 and ks[0] == p:
+                    continue
+                g = shapely.coverage_union_all([g_u[k] for k in ks]) if len(ks) > 1 else g_u[ks[0]]
                 rr = rings_of(g)
                 if rr:
-                    zp[zk] = put(rr)
-                    if (L := label_of(g, C["land_xy"])):
-                        zpl[zk] = L
-            nd["zp"], nd["zpl"] = zp, zpl
-        if Z is not None:                                 # 区划界（块与块之间的共享边，不含外缘）与区划名
-            zg = {zk: (shapely.union_all(gs) if len(gs) > 1 else gs[0]) for zk, gs in sorted(by_z.items())}
-            nd["zb"] = put(zone_lines(list(zg.values())))
-            zmin = sp.get("zone_label_min", 0) * GR.DEG ** 2
-            nd["zl"] = [[zk.split("|")[0]] + L for zk, g in zg.items()
-                        if g.area >= zmin and (L := label_of(g, C["land_xy"]))]
-        out_nodes.append(nd)
-        log(f"节点 {t // 12}.{t % 12 + 1:02d}", len(u), "单位", len(pu), "政权层")
+                    pu[p] = put(rr)
+                    L = label_of(g, C["land_xy"])
+                    if L:
+                        pul[p] = L
+            nd = {"t": t, "u": u, "ul": ul, "pu": pu, "pul": pul}
+            if SUB is not None:                               # 细分块（秦郡）：各块多边形与注记
+                zp, zpl = {}, {}
+                for zk, gs in sorted(by_z.items()):
+                    g = shapely.union_all(gs) if len(gs) > 1 else gs[0]
+                    rr = rings_of(g)
+                    if rr:
+                        zp[zk] = put(rr)
+                        if (L := label_of(g, C["land_xy"])):
+                            zpl[zk] = L
+                nd["zp"], nd["zpl"] = zp, zpl
+            if Z is not None:                                 # 区划界（块与块之间的共享边，不含外缘）与区划名
+                zg = {zk: (shapely.union_all(gs) if len(gs) > 1 else gs[0]) for zk, gs in sorted(by_z.items())}
+                nd["zb"] = put(zone_lines(list(zg.values())))
+                zmin = sp.get("zone_label_min", 0) * GR.DEG ** 2
+                nd["zl"] = [[zk.split("|")[0]] + L for zk, g in zg.items()
+                            if g.area >= zmin and (L := label_of(g, C["land_xy"]))]
+            out_nodes.append(nd)
+            log(f"节点 {t // 12}.{t % 12 + 1:02d}", len(u), "单位", len(pu), "政权层")
 
-    if SUB is not None and len(s_fired) < len(s_fixed):
-        log("sub.fixed 从未生效（归属点不属被细分的单位、不参与分区，或那一郡还没有治所）：", "、".join(S[p][2] for p, _ in s_fixed if p not in s_fired))
-    REG = DA.regions(b)
-    if REG and pin_mode != "all":               # 重要地域用全卷共用的位移场与护点，和逐节点护点的疆域对不上：两者不能同用
-        sys.exit(f"{slug}：[engine] pins = \"{pin_mode}\" 暂不支持重要地域（regions）")
-    regions = trace_regions(REG, N, lambda n: labs[group(n[0], n[3])], win, warp, clip, pins, sp, C,
-                            [s[2] for s in S]) if REG else None
-    if regions:
-        log("重要地域", len(regions), "处")
+        if SUB is not None and len(s_fired) < len(s_fixed):
+            log("sub.fixed 从未生效（归属点不属被细分的单位、不参与分区，或那一郡还没有治所）：", "、".join(S[p][2] for p, _ in s_fixed if p not in s_fired))
+        REG = DA.regions(b)
+        if REG and pin_mode != "all":               # 重要地域用全卷共用的位移场与护点，和逐节点护点的疆域对不上：两者不能同用
+            sys.exit(f"{slug}：[engine] pins = \"{pin_mode}\" 暂不支持重要地域（regions）")
+        regions = trace_regions(REG, N, lambda n: labs[group(n[0], n[3])], win, warp, clip, pins, sp, C,
+                                [s[2] for s in S]) if REG else None
+        if regions:
+            log("重要地域", len(regions), "处")
+
+        return out_nodes, where, set(ukeys), (labs[group(N[-1][0], N[-1][3])], C["land"]), regions
+
+    out_nodes, where, ukeys, regions = [], {}, set(), None
+    for spp, idx in P:
+        if len(P) == 1:
+            sel, Sp, Np = list(range(len(S))), S, N
+        else:                                          # 本遍只用本遍节点里参与过分区的点（次序照旧），活动表随之截取
+            sel = [i for i in range(len(S)) if any(N[j][3] is None or N[j][3][i] for j in idx)]
+            Sp = [S[i] for i in sel]
+            Np = [(N[j][0], [N[j][1][i] for i in sel], N[j][2], None if N[j][3] is None else [N[j][3][i] for i in sel]) for j in idx]
+            log("分段", f"{Np[0][0] // 12}—{Np[-1][0] // 12}", len(Np), "个节点、", len(Sp), "个点；",
+                "、".join(f"{k} = {v}" for k, v in spp.items() if k not in sp or sp[k] != v) or "本卷设置")
+        nodes, w, ks, last, regions = one(spp, Sp, Np)
+        out_nodes += nodes
+        for i, rc in w.items():
+            where.setdefault(sel[i], rc)
+        ukeys |= ks
+    ukeys = sorted(ukeys, key=lambda u: (len(u), u))
 
     OUT.mkdir(parents=True, exist_ok=True)
     meta = {"window": [win.i0, win.j0, win.ni, win.nj], "cell": win.cell, "outer": sp["outer"],
             "seeds": {str(i): [int(r), int(c)] for i, (r, c) in where.items()},
             "input": DA.fingerprint(slug, b)}                                  # 第 7 步：eras/<短名>/engine.json 是否过期
     meta["keys"] = {u: b["polities"][int(u)]["key"] for u in ukeys}          # 单位序号 → 单位键（衔接节点按键对上邻卷）
+    SUB = DA.sub(slug, sp, b)
     if SUB is not None:
-        meta["sub"] = s_unit
+        meta["sub"] = SUB[0]
     res = {"era": slug, "geom": pool, "nodes": out_nodes, "meta": meta}
     if regions:
         res["regions"] = regions
     (OUT / f"{slug}.json").write_text(json.dumps(res, ensure_ascii=False, separators=(",", ":")), encoding="utf8")
-    np.savez_compressed(OUT / f"{slug}.npz", lab=labs[group(N[-1][0], N[-1][3])], land=C["land"])
+    np.savez_compressed(OUT / f"{slug}.npz", lab=last[0], land=last[1])   # 末节点的格网标号；分几遍算的卷（清卷）lab 是末遍的点序（本遍 pts 的下标），不是 v1 places 的序号
     log("完成", len(pool), "块几何 →", f"build/engine/{slug}.json")
     return res
 

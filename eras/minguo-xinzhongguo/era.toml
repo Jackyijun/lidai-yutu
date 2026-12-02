@@ -56,8 +56,8 @@ far_islands = true          # 远洋小岛也并入最近的一方：殖民地�
 
 [junction.prev]
 era = "qing"
-at = "空档 1828 — 1911"
-note = "清卷后期待补（第 8 步第 4 批）；1910 年 8 月节点将与清卷共用，以本卷为准"
+at = "1910.8"
+note = "共用节点，以本卷为准（global/junctions.toml）：清卷 1910 年 8 月节点在本卷的推算范围内照搬本卷的疆域（清照搬外廓、内部按清卷的省与藩部细分）；清卷 1842 年起用本卷的归属点（eras/qing/content/late.txt），1910 年 8 月节点的标题、概述照本卷首节点"
 
 [legacy]                    # 旧版：原仓库与原网址保持不变，总页上留「旧版 ↗」链接
 repo = "Jackyijun/minguo-xinzhongguo-map"

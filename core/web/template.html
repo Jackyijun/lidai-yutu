@@ -422,7 +422,9 @@ __SHELL_JS__
   // ym：农历月；英文照写序数，不换算公历（618 年五月 → 5th month, 618）
   const ORD = n => n + (n % 100 >= 11 && n % 100 <= 13 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
   const TS = sn => sn.y + (sn.m ?? 12) / 12;
-  const snapLab = sn => sn.m && sn.m !== 12 ? LZ(`${sn.y}·${sn.m}月`, `${sn.y} (${ORD(sn.m)} mo.)`) : `${sn.y}`;
+  // [web] greg_from：这一年起月份按公历写（清卷 1840 年起：1910 年 8 月 / August 1910），此前照农历（八月 / 8th month）
+  const GREG = WEB.greg_from ?? Infinity;
+  const snapLab = sn => sn.m && sn.m !== 12 ? LZ(`${sn.y}·${sn.m}月`, sn.y >= GREG ? `${MON_EN[sn.m].slice(0, 3)} ${sn.y}` : `${sn.y} (${ORD(sn.m)} mo.)`) : `${sn.y}`;
   const itT0 = it => it.y + ((it.m || 6.5) - .5) / 12;
   const itT1 = it => it.y1 != null ? it.y1 + ((it.m1 || 6.5) - .5) / 12 : itT0(it);
   // t：月序号
@@ -433,6 +435,8 @@ __SHELL_JS__
   const tLong = t => LZ(`${tY(t)} 年 ${tM(t)} 月`, `${MON_EN[tM(t)]} ${tY(t)}`);           // 1937 年 7 月
   const tRange = (a, b) => b == null || b === a ? tShort(a) : tY(a) === tY(b) ? `${tShort(a)}${DASH()}${tM(b)}` : `${tShort(a)}${DASH()}${tShort(b)}`;
   const OPEN = TIME === "t" ? 9999 * 12 : 9999;
+  // 租界、铁路的起止：民国为月序号；ym 卷（清卷 1842 年起）写 年 + 月 / 12，与节点的 TS 同口径
+  const lnS = TIME === "ym" ? t => { let y = Math.floor(t + 1e-6), m = Math.round((t - y) * 12); if (m <= 0) { y -= 1; m = 12; } return `${y}.${m}`; } : tShort;
   // qinhan：通鉴纪年
   const yParts = t => { let y = Math.floor(t / 12); const m = t - y * 12 + 1; if (y < -104 && m >= 10) y += 1; return [y, m]; };
   // 年份：公元前的写「前475」「475 BC」（春秋、战国、秦汉），公元后照写数字
@@ -455,7 +459,7 @@ __SHELL_JS__
     sn.lzs = {};
     for (const u in sn.lz) if (Array.isArray(sn.lz[u][0])) { sn.lzs[u] = sn.lz[u]; sn.lz[u] = sn.lz[u][0]; }
   }
-  const seedLive = (s, Y) => { const S = SEEDS[s], a = S.a; return (!a || a[0] == null || Y >= a[0]) && (S.v == null || Y >= S.v); };   // 隋唐卷：670 年起补的点、州未置以前的点，此前的节点不画、不列沿革（Y 为节点的年份；按 t 计时的卷 YOF 给的是月序，将来那些卷要用 a、v 时须先换算）
+  const seedLive = (s, Y) => { const S = SEEDS[s], a = S.a; return (!a || a[0] == null || Y >= a[0]) && (S.v == null || Y >= S.v) && !(WEB.seed_end && a && a[1] != null && Y >= a[1]); };   // 隋唐卷：670 年起补的点、州未置以前的点，此前的节点不画、不列沿革（Y 为节点的年份；按 t 计时的卷 YOF 给的是月序，将来那些卷要用 a、v 时须先换算）；[web] seed_end 的卷（清卷 1842 年起改用民国卷的点）退出分区以后也不画
   const seedZh = (s, Y) => { const S = SEEDS[s]; if (!S.nm) return S.n; let n = S.n; for (const [y, nm] of S.nm) if (Y >= y) n = nm; return n; };
   const seedName = (s, Y) => {
     if (LANG !== "en") return seedZh(s, Y);
@@ -662,7 +666,7 @@ __SHELL_JS__
     air: [{ stroke: "var(--c-air)", "stroke-width": 1.5, "stroke-dasharray": "1 5", "stroke-linecap": "round", opacity: .9 }]
   };
   const segsOf = g => Array.isArray(g[0][0]) ? g : [g];
-  const lineTm = it => TIME === "t" ? { y0: it.t0, y1: it.t1 } : it.y != null ? { y0: it.y, y1: Infinity, yr: true } : null;   // 长城、铁路等的始筑年按节点的 y 比（ym 卷的 NT 是 y + 1）
+  const lineTm = it => TIME === "t" || TIME === "ym" && it.t0 != null ? { y0: it.t0, y1: it.t1 } : it.y != null ? { y0: it.y, y1: Infinity, yr: true } : null;   // 长城、铁路等的始筑年按节点的 y 比（ym 卷的 NT 是 y + 1）；ym 卷的铁路写 t0、t1（同 TS 口径）
   for (const it of ITEMS.filter(i => LSTY[i.c])) {
     const tm = lineTm(it), g = el("g", { "data-cat": it.c });
     for (const seg of segsOf(it.geo)) {
@@ -698,7 +702,7 @@ __SHELL_JS__
   const ROUTE_OF = new Map(ROUTES.map(R => [R.it, R]));
   const ptName = (RT, j) => LANG === "en" && RT.pe && RT.pe[j] ? RT.pe[j] : RT.pts[j][3];
   const ptDate = p => TIME === "qinhan" ? yLab(p[2], p[4]) : TIME === "t" ? tShort(p[2]) : TIME === "ym" ? `${Math.floor(p[2])}` : `${p[2]}`;
-  for (const it of ITEMS) if (it.anc) it.axy = proj(it.anc[0], it.anc[1]);
+  for (const it of ITEMS) { if (it.anc) it.axy = proj(it.anc[0], it.anc[1]); if (it.anc2) it.axy2 = proj(it.anc2[0], it.anc2[1]); }   // anc2：anc2t 以后的注记点（清卷 1855 年以后的黄河新道）
   for (const it of ITEMS) if (it.lon != null) it.xy = proj(it.lon, it.lat);
   for (const s of SEEDS) s.xy = proj(s.lon, s.lat);
   // 重要地域（燕云十六州）：范围线、分区分界线、分区注记
@@ -723,7 +727,8 @@ __SHELL_JS__
   const perHi = j => NT(SNAPS[j]);
   const inPer = TIME === "ym" ? (x, j) => x > perLo(j) && x <= perHi(j) : (x, j) => x >= perLo(j) && x <= perHi(j);
   const inPeriod = TIME === "ym" ? (it, j) => IT0(it) <= perHi(j) && IT1(it) > perLo(j) : (it, j) => IT0(it) <= perHi(j) && IT1(it) >= perLo(j);
-  const ymText = sn => sn.m && sn.m !== 12 ? LZ(`${sn.y} 年${MN[sn.m]}月`, `${ORD(sn.m)} month, ${sn.y}`) : LZ(`${sn.y} 年`, `${sn.y}`);
+  const ymMon = (y, m) => y >= GREG ? LZ(`${y} 年 ${m} 月`, `${MON_EN[m]} ${y}`) : LZ(`${yTxt(y)} 年${MN[m]}月`, `${ORD(m)} month, ${yTxt(y)}`);
+  const ymText = sn => sn.m && sn.m !== 12 ? ymMon(sn.y, sn.m) : LZ(`${sn.y} 年`, `${sn.y}`);
   const perText = { year: j => j > 0 ? (perLo(j) === perHi(j) ? yTxt(perHi(j)) : `${yTxt(perLo(j))}${DASH()}${yTxt(perHi(j))}`) : LZ(`${yTxt(perHi(j))} 年以前`, `up to ${yTxt(perHi(j))}`), ym: j => j > 0 ? LZ(`${ymText(SNAPS[j - 1])}后—${ymText(SNAPS[j])}`, `after ${ymText(SNAPS[j - 1])}, up to ${ymText(SNAPS[j])}`) : LZ(`${ymText(SNAPS[j])}以前`, `up to ${ymText(SNAPS[j])}`), t: j => j > 0 ? tRange(perLo(j), perHi(j)) : LZ(`${tShort(perHi(j))} 以前`, `up to ${tShort(perHi(j))}`), qinhan: j => j > 0 ? (sLab(SNAPS[j - 1]) === sLab(SNAPS[j]) ? sLab(SNAPS[j]) : `${yLab(perLo(j), SNAPS[j - 1].tp)}${DASH()}${sLab(SNAPS[j])}`) : LZ(`${sLab(SNAPS[j])} 以前`, `up to ${sLab(SNAPS[j])}`) }[TIME];
   const snapOfT = t => { const j = SNAPS.findIndex(s => NT(s) >= t); return j < 0 ? SNAPS.length - 1 : j; };
   const snapOfYear = y => { const j = SNAPS.findIndex(s => s.y >= y); return j < 0 ? SNAPS.length - 1 : j; };
@@ -1054,7 +1059,7 @@ __SHELL_JS__
     for (const { it, act } of capAt.values()) { const s = capSeedOf(it); if (!act && s != null && !capSeed.has(s)) ocSeed.add(s); }
     const capOn = s => (actNear.has(s) || ocSeed.has(s)) && (CAPS_AT.get(s) || []).some(it => isOn(keyOf("i", it.i)));   // 选中、悬停同处的都城条目，也算这一处（这一处由合成的点或当期都城代表时）
     const seatSeed = new Map();
-    for (const [u, s] of Object.entries(sn.seat)) if (!capSeed.has(s)) seatSeed.set(s, +u);
+    for (const [u, s] of Object.entries(sn.seat)) if (!capSeed.has(s) && seedLive(s, YY)) seatSeed.set(s, +u);   // 已退出分区的点不作治所（构建时已查，这里兜底）
 
     const pts = [];
     if (layerOn.pref || layerOn.capital) for (let s = 0; s < SEEDS.length; s++) {
@@ -1166,7 +1171,8 @@ __SHELL_JS__
       if (!layerOn[lid] || !match(keyOf("i", it.i))) continue;
       if (LSTY[it.c] && it.t0 != null && !lineOn(it, TT) && !isOn(keyOf("i", it.i))) continue;
       if (it.c === "river" && it.y0 != null && !(TT >= it.y0 && TT < (it.y1 ?? OPEN)) && !isOn(keyOf("i", it.i))) continue;
-      const x = sx(it.axy), y = sy(it.axy);
+      const axy = it.axy2 && TT >= it.anc2t ? it.axy2 : it.axy;
+      const x = sx(axy), y = sy(axy);
       if (x < 10 || x > W - 10 || y < 10 || y > H - 10) continue;
       const on = isOn(keyOf("i", it.i));
       if (!on) {
@@ -1452,8 +1458,8 @@ __SHELL_JS__
     else if (it.c === "event") meta = `<span class="mono">${esc(iF(it, "yt"))}</span>`;
     else if (it.c === "road" && it.yt) meta = `<span class="mono">${esc(iF(it, "yt"))}</span>` + (it.y > YY ? LZ("（尚未修筑）", " (not yet built)") : it.gone != null && YY >= it.gone ? LZ(`（${yTxt(it.gone)} 前后废弃）`, ` (abandoned c. ${yTxt(it.gone)})`) : "");
     else if (it.c === "jun") meta = `<span class="mono">${it.y0 > -9000 ? LZ(`${yTxt(it.y0)} 置`, `est. ${yTxt(it.y0)}`) : LZ("京畿", "capital region")}</span>` + LZ(` 郡治 ${esc(it.zhi)}`, ` · seat ${esc(iF(it, "zhi"))}`) + (junLive(it) ? "" : LZ(`（${yTxt(YY)} 尚未设置或不在秦境）`, ` (not yet established in ${yTxt(YY)}, or outside Qin)`));
-    else if (it.c === "conc") meta = `<span class="tag st" style="--k:${uVar(it.st)}">${esc(uShort(it.st))}</span><span class="mono">${tShort(it.t0)}${DASH()}${it.t1 >= OPEN ? "" : tShort(it.t1)}</span>` + (lineOn(it, TT) ? "" : LZ("（本期不在）", " (not at this date)"));
-    else if (LSTY[it.c] && it.t0 != null) meta = `<span class="mono">${tShort(it.t0)}${DASH()}${it.t1 >= OPEN ? "" : tShort(it.t1)}</span>` + (lineOn(it, TT) ? "" : LZ("本期尚未通车或已废", "not in service at this date"));
+    else if (it.c === "conc") meta = `<span class="tag st" style="--k:${uVar(it.st)}">${esc(uShort(it.st))}</span><span class="mono">${lnS(it.t0)}${DASH()}${it.t1 >= OPEN ? "" : lnS(it.t1)}</span>` + (lineOn(it, TT) ? "" : LZ("（本期不在）", " (not at this date)"));
+    else if (LSTY[it.c] && it.t0 != null) meta = `<span class="mono">${lnS(it.t0)}${DASH()}${it.t1 >= OPEN ? "" : lnS(it.t1)}</span>` + (lineOn(it, TT) ? "" : LZ("本期尚未通车或已废", "not in service at this date"));
     const RT = it.c === "route" ? ROUTE_OF.get(i) : null;
     if (RT) {
       const lo = perLo(si), hi = perHi(si), named = RT.pts.map((p, j) => [p, j]).filter(([p]) => p[3]);
@@ -1591,7 +1597,7 @@ __SHELL_JS__
     }
     const it = ITEMS[i], s = capSeedOf(it);
     if (s != null && !capActive(it, NT(sn))) return SEEDS[s].xy;   // 旧都画在同城的州府点上
-    return it.xy || it.axy || null;
+    return it.xy || (it.axy2 && NT(sn) >= it.anc2t ? it.axy2 : it.axy) || null;
   }
   function select(k, fromMap, ev, stay) {
     selected = k;
@@ -1603,7 +1609,11 @@ __SHELL_JS__
         if (pr.length) { let best = pr[0]; for (const j of pr) if (Math.abs(j - si) < Math.abs(best - si)) best = j; setSnap(best, false); buildIndex(); }
       }
     }
-    if (t === "s" && !seedLive(i, YOF(SNAPS[si]))) { const j = SNAPS.findIndex(sn => seedLive(i, YOF(sn))); if (j >= 0) { setSnap(j, false); buildIndex(); } }   // 隋唐卷：还没画出来的点跳到它出现的节点
+    if (t === "s" && !seedLive(i, YOF(SNAPS[si]))) {   // 隋唐卷：还没画出来的点跳到它出现的节点；清卷 1842 年起退出的点跳到离当前节点最近的、还画着它的节点
+      let best = -1;
+      SNAPS.forEach((sn, j) => { if (seedLive(i, YOF(sn)) && (best < 0 || Math.abs(j - si) < Math.abs(best - si))) best = j; });
+      if (best >= 0) { setSnap(best, false); buildIndex(); }
+    }
     if (t === "i") {
       const it = ITEMS[i];
       if (it.c === "capital" && !capBegun(it, NT(SNAPS[si]))) { let j = SNAPS.findIndex(sn => capActive(it, NT(sn))); if (j < 0) j = SNAPS.findIndex(sn => capBegun(it, NT(sn))); if (j >= 0) { setSnap(j, false); buildIndex(); } }   // 还没当上都城的跳到第一次当都城的节点（为都年代落在两个节点之间的，跳到其后第一个节点）；已当过的不跳
@@ -1762,7 +1772,7 @@ __SHELL_JS__
   // 每条：yr 年、mo 月（可无）、ca 约数、t 时间值（单位同节点）、ks 所涉单位、how 方式、ti/tie 年表标题、p/pe 经过、chron 为 false 时年表里已有同一件事（只用来划图例）
   const FALLS = DATA.falls || [];
   const fallYT = f => (f.ca ? LZ("约", "c. ") : "") + (!f.mo ? (TIME === "t" || TIME === "ym" ? LZ(`${f.yr} 年`, `${f.yr}`) : yTxt(f.yr))
-    : TIME === "t" ? tLong(f.t) : TIME === "qinhan" ? yLab(f.t, "m") : LZ(`${yTxt(f.yr)} 年${MN[f.mo]}月`, `${ORD(f.mo)} month, ${yTxt(f.yr)}`));
+    : TIME === "t" ? tLong(f.t) : TIME === "qinhan" ? yLab(f.t, "m") : ymMon(f.yr, f.mo));
   // 年表类别：归附（降、内属、臣服、并，标题不以「亡」收尾）／败亡（方式为「亡」：割据者败死、为部下所杀等）／灭国（其余）
   const fallKD = f => ["降", "内属", "臣服", "并"].includes(f.how) && !f.ti.endsWith("亡") ? LZ("归附", "Submission") : f.how === "亡" ? LZ("败亡", "Defeat") : LZ("灭国", "Fall of a state");
   // 每条灭国表配到「地图上这一国消失」的节点：上一节点在、这一节点不在，取与亡年最近的一次；图例按着色方式分两套（政权／二级单位）。
@@ -1975,7 +1985,7 @@ __SHELL_JS__
       if (!CATNAME[it.c] || !match(keyOf("i", it.i))) continue;
       const ll = it.lon != null ? [it.lon, it.lat] : it.anc;
       const when = it.c === "capital" ? yrsText(it.yrs) : it.c === "pass" && it.yrs ? passYrsText(it) : it.c === "region" ? `${it.y0}${DASH()}${it.y1 ?? ""}`
-        : it.c === "conc" || LSTY[it.c] && it.t0 != null ? `${tShort(it.t0)}${DASH()}${it.t1 >= OPEN ? "" : tShort(it.t1)}`
+        : it.c === "conc" || LSTY[it.c] && it.t0 != null ? `${lnS(it.t0)}${DASH()}${it.t1 >= OPEN ? "" : lnS(it.t1)}`
         : it.c === "route" && WEB.route_when_mod ? esc(iF(it, "mod"))
         : it.c === "canal" && WEB.canal_when ? (it.y0 > 0 ? `${it.y0}` : WEB.canal_when === "bc" ? LZ(`前${-it.y0}`, `${-it.y0} BC`) : LZ("秦", "Qin"))
         : it.c === "jun" ? (it.y0 > -9000 ? yTxt(it.y0) : LZ("京畿", "capital region")) : it.yt ? esc(iF(it, "yt")) : it.c === "people" ? `${TIME === "qinhan" ? yLab(it.y0) : yTxt(it.y0)}${DASH()}${WEB.people_open && it.y1 >= WEB.people[2] ? "" : TIME === "qinhan" ? yLab(it.y1) : yTxt(it.y1)}`

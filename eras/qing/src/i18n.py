@@ -13,7 +13,7 @@
 zh.lock.json 记着每条英文写成时对应中文的指纹。中文改了而英文没改，就是“过期”。
 改完英文后运行 `python tools/i18n.py lock` 更新指纹。
 """
-import hashlib, json
+import hashlib, json, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -32,6 +32,28 @@ def fp(zh):
 # （改共用点的英文去改元明卷）；指纹也照元明卷的 zh.lock.json，本卷的 zh.lock.json 只记本卷写的
 BASE = ROOT.parent / "yuanming" / "content" / "en"
 BASE_FILES = ("seeds", "labels")
+# 1842 年起新加入的点（民国卷的点，content/late.txt）：今地与民国卷 1910 年的名称以民国卷的英文为底，指纹照民国卷的 zh.lock.json；
+# 本卷 seeds.json 只写这些点在本卷的清代名称（late.txt 的 N=）。本卷 ID → 民国卷 ID 由 src/build.py 写在 build/late_ids.json
+MG_EN = ROOT.parent / "minguo-xinzhongguo" / "content" / "en"
+
+
+def late_ids():
+    p = ROOT / "build" / "late_ids.json"
+    if not p.exists():                       # 全新克隆、还没构建：不能当作没有新加入的点，否则会误报“写了共用点的英文”
+        sys.exit("缺 eras/qing/build/late_ids.json：先运行 python3 src/build.py（或 python3 run.py qing）")
+    return json.load(open(p, encoding="utf8"))
+
+
+def late_names():
+    """late.txt 的 N= 名称：民国卷 ID → 本卷写的名称集合"""
+    out = {}
+    for l in open(ROOT / "content" / "late.txt", encoding="utf8"):
+        t = l.split()
+        if not t or t[0].startswith("#"): continue
+        for x in t[1:]:
+            if x.startswith("N="):
+                out[t[0]] = {part.split(":", 1)[1] for part in x[2:].split(",")}
+    return out
 
 
 def _read(d, f):
@@ -40,14 +62,20 @@ def _read(d, f):
 
 
 def base_en():
-    return {f: _read(BASE, f) for f in BASE_FILES}
+    out = {f: _read(BASE, f) for f in BASE_FILES}
+    mg = _read(MG_EN, "seeds")
+    for q, m in late_ids().items():
+        if m in mg:
+            out["seeds"][q] = mg[m]
+    return out
 
 
 def own_seeds():
     """本卷补的点（content/seeds.txt）的 ID，与共用点在本卷接写的改名（content/names.txt：ID → 新名）"""
     content = ROOT / "content"
     ids = {l.split()[0] for l in open(content / "seeds.txt", encoding="utf8") if l.strip() and not l.startswith("#")}
-    names = {}
+    ln = late_names()
+    names = {q: ln[m] for q, m in late_ids().items() if m in ln}    # 1842 年起新加入的点的清代名称
     for l in open(content / "names.txt", encoding="utf8"):
         if l.strip() and not l.startswith("#"):
             sid, body = l.split(None, 1)
@@ -66,7 +94,8 @@ def load_en():
         if "mod" in v: clash.append(f"{k} 的 mod")
         clash += [f"{k} 的名称 {n}" for n in (v.get("n") or {}) if n not in renamed.get(k, set())]
     if clash:
-        raise SystemExit("content/en/ 里写了共用点、元明卷别名的英文（只许写本卷补的点与 names.txt 接写的新名；其余去改 eras/yuanming/content/en/）：" + "、".join(clash[:10]))
+        raise SystemExit("content/en/ 里写了共用点、元明卷别名或民国卷的点的英文（只许写本卷补的点、names.txt 接写的新名与 late.txt 的 N= 名称；"
+                         "其余去改 eras/yuanming/content/en/ 或民国卷的）：" + "、".join(clash[:10]))
     labels = dict(base["labels"]); labels.update(out["labels"])
     seeds = {k: dict(v, n=dict(v.get("n") or {})) for k, v in base["seeds"].items()}
     for k, v in out["seeds"].items():
@@ -80,7 +109,18 @@ def load_en():
 def base_lock():
     p = BASE / "zh.lock.json"
     lk = json.load(open(p, encoding="utf8")) if p.exists() else {}
-    return {k: v for k, v in lk.items() if k.split("/")[0] in BASE_FILES}
+    out = {k: v for k, v in lk.items() if k.split("/")[0] in BASE_FILES}
+    p = MG_EN / "zh.lock.json"
+    mg = json.load(open(p, encoding="utf8")) if p.exists() else {}
+    by = {}
+    for k, v in mg.items():
+        parts = k.split("/")
+        if parts[0] == "seeds" and len(parts) > 2:
+            by.setdefault(parts[1], []).append(("/".join(parts[2:]), v))
+    for q, m in late_ids().items():
+        for rest, v in by.get(m, []):
+            out[f"seeds/{q}/{rest}"] = v
+    return out
 
 
 def base_keys():

@@ -831,7 +831,7 @@ def build_physical(B, dec):
 
 JUNCTIONS = [("chunqiu", "zhanguo"), ("zhanguo", "qinhan"), ("qinhan", "hanmosanguo"), ("hanmosanguo", "liangjin-nanbeichao"),
              ("liangjin-nanbeichao", "suitang"), ("suitang", "tangsong"), ("tangsong", "songyuan"),
-             ("songyuan", "yuanming"), ("yuanming", "qing")]
+             ("songyuan", "yuanming"), ("yuanming", "qing"), ("qing", "minguo-xinzhongguo")]
 
 
 def shape_of(b, g):

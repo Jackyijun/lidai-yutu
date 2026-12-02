@@ -34,17 +34,18 @@ def check_english(geo, data, draft):
 
 
 def junction_english():
-    """与元明卷共用的英文须与元明卷相同：1644 年节点的 t、d（年号本卷另写）、时间轴短标题的 1644 行。共用点与别名的英文本卷直接读
-    元明卷的（src/i18n.py 的 BASE），不另存"""
+    """与邻卷共用的英文须与邻卷相同：1644 年节点（与元明卷）、1910 年 8 月节点（与民国卷，民国卷的键写 1910.08）的 t、d，
+    时间轴短标题的那一行；1910 年 8 月节点的年号也同民国卷。共用点与别名的英文本卷直接读元明卷的（src/i18n.py 的 BASE），不另存"""
     en = lambda root, f: json.loads((root / "content" / "en" / f).read_text(encoding="utf8"))
     bad = []
-    mine, theirs = en(C.ROOT, "snaps.json").get("1644", {}), en(C.YUANMING, "snaps.json").get("1644", {})
-    bad += [f"snaps.json 1644 的 {k}" for k in ("t", "d") if mine.get(k) != theirs.get(k)]
-    row = lambda root: next((l for l in (root / "short.tsv").read_text(encoding="utf8").splitlines() if l.startswith("1644\t")), None)
-    if row(C.ROOT) != row(C.YUANMING):
-        bad.append("short.tsv 的 1644 行")
+    for key, other, okey, ks, who in (("1644", C.YUANMING, "1644", ("t", "d"), "元明卷"), ("1910.8", C.MINGUO, "1910.08", ("era", "t", "d"), "民国卷")):
+        mine, theirs = en(C.ROOT, "snaps.json").get(key, {}), en(other, "snaps.json").get(okey, {})
+        bad += [f"snaps.json {key} 的 {k}（照{who}）" for k in ks if mine.get(k) != theirs.get(k)]
+        row = lambda root: next((l for l in (root / "short.tsv").read_text(encoding="utf8").splitlines() if l.startswith(key + "\t")), None)
+        if row(C.ROOT) != row(other):
+            bad.append(f"short.tsv 的 {key} 行（照{who}）")
     if bad:
-        sys.exit("   与元明卷共用的英文不同（照抄元明卷 content/en/ 与 short.tsv）：" + "、".join(bad))
+        sys.exit("   与邻卷共用的英文不同（照抄邻卷 content/en/ 与 short.tsv）：" + "、".join(bad))
 
 
 def main():

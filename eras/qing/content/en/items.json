@@ -1136,7 +1136,7 @@
  },
  "battle:湘潭之战": {
   "sides": "Qing defeated Ming",
-  "old": "Battle of Xiangtan",
+  "old": "Battle of Xiangtan (1649)",
   "mod": "Xiangtan, Hunan",
   "yt": "1st month, 1649",
   "cmd": "Jirgalang vs. He Tengjiao"
@@ -1945,7 +1945,7 @@
   "cmd": "Šarhūda vs. Stepanov"
  },
  "battle:镇江之战": {
-  "old": "Battle of Zhenjiang",
+  "old": "Battle of Zhenjiang (1659)",
   "mod": "Zhenjiang, Jiangsu",
   "yt": "6th month, 1659",
   "sides": "Ming Zheng defeated Qing",
@@ -2738,5 +2738,1262 @@
  "range:肯特山": {
   "old": "Khentii Mountains",
   "mod": "Khentii Mountains"
+ },
+ "capital:天京（太平天国）": {
+  "old": "Tianjing (Taiping)",
+  "mod": "Nanjing, Jiangsu"
+ },
+ "capital:秀京（大成国）": {
+  "old": "Xiujing (Dacheng)",
+  "mod": "Guiping, Guangxi"
+ },
+ "capital:大理（杜文秀）": {
+  "old": "Dali (Du Wenxiu)",
+  "mod": "Dali, Yunnan"
+ },
+ "capital:喀什噶尔（阿古柏）": {
+  "old": "Kashgar (Yakub Beg)",
+  "mod": "Kashgar, Xinjiang"
+ },
+ "capital:东京": {
+  "old": "Tokyo",
+  "mod": "Tokyo, Japan"
+ },
+ "capital:曼德勒": {
+  "old": "Mandalay",
+  "mod": "Mandalay, Myanmar"
+ },
+ "capital:马尼拉（美属）": {
+  "old": "Manila (US)",
+  "mod": "Manila, Philippines"
+ },
+ "capital:万象（法属老挝）": {
+  "old": "Vientiane (French Laos)",
+  "mod": "Vientiane, Laos"
+ },
+ "capital:哈伊勒": {
+  "old": "Ha'il",
+  "mod": "Ha'il, Saudi Arabia"
+ },
+ "battle:虎门之战": {
+  "old": "Battle of the Bogue",
+  "mod": "Humen, Dongguan, Guangdong",
+  "yt": "February 1841",
+  "sides": "Britain defeated Qing",
+  "cmd": "Bremer vs. Guan Tianpei"
+ },
+ "battle:定海之战（1841）": {
+  "old": "Battle of Dinghai (1841)",
+  "mod": "Dinghai, Zhoushan, Zhejiang",
+  "yt": "September–October 1841",
+  "sides": "Britain defeated Qing",
+  "cmd": "Gough and Parker vs. Ge Yunfei, Wang Xipeng and Zheng Guohong"
+ },
+ "battle:镇江之战（1842）": {
+  "old": "Battle of Zhenjiang (1842)",
+  "mod": "Zhenjiang, Jiangsu",
+  "yt": "July 1842",
+  "sides": "Britain defeated Qing",
+  "cmd": "Gough vs. Hailing"
+ },
+ "battle:喀布尔撤退": {
+  "old": "Retreat from Kabul",
+  "mod": "Gandamak, Nangarhar, Afghanistan",
+  "yt": "January 1842",
+  "sides": "Afghanistan defeated Britain",
+  "cmd": "Akbar Khan vs. Elphinstone"
+ },
+ "battle:米亚尼之战": {
+  "old": "Battle of Miani",
+  "mod": "north of Hyderabad, Sindh, Pakistan",
+  "yt": "February 1843",
+  "sides": "Britain defeated Sindh",
+  "cmd": "Napier vs. the Talpur emirs"
+ },
+ "battle:古吉拉特之战": {
+  "old": "Battle of Gujrat",
+  "mod": "Gujrat, Punjab, Pakistan",
+  "yt": "February 1849",
+  "sides": "Britain defeated the Sikhs",
+  "cmd": "Gough vs. Sher Singh"
+ },
+ "battle:长沙之战（1852）": {
+  "old": "Siege of Changsha (1852)",
+  "mod": "Changsha, Hunan",
+  "yt": "September–November 1852",
+  "sides": "Qing defeated Taiping",
+  "cmd": "Luo Bingzhang and Zhang Liangji vs. Xiao Chaogui and Hong Xiuquan"
+ },
+ "battle:武昌之战（1853）": {
+  "old": "Capture of Wuchang (1853)",
+  "mod": "Wuchang, Wuhan, Hubei",
+  "yt": "January 1853",
+  "sides": "Taiping defeated Qing",
+  "cmd": "Yang Xiuqing vs. Chang Dachun"
+ },
+ "battle:江宁之战（1853）": {
+  "old": "Capture of Jiangning (1853)",
+  "mod": "Nanjing, Jiangsu",
+  "yt": "March 1853",
+  "sides": "Taiping defeated Qing",
+  "cmd": "Yang Xiuqing vs. Lu Jianying"
+ },
+ "battle:湘潭之战（1854）": {
+  "old": "Battle of Xiangtan (1854)",
+  "mod": "Xiangtan, Hunan",
+  "yt": "April–May 1854",
+  "sides": "Qing defeated Taiping",
+  "cmd": "Taqibu and Peng Yulin vs. Lin Shaozhang"
+ },
+ "battle:湖口之战": {
+  "old": "Battle of Hukou",
+  "mod": "Hukou, Jiangxi",
+  "yt": "January–February 1855",
+  "sides": "Taiping defeated Qing",
+  "cmd": "Shi Dakai vs. Zeng Guofan"
+ },
+ "battle:破江南大营（1856）": {
+  "old": "Rout of the Jiangnan Grand Camp (1856)",
+  "mod": "Xiaolingwei, Nanjing, Jiangsu",
+  "yt": "June 1856",
+  "sides": "Taiping defeated Qing",
+  "cmd": "Qin Rigang and Shi Dakai vs. Xiang Rong"
+ },
+ "battle:德里之围": {
+  "old": "Siege of Delhi",
+  "mod": "Delhi, India",
+  "yt": "June–September 1857",
+  "sides": "Britain defeated the Indian rebels",
+  "cmd": "Wilson and Nicholson vs. Bakht Khan"
+ },
+ "battle:广州之战（1857）": {
+  "old": "Battle of Guangzhou (1857)",
+  "mod": "Guangzhou, Guangdong",
+  "yt": "December 1857",
+  "sides": "Anglo-French forces defeated Qing",
+  "cmd": "Seymour and Rigault de Genouilly vs. Ye Mingchen"
+ },
+ "battle:三河之战": {
+  "old": "Battle of Sanhe",
+  "mod": "Sanhe, Feixi, Anhui",
+  "yt": "November 1858",
+  "sides": "Taiping defeated Qing",
+  "cmd": "Chen Yucheng and Li Xiucheng vs. Li Xubin"
+ },
+ "battle:大沽口之战（1859）": {
+  "old": "Battle of the Dagu Forts (1859)",
+  "mod": "Tanggu, Binhai, Tianjin",
+  "yt": "June 1859",
+  "sides": "Qing defeated Anglo-French forces",
+  "cmd": "Sengge Rinchen vs. Hope"
+ },
+ "battle:八里桥之战": {
+  "old": "Battle of Baliqiao",
+  "mod": "Baliqiao, Tongzhou, Beijing",
+  "yt": "September 1860",
+  "sides": "Anglo-French forces defeated Qing",
+  "cmd": "Cousin-Montauban and Grant vs. Sengge Rinchen"
+ },
+ "battle:安庆之战": {
+  "old": "Siege of Anqing",
+  "mod": "Anqing, Anhui",
+  "yt": "June 1860 – September 1861",
+  "sides": "Qing defeated Taiping",
+  "cmd": "Zeng Guoquan vs. Ye Yunlai and Chen Yucheng"
+ },
+ "battle:苏州之战": {
+  "old": "Battle of Suzhou",
+  "mod": "Suzhou, Jiangsu",
+  "yt": "December 1863",
+  "sides": "Qing defeated Taiping",
+  "cmd": "Li Hongzhang and Gordon vs. Tan Shaoguang"
+ },
+ "battle:天京之战（1864）": {
+  "old": "Fall of Tianjing (1864)",
+  "mod": "Nanjing, Jiangsu",
+  "yt": "May 1862 – July 1864",
+  "sides": "Qing defeated Taiping",
+  "cmd": "Zeng Guoquan vs. Li Xiucheng"
+ },
+ "battle:高楼寨之战": {
+  "old": "Battle of Gaolouzhai",
+  "mod": "Gaolouzhai, Heze, Shandong",
+  "yt": "May 1865",
+  "sides": "Nian defeated Qing",
+  "cmd": "Lai Wenguang and Zhang Zongyu vs. Sengge Rinchen"
+ },
+ "battle:塔什干之战": {
+  "old": "Capture of Tashkent",
+  "mod": "Tashkent, Uzbekistan",
+  "yt": "May–June 1865",
+  "sides": "Russia defeated Kokand",
+  "cmd": "Chernyayev vs. Alimqul"
+ },
+ "battle:金积堡之战": {
+  "old": "Siege of Jinjipu",
+  "mod": "Jinji, Wuzhong, Ningxia",
+  "yt": "September 1869 – January 1871",
+  "sides": "Qing defeated the Shaanxi–Gansu Muslim rebels",
+  "cmd": "Liu Songshan and Liu Jintang vs. Ma Hualong"
+ },
+ "battle:希瓦之役": {
+  "old": "Khiva campaign",
+  "mod": "Khiva, Uzbekistan",
+  "yt": "May–June 1873",
+  "sides": "Russia defeated Khiva",
+  "cmd": "Kaufman vs. Muhammad Rahim Khan II"
+ },
+ "battle:古牧地之战": {
+  "old": "Battle of Gumudi",
+  "mod": "Midong, Ürümqi, Xinjiang",
+  "yt": "August 1876",
+  "sides": "Qing defeated Yakub Beg and Bai Yanhu",
+  "cmd": "Liu Jintang and Jinshun vs. Bai Yanhu"
+ },
+ "battle:达坂城之战": {
+  "old": "Battle of Dabancheng",
+  "mod": "Dabancheng, Ürümqi, Xinjiang",
+  "yt": "April 1877",
+  "sides": "Qing defeated Yakub Beg",
+  "cmd": "Liu Jintang vs. Aidar Quli"
+ },
+ "battle:迈万德之战": {
+  "old": "Battle of Maiwand",
+  "mod": "Maiwand, Kandahar, Afghanistan",
+  "yt": "July 1880",
+  "sides": "Afghanistan defeated Britain",
+  "cmd": "Ayub Khan vs. Burrows"
+ },
+ "battle:格奥克捷佩之战": {
+  "old": "Siege of Geok Tepe",
+  "mod": "Gökdepe, Turkmenistan",
+  "yt": "December 1880 – January 1881",
+  "sides": "Russia defeated the Tekke Turkmens",
+  "cmd": "Skobelev vs. the Tekke chiefs"
+ },
+ "battle:马江海战": {
+  "old": "Battle of Fuzhou",
+  "mod": "Mawei, Fuzhou, Fujian",
+  "yt": "August 1884",
+  "sides": "France defeated Qing",
+  "cmd": "Courbet vs. Zhang Peilun and He Ruzhang"
+ },
+ "battle:淡水之战": {
+  "old": "Battle of Danshui",
+  "mod": "Tamsui, New Taipei, Taiwan",
+  "yt": "October 1884",
+  "sides": "Qing defeated France",
+  "cmd": "Sun Kaihua and Liu Mingchuan vs. Lespès"
+ },
+ "battle:镇南关之战": {
+  "old": "Battle of Zhennan Pass",
+  "mod": "Youyi Pass, Pingxiang, Guangxi",
+  "yt": "March 1885",
+  "sides": "Qing defeated France",
+  "cmd": "Feng Zicai vs. Négrier"
+ },
+ "battle:彭杰之战": {
+  "old": "Panjdeh Incident",
+  "mod": "Tagtabazar, Turkmenistan",
+  "yt": "March 1885",
+  "sides": "Russia defeated Afghanistan",
+  "cmd": "Komarov vs. the Afghan garrison"
+ },
+ "battle:北榄之战": {
+  "old": "Paknam Incident",
+  "mod": "Samut Prakan (Paknam), Thailand",
+  "yt": "July 1893",
+  "sides": "France defeated Siam",
+  "cmd": "French gunboats vs. the Siamese garrison"
+ },
+ "battle:丰岛海战": {
+  "old": "Battle of Pungdo",
+  "mod": "off Pungdo, Gyeonggi, South Korea",
+  "yt": "July 1894",
+  "sides": "Japan defeated Qing",
+  "cmd": "Tsuboi Kōzō vs. Fang Boqian"
+ },
+ "battle:平壤之战": {
+  "old": "Battle of Pyongyang",
+  "mod": "Pyongyang, North Korea",
+  "yt": "September 1894",
+  "sides": "Japan defeated Qing",
+  "cmd": "Nozu Michitsura vs. Ye Zhichao and Zuo Baogui"
+ },
+ "battle:黄海海战": {
+  "old": "Battle of the Yalu River (1894)",
+  "mod": "off Dalu Island, Donggang, Liaoning",
+  "yt": "September 1894",
+  "sides": "Japan defeated Qing",
+  "cmd": "Itō Sukeyuki vs. Ding Ruchang"
+ },
+ "battle:旅顺之战（1894）": {
+  "old": "Battle of Port Arthur (1894)",
+  "mod": "Lüshunkou, Dalian, Liaoning",
+  "yt": "November 1894",
+  "sides": "Japan defeated Qing",
+  "cmd": "Ōyama Iwao vs. Jiang Guiti and Xu Bangdao"
+ },
+ "battle:威海卫之战": {
+  "old": "Battle of Weihaiwei",
+  "mod": "Liugong Island, Weihai, Shandong",
+  "yt": "January–February 1895",
+  "sides": "Japan defeated Qing",
+  "cmd": "Ōyama Iwao and Itō Sukeyuki vs. Ding Ruchang"
+ },
+ "battle:马尼拉湾海战": {
+  "old": "Battle of Manila Bay",
+  "mod": "Manila Bay, Philippines",
+  "yt": "May 1898",
+  "sides": "United States defeated Spain",
+  "cmd": "Dewey vs. Montojo"
+ },
+ "battle:廊坊之战": {
+  "old": "Battle of Langfang",
+  "mod": "Langfang, Hebei",
+  "yt": "June 1900",
+  "sides": "Boxers and Qing defeated the Eight-Nation Alliance",
+  "cmd": "Dong Fuxiang and Nie Shicheng vs. Seymour"
+ },
+ "battle:大沽口之战（1900）": {
+  "old": "Battle of the Dagu Forts (1900)",
+  "mod": "Tanggu, Binhai, Tianjin",
+  "yt": "June 1900",
+  "sides": "Eight-Nation Alliance defeated Qing",
+  "cmd": "the Allied squadron vs. Luo Rongguang"
+ },
+ "battle:天津之战（1900）": {
+  "old": "Battle of Tianjin (1900)",
+  "mod": "Tianjin",
+  "yt": "June–July 1900",
+  "sides": "Eight-Nation Alliance defeated Qing and the Boxers",
+  "cmd": "the Allied forces vs. Nie Shicheng and Yulu"
+ },
+ "battle:北京之战（1900）": {
+  "old": "Battle of Beijing (1900)",
+  "mod": "Beijing",
+  "yt": "August 1900",
+  "sides": "Eight-Nation Alliance defeated Qing",
+  "cmd": "Gaselee and Linevich vs. Dong Fuxiang"
+ },
+ "battle:旅顺口之战（1904）": {
+  "old": "Siege of Port Arthur (1904)",
+  "mod": "Lüshunkou, Dalian, Liaoning",
+  "yt": "February 1904 – January 1905",
+  "sides": "Japan defeated Russia",
+  "cmd": "Nogi Maresuke vs. Stessel"
+ },
+ "battle:奉天会战": {
+  "old": "Battle of Mukden",
+  "mod": "Shenyang, Liaoning",
+  "yt": "February–March 1905",
+  "sides": "Japan defeated Russia",
+  "cmd": "Ōyama Iwao vs. Kuropatkin"
+ },
+ "battle:对马海战": {
+  "old": "Battle of Tsushima",
+  "mod": "Tsushima Strait, Nagasaki, Japan",
+  "yt": "May 1905",
+  "sides": "Japan defeated Russia",
+  "cmd": "Tōgō Heihachirō vs. Rozhestvensky"
+ },
+ "event:虎门销烟": {
+  "old": "Destruction of opium at Humen",
+  "mod": "Humen, Dongguan, Guangdong",
+  "yt": "June 1839"
+ },
+ "event:南京条约": {
+  "old": "Treaty of Nanjing",
+  "mod": "Nanjing, Jiangsu",
+  "yt": "August 1842"
+ },
+ "event:金田起义": {
+  "old": "Jintian Uprising",
+  "mod": "Jintian, Guiping, Guangxi",
+  "yt": "January 1851"
+ },
+ "event:小刀会起义": {
+  "old": "Small Swords Uprising",
+  "mod": "Shanghai",
+  "yt": "September 1853"
+ },
+ "event:雉河集会盟": {
+  "old": "Nian assembly at Zhiheji",
+  "mod": "Guoyang, Anhui",
+  "yt": "1855"
+ },
+ "event:铜瓦厢改道": {
+  "old": "Yellow River changes course at Tongwaxiang",
+  "mod": "Dongbatou, Lankao, Henan",
+  "yt": "August 1855"
+ },
+ "event:天京事变": {
+  "old": "Tianjing Incident",
+  "mod": "Nanjing, Jiangsu",
+  "yt": "September–November 1856"
+ },
+ "event:亚罗号事件": {
+  "old": "Arrow Incident",
+  "mod": "Guangzhou, Guangdong",
+  "yt": "October 1856"
+ },
+ "event:密拉特起义": {
+  "old": "Meerut Uprising",
+  "mod": "Meerut, Uttar Pradesh, India",
+  "yt": "May 1857"
+ },
+ "event:瑷珲条约": {
+  "old": "Treaty of Aigun",
+  "mod": "Aihui, Heihe, Heilongjiang",
+  "yt": "May 1858"
+ },
+ "event:天津条约": {
+  "old": "Treaties of Tianjin",
+  "mod": "Tianjin",
+  "yt": "June 1858"
+ },
+ "event:咸丰帝出奔热河": {
+  "old": "The Xianfeng Emperor flees to Rehe",
+  "mod": "Chengde Mountain Resort, Hebei",
+  "yt": "September 1860"
+ },
+ "event:火烧圆明园": {
+  "old": "Burning of the Old Summer Palace",
+  "mod": "Yuanmingyuan, Haidian, Beijing",
+  "yt": "October 1860"
+ },
+ "event:北京条约": {
+  "old": "Conventions of Beijing",
+  "mod": "Beijing",
+  "yt": "October–November 1860"
+ },
+ "event:辛酉政变": {
+  "old": "Xinyou Coup",
+  "mod": "Beijing",
+  "yt": "November 1861"
+ },
+ "event:石达开兵败大渡河": {
+  "old": "Shi Dakai's defeat at the Dadu River",
+  "mod": "Anshunchang, Shimian, Sichuan",
+  "yt": "June 1863"
+ },
+ "event:库车起事": {
+  "old": "Kucha Rising",
+  "mod": "Kuqa, Xinjiang",
+  "yt": "June 1864"
+ },
+ "event:勘分西北界约记": {
+  "old": "Protocol of Tarbagatai",
+  "mod": "Tacheng, Xinjiang",
+  "yt": "October 1864"
+ },
+ "event:阿古柏入侵": {
+  "old": "Yakub Beg's invasion",
+  "mod": "Kashgar, Xinjiang",
+  "yt": "January 1865"
+ },
+ "event:明治维新": {
+  "old": "Meiji Restoration",
+  "mod": "Tokyo, Japan",
+  "yt": "1868"
+ },
+ "event:天津教案": {
+  "old": "Tianjin Massacre",
+  "mod": "Tianjin",
+  "yt": "June 1870"
+ },
+ "event:俄占伊犁": {
+  "old": "Russian occupation of Ili",
+  "mod": "Yining, Xinjiang",
+  "yt": "July 1871"
+ },
+ "event:牡丹社事件": {
+  "old": "Japanese expedition to Taiwan (Mudan Incident)",
+  "mod": "Mudan, Pingtung, Taiwan",
+  "yt": "May–December 1874"
+ },
+ "event:江华条约": {
+  "old": "Treaty of Ganghwa",
+  "mod": "Ganghwa, Incheon, South Korea",
+  "yt": "February 1876"
+ },
+ "event:烟台条约": {
+  "old": "Yantai (Chefoo) Convention",
+  "mod": "Yantai, Shandong",
+  "yt": "September 1876"
+ },
+ "event:伊犁条约": {
+  "old": "Treaty of Saint Petersburg (1881)",
+  "mod": "Yining, Xinjiang",
+  "yt": "February 1881"
+ },
+ "event:新疆建省": {
+  "old": "Xinjiang becomes a province",
+  "mod": "Ürümqi, Xinjiang",
+  "yt": "November 1884"
+ },
+ "event:甲申政变": {
+  "old": "Gapsin Coup",
+  "mod": "Seoul, South Korea",
+  "yt": "December 1884"
+ },
+ "event:中法新约": {
+  "old": "Treaty of Tianjin (1885)",
+  "mod": "Tianjin",
+  "yt": "June 1885"
+ },
+ "event:台湾建省": {
+  "old": "Taiwan becomes a province",
+  "mod": "Taipei, Taiwan",
+  "yt": "October 1885"
+ },
+ "event:马关条约": {
+  "old": "Treaty of Shimonoseki",
+  "mod": "Shimonoseki, Yamaguchi, Japan",
+  "yt": "April 1895"
+ },
+ "event:公车上书": {
+  "old": "Petition of the Examination Candidates",
+  "mod": "Beijing",
+  "yt": "May 1895"
+ },
+ "event:台湾民主国": {
+  "old": "Republic of Formosa",
+  "mod": "Taipei, Taiwan",
+  "yt": "May–October 1895"
+ },
+ "event:德占胶州湾": {
+  "old": "German seizure of Jiaozhou Bay",
+  "mod": "Qingdao, Shandong",
+  "yt": "November 1897"
+ },
+ "event:戊戌变法": {
+  "old": "Hundred Days' Reform",
+  "mod": "Beijing",
+  "yt": "June–September 1898"
+ },
+ "event:义和团围攻使馆": {
+  "old": "Siege of the Legations",
+  "mod": "Dongjiaominxiang, Beijing",
+  "yt": "June–August 1900"
+ },
+ "event:东南互保": {
+  "old": "Mutual Protection of the Southeast",
+  "mod": "Shanghai",
+  "yt": "June 1900"
+ },
+ "event:海兰泡惨案": {
+  "old": "Blagoveshchensk Massacre",
+  "mod": "Blagoveshchensk, Amur Oblast, Russia",
+  "yt": "July 1900"
+ },
+ "event:辛丑条约": {
+  "old": "Boxer Protocol",
+  "mod": "Beijing",
+  "yt": "September 1901"
+ },
+ "event:英军入拉萨": {
+  "old": "British troops enter Lhasa",
+  "mod": "Lhasa, Tibet",
+  "yt": "August–September 1904"
+ },
+ "event:中国同盟会成立": {
+  "old": "Founding of the Tongmenghui",
+  "mod": "Tokyo, Japan",
+  "yt": "August 1905"
+ },
+ "event:废科举": {
+  "old": "Abolition of the imperial examinations",
+  "mod": "Beijing",
+  "yt": "September 1905"
+ },
+ "event:乙巳条约": {
+  "old": "Eulsa Treaty",
+  "mod": "Seoul, South Korea",
+  "yt": "November 1905"
+ },
+ "event:预备立宪": {
+  "old": "Preparation for constitutional government",
+  "mod": "Beijing",
+  "yt": "September 1906"
+ },
+ "event:赵尔丰经营川边": {
+  "old": "Zhao Erfeng's administration of the Sichuan Frontier",
+  "mod": "Batang, Sichuan",
+  "yt": "1906–1911"
+ },
+ "event:光绪帝、慈禧太后去世": {
+  "old": "Deaths of the Guangxu Emperor and Empress Dowager Cixi",
+  "mod": "Beijing",
+  "yt": "November 1908"
+ },
+ "event:川军入拉萨": {
+  "old": "Sichuan Army enters Lhasa",
+  "mod": "Lhasa, Tibet",
+  "yt": "February 1910"
+ },
+ "event:日本吞并朝鲜": {
+  "old": "Japan annexes Korea",
+  "mod": "Seoul, South Korea",
+  "yt": "August 1910"
+ },
+ "route:英军北犯": {
+  "old": "British advance north",
+  "mod": "Guangzhou, Guangdong – Xiamen, Fujian – Dinghai, Zhenhai and Ningbo, Zhejiang – Zhapu – Wusong, Shanghai – Zhenjiang, Jiangsu – Nanjing",
+  "yt": "1841–1842",
+  "p": {
+   "广州": "Guangzhou",
+   "厦门": "Xiamen",
+   "定海": "Dinghai",
+   "镇海": "Zhenhai",
+   "宁波": "Ningbo",
+   "乍浦": "Zhapu",
+   "吴淞": "Wusong",
+   "镇江": "Zhenjiang",
+   "江宁": "Jiangning"
+  }
+ },
+ "route:太平军进军天京": {
+  "old": "Taiping march to Tianjing",
+  "mod": "Jintian, Guiping, Guangxi – Mengshan – Guilin – Changsha, Hunan – Wuchang, Hubei – Jiujiang, Jiangxi – Anqing, Anhui – Nanjing, Jiangsu",
+  "yt": "1851–1853",
+  "p": {
+   "金田": "Jintian",
+   "永安": "Yong'an",
+   "桂林": "Guilin",
+   "全州": "Quanzhou",
+   "道州": "Daozhou",
+   "郴州": "Chenzhou",
+   "长沙": "Changsha",
+   "岳州": "Yuezhou",
+   "武昌": "Wuchang",
+   "九江": "Jiujiang",
+   "安庆": "Anqing",
+   "芜湖": "Wuhu",
+   "江宁": "Jiangning"
+  }
+ },
+ "route:太平军北伐": {
+  "old": "Taiping Northern Expedition",
+  "mod": "Yangzhou, Jiangsu – Fengyang, Anhui – Guide, Kaifeng, Gongxian and Huaiqing, Henan – Pingyang, Shanxi – Shenzhou, Hebei – Jinghai, Tianjin – Fucheng and Lianzhen (Dongguang), Hebei – Fengguantun, Chiping, Shandong",
+  "yt": "1853–1855",
+  "p": {
+   "扬州": "Yangzhou",
+   "凤阳": "Fengyang",
+   "归德": "Guide",
+   "怀庆": "Huaiqing",
+   "平阳": "Pingyang",
+   "临洺关": "Linmingguan",
+   "深州": "Shenzhou",
+   "静海": "Jinghai",
+   "阜城": "Fucheng",
+   "连镇": "Lianzhen",
+   "冯官屯": "Fengguantun",
+   "开封": "Kaifeng",
+   "巩县": "Gongxian"
+  }
+ },
+ "route:英法联军进京": {
+  "old": "Anglo-French advance on Beijing",
+  "mod": "Beitang, Tianjin – Dagu – Tianjin – Zhangjiawan and Baliqiao, Tongzhou, Beijing – Beijing",
+  "yt": "August–October 1860",
+  "p": {
+   "北塘": "Beitang",
+   "大沽": "Dagu",
+   "天津": "Tianjin",
+   "张家湾": "Zhangjiawan",
+   "八里桥": "Baliqiao",
+   "北京": "Beijing"
+  }
+ },
+ "route:收复新疆": {
+  "old": "Qing reconquest of Xinjiang",
+  "mod": "Jiuquan, Gansu – Hami, Xinjiang – Jimsar – Ürümqi – Dabancheng – Turpan – Korla – Kuqa – Aksu – Kashgar – Shache – Hotan",
+  "yt": "1876–1878",
+  "p": {
+   "肃州": "Suzhou",
+   "哈密": "Hami",
+   "古牧地": "Gumudi",
+   "乌鲁木齐": "Ürümqi",
+   "达坂城": "Dabancheng",
+   "吐鲁番": "Turpan",
+   "库尔勒": "Korla",
+   "库车": "Kucha",
+   "阿克苏": "Aksu",
+   "喀什噶尔": "Kashgar",
+   "叶尔羌": "Yarkand",
+   "和阗": "Khotan",
+   "济木萨": "Jimsar"
+  }
+ },
+ "route:八国联军进京": {
+  "old": "Eight-Nation Alliance advance on Beijing",
+  "mod": "Dagu, Tianjin – Tianjin – Beicang – Yangcun – Tongzhou, Beijing – Beijing",
+  "yt": "June–August 1900",
+  "p": {
+   "大沽": "Dagu",
+   "天津": "Tianjin",
+   "北仓": "Beicang",
+   "杨村": "Yangcun",
+   "通州": "Tongzhou",
+   "北京": "Beijing"
+  }
+ },
+ "route:英军侵藏": {
+  "old": "British invasion of Tibet",
+  "mod": "Yadong – Phari – Gyantse – Nangartse – Chushul – Lhasa, Tibet",
+  "yt": "December 1903 – August 1904",
+  "p": {
+   "亚东": "Yadong",
+   "帕里": "Phari",
+   "堆纳": "Tuna",
+   "江孜": "Gyantse",
+   "浪卡子": "Nangartse",
+   "曲水": "Chushul",
+   "拉萨": "Lhasa"
+  }
+ },
+ "conc:香港岛": {
+  "old": "Hong Kong Island",
+  "mod": "Central and Western District, Hong Kong",
+  "note": "Forcibly occupied by British forces in January 1841; in 1842 the Qing government was forced to cede it in the Treaty of Nanjing, and Victoria City was the seat of the British colonial government of Hong Kong. Occupied by the Japanese on 25 December 1941; British forces returned on 30 August 1945."
+ },
+ "conc:九龙": {
+  "old": "Kowloon",
+  "mod": "Kowloon, Hong Kong",
+  "note": "In 1860 the Qing government was forced to sign the Convention of Beijing, ceding the Kowloon Peninsula south of Boundary Street and Stonecutters Island; the Qing court still kept officials in the Kowloon Walled City, and the sovereignty dispute continued into the Republican era."
+ },
+ "conc:新界": {
+  "old": "New Territories",
+  "mod": "Tai Po, New Territories, Hong Kong",
+  "note": "In 1898 Britain, by the Convention for the Extension of Hong Kong Territory, forcibly leased the land south of the Shenzhen River and north of Boundary Street, together with the outlying islands, for 99 years; when British forces took over the following year they met armed resistance from the villagers."
+ },
+ "conc:澳门": {
+  "old": "Macao",
+  "mod": "Macao",
+  "note": "Gradually occupied by Portugal from the mid-16th century; in 1887 the Qing government was forced to sign the Sino-Portuguese Treaty of Amity and Commerce, recognizing Portugal's “perpetual occupation and government”. Portugal was neutral in the Pacific War, so Macao was not occupied by the Japanese and became a gathering place for refugees."
+ },
+ "conc:广州湾": {
+  "old": "Guangzhouwan",
+  "mod": "Xiashan District, Zhanjiang, Guangdong",
+  "note": "A territory forcibly leased by France and attached to French Indochina, with its capital at Fort-Bayard. During the War of Resistance it was South China's outlet to the outside world; in February 1943 Japanese forces moved in; in August 1945 China and France signed an agreement for its return, and it was renamed Zhanjiang."
+ },
+ "conc:威海卫": {
+  "old": "Weihaiwei",
+  "mod": "Weihai, Shandong",
+  "note": "A territory forcibly leased by Britain, facing Lüshun across the sea. Returned on 1 October 1930 under the Convention for the Rendition of Weihaiwei and made the Weihaiwei Administrative Region."
+ },
+ "conc:胶州湾（德）": {
+  "old": "Jiaozhou Bay (German)",
+  "mod": "Qingdao, Shandong",
+  "note": "In March 1898 Germany forced the Qing government to sign the Jiao'ao Lease Treaty for a term of 99 years, and built the port of Qingdao and the Qingdao–Jinan Railway. On 7 November 1914 a combined Japanese and British force took Qingdao."
+ },
+ "conc:关东州": {
+  "old": "Kwantung Leased Territory",
+  "mod": "Dalian, Liaoning",
+  "note": "After the Russo-Japanese War Japan seized Russia's leased territory at Lüda, and in 1915, through the Twenty-One Demands, extended the lease to 99 years. The Kwantung Army took its name from it, and the September 18 Incident was launched from here."
+ },
+ "conc:上海公共租界": {
+  "old": "Shanghai International Settlement",
+  "mod": "Huangpu, Hongkou and Jing'an, Shanghai",
+  "note": "Formed in 1863 by merging the British and American settlements; the Municipal Council was dominated by British and American residents. In the early part of the War of Resistance it was the “solitary island”; in December 1941 Japanese forces moved in, and on 1 August 1943 it was taken over by the Wang Jingwei Puppet Regime."
+ },
+ "conc:上海法租界": {
+  "old": "Shanghai French Concession",
+  "mod": "Huangpu and Xuhui, Shanghai",
+  "note": "Established in 1849; its Municipal Council was controlled by the French Consul-General. The First National Congress of the CPC was held here; in the “solitary island” period it sheltered large numbers of refugees. On 30 July 1943 Vichy France handed it over to the Wang Jingwei Puppet Regime."
+ },
+ "conc:天津英租界": {
+  "old": "British Concession, Tianjin",
+  "mod": "Heping District, Tianjin",
+  "note": "The largest and most prosperous of the nine foreign concessions. In 1939 the Japanese blockaded the British Concession on the pretext of the “Cheng Xigeng case”; in December 1941 Japanese forces moved in, and in 1943 Britain gave it up under the new treaty."
+ },
+ "conc:天津法租界": {
+  "old": "French Concession, Tianjin",
+  "mod": "Heping District, Tianjin",
+  "note": "Established in 1861; its forcible seizure of Laoxikai in 1916 sparked the “Laoxikai Incident”; in June 1943 Vichy France handed it over to the Wang Jingwei Puppet Regime. East of the river lay the Italian Concession (1902–1943; taken over by the Japanese after the Italian armistice, and formally given up by Italy in 1947)."
+ },
+ "conc:天津日租界": {
+  "old": "Japanese Concession, Tianjin",
+  "mod": "Heping District, Tianjin",
+  "note": "Established in 1898; a base of Japan's North China Garrison Army and its special service agencies; Puyi slipped away from here to the Northeast in November 1931; in March 1943 Japan handed it over to the Wang Jingwei Puppet Regime."
+ },
+ "conc:天津德租界": {
+  "old": "German Concession, Tianjin",
+  "mod": "Hexi District, Tianjin",
+  "note": "Established in 1895. Recovered when the Beijing Government broke off relations with Germany in March 1917, and made Special District No. 1; in August that year China declared war on Austria-Hungary, and the Austro-Hungarian Concession east of the river (established 1902) was also recovered."
+ },
+ "conc:天津俄租界": {
+  "old": "Russian Concession, Tianjin",
+  "mod": "Hedong District, Tianjin",
+  "note": "Marked out on the east bank of the Hai River after the war of 1900. Recovered in September 1920 after the Beijing Government stopped recognizing the diplomats and consuls of the former Russian government; the Soviet Union formally gave it up in 1924. The Belgian Concession to its south (established 1902) was returned in January 1931."
+ },
+ "conc:汉口英租界": {
+  "old": "British Concession, Hankou",
+  "mod": "Jiang'an District, Wuhan, Hubei",
+  "note": "At the height of the Great Revolution, on 3 January 1927, crowds in Hankou clashed with British sailors, and the Wuhan Nationalist Government promptly took over the concession; the Chen–O'Malley Agreement was signed on 19 February, and it was formally returned in March, the first British concession recovered through diplomacy."
+ },
+ "conc:汉口俄租界": {
+  "old": "Russian Concession, Hankou",
+  "mod": "Jiang'an District, Wuhan, Hubei",
+  "note": "Established in 1896. The Beijing Government took over its administration in September 1920 and made it Special District No. 2; the Soviet Union gave it up in the Sino-Soviet Agreement of 1924."
+ },
+ "conc:汉口法租界": {
+  "old": "French Concession, Hankou",
+  "mod": "Jiang'an District, Wuhan, Hubei",
+  "note": "Established in 1896, wedged between the Russian and German concessions. In June 1943 Vichy France handed it over to the Wang Jingwei Puppet Regime; France formally gave it up in the new Sino-French treaty of February 1946."
+ },
+ "conc:汉口德租界": {
+  "old": "German Concession, Hankou",
+  "mod": "Jiang'an District, Wuhan, Hubei",
+  "note": "Established in 1895, the first new concession opened by the Powers in Hankou after the Sino-Japanese War of 1894–1895. Recovered after relations with Germany were broken off in March 1917, and made Special District No. 1."
+ },
+ "conc:汉口日租界": {
+  "old": "Japanese Concession, Hankou",
+  "mod": "Jiang'an District, Wuhan, Hubei",
+  "note": "The northernmost of the five concessions. The Japanese residents left in August 1937 and China took it over the following year; after Wuhan fell in October 1938 the Japanese reoccupied it, and in March 1943 it was handed over to the Wang Jingwei Puppet Regime."
+ },
+ "conc:九江英租界": {
+  "old": "British Concession, Jiujiang",
+  "mod": "Xunyang District, Jiujiang, Jiangxi",
+  "note": "Established in 1861. In January 1927, after the Hankou Incident, crowds in Jiujiang stormed into the concession and the Northern Expedition Army took it over; an agreement for its return was signed in March."
+ },
+ "conc:镇江英租界": {
+  "old": "British Concession, Zhenjiang",
+  "mod": "Xijindu, Runzhou District, Zhenjiang, Jiangsu",
+  "note": "Established in 1861 outside the Yinshan Gate at Xijindu. Recovered by the Nationalist Government on 15 November 1929."
+ },
+ "conc:厦门英租界": {
+  "old": "British Concession, Xiamen",
+  "mod": "Siming District, Xiamen, Fujian",
+  "note": "Established in 1852 at Haihoutan; very small in area. Recovered by the Nationalist Government on 17 September 1930."
+ },
+ "conc:鼓浪屿公共租界": {
+  "old": "Gulangyu International Settlement",
+  "mod": "Gulangyu, Xiamen, Fujian",
+  "note": "In 1902 Britain, the United States, Japan and other countries concluded an agreement with the Qing court, and the Municipal Council was set up the following year; Gulangyu was the only international settlement on an island. Japanese forces landed on the island in December 1941; the Wang Jingwei Puppet Regime took it over in 1943, and the Nationalist Government recovered it in September 1945."
+ },
+ "conc:沙面英租界": {
+  "old": "British Concession, Shamian",
+  "mod": "Shamian, Liwan District, Guangzhou, Guangdong",
+  "note": "Reclaimed from a sandbank from 1859, its western four-fifths forming the British Concession. The Shaji Massacre of June 1925 took place on the bank opposite the concession. In December 1941 Japanese forces moved in."
+ },
+ "conc:沙面法租界": {
+  "old": "French Concession, Shamian",
+  "mod": "Shamian, Liwan District, Guangzhou, Guangdong",
+  "note": "The eastern fifth of Shamian was the French Concession; in 1943 Vichy France handed it over to the Wang Jingwei Puppet Regime, and France formally gave it up in the new Sino-French treaty of February 1946."
+ },
+ "conc:杭州日租界": {
+  "old": "Japanese Concession, Hangzhou",
+  "mod": "Gongchenqiao, Gongshu District, Hangzhou, Zhejiang",
+  "note": "Under the Treaty of Shimonoseki Hangzhou was opened as a trading port, and a Japanese concession was set up around Gongchenqiao, where business remained slack. Hangzhou fell in December 1937, and in March 1943 Japan handed the concession over to the Wang Jingwei Puppet Regime."
+ },
+ "conc:苏州日租界": {
+  "old": "Japanese Concession, Suzhou",
+  "mod": "outside Pan Gate, Gusu District, Suzhou, Jiangsu",
+  "note": "Under the Treaty of Shimonoseki Suzhou was opened as a trading port, and in 1897 a Japanese concession was set up at Qingyangdi outside Pan Gate. In March 1943 Japan handed it over to the Wang Jingwei Puppet Regime."
+ },
+ "conc:重庆日租界": {
+  "old": "Japanese Concession, Chongqing",
+  "mod": "Wangjiatuo, Nan'an District, Chongqing",
+  "note": "Established in 1901 at Wangjiatuo on the south bank; the Japanese did little with it, and after 1931 the people of Chongqing repeatedly demanded its recovery; in August 1937, after the nationwide War of Resistance had begun, the Japanese residents left and China recovered it."
+ },
+ "conc:东交民巷使馆界": {
+  "old": "Legation Quarter (Dongjiaominxiang)",
+  "mod": "Dongjiaominxiang, Dongcheng District, Beijing",
+  "note": "In 1901 the Qing government was forced to sign the Boxer Protocol, which made this a legation quarter in which Britain, the United States, France, Japan, Russia, Italy and other countries stationed troops and governed themselves, and where Chinese were not allowed to live. In 1943 Britain and the United States gave it up under the new treaties, and in March that year Japan handed its part over to the Wang Jingwei Puppet Regime."
+ },
+ "conc:满铁附属地（奉天）": {
+  "old": "South Manchuria Railway Zone (Fengtian)",
+  "mod": "Heping District, Shenyang, Liaoning",
+  "note": "The South Manchuria Railway's zone around Fengtian station, where Japan held administrative, police and garrison rights; the September 18 Incident was launched from here. In December 1937 Japan abolished its extraterritoriality, and administration of the railway zone passed to Puppet Manchukuo."
+ },
+ "conc:满铁附属地（长春）": {
+  "old": "South Manchuria Railway Zone (Changchun)",
+  "mod": "Kuancheng District, Changchun, Jilin",
+  "note": "The northern terminus of the South Manchuria Railway, where a new town was laid out south of Kuanchengzi. In 1932 Puppet Manchukuo designated Changchun as “Xinjing”, and the railway zone was handed over to Puppet Manchukuo in December 1937."
+ },
+ "conc:中东铁路附属地（哈尔滨）": {
+  "old": "Chinese Eastern Railway Zone (Harbin)",
+  "mod": "Harbin, Heilongjiang",
+  "note": "In 1898 the Chinese Eastern Railway Bureau was set up in Harbin, and the railway zone was administered and garrisoned by the Russians. In 1920 the Beijing Government recovered administrative and judicial power over the zone and set up the Special District of the Eastern Provinces."
+ },
+ "conc:江孜商务代表处": {
+  "old": "British Trade Agency, Gyantse",
+  "mod": "Gyantse, Tibet",
+  "note": "After British forces invaded Lhasa in 1904, a trade agency with a guard was set up at Gyangze under the Treaty of Lhasa, and Yadong was also opened as a trading post; after India's independence in August 1947, India took them over."
+ },
+ "conc:牯岭": {
+  "old": "Guling",
+  "mod": "Guling, Lushan, Jiujiang, Jiangxi",
+  "note": "In 1895 the British missionary Little leased Guniuling on Mount Lu to build a summer resort, run by the foreign-dominated Guling Company; the Nationalist Government recovered it in January 1936."
+ },
+ "conc:本地治里": {
+  "old": "Pondichéry",
+  "mod": "Puducherry, India",
+  "note": "Capital of French India; together with Chandernagor and the others, five enclaves in all, it made up French India. Transferred de facto to India in 1954."
+ },
+ "conc:金德讷格尔": {
+  "old": "Chandernagor",
+  "mod": "Chandannagar, India",
+  "note": "The enclave of French India in Bengal, near Calcutta. In a referendum in 1949 it voted to join India, and it was transferred de facto in May 1950."
+ },
+ "conc:上海英租界": {
+  "old": "British Settlement, Shanghai",
+  "mod": "the Bund, Huangpu, Shanghai"
+ },
+ "conc:上海美租界": {
+  "old": "American Settlement, Shanghai",
+  "mod": "Hongkou, Shanghai"
+ },
+ "conc:旅大租地（俄）": {
+  "old": "Port Arthur and Dalny Leased Territory (Russian)",
+  "mod": "Dalian, Liaoning"
+ },
+ "rail:京汉铁路": {
+  "old": "Beijing–Hankou Railway",
+  "mod": "now the Beijing–Wuhan section of the Beijing–Guangzhou Railway",
+  "note": "Built with Belgian loans and opened throughout in April 1906; repeatedly a main battlefield in the Northern Expedition, the Central Plains War and the War of Resistance. From 1938 its northern and southern sections were held separately by the Japanese, and in the Battle of Central Henan in 1944 the Japanese opened up the whole line."
+ },
+ "rail:京张铁路": {
+  "old": "Beijing–Zhangjiakou Railway",
+  "mod": "now the Beijing–Zhangjiakou section of the Beijing–Baotou Railway",
+  "note": "Built under the direction of Zhan Tianyou, the first trunk railway designed and built by the Chinese themselves; a switchback at Qinglongqiao carries it over Badaling; opened in September 1909."
+ },
+ "rail:京奉铁路（北宁铁路）": {
+  "old": "Beijing–Fengtian Railway (Beining Railway)",
+  "mod": "now the Beijing–Shenyang section of the Beijing–Harbin Railway",
+  "note": "Extended section by section from the Tangshan–Xugezhuang Railway, it reached Fengtian in the late Qing and was renamed the Beining Railway in 1929; the lifeline of communications between the lands inside and outside the Great Wall. In June 1928 Japan's Kwantung Army blew up Zhang Zuolin's train at Huanggutun; in 1933 the section beyond Shanhaiguan was placed under Puppet Manchukuo."
+ },
+ "rail:胶济铁路": {
+  "old": "Qingdao–Jinan Railway",
+  "mod": "now the Qingdao–Jinan Railway",
+  "note": "Built by Germany and opened in June 1904. Seized by Japanese forces in October 1914 and redeemed by China in January 1923 under the Washington Conference; it fell again in December 1937."
+ },
+ "rail:正太铁路": {
+  "old": "Zhengding–Taiyuan Railway",
+  "mod": "now the Shijiazhuang–Taiyuan Railway",
+  "note": "A metre-gauge railway built with French loans, which gave rise to Shijiazhuang; after Niangzi Pass fell in October 1937 the Japanese pressed on along it to Taiyuan; converted to standard gauge in 1939, it bore the brunt of the Hundred Regiments Campaign."
+ },
+ "rail:汴洛铁路": {
+  "old": "Kaifeng–Luoyang Railway",
+  "mod": "now the Kaifeng–Luoyang section of the Longhai Railway",
+  "note": "Built with Belgian loans, completed at the end of 1909 and opened in early 1910; it met the Beijing–Hankou line at Zhengzhou, and was merged into the Longhai Railway in 1913."
+ },
+ "rail:沪宁铁路（京沪铁路）": {
+  "old": "Shanghai–Nanjing Railway (Nanjing–Shanghai Railway)",
+  "mod": "now the Shanghai–Nanjing section of the Beijing–Shanghai Railway",
+  "note": "Built with British loans and opened in 1908; after the capital was established at Nanjing in 1928 it was renamed the Nanjing–Shanghai Railway. After the Battle of Songhu in 1937 the Japanese advanced west along it to Nanjing."
+ },
+ "rail:沪杭甬铁路（沪杭段）": {
+  "old": "Shanghai–Hangzhou–Ningbo Railway (Shanghai–Hangzhou section)",
+  "mod": "now the Shanghai–Hangzhou section of the Shanghai–Kunming Railway",
+  "note": "Built with funds raised by the gentry and merchants of Jiangsu and Zhejiang themselves, opened in June 1909. There were also the Ningbo–Cao'e section (1914) and the Xiaoshan–Cao'e section (November 1937); the Qiantang River Bridge opened in September 1937 and was blown up by the Chinese side itself in December, and the Hangzhou–Ningbo line was still not joined up after the war."
+ },
+ "rail:潮汕铁路": {
+  "old": "Chaozhou–Shantou Railway",
+  "mod": "dismantled",
+  "note": "A merchant-run railway built with funds raised by Zhang Yunan and other overseas Chinese in Southeast Asia, opened in 1906; dismantled around the time Shantou fell in June 1939."
+ },
+ "rail:滇越铁路": {
+  "old": "Yunnan–Vietnam Railway",
+  "mod": "now the Kunming–Hekou Railway and Vietnam's Hà Nội–Lào Cai railway",
+  "note": "A metre-gauge railway built by France, it reached Kunming in April 1910; Yunnan's outlet to the sea and a key route for foreign aid in the early part of the War of Resistance. When the Japanese moved into northern Vietnam in September 1940, the Chinese side blew up the Hekou bridge and dismantled the Hekou–Bisezhai section."
+ },
+ "rail:中东铁路": {
+  "old": "Chinese Eastern Railway",
+  "mod": "now the Harbin–Manzhouli and Harbin–Suifenhe Railways",
+  "note": "A shortcut for the Trans-Siberian Railway built by Russia on borrowed Chinese land, running east out through Suifenhe to join the Ussuri Railway. Under joint Sino-Soviet management from 1924; the Chinese Eastern Railway Incident took place in 1929; in March 1935 the Soviet Union sold it to Puppet Manchukuo in disregard of the Chinese government's protests; after August 1945, together with the Harbin–Dalian section, it became the Chinese Changchun Railway under joint Sino-Soviet management, and under the relevant agreement of the 1950 Sino-Soviet Treaty of Friendship, Alliance and Mutual Assistance, the Soviet Union handed it over to China without compensation on 31 December 1952."
+ },
+ "rail:中东铁路南支线（哈尔滨—长春）": {
+  "old": "Chinese Eastern Railway, southern branch (Harbin–Changchun)",
+  "mod": "now the Harbin–Changchun section of the Beijing–Harbin Railway",
+  "note": "After the Russo-Japanese War the line was divided at Kuanchengzi, the part to the north remaining Russian; in 1935 it was sold to Puppet Manchukuo along with the North Manchuria Railway and converted to standard gauge."
+ },
+ "rail:南满铁路": {
+  "old": "South Manchuria Railway",
+  "mod": "now the Changchun–Shenyang section of the Beijing–Harbin Railway and the Shenyang–Dalian Railway",
+  "note": "Originally the southern branch of the Chinese Eastern Railway, seized by Japan after the Russo-Japanese War and run from 1906 by the South Manchuria Railway Company. On 18 September 1931 the Japanese blew up the track at Liutiaohu, north of Fengtian, and launched the September 18 Incident."
+ },
+ "rail:西伯利亚大铁路": {
+  "old": "Trans-Siberian Railway",
+  "mod": "now the western Trans-Siberian Railway and the Transbaikal Railway",
+  "note": "From Chelyabinsk via Irkutsk and Chita to Manzhouli, joining the Chinese Eastern Railway for through running to Vladivostok; the Circum-Baikal section was linked up in 1904. In 1918–1920 it was the lifeline fought over by the Red Army against the Czechoslovak Legion and Kolchak's White Army."
+ },
+ "rail:乌苏里铁路": {
+  "old": "Ussuri Railway",
+  "mod": "now the Khabarovsk–Vladivostok section of the Trans-Siberian Railway",
+  "note": "From Vladivostok to Khabarovsk, opened in 1897; when the Entente Powers and Japan sent troops into Siberia in 1918–1922, they landed at Vladivostok."
+ },
+ "rail:中亚铁路": {
+  "old": "Central Asian Railway",
+  "mod": "now the Turkmen and Uzbek trunk lines and the Orenburg–Tashkent Railway",
+  "note": "The Transcaspian Railway reached Tashkent in 1899, and the Orenburg–Tashkent Railway opened in January 1906, directly linking Central Asia with Russia proper. In 1918–1920 the Red Army fought the Whites and the Basmachi along the line."
+ },
+ "rail:京釜·京义线": {
+  "old": "Gyeongbu and Gyeongui Lines",
+  "mod": "now the Gyeongbu Line (South Korea), the Pyongui Line (North Korea) and others",
+  "note": "Korea's trunk line, built by Japan; the Gyeongbu Line opened in 1905 and the Gyeongui Line in 1906; in 1911 it joined the Andong–Fengtian Railway over the Yalu River bridge, giving through running from Busan to Fengtian; the main artery of Japan's continental policy of aggression."
+ },
+ "rail:东海道·山阳本线": {
+  "old": "Tokaido and Sanyo Main Lines",
+  "mod": "now the Tokaido and Sanyo Main Lines (Japan)",
+  "note": "From Tokyo via Nagoya, Kyoto, Osaka and Kobe to Shimonoseki; the Tokaido Line was completed in 1889 and the Sanyo Line in 1901; from Shimonoseki the Kanpu ferry crossed to Busan, and in 1942 the Kanmon Tunnel opened, linking Kyushu."
+ },
+ "rail:台湾纵贯线": {
+  "old": "Taiwan Western Trunk Line",
+  "mod": "now the Western Trunk Line, Taiwan",
+  "note": "Built by the Government-General of Taiwan; the line from Keelung to Takow (Kaohsiung) was completed in 1908, the backbone of Taiwan's economy under Japanese occupation."
+ },
+ "rail:马来亚铁路西海岸线": {
+  "old": "Malayan Railway West Coast Line",
+  "mod": "now Malaysia's West Coast Line",
+  "note": "From Butterworth (opposite Penang) to Johore Bahru, linked up in 1909; in 1923 the Johore Causeway opened, giving direct access to Singapore. From December 1941 to February 1942 the Japanese fought their way down this line to Singapore in a little over fifty days."
+ },
+ "rail:缅甸铁路干线": {
+  "old": "Burma Railways main line",
+  "mod": "now Myanmar's Yangon–Mandalay–Myitkyina railway",
+  "note": "The railway of British Burma, which reached Mandalay in 1889 and was extended to Myitkyina around 1899, with a Mandalay–Lashio branch connecting with the Burma Road. In 1942 the Chinese Expeditionary Force fought along the line, and in August 1944 Chinese and US forces took Myitkyina."
+ },
+ "rail:东印度—西北铁路干线": {
+  "old": "East Indian and North Western Railway main line",
+  "mod": "now trunk lines of India and Pakistan",
+  "note": "From Calcutta across the Ganges plain via Delhi and Lahore to Peshawar, completed in stages in the late 19th century; the trunk line was straightened in 1906. At the Partition of India in 1947, refugees on trains through the Punjab were repeatedly massacred."
+ },
+ "rail:孟买—马德拉斯铁路": {
+  "old": "Bombay–Madras Railway",
+  "mod": "now India's Mumbai–Chennai trunk line",
+  "note": "The Great Indian Peninsula Railway and the Madras Railway met at Raichur, completing the Bombay–Madras link in 1871 and connecting India's two great ports on the west and east coasts."
+ },
+ "rail:汉志铁路": {
+  "old": "Hejaz Railway",
+  "mod": "partly used in Jordan; abandoned in Saudi Arabia",
+  "note": "Built by the Ottoman Empire in the name of the pilgrimage; the line from Damascus to Medina opened in September 1908. In 1916–1918 the forces of the Arab Revolt and Lawrence repeatedly sabotaged it, and the line south of Ma'an was abandoned from then on."
+ },
+ "rail:吴淞铁路": {
+  "old": "Woosung Road (Shanghai–Wusong Railway)",
+  "mod": "Shanghai – Wusong (dismantled)"
+ },
+ "rail:唐胥铁路": {
+  "old": "Tangshan–Xugezhuang Railway",
+  "mod": "Tangshan – Xugezhuang, Fengnan, Hebei"
+ },
+ "rail:津榆铁路": {
+  "old": "Tianjin–Yuguan Railway",
+  "mod": "Tianjin – Tangshan – Shanhaiguan, Qinhuangdao, Hebei"
+ },
+ "rail:津卢铁路": {
+  "old": "Tianjin–Lugou Bridge Railway",
+  "mod": "Tianjin – Fengtai, Beijing"
+ },
+ "rail:外里海铁路": {
+  "old": "Transcaspian Railway",
+  "mod": "Uzun-Ada (abandoned) – Ashgabat – Mary, Turkmenistan – Samarkand, Uzbekistan"
+ },
+ "capital:西贡（法属）": {
+  "old": "Saigon (French)",
+  "mod": "Ho Chi Minh City, Vietnam"
+ },
+ "capital:仰光（英属）": {
+  "old": "Rangoon (British)",
+  "mod": "Yangon, Myanmar"
+ },
+ "capital:新加坡（英属）": {
+  "old": "Singapore (British)",
+  "mod": "Singapore"
+ },
+ "capital:台北（日据）": {
+  "old": "Taipei (Japanese occupation)",
+  "mod": "Taipei, Taiwan"
+ },
+ "battle:吴淞之战": {
+  "old": "Battle of Wusong",
+  "mod": "Wusong, Baoshan, Shanghai",
+  "yt": "June 1842",
+  "sides": "Britain defeated Qing",
+  "cmd": "Parker and Gough vs. Chen Huacheng and Niu Jian"
+ },
+ "battle:破江南大营（1860）": {
+  "old": "Rout of the Jiangnan Grand Camp (1860)",
+  "mod": "Xiaolingwei, Nanjing, Jiangsu",
+  "yt": "May 1860",
+  "sides": "Taiping defeated Qing",
+  "cmd": "Li Xiucheng and Chen Yucheng vs. He Chun and Zhang Guoliang"
+ },
+ "battle:隆吐山之战": {
+  "old": "Battle of Lingtu",
+  "mod": "Lingtu, Sikkim, India (or Yadong, Tibet)",
+  "yt": "March 1888",
+  "sides": "Britain defeated Tibet",
+  "cmd": "Graham vs. the Tibetan garrison"
+ },
+ "battle:江孜保卫战": {
+  "old": "Defence of Gyantse",
+  "mod": "Gyantse, Shigatse, Tibet",
+  "yt": "April–July 1904",
+  "sides": "Britain defeated Tibet",
+  "cmd": "Younghusband and Macdonald vs. the Gyantse garrison"
+ },
+ "event:三元里抗英": {
+  "old": "Sanyuanli resistance against the British",
+  "mod": "Sanyuanli, Guangzhou, Guangdong",
+  "yt": "May 1841"
+ },
+ "event:森巴战争": {
+  "old": "Dogra–Tibetan War",
+  "mod": "Burang, Ngari, Tibet",
+  "yt": "May–December 1841"
+ },
+ "event:望厦条约、黄埔条约": {
+  "old": "Treaties of Wangxia and Whampoa",
+  "mod": "Wangxia, Macao",
+  "yt": "July–October 1844"
+ },
+ "event:佩里叩关": {
+  "old": "Perry's expedition to Japan",
+  "mod": "Uraga, Yokosuka, Kanagawa, Japan",
+  "yt": "July 1853"
+ },
+ "event:丁戊奇荒": {
+  "old": "Great North China Famine",
+  "mod": "Taiyuan, Shanxi",
+  "yt": "1876–1879"
+ },
+ "event:壬午兵变": {
+  "old": "Imo Mutiny",
+  "mod": "Seoul, South Korea",
+  "yt": "July 1882"
+ },
+ "event:萍浏醴起义": {
+  "old": "Pingliuli Uprising",
+  "mod": "Pingxiang, Jiangxi",
+  "yt": "December 1906"
+ },
+ "event:东三省建省": {
+  "old": "The three northeastern provinces established",
+  "mod": "Shenyang, Liaoning",
+  "yt": "April 1907"
+ },
+ "event:镇南关起义": {
+  "old": "Zhennan Pass Uprising",
+  "mod": "Youyi Pass, Pingxiang, Guangxi",
+  "yt": "December 1907"
+ },
+ "event:图们江中韩界务条款": {
+  "old": "Tumen River Boundary Agreement (1909)",
+  "mod": "Yanji, Jilin",
+  "yt": "September 1909"
+ },
+ "route:两宫西逃": {
+  "old": "Flight of the court to Xi'an",
+  "mod": "Beijing – Huailai and Xuanhua, Hebei – Datong and Taiyuan, Shanxi – Xi'an, Shaanxi",
+  "yt": "August–October 1900",
+  "p": {
+   "北京": "Beijing",
+   "怀来": "Huailai",
+   "宣化": "Xuanhua",
+   "大同": "Datong",
+   "太原": "Taiyuan",
+   "平阳": "Pingyang",
+   "潼关": "Tong Pass",
+   "西安": "Xi'an"
+  }
+ },
+ "conc:卡来卡尔": {
+  "old": "Karikal",
+  "mod": "Karaikal, India",
+  "note": "One of the five enclaves of French India, on the Coromandel Coast; transferred de facto to India in November 1954."
+ },
+ "conc:马埃": {
+  "old": "Mahé",
+  "mod": "Mahe, India",
+  "note": "The enclave of French India on the Malabar Coast; from June 1954 it was controlled by groups seeking union with India, and it was transferred de facto to India on 1 November."
+ },
+ "conc:亚南": {
+  "old": "Yanaon",
+  "mod": "Yanam, India",
+  "note": "A small enclave of French India near the mouth of the Godavari; in June 1954 the pro-merger faction seized power locally, and it was transferred de facto to India on 1 November."
+ },
+ "conc:达曼": {
+  "old": "Damão",
+  "mod": "Daman, India",
+  "note": "The northern enclave of Portuguese India; Indian forces entered it in December 1961."
+ },
+ "conc:第乌": {
+  "old": "Diu",
+  "mod": "Diu, India",
+  "note": "A Portuguese island fortress at the southern tip of the Kathiawar Peninsula; Indian forces entered it in December 1961."
+ },
+ "conc:达德拉": {
+  "old": "Dadra",
+  "mod": "Dadra, India",
+  "note": "A small inland enclave of Portuguese India east of Damão, ceded to Portugal by the Maratha Empire at the end of the 18th century under a treaty of 1779; seized on 22 July 1954 by volunteers seeking union with India."
+ },
+ "conc:纳加尔哈维利": {
+  "old": "Nagar Haveli",
+  "mod": "Silvassa, India",
+  "note": "A Portuguese inland enclave with its capital at Silvassa, acquired from the Maratha Empire under a treaty of 1779; seized on 2 August 1954 by volunteers seeking union with India, it formed a joint autonomous administration with Dadra."
+ },
+ "conc:澳门（葡人租居）": {
+  "old": "Macao (Portuguese lease)",
+  "mod": "Macao"
+ },
+ "rail:京奉铁路": {
+  "old": "Beijing–Fengtian Railway",
+  "mod": "now the Beijing–Shenyang section of the Beijing–Harbin Railway",
+  "note": "Extended section by section from the Tangshan–Xugezhuang Railway, it reached Fengtian in the late Qing and was renamed the Beining Railway in 1929; the lifeline of communications between the lands inside and outside the Great Wall. In June 1928 Japan's Kwantung Army blew up Zhang Zuolin's train at Huanggutun; in 1933 the section beyond Shanhaiguan was placed under Puppet Manchukuo."
+ },
+ "rail:沪宁铁路": {
+  "old": "Shanghai–Nanjing Railway",
+  "mod": "now the Shanghai–Nanjing section of the Beijing–Shanghai Railway",
+  "note": "Built with British loans and opened in 1908; after the capital was established at Nanjing in 1928 it was renamed the Nanjing–Shanghai Railway. After the Battle of Songhu in 1937 the Japanese advanced west along it to Nanjing."
+ },
+ "rail:津唐铁路": {
+  "old": "Tianjin–Tangshan Railway",
+  "mod": "Tianjin – Tangshan, Hebei"
+ },
+ "rail:关外铁路（山海关—中后所）": {
+  "old": "Guanwai Railway (Shanhaiguan–Zhonghousuo)",
+  "mod": "Shanhaiguan, Qinhuangdao, Hebei – Suizhong, Liaoning"
+ },
+ "rail:关外铁路（山海关—沟帮子）": {
+  "old": "Guanwai Railway (Shanhaiguan–Goubangzi)",
+  "mod": "Shanhaiguan, Qinhuangdao, Hebei – Jinzhou – Goubangzi, Beizhen, Liaoning"
+ },
+ "rail:营口支线": {
+  "old": "Yingkou Branch",
+  "mod": "Goubangzi, Beizhen – Yingkou, Liaoning"
+ },
+ "rail:关外铁路（沟帮子—新民）": {
+  "old": "Guanwai Railway (Goubangzi–Xinmin)",
+  "mod": "Goubangzi, Beizhen – Xinmin, Liaoning"
+ },
+ "rail:台湾铁路（基隆—新竹）": {
+  "old": "Taiwan Railway (Keelung–Hsinchu)",
+  "mod": "Keelung – Taipei – Hsinchu, Taiwan"
+ },
+ "rail:外里海铁路（里海—阿什哈巴德）": {
+  "old": "Transcaspian Railway (Caspian–Ashgabat)",
+  "mod": "Uzun-Ada (abandoned), Balkan – Ashgabat, Turkmenistan"
+ },
+ "rail:外里海铁路（撒马尔罕—塔什干）": {
+  "old": "Transcaspian Railway (Samarkand–Tashkent)",
+  "mod": "Samarkand – Tashkent, Uzbekistan"
+ },
+ "battle:纸桥之战（1883）": {
+  "old": "Battle of Paper Bridge (1883)",
+  "mod": "Cầu Giấy, Hà Nội, Việt Nam",
+  "yt": "May 1883",
+  "sides": "the Black Flag Army defeated France",
+  "cmd": "Liu Yongfu vs. Rivière"
+ },
+ "conc:上海英美租界（公共租界）": {
+  "old": "Anglo-American Settlement, Shanghai (International Settlement)",
+  "mod": "Huangpu, Hongkou and Jing'an, Shanghai",
+  "note": "Formed in 1863 by merging the British and American settlements; the Municipal Council was dominated by British and American residents. In the early part of the War of Resistance it was the “solitary island”; in December 1941 Japanese forces moved in, and on 1 August 1943 it was taken over by the Wang Jingwei Puppet Regime."
+ },
+ "rail:外里海铁路（克拉斯诺沃茨克段）": {
+  "old": "Transcaspian Railway (Krasnovodsk section)",
+  "mod": "Türkmenbaşy – Uzun-Ada (abandoned), Turkmenistan"
  }
 }

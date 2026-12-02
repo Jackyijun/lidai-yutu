@@ -110,6 +110,8 @@ def rivers(b, weights):
     out = defaultdict(list)
     for r in b["base"]["rivers"]:
         it = its.get(r.get("it"))
+        if r.get("ng"):                    # 只供显示、不作界河的段（清卷 1855 年以后的黄河新道：引擎不按年代取舍河道）
+            continue
         if it and it.get("gid") in weights:
             out[it["gid"]].append(dec(r["p"]))
     return dict(out)
@@ -197,6 +199,9 @@ def spec(slug):
       pins = "active"      每个节点只护本节点参与分区的点（缺省 "all"：全卷参与过分区的点都当护点）；卷中改换一批归属点时用，
                            保此前节点的几何不变（隋唐卷 670 年起改用唐宋卷的点）。不能与重要地域同用
       align_retired = true 不归引擎：生成 v1 时，退出分区的点按画出来的疆域对齐归属，有名无地的单位从节点里去掉（core/v1/engine_geom）
+      [[engine.pass]]      分段：from = "年.月" 起的节点另算一遍，本遍可改写 walls、prov_walls、far_islands、seeds 几项，各遍的代价、
+                           护点、位移场与可达倍数各算各的，只用本遍节点里参与过分区的点（清卷 1842 年起改用民国卷的点、照民国卷烧国界墙，
+                           此前的节点逐字节不变）。不能与区划块、细分、重要地域同用
       geometry = "engine"  不归引擎：生成 v1 时疆域取 eras/<短名>/engine.json（各卷都写）
       unit_lines = true / unit_label_min   不归引擎：生成 v1 时按画出来的单位出单位界与单位名（秦汉卷的郡界，core/v1/engine_geom）
     引擎只读这里、v1 数据包、全局表（山川、国界墙）与各卷的两样史料：手绘外缘 content/frontier.py、写可达倍数的 seeds 文件"""
@@ -205,6 +210,41 @@ def spec(slug):
     if not s:
         sys.exit(f"eras/{slug}/era.toml 没有 [engine]，这一卷还没接上统一引擎")
     return s
+
+
+PASS_KEYS = ("walls", "prov_walls", "far_islands", "seeds")     # [[engine.pass]] 里可以改写的设置
+
+
+def passes(slug, s, N):
+    """[engine] 的分段（[[engine.pass]]）：[(本遍的设置, 节点序号列表)]，按时间先后。没写的卷只有一遍（设置照 [engine]）；
+    写了的，from 以前的节点用 [engine] 的设置，from 起（含）到下一段的 from 以前用 [engine] 改写本段那几项后的设置"""
+    base = {k: v for k, v in s.items() if k != "pass"}
+    ps = s.get("pass") or []
+    if not ps:
+        return [(base, list(range(len(N))))]
+    if not (isinstance(ps, list) and all(isinstance(p, dict) for p in ps)):
+        sys.exit(f"eras/{slug}/era.toml 的分段要写成 [[engine.pass]]（两层方括号，每段一表）")
+    cuts = []
+    for p in ps:
+        f = p.get("from")
+        if not (isinstance(f, str) and len(f.split(".")) == 2 and all(x.lstrip("-").isdigit() for x in f.split("."))
+                and 1 <= int(f.split(".")[1]) <= 12):
+            sys.exit(f"eras/{slug}/era.toml [[engine.pass]] 的 from 要写成带引号的「年.月」（月 1—12），如 \"1842.01\"")
+        bad = [k for k in p if k != "from" and k not in PASS_KEYS]
+        if bad:
+            sys.exit(f"eras/{slug}/era.toml [[engine.pass]] 只能改写 {'、'.join(PASS_KEYS)}，不能写 {'、'.join(bad)}")
+        cuts.append(_month(f))
+    if cuts != sorted(set(cuts)):
+        sys.exit(f"eras/{slug}/era.toml [[engine.pass]] 的 from 须递增")
+    out = []
+    for k in range(len(ps) + 1):
+        lo = cuts[k - 1] if k else -10 ** 9
+        hi = cuts[k] if k < len(ps) else 10 ** 9
+        idx = [j for j, n in enumerate(N) if lo <= n[0] < hi]
+        if not idx:
+            sys.exit(f"eras/{slug}/era.toml [[engine.pass]]：第 {k + 1} 遍没有节点")
+        out.append((dict(base, **{q: v for q, v in ps[k - 1].items() if q != "from"}) if k else base, idx))
+    return out
 
 
 def load_source(p, name):
@@ -222,14 +262,16 @@ def era_module(slug, rel):
     return load_source(p, f"cfg_{slug.replace('-', '_')}_{p.stem}")
 
 
-def reach_mult(slug, s):
+def reach_mult(slug, s, prev=None):
     """各点可达代价倍数，{点 ID: 倍数}，没列的点取 1。seeds 指向本卷的史料：文本文件（或文件夹里的各个 .txt）里每行
     「点 经 纬 归属 …」后面的 R=倍数（唐宋、宋元、民国），或 Python 文件里的 RM 字典（汉末、秦汉）；也可以写成几个文件的列表
-    （元明卷读宋元卷的 seeds.txt 加本卷的），路径相对本卷目录。不写 seeds、也没有 content/seeds.txt 的卷一律取 1"""
-    out = {}
+    （元明卷读宋元卷的 seeds.txt 加本卷的），路径相对本卷目录。不写 seeds、也没有 content/seeds.txt 的卷一律取 1。
+    列表里文本文件的「甲 = 乙」「甲 > 乙」两种行（清卷 content/late.txt：1842 年起改用民国卷的点，同一处的接着用本卷的键，
+    重名的改键）：此前各文件读到的甲的倍数（没有则 1）改记在乙名下（不读本文件前面各行改写过的）；prev 是此前各文件读到的"""
+    out = dict(prev or {})
     if isinstance(s.get("seeds"), list):           # 几个文件（元明卷：宋元卷的点 + 本卷补的点；清卷：宋元卷、元明卷的点 + 本卷补的点；各份不许重名，两卷第 1 段查过）
         for one in s["seeds"]:
-            out.update(reach_mult(slug, dict(s, seeds=one)))
+            out = reach_mult(slug, dict(s, seeds=one), out)
         return out
     p = ROOT / "eras" / slug / s.get("seeds", "content/seeds.txt")
     if "seeds" not in s and not p.exists():
@@ -240,12 +282,16 @@ def reach_mult(slug, s):
         rm = getattr(era_module(slug, s["seeds"]), "RM", None)
         if not isinstance(rm, dict):
             sys.exit(f"eras/{slug}/{s['seeds']}：era.toml [engine] 的 seeds 指向的 Python 文件里要有字典 RM（点 ID → 可达倍数）")
-        return {str(k): float(v) for k, v in rm.items()}
+        return {**out, **{str(k): float(v) for k, v in rm.items()}}
     files = sorted(p.glob("*.txt")) if p.is_dir() else [p]
     for f in files:
+        base = dict(out)                            # 「=」「>」读此前各文件的值，不读本文件前面各行改过的（甲可能正是更早一行的乙）
         for line in f.read_text(encoding="utf8").splitlines():
             t = line.split()
             if not t or t[0].startswith("#"):
+                continue
+            if len(t) >= 3 and t[1] in ("=", ">"):
+                out[t[2]] = base.get(t[0], 1.0)
                 continue
             for x in t[4:]:
                 if x.startswith("R="):
@@ -442,11 +488,13 @@ def fingerprint(slug, b=None):
     fr = frontier(slug)
     if fr is not None:                                # 手绘外缘
         h.update(js(fr.tolist()))
-    if sp.get("outer") == "reach":                    # 各点可达倍数
-        h.update(js(sorted(reach_mult(slug, sp).items())))
-    if sp.get("walls"):                               # 国界墙表（按本卷节点的年代取舍时效以后的；不算说明文字）
-        T = wall_view([t for t, _, _, _ in N])
-        h.update(js({k: [{f: v for f, v in w.items() if f != "note"} for w in T.get(k, [])] for k in ("ne_skip", "ne_var", "manual")}))
+    P = passes(slug, sp, N)
+    for i, (ps, idx) in enumerate(P):                 # 分段的卷各遍各算（没分段的卷只有一遍，同此前）
+        if ps.get("outer") == "reach" and (i == 0 or ps.get("seeds") != P[0][0].get("seeds")):   # 各点可达倍数
+            h.update(js(sorted(reach_mult(slug, ps).items())))
+        if ps.get("walls"):                           # 国界墙表（按本遍节点的年代取舍时效以后的；不算说明文字）
+            T = wall_view([N[j][0] for j in idx])
+            h.update(js({k: [{f: v for f, v in w.items() if f != "note"} for w in T.get(k, [])] for k in ("ne_skip", "ne_var", "manual")}))
     if sp.get("zones"):                               # 区划块
         h.update(js(zones(slug, sp, b, N)))
     if sp.get("sub"):                                 # 细分：治所表

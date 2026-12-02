@@ -53,10 +53,11 @@ def sha(p):
 
 
 # 第 1 段要读邻卷 source.json 的卷 → 读哪几卷：秦汉卷照搬战国卷末节点、汉末卷首节点的文字；元明卷读宋元卷的归属点与
-# 1279 年节点的整套归属；清卷读元明卷（连同它读的宋元卷）的归属点与 1644 年节点的整套归属。这些卷放在所读的卷之后构建
-READS = {"qinhan": ("zhanguo", "hanmosanguo"), "yuanming": ("songyuan",), "qing": ("yuanming",)}
+# 1279 年节点的整套归属；清卷读元明卷（连同它读的宋元卷）的归属点与 1644 年节点的整套归属，又读民国卷的归属点（1842 年起）
+# 与 1910 年 8 月节点（标题、概述与各点的所属政权）。这些卷放在所读的卷之后构建
+READS = {"qinhan": ("zhanguo", "hanmosanguo"), "yuanming": ("songyuan",), "qing": ("yuanming", "minguo-xinzhongguo")}
 # 所读的卷重建时，这几卷第 1 段也跟着重跑。秦汉卷读邻卷的文字、汉末卷 184 年的所属政权与点、战国卷的秦郡，暂不跟
-# （衔接审定只查得出疆域）；元明卷读宋元卷、清卷读元明卷整套归属，跟着重跑，--check 另有 stale_reader 核对
+# （衔接审定只查得出疆域）；元明卷读宋元卷、清卷读元明卷与民国卷，跟着重跑，--check 另有 stale_reader、stale_late 核对
 RERUN_WITH = ("yuanming", "qing")
 
 
@@ -120,7 +121,7 @@ def stale_reader(slug):
             reg = reg.difference(unary_union([Polygon(q) for q in E["exclude"]]))
         keep = [i for i, x in enumerate(sa) if reg.contains(Point(x["lon"], x["lat"]))]
         n = len(keep)
-        if [pt(sa[i]) for i in keep] != [pt(x) for x in sb[:n]] or [x["id"] for x in sb[n:]] != own:
+        if [pt(sa[i]) for i in keep] != [pt(x) for x in sb[:n]] or [x["id"] for x in sb[n:n + len(own)]] != own:   # 其后是清卷 1842 年起加入的民国卷的点
             return f"{zs}卷的归属点改了，{zr}卷第 1 段没重跑（python run.py {slug}）"
     else:
         keep = list(range(len(sa)))
@@ -138,6 +139,48 @@ def stale_reader(slug):
             and {ka[i] for i in a["h"] if ka[i] in units} == {kb[i] for i in b["h"] if kb[i] in units}
             and all(a.get(k) == b.get(k) for k in ("t", "d", "te", "de")))
     return None if same else f"{zs}卷 {year} 年节点改了，{zr}卷第 1 段没重跑（python run.py {slug}）"
+
+
+def stale_late(slug):
+    """清卷第 1 段读民国卷：1842 年起的点与 1910 年 8 月节点。民国卷改了而清卷第 1 段没重跑的，返回说明，否则 None。
+    比的是：清卷末节点参与分区的点数与民国卷相同，民国卷每个点 5 km 以内有清卷同一政权的点（清卷接着用本卷原有点的，坐标取本卷的；
+    伊朗、尼泊尔清卷用恺加、廓尔喀的键），新加入的点（build/late_ids.json）坐标、今地、类型与民国卷逐项相同，末节点的标题、概述与
+    民国卷首节点相同。民国卷的点名、英文与照搬的租界、铁路不在此比（改了要手动重跑清卷）"""
+    if slug != "qing":
+        return None
+    import json, math
+    src, me = (ROOT / "eras" / s / "source.json" for s in ("minguo-xinzhongguo", slug))
+    if not (src.exists() and me.exists()):
+        return None
+    mg, q = (json.loads(p.read_text(encoding="utf8")) for p in (src, me))
+    a, b = mg["geo"]["snaps"][0], q["geo"]["snaps"][-1]
+    msg = "民国卷 1910 年 8 月节点或归属点改了，清卷第 1 段没重跑（python run.py qing）"
+    if (a["y"], a.get("m"), a.get("ti"), a["d"], a.get("te"), a.get("de")) != (b["y"], b.get("m"), b.get("t"), b["d"], b.get("te"), b.get("de")):
+        return msg
+    ka, kb = [u["k"] for u in mg["data"]["units"]], [u["k"] for u in q["data"]["units"]]
+    same = {"恺加": "伊朗", "廓尔喀": "尼泊尔"}
+    pol = lambda sn, ks, u: (lambda p: same.get(p, p))(ks[int(sn["pol"][str(u)])]) if u >= 0 else None
+    lid = ROOT / "eras" / slug / "build" / "late_ids.json"          # 1842 年起新加入的点：本卷 ID → 民国卷 ID，坐标、今地、类型逐项比
+    if lid.exists():
+        mgs = {x["id"]: x for x in mg["data"]["seeds"]}
+        qs = {x["id"]: x for x in q["data"]["seeds"]}
+        for qi, mi in json.loads(lid.read_text(encoding="utf8")).items():
+            x, m = qs.get(qi), mgs.get(mi)
+            if x is None or m is None or (x["lon"], x["lat"], x["mod"], x["t"]) != (m["lon"], m["lat"], m["mod"], m["t"]):
+                return msg
+    live = [(x, pol(b, kb, u)) for x, u in zip(q["data"]["seeds"], b["own"])
+            if not x.get("a") or ((x["a"][0] is None or b["y"] >= x["a"][0]) and (x["a"][1] is None or b["y"] < x["a"][1]))]
+    if len(live) != len(mg["data"]["seeds"]):
+        return msg
+    grid = {}
+    for x, p in live:
+        grid.setdefault((round(x["lon"]), round(x["lat"])), []).append((x, p))
+    km = lambda x, y: math.hypot((x["lon"] - y["lon"]) * math.cos(math.radians((x["lat"] + y["lat"]) / 2)), x["lat"] - y["lat"]) * 111.2
+    for m, u in zip(mg["data"]["seeds"], a["own"]):
+        near = [c for dx in (-1, 0, 1) for dy in (-1, 0, 1) for c in grid.get((round(m["lon"]) + dx, round(m["lat"]) + dy), [])]
+        if not any(km(m, x) <= 5 and p == pol(a, ka, u) for x, p in near):
+            return msg
+    return None
 
 
 def build_era(slug, html=False, draft=False):
@@ -236,7 +279,7 @@ def check():
                 eng = ROOT / "eras" / slug / "engine.json"
                 if not eng.exists() or json.loads(eng.read_text(encoding="utf8"))["meta"].get("input") != DA.fingerprint(slug, b):
                     notes.append("engine.json 不是按当前归属算的（python run.py " + slug + " 重算）"); bad += 1
-        if src.exists() and (msg := stale_reader(slug)):
+        if src.exists() and (msg := stale_reader(slug) or stale_late(slug)):
             notes.append(msg); bad += 1
         print(f"  {slug:20s} {title}（{years}）  {'；'.join(notes) or '一致'}")
     hub = "一致" if sha(DOCS / "index.html") == sha(ROOT / "hub" / "index.html") else "不一致"

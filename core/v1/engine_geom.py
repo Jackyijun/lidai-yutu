@@ -196,9 +196,12 @@ def merge_node(slug, b, mine, eng_mine, owner, theirs):
     on = oe["nodes"][theirs]
     okeys = oe["meta"]["keys"]
     n = b["nodes"][mine]
-    idx = {p["key"]: str(i) for i, p in enumerate(b["polities"])}
+    # 只对本节点有的单位与政权：本卷别的年代才有、这个节点上没有的同键政权不算（民国卷 1910 年的孟加拉是英国的省，
+    # 清卷的孟加拉是早已不在的纳瓦布政权）
+    here = set(n["pol"]) | {str(p) for p in n["pol"].values()}
+    idx = {p["key"]: str(i) for i, p in enumerate(b["polities"]) if str(i) in here}
     G = gid_of()
-    by_gid = {G[f"{slug}:{p['key']}"]: str(i) for i, p in enumerate(b["polities"]) if f"{slug}:{p['key']}" in G}
+    by_gid = {G[f"{slug}:{p['key']}"]: str(i) for i, p in enumerate(b["polities"]) if f"{slug}:{p['key']}" in G and str(i) in here}
     ogid = {k: G.get(f"{owner}:{k}") for k in okeys.values()}
     PU = {p: shape_of(oe["geom"][g]) for p, g in on.get("pu", {}).items()}   # 对方多单位政权的合并疆域
 

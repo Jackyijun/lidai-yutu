@@ -143,3 +143,12 @@
 - **越南、东南亚**：后黎 Later Lê，郑主 Trịnh lords，阮主 Nguyễn lords，西山朝 Tây Sơn dynasty，阮朝 Nguyễn dynasty，富春 Phú Xuân，阮惠 Nguyễn Huệ，阮福映 Nguyễn Ánh；暹罗（曼谷王朝）Siam (Chakri dynasty)，郑信 Taksin。
 - **山川**：与他卷共用的山川，古名一栏的英文用全局统一的写法（同元明卷第八节；`global/corrections.md`「英文」各行）。清代本卷新加的：柏海儿湖 Lake Baikal、精奇里江 Jingqili River（今结雅河 Zeya River）、亨滚河 Henggun River（今阿姆贡河 Amgun River）、乌第河 Udi River（今乌达河 Uda River）、外兴安岭 Outer Hinggan Mountains（全局统一的写法；今斯塔诺夫山脉 Stanovoy Range）、柳条边 Willow Palisade（老边 Old Palisade、新边 New Palisade）。
 
+
+## 十一、清卷后期（第 8 步第 4 批起，1842—1910 年 8 月）
+
+- **日期**：1840 年起一律公历（December 1857、June 1900），不再写农历月。太平天国用天历纪年、不用年号，并行年号一栏作 Taiping 3 (guihao)、Taiping 14 (jiazi)（序数后括注干支），不写成 Taiping Guihao 3。
+- **侵占、占领与租借**：占领 occupation（舟山（英军占领）Zhoushan (British occupation)、春丕（英军占领）Chumbi (British occupation)、英法联军占领区 Anglo-French occupation zone）；强占 seized by（庙街（俄国强占）Nikolayevsk (seized by Russia)、帕米尔（俄国强占）Pamirs (seized by Russia)）；侵占 encroachment（七河（俄国侵占）Semirechye (Russian encroachment)）；租借 lease（旅大（俄国租借）Port Arthur and Dalny (Russian lease)、旅大租地（俄）Port Arthur and Dalny Leased Territory (Russian)），永租 perpetual lease（南坎（英国永租）Namkham (perpetual British lease)）；日据 under Japanese occupation（朝鲜（日据）Korea (under Japanese occupation)；都城等括注作 Japanese occupation：台北（日据）Taipei (Japanese occupation)）；美属、英属、法属作 (US)、(British)、(French)。
+- **条约**：照拼音写地名（Treaty of Nanjing、Treaties of Tianjin、Conventions of Beijing、Treaty of Shimonoseki），英文通称另有的括注（Yantai (Chefoo) Convention）；同名条约括注年份（Treaty of Tianjin (1885)、Treaty of Saint Petersburg (1881)）；勘分西北界约记 Protocol of Tarbagatai。事件名首字母大写（Arrow Incident、Meerut Uprising、Blagoveshchensk Massacre）。
+- **人名**：僧格林沁 Sengge Rinchen；满洲、蒙古人名连写（Jinshun、Hailing、Yulu、Taqibu）；外国将领、使节用通行英文写法（Elgin、Gros、Seymour、Rigault de Genouilly、Younghusband、Courbet）。
+- **地名**：本卷西藏一律作 Tibet（照抄民国卷的条目也改，如江孜 Gyantse）；越南地名保留声调（Hà Nội、Sài Gòn、Việt Nam；今地一栏作 Vietnam）；荷属东印度的地名用今名（茂物 Bogor）；台湾古名用拼音（鸡笼、基隆 Jilong，诸罗、嘉义 Zhuluo、Jiayi，艋舺 Mengjia，竹堑 Zhuqian，卑南 Beinan；今地一栏作 Keelung、Chiayi、Taipei）；多音节专名的州分写 Zhou（郁林州 Yulin Zhou、嘉应州 Jiaying Zhou）；香港、九龙、新界 Hong Kong、Kowloon、New Territories。
+- **铁路**：X–Y Railway（Tianjin–Yuguan Railway）；外里海铁路 Transcaspian Railway（同民国卷）；吴淞铁路照当时的英文名 Woosung Road，括注 Shanghai–Wusong Railway。
