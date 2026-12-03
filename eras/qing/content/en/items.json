@@ -3911,17 +3911,17 @@
  "conc:九龙": {
   "old": "Kowloon",
   "mod": "Kowloon, Hong Kong",
-  "note": "In 1860 the Qing government was forced to sign the Convention of Beijing, ceding the Kowloon Peninsula south of Boundary Street and Stonecutters Island; the Qing court still kept officials in the Kowloon Walled City, and the sovereignty dispute continued into the Republican era."
+  "note": "In 1860 the Qing government was forced to sign the Convention of Beijing, ceding the Kowloon Peninsula south of Boundary Street, together with Stonecutters Island."
  },
  "conc:新界": {
   "old": "New Territories",
   "mod": "Tai Po, New Territories, Hong Kong",
-  "note": "In 1898 Britain, by the Convention for the Extension of Hong Kong Territory, forcibly leased the land south of the Shenzhen River and north of Boundary Street, together with the outlying islands, for 99 years; when British forces took over the following year they met armed resistance from the villagers."
+  "note": "In 1898 Britain, by the Convention for the Extension of Hong Kong Territory, forcibly leased the land south of the Shenzhen River and north of Boundary Street, together with the outlying islands, for 99 years; when British forces took over in April of the following year they met armed resistance from the villagers. The convention let Chinese officials stay in the Kowloon Walled City, but in May 1899 British forces drove out its Qing garrison, after which China's jurisdiction there was only nominal."
  },
  "conc:澳门": {
   "old": "Macao",
   "mod": "Macao",
-  "note": "Gradually occupied by Portugal from the mid-16th century; in 1887 the Qing government was forced to sign the Sino-Portuguese Treaty of Amity and Commerce, recognizing Portugal's “perpetual occupation and government”. Portugal was neutral in the Pacific War, so Macao was not occupied by the Japanese and became a gathering place for refugees."
+  "note": "The Portuguese rented land at Macao in the Jiajing era of the Ming; from 1849 they expelled the Qing officials, stopped paying the rent and step by step occupied Taipa and Coloane. In 1887 the Qing government was forced to sign the Sino-Portuguese Treaty of Amity and Commerce, recognizing Portugal's “perpetual occupation and government”. Portugal was neutral in the Pacific War, so Macao was not occupied by the Japanese and became a gathering place for refugees."
  },
  "conc:广州湾": {
   "old": "Guangzhouwan",
@@ -4071,7 +4071,7 @@
  "conc:江孜商务代表处": {
   "old": "British Trade Agency, Gyantse",
   "mod": "Gyantse, Tibet",
-  "note": "After British forces invaded Lhasa in 1904, a trade agency with a guard was set up at Gyantse under the Treaty of Lhasa, and Yadong was also opened as a trading post; after India's independence in August 1947, India took them over."
+  "note": "After British forces invaded Lhasa in 1904, a trade agency with a guard was set up at Gyantse under the Treaty of Lhasa (as also at Yadong and Gartok); after India's independence in August 1947, India took it over."
  },
  "conc:牯岭": {
   "old": "Guling",
@@ -4414,7 +4414,7 @@
  "conc:澳门（葡人租居）": {
   "old": "Macao (Portuguese lease)",
   "mod": "Macao",
-  "note": "In the Jiajing era of the Ming the Portuguese, on the pretext of drying their goods, rented land at Macao and settled there, paying an annual ground rent in silver; sovereignty remained with China, and Macao was administered by Xiangshan County. In 1849 the governor of Macao, Amaral, expelled the Qing officials and stopped paying the rent. In December 1887 the Qing court was forced to sign the Sino-Portuguese Treaty of Amity and Commerce, recognizing Portugal's \"perpetual occupation and government\" of Macao."
+  "note": "In the Jiajing era of the Ming the Portuguese, on the pretext of drying their goods, rented land at Macao and settled there, paying an annual ground rent in silver; sovereignty remained with China, and Macao was administered by Xiangshan County. From 1849 Portugal expelled the Qing officials and ruled by force."
  },
  "rail:京奉铁路": {
   "old": "Beijing–Fengtian Railway",
@@ -4483,5 +4483,30 @@
   "old": "Transcaspian Railway (Krasnovodsk section)",
   "mod": "Türkmenbaşy – Uzun-Ada (abandoned), Turkmenistan",
   "note": "In 1894–1896 the Transcaspian Railway was extended from around Uzun-Ada to Krasnovodsk, which became its starting point; Uzun-Ada was abandoned soon afterwards."
+ },
+ "conc:澳门（葡萄牙侵占）": {
+  "old": "Macao (Portuguese encroachment)",
+  "mod": "Macao",
+  "note": "In March 1849 the governor of Macao, Ferreira do Amaral, closed the Qing customs station, expelled the Qing officials and stopped paying the rent; he was assassinated in August. The Portuguese then occupied step by step Taipa, Coloane and villages in the north of the Macao Peninsula such as Wangxia. In December 1887 the Qing court was forced to sign the Sino-Portuguese Treaty of Amity and Commerce, recognizing Portugal's \"perpetual occupation and government\" of Macao."
+ },
+ "conc:天津意租界": {
+  "old": "Italian Concession, Tianjin",
+  "mod": "Hebei District, Tianjin",
+  "note": "Marked out in 1901 after the war of 1900 and taken over by the Italians in June 1902, on the north bank of the Hai River. Occupied by Japanese troops after the Italian armistice in September 1943; China formally recovered it after the peace treaty with Italy of 1947."
+ },
+ "conc:天津奥租界": {
+  "old": "Austro-Hungarian Concession, Tianjin",
+  "mod": "Hebei District, Tianjin",
+  "note": "Opened in December 1902, north of the Italian Concession on the east bank of the Hai River. Recovered when the Beijing Government declared war on Germany and Austria-Hungary on 14 August 1917, and made Special District No. 2."
+ },
+ "conc:天津比租界": {
+  "old": "Belgian Concession, Tianjin",
+  "mod": "Dazhigu, Hedong District, Tianjin",
+  "note": "Marked out by agreement in February 1902, south of the Russian Concession on the east bank of the Hai River; Belgium could not afford to develop it and it stayed quiet. An agreement to return it was signed in August 1929, and it was handed back in January 1931."
+ },
+ "conc:亚东商务代表处": {
+  "old": "British Trade Agency, Yadong",
+  "mod": "Yadong, Tibet",
+  "note": "Yadong was opened to trade on 1 May 1894 under the Sikkim–Tibet trade regulations and was run by the Chinese customs service; after British forces invaded Tibet in 1904 and imposed the Treaty of Lhasa, Britain set up a trade agency here with a guard. India took it over in August 1947."
  }
 }

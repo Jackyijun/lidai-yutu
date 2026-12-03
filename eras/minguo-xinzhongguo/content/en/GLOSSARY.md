@@ -69,6 +69,10 @@
 | 辛亥革命 | 1911 Revolution | |
 | 中国人民抗日战争 | Chinese People's War of Resistance Against Japanese Aggression | |
 | 第一次中东战争 | First Middle East War | |
+| 侵占 / 强占 / 占据（领土） | occupation / seized by / held by | 南沙（法国侵占）Nansha Islands (French occupation)；江东六十四屯（俄国强占）… (seized by Russia)；帕米尔（苏联占据）Pamirs (held by the Soviet Union)；钓鱼岛（美军占据）Diaoyu Islands (held by US forces)（元明清第 6 批） |
+| 租借地 / 永租 | leased territory / perpetual lease | 租借地主权仍属中国，地图加斜线（hatched）；猛卯三角地（英国永租）Namwan Assigned Tract (perpetual British lease)，南坎镇作 Namhkam |
+| 南海诸岛 | 用中文名的拼音 | 西沙群岛 Xisha Islands（永兴岛 Yongxing Island、珊瑚岛 Shanhu Island、中建岛 Zhongjian Island、永乐群岛 Yongle group）、南沙群岛 Nansha Islands、黄岩岛 Huangyan Island；初见处可括注通行英文名（Woody、Pattle、Crescent） |
+| 钓鱼岛 | Diaoyu Islands | 台湾的附属岛屿 islands appertaining to Taiwan（白皮书英文用法）；琉球美国民政府第 68 号令、第 27 号令 Ordinance No. 68、Proclamation No. 27 of the United States Civil Administration of the Ryukyu Islands |
 
 ## 四、人名
 

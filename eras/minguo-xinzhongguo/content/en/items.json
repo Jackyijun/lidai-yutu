@@ -4484,7 +4484,7 @@
  },
  "conc:九龙": {
   "mod": "Kowloon, Hong Kong",
-  "note": "In 1860 the Qing government was forced to sign the Convention of Beijing, ceding the Kowloon Peninsula south of Boundary Street and Stonecutters Island; the Qing court still kept officials in the Kowloon Walled City, and the sovereignty dispute continued into the Republican era.",
+  "note": "In 1860 the Qing government was forced to sign the Convention of Beijing, ceding the Kowloon Peninsula south of Boundary Street, together with Stonecutters Island.",
   "old": "Kowloon"
  },
  "conc:亚南": {
@@ -4554,12 +4554,12 @@
  },
  "conc:新界": {
   "mod": "Tai Po, New Territories, Hong Kong",
-  "note": "In 1898 Britain, by the Convention for the Extension of Hong Kong Territory, forcibly leased the land south of the Shenzhen River and north of Boundary Street, together with the outlying islands, for 99 years; when British forces took over the following year they met armed resistance from the villagers.",
+  "note": "In 1898 Britain, by the Convention for the Extension of Hong Kong Territory, forcibly leased the land south of the Shenzhen River and north of Boundary Street, together with the outlying islands, for 99 years; when British forces took over in April of the following year they met armed resistance from the villagers. The convention let Chinese officials stay in the Kowloon Walled City, but in May 1899 British forces drove out its Qing garrison, after which China's jurisdiction there was only nominal.",
   "old": "New Territories"
  },
  "conc:旅大（苏）": {
   "mod": "Lüshunkou District, Dalian, Liaoning",
-  "note": "In August 1945 Soviet forces occupied Lüda; under the Sino-Soviet Treaty of Friendship and Alliance concluded between the Nationalist Government and the Soviet Union, Lüshun was to be a naval base shared by the two countries and Dalian a free port, but in practice both were under Soviet military control. In February 1950 the Sino-Soviet Treaty of Friendship, Alliance and Mutual Assistance and the Agreement on the Chinese Changchun Railway, Lüshun and Dalian provided for Soviet withdrawal from Lüshun by the end of 1952, which was postponed at China's request because of the War to Resist US Aggression and Aid Korea; in October 1954 the withdrawal was agreed, and in May 1955 Soviet forces left and the facilities were handed over to China.",
+  "note": "In August 1945 Soviet forces occupied Lüda; under the Sino-Soviet Treaty of Friendship and Alliance concluded between the Nationalist Government and the Soviet Union, Lüshun was to be a naval base shared by the two countries and Dalian a free port, but in practice both were under Soviet military control, and the CPC set up a Lüda administration under Soviet protection. After the Agreement on the Chinese Changchun Railway, Lüshun and Dalian was signed in February 1950, the Soviet side ended military control and handed over the administration of Dalian.",
   "old": "Lüda (Soviet)"
  },
  "conc:本地治里": {
@@ -4599,7 +4599,7 @@
  },
  "conc:江孜商务代表处": {
   "mod": "Gyangze, Xizang",
-  "note": "After British forces invaded Lhasa in 1904, a trade agency with a guard was set up at Gyangze under the Treaty of Lhasa, and Yadong was also opened as a trading post; after India's independence in August 1947, India took them over.",
+  "note": "After British forces invaded Lhasa in 1904, a trade agency with a guard was set up at Gyangze under the Treaty of Lhasa (as also at Yadong and Gartok); after India's independence in August 1947, India took it over.",
   "old": "British Trade Agency, Gyangze"
  },
  "conc:沙面法租界": {
@@ -4624,7 +4624,7 @@
  },
  "conc:澳门": {
   "mod": "Macao",
-  "note": "Gradually occupied by Portugal from the mid-16th century; in 1887 the Qing government was forced to sign the Sino-Portuguese Treaty of Amity and Commerce, recognizing Portugal's “perpetual occupation and government”. Portugal was neutral in the Pacific War, so Macao was not occupied by the Japanese and became a gathering place for refugees.",
+  "note": "The Portuguese rented land at Macao in the Jiajing era of the Ming; from 1849 they expelled the Qing officials, stopped paying the rent and step by step occupied Taipa and Coloane. In 1887 the Qing government was forced to sign the Sino-Portuguese Treaty of Amity and Commerce, recognizing Portugal's “perpetual occupation and government”. Portugal was neutral in the Pacific War, so Macao was not occupied by the Japanese and became a gathering place for refugees.",
   "old": "Macao"
  },
  "conc:牯岭": {
@@ -10663,5 +10663,45 @@
  "desert:库布齐沙漠": {
   "old": "Kubuqi Desert",
   "note": "The desert on the south bank of the Yellow River in the northern Ordos, from Hanggin Banner in the west to Jungar Banner in the east."
+ },
+ "conc:天津意租界": {
+  "old": "Italian Concession, Tianjin",
+  "mod": "Hebei District, Tianjin",
+  "note": "Marked out in 1901 after the war of 1900 and taken over by the Italians in June 1902, on the north bank of the Hai River. Occupied by Japanese troops after the Italian armistice in September 1943; China formally recovered it after the peace treaty with Italy of 1947."
+ },
+ "conc:天津奥租界": {
+  "old": "Austro-Hungarian Concession, Tianjin",
+  "mod": "Hebei District, Tianjin",
+  "note": "Opened in December 1902, north of the Italian Concession on the east bank of the Hai River. Recovered when the Beijing Government declared war on Germany and Austria-Hungary on 14 August 1917, and made Special District No. 2."
+ },
+ "conc:天津比租界": {
+  "old": "Belgian Concession, Tianjin",
+  "mod": "Dazhigu, Hedong District, Tianjin",
+  "note": "Marked out by agreement in February 1902, south of the Russian Concession on the east bank of the Hai River; Belgium could not afford to develop it and it stayed quiet. An agreement to return it was signed in August 1929, and it was handed back in January 1931."
+ },
+ "conc:江孜商务代表处（印）": {
+  "old": "Indian Trade Agency, Gyangze",
+  "mod": "Gyangze, Xizang",
+  "note": "On independence in August 1947 India took over the British trade agency and guard at Gyangze. Under the Agreement on Trade and Intercourse between the Xizang Region of China and India of April 1954, India withdrew the guard and handed over the post and telegraph facilities, keeping the trade agency."
+ },
+ "conc:亚东商务代表处": {
+  "old": "British Trade Agency, Yadong",
+  "mod": "Yadong, Xizang",
+  "note": "Yadong was opened to trade on 1 May 1894 under the Sikkim–Xizang trade regulations and was run by the Chinese customs service; after British forces invaded Xizang in 1904 and imposed the Treaty of Lhasa, Britain set up a trade agency here with a guard. India took it over in August 1947."
+ },
+ "conc:亚东商务代表处（印）": {
+  "old": "Indian Trade Agency, Yadong",
+  "mod": "Yadong, Xizang",
+  "note": "On independence in August 1947 India took over the British trade agency and guard at Yadong; in December 1950 the 14th Dalai Lama left for Yadong to wait and see, returning to Lhasa in July of the following year. After the Sino-Indian agreement of 1954 India withdrew the guard and kept the trade agency."
+ },
+ "rail:营口支线": {
+  "old": "Yingkou Branch",
+  "mod": "Goubangzi, Beizhen – Yingkou, Liaoning",
+  "note": "The Guanwai Railway was extended south from Goubangzi to Yingkou (Hebei Station on the north bank of the Liao River) and opened in June 1900; from 1907 it was the Yingkou branch of the Beijing–Fengtian Railway."
+ },
+ "conc:旅顺口海军基地（苏）": {
+  "old": "Lüshunkou Naval Base (Soviet)",
+  "mod": "Lüshunkou District, Dalian, Liaoning",
+  "note": "In February 1950 the Sino-Soviet Treaty of Friendship, Alliance and Mutual Assistance and the Agreement on the Chinese Changchun Railway, Lüshun and Dalian provided for Soviet withdrawal from the Lüshunkou naval base by the end of 1952, which was postponed at China's request because of the War to Resist US Aggression and Aid Korea; in October 1954 the withdrawal was agreed, and in May 1955 Soviet forces left and the facilities were handed over to China. From 1950 the civil affairs of Lüda belonged to the Northeast People's Government."
  }
 }

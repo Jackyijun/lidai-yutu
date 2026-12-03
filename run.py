@@ -144,7 +144,7 @@ def stale_reader(slug):
 def stale_late(slug):
     """清卷第 1 段读民国卷：1842 年起的点与 1910 年 8 月节点。民国卷改了而清卷第 1 段没重跑的，返回说明，否则 None。
     比的是：清卷末节点参与分区的点数与民国卷相同，民国卷每个点 5 km 以内有清卷同一政权的点（清卷接着用本卷原有点的，坐标取本卷的；
-    伊朗、尼泊尔清卷用恺加、廓尔喀的键），新加入的点（build/late_ids.json）坐标、今地、类型与民国卷逐项相同，末节点的标题、概述与
+    两卷键不同的同一政权照 global/decisions.toml 的 [polities] merge，见 core/v1/same.py），新加入的点（build/late_ids.json）坐标、今地、类型与民国卷逐项相同，末节点的标题、概述与
     民国卷首节点相同。民国卷的点名、英文与照搬的租界、铁路不在此比（改了要手动重跑清卷）"""
     if slug != "qing":
         return None
@@ -158,7 +158,10 @@ def stale_late(slug):
     if (a["y"], a.get("m"), a.get("ti"), a["d"], a.get("te"), a.get("de")) != (b["y"], b.get("m"), b.get("t"), b["d"], b.get("te"), b.get("de")):
         return msg
     ka, kb = [u["k"] for u in mg["data"]["units"]], [u["k"] for u in q["data"]["units"]]
-    same = {"恺加": "伊朗", "廓尔喀": "尼泊尔"}
+    sys.path.insert(0, str(ROOT / "core" / "v1"))
+    import same as _same                                # global/decisions.toml [polities] merge（清卷第 1 段同用）
+    xk = _same.cross_keys("qing", "minguo-xinzhongguo")
+    same = {k: min(v) for k, v in xk.items() if len(v) == 1}
     pol = lambda sn, ks, u: (lambda p: same.get(p, p))(ks[int(sn["pol"][str(u)])]) if u >= 0 else None
     lid = ROOT / "eras" / slug / "build" / "late_ids.json"          # 1842 年起新加入的点：本卷 ID → 民国卷 ID，坐标、今地、类型逐项比
     if lid.exists():

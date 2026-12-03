@@ -31,7 +31,7 @@ route = 21
 desert = 12
 canal = 10
 road = 10
-conc = 47
+conc = 52
 rail = 38
 
 [projection]                  # 新页面的投影：第 4 步起各卷统一，参数以 core/geo/config.toml 为准

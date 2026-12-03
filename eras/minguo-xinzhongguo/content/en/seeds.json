@@ -1269,6 +1269,13 @@
    "卡拉特": "Kalat"
   }
  },
+ "卡拉科尔": {
+  "mod": "Karakol, Kyrgyzstan",
+  "n": {
+   "普尔热瓦利斯克": "Przhevalsk",
+   "卡拉科尔": "Karakol"
+  }
+ },
  "卡斯塔莫努": {
   "mod": "Kastamonu, Türkiye",
   "n": {
@@ -5338,6 +5345,12 @@
    "父岛": "Chichijima"
   }
  },
+ "片马": {
+  "mod": "Pianma, Lushui, Yunnan",
+  "n": {
+   "片马": "Pianma"
+  }
+ },
  "牡丹江": {
   "mod": "Mudanjiang, Heilongjiang",
   "n": {
@@ -6013,6 +6026,12 @@
   "mod": "Suifenhe, Heilongjiang",
   "n": {
    "绥芬河": "Suifenhe"
+  }
+ },
+ "维多利亚城": {
+  "mod": "Central and Western District (Victoria City), Hong Kong",
+  "n": {
+   "维多利亚城": "Victoria"
   }
  },
  "维多利亚角": {

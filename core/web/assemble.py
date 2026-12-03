@@ -140,6 +140,28 @@ def tokens(b):
     return {"u": u, "s": s, "i": out}, alias
 
 
+def polity_alias(gids, alias):
+    """两个已发布的政权连成一处时丢掉的 ID（global/decisions.toml [polities.alias]，记在 polities.jsonl 的 alias）：
+    polity:<旧 ID> 指到现在那一个政权（元明清第 6 批：恺加王朝 → 伊朗（波斯），廓尔喀 → 尼泊尔）；
+    同卷重名、以所属政权区分的条目（capital:<名>@<政权 ID>、…@<政权 ID>.2）也照旧认得"""
+    pa = {}
+    with open(ROOT / "global" / "polities.jsonl", encoding="utf-8") as f:
+        for line in f:
+            r = json.loads(line)
+            if r.get("alias"):
+                pa[r["id"]] = r["alias"]
+    for k, tok in enumerate(gids["u"]):
+        for old in pa.get(tok.partition(":")[2], ()):
+            alias.setdefault("polity:" + old, f"u:{k}")
+    for k, tok in enumerate(gids["i"]):
+        base, at, rest = tok.partition("@")
+        if not at:
+            continue
+        g, dot, n = rest.partition(".")
+        for old in pa.get(g, ()):
+            alias.setdefault(f"{base}@{old}{dot}{n}", f"i:{k}")
+
+
 def place_alias(gids, alias):
     """两个已发布的地点组连成一处时丢掉的 ID（global/decisions.toml [places.alias]，记在 places.jsonl 的 alias）：
     地点 place:<旧 ID> 与以它为全局 ID 的条目（capital:<旧 ID>、capital:<旧 ID>@…）都指到现在那一处"""
@@ -184,6 +206,7 @@ def render(slug, b):
     light = " ".join(f"--u-{i}:{c[0]};" for i, c in enumerate(colors))     # 疆域色写成 --u-<序号>
     dark = " ".join(f"--u-{i}:{c[1]};" for i, c in enumerate(colors))
     place_alias(gids, alias)
+    polity_alias(gids, alias)
     t = t.replace("__GIDS__", dumps(gids)).replace("__ALIAS__", dumps(alias))
     t = t.replace("__UCSS_LIGHT__", light).replace("__UCSS_DARK__", dark)
     t = t.replace("__GEO__", dumps(G)).replace("__DATA__", dumps(D))

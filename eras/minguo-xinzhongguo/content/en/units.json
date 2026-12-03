@@ -121,6 +121,16 @@
   "n": "Puppet Manchukuo",
   "note": "Capital: “Xinjing” (Changchun) (1932.03–1945.08)\nPolity: a puppet regime backed by Japanese imperialism; in 1932 Puyi became “Chief Executive” with the reign title Datong; in March 1934 it became a monarchy, styled the “Empire of Manchukuo”, with the reign title Kangde. The director of the General Affairs Agency and the vice-ministers of all ministries were Japanese, and real power lay with the commander of the Kwantung Army.\nTerritory: the occupied three northeastern provinces, with Rehe annexed in 1933 and the Puppet Xing'an provinces set up separately; the Kwantung Leased Territory and the South Manchuria Railway Zone remained Japanese. Through it Japan exercised colonial rule over the Northeast.\nKey events: the Japan–Manchukuo Protocol of 1932; in 1935 the Soviet Union sold the Chinese Eastern Railway to Puppet Manchukuo; Japan pursued a plan to settle a million households of “pioneer groups” in the Northeast; the Battle of Nomonhan in 1939; in August 1945 the Soviet Red Army entered the Northeast, Puyi announced his abdication at Dalizigou, and Puppet Manchukuo collapsed."
  },
+ "俄占帕米尔": {
+  "n": "Pamirs (seized by Russia)",
+  "s": "Pamirs",
+  "note": "The Pamirs west of the Sarikol Range, which under the Qing belonged to Kashgar in Xinjiang. Russian troops invaded in 1891–1892, seized more than 20,000 square kilometres and built the Pamirsky Post (today's Murghab); in 1895 Britain and Russia partitioned the Pamirs between themselves, which neither the Qing nor the Republican government recognized. From 1924 the area in fact belonged to the Tajik Autonomous Republic of the Soviet Union (from 1925 the Gorno-Badakhshan Autonomous Oblast). Chinese maps showed the boundary as undetermined; a supplementary Sino-Tajik boundary agreement was signed in 2002 and, after Tajikistan ratified it in 2011, the boundary was demarcated."
+ },
+ "俄占江东": {
+  "n": "Sixty-Four Villages East of the River (seized by Russia)",
+  "s": "Sixty-Four Villages",
+  "note": "The Sixty-Four Villages East of the River, on the left bank of the Heilong River south of the mouth of the Jingqili River. The Treaty of Aigun of 1858 provided that the Manchus and others living there would remain under the jurisdiction of Chinese officials; in July 1900 Russian troops carried out the massacres at Blagoveshchensk and the Sixty-Four Villages, killing and driving out the inhabitants, and seized the land. Japanese troops took Blagoveshchensk in September 1918; the area belonged to the Far Eastern Republic in 1920–1922 and then to the Soviet Union. No treaty transferred it until the Sino-Soviet agreement on the eastern section of the boundary in 1991 took the main channel of the Heilong River as the boundary."
+ },
  "俄国": {
   "n": "Russia",
   "note": "Capital: St Petersburg (renamed Petrograd in 1914) → Moscow (from March 1918)\nPolity: Russian Empire (tsarist autocracy) → February Revolution of March 1917, Provisional Government → October Revolution of November 1917, the Bolsheviks establish Soviet Russia → Soviet Union founded on 30 December 1922\nKey figures: Nicholas II, Kerensky, Lenin, Trotsky, Stalin\nIn Asia: the Trans-Siberian Railway and the Chinese Eastern Railway extended Russian power into China's Northeast and Outer Mongolia. During the Civil War and foreign armed intervention of 1918–1922, Siberia was held in turn by the Czechoslovak Legion, Kolchak, Semyonov and the Japanese forces, and Soviet Russia gradually recovered the Far East, using the Far Eastern Republic as a buffer. In 1921 it sent troops into Outer Mongolia and instigated its “independence”, and in 1924 the Mongolian People's Republic was established; the Chinese Eastern Railway Incident in 1929; in 1937 it forcibly deported the Koreans of the Far East to Central Asia; in 1938–1939 it fought Japanese forces at Zhanggufeng and Nomonhan, and in 1941 concluded the Soviet–Japanese Neutrality Pact. In August 1945 it declared war on Japan and sent troops into China's Northeast, northern Korea, southern Sakhalin and the Kuril Islands, and after the war divided Korea with the United States along the 38th parallel. On 14 February 1950 it signed the Sino-Soviet Treaty of Friendship, Alliance and Mutual Assistance with the People's Republic of China, and during the War to Resist US Aggression and Aid Korea aided China and Korea with munitions and air force units; at the end of 1952 it handed the Chinese Changchun Railway over to China; Stalin died in March 1953, and during Khrushchev's visit to China in October 1954 it agreed to return the Lüshun naval base to China the following year."
@@ -147,7 +157,7 @@
  },
  "关东州": {
   "n": "Kwantung Leased Territory",
-  "note": "Kwantung Leased Territory: after the Russo-Japanese War Japan in 1905 grabbed Russia's leased territory of Lüshun and Dalian in China and set up the Kwantung Government-General; in 1919 civil and military authority were separated into the Kwantung Agency and the Kwantung Army, which is where the Kwantung Army got its name; in 1934 the Kwantung Agency was replaced by the Kwantung Bureau, under the Japanese ambassador to Puppet Manchukuo. In August 1945 Soviet troops moved into Lüshun and Dalian."
+  "note": "Kwantung Leased Territory: after the Russo-Japanese War Japan in 1905 grabbed Russia's leased territory of Lüshun and Dalian in China (sovereignty remaining with China; hatched) and set up the Government-General of Kwantung; in 1919 civil and military authority were separated into the Kwantung Agency and the Kwantung Army, which is where the Kwantung Army got its name; in 1934 the Kwantung Agency was replaced by the Kwantung Bureau, under the Japanese ambassador to Puppet Manchukuo. In August 1945 Soviet troops moved into Lüshun and Dalian."
  },
  "关岛": {
   "n": "Guam",
@@ -229,6 +239,11 @@
  "南圻": {
   "n": "Cochinchina (Nam Kỳ)",
   "note": "A French colony under direct rule with its seat at Sài Gòn, a major exporter of rice and rubber. British troops landed in September 1945 and the French colonial army promptly reoccupied it; in June 1946 France sponsored the so-called “Autonomous Republic of Cochinchina”, which was merged into the State of Vietnam in June 1949. After the 1954 Geneva Accords the Đồng Tháp Mười plain and the Cà Mau Peninsula were temporary regroupment zones for Viet Minh forces."
+ },
+ "南坎": {
+  "n": "Namwan Assigned Tract (perpetual British lease)",
+  "s": "Namwan Tract",
+  "note": "The Namwan Assigned Tract (the Mengmao Triangle), north of the Shweli River and west of the Namwan River, about 220 square kilometres, originally belonging to the Mengmao native chieftain. The Sino-British supplementary articles of 1897 to the Burma convention placed it under a British “perpetual lease”: China kept sovereignty but could exercise no jurisdiction, and Britain ran the Bhamo–Namhkam road across it. Burma inherited the lease on independence in 1948; both the Republican government and New China refused the rent. The Sino-Burmese Boundary Treaty of 1960 transferred it to Burma in exchange for Banhong and Banlao."
  },
  "南洋群岛": {
   "n": "South Seas Mandate",
@@ -370,6 +385,10 @@
   "n": "Fengtian Clique",
   "note": "The northeastern warlord group headed by Zhang Zuolin, backed by Japan. Zhang Zuolin, who began as a bandit, became military governor of Fengtian in 1916, took Heilongjiang and Jilin in 1917–1919 to unify the Three Northeastern Provinces, and became Inspector-General of the Three Northeastern Provinces in 1918. In 1920 he helped the Zhili Clique defeat the Anhui Clique and shared control of the Beijing Government with it; defeated in the First Zhili–Fengtian War of 1922, he withdrew beyond the Great Wall, declared the “autonomy” of the Three Northeastern Provinces and rebuilt his army. Victorious in the Second Zhili–Fengtian War of 1924, he entered North China, his power reaching for a time as far south as Jiangsu and Shanghai. In 1925 he was driven out of Jiangnan by Sun Chuanfang and was nearly destroyed by Guo Songling's revolt against Fengtian; in 1926, allied with the Zhili Clique, he attacked the Guominjun and re-entered Beijing, and in 1927 formed the Anguojun Military Government. In June 1928 Zhang Zuolin was killed in a bombing by the Japanese Kwantung Army at Huanggutun; Zhang Xueliang succeeded him, and with the Northeast Flag Replacement in December the army was renamed the Northeastern Army."
  },
+ "奥匈": {
+  "n": "Austria-Hungary",
+  "note": "This map covers only the Austro-Hungarian Concession in Tianjin (1902–1917). Austria-Hungary was one of the Eight-Nation Alliance and marked out a concession in Tianjin after the Boxer Protocol of 1901; when China declared war on Germany and Austria-Hungary in August 1917 it recovered the concession. The empire broke up in 1918."
+ },
  "奥斯曼": {
   "n": "Ottoman Empire",
   "note": "Capital: Constantinople (Istanbul)\nPolity: constitutional monarchy under the sultan-caliph; the Young Turk Revolution of 1908 restored the constitution, and after the Raid on the Sublime Porte in January 1913 Enver, Talat and Djemal, the “Three Pashas”, ruled as dictators\nKey events: lost Libya and the Dodecanese in the Italo-Turkish War of 1911–1912 and most of its European territory in the Balkan Wars of 1912–1913; entered the war on the side of the Central Powers in November 1914, and from 1915 deported and massacred the Armenians; with the Armistice of Mudros in October 1918 it lost all its Arab provinces, and the capital was occupied by the Allies; signed the Treaty of Sèvres in August 1920; the sultanate was abolished on 1 November 1922."
@@ -384,7 +403,7 @@
  },
  "威海卫": {
   "n": "Weihaiwei",
-  "note": "Forcibly leased by Britain in 1898, facing Lüshun across the Bohai Strait; it was the summer anchorage of Britain's Far East fleet and was governed by a commissioner sent by the Colonial Office. Returned to China on 1 October 1930 and made the Weihaiwei Administrative Region, though some facilities on Liugong Island were lent to the Royal Navy for a further ten years. Occupied by Japanese troops in March 1938."
+  "note": "Forcibly leased by Britain in 1898 (a leased territory, with sovereignty remaining with China; hatched), facing Lüshun across the Bohai Strait; it was the summer anchorage of Britain's Far East fleet and was governed by a commissioner sent by the Colonial Office. Returned to China on 1 October 1930 and made the Weihaiwei Administrative Region, though some facilities on Liugong Island were lent to the Royal Navy for a further ten years. Occupied by Japanese troops in March 1938."
  },
  "孙传芳": {
   "n": "Five-Province Allied Army (Sun Chuanfang)",
@@ -512,7 +531,7 @@
  },
  "广州湾": {
   "n": "Guangzhouwan",
-  "note": "In November 1899 France forced the Qing government to sign the Guangzhouwan Lease Convention, leasing the territory for 99 years; it was attached to French Indochina, with its capital at Fort-Bayard (now Xiashan, Zhanjiang). Early in the War of Resistance Against Japanese Aggression it served as South China's outlet to the outside world and as a smuggling port; in February 1943 Japanese troops moved in, and in August 1945 China and France signed an agreement returning it, after which Zhanjiang City was set up."
+  "note": "In November 1899 France forced the Qing government to sign the Guangzhouwan Lease Convention, leasing the territory for 99 years (sovereignty remaining with China; hatched); it was attached to French Indochina, with its capital at Fort-Bayard (now Xiashan, Zhanjiang). Early in the War of Resistance Against Japanese Aggression it served as South China's outlet to the outside world and as a smuggling port; in February 1943 Japanese troops moved in, and in August 1945 China and France signed an agreement returning it, after which Zhanjiang City was set up."
  },
  "建国粤军": {
   "n": "Guangdong Army for National Construction (Xu Chongzhi)",
@@ -532,7 +551,7 @@
  },
  "意大利": {
   "n": "Italy",
-  "note": "This map covers only the Aegean and Asia Minor. In 1911–1912 Italy launched the Italo-Turkish War, seizing Tripolitania and Cyrenaica (off the map) and the Dodecanese, with Rhodes as the capital; in 1919–1921, on the basis of secret Allied agreements, it occupied the Antalya region before withdrawing; the Treaty of Lausanne of 1923 confirmed the Dodecanese as Italian. It occupied Samos in 1941; after Italy's surrender in September 1943 the Aegean islands were seized by German troops."
+  "note": "This map covers the Aegean, Asia Minor and the Italian Concession in Tianjin. In 1911–1912 Italy launched the Italo-Turkish War, seizing Tripolitania and Cyrenaica (off the map) and the Dodecanese, with Rhodes as the capital; in 1919–1921, on the basis of secret Allied agreements, it occupied the Antalya region before withdrawing; the Treaty of Lausanne of 1923 confirmed the Dodecanese as Italian. It occupied Samos in 1941; after Italy's surrender in September 1943 the Aegean islands were seized by German troops and the Tianjin concession by Japanese troops."
  },
  "所罗门": {
   "n": "British Solomon Islands",
@@ -582,6 +601,10 @@
   "n": "New Guangxi Clique",
   "note": "Li Zongren, Huang Shaohong and Bai Chongxi unified Guangxi in 1924–1925 and joined the Nationalist Government in 1926; their Seventh Army was known as the “Steel Army” in the Northern Expedition. In 1927–1929 they controlled Hunan, Hubei and eastern Hebei at the height of their power, an important faction of the new warlords; defeated in the Chiang–Guangxi War of 1929, they withdrew to Guangxi and thereafter repeatedly opposed Chiang, joining the Guangzhou Nationalist Government in 1931 and, together with the Guangdong Clique, maintaining the semi-independence of the Southwest until 1936."
  },
+ "新界": {
+  "n": "New Territories",
+  "note": "In June 1898 Britain forced the Qing government to sign the Convention for the Extension of Hong Kong Territory, leasing the Kowloon Peninsula north of Boundary Street up to the Shenzhen River and the nearby islands (including Lantau) for 99 years, with sovereignty remaining with China (hatched). British forces took over in April 1899 against armed resistance from the villagers of the New Territories, and in May drove the Qing garrison out of the Kowloon Walled City. Occupied by Japanese troops in December 1941; British forces returned in August 1945."
+ },
  "新疆": {
   "n": "Xinjiang (Yang Zengxin)",
   "note": "The provincial regime of Republican Xinjiang, long ruled autonomously by Han military governors (chairmen). Yang Zengxin took control of the government in Dihua in 1912, suppressed the Ili revolutionaries and the Gelaohui, incorporated Altay in 1919, and steered between Beijing, Soviet Russia and the princes of the various ethnic groups by “governing through non-action”; he was assassinated in July 1928. Jin Shuren succeeded him; the Hami Incident of 1931 set off war across Xinjiang, and after the “April 12” coup in Dihua in 1933 Sheng Shicai took power, driving back Ma Zhongying with Soviet help; in 1942 he turned to the KMT central government and became anti-Soviet and anti-Communist. In 1944 Sheng Shicai was transferred away, and the Three Districts Revolution broke out in the three districts of Ili, Tacheng and Ashan; in September 1949 Tao Zhiyue and Burhan Shahidi announced their uprising by circular telegram, and Xinjiang was peacefully liberated."
@@ -592,7 +615,7 @@
  },
  "旅大": {
   "n": "Lüda (Soviet garrison)",
-  "note": "Lüshun and Dalian. Occupied by Soviet troops in August 1945; the Sino-Soviet Treaty of Friendship and Alliance of the same month made Lüshun a naval base shared by the two countries and Dalian a free port, with Soviet troops to be stationed there for thirty years. When Soviet troops withdrew from the Northeast in 1946 they did not leave here, and the CPC set up a Lüda administration under Soviet protection. The new treaty of February 1950 required Soviet troops to leave Lüshun by the end of 1952 at the latest; as the War to Resist US Aggression and Aid Korea had not ended, the withdrawal was postponed in September 1952 at China's request. During Khrushchev's visit to China in October 1954 it was agreed that Soviet troops would leave by the end of May 1955, with the installations handed over to China without compensation."
+  "note": "Lüshun and Dalian. Occupied by Soviet troops in August 1945; the Sino-Soviet Treaty of Friendship and Alliance of the same month made Lüshun a naval base shared by the two countries and Dalian a free port, with Soviet troops to be stationed there for thirty years. When Soviet troops withdrew from the Northeast in 1946 they did not leave here, and the CPC set up a Lüda administration under Soviet protection. The new treaty of February 1950 required Soviet troops to leave Lüshun by the end of 1952 at the latest; the Soviet side then ended military control and handed over the administration of Dalian, and civil affairs in Lüda passed to the Northeast People's Government (drawn so from May 1950); as the War to Resist US Aggression and Aid Korea had not ended, the withdrawal was postponed in September 1952 at China's request. During Khrushchev's visit to China in October 1954 it was agreed that Soviet troops would leave by the end of May 1955, with the installations handed over to China without compensation."
  },
  "日占东南亚": {
   "n": "Japanese-occupied area (Southeast Asia)",
@@ -687,6 +710,10 @@
   "n": "Wuhan Nationalist Government",
   "note": "At the end of 1926 the Nationalist Government moved north from Guangzhou and began work in Wuhan on New Year's Day 1927; Wang Jingwei headed it after returning to China in April. It was the Nationalist Government of KMT–CPC cooperation.\nCapital: Wuhan (Hankou).\nIn April 1927 Chiang Kai-shek launched the April 12 Counter-revolutionary Coup and set up a separate Nanjing Nationalist Government, splitting Nanjing from Wuhan; in May Wuhan continued the Northern Expedition and fought bloody battles with the Fengtian Army in Henan, but was soon isolated by the Horse Day Incident and Feng Yuxiang's turn towards Nanjing. On 15 July the Wang Jingwei clique carried out its “purge of Communists”, and the Great Revolution failed. In September the Nanjing and Wuhan governments merged, ending the Wuhan Nationalist Government; Tang Shengzhi defied orders while holding Hunan and Hubei, and was defeated by the Western Expedition Army in November."
  },
+ "比利时": {
+  "n": "Belgium",
+  "note": "This map covers only the Belgian Concession in Tianjin (1902–1931). Belgian capital built the Beijing–Hankou Railway (opened 1906); Belgium marked out a concession in Tianjin in 1902, did little with it and returned it to China in January 1931."
+ },
  "比哈尔": {
   "n": "Bihar and Orissa Province",
   "note": "Separated from Bengal in April 1912, with its capital at Patna; when Orissa was split off in April 1936 it was renamed Bihar Province. In 1917 Gandhi launched the Champaran movement here; it was struck by the great earthquake of 1934."
@@ -719,6 +746,16 @@
  "沪军都督府": {
   "n": "Shanghai Military Governorate (Chen Qimei)",
   "note": "The Shanghai Uprising broke out on 3 November 1911; the next day the insurgents took the Jiangnan Arsenal, and Chen Qimei became Shanghai military governor. Shanghai was the financial and press centre of the revolutionary camp, and the North–South peace talks were held here."
+ },
+ "法占南沙": {
+  "n": "Nansha Islands (French occupation)",
+  "s": "Nansha (French)",
+  "note": "French warships had already taken Nanwei Island in April 1930; on 7–12 April 1933 they landed in turn on Anbo Shazhou, Taiping, Beizi, Nanzi, Nanyao, Zhongye and other islands and planted markers, and on 25 July a French government gazette declared the “Nine Islets” French; in December they were attached to Bà Rịa Province in Cochinchina — the “Nine Islets Incident”, against which the Chinese government protested. From 1938 France sent Vietnamese militia to the islands and set up a radio station, alongside labourers and fishermen of a Japanese company. In March 1939 Japan seized the Nansha Islands, renamed them the “Shinnan Islands” and placed them under Takao Prefecture in Taiwan."
+ },
+ "法占西沙": {
+  "n": "Xisha Islands (French occupation)",
+  "s": "Xisha (French)",
+  "note": "In July 1938 France landed colonial Vietnamese troops on Yongxing (Woody) Island and Shanhu (Pattle) Island in the Xisha group and set up garrisons. Japanese troops seized the Xisha Islands in 1939, and the French garrisons remained alongside them until March 1945. The Chinese navy recovered Yongxing Island in November 1946; in January 1947 French troops tried and failed to force the Chinese garrison out, and instead held Shanhu Island in the Yongle (Crescent) group, French troops left in 1956 and South Vietnam took over until the Battle of the Xisha Islands in 1974."
  },
  "法国": {
   "n": "France",
@@ -779,6 +816,11 @@
  "滇系": {
   "n": "Yunnan Clique",
   "note": "The Yunnan warlord group headed by Tang Jiyao. In 1915 Tang Jiyao and Cai E launched the National Protection War, and the Yunnan Army's power extended into Sichuan, Guizhou and Guangxi; in 1917 Tang Jiyao formed the National Pacification Army to join the Constitution Protection Movement, and the Yunnan troops stationed in Sichuan contended with the Sichuan Army for Sichuan until 1920. In 1921 Gu Pinzhen drove Tang out, but Tang Jiyao returned in 1922, advocating a federation of autonomous provinces and standing apart from both North and South; in 1925 he attacked Guangxi and was defeated by the New Guangxi Clique. In 1927 Long Yun and others staged the “February 6 Coup”; Tang Jiyao fell from power and died of illness, and Long Yun ruled Yunnan until 1945. During the nationwide War of Resistance Yunnan was part of the great rear area; in October 1945 Chiang Kai-shek reorganized the Yunnan provincial government by force, and Long Yun was dismissed and transferred away."
+ },
+ "滇缅未定界": {
+  "n": "Undemarcated northern Yunnan–Burma frontier",
+  "s": "Undemarcated frontier",
+  "note": "North of Jiangao Mountain (25°35′N) the Yunnan–Burma boundary was undemarcated. Jiangxinpo, between the N'Mai and Mali rivers, Hkamti Long (Putao) to its north, and the hills east of the N'Mai north of Pianma were self-governed by Kachin chiefs and the Shan chieftain of Hkamti Long; the Qing and the Republic claimed them for China but could not administer them (hatched). British troops took Hkamti Long in 1914 and invaded Jiangxinpo in 1926–1927."
  },
  "澳大利亚": {
   "n": "Australia",
@@ -905,6 +947,11 @@
   "n": "US-occupied area (southern Korea)",
   "note": "On 8 September 1945 the US XXIV Corps landed at Incheon and accepted the Japanese surrender in Keijo the next day, dividing Korea with the Soviet troops along the 38th parallel; it set up the US Army Military Government in Korea (Hodge) and recognized neither Lyuh Woon-hyung's People's Republic of Korea nor the Provisional Government of the Republic of Korea that had returned from Chongqing. Authority was handed over to the Republic of Korea in August 1948."
  },
+ "美占钓鱼岛": {
+  "n": "Diaoyu Islands (held by US forces)",
+  "s": "Diaoyu Islands",
+  "note": "The Diaoyu Islands and their affiliated islands are islands appertaining to Taiwan. In January 1895 a secret Japanese cabinet decision incorporated them into Okinawa Prefecture (Yaeyama), and after the Treaty of Shimonoseki Japan seized them together with Taiwan; under the Cairo Declaration and the Potsdam Proclamation they should have been returned to China with Taiwan. After the war US forces occupied the Ryukyus, and the Diaoyu Islands came under their control (from 1948 Huangwei Yu was a US bombing range). On 29 February 1952 and 25 December 1953 Ordinance No. 68 and Proclamation No. 27 of the United States Civil Administration of the Ryukyu Islands arbitrarily enlarged the area under trusteeship to include the Diaoyu Islands."
+ },
  "美国": {
   "n": "United States",
   "note": "Capital: Washington\nIn Asia and the Pacific: bought Alaska in 1867, the western Aleutian Islands reaching to just east of Kamchatka; acquired the Philippines and Guam after the Spanish–American War of 1898, and annexed Hawaii in the same year. Put forward the “Open Door” policy towards China, took part in the intervention in Siberia in 1918–1920, and hosted the Washington Conference in 1921–1922. Declared war on Japan after the attack on Pearl Harbor in December 1941 and counter-attacked through the battles of Midway, Guadalcanal, Saipan, Leyte Gulf, Iwo Jima and Okinawa, dropping atomic bombs on Hiroshima and Nagasaki in August 1945. After the war it occupied Japan alone under MacArthur and ruled the Ryukyu Islands, the Bonin Islands and southern Korea directly; in June 1950 it intervened militarily in the Korean civil war, assembling the so-called “UN Command” forces, and sent the Seventh Fleet to intrude into the Taiwan Strait. In September 1951 it signed the one-sided San Francisco Peace Treaty with Japan and the Japan–US Security Treaty, under which the Ryukyu and Bonin islands remained under US administration; it signed the Korean Armistice Agreement in July 1953 and the US–ROK Mutual Defense Treaty in October; in December 1954 it signed the so-called “Mutual Defense Treaty” with the Taiwan authorities."
@@ -927,7 +974,7 @@
  },
  "胶州湾": {
   "n": "Jiaozhou Bay",
-  "note": "In November 1897 Germany used the Juye Incident as a pretext to seize it by force, and in March of the following year forced the Qing government to sign a 99-year lease; Germany built Qingdao harbour and the Qingdao–Jinan Railway. In November 1914 Japanese and British forces took Qingdao and Japan took over; the Paris Peace Conference's transfer of it to Japan sparked the patriotic May Fourth Movement, and in December 1922 it was returned to China under the treaty concluded at the Washington Conference."
+  "note": "In November 1897 Germany used the Juye Incident as a pretext to seize it by force, and in March of the following year forced the Qing government to sign a 99-year lease (sovereignty remaining with China; hatched); Germany built Qingdao harbour and the Qingdao–Jinan Railway. In November 1914 Japanese and British forces took Qingdao and Japanese troops occupied it; the Paris Peace Conference's transfer of it to Japan sparked the patriotic May Fourth Movement, and in December 1922 it was returned to China under the treaty concluded at the Washington Conference."
  },
  "舟山防卫": {
   "n": "Zhoushan (KMT forces)",
@@ -952,6 +999,11 @@
  "英占区": {
   "n": "Allied-occupied area",
   "note": "Key points occupied, mainly by British troops, around the time of the Ottoman defeat: the Gallipoli beachheads (1915), both shores of the Dardanelles (1918–1923), İzmit (1920–1921), Marash, Aintab and Urfa (1919) and Batum (1918–1920); in 1945–1947 British forces held the Dodecanese under caretaker administration."
+ },
+ "英占滇缅北段": {
+  "n": "Northern Yunnan–Burma frontier (British occupation)",
+  "s": "Northern frontier (British)",
+  "note": "The undemarcated northern Yunnan–Burma frontier occupied by Britain. Between the end of 1910 and early 1911 British troops occupied Pianma and took control of Gulang and Gangfang; in April 1911 a British note acknowledged that Pianma, Gulang and Gangfang belonged to China, but the troops stayed. In 1914 Britain built a fort at Hkamti Long (Putao), named Fort Hertz in 1925, and in 1926–1927 it invaded Jiangxinpo; the Chinese government protested in 1929. After Burmese independence in 1948 the area came under Burmese administration; the Sino-Burmese Boundary Treaty of 1960 returned Pianma, Gulang and Gangfang to China and assigned the rest to Burma."
  },
  "英国": {
   "n": "Britain",
@@ -1222,7 +1274,7 @@
  },
  "香港": {
   "n": "Hong Kong",
-  "note": "In 1842 the Qing government was forced to sign the Treaty of Nanjing, ceding Hong Kong Island; the Convention of Beijing of 1860 ceded the southern tip of the Kowloon Peninsula, and in 1898 Britain forcibly leased the New Territories for 99 years. Britain's entrepôt and naval base in the Far East. In 1925–1926 the CPC led the Guangzhou–Hong Kong Strike; on 25 December 1941 Governor Young surrendered to the Japanese army, and Hong Kong remained under Japanese occupation for three years and eight months until British forces returned on 30 August 1945."
+  "note": "In 1842 the Qing government was forced to sign the Treaty of Nanjing, ceding Hong Kong Island, and the Convention of Beijing of 1860 ceded the southern tip of the Kowloon Peninsula (south of Boundary Street); the New Territories, forcibly leased in 1898, are shown separately. Britain's entrepôt and naval base in the Far East. In 1925–1926 the CPC led the Guangzhou–Hong Kong Strike; on 25 December 1941 Governor Mark Young surrendered to the Japanese army, and Hong Kong fell and entered three years and eight months of Japanese occupation; British forces returned on 30 August 1945."
  },
  "马仲英部": {
   "n": "New 36th Division (Ma Zhongying)",

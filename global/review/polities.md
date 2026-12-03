@@ -43,9 +43,11 @@
 | 荷兰 | 元明 Dutch Republic；清 Dutch Republic；民国 Netherlands |
 | 大越 | 唐宋 Annan；宋元 Đại Việt (Jiaozhi)；元明 Đại Việt (Jiaozhi)；清 Đại Việt (Jiaozhi) |
 | 也门 | 清 Yemen (Qasimid Imamate)；民国 Yemen |
+| 尼泊尔 | 清 Gorkha；民国 Nepal |
 | 马斯喀特和阿曼 | 清 Oman；民国 Muscat and Oman |
 | 西藏地方政府（噶厦） | 清 Tibet；民国 Local Government of Xizang (Kashag) |
 | 阿富汗 | 清 Afghanistan (Durrani Empire)；民国 Afghanistan |
+| 伊朗（波斯） | 清 Qajar dynasty；民国 Iran (Persia) |
 | 沙特（内志） | 清 Saudis (Emirate of Diriyah)；民国 Saudi State (Nejd) |
 | 埃及 | 清 Egypt (Muhammad Ali)；民国 Egypt |
 | 奥斯曼帝国 | 元明 Ottomans；清 Ottomans；民国 Ottoman Empire |

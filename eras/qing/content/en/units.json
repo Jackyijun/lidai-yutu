@@ -144,7 +144,7 @@
  "滇西南": {
   "n": "Pacification Commissions of Southwest Yunnan",
   "s": "Southwest Yunnan commissions",
-  "note": "Cheli, Menglian, Gengma, Mengding, Nandian, Ganya, Longchuan and the other pacification commissions and pacification superintendencies of southwestern Yunnan were loose-rein native chieftaincies under the Ming. After the Qing army took Yongchang and Tengyue in 1659 they submitted to the Qing, their chieftains keeping their hereditary offices; some of them, such as Cheli and Menglian, also paid tribute to Burma at the same time, and the hatching shows that nominal allegiance and actual control did not coincide. The Sino-British convention on the Yunnan–Burma boundary and trade of 1894 and the supplementary articles of 1897 to the Burma convention fixed the China–Burma border south of Jiangao Mountain: Namkham was \"perpetually leased\" to Britain, and Kokang was ceded to Burma (British India); the annex to the Sino-French supplementary boundary convention of 1895 ceded Mengwu and Wude to French Laos. On the map, from 1842 the undemarcated border zone north of Jiangao Mountain (25°35′ N), with Pianma, Jiangxinpo, Hkamti and Hukawng, is also drawn here."
+  "note": "Cheli, Menglian, Gengma, Mengding, Nandian, Ganya, Longchuan and the other pacification commissions and pacification superintendencies of southwestern Yunnan were loose-rein native chieftaincies under the Ming. After the Qing army took Yongchang and Tengyue in 1659 they submitted to the Qing, their chieftains keeping their hereditary offices; some of them, such as Cheli and Menglian, also paid tribute to Burma at the same time, and the hatching shows that nominal allegiance and actual control did not coincide. The Sino-British convention on the Yunnan–Burma boundary and trade of 1894 and the supplementary articles of 1897 to the Burma convention fixed the China–Burma border south of Jiangao Mountain: the Namwan Assigned Tract was \"perpetually leased\" to Britain, and Kokang was ceded to Burma (British India); the annex to the Sino-French supplementary boundary convention of 1895 ceded Mengwu and Wude to French Laos. On the map, from 1842 the undemarcated border zone north of Jiangao Mountain (25°35′ N), with Pianma, Jiangxinpo and Hkamti, is also drawn here."
  },
  "清": {
   "n": "Qing",
@@ -689,7 +689,7 @@
  },
  "香港": {
   "n": "Hong Kong",
-  "note": "British forces occupied Hong Kong Island in January 1841, and it was ceded to Britain by the Treaty of Nanjing in 1842; the Convention of Beijing of 1860 ceded the southern tip of the Kowloon Peninsula, and in 1898 the Convention for the Extension of Hong Kong Territory leased the New Territories south of the Shenzhen River for ninety-nine years."
+  "note": "British forces occupied Hong Kong Island in January 1841, and it was ceded to Britain by the Treaty of Nanjing in 1842; the Convention of Beijing of 1860 ceded the southern tip of the Kowloon Peninsula (south of Boundary Street). The New Territories, leased in 1898, are shown separately."
  },
  "英占舟山": {
   "n": "Zhoushan (British occupation)",
@@ -702,19 +702,19 @@
  },
  "胶州湾": {
   "n": "Jiaozhou Bay",
-  "note": "In November 1897 Germany, using the Juye Incident as a pretext, sent troops to occupy Jiaozhou Bay, and in March 1898 the Sino-German Jiao'ao lease treaty leased it for ninety-nine years. Germany made Qingdao a naval port and obtained the right to build the Qingdao–Jinan Railway."
+  "note": "In November 1897 Germany, using the Juye Incident as a pretext, sent troops to occupy Jiaozhou Bay, and in March 1898 the Sino-German Jiao'ao Lease Treaty leased it for ninety-nine years. Germany made Qingdao a naval port and obtained the right to build the Qingdao–Jinan Railway. As a leased territory it remained under Chinese sovereignty (hatched)."
  },
  "威海卫": {
   "n": "Weihaiwei",
-  "note": "Base of the Beiyang Fleet. Japanese forces took it in February 1895 and held it as security for the indemnity under the Treaty of Shimonoseki (hatched), withdrawing in May 1898; in July of that year Britain leased it, for the same term as the Russian lease of Port Arthur."
+  "note": "Base of the Beiyang Fleet. Japanese forces took it in February 1895 and held it as security for the indemnity under the Treaty of Shimonoseki (hatched), withdrawing in May 1898; in July of that year Britain leased it, for the same term as the Russian lease of Port Arthur. As a leased territory it remained under Chinese sovereignty (hatched)."
  },
  "关东州": {
   "n": "Kwantung Leased Territory",
-  "note": "Port Arthur (Lüshun) and Dalny (Dalian), at the southern tip of the Liaodong Peninsula. Russia leased them in 1898 for twenty-five years and built the South Manchuria branch line; after the Russo-Japanese War they passed to Japan under the Treaty of Portsmouth of 1905, becoming the Kwantung Leased Territory, and the Government-General of Kwantung was set up."
+  "note": "Port Arthur (Lüshun) and Dalny (Dalian), at the southern tip of the Liaodong Peninsula. Russia leased them in 1898 for twenty-five years and built the southern branch of the Chinese Eastern Railway; after the Russo-Japanese War they passed to Japan under the Treaty of Portsmouth of 1905, becoming the Kwantung Leased Territory, and the Government-General of Kwantung was set up. As a leased territory it remained under Chinese sovereignty (hatched)."
  },
  "广州湾": {
   "n": "Guangzhouwan",
-  "note": "Guangzhouwan, on the east coast of the Leizhou Peninsula. French troops landed in April 1898, and in November 1899 the Sino-French Guangzhouwan lease convention leased it for ninety-nine years; it was attached to French Indochina."
+  "note": "Guangzhouwan, on the east coast of the Leizhou Peninsula. French troops landed in April 1898, and in November 1899 the Sino-French Guangzhouwan Lease Convention leased it for ninety-nine years; it was attached to French Indochina. As a leased territory it remained under Chinese sovereignty (hatched)."
  },
  "八国联军": {
   "n": "Eight-Nation Alliance occupation zone",
@@ -800,7 +800,7 @@
  },
  "掸邦": {
   "n": "Shan States",
-  "note": "The Shan chieftaincies of eastern Burma, which had acknowledged the Konbaung dynasty as overlord. After the fall of Konbaung in 1885 they were independent for a time; between 1887 and 1890 they submitted to Britain one after another, keeping self-rule under their chieftains as British vassals (hatched). Under the Sino-British supplementary articles of 1897 to the Burma convention, Namkham passed to Britain on \"perpetual lease\"."
+  "note": "The Shan chieftaincies of eastern Burma, which had acknowledged the Konbaung dynasty as overlord. After the fall of Konbaung in 1885 they were independent for a time; between 1887 and 1890 they submitted to Britain one after another, keeping self-rule under their chieftains as British vassals (hatched). Under the Sino-British supplementary articles of 1897 to the Burma convention, the Namwan Assigned Tract near Namhkam passed to Britain on \"perpetual lease\"."
  },
  "海峡殖民地": {
   "n": "Straits Settlements",
@@ -924,9 +924,9 @@
   "note": "The Pamirs west of the Sarikol Range, which under the Qing belonged to Kashgar in Xinjiang. Russian troops entered in 1891–1892, seized more than 20,000 square kilometers west of the Sarikol Range and built the Pamirsky Post (today's Murghob); in 1895 Britain and Russia partitioned the Pamirs between themselves, which the Qing government never recognized."
  },
  "南坎": {
-  "n": "Namkham (perpetual British lease)",
-  "s": "Namkham",
-  "note": "The Mengmao Triangle (the area around Namkham), south of the Ruili River and north of the Nanwan River. The Sino-British supplementary articles of 1897 to the Burma convention provided that Britain would hold this area on \"perpetual lease\", with China retaining sovereignty; the Sino-Burmese Boundary Treaty of 1960 assigned it to Burma, and in return Burma gave back to China Pianma, Gulang and Gangfang and the tribal areas of Banhong and Banlao."
+  "n": "Namwan Assigned Tract (perpetual British lease)",
+  "s": "Namwan Tract",
+  "note": "The Namwan Assigned Tract (the Mengmao Triangle), north of the Shweli River and west of the Namwan River, about 220 square kilometers, originally belonging to the Mengmao native chieftain; the town of Namhkam, on the south bank of the Shweli, lies outside it. The Sino-British supplementary articles of 1897 to the Burma convention placed it under a British \"perpetual lease\": China kept sovereignty but could exercise no jurisdiction, and Britain ran the Bhamo–Namhkam road across it. The Sino-Burmese Boundary Treaty of 1960 transferred it to Burma in exchange for Banhong and Banlao."
  },
  "法占尖竹汶": {
   "n": "Chanthaburi (French occupation)",
@@ -959,5 +959,21 @@
  "塔什干": {
   "n": "Tashkent",
   "note": "Tashkent on the middle Syr Darya and the cities to its north, Sayram (Isfijab) and Talas. After the fall of the Dzungars, Tashkent was divided among the khojas of its quarters (in 1758 Turzhan sent envoys to declare himself a vassal of the Qing); around it lay the clans of the Senior Horde, and Turkistan was the seat of the khan of the Middle Horde. From 1784 Yunus Khoja united Tashkent; around 1798 he subdued the nearby clans of the Senior Horde, and in 1799 he took Turkistan (which returned to the khan of the Middle Horde around 1805). Kokand annexed Tashkent in 1809 (some say 1808), and the Turkistan cities by about 1815. On the map it lies outside the Qing boundary in 1759–1804 and, like Kokand, is drawn as an independent state that had declared itself a vassal of the Qing."
+ },
+ "新界": {
+  "n": "New Territories",
+  "note": "In June 1898 Britain forced the Qing court to sign the Convention for the Extension of Hong Kong Territory, leasing the Kowloon Peninsula north of Boundary Street up to the Shenzhen River and the nearby islands (including Lantau) for ninety-nine years, with sovereignty remaining with China (hatched). British forces took over in April 1899 against armed resistance from the villagers of the New Territories, and in May drove the Qing garrison out of the Kowloon Walled City."
+ },
+ "意大利": {
+  "n": "Italy",
+  "note": "One of the Eight-Nation Alliance. This map covers only the Italian Concession in Tianjin (from 1902)."
+ },
+ "奥匈": {
+  "n": "Austria-Hungary",
+  "note": "One of the Eight-Nation Alliance. This map covers only the Austro-Hungarian Concession in Tianjin (from 1902)."
+ },
+ "比利时": {
+  "n": "Belgium",
+  "note": "Belgian capital built the Beijing–Hankou Railway (opened 1906). This map covers only the Belgian Concession in Tianjin (from 1902)."
  }
 }

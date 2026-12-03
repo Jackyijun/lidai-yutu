@@ -590,7 +590,9 @@ def build_places(B, dec):
         if rec is None:
             sys.exit(f"[places.alias] {old}：没有引用 {ref} 的地点")
         if old in by_id:
-            sys.exit(f"[places.alias] {old} 仍是现有地点的 ID，不必另记")
+            if by_id[old] is rec:
+                sys.exit(f"[places.alias] {old} 仍是这一地点的 ID，删去这一条")
+            sys.exit(f"[places.alias] {old} 已被另一处地点占用：给那一处在 [places.id] 另定 ID，别删这一条")
         rec.setdefault("alias", []).append(old)
     places.sort(key=lambda r: (r["lon"], r["lat"], r["id"]))
     return places, review, cands, corrections
@@ -598,7 +600,8 @@ def build_places(B, dec):
 
 def published_ids(places, polities, physical):
     """已发布的全局 ID 不改（FORMAT.md）：与 git HEAD 里的三张全局表比，丢了的 ID 报出来停下。
-    改名的在 decisions.toml 的 [places.id]、[polities.id]、[physical.id] 钉回；两组连成一处的地点记进 [places.alias]"""
+    自动取名变了的在 decisions.toml 的 [places.id]、[polities.id]、[physical.id] 钉回；两组连成一处、或有意改了名字时丢掉的 ID
+    记进 [places.alias]、[polities.alias]。已发布的别名同样不能丢；政权的 ID 与别名还须仍指原来那一个政权（与 HEAD 的引用相交）"""
     import subprocess
     lost = []
     for name, rows in (("places", places), ("polities", polities), ("physical", physical)):
@@ -607,9 +610,17 @@ def published_ids(places, polities, physical):
         except (OSError, subprocess.CalledProcessError):
             return                        # 不在 git 仓库里（或还没有发布过）：不核对
         now = {r["id"] for r in rows} | {a for r in rows for a in r.get("alias", [])}
-        lost += [f"{name}:{json.loads(l)['id']}" for l in old.splitlines() if l.strip() and json.loads(l)["id"] not in now]
+        olds = [json.loads(l) for l in old.splitlines() if l.strip()]
+        lost += [f"{name}:{x}" for o in olds for x in (o["id"], *o.get("alias", [])) if x not in now]   # 已发布的别名也不能丢
+        if name == "polities":            # 已发布的 ID、别名现在须仍指那一个政权（与 HEAD 的引用相交，元明清第 6 批）
+            holder = {x: r for r in rows for x in (r["id"], *r.get("alias", []))}
+            moved = [f"{x}（原 {'、'.join(o['refs'])}，现 {'、'.join(holder[x]['refs'])}）" for o in olds
+                     for x in (o["id"], *o.get("alias", [])) if x in holder and not set(o["refs"]) & set(holder[x]["refs"])]
+            if moved:
+                sys.exit("已发布的政权 ID 现在指到了别的政权（[polities.alias] 写错了引用，或 ID 被另一组占用：给那一组在 [polities.id] 另定 ID）："
+                         + "；".join(moved))
     if lost:
-        sys.exit("已发布的全局 ID 丢了（钉回或记进 [places.alias]，见 core/v1/FORMAT.md）：" + "、".join(lost))
+        sys.exit("已发布的全局 ID 丢了（钉回或记进 [places.alias]、[polities.alias]，见 core/v1/FORMAT.md）：" + "、".join(lost))
 
 
 # ---------------------------------------------------------------- 政权
@@ -659,6 +670,10 @@ def build_polities(B, dec):
                     uf.union(a, b_)
                 elif first["en"] and first["en"] == second["en"] and first["kind"] == second["kind"] == "state":
                     flagged.append((first, second, gap))
+    bad = [r for g in dec.get("polities", {}).get("merge", []) for r in g if r not in refs_all]
+    short = [g for g in dec.get("polities", {}).get("merge", []) if len(set(g)) < 2]
+    if bad or short:
+        sys.exit("decisions.toml [polities] merge：" + ("这些引用不存在：" + "、".join(bad) if bad else "") + (f"；不足两条的组：{short}" if short else ""))
     for group in dec.get("polities", {}).get("merge", []):
         ids = [i for i, c in enumerate(cands) if c["ref"] in group]
         for a in ids[1:]:
@@ -703,6 +718,8 @@ def build_polities(B, dec):
                "colors": {c["era"]: pcol.get(pid, c["color"]) for c in cs}}
         if ens:
             rec["en"] = ens.most_common(1)[0][0]
+        if pid in dec.get("polities", {}).get("en", {}):      # 名字不同的政权连成一处时，全局表的英文钉住（[polities.en]，元明清第 6 批）
+            rec["en"] = dec["polities"]["en"][pid]
         if len({c["n"] for c in cs}) > 1:
             rec["names"] = sorted({c["n"] for c in cs})
         if len({c["kind"] for c in cs}) > 1:
@@ -714,9 +731,23 @@ def build_polities(B, dec):
         if len(ens) > 1:
             en_review.append((pid, cs))
     dup_check(out, "政权", "polities")
+    # 两个已发布的政权连成一处时丢掉的 ID（[polities.alias]，元明清第 6 批）：记进那一组的 alias，页面深链接照旧认得（core/web/assemble.py）
+    by_pid = {r["id"]: r for r in out}
+    for old, ref in dec.get("polities", {}).get("alias", {}).items():
+        rec = next((r for r in out if ref in r["refs"]), None)
+        if rec is None:
+            sys.exit(f"[polities.alias] {old}：没有引用 {ref} 的政权")
+        if old in by_pid:
+            if by_pid[old] is rec:
+                sys.exit(f"[polities.alias] {old} 仍是这一政权的 ID，删去这一条")
+            sys.exit(f"[polities.alias] {old} 已被 {'、'.join(by_pid[old]['refs'])} 占用：给那一组在 [polities.id] 另定 ID，别删这一条")
+        rec.setdefault("alias", []).append(old)
     stale = sorted(set(pcol) - {r["id"] for r in out})
     if stale:
         sys.exit(f"global/palette.toml 里这些全局 ID 已不存在：{'、'.join(stale)}")
+    stale = sorted(set(dec.get("polities", {}).get("en", {})) - set(by_pid))
+    if stale:
+        sys.exit(f"decisions.toml [polities.en] 里这些全局 ID 已不存在：{'、'.join(stale)}")
     out.sort(key=lambda r: (ERAS.index(r["eras"][0]), r["id"]))
     return out, flagged, colors_review, en_review, cands
 

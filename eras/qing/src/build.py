@@ -299,9 +299,11 @@ YM_STATE = dict(own=ym_own,
 
 # 1910 年 8 月衔接节点：与民国卷首节点共用、以民国卷为准（global/junctions.toml）。标题、概述照民国卷（@ 行两栏写“=”）；
 # 1842 年起的点都是民国卷的点（content/late.txt），各点所属政权须与民国卷首节点相同（清的省与藩部由本卷细分；
-# 伊朗、尼泊尔本卷沿用清前期的键恺加、廓尔喀，见 J2_SAME）。疆域由 core/v1 生成 v1 时在民国卷的推算范围内照搬民国卷的
+# 两卷键不同的同一政权按 global/decisions.toml [polities] merge 算作相同，如恺加 = 伊朗、廓尔喀 = 尼泊尔，元明清第 6 批）。疆域由 core/v1 生成 v1 时在民国卷的推算范围内照搬民国卷的
 J2 = (1910, 8)
-J2_SAME = {"恺加": "伊朗", "廓尔喀": "尼泊尔"}
+sys.path.insert(0, str(C.REPO / "core" / "v1"))
+import same as _same                                   # global/decisions.toml [polities] merge：本卷键 → {民国卷键}
+J2_SAME = _same.cross_keys("qing", C.MINGUO.name)
 MG_SRC = json.load(open(C.MINGUO / "source.json", encoding="utf8"))
 MG_FIRST = MG_SRC["geo"]["snaps"][0]
 if (MG_FIRST["y"], MG_FIRST.get("m")) != J2:
@@ -409,9 +411,10 @@ _bad = []
 for s in LATE + [EBY[q] for q in CONT.values()]:
     mi = s.get("mg") or next(m for m, q in CONT.items() if q == s["id"])
     u = _st["own"].get(s["id"]) if live(s, SNAPS[-1]) else None
-    qp = J2_SAME.get(pol_of(_st, u), pol_of(_st, u)) if u else None
+    qp = pol_of(_st, u) if u else None
     mu = _mown.get(mi)
-    if qp != (_mpol.get(mu) if mu else None):
+    mp = _mpol.get(mu) if mu else None
+    if qp != mp and mp not in J2_SAME.get(qp, ()):
         _bad.append(f"{s['id']}（本卷 {u}/{qp}，民国卷 {mu}/{_mpol.get(mu) if mu else None}）")
 if _bad:
     raise SystemExit(f"{J2[0]} 年 {J2[1]} 月衔接节点各点所属政权与民国卷首节点不同：" + "；".join(_bad[:20]))

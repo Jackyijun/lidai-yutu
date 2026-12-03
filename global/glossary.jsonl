@@ -600,6 +600,7 @@
 {"id":"马杜赖","kind":"place","zh":"马杜赖（苏丹国）","en":"Madurai (Sultanate)"}
 {"id":"瓜廖尔","kind":"place","zh":"瓜廖尔","en":"Gwalior"}
 {"id":"皮山","kind":"place","zh":"皮山","en":"Pishan"}
+{"id":"卡拉科尔","kind":"place","zh":"卡拉科尔","en":"Karakol"}
 {"id":"戈尔康达","kind":"place","zh":"戈尔康达","en":"Golconda"}
 {"id":"赤谷","kind":"place","zh":"赤谷城","en":"Chigu"}
 {"id":"赤谷","kind":"place","zh":"赤谷","en":"Chigu"}
@@ -896,6 +897,7 @@
 {"id":"丹那沙林","kind":"place","zh":"丹老","en":"Mergui"}
 {"id":"丹那沙林","kind":"place","zh":"丹那沙林","en":"Tenasserim"}
 {"id":"博南","kind":"place","zh":"博南","en":"Bonan"}
+{"id":"片马","kind":"place","zh":"片马","en":"Pianma"}
 {"id":"棉兰","kind":"place","zh":"棉兰","en":"Medan"}
 {"id":"龙陵","kind":"place","zh":"龙陵","en":"Longling"}
 {"id":"实武牙","kind":"place","zh":"实武牙","en":"Sibolga"}
@@ -4678,6 +4680,8 @@
 {"id":"交趾支那（南圻）","kind":"polity","zh":"交趾支那（南圻）","en":"Cochinchina (Nam Kỳ)"}
 {"id":"伊朗北部（俄、苏军占领）","kind":"polity","zh":"伊朗北部（俄军占领）","en":"Northern Iran (Russian occupation)"}
 {"id":"伊朗北部（俄、苏军占领）","kind":"polity","zh":"伊朗北部（俄、苏军占领）","en":"Northern Iran (Russian and Soviet occupation)"}
+{"id":"伊朗（波斯）","kind":"polity","zh":"恺加王朝","en":"Qajar dynasty"}
+{"id":"伊朗（波斯）","kind":"polity","zh":"伊朗（波斯）","en":"Iran (Persia)"}
 {"id":"伊犁（俄国占领）","kind":"polity","zh":"伊犁（俄国占领）","en":"Ili (Russian occupation)"}
 {"id":"俄属突厥斯坦（乌兹别克）","kind":"polity","zh":"俄属突厥斯坦（乌兹别克）","en":"Russian Turkestan (Uzbek)"}
 {"id":"信德（塔尔普尔）","kind":"polity","zh":"信德（塔尔普尔）","en":"Sindh (Talpurs)"}
@@ -4685,7 +4689,6 @@
 {"id":"兰芳公司","kind":"polity","zh":"兰芳公司","en":"Lanfang Kongsi"}
 {"id":"关东州","kind":"polity","zh":"关东州","en":"Kwantung Leased Territory"}
 {"id":"关岛","kind":"polity","zh":"关岛","en":"Guam"}
-{"id":"南坎（英国永租）","kind":"polity","zh":"南坎（英国永租）","en":"Namkham (perpetual British lease)"}
 {"id":"占巴塞","kind":"polity","zh":"占巴塞","en":"Champasak"}
 {"id":"卡塔尔","kind":"polity","zh":"卡塔尔","en":"Qatar"}
 {"id":"卡拉特汗国","kind":"polity","zh":"卡拉特汗国","en":"Khanate of Kalat"}
@@ -4716,6 +4719,7 @@
 {"id":"大成国","kind":"polity","zh":"大成国","en":"Dacheng Kingdom"}
 {"id":"大理（杜文秀）","kind":"polity","zh":"大理（杜文秀）","en":"Dali (Du Wenxiu)"}
 {"id":"太平天国","kind":"polity","zh":"太平天国","en":"Taiping Heavenly Kingdom"}
+{"id":"奥匈帝国","kind":"polity","zh":"奥匈帝国","en":"Austria-Hungary"}
 {"id":"奥德","kind":"polity","zh":"奥德","en":"Awadh"}
 {"id":"威克岛","kind":"polity","zh":"威克岛","en":"Wake Island"}
 {"id":"威海卫","kind":"polity","zh":"威海卫","en":"Weihaiwei"}
@@ -4723,6 +4727,8 @@
 {"id":"安徽","kind":"polity","zh":"安徽","en":"Anhui Province"}
 {"id":"安达曼与尼科巴群岛","kind":"polity","zh":"安达曼与尼科巴群岛","en":"Andaman and Nicobar Islands"}
 {"id":"尖竹汶（法军占领）","kind":"polity","zh":"尖竹汶（法军占领）","en":"Chanthaburi (French occupation)"}
+{"id":"尼泊尔","kind":"polity","zh":"廓尔喀","en":"Gorkha"}
+{"id":"尼泊尔","kind":"polity","zh":"尼泊尔","en":"Nepal"}
 {"id":"川边","kind":"polity","zh":"川边","en":"Sichuan Frontier"}
 {"id":"巴厘诸国","kind":"polity","zh":"巴厘诸国","en":"Balinese kingdoms"}
 {"id":"巴布亚（澳属）","kind":"polity","zh":"巴布亚（澳属）","en":"Papua (Australian)"}
@@ -4732,13 +4738,13 @@
 {"id":"帕米尔（俄国强占）","kind":"polity","zh":"帕米尔（俄国强占）","en":"Pamirs (seized by Russia)"}
 {"id":"广州湾","kind":"polity","zh":"广州湾","en":"Guangzhouwan"}
 {"id":"庙街（俄国强占）","kind":"polity","zh":"庙街（俄国强占）","en":"Nikolayevsk (seized by Russia)"}
-{"id":"廓尔喀","kind":"polity","zh":"廓尔喀","en":"Gorkha"}
 {"id":"德国","kind":"polity","zh":"德国","en":"Germany"}
 {"id":"德属新几内亚","kind":"polity","zh":"德属新几内亚","en":"German New Guinea"}
-{"id":"恺加王朝","kind":"polity","zh":"恺加王朝","en":"Qajar dynasty"}
+{"id":"意大利","kind":"polity","zh":"意大利","en":"Italy"}
 {"id":"拉其普特诸邦","kind":"polity","zh":"拉其普特诸邦","en":"Rajput states"}
 {"id":"捻军","kind":"polity","zh":"捻军","en":"Nian"}
 {"id":"掸邦","kind":"polity","zh":"掸邦","en":"Shan States"}
+{"id":"新界","kind":"polity","zh":"新界","en":"New Territories"}
 {"id":"新疆","kind":"polity","zh":"新疆","en":"Xinjiang"}
 {"id":"新疆各地回民政权","kind":"polity","zh":"新疆各地回民政权","en":"Muslim regimes of Xinjiang"}
 {"id":"日惹","kind":"polity","zh":"日惹","en":"Yogyakarta"}
@@ -4750,6 +4756,7 @@
 {"id":"查谟和克什米尔","kind":"polity","zh":"查谟和克什米尔","en":"Jammu and Kashmir"}
 {"id":"桦太","kind":"polity","zh":"桦太","en":"Karafuto"}
 {"id":"森美兰","kind":"polity","zh":"森美兰","en":"Negeri Sembilan"}
+{"id":"比利时","kind":"polity","zh":"比利时","en":"Belgium"}
 {"id":"江东六十四屯（俄国强占）","kind":"polity","zh":"江东六十四屯（俄国强占）","en":"Sixty-Four Villages East of the River (seized by Russia)"}
 {"id":"沙捞越（布鲁克王朝）","kind":"polity","zh":"沙捞越（布鲁克王朝）","en":"Sarawak (Brooke Raj)"}
 {"id":"沙特（内志）","kind":"polity","zh":"沙特（德拉伊耶酋长国）","en":"Saudis (Emirate of Diriyah)"}
@@ -4762,6 +4769,7 @@
 {"id":"湖南（清）","kind":"polity","zh":"湖南","en":"Hunan Province"}
 {"id":"澳大利亚","kind":"polity","zh":"澳大利亚","en":"Australia"}
 {"id":"特鲁西尔诸国","kind":"polity","zh":"特鲁西尔诸国","en":"Trucial States"}
+{"id":"猛卯三角地（英国永租）","kind":"polity","zh":"猛卯三角地（英国永租）","en":"Namwan Assigned Tract (perpetual British lease)"}
 {"id":"王辅臣","kind":"polity","zh":"王辅臣","en":"Wang Fuchen"}
 {"id":"琅勃拉邦","kind":"polity","zh":"琅勃拉邦","en":"Luang Prabang"}
 {"id":"甘肃（清）","kind":"polity","zh":"甘肃","en":"Gansu Province"}
@@ -4841,7 +4849,6 @@
 {"id":"以色列","kind":"polity","zh":"以色列","en":"Israel"}
 {"id":"伊拉克","kind":"polity","zh":"伊拉克","en":"Iraq"}
 {"id":"伊朗南部（英军占领）","kind":"polity","zh":"伊朗南部（英军占领）","en":"Southern Iran (British occupation)"}
-{"id":"伊朗（波斯）","kind":"polity","zh":"伊朗（波斯）","en":"Iran (Persia)"}
 {"id":"伊沙拉（自由老挝）","kind":"polity","zh":"伊沙拉（自由老挝）","en":"Lao Issara (Free Laos)"}
 {"id":"伪兴安省","kind":"polity","zh":"伪兴安省","en":"Puppet Xing'an Province"}
 {"id":"伪冀东防共自治政府","kind":"polity","zh":"伪冀东防共自治政府","en":"Puppet East Hebei Anti-Communist Autonomous Government"}
@@ -4868,6 +4875,7 @@
 {"id":"华中根据地","kind":"polity","zh":"华中根据地","en":"Central China Base Area"}
 {"id":"华北解放区","kind":"polity","zh":"华北解放区","en":"North China Liberated Area"}
 {"id":"协约国占领区","kind":"polity","zh":"协约国占领区","en":"Allied-occupied area"}
+{"id":"南沙（法国侵占）","kind":"polity","zh":"南沙（法国侵占）","en":"Nansha Islands (French occupation)"}
 {"id":"南洋群岛","kind":"polity","zh":"南洋群岛","en":"South Seas Mandate"}
 {"id":"印度","kind":"polity","zh":"印度","en":"India"}
 {"id":"印度尼西亚共和国","kind":"polity","zh":"印度尼西亚共和国","en":"Republic of Indonesia"}
@@ -4908,7 +4916,6 @@
 {"id":"察哈尔民众抗日同盟军（冯玉祥）","kind":"polity","zh":"察哈尔民众抗日同盟军（冯玉祥）","en":"Chahar People's Anti-Japanese Allied Army (Feng Yuxiang)"}
 {"id":"小巽他群岛","kind":"polity","zh":"小巽他群岛","en":"Lesser Sunda Islands"}
 {"id":"小笠原群岛（美军）","kind":"polity","zh":"小笠原群岛（美军）","en":"Bonin Islands (US forces)"}
-{"id":"尼泊尔","kind":"polity","zh":"尼泊尔","en":"Nepal"}
 {"id":"山东军政府（烟台）","kind":"polity","zh":"山东军政府（烟台）","en":"Shandong Military Government (Yantai)"}
 {"id":"山东根据地","kind":"polity","zh":"山东根据地","en":"Shandong Base Area"}
 {"id":"山东（韩复榘）","kind":"polity","zh":"山东（韩复榘）","en":"Shandong (Han Fuju)"}
@@ -4934,7 +4941,6 @@
 {"id":"库尔德斯坦王国（巴尔津吉）","kind":"polity","zh":"库尔德斯坦王国（巴尔津吉）","en":"Kingdom of Kurdistan (Barzanji)"}
 {"id":"建国粤军（许崇智）","kind":"polity","zh":"建国粤军（许崇智）","en":"Guangdong Army for National Construction (Xu Chongzhi)"}
 {"id":"德鲁兹山国","kind":"polity","zh":"德鲁兹山国","en":"Jabal Druze State"}
-{"id":"意大利","kind":"polity","zh":"意大利","en":"Italy"}
 {"id":"护国军","kind":"polity","zh":"护国军","en":"National Protection Army"}
 {"id":"护国第一军（蔡锷）","kind":"polity","zh":"护国第一军（蔡锷）","en":"First National Protection Army (Cai E)"}
 {"id":"拉杰普塔纳诸土邦","kind":"polity","zh":"拉杰普塔纳诸土邦","en":"Rajputana States"}
@@ -4986,6 +4992,8 @@
 {"id":"湘鄂赣苏区","kind":"polity","zh":"湘鄂赣苏区","en":"Hunan-Hubei-Jiangxi Soviet Area"}
 {"id":"滇桂军（杨希闵、刘震寰）","kind":"polity","zh":"滇桂军（杨希闵、刘震寰）","en":"Yunnan and Guangxi Armies (Yang Ximin, Liu Zhenhuan)"}
 {"id":"滇系","kind":"polity","zh":"滇系","en":"Yunnan Clique"}
+{"id":"滇缅北段未定界","kind":"polity","zh":"滇缅北段未定界","en":"Undemarcated northern Yunnan–Burma frontier"}
+{"id":"滇缅北段（英国侵占）","kind":"polity","zh":"滇缅北段（英国侵占）","en":"Northern Yunnan–Burma frontier (British occupation)"}
 {"id":"热河（姜桂题）","kind":"polity","zh":"热河（姜桂题）","en":"Rehe (Jiang Guiti)"}
 {"id":"爪哇（荷属东印度）","kind":"polity","zh":"爪哇（荷属东印度）","en":"Java (Dutch East Indies)"}
 {"id":"特拉凡哥尔与科钦","kind":"polity","zh":"特拉凡哥尔与科钦","en":"Travancore and Cochin"}
@@ -5029,6 +5037,7 @@
 {"id":"西南军政委员会","kind":"polity","zh":"西南军政委员会","en":"Southwest Military and Administrative Committee"}
 {"id":"西印度诸土邦（巴罗达、卡提阿瓦、卡奇）","kind":"polity","zh":"西印度诸土邦（巴罗达、卡提阿瓦、卡奇）","en":"Western India States (Baroda, Kathiawar, Cutch)"}
 {"id":"西昌（胡宗南残部）","kind":"polity","zh":"西昌（胡宗南残部）","en":"Xichang (remnants of Hu Zongnan's forces)"}
+{"id":"西沙（法国侵占）","kind":"polity","zh":"西沙（法国侵占）","en":"Xisha Islands (French occupation)"}
 {"id":"西里伯斯","kind":"polity","zh":"西里伯斯","en":"Celebes"}
 {"id":"西里西亚（法军占领）","kind":"polity","zh":"西里西亚（法军占领）","en":"Cilicia (French occupation)"}
 {"id":"讨袁军","kind":"polity","zh":"讨袁军","en":"Anti-Yuan Army"}
@@ -5042,6 +5051,7 @@
 {"id":"鄂豫边区","kind":"polity","zh":"鄂豫边区","en":"Hubei-Henan Border Region"}
 {"id":"鄂豫陕根据地（红二十五军）","kind":"polity","zh":"鄂豫陕根据地（红二十五军）","en":"Hubei-Henan-Shaanxi Base Area (Red 25th Army)"}
 {"id":"金门、马祖等岛（国民党军占据）","kind":"polity","zh":"金门、马祖等岛（国民党军占据）","en":"Kinmen, Matsu and other islands (held by KMT forces)"}
+{"id":"钓鱼岛（美军占据）","kind":"polity","zh":"钓鱼岛（美军占据）","en":"Diaoyu Islands (held by US forces)"}
 {"id":"镇嵩军（刘镇华）","kind":"polity","zh":"镇嵩军（刘镇华）","en":"Zhensong Army (Liu Zhenhua)"}
 {"id":"闽浙赣苏区","kind":"polity","zh":"闽浙赣苏区","en":"Fujian-Zhejiang-Jiangxi Soviet Area"}
 {"id":"阿塞拜疆","kind":"polity","zh":"阿塞拜疆","en":"Azerbaijan"}
