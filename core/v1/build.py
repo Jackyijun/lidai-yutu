@@ -101,6 +101,46 @@ def attach(slug, b, pl, po, ph, seats):
     return [m for m in missing if m]
 
 
+# 生成 v1 时读的入库文件：sha256 记进 meta.inputs，python run.py --check 重算比对，查出「source.json 等改了、v1 与页面没重出」
+GLOBAL_INPUTS = ("decisions.toml", "corrections.toml", "palette.toml", "junctions.toml",
+                 "places.jsonl", "polities.jsonl", "physical.jsonl", "glossary.jsonl")
+
+
+def input_files(slug):
+    """本卷 v1 所依据的入库文件（相对仓库根）：本卷的 source.json、engine.json、era.toml、short.tsv、content/seeds.txt（有才算），
+    以本卷之外一卷为准的衔接节点所照搬的那一卷的 source.json、engine.json、era.toml，页面上照某一卷改画的山川所取的那一卷的
+    source.json，global/ 的人工决定、改正、配色、衔接与全局表，大漠、沙地，以及生成 v1 的代码（core/v1/*.py、core/engine/data.py）。
+    条目文字、灭国表、页面设置、页面代码、晕渲与全球底图由 --check 直接比页面查得出，不在这里；底图（geodata/ne 等）同 engine.json
+    的指纹一样不算，改了要手动重建。宁可多报：era.toml 只改了 [web]、各卷 seeds.txt 只改了可达倍数，也会报 v1 过期"""
+    e = lambda s: [f"eras/{s}/{f}" for f in ("source.json", "engine.json", "era.toml")]
+    out = e(slug) + [f"eras/{slug}/{f}" for f in ("short.tsv", "content/seeds.txt") if (ROOT / "eras" / slug / f).exists()]
+    for j in load_toml(GLOBAL / "junctions.toml").get("junction", []):
+        if j.get("kind") == "shared" and slug in (j["from"], j["to"]) and j.get("owner") != slug:
+            out += e(j["owner"])
+    dec = load_toml(GLOBAL / "decisions.toml")
+    for pf in dec.get("physical", {}).get("prefer", {}).values():    # 页面上照某一卷改画的山川：线取那一卷的 source.json
+        if pf.get("page") and f"eras/{pf['era']}/source.json" not in out:
+            out.append(f"eras/{pf['era']}/source.json")
+    out += [f"global/{f}" for f in GLOBAL_INPUTS] + ["geodata/derived/damo.json", "geodata/derived/sands.json"]
+    out += sorted(f"core/v1/{p.name}" for p in (ROOT / "core" / "v1").glob("*.py")) + ["core/engine/data.py"]   # 生成 v1 的代码
+    return out
+
+
+def input_hashes(slug):
+    import hashlib
+    return {f: (hashlib.sha256((ROOT / f).read_bytes()).hexdigest()[:16] if (ROOT / f).exists() else None)
+            for f in input_files(slug)}
+
+
+def stale_inputs(slug, b):
+    """v1 数据包 b 生成以后改过的入库文件（相对路径列表）；b 没有 meta.inputs（本功能以前生成的）返回 None"""
+    old = b.get("meta", {}).get("inputs")
+    if old is None:
+        return None
+    cur = input_hashes(slug)
+    return [f for f in list(cur) + [f for f in old if f not in cur] if cur.get(f) != old.get(f)]
+
+
 def main():
     lenient = "--lenient" in sys.argv
     draft_colors = lenient or "--draft-colors" in sys.argv     # 缺色时先用占位灰（tools/palette.py 选色前要这一遍）
@@ -129,6 +169,7 @@ def main():
         if missing:
             probs.append(f"{len(missing)} 条在全局表里查不到（全局表过期？先运行 registry.py）：{'、'.join(missing[:5])}")
         b["meta"] = {k: meta[k] for k in ("volume", "title", "title_en", "short", "short_en", "years")}
+        b["meta"]["inputs"] = input_hashes(slug)
         c = overlay.apply_coords(slug, b, fixes.get("coords", []))
         eg = engine_geom.apply(slug, b, strict=not lenient)
         al = engine_geom.align_own(slug, b)

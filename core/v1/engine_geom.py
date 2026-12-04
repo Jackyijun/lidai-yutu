@@ -273,6 +273,8 @@ def merge_node(slug, b, mine, eng_mine, owner, theirs):
     if lost:
         R_in = R_in.difference(lost_u)
     trim = J.get("trim", False)
+    trim_keep = J.get("trim_keep", [])           # 写 trim 时照留的碎块：每块写一个落在里面的 [经, 纬]
+    kept_by = set()
     out = {}
     for u in sorted(set(A) | set(B), key=lambda x: (len(x), x)):
         inside = A.get(u, shapely.Polygon())
@@ -284,13 +286,21 @@ def merge_node(slug, b, mine, eng_mine, owner, theirs):
             # 衔接写了 trim = true 的：范围外与照搬来的部分不相连的碎块不要——对方在范围边上留白，本卷的这个单位越过范围线
             # 又冒出来的一截（秦汉卷 184 年日南郡越过汉末卷 14°N 的一条与洞里萨湖边的一小块、鲜卑越过 55°N 的一条）。
             # 落在对方对不上本卷单位的那几块里的（lost，那里照本卷画）照留；整个在对方范围以外、没有照搬部分的单位照画。
-            # 远处与照搬部分不相连的岛也一并不要：写 trim 的衔接要先看过有没有这样的岛
-            keep = [q for q in shapely.get_parts(polys(outside))
-                    if (not inside.is_empty and q.distance(inside) < TOUCH) or (lost_u is not None and q.intersects(lost_u))]
+            # 远处与照搬部分不相连的岛、隔海的领地也会一并去掉：写 trim 的衔接要先看过，该留的在 trim_keep 写一个落在那块里的
+            # 经纬度点（两晋卷 581 年波斯的阿曼），含这一点的碎块照留（2026-12 小修第 1 批起）
+            keep = []
+            for q in shapely.get_parts(polys(outside)):
+                hit = [k for k, (x, y) in enumerate(trim_keep) if q.contains(shapely.Point(x, y))]
+                kept_by.update(hit)
+                if (not inside.is_empty and q.distance(inside) < TOUCH) or (lost_u is not None and q.intersects(lost_u)) or hit:
+                    keep.append(q)
             outside = shapely.union_all(keep) if keep else shapely.Polygon()
         g = polys(inside.union(outside))
         if not g.is_empty:
             out[u] = (g, inside.area, outside.area)
+    miss = [trim_keep[k] for k in range(len(trim_keep)) if k not in kept_by] if trim else []
+    if miss:                                     # 写了照留却没有碎块含这一点：数据变了，这一项过期了
+        sys.exit(f"{slug}：global/junctions.toml 与{owner}的衔接 trim_keep 里的点 {miss} 不在任何会被去掉的碎块里，看过后改或删")
     return out, on, oe, ogid, split
 
 

@@ -69,7 +69,7 @@ v1 里所有时间都是**月序号** `t = 年 × 12 + (月 − 1)`。
 | `era` | 卷短名 |
 | `time` | `year` 或 `month`（隋唐、民国、秦汉按月） |
 | `first` | 打开页面时停在哪个节点（月序号） |
-| `meta` | 取自 `era.toml`：卷次、图名、短名、起止年 |
+| `meta` | 取自 `era.toml`：卷次、图名、短名、起止年；`inputs` 记生成这份 v1 时所依据的入库文件的 sha256 前 16 位（`core/v1/build.py` 的 `input_files`），`python run.py --check` 重算比对 |
 | `geom` | 几何池，见下 |
 | `base` | 底图图层：`land` `prov` `border` `rivers` `lakes` `canals` `deserts` `seas` `regions` `routes`（各卷有多有少）。`routes` 是行军路线（隋唐、民国、秦汉）：每条 `{it: 条目序号, pts: [[经, 纬, 到达月序号, 地名, …]], pe: [英文地名]}`，地名空着的是折点；页面每个节点只画本期走过的一段。`regions` 是重要地域（唐宋、宋元的燕云十六州）：每处 `{it: 条目序号, y0, y1（宋元卷才有）, m: [成员点序号], rings, groups: [{n, ne, y0, m: [成员点序号], line, lab, lines}]}`，`y0`、`y1` 是年份（不是月序号）；成员点含 `extra`（雄州、霸州），`line` 为真的分区与地域其余部分之间画分界线；`rings`（范围线）、分区的 `lab`（注记）与 `lines`（分界线）连同地域条目的 `lab` / `anc`，生成 v1 时换成统一引擎按分区描的（engine.json 的 `regions`，见 `core/engine/README.md`） |
 | `extent` | 视野：`ext`（经纬度范围）`base`（底图范围）`extpoly` `proj`（投影参数） |
@@ -270,7 +270,7 @@ v1 里所有时间都是**月序号** `t = 年 × 12 + (月 − 1)`。
 
 ## junctions.toml
 
-`[[junction]]`：`from` `to` `year` `kind`（`shared` 共用节点 / `adjacent` 相邻两年）`owner`（共用节点时以哪一卷为准）`compare`（写 `"unit"` 时衔接审定逐个单位比，缺省按政权比；春秋—战国用前者，因春秋的政权层是共主）`exact`（写 `true` 的两卷衔接节点须完全一致，见上「衔接」；春秋—战国用）`split`（写 `true` 时对方的一块对上本卷有下属单位的政权，照搬外廓、内部按本卷单位细分；秦汉卷两端用）`trim`（写 `true` 时本卷单位在对方范围以外、与照搬部分不相连的碎块不要；秦汉卷 184 用）`note`。
+`[[junction]]`：`from` `to` `year` `kind`（`shared` 共用节点 / `adjacent` 相邻两年）`owner`（共用节点时以哪一卷为准）`compare`（写 `"unit"` 时衔接审定逐个单位比，缺省按政权比；春秋—战国用前者，因春秋的政权层是共主）`exact`（写 `true` 的两卷衔接节点须完全一致，见上「衔接」；春秋—战国用）`split`（写 `true` 时对方的一块对上本卷有下属单位的政权，照搬外廓、内部按本卷单位细分；秦汉卷两端用）`trim`（写 `true` 时本卷单位在对方范围以外、与照搬部分不相连的碎块不要；秦汉卷 184、两晋卷 581 用）`trim_keep`（写 `trim` 时照留的碎块，每块一个落在里面的 `[经, 纬]`；远处的岛、隔海的领地会被 `trim` 一并去掉，要留的写在这里，写了却没有碎块含它就停下；两晋卷 581 年波斯的阿曼）`note`。
 
 `[[gap]]`：`after` `before` `years` `plan`（准备由哪一卷补上）。
 

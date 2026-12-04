@@ -11,7 +11,7 @@
   python run.py --geo              重新生成地形晕渲与全球底图（geodata/relief/、geodata/world/），再出新页面；
                                    改了 core/geo/config.toml 里投影、分档、底图的参数后用。第一次运行会下载晕渲原图（约 42 MB）
   python run.py --hub              只更新首页：hub/index.html → docs/index.html
-  python run.py --check            不构建，只核对 docs/、各卷 engine.json 与首页源文件是否最新
+  python run.py --check            不构建，只核对 docs/、各卷 v1 数据（所依据的 source.json 等）、engine.json 与首页源文件是否最新
   python run.py --list             列出各卷短名
 
 构建分三段（《规范-数据与构建》第一节）：
@@ -260,9 +260,12 @@ def check():
     sys.path.insert(0, str(ROOT / "core" / "web"))
     sys.path.insert(0, str(ROOT / "core" / "v1"))
     sys.path.insert(0, str(ROOT / "core" / "engine"))
-    import json
+    import importlib.util, json
     import assemble
     import data as DA
+    spec = importlib.util.spec_from_file_location("v1build", ROOT / "core" / "v1" / "build.py")   # core/engine 也有 build.py
+    V1 = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(V1)
     bad = 0
     for slug, title, years in ERAS:
         src, pub = ROOT / "eras" / slug / "source.json", DOCS / slug / "index.html"
@@ -276,6 +279,11 @@ def check():
             notes.append("还没生成 v1 数据（无从比对新页面）")
         else:
             b = json.loads(v1.read_text(encoding="utf8"))
+            st = V1.stale_inputs(slug, b)
+            if st is None:
+                notes.append("build/v1 是旧版构建的、没有输入记录（python run.py --web）"); bad += 1
+            elif st:
+                notes.append(f"v1 生成以后改过：{'、'.join(st[:3])}{' 等' if len(st) > 3 else ''}（python run.py --web）"); bad += 1
             if assemble.render(slug, b) != pub.read_text(encoding="utf8"):
                 notes.append("docs/ 不是由当前 v1 数据生成的"); bad += 1
             if slug in migrated_eras():
@@ -301,7 +309,7 @@ def main():
     ap.add_argument("--v1", action="store_true", help="只重建全局表与 v1 数据包")
     ap.add_argument("--geo", action="store_true", help="重新生成地形晕渲与全球底图，再出新页面")
     ap.add_argument("--hub", action="store_true", help="只更新首页")
-    ap.add_argument("--check", action="store_true", help="只核对 docs/ 与各卷 engine.json 是否最新")
+    ap.add_argument("--check", action="store_true", help="只核对 docs/、各卷 v1 数据与 engine.json 是否最新")
     ap.add_argument("--list", action="store_true", help="列出各卷短名")
     a = ap.parse_args()
     if a.list:
