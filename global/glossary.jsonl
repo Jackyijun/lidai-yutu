@@ -185,6 +185,7 @@
 {"id":"锡瓦斯","kind":"place","zh":"锡瓦斯（埃雷特纳）","en":"Sivas (Eretnids)"}
 {"id":"阿勒颇","kind":"place","zh":"阿勒颇","en":"Aleppo"}
 {"id":"阿勒颇","kind":"place","zh":"阿勒颇（赞吉）","en":"Aleppo (Zengids)"}
+{"id":"萨瓦金","kind":"place","zh":"萨瓦金","en":"Suakin"}
 {"id":"安泰普","kind":"place","zh":"安泰普","en":"Aintab"}
 {"id":"莫斯科","kind":"place","zh":"莫斯科","en":"Moscow"}
 {"id":"莫斯科","kind":"place","zh":"莫斯科（俄国）","en":"Moscow (Russia)"}
@@ -199,6 +200,7 @@
 {"id":"哈尔普特","kind":"place","zh":"哈尔普特","en":"Harput"}
 {"id":"亚速","kind":"place","zh":"亚速","en":"Azov"}
 {"id":"罗斯托夫","kind":"place","zh":"罗斯托夫","en":"Rostov"}
+{"id":"马萨瓦","kind":"place","zh":"马萨瓦","en":"Massawa"}
 {"id":"埃尔津詹","kind":"place","zh":"埃尔津詹","en":"Erzincan"}
 {"id":"麦地那","kind":"place","zh":"麦地那","en":"Medina"}
 {"id":"特拉比松","kind":"place","zh":"特拉布宗","en":"Trebizond","by_era":{"Trapezus":["两晋"],"Trebizond":["民国"]}}
@@ -502,6 +504,9 @@
 {"id":"奥什","kind":"place","zh":"奥什","en":"Osh"}
 {"id":"大宛东","kind":"place","zh":"大宛东","en":"Dayuan (east)"}
 {"id":"拔汗那（费尔干纳）","kind":"place","zh":"拔汗那","en":"Fergana"}
+{"id":"巴塞因","kind":"place","zh":"巴塞因","en":"Bassein"}
+{"id":"达曼","kind":"place","zh":"达曼","en":"Daman"}
+{"id":"苏拉特","kind":"place","zh":"苏拉特","en":"Surat"}
 {"id":"孟买","kind":"place","zh":"孟买","en":"Bombay"}
 {"id":"焦特布尔","kind":"place","zh":"焦特布尔","en":"Jodhpur"}
 {"id":"拉瓦尔品第","kind":"place","zh":"拉瓦尔品第","en":"Rawalpindi"}

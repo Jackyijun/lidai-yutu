@@ -5769,5 +5769,41 @@
   "n": {
    "锡兰山": "Ceylon"
   }
+ },
+ "巴塞因": {
+  "mod": "Vasai, Maharashtra, India",
+  "n": {
+   "巴塞因": "Bassein"
+  }
+ },
+ "达曼": {
+  "mod": "Daman, Dadra and Nagar Haveli and Daman and Diu, India",
+  "n": {
+   "达曼": "Daman"
+  }
+ },
+ "井里汶·明": {
+  "mod": "Cirebon, West Java, Indonesia",
+  "n": {
+   "井里汶": "Cirebon"
+  }
+ },
+ "苏拉特": {
+  "mod": "Surat, Gujarat, India",
+  "n": {
+   "苏拉特": "Surat"
+  }
+ },
+ "萨瓦金": {
+  "mod": "Suakin, Red Sea, Sudan",
+  "n": {
+   "萨瓦金": "Suakin"
+  }
+ },
+ "马萨瓦": {
+  "mod": "Massawa, Northern Red Sea, Eritrea",
+  "n": {
+   "马萨瓦": "Massawa"
+  }
  }
 }

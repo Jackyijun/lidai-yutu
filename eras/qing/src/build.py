@@ -122,6 +122,7 @@ SHARED = [s for s in YM_ALL if REGION.contains(Point(s["lon"], s["lat"]))]
 add_names(SHARED, C.CONTENT / "names.txt", 1645, "元明卷（推算范围以内）")   # 共用的点 1645 年以后的改名
 OWN = read_seeds(C.CONTENT / "seeds.txt")                       # 本卷补的点
 EARLY = SHARED + OWN
+OWN_IDS = {s["id"] for s in OWN}
 
 # 1842 年起改用民国卷的点（content/late.txt 写规则与例外）：同一处的接着用本卷原有的点，其余民国卷的点 1842 年起加入，
 # 本卷原有的点没有接上的 1842 年起退出分区
@@ -247,8 +248,10 @@ for s in EARLY:                                                  # 没有接上�
         continue
     if a[1] is not None and s["id"] in L_KEEP:
         raise SystemExit(f"{s['id']}：late.txt 已写「+ {s['id']} ~{L_KEEP[s['id']]}」，seeds.txt 不要再写 ~{a[1]}")
-    if a[1] is not None and not 1644 < a[1] < J1:
-        raise SystemExit(f"{s['id']}：~{a[1]} 要在 1644 年以后、{J1} 年以前（照旧用到 {J1} 年以后的写在 late.txt 的「+」行）")
+    if a[1] is not None and a[1] >= J1:
+        raise SystemExit(f"{s['id']}：~{a[1]} 要在 {J1} 年以前（照旧用到 {J1} 年以后的写在 late.txt 的「+」行）")
+    if a[1] is not None and a[1] <= 1644 and s["id"] in OWN_IDS:     # 元明卷的点 1644 年以前就退出的，本卷各节点都不参与、也不画
+        raise SystemExit(f"{s['id']}：本卷补的点 ~{a[1]} 要在 1644 年以后")
     s["a"] = [a[0], a[1] if a[1] is not None else L_KEEP.get(s["id"], J1)]
 SEEDS = EARLY + LATE
 C.BUILD.mkdir(parents=True, exist_ok=True)                       # 1842 年起新加入的点：本卷 ID → 民国卷 ID（src/i18n.py 据此取民国卷的英文）
@@ -284,7 +287,6 @@ if YM_LAST["y"] != J0 or YM_LAST.get("m"):
 YMU = [u["k"] for u in YM["data"]["units"]]
 YM_UNITS = set(YMU)
 YMS = [x["id"] for x in YM["data"]["seeds"]]
-OWN_IDS = {x["id"] for x in OWN}
 def _sig(x, names):                 # 共用点在两边的写法：ID、坐标、今地、类型、1644 年以前的名称沿革（本卷 names.txt 已接写 1645 年以后的）
     return (x["id"], round(x["lon"], 6), round(x["lat"], 6), x.get("mod", ""), x.get("t"),
             [list(p) for p in (names or [[0, x["n"]]]) if p[0] <= J0])

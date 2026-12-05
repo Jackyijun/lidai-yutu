@@ -131,14 +131,17 @@ _LAND = None
 
 
 def land(bbox):
-    """经纬度 bbox（西, 东, 南, 北）内的陆地多边形列表；东经可大于 180（接缝以东）"""
+    """经纬度 bbox（西, 东, 南, 北）内的陆地多边形列表；东经可大于 180（接缝以东）；不含整块在南纬 60° 以南的（南极洲）"""
     global _LAND
     if _LAND is None:
         polys = []
         for nm in ("ne_10m_land", "ne_10m_minor_islands"):
             for f in json.loads((NE / f"{nm}.geojson").read_text(encoding="utf8"))["features"]:
                 g = shape(f["geometry"])
-                polys += list(shapely.get_parts(g))
+                # 整块在南纬 60° 以南的（南极洲）不要，与全球底图（core/geo/config.toml 的 south）同界。元明卷的窗口南到 89°S，
+                # 南极洲裁到窗口以后沿 89°S 的一边只剩首尾两点、横跨约 200 个经度，投影以后成了横穿窗口的一条直线，
+                # 这块多边形盖住了窗口近一半，海面都算成了陆地（小修第 3 批）
+                polys += [q for q in shapely.get_parts(g) if q.bounds[3] > -60]
         _LAND = polys
     W, E, S, N = bbox
     out = []
