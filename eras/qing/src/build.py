@@ -238,15 +238,24 @@ KEEP = set(CONT.values())
 for k, y in L_KEEP.items():                                      # 民国卷没有对应的点、本卷照旧用到某年的（兰芳的东万律）
     if k not in EBY or k in KEEP or not J1 < y <= 1910:
         raise SystemExit(f"content/late.txt：+ {k} ~{y}，要是本卷推算范围以内原有、没有接上民国卷的点，退出年在 {J1} 年以后")
-for s in EARLY:                                                  # 没有接上的本卷原有点：1842 年起（照旧用的到其退出年）退出分区
-    if s["id"] not in KEEP:
-        a = s.get("a", [None, None])
-        if a[1] is not None: raise SystemExit(f"{s['id']}：本卷原有的点已写了退出年 ~{a[1]}")
-        s["a"] = [a[0], L_KEEP.get(s["id"], J1)]
+for s in EARLY:                                                  # 没有接上的本卷原有点：1842 年起（照旧用的到其退出年）退出分区；
+    a = s.get("a", [None, None])                                 # 1842 年以前就废弃的写 ~年（曼加泽亚 1672），此后不参与分区、页面也不画（seed_end）
+    if s["id"] in KEEP:
+        if a[1] is not None:
+            raise SystemExit(f"{s['id']}：1842 年起接上了民国卷的点，不能写 ~{a[1]}（1842 年以前就废弃、民国卷另有同名点的，"
+                             "在 late.txt 把民国卷的点改键「甲 > 乙」）")
+        continue
+    if a[1] is not None and s["id"] in L_KEEP:
+        raise SystemExit(f"{s['id']}：late.txt 已写「+ {s['id']} ~{L_KEEP[s['id']]}」，seeds.txt 不要再写 ~{a[1]}")
+    if a[1] is not None and not 1644 < a[1] < J1:
+        raise SystemExit(f"{s['id']}：~{a[1]} 要在 1644 年以后、{J1} 年以前（照旧用到 {J1} 年以后的写在 late.txt 的「+」行）")
+    s["a"] = [a[0], a[1] if a[1] is not None else L_KEEP.get(s["id"], J1)]
 SEEDS = EARLY + LATE
 C.BUILD.mkdir(parents=True, exist_ok=True)                       # 1842 年起新加入的点：本卷 ID → 民国卷 ID（src/i18n.py 据此取民国卷的英文）
 (C.BUILD / "late_ids.json").write_text(json.dumps({s["id"]: s["mg"] for s in LATE}, ensure_ascii=False, indent=0), encoding="utf8")
-print("1842 年起：民国卷的点", len(MG), "，接着用本卷原有的点", len(CONT), "（另照旧用到某年的", len(L_KEEP), "），新加入", len(LATE), "，本卷原有的点退出", len(EARLY) - len(KEEP) - len(L_KEEP))
+_gone = sum(1 for s in EARLY if s["id"] not in KEEP and s["id"] not in L_KEEP and s["a"][1] < J1)
+print("1842 年起：民国卷的点", len(MG), "，接着用本卷原有的点", len(CONT), "（另照旧用到某年的", len(L_KEEP), "），新加入", len(LATE),
+      "，本卷原有的点退出", len(EARLY) - len(KEEP) - len(L_KEEP) - _gone, "（另有 1842 年以前废弃的", _gone, "）")
 SID = {s["id"]: i for i, s in enumerate(SEEDS)}
 if len(SID) != len(SEEDS):
     dup = sorted({s["id"] for s in SEEDS if [x["id"] for x in SEEDS].count(s["id"]) > 1})
@@ -426,7 +435,7 @@ OUTSN = []
 for sn in SNAPS:
     st = sn["st"]
     own_seed = [-1] * len(SEEDS)
-    for sid, uk in st["own"].items():       # ~ 退出年以后的点不再有归属（本卷 [engine] 没开 align_retired，页面仍画这个点）
+    for sid, uk in st["own"].items():       # ~ 退出年以后的点不再有归属（本卷 [engine] 没开 align_retired；页面照 [web] seed_end 也不再画）
         if uk is not None and live(SEEDS[SID[sid]], sn): own_seed[SID[sid]] = UK[uk]
     present = sorted({u for u in own_seed if u >= 0})
     polmap = {u: UK[pol_of(st, UNITS[u]["k"])] for u in present}

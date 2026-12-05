@@ -59,6 +59,11 @@ note = "共用节点：184 年的疆域与文字照搬汉末卷首节点（汉�
 [legacy]                     # 新卷没有旧版
 new_url = "https://jackyijun.github.io/lidai-yutu/qinhan/"
 
+[reads]                       # 第 1 段读别的卷（《规范-数据与构建》第一节）：根 run.py 据此排构建顺序、连带重跑与 --check 核对，
+                              # core/v1/registry.py 据此认几卷共用的点。读法本身在 src/（config.py 写所读各卷的路径）
+eras = ["zhanguo", "hanmosanguo"]   # 第 1 段读哪几卷的 source.json（照搬战国卷末节点、汉末卷首节点的文字）：这几卷排在前面构建
+rerun = false                 # 所读的卷重建时，本卷第 1 段不跟着重跑（衔接审定只查得出疆域）
+
 [web]                       # 新页面（core/web/template.html）各卷不同的文字与开关，说明见 core/web/README.md
 # 时间单位：year 年；ym 年 + 月（隋唐、两晋）；t 月序号（民国）；qinhan 月序号、通鉴纪年（秦汉）
 time = "qinhan"

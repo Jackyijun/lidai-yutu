@@ -70,6 +70,14 @@ era = "minguo-xinzhongguo"
 at = "1910.8"
 note = "共用节点，以民国卷为准（global/junctions.toml）：本卷 1910 年 8 月节点在民国卷的推算范围内照搬民国卷的疆域，清照搬外廓、内部按本卷的省与藩部细分；1842 年起本卷改用民国卷的归属点（content/late.txt），1910 年 8 月各点所属政权与民国卷首节点相同（src/build.py 核对），标题、概述照民国卷"
 
+[reads]                       # 第 1 段读别的卷（《规范-数据与构建》第一节）：根 run.py 据此排构建顺序、连带重跑与 --check 核对，
+                              # core/v1/registry.py 据此认几卷共用的点。读法本身在 src/（config.py 写所读各卷的路径）
+eras = ["yuanming", "minguo-xinzhongguo"]   # 第 1 段读哪几卷（元明卷连同它读的宋元卷的点与 1644 年节点；民国卷 1842 年起的点与 1910 年 8 月节点）
+rerun = true                  # 所读的卷重建时，本卷第 1 段跟着重跑
+seeds = ["yuanming", "songyuan"]   # 共用哪几卷的归属点（1645—1828 年）：全局 ID、坐标改正须相同（registry.py 核对）
+check = { era = "yuanming", year = 1644, by_id = true }   # --check 比元明卷的点（只比本卷推算范围以内的，按 ID 对）与末节点（stale_reader）
+late = "minguo-xinzhongguo"   # --check 逐点比 1842 年起读的这一卷的点与 1910 年 8 月节点（run.py 的 stale_late）
+
 [web]                         # 新页面（core/web/template.html）各卷不同的文字与开关，说明见 core/web/README.md
 # 时间单位：ym 年 + 月（节点多数按年，末节点 1910 年 8 月按月）
 time = "ym"
@@ -175,7 +183,8 @@ road_chron = true
 era_cls = [["y", ">=", 1840, "era-s"]]
 # 按月的节点（1910 年 8 月）刻度写「1910·8」
 tick_m = true
-# 州府城邑退出分区以后不再画：1842 年起改用民国卷的点，原有的点（宋元、元明共用与本卷补的）此后不显示（content/late.txt）
+# 州府城邑退出分区以后不再画：1842 年起改用民国卷的点，原有的点（宋元、元明共用与本卷补的）此后不显示（content/late.txt）；
+# 1842 年以前废弃的城写 ~年（content/seeds.txt），此后也不画
 seed_end = true
 # 索引里默认收起的组
 closed = ["pref", "people", "other", "range", "zhen"]

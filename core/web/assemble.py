@@ -3,6 +3,7 @@
 
   python core/web/assemble.py              各卷全部
   python core/web/assemble.py songyuan     只做这几卷
+  python core/web/assemble.py --draft [卷…]  灭国表英文没登记的也照常出（只供预览；不加时先查完各卷，没登记的停下）
 
 数据来源是 core/v1/build.py 生成的 build/v1/<短名>.json（已附全局 ID）。各卷都套统一模板 core/web/template.html，
 各卷不同的文字与开关取 era.toml 的 [web]。春秋、战国两卷的 v1 由 legacy.from_v1 转回的是战国式写法，先经 simple.py 转成
@@ -215,7 +216,21 @@ def render(slug, b):
 
 
 def main():
-    slugs = sys.argv[1:] or ERAS
+    draft = "--draft" in sys.argv                   # 灭国表英文没登记的也照常出（只供预览）
+    slugs = [s for s in sys.argv[1:] if s != "--draft"] or ERAS
+    if bad := [s for s in slugs if s not in ERAS]:
+        sys.exit(f"没有这一卷：{'、'.join(bad)}")
+    if not draft:                                   # 先查完各卷再出页面，免得 docs/ 半新半旧
+        msgs = []
+        for slug in slugs:
+            try:
+                st = falls.stale(slug)
+            except ValueError as e:
+                sys.exit(str(e))
+            if st:
+                msgs.append(f"{slug}：灭国表 {len(st)} 行的中文改过或是新加的，英文没核（第 {st[0][0]} 行 {st[0][1]} 等）")
+        if msgs:
+            sys.exit("\n".join(msgs) + "\n改好 title_en、text_en 以后运行 python core/web/falls.py lock <卷>（--draft 照常出，只供预览）")
     for slug in slugs:
         b = json.loads((ROOT / "build" / "v1" / f"{slug}.json").read_text(encoding="utf8"))
         html = render(slug, b)

@@ -57,6 +57,13 @@ era = "qing"
 at = "1644"
 note = "共用节点，以清卷为准（global/junctions.toml）：本卷 1644 年节点在清卷的推算范围内照搬它的疆域；清卷读本卷的归属点，1644 年各点的归属与标题、概述照本卷末节点"
 
+[reads]                       # 第 1 段读别的卷（《规范-数据与构建》第一节）：根 run.py 据此排构建顺序、连带重跑与 --check 核对，
+                              # core/v1/registry.py 据此认几卷共用的点。读法本身在 src/（config.py 写所读各卷的路径）
+eras = ["songyuan"]           # 第 1 段读哪几卷（宋元卷的归属点与 1279 年节点的整套归属）：这几卷排在前面构建
+rerun = true                  # 所读的卷重建时，本卷第 1 段跟着重跑
+seeds = ["songyuan"]          # 共用哪几卷的归属点：两卷的全局 ID、坐标改正须相同（registry.py 核对），decisions.toml 写一侧即可
+check = { era = "songyuan", year = 1279 }   # --check 比所读那一卷的归属点、末节点与本卷首节点（run.py 的 stale_reader）
+
 [web]                         # 新页面（core/web/template.html）各卷不同的文字与开关，说明见 core/web/README.md
 # 时间单位：ym 年 + 月（节点多数按年，1644 年三月一个节点按月）
 time = "ym"

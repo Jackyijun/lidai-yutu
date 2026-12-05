@@ -13,13 +13,21 @@
   title_en  英文标题
   text_en   英文正文（中英同在一行，改中文时顺手改英文；两列都不能空）
 
+英文的指纹记在同目录的 falls.lock.json（「年份|键|方式」→ 标题与经过的指纹）：中文改了、新加了行，或改了年份、键、方式，
+而没有重新登记的，出页面时停下（python run.py --draft 照常出，只供预览），--check 也报出来。改好英文后运行
+  python core/web/falls.py lock <卷…>       登记指纹（不写卷就是各卷）
+  python core/web/falls.py status [卷…]     列出要核英文的行
+
 字段里的引号照原样读（不按 CSV 的引号规则）；文件可带 BOM（Excel 另存的）。
 
 页面怎么用：图例里上一节点在、这一节点不在、表里又有它的国，灰字划掉（悬停显示标题与年份）；
 年表照「年表」一列收进标题与经过，点击跳到这一国在地图上消失的那个节点。地图本身不受影响。
 """
 import csv
+import hashlib
+import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -30,6 +38,46 @@ YEAR = re.compile(r"^(约)?(前)?(\d+)(?:[·.](\d{1,2}))?$")
 
 def path(slug):
     return ROOT / "eras" / slug / "content" / "falls.tsv"
+
+
+def lock_path(slug):
+    return ROOT / "eras" / slug / "content" / "falls.lock.json"
+
+
+def key_of(r):
+    return f"{r['年份']}|{r['键']}|{r['方式']}"
+
+
+def fp(r):
+    """中文标题与经过的指纹：英文照这两列写"""
+    return hashlib.sha1(f"{r['标题']}\t{r['经过']}".encode("utf8")).hexdigest()[:10]
+
+
+def _keys(slug, rows):
+    ks = [key_of(r) for r in rows]
+    dup = sorted({k for k in ks if ks.count(k) > 1})
+    if dup:
+        raise ValueError(f"{slug} falls.tsv：年份、键、方式都相同的有几行：{'、'.join(dup[:5])}")
+    return ks
+
+
+def stale(slug):
+    """英文没按当前中文登记过的行（新加的、中文改过的、年份键方式改过的）：[(行号, 年份|键|方式)]"""
+    rows = read(slug)
+    if not rows:
+        return []
+    p = lock_path(slug)
+    lk = json.loads(p.read_text(encoding="utf8")) if p.exists() else {}
+    return [(r["_line"], k) for r, k in zip(rows, _keys(slug, rows)) if lk.get(k) != fp(r)]
+
+
+def lock(slug):
+    rows = read(slug)
+    if not rows:
+        return 0
+    lk = {k: fp(r) for r, k in zip(rows, _keys(slug, rows))}
+    lock_path(slug).write_text(json.dumps(lk, ensure_ascii=False, indent=0) + "\n", encoding="utf8")
+    return len(lk)
 
 
 def parse_year(s):
@@ -112,3 +160,20 @@ def load(slug, units, time):
         out.append(f)
     out.sort(key=lambda f: f["t"])
     return out
+
+
+if __name__ == "__main__":
+    sys.path.insert(0, str(ROOT / "core" / "v1"))
+    from registry import ERAS
+    cmd, eras = (sys.argv[1] if len(sys.argv) > 1 else "status"), sys.argv[2:] or [e for e in ERAS if path(e).exists()]
+    if cmd not in ("lock", "status") or any(e not in ERAS for e in eras):
+        sys.exit(__doc__)
+    left = 0
+    for e in eras:
+        st = stale(e)
+        if cmd == "lock":
+            print(f"{e:20s} 登记 {lock(e)} 行" + (f"，其中新登记 {len(st)} 行：" + "、".join(f"第 {n} 行 {k}" for n, k in st) if st else ""))
+        else:
+            left += len(st)
+            print(f"{e:20s} " + ("、".join(f"第 {n} 行 {k}" for n, k in st) if st else "英文都已登记"))
+    sys.exit(1 if left else 0)

@@ -353,10 +353,24 @@ def resolve_decisions(dec, B):
 
 
 # 元明卷第 1 段直接读宋元卷的 content/seeds.txt，两卷同键的州府是同一个点（元明卷 build.py 不许本卷的点与宋元卷重名）；
-# 清卷读宋元卷、元明卷的点（明清共用，只取清卷推算范围以内的），同样同键即同点。
+# 清卷读宋元卷、元明卷的点（明清共用，只取清卷推算范围以内的），同样同键即同点。哪卷共用哪几卷的点写在读者 era.toml 的
+# [reads] seeds，这里得出 (所读的卷, 读者) 各对。
 # decisions.toml 里共用的点只写一侧（songyuan:相州、yuanming:相州 或 qing:相州），这里补上其余各卷：这个点在各卷同在一个全局地点里
 # （深链接 place: 跨卷通用，坐标改正各卷一起套用；main 里另有硬核对）。条目（卷:i:）各卷各有，不补。
-SHARED_SEEDS = [("songyuan", "yuanming"), ("yuanming", "qing"), ("songyuan", "qing")]
+def shared_seeds():
+    out = []
+    for e in ERAS:
+        seeds = load_toml(ROOT / "eras" / e / "era.toml").get("reads", {}).get("seeds", [])
+        if not isinstance(seeds, list):
+            sys.exit(f"eras/{e}/era.toml [reads] seeds 要写成卷名列表")
+        for s in seeds:
+            if s not in ERAS:
+                sys.exit(f"eras/{e}/era.toml [reads] seeds：{s} 不是卷的短名")
+            out.append((s, e))
+    return out
+
+
+SHARED_SEEDS = shared_seeds()
 
 
 def share_refs(dec, B):

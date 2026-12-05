@@ -1,6 +1,6 @@
 # 英文版译名与体例（GLOSSARY）
 
-清卷照元明卷的体例（下文第一至九节照抄元明卷，其中第一至七节是宋元卷的），本卷另有的写法见文末第十节。共用点、共用点的别名的英文写在元明卷（`eras/yuanming/content/en/`），本卷只写本卷新加的（`src/i18n.py`）。
+清卷照元明卷的体例（下文第一至九节照抄元明卷，其中第一至七节是宋元卷的），本卷另有的写法见文末第十节。共用点、共用点的别名的英文写在元明卷（`eras/yuanming/content/en/`），本卷只写本卷新加的，以及 1842 年起照用的民国卷的点里本卷体例不同的今地与名称（第十一节，`src/i18n.py`）。
 
 中文是源文本，英文按同一套键写在本目录的 `*.json` 里（结构见 `src/i18n.py` 开头）。本文件记录译名体例，新增或修改英文时照此执行；同一个名称在全图各处必须写法一致（地图注记、悬停说明、索引、对照表、年表、节点说明）。
 
@@ -150,7 +150,8 @@
 - **侵占、占领与租借**：占领 occupation（舟山（英军占领）Zhoushan (British occupation)、春丕（英军占领）Chumbi (British occupation)、英法联军占领区 Anglo-French occupation zone）；强占 seized by（庙街（俄国强占）Nikolayevsk (seized by Russia)、帕米尔（俄国强占）Pamirs (seized by Russia)）；侵占 encroachment（七河（俄国侵占）Semirechye (Russian encroachment)）；租借 lease（旅大（俄国租借）Port Arthur and Dalny (Russian lease)、旅大租地（俄）Port Arthur and Dalny Leased Territory (Russian)），永租 perpetual lease（猛卯三角地（英国永租）Namwan Assigned Tract (perpetual British lease)；南坎镇作 Namhkam）；日据 under Japanese occupation（朝鲜（日据）Korea (under Japanese occupation)；都城等括注作 Japanese occupation：台北（日据）Taipei (Japanese occupation)）；美属、英属、法属作 (US)、(British)、(French)。
 - **条约**：照拼音写地名（Treaty of Nanjing、Treaties of Tianjin、Conventions of Beijing、Treaty of Shimonoseki），英文通称另有的括注（Yantai (Chefoo) Convention）；同名条约括注年份（Treaty of Tianjin (1885)、Treaty of Saint Petersburg (1881)）；勘分西北界约记 Protocol of Tarbagatai。事件名首字母大写（Arrow Incident、Meerut Uprising、Blagoveshchensk Massacre）。
 - **人名**：僧格林沁 Sengge Rinchen；满洲、蒙古人名连写（Jinshun、Hailing、Yulu、Taqibu）；外国将领、使节用通行英文写法（Elgin、Gros、Seymour、Rigault de Genouilly、Younghusband、Courbet）。
-- **地名**：本卷西藏一律作 Tibet（照抄民国卷的条目也改，如江孜 Gyantse）；越南地名保留声调（Hà Nội、Sài Gòn、Việt Nam；今地一栏作 Vietnam）；荷属东印度的地名用今名（茂物 Bogor）；台湾古名用拼音（鸡笼、基隆 Jilong，诸罗、嘉义 Zhuluo、Jiayi，艋舺 Mengjia，竹堑 Zhuqian，卑南 Beinan；今地一栏作 Keelung、Chiayi、Taipei）；多音节专名的州分写 Zhou（郁林州 Yulin Zhou、嘉应州 Jiaying Zhou）；香港、九龙、新界 Hong Kong、Kowloon、New Territories。
+- **地名**：本卷西藏一律作 Tibet（照抄民国卷的条目也改，如江孜 Gyantse；唯 1910 年 8 月概述照民国卷逐字照搬，仍作 Xizang）；越南地名保留声调（Hà Nội、Sài Gòn、Việt Nam；今地一栏作 Vietnam）；荷属东印度的地名用今名（茂物 Bogor）；台湾古名用拼音（鸡笼、基隆 Jilong，诸罗、嘉义 Zhuluo、Jiayi，艋舺 Mengjia，竹堑 Zhuqian，卑南 Beinan；今地一栏作 Keelung、Chiayi、Taipei）；多音节专名的州分写 Zhou（郁林州 Yulin Zhou、嘉应州 Jiaying Zhou）；香港、九龙、新界 Hong Kong、Kowloon、New Territories。
+- **1842 年起照用民国卷的点**（小修第 2 批）：本卷体例不同的，英文在本卷 `seeds.json` 改写（`src/i18n.py`，指纹记在本卷 `zh.lock.json`；与民国卷相同的不写）。点名：科布多 Khovd、乌里雅苏台 Uliastai（同本卷单位名与按语），江孜 Gyantse、日喀则 Shigatse（同本卷条目）。今地一栏：西藏作 Tibet；城名照第一节第 4 条用今天的通行英文名，江孜、日喀则、昌都作 Gyantse、Shigatse、Chamdo（民国卷 Gyangze、Xigaze、Qamdo），林芝、波密、察隅、亚东、定日、噶尔照民国卷作 Nyingchi (Kongpo)、Bomi、Zayu、Yadong、Tingri、Gar（这几处通行英文与民国卷写法相同；同元明卷今地 Tsetang, Lhoka 与 around Nagqu 两种并用）。只有本卷别处已有另一种写法时才改写，林芝、波密、察隅的点名不改作 Kongpo、Pome、Zayul（本卷没有这几处的条目）。民国卷照其体例不变，两卷的分别记在 `global/decisions.toml` 的 `[glossary] by_era`；改写过的名称，民国卷以后改了英文要手动跟进。
 - **铁路**：X–Y Railway（Tianjin–Yuguan Railway）；外里海铁路 Transcaspian Railway（同民国卷）；吴淞铁路照当时的英文名 Woosung Road，括注 Shanghai–Wusong Railway。
 
 ## 十二、清卷按语与概述（第 8 步第 5 批起）

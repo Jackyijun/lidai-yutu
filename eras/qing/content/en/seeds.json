@@ -875,6 +875,7 @@
   }
  },
  "昌都": {
+  "mod": "Chamdo, Tibet",
   "n": {
    "察木多": "Chamdo"
   }
@@ -1046,10 +1047,44 @@
    "维多利亚城": "Victoria"
   }
  },
- "卡拉科尔": {
+ "科布多": {
   "n": {
-   "卡拉科尔": "Karakol",
-   "普尔热瓦利斯克": "Przhevalsk"
+   "科布多": "Khovd"
   }
+ },
+ "乌里雅苏台·清末": {
+  "n": {
+   "乌里雅苏台": "Uliastai"
+  }
+ },
+ "江孜": {
+  "mod": "Gyantse, Tibet",
+  "n": {
+   "江孜": "Gyantse"
+  }
+ },
+ "日喀则": {
+  "mod": "Shigatse, Tibet",
+  "n": {
+   "日喀则": "Shigatse"
+  }
+ },
+ "亚东": {
+  "mod": "Yadong, Tibet"
+ },
+ "定日·清末": {
+  "mod": "Tingri, Tibet"
+ },
+ "林芝": {
+  "mod": "Nyingchi (Kongpo), Tibet"
+ },
+ "波密": {
+  "mod": "Bomi, Tibet"
+ },
+ "察隅": {
+  "mod": "Zayu, Tibet"
+ },
+ "噶大克": {
+  "mod": "Gar, Tibet"
  }
 }

@@ -728,7 +728,7 @@
 {"id":"甘托克","kind":"place","zh":"甘托克","en":"Gangtok"}
 {"id":"科什阿加奇","kind":"place","zh":"科什阿加奇","en":"Kosh-Agach"}
 {"id":"乃堆拉山口","kind":"place","zh":"乃堆拉山口","en":"Nathu La"}
-{"id":"年楚河","kind":"place","zh":"日喀则","en":"Xigaze"}
+{"id":"年楚河","kind":"place","zh":"日喀则","en":"Xigaze","by_era":{"Shigatse":["清"],"Xigaze":["民国"]}}
 {"id":"年楚河","kind":"place","zh":"日喀则（桑珠孜）","en":"Shigatse (Samdrubtse)"}
 {"id":"亚东","kind":"place","zh":"亚东","en":"Yadong"}
 {"id":"交河","kind":"place","zh":"交河","en":"Jiaohe"}
@@ -745,7 +745,7 @@
 {"id":"高昌","kind":"place","zh":"高昌城","en":"Gaochang City"}
 {"id":"高昌","kind":"place","zh":"西州","en":"Xizhou"}
 {"id":"奇台","kind":"place","zh":"奇台","en":"Qitai"}
-{"id":"江孜","kind":"place","zh":"江孜","en":"Gyangze"}
+{"id":"江孜","kind":"place","zh":"江孜","en":"Gyangze","by_era":{"Gyangze":["民国"],"Gyantse":["清"]}}
 {"id":"不丹","kind":"place","zh":"不丹","en":"Bhutan"}
 {"id":"柳中","kind":"place","zh":"柳中","en":"Liuzhong"}
 {"id":"普那卡","kind":"place","zh":"普那卡","en":"Punakha"}
@@ -758,7 +758,7 @@
 {"id":"逻些","kind":"place","zh":"逻些","en":"Rasa"}
 {"id":"羌8","kind":"place","zh":"羌8","en":"Qiang8"}
 {"id":"金山","kind":"place","zh":"金山","en":"Jinshan (Altai)"}
-{"id":"科布多","kind":"place","zh":"科布多","en":"Kobdo"}
+{"id":"科布多","kind":"place","zh":"科布多","en":"Kobdo","by_era":{"Khovd":["清"],"Kobdo":["民国"]}}
 {"id":"坚昆","kind":"place","zh":"米努辛斯克","en":"Minusinsk"}
 {"id":"坚昆","kind":"place","zh":"黠戛斯牙帐","en":"Kyrgyz royal camp"}
 {"id":"坚昆","kind":"place","zh":"坚昆","en":"Jiankun (Kyrgyz)"}
@@ -852,7 +852,7 @@
 {"id":"孟密","kind":"place","zh":"孟密","en":"Mong Mit"}
 {"id":"加迈","kind":"place","zh":"加迈","en":"Kamaing"}
 {"id":"羌1","kind":"place","zh":"羌1","en":"Qiang1"}
-{"id":"乌里雅苏台","kind":"place","zh":"乌里雅苏台","en":"Uliassutai","by_era":{"Uliassutai":["清","民国"],"Uliastai":["元明","清"]}}
+{"id":"乌里雅苏台","kind":"place","zh":"乌里雅苏台","en":"Uliassutai","by_era":{"Uliassutai":["民国"],"Uliastai":["元明","清"]}}
 {"id":"孟拱","kind":"place","zh":"孟拱","en":"Mogaung"}
 {"id":"玉树","kind":"place","zh":"玉树","en":"Yushu"}
 {"id":"玉树","kind":"place","zh":"结古","en":"Gyegu"}

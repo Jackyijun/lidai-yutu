@@ -33,7 +33,11 @@ def fp(zh):
 BASE = ROOT.parent / "yuanming" / "content" / "en"
 BASE_FILES = ("seeds", "labels")
 # 1842 年起新加入的点（民国卷的点，content/late.txt）：今地与民国卷 1910 年的名称以民国卷的英文为底，指纹照民国卷的 zh.lock.json；
-# 本卷 seeds.json 只写这些点在本卷的清代名称（late.txt 的 N=）。本卷 ID → 民国卷 ID 由 src/build.py 写在 build/late_ids.json
+# 本卷 seeds.json 写这些点在本卷的清代名称（late.txt 的 N=），也可改写民国卷的今地与名称的英文（本卷体例不同的：西藏作 Tibet，
+# 科布多、乌里雅苏台、江孜、日喀则作 Khovd、Uliastai、Gyantse、Shigatse），改写的指纹记在本卷；与民国卷相同的不必写（写了就停下）。
+# 今地的指纹随中文今地变，民国卷改了中文今地，本卷照样报过期；名称的指纹就是名称本身，民国卷以后改了名称的英文，改写过的
+# 要手动跟进（两卷各用各的写法记在 global/decisions.toml 的 [glossary] by_era）。本卷 ID → 民国卷 ID 由 src/build.py
+# 写在 build/late_ids.json
 MG_EN = ROOT.parent / "minguo-xinzhongguo" / "content" / "en"
 
 
@@ -87,15 +91,23 @@ def load_en():
     out = {f: _read(EN, f) for f in FILES}
     base = base_en()
     own, renamed = own_seeds()
+    late = late_ids()
     clash = [k for k, v in out["labels"].items() if k in base["labels"]]
     for k, v in out["seeds"].items():
         if k in own: continue
+        if k in late:                        # 1842 年起新加入的点：可改写民国卷的今地与名称（名称只限民国卷有的与 late.txt 的 N=）
+            b = base["seeds"].get(k, {})
+            clash += [f"{k} 的名称 {n}" for n in (v.get("n") or {}) if n not in renamed.get(k, set()) | set(b.get("n") or {})]
+            same = (["今地"] if v.get("mod") is not None and v.get("mod") == b.get("mod") else []) + \
+                   [f"名称 {n}" for n, e in (v.get("n") or {}).items() if (b.get("n") or {}).get(n) == e]
+            clash += [f"{k} 的{x}与民国卷相同、不必写" for x in same]
+            continue
         # 共用点：本卷只写 names.txt 里接写的新名（今地、1644 年以前的名称，连同区域辅助点的英文，都写在元明卷）
         if "mod" in v: clash.append(f"{k} 的 mod")
         clash += [f"{k} 的名称 {n}" for n in (v.get("n") or {}) if n not in renamed.get(k, set())]
     if clash:
-        raise SystemExit("content/en/ 里写了共用点、元明卷别名或民国卷的点的英文（只许写本卷补的点、names.txt 接写的新名与 late.txt 的 N= 名称；"
-                         "其余去改 eras/yuanming/content/en/ 或民国卷的）：" + "、".join(clash[:10]))
+        raise SystemExit("content/en/ 里写了共用点、元明卷别名的英文，或民国卷的点没有的名称（只许写本卷补的点、names.txt 接写的新名、"
+                         "1842 年起新加入的点的今地与名称；其余去改 eras/yuanming/content/en/）：" + "、".join(clash[:10]))
     labels = dict(base["labels"]); labels.update(out["labels"])
     seeds = {k: dict(v, n=dict(v.get("n") or {})) for k, v in base["seeds"].items()}
     for k, v in out["seeds"].items():
@@ -124,12 +136,15 @@ def base_lock():
 
 
 def base_keys():
-    """取自元明卷的英文的指纹键（tools/i18n.py lock 不记进本卷）"""
-    base = base_en(); out = set()
+    """取自元明卷、民国卷的英文的指纹键（tools/i18n.py lock 不记进本卷）；本卷 seeds.json 也写了的键（1842 年起新加入的点的改写、
+    late.txt 与 names.txt 的新名）指纹记在本卷"""
+    base = base_en(); mine = _read(EN, "seeds"); out = set()
     for k in base["labels"]: out.add(lock_key("labels", (k,)))
     for k, v in base["seeds"].items():
-        if "mod" in v: out.add(lock_key("seeds", (k, "mod")))
-        for n in (v.get("n") or {}): out.add(lock_key("seeds", (k, "n", n)))
+        m = mine.get(k, {})
+        if "mod" in v and "mod" not in m: out.add(lock_key("seeds", (k, "mod")))
+        for n in (v.get("n") or {}):
+            if n not in (m.get("n") or {}): out.add(lock_key("seeds", (k, "n", n)))
     return out
 
 
