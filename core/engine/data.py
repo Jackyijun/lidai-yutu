@@ -24,7 +24,7 @@ from shapely.geometry import shape, box
 ROOT = Path(__file__).resolve().parents[2]
 V1 = ROOT / "build" / "v1"
 NE = ROOT / "geodata" / "ne"
-ERAS = ["chunqiu", "zhanguo", "qinhan", "hanmosanguo", "liangjin-nanbeichao", "suitang", "tangsong", "songyuan", "yuanming", "qing", "minguo-xinzhongguo"]   # 同 core/v1/registry.py 的 ERAS（引擎不 import v1 的模块；加卷时两处同改，根 run.py 的 ERAS 另带图名）
+ERAS = ["shiqian", "chunqiu", "zhanguo", "qinhan", "hanmosanguo", "liangjin-nanbeichao", "suitang", "tangsong", "songyuan", "yuanming", "qing", "minguo-xinzhongguo"]   # 同 core/v1/registry.py 的 ERAS（引擎不 import v1 的模块；加卷时两处同改，根 run.py 的 ERAS 另带图名）
 
 try:
     import tomllib
@@ -188,6 +188,7 @@ def spec(slug):
       outer = "frontier"   手绘外缘（content/frontier.py 的 outer_lonlat()）
       outer = "reach"      按可达代价定外缘；box = 推算范围 [西, 东, 南, 北]，exclude = 推算范围里剔除的多边形（民国卷的欧洲、非洲），
                            seeds = 写各点可达倍数的史料文件（文本里的 R=倍数，或 Python 文件里的 RM；也可以是几个文件的列表，见 reach_mult）
+                           reach = 本卷的默认可达代价（不写取 config.toml [outer] reach 的 130；史前卷的文化分布是遗址周围的一片，写得小）
       outer = "box"        box 以内的陆地全部分给代价最近的点，不按可达代价截断；外缘由不属任何一方的点（·）定（春秋、战国）
       walls = true / prov_walls = true   烧国界墙（全局表 global/walls.toml）/ 今中国省界弱墙（民国）
       simplify = 0.25      覆盖简化容差（格），不写取 config.toml 的 [trace] simplify（0.06）；视野大、节点多的卷放宽，免得页面过大
@@ -202,7 +203,7 @@ def spec(slug):
       pins = "active"      每个节点只护本节点参与分区的点（缺省 "all"：全卷参与过分区的点都当护点）；卷中改换一批归属点时用，
                            保此前节点的几何不变（隋唐卷 670 年起改用唐宋卷的点）。不能与重要地域同用
       align_retired = true 不归引擎：生成 v1 时，退出分区的点按画出来的疆域对齐归属，有名无地的单位从节点里去掉（core/v1/engine_geom）
-      [[engine.pass]]      分段：from = "年.月" 起的节点另算一遍，本遍可改写 walls、prov_walls、far_islands、seeds 几项，各遍的代价、
+      [[engine.pass]]      分段：from = "年.月" 起的节点另算一遍，本遍可改写 walls、prov_walls、far_islands、seeds、reach 几项，各遍的代价、
                            护点、位移场与可达倍数各算各的，只用本遍节点里参与过分区的点（清卷 1842 年起改用民国卷的点、照民国卷烧国界墙，
                            此前的节点逐字节不变）。不能与区划块、细分、重要地域同用
       geometry = "engine"  不归引擎：生成 v1 时疆域取 eras/<短名>/engine.json（各卷都写）
@@ -212,10 +213,12 @@ def spec(slug):
     s = t.get("engine")
     if not s:
         sys.exit(f"eras/{slug}/era.toml 没有 [engine]，这一卷还没接上统一引擎")
+    if "reach" in s and s.get("outer") != "reach":
+        sys.exit(f"eras/{slug}/era.toml [engine] 写了 reach，只有 outer = \"reach\" 的卷才用得上")
     return s
 
 
-PASS_KEYS = ("walls", "prov_walls", "far_islands", "seeds")     # [[engine.pass]] 里可以改写的设置
+PASS_KEYS = ("walls", "prov_walls", "far_islands", "seeds", "reach")     # [[engine.pass]] 里可以改写的设置
 
 
 def passes(slug, s, N):

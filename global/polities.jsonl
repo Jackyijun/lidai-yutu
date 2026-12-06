@@ -1,3 +1,36 @@
+{"id":"仰韶文化","n":"仰韶文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:仰韶"],"colors":{"shiqian":["#3B8F93","#39A4A9"]},"en":"Yangshao culture"}
+{"id":"凌家滩文化","n":"凌家滩文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:凌家滩"],"colors":{"shiqian":["#917788","#AA859D"]},"en":"Lingjiatan culture"}
+{"id":"卡若文化","n":"卡若文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:卡若"],"colors":{"shiqian":["#C9A973","#E2BB79"]},"en":"Karuo culture"}
+{"id":"后冈二期文化","n":"后冈二期文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:后冈二期"],"colors":{"shiqian":["#5B84AE","#6497CA"]},"en":"Hougang II culture"}
+{"id":"后石家河文化","n":"后石家河文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:后石家河"],"colors":{"shiqian":["#B4845C","#CE9463"]},"en":"Late Shijiahe culture"}
+{"id":"大汶口文化","n":"大汶口文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:大汶口"],"colors":{"shiqian":["#5B84AE","#6497CA"]},"en":"Dawenkou culture"}
+{"id":"大溪文化","n":"大溪文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:大溪"],"colors":{"shiqian":["#777BB0","#878CCC"]},"en":"Daxi culture"}
+{"id":"宝墩文化","n":"宝墩文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:宝墩"],"colors":{"shiqian":["#C0C295","#D4D69C"]},"en":"Baodun culture"}
+{"id":"客省庄二期文化","n":"客省庄二期文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:客省庄二期"],"colors":{"shiqian":["#898065","#9F926B"]},"en":"Keshengzhuang II culture"}
+{"id":"小河沿文化","n":"小河沿文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:小河沿"],"colors":{"shiqian":["#9E7660","#B88569"]},"en":"Xiaoheyan culture"}
+{"id":"小珠山文化","n":"小珠山文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:小珠山"],"colors":{"shiqian":["#C1B8D4","#D6C9F0"]},"en":"Xiaozhushan culture"}
+{"id":"屈家岭文化","n":"屈家岭文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:屈家岭"],"colors":{"shiqian":["#858166","#99936D"]},"en":"Qujialing culture"}
+{"id":"崧泽文化","n":"崧泽文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:崧泽"],"colors":{"shiqian":["#78BFA6","#7ED5B7"]},"en":"Songze culture"}
+{"id":"广富林文化","n":"广富林文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:广富林"],"colors":{"shiqian":["#BDBAD6","#D0CCF3"]},"en":"Guangfulin culture"}
+{"id":"庙底沟二期文化","n":"庙底沟二期文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:庙底沟二期"],"colors":{"shiqian":["#99CDA3","#A4E3B0"]},"en":"Miaodigou II culture"}
+{"id":"昙石山文化","n":"昙石山文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:昙石山"],"colors":{"shiqian":["#D7B4B3","#F4C3C2"]},"en":"Tanshishan culture"}
+{"id":"河姆渡文化","n":"河姆渡文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:河姆渡"],"colors":{"shiqian":["#87C8E8","#96DCFF"]},"en":"Hemudu culture"}
+{"id":"油子岭文化","n":"油子岭文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:油子岭"],"colors":{"shiqian":["#898065","#9F926B"]},"en":"Youziling culture"}
+{"id":"海岱龙山文化","n":"海岱龙山文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:海岱龙山"],"colors":{"shiqian":["#708A56","#7E9E5E"]},"en":"Haidai Longshan culture"}
+{"id":"海生不浪文化","n":"海生不浪文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:海生不浪"],"colors":{"shiqian":["#708A56","#7E9E5E"]},"en":"Haishengbulang culture"}
+{"id":"王湾三期文化","n":"王湾三期文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:王湾三期"],"colors":{"shiqian":["#3B8F93","#39A4A9"]},"en":"Wangwan III culture"}
+{"id":"石家河文化","n":"石家河文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:石家河"],"colors":{"shiqian":["#E9AF90","#FDC2A3"]},"en":"Shijiahe culture"}
+{"id":"石峁文化","n":"石峁文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:石峁"],"colors":{"shiqian":["#78BFA6","#7ED5B7"]},"en":"Shimao culture"}
+{"id":"石峡文化","n":"石峡文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:石峡"],"colors":{"shiqian":["#69887C","#719D8C"]},"en":"Shixia culture"}
+{"id":"红山文化","n":"红山文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:红山"],"colors":{"shiqian":["#9E7660","#B88569"]},"en":"Hongshan culture"}
+{"id":"老虎山文化","n":"老虎山文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:老虎山"],"colors":{"shiqian":["#E6A9C5","#FFB9D9"]},"en":"Laohushan culture"}
+{"id":"良渚文化","n":"良渚文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:良渚"],"colors":{"shiqian":["#917788","#AA859D"]},"en":"Liangzhu culture"}
+{"id":"造律台文化","n":"造律台文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:造律台"],"colors":{"shiqian":["#917788","#AA859D"]},"en":"Zaolütai culture"}
+{"id":"钱山漾文化","n":"钱山漾文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:钱山漾"],"colors":{"shiqian":["#7DCCDA","#80E2F3"]},"en":"Qianshanyang culture"}
+{"id":"阿善文化","n":"阿善文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:阿善"],"colors":{"shiqian":["#777BB0","#878CCC"]},"en":"Ashan culture"}
+{"id":"陶寺文化","n":"陶寺文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:陶寺"],"colors":{"shiqian":["#AB6E64","#C67C70"]},"en":"Taosi culture"}
+{"id":"马家窑文化","n":"马家窑文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:马家窑"],"colors":{"shiqian":["#A7C2D5","#B1D7F1"]},"en":"Majiayao culture"}
+{"id":"齐家文化","n":"齐家文化","kind":"culture","eras":["shiqian"],"refs":["shiqian:齐家"],"colors":{"shiqian":["#777BB0","#878CCC"]},"en":"Qijia culture"}
 {"id":"东虢","n":"东虢","kind":"state","eras":["chunqiu"],"refs":["chunqiu:东虢"],"colors":{"chunqiu":["#519AA7","#65ABB8"]},"en":"East Guo"}
 {"id":"中山","n":"中山","kind":"state","eras":["chunqiu","zhanguo"],"refs":["chunqiu:中山","zhanguo:中山"],"colors":{"chunqiu":["#62AFA0","#65C5B3"],"zhanguo":["#62AFA0","#65C5B3"]},"en":"Zhongshan"}
 {"id":"义渠","n":"义渠","kind":"state","eras":["chunqiu","zhanguo"],"refs":["chunqiu:义渠","zhanguo:义渠"],"colors":{"chunqiu":["#AF9B84","#C8AC8C"],"zhanguo":["#AF9B84","#C8AC8C"]},"en":"Yiqu"}

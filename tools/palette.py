@@ -10,7 +10,7 @@
 再 python run.py --web。本工具先运行 core/v1/registry.py 与 core/v1/build.py --draft-colors（缺色的先用占位灰）出一遍 v1。
 
 色差的算法同 tools/colorcheck.py：浅、深两种底色上按页面的填色不透明度（部族、弃地、未定之地另乘 0.62，同页面）叠在陆地色上，量 CIEDE2000；
-相邻（共享边界）的按边界长度加权，要求色差 12 以上，相距 3° 以内的要求 5 以上；政权、单位两种着色都算，深色底权重减半。
+相邻（共享边界）的按边界长度加权，要求色差 12 以上，相距 3° 以内的要求 5 以上（史前卷的考古学文化：同一节点里相距再远也要 8 以上，图例逐一列出）；政权、单位两种着色都算，深色底权重减半。
 候选色：OKLCH 明度 0.60—0.80、彩度 0.04—0.08、色相每 10°；弃地、未定之地只用近灰的色；只出现在民国卷的政权只在民国卷
 「其余」色带（土黄—橄榄—绿—青绿）里选：国民党、共产党、日伪等派系另有色带，要照派系手定。深色由浅色在 OKLCH 里提亮 0.06、
 加彩 0.015 得出，同 palette.toml 现有的做法。
@@ -87,8 +87,11 @@ MG_OTHER = sorted({oklch(L, C, h) for L in (.62, .68, .74, .80) for C in (.045, 
                    for h in range(50, 195, 8) if in_gamut(L, C, h)})
 
 
+CO_W = .15   # 史前卷同一节点不相邻的两种文化的权重
+
+
 def tribe(kind):
-    """页面上淡色填充的几类（core/web/template.html 的 soft）：填色不透明度再乘 0.62"""
+    """页面上淡色填充的几类（core/web/template.html 的 soft）：填色不透明度再乘 0.62（史前卷的考古学文化只画虚线边，填色照常，不在此列）"""
     return kind in ("tribe", "waste", "misc")
 
 
@@ -138,7 +141,14 @@ def neighbours(B, targets):
                         dist = g.distance(G[j])
                         adj = dist < .05
                         w = max(g.boundary.intersection(G[j].buffer(.06)).length, .3) if adj else .2 / (1 + dist)
+                        if A["kind"] == "culture" and not adj:   # 史前卷：不相邻的文化按「同一节点」算（见下）
+                            continue
                         nb[A["gid"]].append((Bp["gid"], Bp["kind"], A["kind"], adj, w * (1 if not zhen else .35), era))
+                    if A["kind"] == "culture":   # 史前卷图例逐一列出同一节点的各文化：不相邻的相距多远都不要撞色（adj 记 None，要求色差 8 以上）
+                        for j, (_, qk, _) in enumerate(R):
+                            Bp = P[int(qk)]
+                            if j != i and Bp["gid"] != A["gid"] and not g.distance(G[j]) < .05:
+                                nb[A["gid"]].append((Bp["gid"], Bp["kind"], A["kind"], None, CO_W * (1 if not zhen else .35), era))
     return nb
 
 
@@ -200,7 +210,7 @@ def main():
             for _, hc, hk, gk, adj, w in edges:
                 for m, mw, mine, theirs in (("light", 1.0, c, hc[0]), ("dark", .5, dk, hc[1])):
                     de = de2000(blended(mine, m, gk), blended(theirs, m, hk))
-                    T = 12.0 if adj else 5.0
+                    T = 12.0 if adj else 8.0 if adj is None else 5.0
                     cost += mw * w * max(T - de, 0) ** 2 / T ** 2
                     if adj:
                         cost += mw * w * 3 * max(6 - de, 0) / 6

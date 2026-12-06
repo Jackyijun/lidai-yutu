@@ -33,6 +33,7 @@ DOCS = ROOT / "docs"
 
 # (短名, 图名, 起止)；顺序即卷次
 ERAS = [
+    ("shiqian",             "史前文化分布图",             "约前3500—约前2070"),
     ("chunqiu",             "春秋列国形势图",             "前770—前476"),
     ("zhanguo",             "战国列国形势图",             "前475—前212"),
     ("qinhan",              "秦汉形势图",                 "前212—184"),
@@ -67,7 +68,7 @@ def reads():
         import tomllib
         cfg = {s: tomllib.loads((ROOT / "eras" / s / "era.toml").read_text(encoding="utf8")).get("reads") for s in SLUGS}
         cfg = {s: c for s, c in cfg.items() if c}
-        KEYS, CK = {"eras", "rerun", "seeds", "check", "late"}, {"era", "year", "by_id"}
+        KEYS, CK = {"eras", "rerun", "seeds", "check", "late", "physical"}, {"era", "year", "by_id"}   # physical：core/v1/registry.py 读
         for s, c in cfg.items():
             w = f"eras/{s}/era.toml [reads]"
             if set(c) - KEYS:
@@ -79,11 +80,11 @@ def reads():
             ck = c.get("check")
             if ck is not None and (not isinstance(ck, dict) or set(ck) - CK or not {"era", "year"} <= set(ck)):
                 sys.exit(f"{w}：check 要写 era、year（可加 by_id）")
-            bad = [x for x in c["eras"] + c.get("seeds", []) + [(ck or {}).get("era"), c.get("late")] if x is not None and x not in SLUGS]
+            bad = [x for x in c["eras"] + c.get("seeds", []) + [(ck or {}).get("era"), c.get("late"), c.get("physical")] if x is not None and x not in SLUGS]
             if bad:
                 sys.exit(f"{w}：{'、'.join(map(str, bad))} 不是卷的短名")
-            if (ck and ck["era"] not in c["eras"]) or (c.get("late") and c["late"] not in c["eras"]):
-                sys.exit(f"{w}：check 的 era 与 late 要是 eras 里的卷")
+            if (ck and ck["era"] not in c["eras"]) or (c.get("late") and c["late"] not in c["eras"]) or (c.get("physical") and c["physical"] not in c["eras"]):
+                sys.exit(f"{w}：check 的 era、late 与 physical 要是 eras 里的卷")
         _READS = ({s: tuple(c["eras"]) for s, c in cfg.items()},
                   tuple(s for s, c in cfg.items() if c.get("rerun")),
                   {s: (c["check"]["era"], c["check"]["year"], c["check"].get("by_id", False)) for s, c in cfg.items() if "check" in c},

@@ -121,6 +121,8 @@
   .caption .chip i { font-style:normal; font-family:var(--f-mono); font-size:10px; color:var(--ink-3); margin-left:4px; }
   .caption .none { font-size:11.5px; color:var(--ink-3); }
   .caption .pl.gap { margin-left:10px; }
+  .caption .chip.evc { border-color:color-mix(in srgb, var(--c-culture) 45%, transparent); background:color-mix(in srgb, var(--c-culture) 8%, transparent); }
+  .caption .chip.evc:hover, .caption .chip.evc[aria-pressed="true"] { background:color-mix(in srgb, var(--c-culture) 18%, transparent); }
   .caption .chip.rg { border-color:color-mix(in srgb, var(--c-yanyun) 55%, transparent); background:color-mix(in srgb, var(--c-yanyun) 9%, transparent); font-weight:600; }
   .caption .chip.rg:hover, .caption .chip.rg[aria-pressed="true"] { background:color-mix(in srgb, var(--c-yanyun) 20%, transparent); }
   .caption .chip.rt { border-color:color-mix(in srgb, var(--c-route) 50%, transparent); background:color-mix(in srgb, var(--c-route) 8%, transparent); }
@@ -169,6 +171,7 @@
   .legend li button[aria-pressed="false"] svg { opacity:.3; }
   .legend .foot { margin-top:8px; padding-top:7px; border-top:1px solid var(--rule-soft); font-size:10.5px; line-height:1.55; color:var(--ink-3); }
   .legend .key { display:flex; gap:10px; flex-wrap:wrap; margin:0 0 8px; font-size:11px; color:var(--ink-2); }
+  .legend .key[hidden] { display:none; }
   .legend .key span { display:inline-flex; align-items:center; gap:5px; }
 
   .zoomers { right:14px; top:54px; padding:4px; display:grid; gap:3px; }
@@ -635,7 +638,9 @@
   // 单位种类：同一单位在不同节点可由部族升为政权（两晋的高句丽、柔然、高车），sn.kd 覆盖 UNITS[u].kind
   const kindOf = (u, sn = SNAPS[si]) => (sn && sn.kd && sn.kd[u]) || UNITS[u].kind;
   // 部族、弃地与杂项：淡填色、虚线、不计政权
-  const soft = (u, sn) => { const k = kindOf(u, sn); return k === "tribe" || k === "misc" || k === "waste"; };
+  // 淡画（虚线边、浅填色、不描政权粗边）：部族、杂处、弃地，以及考古学文化（史前卷：只画虚线边、不描粗边，填色照常浓淡，顶栏照常计数，见 cultureK）
+  const soft = (u, sn) => { const k = kindOf(u, sn); return k === "tribe" || k === "misc" || k === "waste" || k === "culture"; };
+  const cultureK = (u, sn) => kindOf(u, sn) === "culture";
 
   /* ---------------- 工具 ---------------- */
   const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
@@ -699,8 +704,8 @@
   const lnS = TIME === "ym" ? t => { let y = Math.floor(t + 1e-6), m = Math.round((t - y) * 12); if (m <= 0) { y -= 1; m = 12; } return `${y}.${m}`; } : tShort;
   // qinhan：通鉴纪年
   const yParts = t => { let y = Math.floor(t / 12); const m = t - y * 12 + 1; if (y < -104 && m >= 10) y += 1; return [y, m]; };
-  // 年份：公元前的写「前475」「475 BC」（春秋、战国、秦汉），公元后照写数字
-  const yTxt = y => LANG === "en" ? (y < 0 ? `${-y} BC` : `${y}`) : (y < 0 ? `前${-y}` : `${y}`);
+  // 年份：公元前的写「前475」「475 BC」（春秋、战国、秦汉），公元后照写数字；era.toml [web] approx_before 以前的写成约数（「约前2300」「c. 2300 BC」，史前、夏商西周）
+  const yTxt = (y, exact) => { const a = !exact && WEB.approx_before != null && y < WEB.approx_before; return LANG === "en" ? (y < 0 ? `${a ? "c.\u00a0" : ""}${-y} BC` : `${y}`) : (y < 0 ? `${a ? "约" : ""}前${-y}` : `${y}`); };
   const yLab = (t, tp) => { const [y, m] = yParts(t); return tp === "m" ? `${yTxt(y)}·${m}` : yTxt(y); };
   const sLab = s => yLab(s.y, s.tp);
   // 预处理各节点
@@ -738,6 +743,8 @@
   const CAP_SEED = new Map();
   for (const it of ITEMS) if (it.c === "capital" && it.at != null && SEEDS[it.at] && SEEDS[it.at].t !== "r" && kmLL(it, SEEDS[it.at]) <= 5) CAP_SEED.set(it.i, it.at);
   const capSeedOf = it => CAP_SEED.get(it.i) ?? null;
+  // 「都城」的说法：era.toml [web.capw] 的 of（为都城）、now（时为都城）、kd（年表的类别），各 [中, 英]（史前卷写「中心」「都邑」）
+  const CAPW = WEB.capw || {};
   const CAPS_AT = new Map();
   for (const it of ITEMS) { const s = capSeedOf(it); if (s != null) { if (!CAPS_AT.has(s)) CAPS_AT.set(s, []); CAPS_AT.get(s).push(it); } }
   for (const L of CAPS_AT.values()) L.sort((a, b) => a.yrs[0][0] - b.yrs[0][0] || a.i - b.i);
@@ -989,7 +996,7 @@
   const inPeriod = TIME === "ym" ? (it, j) => IT0(it) <= perHi(j) && IT1(it) > perLo(j) : (it, j) => IT0(it) <= perHi(j) && IT1(it) >= perLo(j);
   const ymMon = (y, m) => y >= GREG ? LZ(`${y} 年 ${m} 月`, `${MON_EN[m]} ${y}`) : LZ(`${yTxt(y)} 年${MN[m]}月`, `${ORD(m)} month, ${yTxt(y)}`);
   const ymText = sn => sn.m && sn.m !== 12 ? ymMon(sn.y, sn.m) : LZ(`${sn.y} 年`, `${sn.y}`);
-  const perText = { year: j => j > 0 ? (perLo(j) === perHi(j) ? yTxt(perHi(j)) : `${yTxt(perLo(j))}${DASH()}${yTxt(perHi(j))}`) : LZ(`${yTxt(perHi(j))} 年以前`, `up to ${yTxt(perHi(j))}`), ym: j => j > 0 ? LZ(`${ymText(SNAPS[j - 1])}后—${ymText(SNAPS[j])}`, `after ${ymText(SNAPS[j - 1])}, up to ${ymText(SNAPS[j])}`) : LZ(`${ymText(SNAPS[j])}以前`, `up to ${ymText(SNAPS[j])}`), t: j => j > 0 ? tRange(perLo(j), perHi(j)) : LZ(`${tShort(perHi(j))} 以前`, `up to ${tShort(perHi(j))}`), qinhan: j => j > 0 ? (sLab(SNAPS[j - 1]) === sLab(SNAPS[j]) ? sLab(SNAPS[j]) : `${yLab(perLo(j), SNAPS[j - 1].tp)}${DASH()}${sLab(SNAPS[j])}`) : LZ(`${sLab(SNAPS[j])} 以前`, `up to ${sLab(SNAPS[j])}`) }[TIME];
+  const perText = { year: j => j > 0 ? (perLo(j) === perHi(j) ? yTxt(perHi(j)) : `${yTxt(WEB.approx_before != null && SNAPS[j - 1].y < WEB.approx_before ? SNAPS[j - 1].y : perLo(j))}${DASH()}${yTxt(perHi(j))}`) : LZ(`${yTxt(perHi(j))} 年以前`, `up to ${yTxt(perHi(j))}`), ym: j => j > 0 ? LZ(`${ymText(SNAPS[j - 1])}后—${ymText(SNAPS[j])}`, `after ${ymText(SNAPS[j - 1])}, up to ${ymText(SNAPS[j])}`) : LZ(`${ymText(SNAPS[j])}以前`, `up to ${ymText(SNAPS[j])}`), t: j => j > 0 ? tRange(perLo(j), perHi(j)) : LZ(`${tShort(perHi(j))} 以前`, `up to ${tShort(perHi(j))}`), qinhan: j => j > 0 ? (sLab(SNAPS[j - 1]) === sLab(SNAPS[j]) ? sLab(SNAPS[j]) : `${yLab(perLo(j), SNAPS[j - 1].tp)}${DASH()}${sLab(SNAPS[j])}`) : LZ(`${sLab(SNAPS[j])} 以前`, `up to ${sLab(SNAPS[j])}`) }[TIME];
   const snapOfT = t => { const j = SNAPS.findIndex(s => NT(s) >= t); return j < 0 ? SNAPS.length - 1 : j; };
   const snapOfYear = y => { const j = SNAPS.findIndex(s => s.y >= y); return j < 0 ? SNAPS.length - 1 : j; };
   // 不在本期的条目跳到哪个节点：路线取终点
@@ -1003,7 +1010,8 @@
   const YOF = sn => TIME === "t" ? sn.t : sn.y;
   // 诸族的年代（era.toml [web] people：[起界, 起界文字, 止界, 止界文字, 「约」放最前]）
   const peopleSpan = it => {
-    const [lo, loT, hi, hiT, always] = WEB.people || [null, null, null, null, true], ap = LZ("约 ", "c. "), f = y => TIME === "qinhan" ? yLab(y) : yTxt(y);
+    if (WEB.people_txt) return pick(WEB.people_txt);   // 史前卷的传说地望：不写年代，只说标在哪些节点
+    const [lo, loT, hi, hiT, always] = WEB.people || [null, null, null, null, true], ap = LZ("约 ", "c. "), f = y => TIME === "qinhan" ? yLab(y) : yTxt(y, true);
     const A = loT && it.y0 <= lo ? pick(loT) : (always ? "" : ap) + f(it.y0), B = hiT && it.y1 >= hi ? pick(hiT) : f(it.y1);
     return (always ? ap : "") + A + DASH() + B;
   };
@@ -1045,7 +1053,7 @@
       const isZhen = sn.pol[u] !== undefined && sn.pol[u] !== u && !(WEB.zhen_flat && zhenMode);
       lTerr.append(el("path", {
         d: ringsD(rings), class: "terr", "data-k": k, "fill-rule": "evenodd", "vector-effect": "non-scaling-stroke", "stroke-linejoin": "round",
-        style: `fill:${uVar(u)};fill-opacity:${on ? "var(--s-op-hi)" : tribe ? "calc(var(--s-op) * .62)" : "var(--s-op)"};stroke:color-mix(in srgb, ${uVar(u)} 60%, var(--ink));stroke-width:${on ? 2.4 : isZhen ? .7 : 1}px;stroke-opacity:${isZhen ? .7 : .9}` + (tribe ? ";stroke-dasharray:5 3" : "")
+        style: `fill:${uVar(u)};fill-opacity:${on ? "var(--s-op-hi)" : tribe && !cultureK(u) ? "calc(var(--s-op) * .62)" : "var(--s-op)"};stroke:color-mix(in srgb, ${uVar(u)} 60%, var(--ink));stroke-width:${on ? 2.4 : isZhen ? .7 : 1}px;stroke-opacity:${isZhen ? .7 : .9}` + (tribe ? ";stroke-dasharray:5 3" : "")
       }));
       if (WEB.hatch === "zhen" ? zhenMode && sn.hset.has(u) : WEB.hatch !== "all" && WEB.hatch !== "pol" && sn.hset.has(u)) lHatch.append(el("path", { d: ringsD(rings), fill: "url(#hatch)", "fill-rule": "evenodd", "pointer-events": "none" }));
       if (lab) for (const L of sn.lzs[u] && lab === sn.lz[u] ? sn.lzs[u] : [lab]) terrLabels.push({ u, xy: proj(L[0], L[1]), area: L[2], r: L[3], text: sn.labOf(u), zhen: zhenMode && isZhen, soft: !!WEB.soft_label && soft(u) });
@@ -1585,11 +1593,11 @@
     lProv.setAttribute("display", layerOn.prov ? "inline" : "none");
     lBorder.setAttribute("display", layerOn.border ? "inline" : "none");
     drawInsetRect(); drawScale();
-    const np = sn.pols.filter(p => !soft(p)).length;
+    const np = sn.pols.filter(p => !soft(p) || cultureK(p)).length;
     const nz = sn.units.filter(u => sn.pol[u] !== u && !UNITS[u].x && !(WEB.count_skip_h && sn.hset.has(u))).length, [cz, cz1, czn] = WEB.count_zhen;
-    const [pz] = WEB.pol_word || ["个政权"];
+    const [pz, pe1 = "state", peN = "states"] = WEB.pol_word || ["个政权"];   // [中, 英单数, 英复数]
     document.getElementById("count").textContent = LZ(`${nodeDate(sn)} · ${np} ${pz}${nz ? " · " + nz + " " + cz : ""} · 视野内 ${nShown} 处`,
-      `${nodeDate(sn)} · ${np} state${np === 1 ? "" : "s"}${nz ? " · " + nz + " " + (nz === 1 ? cz1 : czn) : ""} · ${nShown} in view`);
+      `${nodeDate(sn)} · ${np} ${np === 1 ? pe1 : peN}${nz ? " · " + nz + " " + (nz === 1 ? cz1 : czn) : ""} · ${nShown} in view`);
   }
 
   /* ---------------- 比例尺 ---------------- */
@@ -1697,7 +1705,8 @@
     }
     if (t === "s") {
       const S = SEEDS[i], u = sn.own[i];
-      let meta = `<span class="mono">${LZ(`${nodeShort(sn)} 属`, `${nodeShort(sn)} · under`)}</span>`;
+      const [ow, owe] = WEB.own_word || ["属", "under"];   // 史前卷英文作 within（考古学文化不是政治隶属）
+      let meta = `<span class="mono">${LZ(`${nodeShort(sn)} ${ow}`, `${nodeShort(sn)} · ${owe}`)}</span>`;
       if (u >= 0) { const p = sn.pol[u]; meta += `<span class="tag st" style="--k:${uVar(u)}">${esc(sn.labOf(u))}</span>` + (p !== u ? `<span class="tag">${esc(sn.labOf(p))}</span>` : ""); }
       else meta += `<span class="tag">${pick(WEB.unowned || ["无属", "no state"])}</span>`;
       const seatOf = Object.entries(sn.seat).filter(([uu, s]) => s === i).map(([uu]) => sn.labOf(+uu));
@@ -1708,15 +1717,15 @@
       const caps = CAPS_AT.get(i);
       if (caps) {   // 为都城：政权、年代，都城名与州府此刻的名字不同的写「称……」（名字末尾括注的政权名不重复）
         const here = seedName(i, YY), capNm = it => { const n = iF(it, "old"), tail = LZ(`（${uShort(it.st)}）`, ` (${uShort(it.st)})`); return n.endsWith(tail) && n.length > tail.length ? n.slice(0, -tail.length) : n; };
-        meta += `<br><span class="mono">${LZ("为都城", "Capital of")}</span>` + caps.map(it => { const n = capNm(it); return `${esc(uShort(it.st))} ${yrsText(it.yrs)}` + (n !== here ? LZ(`，称${esc(n)}`, `, as ${esc(n)}`) : ""); }).join(LZ("；", "; ")); }
+        meta += `<br><span class="mono">${CAPW.of ? pick(CAPW.of) : LZ("为都城", "Capital of")}</span>` + caps.map(it => { const n = capNm(it); return `${esc(uShort(it.st))} ${yrsText(it.yrs)}` + (n !== here ? LZ(`，称${esc(n)}`, `, as ${esc(n)}`) : ""); }).join(LZ("；", "; ")); }
       return { old: seedName(i, YY), zh: seedZh(i, YY), mod: sMod(S), meta, note: sNote(S), chain: chainHTML(i), k: u >= 0 ? uVar(u) : "var(--ink-3)" };
     }
     const it = ITEMS[i];
     let meta = "";
-    if (it.c === "capital") meta = `<span class="tag st" style="--k:${uVar(it.st)}">${esc(uShort(it.st))}</span><span class="mono">${yrsText(it.yrs)}</span>` + (capActive(it, NT(sn)) ? LZ("时为都城", "capital at this date") : "");
+    if (it.c === "capital") meta = `<span class="tag st" style="--k:${uVar(it.st)}">${esc(uShort(it.st))}</span><span class="mono">${yrsText(it.yrs)}</span>` + (capActive(it, NT(sn)) ? (CAPW.now ? pick(CAPW.now) : LZ("时为都城", "capital at this date")) : "");
     else if (it.c === "battle") meta = `<span class="mono">${esc(iF(it, "yt"))}</span>${esc(iF(it, "sides"))}` + (it.cmd ? `<br><span class="mono">${LZ("主将", "Commanders")}</span>${esc(iF(it, "cmd"))}` : "");
     else if (it.c === "event") meta = `<span class="mono">${esc(iF(it, "yt"))}</span>`;
-    else if (it.c === "road" && it.yt) meta = `<span class="mono">${esc(iF(it, "yt"))}</span>` + (it.y > YY ? LZ("（尚未修筑）", " (not yet built)") : it.gone != null && YY >= it.gone ? LZ(`（${yTxt(it.gone)} 前后废弃）`, ` (abandoned c. ${yTxt(it.gone)})`) : "");
+    else if (it.c === "road" && it.yt) meta = `<span class="mono">${esc(iF(it, "yt"))}</span>` + (it.y > YY ? LZ("（尚未修筑）", " (not yet built)") : it.gone != null && YY >= it.gone ? LZ(`（${yTxt(it.gone, true)} 前后废弃）`, ` (abandoned c. ${yTxt(it.gone, true)})`) : "");
     else if (it.c === "jun") meta = `<span class="mono">${it.y0 > -9000 ? LZ(`${yTxt(it.y0)} 置`, `est. ${yTxt(it.y0)}`) : LZ("京畿", "capital region")}</span>` + LZ(` 郡治 ${esc(it.zhi)}`, ` · seat ${esc(iF(it, "zhi"))}`) + (junLive(it) ? "" : LZ(`（${yTxt(YY)} 尚未设置或不在秦境）`, ` (not yet established in ${yTxt(YY)}, or outside Qin)`));
     else if (it.c === "conc") meta = `<span class="tag st" style="--k:${uVar(it.st)}">${esc(uShort(it.st))}</span><span class="mono">${lnS(it.t0)}${DASH()}${it.t1 >= OPEN ? "" : lnS(it.t1)}</span>` + (lineOn(it, TT) ? "" : LZ("（本期不在）", " (not at this date)"));
     else if (LSTY[it.c] && it.t0 != null) meta = `<span class="mono">${lnS(it.t0)}${DASH()}${it.t1 >= OPEN ? "" : lnS(it.t1)}</span>` + (lineOn(it, TT) ? "" : LZ("本期尚未通车或已废", "not in service at this date"));
@@ -1922,7 +1931,7 @@
   const TL = LIDAI.timeline({
     root: document.getElementById("tl"), n: SNAPS.length,
     pos: j => TIME === "qinhan" ? (SNAPS[j].y + .5) / 12 : SNAPS[j].y + (SNAPS[j].m ? (SNAPS[j].m - .5) / 12 : .5),
-    axis: TIME === "qinhan" || (TIME === "year" && SNAPS[0].y < 0) ? y => yTxt(y) : undefined,
+    axis: TIME === "qinhan" || (TIME === "year" && SNAPS[0].y < 0) ? y => yTxt(y, true) : undefined,   // 细条上的是刻度，不加「约」
     label: j => { const s = SNAPS[j]; return TIME === "qinhan" ? sLab(s) : TIME === "t" ? `${s.y}·${s.m}` : WEB.tick_m && s.m && s.m !== 12 ? `${yTxt(s.y)}·${s.m}` : yTxt(s.y); },
     short: j => { const s = SNAPS[j]; return (LANG === "en" ? s.she || s.sh : s.sh) || ""; },
     era: j => { const s = SNAPS[j]; return !WEB.era_once || j === 0 || SNAPS[j - 1].y !== s.y ? snEra(s) : ""; },
@@ -1948,10 +1957,11 @@
     prevBtn.disabled = j <= 0; nextBtn.disabled = j >= SNAPS.length - 1;
     if (fa === nextBtn && nextBtn.disabled && !prevBtn.disabled) prevBtn.focus(); else if (fa === prevBtn && prevBtn.disabled && !nextBtn.disabled) nextBtn.focus();   // 到头变灰时焦点移到另一个，不丢
     const s = SNAPS[j];
-    const bs = ITEMS.filter(it => it.c === "battle" && inPeriod(it, j)).sort((a, b) => IT0(a) - IT0(b));
+    const [pbC, pbW] = WEB.pbs || ["battle", ["本期战役", "Battles"]];   // 说明下一行列本期哪一类条目（史前卷没有战役，列事件）
+    const bs = ITEMS.filter(it => it.c === pbC && inPeriod(it, j)).sort((a, b) => IT0(a) - IT0(b));
     document.getElementById("caption").innerHTML = `<span class="y">${TIME === "t" ? tLong(s.t) : TIME === "qinhan" ? sLab(s) : yTxt(s.y)}${snEra(s) ? " · " + esc(snEra(s)) : ""}</span>${s.era2 ? `<span class="y2">${esc(snEra2(s))}</span>` : ""}${s.jn && WEB.jn ? `<span class="jn">${pick(WEB.jn[s.jn])}</span>` : ""}<b>${esc(snT(s))}</b>${esc(snD(s))}` +
-      `<div class="pbs"><span class="pl">${LZ("本期战役", "Battles")} <span class="mono">${perText(j)}</span></span>` +
-      (bs.length ? bs.map(it => `<button class="chip" data-k="${keyOf("i", it.i)}" aria-pressed="${selected === keyOf("i", it.i)}">${esc(iF(it, "old"))}<i>${TIME === "t" ? tShort(it.t) : TIME === "qinhan" ? esc(iF(it, "yt")) : yTxt(it.y)}</i></button>`).join("")
+      `<div class="pbs"><span class="pl">${pick(pbW)} <span class="mono">${perText(j)}</span></span>` +
+      (bs.length ? bs.map(it => `<button class="chip${pbC === "event" ? " evc" : ""}" data-k="${keyOf("i", it.i)}" aria-pressed="${selected === keyOf("i", it.i)}">${esc(iF(it, "old"))}<i>${TIME === "t" ? tShort(it.t) : TIME === "qinhan" ? esc(iF(it, "yt")) : yTxt(it.y)}</i></button>`).join("")
                  : `<span class="none">${LZ("无", "none")}</span>`) +
       (() => { const rs = ITEMS.filter(it => it.c === "route" && inPeriod(it, j)), lab = `<span class="pl gap">${pick(WEB.route_chip || ["行军", "Campaign"])}</span>`; return rs.length ? lab + rs.map(it => `<button class="chip rt" data-k="${keyOf("i", it.i)}" aria-pressed="${selected === keyOf("i", it.i)}">${esc(iF(it, "old"))}</button>`).join("") : ""; })() +
       ITEMS.filter(it => it.c === "region" && regionOn(it, NT(s))).map(it => `<span class="pl gap">${LZ("要地", "Region")}</span><button class="chip rg" data-k="${keyOf("i", it.i)}" aria-pressed="${selected === keyOf("i", it.i)}">${esc(iF(it, "old"))}</button>`).join("") + `</div>`;
@@ -2031,7 +2041,7 @@
   /* ---------------- 本期新亡（灭国表，《规范-页面》第八节） ---------------- */
   // 每条：yr 年、mo 月（可无）、ca 约数、t 时间值（单位同节点）、ks 所涉单位、how 方式、ti/tie 年表标题、p/pe 经过、chron 为 false 时年表里已有同一件事（只用来划图例）
   const FALLS = DATA.falls || [];
-  const fallYT = f => (f.ca ? LZ("约", "c. ") : "") + (!f.mo ? (TIME === "t" || TIME === "ym" ? LZ(`${f.yr} 年`, `${f.yr}`) : yTxt(f.yr))
+  const fallYT = f => (f.ca ? LZ("约", "c. ") : "") + (!f.mo ? (TIME === "t" || TIME === "ym" ? LZ(`${f.yr} 年`, `${f.yr}`) : yTxt(f.yr, f.ca))
     : TIME === "t" ? tLong(f.t) : TIME === "qinhan" ? yLab(f.t, "m") : ymMon(f.yr, f.mo));
   // 年表类别：归附（降、内属、臣服、并，标题不以「亡」收尾）／败亡（方式为「亡」：割据者败死、为部下所杀等）／灭国（其余）
   const fallKD = f => ["降", "内属", "臣服", "并"].includes(f.how) && !f.ti.endsWith("亡") ? LZ("归附", "Submission") : f.how === "亡" ? LZ("败亡", "Defeat") : LZ("灭国", "Fall of a state");
@@ -2176,10 +2186,10 @@
     if (ITEMS.some(it => it.c === "pass" && it.yrs)) {
       const list = ITEMS.filter(it => it.c === "pass" && match(keyOf("i", it.i)));
       const cur = list.filter(it => passOn(it, YY)), rest = list.filter(it => !passOn(it, YY));
-      total += group("pass", LZ("关隘", "Passes"), LZ(`本期 ${cur.length} · 共 ${list.length}`, `${cur.length} this period · ${list.length} total`), K_OF.pass,
+      total += group("pass", pick(WEB.pass_group || ["关隘", "Passes"]), LZ(`本期 ${cur.length} · 共 ${list.length}`, `${cur.length} this period · ${list.length} total`), K_OF.pass,
         [...cur, ...rest].map(it => { const k = keyOf("i", it.i), f = info(k, "row"); return rowEl(k, K_OF.pass, f.old, f.mod, f.meta, f.note, null, !passOn(it, YY), null, f.zh); }));
     }
-    else simple("pass", "pass", LZ("关隘", "Passes"), "");
+    else simple("pass", "pass", pick(WEB.pass_group || ["关隘", "Passes"]), "");
     periodic("event", "event", pick(WEB.event_group || ["事件 · 文化", "Events & culture"]));
     if (JUN.size) {   // 秦郡（战国）：本期在秦境内的排前面
       const list = ITEMS.filter(it => it.c === "jun" && match(keyOf("i", it.i))), cur = list.filter(junLive), rest = list.filter(it => !junLive(it));
@@ -2206,7 +2216,7 @@
       total += group("road", pick(WEB.road_group || ["古道 · 栈道", "Ancient roads & plank roads"]), "", K_OF.road, rl.map(it => { const k = keyOf("i", it.i), f = info(k, "row"); return rowEl(k, K_OF.road, f.old, f.mod, f.meta, f.note, null, false, null, f.zh); })); }
     let wl = ITEMS.filter(it => (it.c === "river" || it.c === "canal" || it.c === "desert") && match(keyOf("i", it.i)));
     total += group("river", LZ("水系 · 湖泽 · 运河 · 荒漠", "Rivers · lakes · canals · deserts"), LZ("古名 → 今名", "historical → modern"), "var(--water)", wl.map(it => { const k = keyOf("i", it.i), f = info(k, "row"); return rowEl(k, K_OF[it.c], f.old, f.mod, it.c === "canal" ? f.meta : "", f.note, null, it.c === "canal" && it.y0 > YY, null, f.zh); }));
-    simple("people", "people", LZ("周边诸族", "Peoples"), "");
+    simple("people", "people", pick(WEB.people_group || ["周边诸族", "Peoples"]), "");
     // 其他时期
     const here = new Set([...sn.units, ...sn.pols]);
     const others = UNITS.map((u, i) => i).filter(u => !here.has(u) && presentIn(u).length && match(keyOf("u", u)));
@@ -2248,7 +2258,7 @@
         : it.c === "conc" || LSTY[it.c] && it.t0 != null ? `${lnS(it.t0)}${DASH()}${it.t1 >= OPEN ? "" : lnS(it.t1)}`
         : it.c === "route" && WEB.route_when_mod ? esc(iF(it, "mod"))
         : it.c === "canal" && WEB.canal_when ? (it.y0 > 0 ? `${it.y0}` : WEB.canal_when === "bc" ? LZ(`前${-it.y0}`, `${-it.y0} BC`) : LZ("秦", "Qin"))
-        : it.c === "jun" ? (it.y0 > -9000 ? yTxt(it.y0) : LZ("京畿", "capital region")) : it.yt ? esc(iF(it, "yt")) : it.c === "people" ? `${TIME === "qinhan" ? yLab(it.y0) : yTxt(it.y0)}${DASH()}${WEB.people_open && it.y1 >= WEB.people[2] ? "" : TIME === "qinhan" ? yLab(it.y1) : yTxt(it.y1)}`
+        : it.c === "jun" ? (it.y0 > -9000 ? yTxt(it.y0) : LZ("京畿", "capital region")) : it.yt ? esc(iF(it, "yt")) : it.c === "people" && WEB.people_txt ? esc(pick(WEB.people_txt)) : it.c === "people" ? `${TIME === "qinhan" ? yLab(it.y0) : yTxt(it.y0)}${DASH()}${WEB.people_open && it.y1 >= WEB.people[2] ? "" : TIME === "qinhan" ? yLab(it.y1) : yTxt(it.y1)}`
         : it.c === "river" && it.y0 != null && TIME === "t" ? `${tShort(it.y0)}${DASH()}${tShort(it.y1)}` : "";
       addRow(keyOf("i", it.i), iF(it, "old"), it.c === "route" && WEB.route_when_mod ? "" : iF(it, "mod"), pick(CATNAME[it.c]) + (it.c === "capital" || it.c === "conc" ? LZ("·", " · ") + uShort(it.st) : ""), it.c === "capital" || it.c === "conc" ? uVar(it.st) : K_OF[it.c], when, ll,
         it.c === "battle" ? `${iF(it, "sides")}${LZ("。", ". ")}${iF(it, "note")}` : iF(it, "note"), null, it.old);
@@ -2275,7 +2285,7 @@
       if (it.c === "road" && WEB.road_chron && it.y != null && it.y > (DATA.p0 ?? -Infinity)) ev.push({ y: TIME === "ym" ? it.y + .5 : it.y, yt, t: t0, zh: it.old, kd: pick(CATNAME.road), p: note, col: K_OF.road, k });
       // 都城一行的政权名可在 era.toml [web] cap_st 按都城另写（宋元：忽必烈 1271 年才建号大元，此前的开平、中都仍记在大蒙古国名下）
       const cs = WEB.cap_st && WEB.cap_st[it.old];
-      if (it.c === "capital") for (const [a] of it.yrs) if (capIn(a)) ev.push({ y: a, yt: TIME === "t" ? tLong(a) : TIME === "qinhan" ? yLab(a) : yTxt(Math.floor(a)), t: LZ((WEB.cap_text || "{st}都{old}").replace("{st}", cs ? cs[0] : UNITS[it.st].n).replace("{old}", it.old), t0), zh: it.old, kd: LZ("都城", `Capital · ${cs ? cs[1] : uShort(it.st)}`), p: note, col: uVar(it.st), k });
+      if (it.c === "capital") for (const [a] of it.yrs) if (capIn(a)) ev.push({ y: a, yt: TIME === "t" ? tLong(a) : TIME === "qinhan" ? yLab(a) : yTxt(Math.floor(a)), t: LZ((WEB.cap_text || "{st}都{old}").replace("{st}", cs ? cs[0] : UNITS[it.st].n).replace("{old}", it.old), t0), zh: it.old, kd: CAPW.kd ? pick(CAPW.kd).replace("{st}", cs ? cs[1] : uShort(it.st)) : LZ("都城", `Capital · ${cs ? cs[1] : uShort(it.st)}`), p: note, col: uVar(it.st), k });
     }
     // 灭国与归附（灭国表）：年表里已有同一件事的（chron 为 false）只用来划图例；点击跳到地图上这一国消失的节点
     fellMap("p"); if (WEB.legend_units) fellMap("u");
@@ -2360,7 +2370,8 @@
     for (const [id, zh, en] of [["zin", "放大", "Zoom in"], ["zout", "缩小", "Zoom out"], ["zreset", "复位", "Reset view"]]) { at($(id), "title", zh, en); at($(id), "aria-label", zh, en); }
     txt("zreset", "复位", "Reset");
     txt("legtitle", "图例", "Legend"); if (!WEB.legsub) txt("legsub", "本时期政权", "States in this period");
-    txt("key1", "政权疆界", "State border"); txt("key2", ...WEB.key2); $("key2").parentNode.hidden = !WEB.key2[0]; if (WEB.key_route) txt("key3", "行军路线", "Campaign route");
+    txt("key1", ...(WEB.key1 || ["政权疆界", "State border"])); $("key1").parentNode.hidden = WEB.key1 === false; txt("key2", ...WEB.key2); $("key2").parentNode.hidden = !WEB.key2[0]; if (WEB.key_route) txt("key3", "行军路线", "Campaign route");
+    if (WEB.key1 === false && !WEB.key2[0] && !WEB.key_route) $("key1").closest(".key").hidden = true;   // 三项都不列（史前卷）：整行收起，不留空行
     $("legfoot").textContent = LZ(FOOT_ZH, FOOT_EN);
     txt("repotxt", "源码", "Source");
     at($("repo"), "title", "在 GitHub 查看源码（新标签页打开）", "View source on GitHub (opens in a new tab)"); at($("repo"), "aria-label", "在 GitHub 查看源码（新标签页打开）", "View source on GitHub (opens in a new tab)");

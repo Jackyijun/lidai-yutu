@@ -1,0 +1,101 @@
+{
+ "prov:上海": {
+  "n": "Shanghai"
+ },
+ "prov:云南": {
+  "n": "Yunnan"
+ },
+ "prov:内蒙古": {
+  "n": "Inner Mongolia"
+ },
+ "prov:北京": {
+  "n": "Beijing"
+ },
+ "prov:台湾": {
+  "n": "Taiwan"
+ },
+ "prov:吉林": {
+  "n": "Jilin"
+ },
+ "prov:四川": {
+  "n": "Sichuan"
+ },
+ "prov:天津": {
+  "n": "Tianjin"
+ },
+ "prov:宁夏": {
+  "n": "Ningxia"
+ },
+ "prov:安徽": {
+  "n": "Anhui"
+ },
+ "prov:山东": {
+  "n": "Shandong"
+ },
+ "prov:山西": {
+  "n": "Shanxi"
+ },
+ "prov:广东": {
+  "n": "Guangdong"
+ },
+ "prov:广西": {
+  "n": "Guangxi"
+ },
+ "prov:新疆": {
+  "n": "Xinjiang"
+ },
+ "prov:江苏": {
+  "n": "Jiangsu"
+ },
+ "prov:江西": {
+  "n": "Jiangxi"
+ },
+ "prov:河北": {
+  "n": "Hebei"
+ },
+ "prov:河南": {
+  "n": "Henan"
+ },
+ "prov:浙江": {
+  "n": "Zhejiang"
+ },
+ "prov:海南": {
+  "n": "Hainan"
+ },
+ "prov:湖北": {
+  "n": "Hubei"
+ },
+ "prov:湖南": {
+  "n": "Hunan"
+ },
+ "prov:甘肃": {
+  "n": "Gansu"
+ },
+ "prov:福建": {
+  "n": "Fujian"
+ },
+ "prov:西藏": {
+  "n": "Tibet"
+ },
+ "prov:贵州": {
+  "n": "Guizhou"
+ },
+ "prov:辽宁": {
+  "n": "Liaoning"
+ },
+ "prov:重庆": {
+  "n": "Chongqing"
+ },
+ "prov:陕西": {
+  "n": "Shaanxi"
+ },
+ "prov:青海": {
+  "n": "Qinghai"
+ },
+ "prov:香港": {
+  "n": "Hong Kong"
+ },
+ "prov:黑龙江": {
+  "n": "Heilongjiang"
+ }
+}

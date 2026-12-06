@@ -1,0 +1,1102 @@
+{
+ "capital:凌家滩": {
+  "mod": "Tongzha Town, Hanshan, Anhui",
+  "note": "The central settlement of the Lingjiatan culture; its altar and cemetery yielded a jade dragon, a jade eagle, jade human figures and an incised jade plaque held in a jade turtle shell.",
+  "old": "Lingjiatan"
+ },
+ "capital:南佐": {
+  "mod": "Houguanzhai Town, Xifeng District, Qingyang, Gansu",
+  "note": "A capital-scale settlement of the late Yangshao culture (about 5,100–4,700 years ago): nine rammed-earth platforms surround a \"palace enclosure\" with walls and a moat; its main hall covers more than 700 square metres.",
+  "old": "Nanzuo"
+ },
+ "capital:双槐树": {
+  "mod": "Heluo Town, Gongyi, Henan",
+  "note": "A capital-scale settlement of the middle and late Yangshao culture (about 5,300 years ago), with three rings of moats and large rammed-earth buildings; a tusk carving of a domesticated silkworm was found there. It has been called the \"Heluo ancient state\".",
+  "old": "Shuanghuaishu"
+ },
+ "capital:城子崖": {
+  "mod": "Longshan Subdistrict, Zhangqiu District, Jinan, Shandong",
+  "note": "The type site of the Longshan culture (found in 1928), with rammed-earth walls; later a walled town of the Yueshi culture.",
+  "old": "Chengziya"
+ },
+ "capital:宝墩": {
+  "mod": "Baodun Town, Xinjin District, Chengdu, Sichuan",
+  "note": "The earliest and largest known prehistoric walled town on the Chengdu Plain (about 2.76 million square metres), with inner and outer walls; the earliest suspected rice fields on the Chengdu Plain were found here.",
+  "old": "Baodun"
+ },
+ "capital:焦家": {
+  "mod": "Zhangqiu District, Jinan, Shandong",
+  "note": "A walled town founded in the middle Dawenkou culture: the earliest prehistoric walled site on the lower Yellow River. Late large tombs have nested coffins and jade axes.",
+  "old": "Jiaojia"
+ },
+ "capital:牛河梁": {
+  "mod": "between Lingyuan and Jianping, Liaoning",
+  "note": "The altars, temple and cairn tombs of the late Hongshan culture: the goddess temple yielded a clay goddess head, and the cairn tombs jade pig-dragons and hooked-cloud jades. A leading example of the first stage of the age of early states.",
+  "old": "Niuheliang"
+ },
+ "capital:王城岗": {
+  "mod": "Gaocheng Town, Dengfeng, Henan",
+  "note": "A walled site of the Wangwan III culture with a small and a large enclosure; the large one is radiocarbon-dated to around 2100 BC. The old text of the Bamboo Annals says \"Yu had his capital at Yangcheng\", and one view identifies Wangchenggang as Yangcheng.",
+  "old": "Wangchenggang"
+ },
+ "capital:石家河": {
+  "mod": "Shijiahe Town, Tianmen, Hubei",
+  "note": "The largest prehistoric centre on the middle Yangtze. Its walls were begun in the late Qujialing culture and the city flourished most under the Shijiahe culture, ringed by dozens of settlements; fine jades come from the Late Shijiahe period.",
+  "old": "Shijiahe"
+ },
+ "capital:石峁": {
+  "mod": "Gaojiabao Town, Shenmu, Shaanxi",
+  "note": "The largest known walled town of the late Longshan period in China (more than 4 million square metres): the Huangchengtai platform and inner and outer stone walls, with jades set into the walls and carved stone deity faces on the Huangchengtai revetment. Built no later than 2300 BC, abandoned around 1800 BC.",
+  "old": "Shimao"
+ },
+ "capital:良渚古城": {
+  "mod": "Pingyao Town, Yuhang District, Hangzhou, Zhejiang",
+  "note": "The capital of the Liangzhu culture: the palace platform of Mojiaoshan, inner and outer walls and an outer system of dams; the elite tombs of Fanshan and Yaoshan yielded jade cong and axes. The end date follows the systematic dating published in 2026 (the Liangzhu culture ends about 4,500 years ago); traditionally about 2300 BC.",
+  "old": "Liangzhu City"
+ },
+ "capital:陶寺": {
+  "mod": "Taosi Town, Xiangfen, Shanxi",
+  "note": "The capital of the Taosi culture (about 4,300–3,900 years ago): palace enclosure, observatory and royal-scale tombs; it has yielded a painted dragon plate, a flat flask with characters written in red, and a copper bell. It is cited as evidence for the view that \"Yao had his capital at Pingyang\" (one view).",
+  "old": "Taosi"
+ },
+ "city:三星堆": {
+  "mod": "Guanghan, Sichuan",
+  "note": "The first phase of the site belongs to the Baodun culture; for the later Sanxingdui culture see the Xia, Shang and Western Zhou map.",
+  "old": "Sanxingdui"
+ },
+ "city:三里河": {
+  "mod": "Jiaozhou, Shandong",
+  "old": "Sanlihe"
+ },
+ "city:下王岗": {
+  "mod": "Xichuan, Henan",
+  "note": "A site on the Dan River whose layers run from Yangshao through Qujialing and Shijiahe to Central Plains Longshan, recording the advance and retreat of northern and southern cultures here.",
+  "old": "Xiawanggang"
+ },
+ "city:东下冯": {
+  "mod": "Xiaxian, Shanxi",
+  "old": "Dongxiafeng"
+ },
+ "city:东山嘴": {
+  "mod": "Kazuo, Liaoning",
+  "note": "A Hongshan ritual site with square and round stone altars.",
+  "old": "Dongshanzui"
+ },
+ "city:两城镇": {
+  "mod": "Donggang District, Rizhao, Shandong",
+  "note": "One of the largest settlements of the Haidai Longshan culture, with eggshell-thin black pottery and jades.",
+  "old": "Liangchengzhen"
+ },
+ "city:中堡岛": {
+  "mod": "Yichang, Hubei",
+  "old": "Zhongbaodao"
+ },
+ "city:仰韶村": {
+  "mod": "Yangshao Village, Mianchi, Henan",
+  "note": "Type site of the Yangshao culture, excavated by J. G. Andersson in 1921: the starting point of modern archaeology in China.",
+  "old": "Yangshaocun"
+ },
+ "city:八里岗": {
+  "mod": "Dengzhou, Henan",
+  "old": "Baligang"
+ },
+ "city:关庙山": {
+  "mod": "Zhijiang, Hubei",
+  "old": "Guanmiaoshan"
+ },
+ "city:北阴阳营": {
+  "mod": "Nanjing, Jiangsu",
+  "old": "Beiyinyangying"
+ },
+ "city:北首岭": {
+  "mod": "Jintai District, Baoji, Shaanxi",
+  "old": "Beishouling"
+ },
+ "city:半坡": {
+  "mod": "Baqiao District, Xi'an, Shaanxi",
+  "note": "Type site of the early Yangshao Banpo type: a moated settlement.",
+  "old": "Banpo"
+ },
+ "city:卡若": {
+  "mod": "Chamdo, Tibet",
+  "note": "Type site of the Karuo culture.",
+  "old": "Karuo"
+ },
+ "city:古城寨": {
+  "mod": "Quliang Town, Xinmi, Henan",
+  "note": "A walled site of the Wangwan III culture with well-preserved walls, a large rammed-earth platform and an encircling corridor.",
+  "old": "Guchengzhai"
+ },
+ "city:后冈": {
+  "mod": "Anyang, Henan",
+  "note": "Type site of the Hougang II culture, with rammed-earth walls.",
+  "old": "Hougang"
+ },
+ "city:周家庄": {
+  "mod": "Jiangxian, Shanxi",
+  "note": "A large moated settlement of the Taosi culture.",
+  "old": "Zhoujiazhuang"
+ },
+ "city:喇家": {
+  "mod": "Guanting Town, Minhe, Qinghai",
+  "note": "A Qijia culture settlement with traces of an earthquake and a flood; a bowl of noodle-like food about four thousand years old was found here.",
+  "old": "Lajia"
+ },
+ "city:城头山": {
+  "mod": "Lixian, Hunan",
+  "note": "One of the earliest known walled sites in China, founded in the Daxi period and enlarged in the Qujialing period.",
+  "old": "Chengtoushan"
+ },
+ "city:大地湾": {
+  "mod": "Wuying Town, Qin'an, Gansu",
+  "note": "In the late Yangshao period it had a large building of more than 400 square metres (F901).",
+  "old": "Dadiwan"
+ },
+ "city:大墩子": {
+  "mod": "Pizhou, Jiangsu",
+  "old": "Dadunzi"
+ },
+ "city:大汶口": {
+  "mod": "Tai'an, Shandong",
+  "note": "Type site of the Dawenkou culture.",
+  "old": "Dawenkou"
+ },
+ "city:大河村": {
+  "mod": "Jinshui District, Zhengzhou, Henan",
+  "note": "A large settlement from the Yangshao culture to the Longshan period, known for painted pottery with celestial motifs.",
+  "old": "Dahecun"
+ },
+ "city:大溪": {
+  "mod": "Wushan, Chongqing",
+  "note": "Type site of the Daxi culture.",
+  "old": "Daxi"
+ },
+ "city:姜寨": {
+  "mod": "Lintong District, Xi'an, Shaanxi",
+  "note": "A moated settlement of the early Yangshao culture, its houses arranged around a central square.",
+  "old": "Jiangzhai"
+ },
+ "city:孟庄": {
+  "mod": "Huixian, Henan",
+  "note": "A walled site of the Longshan period.",
+  "old": "Mengzhuang"
+ },
+ "city:宗日": {
+  "mod": "Tongde, Qinghai",
+  "old": "Zongri"
+ },
+ "city:客省庄": {
+  "mod": "Chang'an District, Xi'an, Shaanxi",
+  "note": "Type site of the Keshengzhuang II culture.",
+  "old": "Keshengzhuang"
+ },
+ "city:寨子塔": {
+  "mod": "Jungar Banner, Inner Mongolia",
+  "note": "A stone-walled town on the bank of the Yellow River.",
+  "old": "Zhaizita"
+ },
+ "city:寺墩": {
+  "mod": "Changzhou, Jiangsu",
+  "note": "Large Liangzhu tombs here yielded dozens of jade cong and bi.",
+  "old": "Sidun"
+ },
+ "city:尉迟寺": {
+  "mod": "Xutuan Town, Mengcheng, Anhui",
+  "note": "A moated settlement of the late Dawenkou culture with long rows of connected houses.",
+  "old": "Yuchisi"
+ },
+ "city:小河沿": {
+  "mod": "Aohan Banner, Inner Mongolia",
+  "note": "Type site of the Xiaoheyan culture.",
+  "old": "Xiaoheyan"
+ },
+ "city:小珠山": {
+  "mod": "Guanglu Island, Changhai, Liaoning",
+  "note": "Type site of the Xiaozhushan culture.",
+  "old": "Xiaozhushan"
+ },
+ "city:尧王城": {
+  "mod": "Lanshan District, Rizhao, Shandong",
+  "note": "A large walled site of the Haidai Longshan culture.",
+  "old": "Yaowangcheng"
+ },
+ "city:屈家岭": {
+  "mod": "Jingshan, Hubei",
+  "note": "Type site of the Qujialing culture.",
+  "old": "Qujialing"
+ },
+ "city:崧泽": {
+  "mod": "Qingpu District, Shanghai",
+  "note": "Type site of the Songze culture.",
+  "old": "Songze"
+ },
+ "city:师赵村": {
+  "mod": "Maiji District, Tianshui, Gansu",
+  "old": "Shizhaocun"
+ },
+ "city:平粮台": {
+  "mod": "Huaiyang District, Zhoukou, Henan",
+  "note": "A walled site of the Zaolütai culture: a square town with ceramic drainpipes and gates.",
+  "old": "Pingliangtai"
+ },
+ "city:广富林": {
+  "mod": "Songjiang District, Shanghai",
+  "note": "Type site of the Guangfulin culture.",
+  "old": "Guangfulin"
+ },
+ "city:庙底沟": {
+  "mod": "Shanzhou District, Sanmenxia, Henan",
+  "note": "Type site of both the Miaodigou phase and the Miaodigou II culture.",
+  "old": "Miaodigou"
+ },
+ "city:放鹰台": {
+  "mod": "Wuhan, Hubei",
+  "old": "Fangyingtai"
+ },
+ "city:教场铺": {
+  "mod": "Chiping, Shandong",
+  "note": "A walled site of the Longshan period.",
+  "old": "Jiaochangpu"
+ },
+ "city:昙石山": {
+  "mod": "Minhou, Fujian",
+  "note": "Type site of the Tanshishan culture.",
+  "old": "Tanshishan"
+ },
+ "city:景阳冈": {
+  "mod": "Yanggu, Shandong",
+  "note": "A walled site of the Longshan period.",
+  "old": "Jingyanggang"
+ },
+ "city:林家": {
+  "mod": "Dongxiang, Gansu",
+  "note": "A Majiayao culture site where a bronze knife was found.",
+  "old": "Linjia"
+ },
+ "city:柳湾": {
+  "mod": "Ledu, Qinghai",
+  "note": "A large cemetery from the Banshan and Machang phases to the Qijia culture, with more than ten thousand painted pots.",
+  "old": "Liuwan"
+ },
+ "city:案板": {
+  "mod": "Fufeng, Shaanxi",
+  "old": "Anban"
+ },
+ "city:桐林": {
+  "mod": "Linzi District, Zibo, Shandong",
+  "note": "A large walled site of the Longshan period.",
+  "old": "Tonglin"
+ },
+ "city:河姆渡": {
+  "mod": "Yuyao, Zhejiang",
+  "note": "Type site of the Hemudu culture: pile-dwellings and remains of rice farming.",
+  "old": "Hemudu"
+ },
+ "city:泉护村": {
+  "mod": "Huazhou District, Weinan, Shaanxi",
+  "old": "Quanhucun"
+ },
+ "city:海生不浪": {
+  "mod": "Togtoh, Inner Mongolia",
+  "note": "Type site of the Haishengbulang culture.",
+  "old": "Haishengbulang"
+ },
+ "city:涧沟": {
+  "mod": "Handan, Hebei",
+  "old": "Jiangou"
+ },
+ "city:王湾": {
+  "mod": "Luoyang, Henan",
+  "note": "Type site of the Wangwan III culture.",
+  "old": "Wangwan"
+ },
+ "city:瓦店": {
+  "mod": "Yuzhou, Henan",
+  "note": "A large moated settlement of the Wangwan III culture. Yuzhou was anciently called Yangzhai; the Hanshu treatise on geography says \"Yangzhai, the state of Yu of Xia\" (one view).",
+  "old": "Wadian"
+ },
+ "city:皇娘娘台": {
+  "mod": "Wuwei, Gansu",
+  "note": "A Qijia culture site.",
+  "old": "Huangniangniangtai"
+ },
+ "city:石峡": {
+  "mod": "Qujiang District, Shaoguan, Guangdong",
+  "note": "Type site of the Shixia culture.",
+  "old": "Shixia"
+ },
+ "city:碧村": {
+  "mod": "Xingxian, Shanxi",
+  "note": "A stone-walled town of the Shimao culture, commanding the junction of the Yellow River and the Weifen River.",
+  "old": "Bicun"
+ },
+ "city:福泉山": {
+  "mod": "Chonggu Town, Qingpu District, Shanghai",
+  "note": "A regional centre of the Liangzhu culture in western Shanghai: a cemetery on a man-made high mound.",
+  "old": "Fuquanshan"
+ },
+ "city:禹会村": {
+  "mod": "Yuhui District, Bengbu, Anhui",
+  "note": "A large Longshan-period ritual site; Mount Tu is nearby (the Zuozhuan says \"Yu assembled the lords at Mount Tu\"; one view places Mount Tu here).",
+  "old": "Yuhuicun"
+ },
+ "city:红山后": {
+  "mod": "Hongshan District, Chifeng, Inner Mongolia",
+  "note": "Type site of the Hongshan culture.",
+  "old": "Hongshanhou"
+ },
+ "city:老虎山": {
+  "mod": "Liangcheng, Inner Mongolia",
+  "note": "A stone-walled town of the Laohushan culture.",
+  "old": "Laohushan"
+ },
+ "city:芒城": {
+  "mod": "Dujiangyan, Sichuan",
+  "note": "A walled site of the Baodun culture.",
+  "old": "Mangcheng"
+ },
+ "city:芦山峁": {
+  "mod": "Baota District, Yan'an, Shaanxi",
+  "note": "A large Longshan-period settlement with rammed-earth platforms and courtyards.",
+  "old": "Lushanmao"
+ },
+ "city:花厅": {
+  "mod": "Xinyi, Jiangsu",
+  "note": "A Dawenkou cemetery with Liangzhu-style jades among the grave goods, where northern and southern cultures met.",
+  "old": "Huating"
+ },
+ "city:草鞋山": {
+  "mod": "Suzhou, Jiangsu",
+  "note": "One of the regional centres of the Liangzhu culture in southern Jiangsu.",
+  "old": "Caoxieshan"
+ },
+ "city:蒋庄": {
+  "mod": "on the border of Xinghua and Dongtai, Jiangsu",
+  "note": "A large cemetery at the northern edge of the Liangzhu culture.",
+  "old": "Jiangzhuang"
+ },
+ "city:藤花落": {
+  "mod": "Lianyungang, Jiangsu",
+  "note": "A walled site of the Longshan period.",
+  "old": "Tenghualuo"
+ },
+ "city:西坡": {
+  "mod": "Yangping Town, Lingbao, Henan",
+  "note": "Large houses and large tombs of the Miaodigou phase, with jade axes among the grave goods.",
+  "old": "Xipo"
+ },
+ "city:西山": {
+  "mod": "Huiji District, Zhengzhou, Henan",
+  "note": "A late Yangshao walled site with rammed-earth walls, one of the earliest known walled sites in the Central Plains.",
+  "old": "Xishan"
+ },
+ "city:西王村": {
+  "mod": "Ruicheng, Shanxi",
+  "note": "Type site of the late Yangshao Xiwangcun type.",
+  "old": "Xiwangcun"
+ },
+ "city:谭家岭": {
+  "mod": "Shijiahe Town, Tianmen, Hubei",
+  "note": "A walled site founded in the late Youziling culture, later enclosed within the walled city of Shijiahe.",
+  "old": "Tanjialing"
+ },
+ "city:走马岭": {
+  "mod": "Shishou, Hubei",
+  "note": "A walled site of the Qujialing culture.",
+  "old": "Zoumaling"
+ },
+ "city:造律台": {
+  "mod": "Yongcheng, Henan",
+  "note": "Type site of the Zaolütai culture.",
+  "old": "Zaolütai"
+ },
+ "city:那斯台": {
+  "mod": "Bairin Right Banner, Inner Mongolia",
+  "old": "Nasitai"
+ },
+ "city:郝家台": {
+  "mod": "Yancheng District, Luohe, Henan",
+  "note": "A walled site of the Longshan period.",
+  "old": "Haojiatai"
+ },
+ "city:郫县古城": {
+  "mod": "Pidu District, Chengdu, Sichuan",
+  "note": "A walled site of the Baodun culture.",
+  "old": "Pixian Gucheng"
+ },
+ "city:郭家村": {
+  "mod": "Lüshunkou District, Dalian, Liaoning",
+  "old": "Guojiacun"
+ },
+ "city:野店": {
+  "mod": "Zoucheng, Shandong",
+  "old": "Yedian"
+ },
+ "city:钱山漾": {
+  "mod": "Huzhou, Zhejiang",
+  "note": "Type site of the Qianshanyang culture; fragments of silk fabric were found here.",
+  "old": "Qianshanyang"
+ },
+ "city:门板湾": {
+  "mod": "Yingcheng, Hubei",
+  "note": "A walled site of the Qujialing culture.",
+  "old": "Menbanwan"
+ },
+ "city:阴湘城": {
+  "mod": "Jingzhou, Hubei",
+  "note": "A walled site of the Qujialing culture.",
+  "old": "Yinxiangcheng"
+ },
+ "city:阿善": {
+  "mod": "Baotou, Inner Mongolia",
+  "note": "Type site of the Ashan culture, with stone enclosure walls.",
+  "old": "Ashan"
+ },
+ "city:陵阳河": {
+  "mod": "Juxian, Shandong",
+  "note": "A late Dawenkou cemetery; its pottery urns bear incised signs.",
+  "old": "Lingyanghe"
+ },
+ "city:雕龙碑": {
+  "mod": "Zaoyang, Hubei",
+  "old": "Diaolongbei"
+ },
+ "city:青龙泉": {
+  "mod": "Yunyang District, Shiyan, Hubei",
+  "old": "Qinglongquan"
+ },
+ "city:马家窑": {
+  "mod": "Lintao, Gansu",
+  "note": "Type site of the Majiayao culture.",
+  "old": "Majiayao"
+ },
+ "city:高山古城": {
+  "mod": "Dayi, Sichuan",
+  "note": "A walled site of the Baodun culture, with one of the earliest cemeteries on the Chengdu Plain (about 4,600 years ago).",
+  "old": "Gaoshan Gucheng"
+ },
+ "city:鸳鸯池": {
+  "mod": "Yongchang, Gansu",
+  "note": "A cemetery of the Machang type.",
+  "old": "Yuanyangchi"
+ },
+ "culture:双槐树三重环壕": {
+  "mod": "Heluo Town, Gongyi, Henan",
+  "note": "The capital-scale settlement of the middle and late Yangshao culture was enclosed in turn by three large moats; inside are large rammed-earth buildings and nine pottery jars interpreted by the excavators as \"the nine stars of the Northern Dipper\".",
+  "old": "Triple moats at Shuanghuaishu",
+  "yt": "c. 3300 BC"
+ },
+ "culture:林家青铜刀": {
+  "mod": "Dongxiang, Gansu",
+  "note": "A bronze knife from a house of the Majiayao culture: one of the earliest known bronzes in China.",
+  "old": "Linjia bronze knife",
+  "yt": "c. 3000 BC"
+ },
+ "culture:焦家城址始建": {
+  "mod": "Zhangqiu District, Jinan, Shandong",
+  "note": "In the middle Dawenkou culture Jiaojia raised rammed-earth walls: the earliest known prehistoric walled site on the lower Yellow River.",
+  "old": "Jiaojia walled town founded",
+  "yt": "c. 3300 BC"
+ },
+ "culture:石家河古城始建": {
+  "mod": "Shijiahe Town, Tianmen, Hubei",
+  "note": "In the late Qujialing culture the walled city of Shijiahe was built by expanding the earlier walled site at Tanjialing; its walls and moats enclose more than a million square metres.",
+  "old": "Shijiahe walled city founded",
+  "yt": "c. 2800 BC"
+ },
+ "culture:良渚水坝": {
+  "mod": "Yuhang District, Hangzhou, Zhejiang",
+  "note": "The water-control system around Liangzhu City – high dams, low dams and the Tangshan long embankment – dated to about 5,000 years ago: the earliest known large-scale hydraulic works in China.",
+  "old": "Liangzhu dams",
+  "yt": "c. 3000 BC"
+ },
+ "culture:陶寺观象台": {
+  "mod": "Taosi Town, Xiangfen, Shanxi",
+  "note": "A semicircular rammed-earth structure southeast of the large walled town of the middle period of the Taosi culture; the slits between its pillars line up with sunrise on seasonal dates, and it is thought to be a site for observing the sky and keeping the calendar (one view).",
+  "old": "Taosi observatory",
+  "yt": "c. 2100 BC"
+ },
+ "pass:丁村": {
+  "mod": "Dingcun Village, Xiangfen, Shanxi",
+  "note": "A Middle Palaeolithic site with teeth of Dingcun Man (dates vary between studies).",
+  "old": "Dingcun"
+ },
+ "pass:上陈": {
+  "mod": "Shangchen Village, Yushan Town, Lantian, Shaanxi",
+  "note": "Stone tools in the loess, dated to about 2.12 million years ago: among the earliest known traces of humans outside Africa. No human fossils were found.",
+  "old": "Shangchen"
+ },
+ "pass:元谋": {
+  "mod": "Shangnabang Village, Yuanmou, Yunnan",
+  "note": "Teeth of Yuanmou Man, dated by palaeomagnetism to about 1.7 million years ago.",
+  "old": "Yuanmou"
+ },
+ "pass:公王岭": {
+  "mod": "Jiujianfang Town, Lantian, Shaanxi",
+  "note": "Find-spot of the Lantian Man skullcap, dated to about 1.63 million years ago.",
+  "old": "Gongwangling"
+ },
+ "pass:周口店": {
+  "mod": "Dragon Bone Hill, Zhoukoudian Town, Fangshan District, Beijing",
+  "note": "The Peking Man site (Locality 1); aluminium–beryllium burial dating in 2009 put the lower deposits at about 770,000 years ago. Upper Cave Man, from the same hill, dates to more than 30,000 years ago.",
+  "old": "Zhoukoudian"
+ },
+ "pass:大荔": {
+  "mod": "Dali, Shaanxi",
+  "note": "The Dali skull, from the early Middle Palaeolithic.",
+  "old": "Dali"
+ },
+ "pass:水洞沟": {
+  "mod": "Lingwu, Ningxia",
+  "note": "An Upper Palaeolithic site (about 40,000–30,000 years ago) whose stone-tool technology resembles the Levallois technique of western Eurasia.",
+  "old": "Shuidonggou"
+ },
+ "pass:灵井": {
+  "mod": "Lingjing Town, Xuchang, Henan",
+  "note": "The Xuchang skulls, from the late Middle Palaeolithic.",
+  "old": "Lingjing"
+ },
+ "pass:许家窑": {
+  "mod": "Yanggao, Shanxi",
+  "note": "Fossils of Xujiayao Man, of the Middle Palaeolithic (dates vary between studies).",
+  "old": "Xujiayao"
+ },
+ "pass:金牛山": {
+  "mod": "Yingkou, Liaoning",
+  "note": "Fossils of Jinniushan Man, from the early Middle Palaeolithic.",
+  "old": "Jinniushan"
+ },
+ "people:三苗（传说）": {
+  "note": "\"Where the Sanmiao dwelt, the waters of Pengli lay on the left and the waters of Dongting on the right\" (Zhanguo ce, Strategies of Wei, part 1); legend says Shun and Yu campaigned against the Sanmiao.",
+  "old": "Sanmiao (legend)"
+ },
+ "people:姜水（炎帝传说）": {
+  "note": "\"The Yan Emperor grew up by the Jiang River\" (Guoyu, Discourses of Jin, part 4); one view puts the Jiang near today's Baoji, Shaanxi.",
+  "old": "Jiang River (Yan Emperor legend)"
+ },
+ "people:帝丘（颛顼传说）": {
+  "note": "\"Wey is the old seat of Zhuanxu, and so is called Diqiu\" (Zuozhuan, Duke Zhao, 17th year); today's Puyang, Henan.",
+  "old": "Diqiu (Zhuanxu legend)"
+ },
+ "people:平阳（尧传说）": {
+  "note": "Yao had his capital at Pingyang (Diwang shiji and other texts), near today's Linfen, Shanxi; many scholars take Taosi at Xiangfen to be Yao's capital (one view).",
+  "old": "Pingyang (Yao legend)"
+ },
+ "people:有熊（黄帝传说）": {
+  "note": "The Yellow Emperor was styled Youxiong; an old view puts his state at today's Xinzheng, Henan (one view).",
+  "old": "Youxiong (Yellow Emperor legend)"
+ },
+ "people:涂山（禹传说）": {
+  "note": "\"Yu assembled the lords at Mount Tu, and ten thousand states came bearing jade and silk\" (Zuozhuan, Duke Ai, 7th year); one of the proposed sites of Mount Tu is at today's Bengbu, Anhui (one view).",
+  "old": "Mount Tu (Yu legend)"
+ },
+ "people:涿鹿（黄帝传说）": {
+  "note": "Legend says the Yellow Emperor fought Chiyou in the wilds of Zhuolu and the Yan Emperor in the wilds of Banquan (Shiji, Basic Annals of the Five Emperors); one view puts Zhuolu at today's Zhuolu, Hebei.",
+  "old": "Zhuolu (Yellow Emperor legend)"
+ },
+ "people:蒲坂（舜传说）": {
+  "note": "Shun had his capital at Puban (Diwang shiji and other texts), today's Yongji, Shanxi.",
+  "old": "Puban (Shun legend)"
+ },
+ "range:中条山": {
+  "mod": "Zhongtiao Mountains",
+  "note": "The southern screen of the Yuncheng basin, with the salt lake at its northern foot.",
+  "old": "Zhongtiao Mountains"
+ },
+ "range:五岭": {
+  "mod": "Nanling Mountains",
+  "note": "The uplands between Lingnan on one side and Hunan and Jiangxi on the other.",
+  "old": "Five Ridges"
+ },
+ "range:伏牛山": {
+  "mod": "Funiu Mountains",
+  "note": "The northern screen of the Nanyang basin; northern and southern cultures advanced and retreated on either side of it.",
+  "old": "Funiu Mountains"
+ },
+ "range:会稽山": {
+  "mod": "Kuaiji Mountains",
+  "note": "The uplands south of the Ningbo–Shaoxing plain.",
+  "old": "Kuaiji Mountains"
+ },
+ "range:医巫闾山": {
+  "mod": "Yiwulü Mountains",
+  "note": "The uplands on the north side of the Liaoxi corridor.",
+  "old": "Yiwulü Mountains"
+ },
+ "range:华山": {
+  "mod": "Mount Hua",
+  "note": "Anciently called Taihua.",
+  "old": "Mount Hua"
+ },
+ "range:南山": {
+  "mod": "Qinling Mountains",
+  "note": "The southern screen of the Guanzhong basin, anciently called the Nan Mountains.",
+  "old": "Nan Mountains"
+ },
+ "range:吕梁山": {
+  "mod": "Lüliang Mountains",
+  "note": "The barrier on the western side of the Shanxi plateau.",
+  "old": "Lüliang Mountains"
+ },
+ "range:大别山": {
+  "mod": "Dabie Mountains",
+  "note": "The uplands between the Yangtze and the Huai.",
+  "old": "Dabie Mountains"
+ },
+ "range:大巴山": {
+  "mod": "Daba Mountains",
+  "note": "The barrier between Hanzhong and eastern Sichuan.",
+  "old": "Daba Mountains"
+ },
+ "range:太行山": {
+  "mod": "Taihang Mountains",
+  "note": "The divide between the North China Plain and the Shanxi plateau.",
+  "old": "Taihang Mountains"
+ },
+ "range:岷山": {
+  "mod": "Min Mountains",
+  "note": "The uplands northwest of the Chengdu Plain.",
+  "old": "Min Mountains"
+ },
+ "range:崤山": {
+  "mod": "Xiao Mountains",
+  "note": "The uplands of western Henan, between Xiao and Hangu.",
+  "old": "Xiao Mountains"
+ },
+ "range:嵩山": {
+  "mod": "Mount Song",
+  "note": "Most of the walled towns of the Wangwan III culture lie around it.",
+  "old": "Mount Song"
+ },
+ "range:巫山": {
+  "mod": "Wu Mountains",
+  "note": "Home of the Three Gorges of the Yangtze; the type site of the Daxi culture lies to its west.",
+  "old": "Wu Mountains"
+ },
+ "range:恒山": {
+  "mod": "Mount Heng",
+  "note": "The uplands between the Sanggan and Hutuo rivers.",
+  "old": "Mount Heng"
+ },
+ "range:桐柏山": {
+  "mod": "Tongbai Mountains",
+  "note": "Where the Huai River rises.",
+  "old": "Tongbai Mountains"
+ },
+ "range:武夷山": {
+  "mod": "Wuyi Mountains",
+  "note": "The uplands between Fujian and Jiangxi.",
+  "old": "Wuyi Mountains"
+ },
+ "range:武陵山": {
+  "mod": "Wuling Mountains",
+  "note": "The uplands of western Hunan and western Hubei.",
+  "old": "Wuling Mountains"
+ },
+ "range:泰山·沂山": {
+  "mod": "Tai–Yi uplands",
+  "note": "The central uplands of the Haidai region.",
+  "old": "Mount Tai · Mount Yi"
+ },
+ "range:燕山": {
+  "mod": "Yan Mountains",
+  "note": "The northern screen of the North China Plain; beyond it lies the West Liao River basin.",
+  "old": "Yan Mountains"
+ },
+ "range:贺兰山": {
+  "mod": "Helan Mountains",
+  "note": "The western screen of the Ningxia plain.",
+  "old": "Helan Mountains"
+ },
+ "range:阴山": {
+  "mod": "Yin Mountains",
+  "note": "The barrier north of the Ordos loop; at its foot runs the belt of stone-walled towns of the Ashan, Laohushan and related cultures.",
+  "old": "Yin Mountains"
+ },
+ "range:陇山": {
+  "mod": "Liupan Mountains",
+  "note": "The divide between the Guanzhong basin and Longyou.",
+  "old": "Long Mountains"
+ },
+ "river:丹水": {
+  "mod": "Dan River",
+  "note": "The Dan River, where northern and southern cultures met.",
+  "old": "Dan River"
+ },
+ "river:云梦泽": {
+  "mod": "Jianghan Plain (Honghu and nearby lakes are its remnants)",
+  "old": "Yunmeng Marsh"
+ },
+ "river:伊水": {
+  "mod": "Yi River",
+  "old": "Yi River"
+ },
+ "river:圃田泽": {
+  "mod": "E of Zhengzhou, Henan (silted up)",
+  "old": "Putian Marsh"
+ },
+ "river:大野泽": {
+  "mod": "N of Juye, Shandong (silted up)",
+  "old": "Daye Marsh"
+ },
+ "river:大陆泽": {
+  "mod": "between Longyao and Julu, Hebei (silted up)",
+  "old": "Dalu Marsh"
+ },
+ "river:奢延水": {
+  "mod": "Wuding River",
+  "note": "The Wuding River, the main river of northern Shaanxi.",
+  "old": "Sheyan River"
+ },
+ "river:孟诸泽": {
+  "mod": "NE of Shangqiu, Henan (silted up)",
+  "old": "Mengzhu Marsh"
+ },
+ "river:巢湖": {
+  "mod": "Lake Chao",
+  "old": "Lake Chao"
+ },
+ "river:延江": {
+  "mod": "Wu River",
+  "old": "Yan River"
+ },
+ "river:彭蠡泽": {
+  "mod": "Poyang Lake",
+  "old": "Pengli Marsh"
+ },
+ "river:易水": {
+  "mod": "Yi River (Southern Juma River)",
+  "old": "Yi River"
+ },
+ "river:汉水": {
+  "mod": "Han River",
+  "note": "The Han River; the Qujialing and Shijiahe cultures advanced north along it.",
+  "old": "Han River"
+ },
+ "river:汝水": {
+  "mod": "Ru River",
+  "old": "Ru River"
+ },
+ "river:江": {
+  "mod": "Yangtze River",
+  "note": "The Yangtze.",
+  "old": "Jiang"
+ },
+ "river:江（岷江）": {
+  "mod": "Min River",
+  "old": "Jiang (Min River)"
+ },
+ "river:汶水": {
+  "mod": "Dawen River",
+  "old": "Wen River"
+ },
+ "river:汾水": {
+  "mod": "Fen River",
+  "note": "The great river of the Linfen basin; Taosi lies to its east.",
+  "old": "Fen River"
+ },
+ "river:沁水": {
+  "mod": "Qin River",
+  "old": "Qin River"
+ },
+ "river:沂水": {
+  "mod": "Yi River",
+  "old": "Yi River"
+ },
+ "river:沅水": {
+  "mod": "Yuan River",
+  "old": "Yuan River"
+ },
+ "river:河": {
+  "mod": "Yellow River",
+  "note": "The lower course on the map schematically follows the pre-Qin channel (flowing north, reaching the sea near today's Huanghua); the prehistoric channels can no longer be determined.",
+  "old": "He"
+ },
+ "river:治水": {
+  "mod": "Sanggan and Yongding rivers",
+  "old": "Zhi River"
+ },
+ "river:泗水": {
+  "mod": "Si River (ancient Si)",
+  "old": "Si River"
+ },
+ "river:泾水": {
+  "mod": "Jing River",
+  "note": "The Jing River; Nanzuo in eastern Gansu lies on its tributary the Pu River.",
+  "old": "Jing River"
+ },
+ "river:洛水": {
+  "mod": "Beiluo River",
+  "old": "Luo River"
+ },
+ "river:洞庭": {
+  "mod": "Dongting Lake",
+  "old": "Dongting"
+ },
+ "river:济水": {
+  "mod": "ancient Ji River (now vanished)",
+  "note": "The ancient Ji River, long since silted up.",
+  "old": "Ji River"
+ },
+ "river:浙江": {
+  "mod": "Qiantang and Fuchun rivers",
+  "note": "The Qiantang River; the Liangzhu culture reached south to both its banks.",
+  "old": "Zhe River"
+ },
+ "river:淇水": {
+  "mod": "Qi River",
+  "old": "Qi River"
+ },
+ "river:淮水": {
+  "mod": "Huai River",
+  "note": "The Huai River.",
+  "old": "Huai River"
+ },
+ "river:淯水": {
+  "mod": "Bai River",
+  "old": "Yu River"
+ },
+ "river:渭水": {
+  "mod": "Wei River",
+  "note": "The great river of the Guanzhong basin, the heartland of the Yangshao culture.",
+  "old": "Wei River"
+ },
+ "river:湘水": {
+  "mod": "Xiang River",
+  "old": "Xiang River"
+ },
+ "river:滹沱": {
+  "mod": "Hutuo River",
+  "old": "Hutuo River"
+ },
+ "river:漳水": {
+  "mod": "Zhang River",
+  "old": "Zhang River"
+ },
+ "river:澧水": {
+  "mod": "Li River",
+  "old": "Li River"
+ },
+ "river:濡水": {
+  "mod": "Luan River",
+  "old": "Nan River"
+ },
+ "river:白狼水": {
+  "mod": "Daling River",
+  "old": "Bailang River"
+ },
+ "river:荥泽": {
+  "mod": "NE of Xingyang, Henan (silted up)",
+  "old": "Xing Marsh"
+ },
+ "river:西汉水": {
+  "mod": "Jialing River",
+  "old": "Xihan River"
+ },
+ "river:西海": {
+  "mod": "Qinghai Lake",
+  "old": "Xihai"
+ },
+ "river:豫章水": {
+  "mod": "Gan River",
+  "old": "Yuzhang River"
+ },
+ "river:资水": {
+  "mod": "Zi River",
+  "old": "Zi River"
+ },
+ "river:辽水": {
+  "mod": "Liao River",
+  "old": "Liao River"
+ },
+ "river:雒水": {
+  "mod": "Luo River (western Henan)",
+  "old": "Luo River"
+ },
+ "river:雷夏泽": {
+  "mod": "SE of Juancheng, Shandong (silted up)",
+  "old": "Leixia Marsh"
+ },
+ "river:震泽": {
+  "mod": "Lake Tai",
+  "old": "Zhen Marsh"
+ },
+ "river:颍水": {
+  "mod": "Ying River",
+  "old": "Ying River"
+ },
+ "river:饶乐水": {
+  "mod": "Xar Moron River",
+  "note": "The Xar Moron River, around the northern limit of the Hongshan culture.",
+  "old": "Raole River"
+ },
+ "river:马訾水": {
+  "mod": "Yalu River",
+  "old": "Mazi River"
+ },
+ "state:仰韶文化": {
+  "mod": "c. 5000–3000 BC (the end date varies by region)",
+  "note": "Named after Yangshao Village in Mianchi, Henan, excavated by J. G. Andersson in 1921: the first Neolithic culture named in China. Centred on the Guanzhong basin, southern Shanxi and western Henan, it reached east to Zhengzhou–Luoyang and northern Henan and west to eastern Gansu and Gansu–Qinghai.\nThe petal-patterned painted pottery of the Miaodigou phase (c. 4000–3500 BC) spread far and wide, and Xipo at Lingbao has large tombs. Later the culture split into several local types; Shuanghuaishu at Gongyi (c. 3300 BC) and Nanzuo at Qingyang (c. 3100–2700 BC) are capital-scale centres of the late phase.\nAfter about 2900 BC the Central Plains passed into the Miaodigou II culture.",
+  "old": "Yangshao culture"
+ },
+ "state:凌家滩文化": {
+  "mod": "c. 3600–3300 BC",
+  "note": "Named after Lingjiatan at Hanshan, Anhui; found around Lake Chao. Its altar and cemetery have yielded a great many jades: a jade dragon, a jade eagle, jade human figures, and a jade plaque incised with an eight-pointed star, held between the two halves of a jade turtle shell.",
+  "old": "Lingjiatan culture"
+ },
+ "state:卡若文化": {
+  "mod": "c. 3300–2300 BC",
+  "note": "Named after Karuo at Chamdo, Tibet: a settled millet-growing culture on the eastern edge of the Tibetan Plateau.",
+  "old": "Karuo culture"
+ },
+ "state:后冈二期文化": {
+  "mod": "c. 2600–2000 BC",
+  "note": "A branch of the Henan Longshan culture, named after the second phase at Hougang, Anyang; found in northern Henan and southern Hebei, reaching north into central Hebei. Mengzhuang at Huixian has a walled town.",
+  "old": "Hougang II culture"
+ },
+ "state:后石家河文化": {
+  "mod": "c. 2200–1800 BC",
+  "note": "Also called the Xiaojiawuji culture. Its jades – human heads, phoenixes, a pair of eagles on a tiger base – are exquisite; its pottery takes in many Central Plains Longshan features, which some scholars link to the tradition that \"Yu campaigned against the Sanmiao\" (one view).",
+  "old": "Late Shijiahe culture"
+ },
+ "state:大汶口文化": {
+  "mod": "c. 4200–2600 BC",
+  "note": "Named after Dawenkou at Tai'an, Shandong; found in the Haidai region, and in its late phase spreading west into eastern Henan and northern Anhui.\nThe walled town at Jiaojia, Zhangqiu, founded in the middle phase, is the earliest prehistoric walled site on the lower Yellow River; late large tombs have nested coffins and jade axes.\nSigns incised on pottery urns at Lingyanghe and elsewhere are often discussed as the beginnings of writing.",
+  "old": "Dawenkou culture"
+ },
+ "state:大溪文化": {
+  "mod": "c. 4400–3300 BC",
+  "note": "Named after Daxi at Wushan, Chongqing; found in the Three Gorges, the western Jianghan Plain and north of Dongting Lake. The walled town at Chengtoushan, Lixian, was founded in this period and is one of the earliest known walled sites in China.",
+  "old": "Daxi culture"
+ },
+ "state:宝墩文化": {
+  "mod": "c. 2500–1700 BC",
+  "note": "Named after Baodun at Xinjin, Sichuan. Eight walled towns are known on the Chengdu Plain (Baodun, Mangcheng, Yufucheng, Pixian Gucheng, Gaoshan Gucheng and others), and the first phase at Sanxingdui also belongs to this culture.",
+  "old": "Baodun culture"
+ },
+ "state:客省庄二期文化": {
+  "mod": "c. 2500–2000 BC",
+  "note": "Also called the Shaanxi Longshan culture; named after the second phase at Keshengzhuang, Chang'an District, Xi'an, and found in the Guanzhong basin.",
+  "old": "Keshengzhuang II culture"
+ },
+ "state:小河沿文化": {
+  "mod": "c. 3000–2300 BC",
+  "note": "Named after Xiaoheyan at Aohan, Inner Mongolia: the culture of the West Liao River basin after Hongshan. The period after it, until the rise of the Lower Xiajiadian culture, is not shown separately on this map.",
+  "old": "Xiaoheyan culture"
+ },
+ "state:小珠山文化": {
+  "mod": "c. 4500–2200 BC",
+  "note": "Named after Xiaozhushan on Guanglu Island, Changhai, Liaoning; found in the southern Liaodong Peninsula. Its upper layers are closely related to the Shandong Longshan culture.",
+  "old": "Xiaozhushan culture"
+ },
+ "state:屈家岭文化": {
+  "mod": "c. 3100–2500 BC",
+  "note": "Named after Qujialing at Jingshan, Hubei; found on the Jianghan Plain and spreading north into the Nanyang basin and southwestern Henan.\nWalled towns such as Shijiahe at Tianmen, Yinxiangcheng at Jingzhou, Zoumaling at Shishou and Chengtoushan at Lixian form a cluster: the age of early states on the middle Yangtze.",
+  "old": "Qujialing culture"
+ },
+ "state:崧泽文化": {
+  "mod": "c. 3900–3300 BC",
+  "note": "Named after Songze, Qingpu District, Shanghai; found around Lake Tai, following the Majiabang culture and leading into the Liangzhu culture.",
+  "old": "Songze culture"
+ },
+ "state:广富林文化": {
+  "mod": "c. 2100–1900 BC",
+  "note": "Named after Guangfulin, Songjiang District, Shanghai. Its material culture shows elements of the Wangyoufang type (Zaolütai culture) of eastern Henan, thought to be linked to people moving south from the north.",
+  "old": "Guangfulin culture"
+ },
+ "state:庙底沟二期文化": {
+  "mod": "c. 2900–2500 BC",
+  "note": "Named after the second-phase remains at Miaodigou, Sanmenxia: the transition in the Central Plains from the Yangshao culture to the Longshan period, found in western Henan, southern Shanxi and the Guanzhong basin.\nThe Central Plains then divided into the Longshan-period Wangwan III, Keshengzhuang II and Taosi cultures, among others.",
+  "old": "Miaodigou II culture"
+ },
+ "state:昙石山文化": {
+  "mod": "c. 3000–2000 BC",
+  "note": "Named after Tanshishan at Minhou, Fujian; found on the lower Min River. Dates differ between authors; approximate figures are given.",
+  "old": "Tanshishan culture"
+ },
+ "state:河姆渡文化": {
+  "mod": "c. 5000–3300 BC",
+  "note": "Named after Hemudu at Yuyao, Zhejiang; found on the Ningbo–Shaoxing plain and known for its pile-dwellings and remains of rice farming. Its late phase ran alongside the Songze culture; afterwards the Ningbo–Shaoxing area fell within the range of the Liangzhu culture.",
+  "old": "Hemudu culture"
+ },
+ "state:油子岭文化": {
+  "mod": "c. 3900–3100 BC",
+  "note": "Named after Youziling at Jingshan, Hubei; found on the eastern Jianghan Plain. Longzui and Tanjialing at Tianmen already have moated walled towns.",
+  "old": "Youziling culture"
+ },
+ "state:海岱龙山文化": {
+  "mod": "c. 2600–2000 BC",
+  "note": "The Longshan culture in the narrow sense, named after Chengziya at Longshan Town, Zhangqiu (discovered in 1928); distributed across Shandong and northern Jiangsu.\nIts eggshell-thin black pottery is exceptionally fine; large settlements and walled towns such as Chengziya, Liangchengzhen, Yaowangcheng and Tonglin stand side by side.\nIt was later replaced by the Yueshi culture; in the texts this is the land of the Eastern Yi.",
+  "old": "Haidai Longshan culture"
+ },
+ "state:海生不浪文化": {
+  "mod": "c. 3500–3000 BC",
+  "note": "A local culture of the late Yangshao period in south-central Inner Mongolia, named after Haishengbulang at Togtoh.",
+  "old": "Haishengbulang culture"
+ },
+ "state:王湾三期文化": {
+  "mod": "c. 2500–1900 BC",
+  "note": "A branch of the Henan Longshan culture, named after the third phase at Wangwan, Luoyang; found in western Henan, Zhengzhou–Luoyang and the Ying and Ru valleys.\nWalled towns cluster around Mount Song: Wangchenggang at Dengfeng and Guchengzhai at Xinmi have rammed-earth walls, and Wadian at Yuzhou is a large moated settlement. The large walled town at Wangchenggang (radiocarbon-dated to around 2100 BC) is linked to the tradition that \"Yu had his capital at Yangcheng\".\nAfter about 2200 BC it reached south into the Nanyang basin; by way of the Xinzhai phase it developed into the Erlitou culture.",
+  "old": "Wangwan III culture"
+ },
+ "state:石家河文化": {
+  "mod": "c. 2500–2200 BC",
+  "note": "Named after Shijiahe at Tianmen, Hubei. The walled city of Shijiahe encloses more than a million square metres and is ringed by dozens of settlements: the largest prehistoric centre on the middle Yangtze.",
+  "old": "Shijiahe culture"
+ },
+ "state:石峁文化": {
+  "mod": "c. 2300–1800 BC",
+  "note": "A late Longshan-period culture of the Ordos loop, northern Shaanxi and northwestern Shanxi, centred on the walled town of Shimao at Shenmu: built no later than 2300 BC and abandoned around 1800 BC, it covers more than 4 million square metres, with the Huangchengtai platform and inner and outer stone walls. Stone-walled towns such as Bicun at Xingxian were its dependencies. Scholars also speak of the \"Shimao group\", or name local types such as the Yongxingdian culture.",
+  "old": "Shimao culture"
+ },
+ "state:石峡文化": {
+  "mod": "c. 2900–2200 BC",
+  "note": "Named after Shixia at Qujiang, Guangdong; found in northern Guangdong. It has jade cong and other jades in the Liangzhu style. Dates differ between authors; approximate figures are given.",
+  "old": "Shixia culture"
+ },
+ "state:红山文化": {
+  "mod": "c. 4500–3000 BC",
+  "note": "Named after Hongshanhou at Chifeng, Inner Mongolia; found in the West Liao River basin. Niuheliang has altars, a temple and cairn tombs, with a clay goddess head, jade pig-dragons and hooked-cloud jades: a leading example of the first stage of the age of early states.",
+  "old": "Hongshan culture"
+ },
+ "state:老虎山文化": {
+  "mod": "c. 2500–2300 BC",
+  "note": "Named after Laohushan at Liangcheng, Inner Mongolia; around Lake Daihai there are stone-walled towns and cave-like dwellings.",
+  "old": "Laohushan culture"
+ },
+ "state:良渚文化": {
+  "mod": "c. 3300–2300 BC",
+  "note": "Named after Liangzhu in Yuhang, Zhejiang; found around Lake Tai, north to northern Jiangsu and south to Ningbo–Shaoxing.\nLiangzhu City has the palace platform of Mojiaoshan, inner and outer walls and an outer system of dams; jade cong, axes and bi form standard sets and share a uniform divine emblem, and Liangzhu is regarded as an early state that had already reached statehood (a World Heritage Site since 2019).\nDates: traditionally about 5,300–4,300 years ago; a systematic dating programme for the lower Yangtze, published in 2026, revises this to 5,350–4,500 years ago, and moves the remains with large fish-fin-shaped tripod legs, formerly counted as late Liangzhu, to the early Qianshanyang culture.",
+  "old": "Liangzhu culture"
+ },
+ "state:造律台文化": {
+  "mod": "c. 2500–2000 BC",
+  "note": "Also called the Wangyoufang type; named after Zaolütai at Yongcheng, Henan, and found in eastern Henan, northern Anhui and southwestern Shandong. The walled town at Pingliangtai, Huaiyang, is a regular square with ceramic drainpipes.",
+  "old": "Zaolütai culture"
+ },
+ "state:钱山漾文化": {
+  "mod": "c. 2500–2100 BC",
+  "note": "Named after Qianshanyang at Huzhou, Zhejiang: the culture of the Lake Tai region after Liangzhu. Systematic dating published in 2026 moves remains characterised by large fish-fin-shaped tripod legs, formerly assigned to the final stage of late Liangzhu, to the early Qianshanyang culture.",
+  "old": "Qianshanyang culture"
+ },
+ "state:阿善文化": {
+  "mod": "c. 3000–2500 BC",
+  "note": "Named after Ashan at Baotou, Inner Mongolia; found in the Ordos loop, northern Shaanxi and northwestern Shanxi. Clusters of stone-walled towns appear along the southern foot of the Daqing Mountains.",
+  "old": "Ashan culture"
+ },
+ "state:陶寺文化": {
+  "mod": "c. 2300–1900 BC",
+  "note": "Named after the Taosi site at Xiangfen, Shanxi; found in the Linfen basin and the northern Yuncheng basin.\nThe walled town at Taosi (about 4,300–3,900 years ago) has a palace enclosure, an observatory and royal-scale tombs, and has yielded a painted dragon plate, a flat flask with characters written in red, and a copper bell.\nThe texts say \"Yao had his capital at Pingyang\", and many scholars take Taosi to be Yao's capital (one view).",
+  "old": "Taosi culture"
+ },
+ "state:马家窑文化": {
+  "mod": "c. 3300–2050 BC",
+  "note": "Named after Majiayao at Lintao, Gansu; found in Gansu–Qinghai and the Hexi Corridor. It is divided into three phases – Majiayao, Banshan and Machang – and marks the high point of painted pottery. A bronze knife from Linjia at Dongxiang (c. 3000 BC) is among the earliest known bronzes in China.",
+  "old": "Majiayao culture"
+ },
+ "state:齐家文化": {
+  "mod": "c. 2300–1500 BC",
+  "note": "Named after Qijiaping at Guanghe, Gansu. Spreading west from eastern Gansu and Tianshui to the Yellow River–Huangshui region and the Hexi Corridor, it replaced the Majiayao culture; copper and bronze objects are fairly common.",
+  "old": "Qijia culture"
+ }
+}

@@ -313,7 +313,7 @@ def run(slug, log=None):
         reach = None
         if sp["outer"] == "reach":
             R = DA.reach_mult(slug, sp)
-            reach = np.array([cfg()["outer"]["reach"] * R.get(s[2], 1.0) for s in S])
+            reach = np.array([sp.get("reach", cfg()["outer"]["reach"]) * R.get(s[2], 1.0) for s in S])   # era.toml [engine] reach：本卷的默认可达代价（史前）
             log("可达倍数", len(R), "个点")
 
         def group(t, act):                              # 本节点生效的有时效墙、参与分区的点

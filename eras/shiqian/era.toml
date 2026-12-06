@@ -1,0 +1,203 @@
+# 史前卷：卷的基本信息。统一前端、总页时间轴和全局表都从这里读。
+# 字段说明见 core/v1/FORMAT.md「era.toml」一节。写法照春秋卷（点 → 单位 → 政权），单位是考古学文化。
+
+slug = "shiqian"
+volume = 0                  # 卷次：第 4 批上首页时全部卷次按年代重排一次（本卷为卷一），此前暂记 0
+title = "史前文化分布图"
+title_en = "Prehistoric Cultures"
+short = "史前"             # 总页与时间轴上的短名
+short_en = "Prehistory"
+
+years = [-3500, -2070]        # 起止年（含），公元前记负数；都是约数
+time = "year"             # 节点的时间精度：year 按年，month 按月
+first = -2300                # 打开页面时停在哪一年的节点
+nodes = 8                  # 节点数（构建时核对）
+
+[coloring]                  # 只有一种着色（考古学文化），不出切换按钮
+modes = []
+
+[layers]                    # 本卷用到的条目类别及条数（核对用）
+city = 88
+capital = 12
+river = 51
+range = 24
+pass = 10
+people = 8
+culture = 6
+
+[projection]                # 投影：各卷统一，参数以 core/geo/config.toml 为准
+kind = "albers"
+parallels = [25, 47]
+origin_lat = 35
+central_lon = 105
+seam = -30                  # 接缝经度，小于它的经度加 360°
+legacy = [35, 105]          # 新卷没有旧版页面，照统一投影写
+
+[junction.next]
+era = "xiashang-xizhou"
+at = "-2070"
+note = "共用节点：约前2070 年的归属点与文字为夏商西周卷首节点照搬"
+
+[reads]                       # 第 1 段读别的卷（《规范-数据与构建》第一节）：根 run.py 据此排构建顺序、连带重跑与 --check 核对
+eras = ["chunqiu"]            # content/features.py 沿用春秋卷 features.py 的山脉、水系几何
+rerun = true                  # 春秋卷重建时，本卷第 1 段跟着重跑
+physical = "chunqiu"          # 山脉、水系照搬春秋卷：全局山川表取 ID、今名、英文时不算本卷的票（core/v1/registry.py 的 PHYS_COPY）
+
+[engine]                    # 统一疆域引擎（core/engine/）；归属点为本卷 content/seeds.txt
+outer = "reach"             # 按可达代价定外缘：文化分布是围绕遗址的一片，远处留白
+reach = 45                  # 默认可达代价（全卷各点；约 290 km 平地）：比各卷的 130 小得多，遗址稀疏处不连成一片
+geometry = "engine"         # 页面疆域由统一引擎出：eras/shiqian/engine.json（构建时重算，入库）
+box = [72.0, 136.0, 17.0, 54.0]   # 推算范围 [西, 东, 南, 北]
+simplify = 0.25             # 覆盖简化容差（格，约 1.8 km）
+labels = "zhanguo"          # 单位注记照春秋卷的写法：陆上最大的一块另加飞地，最多 3 处
+
+[legacy]                    # 新卷没有旧版
+new_url = "https://jackyijun.github.io/lidai-yutu/shiqian/"
+
+[web]                       # 新页面（core/web/template.html）各卷不同的文字与开关，说明见 core/web/README.md；数据由 core/web/simple.py 转成统一模板的写法
+# 时间单位：year 年（公元前写「前2300」）
+time = "year"
+# 此年以前的年份都写成约数（「约前2300」「c. 2300 BC」；共和元年前841 起为确数）
+approx_before = -841
+# 旧版页面记界面语言用的键（新卷没有旧版，照写一个不会撞的键）
+lang_key = "shiqian-lang"
+# 标签页标题 [中, 英]
+doc_title = ["史前文化分布图", "Prehistoric Cultures, c. 3500–2070 BC"]
+# 顶栏标题
+h1 = ["史前文化分布图", "Prehistoric Cultures"]
+# 顶栏副题
+sub = ["约前3500 — 约前2070 · 古今地名对照", "c. 3500–2070 BC · historical and modern place names"]
+# 地图的无障碍名称
+map_label = ["史前文化分布图", "Map of prehistoric cultures"]
+# 视野：[代号, 中文名, 英文名, [西, 东, 南, 北]]，第一项为默认
+fits = [
+  ["all", "全域", "All", [96.0, 126.0, 22.5, 44.5]],
+  ["zy", "中原", "Central Plains", [107.5, 117.5, 32.5, 37.5]],
+  ["hd", "海岱", "Haidai", [114.5, 122.8, 33.0, 38.2]],
+  ["jh", "江汉", "Jianghan", [108.5, 116.5, 28.5, 33.5]],
+  ["th", "太湖", "Lake Tai", [117.5, 122.5, 28.8, 33.5]],
+  ["hb", "北方", "North", [106.5, 123.5, 36.0, 44.5]],
+  ["gq", "甘青", "Gansu–Qinghai", [96.5, 108.5, 32.5, 40.5]],
+  ["cd", "成都平原", "Chengdu Plain", [101.5, 106.5, 28.8, 32.5]],
+]
+# 打开页面时的视野
+fit0 = "all"
+# 打开页面时的着色（本卷只有一种，不出着色按钮）
+cmode = "zhen"
+cmodes = false
+# 图例里的图层开关：[代号, 中文名, 英文名]，按显示次序
+layers = [
+  ["terr", "文化分布", "Cultures"],
+  ["relief", "地形", "Relief"],
+  ["capital", "都邑性遗址", "Major centres"],
+  ["pref", "重要遗址", "Sites"],
+  ["event", "事件", "Events"],
+  ["people", "传说地望", "Legendary places"],
+  ["pass", "旧石器遗址", "Palaeolithic sites"],
+  ["range", "山脉", "Mountains"],
+  ["river", "水系", "Rivers and lakes"],
+  ["prov", "今省界", "Mod. provinces"],
+]
+# 图例的「政权疆界」一项（本卷没有政权，不列）
+key1 = false
+# 图例的斜线说明（本卷没有斜线）
+key2 = ["", ""]
+# 说明下一行列本期哪一类条目 [类别, [中, 英]]（本卷没有战役，列事件）
+pbs = ["event", ["本期事件", "Events"]]
+# 图例是否列「行军路线」
+key_route = false
+# 图例脚注 [中, 英]
+foot = ["文化分布据中国社会科学院考古研究所《中国考古学·新石器时代卷》、谭其骧《中国历史地图集》第一册原始社会遗址图与各遗址发掘报告大意推定，由统一疆域引擎按遗址推算，仅为示意；虚线范围为考古学文化，不是政权。年代都是约数，「距今」换算公元前取到百年；分期采用中华文明探源工程的古国时代三阶段。传说地望只在龙山时代的节点出现，与遗址的对应都是一说；三皇是神话人物，本图不标。旧石器时代遗址不随节点变化。事件只显示本期（上一节点之后至本节点）。", "The distribution of cultures is broadly inferred from Chinese Archaeology: The Neolithic (Institute of Archaeology, CASS), the prehistoric site maps in vol. 1 of Tan Qixiang's Historical Atlas of China and the excavation reports of individual sites, and computed from the sites by the unified territory engine; it is schematic only. Dashed areas are archaeological cultures, not states. All dates are approximate, with \"years ago\" converted to BC and rounded to the century; the periodisation follows the Chinese Civilization Origin Project's three stages of the age of early states. Legendary places appear only in the Longshan-period snapshots, and any identification with a site is only one view; the Three Sovereigns are mythical and not shown. Palaeolithic sites do not change between snapshots. Events are shown for the current period only (after the previous snapshot, up to this one)."]
+# 索引图高度（宽 140）
+inset_h = 100
+# 索引图范围 [西, 东, 南, 北]
+inset_box = [90, 135, 18, 50]
+# 经纬网：[经线起, 止, 纬度起, 止, 步长, 纬线起, 止, 经度起, 止, 步长]
+grat = [70, 140, 15, 55, 5, 15, 55, 70, 140, 5]
+# 诸侯着色下各国一律按政权画（本卷各文化）
+zhen_flat = true
+# 图例列各文化
+legend_units = true
+# 顶栏计数里二级单位的说法 [中, 英单数, 英复数]（本卷没有二级单位）
+count_zhen = ["", "", ""]
+# 政权说明里「领 N 处」的说法 [中（{n} 为数）, 英单数, 英复数]
+holds = ["含 {n} 处遗址", "site", "sites"]
+# 所领地点一行的标题
+holds_label = ["遗址", "Sites"]
+# 不属任何文化的地点
+unowned = ["本图未画出所属文化", "no culture shown"]
+# 遗址提示框「某年 属 某文化」的「属」[中, 英]（缺省 属 / under，本卷英文作 within）
+own_word = ["属", "within"]
+# 传说地望：不写年代，写这一句；索引分组名
+people_txt = ["传说，本图只在龙山时代的节点标出", "Legendary; shown only in the Longshan-period snapshots"]
+people_group = ["传说地望", "Legendary places"]
+# 关隘一组的名称（本卷借用关隘的菱形记号画旧石器时代遗址）
+pass_group = ["旧石器遗址", "Palaeolithic sites"]
+# 运河开凿年份（本卷没有运河）
+canal = [-9999, false, false]
+# 播放每节点毫秒数
+play_ms = 2400
+# 时间轴刻度：全卷都是约年，圆点画成点线（同隋唐卷的武周、元明卷的元）
+era_cls = [["y", "<", -841, "era-y"]]
+# 图例政权一栏的小标题：[文化着色, 未用]
+legsub = [["本期文化", "Cultures"], ["本期文化", "Cultures"]]
+# 索引里默认收起的组
+closed = ["pref", "people", "other", "range", "pass"]
+# 「政权」的说法：顶栏计数 [中, 英单数, 英复数]、索引分组
+pol_word = ["种文化", "culture", "cultures"]
+pol_group = ["考古学文化", "Archaeological cultures"]
+# 重要遗址：1.8 倍起画点、3.4 倍起标名（照春秋卷名城）
+pref_zoom = [1.8, 3.4]
+# 都城一组的名称；文化说明里的「中心 某地」：[中, 英, 英「某文化的中心」]
+cap_group = ["都邑性遗址", "Major centres"]
+seat_word = ["中心", "centre:", "centre of the"]
+# 索引分组名与对照表的类别
+pref_group = ["重要遗址", "Sites"]
+pref_sub = ["遗址 → 今地", "site → modern location"]
+town_group = ["", ""]
+pref_kind = ["遗址", "Site"]
+town_kind = ["", ""]
+other_group = ["其他时期的文化", "Cultures of other periods"]
+zhen_group = ["", ""]
+vassal_group = ["", ""]
+event_group = ["事件", "Events"]
+road_group = ["", ""]
+# 英文检索框提示
+q_en = "Search names"
+# 英文对照表、年表导语里的年代说明
+date_note_en = "All dates are approximate and BC."
+# 对照表导语（{n} 为节点数）
+table_intro = ["<p>地图所标全部条目，一名一行。遗址的「所属文化」取自地图上 {n} 个时间节点，连续相同的合并显示。经纬度取今日遗址所在，可在任何地图应用中直接定位；山脉、河流给出注记点。点击任一行回到地图并定位。</p>", "<p>Every entry on the map, one name per row. The culture of each site is taken from the map’s {n} snapshots, with consecutive identical entries merged. Coordinates are those of the site today and can be found in any map app; mountains and rivers give their label point. Click a row to return to the map and locate it.</p><p>{date_note}</p>"]
+# 年表导语
+chron_intro = ["<p>把地图上的城址始建、工程与都邑性遗址按时间排成一条线，与地图上的 {n} 个时间节点并列；年代都是约数。灰底为地图节点；点击任一事件，地图会跳到该事件之后最近的节点并定位。</p>", "<p>Walled towns founded, works and major centres on the map, in order of time, together with the map’s {n} snapshots. Grey rows are map snapshots; click any event to jump to the nearest snapshot after it and locate it on the map.</p><p>{date_note}</p>"]
+# 年表里都邑性遗址一行的写法（{st} 文化名，{old} 遗址名）；事件一行的类别
+cap_text = "{old}兴起（{st}）"
+event_kd = ["事件", "Event"]
+# 年表收哪些年份的都邑性遗址 [起, 止, 起是否不含]（起为 false 取首节点，止为 false 不设上限）
+chron_cap = [false, false, true]
+# 修长城、驰道进年表（本卷没有）
+road_chron = false
+
+[web.kind_txt]  # 单位种类的称呼
+state = ["文化", "Culture"]
+culture = ["考古学文化", "Archaeological culture"]
+tribe = ["部族", "Tribe"]
+
+[web.cm]  # 着色按钮（本卷不出）
+zhen = ["文化", "Cultures"]
+pol = ["文化", "Cultures"]
+zhen_title = ["按考古学文化着色", "Colour by archaeological culture"]
+pol_title = ["按考古学文化着色", "Colour by archaeological culture"]
+
+[web.catname]  # 对照表的类别名
+capital = ["都邑性遗址", "Major centre"]
+pass = ["旧石器遗址", "Palaeolithic site"]
+event = ["事件", "Event"]
+range = ["山脉", "Mountains"]
+river = ["水系", "Water"]
+people = ["传说地望", "Legendary place"]
+
+[web.capw]  # 「都城」的说法（本卷是都邑性遗址）
+of = ["为中心", "Centre of"]
+now = ["时为中心", "a centre at this date"]
+kd = ["都邑", "Major centre · {st}"]

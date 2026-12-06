@@ -28,8 +28,8 @@ import legacy
 ROOT = Path(__file__).resolve().parents[2]
 GLOBAL = ROOT / "global"
 REVIEW = GLOBAL / "review"
-ERAS = ["chunqiu", "zhanguo", "qinhan", "hanmosanguo", "liangjin-nanbeichao", "suitang", "tangsong", "songyuan", "yuanming", "qing", "minguo-xinzhongguo"]
-ERA_ZH = {"chunqiu": "春秋", "zhanguo": "战国", "qinhan": "秦汉", "hanmosanguo": "汉末", "liangjin-nanbeichao": "两晋",
+ERAS = ["shiqian", "chunqiu", "zhanguo", "qinhan", "hanmosanguo", "liangjin-nanbeichao", "suitang", "tangsong", "songyuan", "yuanming", "qing", "minguo-xinzhongguo"]
+ERA_ZH = {"shiqian": "史前", "chunqiu": "春秋", "zhanguo": "战国", "qinhan": "秦汉", "hanmosanguo": "汉末", "liangjin-nanbeichao": "两晋",
           "suitang": "隋唐", "tangsong": "唐宋", "songyuan": "宋元", "yuanming": "元明", "qing": "清", "minguo-xinzhongguo": "民国"}
 
 
@@ -371,6 +371,22 @@ def shared_seeds():
 
 
 SHARED_SEEDS = shared_seeds()
+
+
+# 山川照搬别卷的卷（史前卷的山脉、水系几何与名称照搬春秋卷）：era.toml [reads] physical = "所照搬的卷"。
+# 全局山川表取 ID、今名、英文时不算这些卷的票，免得同一份算两遍、平票时又因卷序靠前占先（2026-12-05，上古第 1 批）
+def physical_copies():
+    out = {}
+    for e in ERAS:
+        src = load_toml(ROOT / "eras" / e / "era.toml").get("reads", {}).get("physical")
+        if src is not None:
+            if src not in ERAS:
+                sys.exit(f"eras/{e}/era.toml [reads] physical：{src} 不是卷的短名")
+            out[e] = src
+    return out
+
+
+PHYS_COPY = physical_copies()
 
 
 def share_refs(dec, B):
@@ -825,9 +841,10 @@ def build_physical(B, dec):
     out, review, ids = [], [], set()
     for g in groups.values():
         cs = sorted((cands[i] for i in g), key=lambda c: ERAS.index(c["era"]))
+        vs = [c for c in cs if c["era"] not in PHYS_COPY] or cs     # 投票的：照搬别卷山川的卷不算（只有它们的组照常）
         # ID 用今名（各卷通用、最好认）；今名不是干净的地物名时，用古名括号前的部分。次数相同取较晚一卷的
-        mods = [c["mod"].strip() for c in cs if clean_mod(c["mod"])]
-        pool_ = mods or [head(c["old"]) for c in cs]
+        mods = [c["mod"].strip() for c in vs if clean_mod(c["mod"])]
+        pool_ = mods or [head(c["old"]) for c in vs]
         cnt = collections.Counter(pool_)
         name = max(cnt, key=lambda k: (cnt[k], pool_[::-1].index(k) * -1, k))
         pid = f"{cs[0]['c']}:{name}"
@@ -845,9 +862,9 @@ def build_physical(B, dec):
         ids.add(pid)
         geos ={json.dumps(c["geo"]) for c in cs if c["geo"]}
         rec = {"id": pid, "c": cs[0]["c"], "n": name, "names": sorted({c["old"] for c in cs}),
-               "mod": collections.Counter(c["mod"] for c in cs if c["mod"]).most_common(1)[0][0] if any(c["mod"] for c in cs) else "",
+               "mod": collections.Counter(c["mod"] for c in vs if c["mod"]).most_common(1)[0][0] if any(c["mod"] for c in vs) else "",
                "eras": sorted({c["era"] for c in cs}, key=ERAS.index), "refs": [c["ref"] for c in cs]}
-        ens = collections.Counter(c["en"] for c in cs if c["en"])
+        ens = collections.Counter(c["en"] for c in vs if c["en"])
         if ens:
             rec["en"] = ens.most_common(1)[0][0]
         if len(ens) > 1:
