@@ -1,0 +1,221 @@
+{
+ "alias:中山:鲜虞": {
+  "n": "Xianyu"
+ },
+ "alias:周:周": {
+  "n": "Zhou"
+ },
+ "alias:随:曾": {
+  "n": "Zeng"
+ },
+ "alias:鬼方:玁狁": {
+  "n": "Xianyun"
+ },
+ "alleg:中山:-9999": {
+  "n": "The Xianyu of the White Di; not enfeoffed by Zhou"
+ },
+ "alleg:义渠:-9999": {
+  "n": "A Western Rong state; not enfeoffed by Zhou"
+ },
+ "alleg:六:-9999": {
+  "n": "Of the Yan surname, descendants of Gao Yao; no record of enfeoffment by Zhou"
+ },
+ "alleg:周:-1140": {
+  "n": "Gugong Danfu and Jili submitted to Shang, and Jili was appointed \"Pastor-General\" of Yin; King Wen \"held two thirds of the realm and still served Yin\""
+ },
+ "alleg:周:-9999": {
+  "n": "Wu Ding's oracle bones record attacks on Zhou: Zhou was hostile to Shang"
+ },
+ "alleg:土方:-9999": {
+  "n": "Hostile to Shang; Wu Ding attacked it repeatedly"
+ },
+ "alleg:夷方:-9999": {
+  "n": "Hostile to Shang; the Shang kings attacked it repeatedly"
+ },
+ "alleg:奄:-1046": {
+  "n": "Did not submit to Zhou and joined the Three Overseers in revolt"
+ },
+ "alleg:奄:-9999": {
+  "n": "An eastern polity under Shang"
+ },
+ "alleg:巢:-9999": {
+  "n": "A small Huai Yi state; no record of enfeoffment by Zhou"
+ },
+ "alleg:巴方:-9999": {
+  "n": "Hostile to Shang; Fu Hao attacked it"
+ },
+ "alleg:庸:-9999": {
+  "n": "No record of enfeoffment by Zhou"
+ },
+ "alleg:徐:-9999": {
+  "n": "The rulers of Xu style themselves king (bronze inscriptions name \"King Yichu of Xu\" and \"King Geng of Xu\"); the Chunqiu, following Zhou usage, calls the ruler \"the viscount of Xu\""
+ },
+ "alleg:楚:-870": {
+  "n": "Fearing an attack by King Li, Xiong Qu gave up the royal titles"
+ },
+ "alleg:楚:-885": {
+  "n": "Xiong Qu made his three sons kings"
+ },
+ "alleg:楚:-9999": {
+  "n": "Xiong Yi was enfeoffed with land befitting a viscount or baron"
+ },
+ "alleg:殷:-1043": {
+  "n": "After King Wu died, Wu Geng and the Three Overseers rebelled against Zhou"
+ },
+ "alleg:殷:-9999": {
+  "n": "King Wu enfeoffed Wu Geng to continue the sacrifices of Yin"
+ },
+ "alleg:管:-1043": {
+  "n": "Rebelled together with Wu Geng"
+ },
+ "alleg:管:-9999": {
+  "n": "Fief of King Wu's brother, one of the Three Overseers"
+ },
+ "alleg:羌方:-9999": {
+  "n": "Hostile to Shang; later joined King Wu against Zhou Xin, but stood outside the Zhou feudal order"
+ },
+ "alleg:舌方:-9999": {
+  "n": "Hostile to Shang; Wu Ding attacked it repeatedly"
+ },
+ "alleg:舒:-9999": {
+  "n": "A small Huai Yi state of the Yan surname, now submitting to Chu, now rebelling against it; no record of enfeoffment by Zhou"
+ },
+ "alleg:莱:-9999": {
+  "n": "A Dongyi state that never joined the Zhou covenants"
+ },
+ "alleg:蔡:-1040": {
+  "n": "The Duke of Zhou exiled Cai Shu and re-enfeoffed his son Cai Zhong"
+ },
+ "alleg:蔡:-1043": {
+  "n": "Cai Shu rebelled together with Wu Geng"
+ },
+ "alleg:蔡:-9999": {
+  "n": "Fief of King Wu's brother Shu Du"
+ },
+ "alleg:薄姑:-1046": {
+  "n": "Did not submit to Zhou and joined the Three Overseers in revolt"
+ },
+ "alleg:薄姑:-9999": {
+  "n": "An eastern polity under Shang"
+ },
+ "alleg:虎方:-9999": {
+  "n": "Hostile to Shang"
+ },
+ "alleg:蜀:-9999": {
+  "n": "Not enfeoffed by Zhou; the rulers of Shu style themselves king"
+ },
+ "alleg:越:-9999": {
+  "n": "Not enfeoffed by Zhou; its rulers later style themselves king"
+ },
+ "alleg:鄂:-855": {
+  "n": "After the fall of E, its ruling house moved to Nanyang and remained a Zhou lord"
+ },
+ "alleg:鄂:-865": {
+  "n": "Yufang, marquis of E, led the Southern Huai Yi and Eastern Yi in revolt against Zhou (Yu ding)"
+ },
+ "alleg:鄂:-9999": {
+  "n": "A lord of Zhou's southern lands"
+ },
+ "alleg:鬼方:-9999": {
+  "n": "Hostile to Shang and Zhou"
+ },
+ "prov:上海": {
+  "n": "Shanghai"
+ },
+ "prov:云南": {
+  "n": "Yunnan"
+ },
+ "prov:内蒙古": {
+  "n": "Inner Mongolia"
+ },
+ "prov:北京": {
+  "n": "Beijing"
+ },
+ "prov:台湾": {
+  "n": "Taiwan"
+ },
+ "prov:吉林": {
+  "n": "Jilin"
+ },
+ "prov:四川": {
+  "n": "Sichuan"
+ },
+ "prov:天津": {
+  "n": "Tianjin"
+ },
+ "prov:宁夏": {
+  "n": "Ningxia"
+ },
+ "prov:安徽": {
+  "n": "Anhui"
+ },
+ "prov:山东": {
+  "n": "Shandong"
+ },
+ "prov:山西": {
+  "n": "Shanxi"
+ },
+ "prov:广东": {
+  "n": "Guangdong"
+ },
+ "prov:广西": {
+  "n": "Guangxi"
+ },
+ "prov:新疆": {
+  "n": "Xinjiang"
+ },
+ "prov:江苏": {
+  "n": "Jiangsu"
+ },
+ "prov:江西": {
+  "n": "Jiangxi"
+ },
+ "prov:河北": {
+  "n": "Hebei"
+ },
+ "prov:河南": {
+  "n": "Henan"
+ },
+ "prov:浙江": {
+  "n": "Zhejiang"
+ },
+ "prov:海南": {
+  "n": "Hainan"
+ },
+ "prov:湖北": {
+  "n": "Hubei"
+ },
+ "prov:湖南": {
+  "n": "Hunan"
+ },
+ "prov:甘肃": {
+  "n": "Gansu"
+ },
+ "prov:福建": {
+  "n": "Fujian"
+ },
+ "prov:西藏": {
+  "n": "Tibet"
+ },
+ "prov:贵州": {
+  "n": "Guizhou"
+ },
+ "prov:辽宁": {
+  "n": "Liaoning"
+ },
+ "prov:重庆": {
+  "n": "Chongqing"
+ },
+ "prov:陕西": {
+  "n": "Shaanxi"
+ },
+ "prov:青海": {
+  "n": "Qinghai"
+ },
+ "prov:香港": {
+  "n": "Hong Kong"
+ },
+ "prov:黑龙江": {
+  "n": "Heilongjiang"
+ }
+}

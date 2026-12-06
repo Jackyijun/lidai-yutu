@@ -24,7 +24,7 @@ from shapely.geometry import shape, box
 ROOT = Path(__file__).resolve().parents[2]
 V1 = ROOT / "build" / "v1"
 NE = ROOT / "geodata" / "ne"
-ERAS = ["shiqian", "chunqiu", "zhanguo", "qinhan", "hanmosanguo", "liangjin-nanbeichao", "suitang", "tangsong", "songyuan", "yuanming", "qing", "minguo-xinzhongguo"]   # 同 core/v1/registry.py 的 ERAS（引擎不 import v1 的模块；加卷时两处同改，根 run.py 的 ERAS 另带图名）
+ERAS = ["shiqian", "xiashang-xizhou", "chunqiu", "zhanguo", "qinhan", "hanmosanguo", "liangjin-nanbeichao", "suitang", "tangsong", "songyuan", "yuanming", "qing", "minguo-xinzhongguo"]   # 同 core/v1/registry.py 的 ERAS（引擎不 import v1 的模块；加卷时两处同改，根 run.py 的 ERAS 另带图名）
 
 try:
     import tomllib

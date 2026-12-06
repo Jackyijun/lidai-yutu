@@ -34,6 +34,7 @@ DOCS = ROOT / "docs"
 # (短名, 图名, 起止)；顺序即卷次
 ERAS = [
     ("shiqian",             "史前文化分布图",             "约前3500—约前2070"),
+    ("xiashang-xizhou",     "夏商西周形势图",             "约前2070—前772"),
     ("chunqiu",             "春秋列国形势图",             "前770—前476"),
     ("zhanguo",             "战国列国形势图",             "前475—前212"),
     ("qinhan",              "秦汉形势图",                 "前212—184"),
@@ -68,7 +69,7 @@ def reads():
         import tomllib
         cfg = {s: tomllib.loads((ROOT / "eras" / s / "era.toml").read_text(encoding="utf8")).get("reads") for s in SLUGS}
         cfg = {s: c for s, c in cfg.items() if c}
-        KEYS, CK = {"eras", "rerun", "seeds", "check", "late", "physical"}, {"era", "year", "by_id"}   # physical：core/v1/registry.py 读
+        KEYS, CK = {"eras", "rerun", "seeds", "check", "late", "physical", "points"}, {"era", "year", "by_id"}   # physical：core/v1/registry.py 读；points：core/v1/legacy.seeds_txt 读
         for s, c in cfg.items():
             w = f"eras/{s}/era.toml [reads]"
             if set(c) - KEYS:
@@ -80,6 +81,14 @@ def reads():
             ck = c.get("check")
             if ck is not None and (not isinstance(ck, dict) or set(ck) - CK or not {"era", "year"} <= set(ck)):
                 sys.exit(f"{w}：check 要写 era、year（可加 by_id）")
+            pts = c.get("points", [])
+            if not isinstance(pts, list) or any(not isinstance(q, dict) or "era" not in q or len({"to", "from"} & set(q)) != 1
+                                                or set(q) - {"era", "to", "from", "since"} or ("since" in q and "from" not in q)
+                                                or not all(isinstance(v, int) for k, v in q.items() if k != "era") for q in pts) \
+                    or sum("to" in q for q in pts) > 1 or sum("from" in q for q in pts) > 1:
+                sys.exit(f"{w}：points 要写成 [{{ era = …, to = 年 }}, {{ era = …, from = 年, since = 年 }}]（to、from 各最多一项，年份为整数）")
+            if any(q["era"] not in c["eras"] for q in pts):
+                sys.exit(f"{w}：points 里的卷要是 eras 里的卷")
             bad = [x for x in c["eras"] + c.get("seeds", []) + [(ck or {}).get("era"), c.get("late"), c.get("physical")] if x is not None and x not in SLUGS]
             if bad:
                 sys.exit(f"{w}：{'、'.join(map(str, bad))} 不是卷的短名")

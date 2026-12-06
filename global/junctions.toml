@@ -106,3 +106,23 @@ kind = "shared"
 owner = "minguo-xinzhongguo"
 split = true
 note = "第 8 步清卷第 4 批：以民国卷为准，清卷 1910 年 8 月节点在民国卷的推算范围内照搬它的引擎几何，清照搬外廓、内部按本卷的省与藩部细分；清卷 1842 年起改用民国卷的点（eras/qing/content/late.txt），1910 年 8 月各点所属政权与民国卷首节点相同（清卷第 1 段核对；伊朗、尼泊尔清卷沿用恺加、廓尔喀的键），标题、概述照民国卷"
+
+[[junction]]
+from = "shiqian"
+to = "xiashang-xizhou"
+year = -2070
+kind = "shared"
+owner = "shiqian"
+compare = "unit"            # 两卷这一节点都是考古学文化（夏商西周卷约前2070 节点没有共主，政权层与单位层相同）
+exact = true                # 夏商西周卷读史前卷的点（era.toml [reads] points），这一节点只用史前卷的点，又在史前卷的推算范围内照搬它的疆域
+note = "2026-12 上古第 2 批：夏商西周卷首节点约前2070 读史前卷的点（只参与到这一年），归属、标题与概述照史前卷末节点，疆域照搬史前卷"
+
+[[junction]]
+from = "xiashang-xizhou"
+to = "chunqiu"
+year = -772
+kind = "shared"
+owner = "chunqiu"
+compare = "unit"            # 两卷都有「诸侯 | 共主」，逐个诸侯国比
+exact = true                # 夏商西周卷读春秋卷的点（前1038 起参与，前772 起照春秋卷原样），本卷补的点前772 起退出，春秋卷的疆域不变
+note = "2026-12 上古第 2 批：夏商西周卷末节点前772 照春秋卷开篇节点：归属点（读春秋卷的 seeds.txt）、归属、别名、斜线、标题与概述相同，疆域照搬春秋卷"

@@ -91,7 +91,7 @@ v1 里所有时间都是**月序号** `t = 年 × 12 + (月 − 1)`。
 | `key` | 卷内的键 |
 | `gid` | 全局 ID（`global/polities.jsonl`） |
 | `n` | 名称 |
-| `kind` | `state` 政权、`zhen` 二级单位（藩镇、方镇、路、派系……）、`tribe` 部族、`culture` 考古学文化（史前卷；页面上与部族一样画虚线边、不描粗边，填色照常浓淡，顶栏照常计数，`[web.kind_txt]` 要写 `culture`） |
+| `kind` | `state` 政权、`zhen` 二级单位（藩镇、方镇、路、派系……）、`tribe` 部族、`culture` 考古学文化（史前卷、夏商西周卷的夏时期；页面上与部族一样画虚线边、不描粗边，填色照常浓淡，顶栏计不计看 `[web] count_soft`，`[web.kind_txt]` 要写 `culture`）、`trad` 文献所载（夏商西周卷的夏：照部族淡画，`count_soft` 写了才计） |
 | `color` | `[浅色, 深色]`；`global/palette.toml` 列了的政权按它改 |
 | `note` `mod` | 说明、族姓等 |
 | `en` | 英文：`n` `s` `note` `mod` |
@@ -111,7 +111,7 @@ v1 里所有时间都是**月序号** `t = 年 × 12 + (月 − 1)`。
 | `t1` | 最后一个参与分区的月份，此后不参与（春秋、战国为早期小国、戎狄补的点，`content/seeds.txt` 的 `~年份`；隋唐卷 669 年后退出的本卷独有点，`content/seeds_late.py` 的 `RETIRE`） |
 | `t0` | 第一个参与分区的月份，此前不参与（春秋、战国，`content/seeds.txt` 的 `^年份`：战国卷前280 起的下辨；隋唐卷 670 年起补入的唐宋卷点，`content/seeds_late.py` 的 `IMPORT`；另有 `EXTRA` 的东牟山，698 年起） |
 | `v0` | 起显的月份（第 1 段 seeds 的 `v` × 12，即那年正月）：此前的节点不画这个点、不列它的沿革，索引里标灰，选中时跳到它出现的节点。现在只有隋唐卷用（`content/seeds_late.py` 的 `VIS`、`SHOW`），只管显示，不影响分区。有 `t0` 的点同样到 `t0` 那年才画（隋唐卷 `IMPORT`、`EXTRA` 补入的点）；`v0`、`t0` 都没有的州府城邑点从首节点起就画 |
-| `global` | `false`：不进全局地点表。春秋、战国的归属点取自两卷共用的 `content/seeds.txt`，是推算疆域用的分区点，暂不进全局表；两卷的城邑以条目进全局表 |
+| `global` | `false`：不进全局地点表。春秋、战国的归属点取自两卷共用的 `content/seeds.txt`（史前、夏商西周各有一份，夏商西周卷另读史前、春秋两卷的，见 `[reads] points`），是推算疆域用的分区点，暂不进全局表；两卷的城邑以条目进全局表 |
 | `jn` `jnm` `note` | 郡名、郡名变化、说明 |
 | `en` | 英文 |
 
@@ -121,7 +121,7 @@ v1 里所有时间都是**月序号** `t = 年 × 12 + (月 − 1)`。
 | --- | --- |
 | `t` `tp` | 时间、精度 |
 | `title` `desc` `short` | 标题、说明、时间轴短标题（春秋、战国、秦汉写在源文件里，其余六卷由 `eras/<短名>/short.tsv` 并入） |
-| `era` `era2` | 年号、并行年号（唐宋系） |
+| `era` `era2` | 年号、并行年号（唐宋系；夏商西周卷前841 以前只写王名） |
 | `en` | 英文：`title` `desc` `short` `era` `era2` `lab` |
 | `u` | 单位疆域：`{单位: 几何序号}`，单位是 `polities` 的序号（字符串） |
 | `ul` | 单位标注位置 `[经, 纬, 平方度, 半径]`；春秋、战国照旧页面的写法，每个单位一组，最多 3 处，面积按 0.05° 见方的格数 |
@@ -137,14 +137,14 @@ v1 里所有时间都是**月序号** `t = 年 × 12 + (月 − 1)`。
 | `jn` | 两晋卷：本节点读入相邻卷的衔接疆域 |
 | `ext` | 战国卷 `j`（秦郡：引擎按郡治细分秦的各块，`{郡键: 环}`；春秋卷各节点也有，是空的）；汉末卷 `zb` `zl`（州界与州名）；秦汉卷 `zb` `zl`（郡界与郡名，生成 v1 时由 `engine_geom.unit_lines` 按画出来的郡国出） |
 
-春秋、战国原是另一种简单写法（国 = 单位 = 政权，单位用国名，归属点不在 v1 里），2026-11-20 改成与其余各卷相同：归属点取两卷共用的 `content/seeds.txt`，各节点的 `own` 由其中的归属沿革推出，春秋的 `pol` 按 `ext.alleg` 把奉周的诸侯归「周」。统一疆域引擎（`core/engine/data.py` 的 `view()`）因此只认这一种。单位将来要不要改用全局 ID 另议（民国卷有两个政权的全局 ID 都是「日本」，届时先拆开）。
+春秋、战国原是另一种简单写法（国 = 单位 = 政权，单位用国名，归属点不在 v1 里），2026-11-20 改成与其余各卷相同：归属点取两卷共用的 `content/seeds.txt`，各节点的 `own` 由其中的归属沿革推出，春秋的 `pol` 按 `ext.alleg` 把奉周的诸侯归「周」（夏商西周卷按 `ext.overlord` 归当时的共主：商或周；夏的节点不归）。史前、夏商西周两卷照这种写法新建（2026-12）。统一疆域引擎（`core/engine/data.py` 的 `view()`）因此只认这一种。单位将来要不要改用全局 ID 另议（民国卷有两个政权的全局 ID 都是「日本」，届时先拆开）。
 
 ### 条目 `items`
 
 | 字段 | 含义 |
 | --- | --- |
 | `i` | 序号 |
-| `c` | 类别：`capital` `battle` `pass` `city` `town` `culture` `people` `event` `range` `river` `canal` `desert` `wall` `road` `route` `jun` `region` `conc` `rail` `air` 等 |
+| `c` | 类别：`capital` `battle` `pass` `city` `town` `culture` `people` `event` `range` `river` `canal` `desert` `wall` `road` `route` `jun` `region` `conc` `rail` `air` `arch`（考古学文化圈：`geo` 为手绘多边形，`y0`、`y1` 起讫，夏商西周卷）等 |
 | `gid` | 都城、关隘指向全局地点；山川指向全局山川 |
 | `old` `mod` `note` | 古名、今名、说明 |
 | `lon` `lat` `geo` `anc` | 位置、线状几何、标注锚点 |
@@ -160,7 +160,8 @@ v1 里所有时间都是**月序号** `t = 年 × 12 + (月 − 1)`。
 
 | 字段 | 卷 | 含义 |
 | --- | --- | --- |
-| `alleg` | 春秋 | 各国的从属关系变化（「共主」着色用） |
+| `alleg` | 春秋、夏商西周 | 各国的从属关系变化（「共主」着色用） |
+| `overlord` | 夏商西周 | 共主随年代换：`[[起年, 共主键或 null], …]`（夏的节点没有共主，约前1600 起商，约前1046 起周）；没写的卷共主一律是周 |
 | `playms` | 春秋、战国 | 播放时每个节点停留的毫秒数 |
 | `p0` | 春秋、战国 | 年表从哪一年之后开始列事件 |
 | `zhoue` | 汉末、秦汉 | 州名、郡名英文（秦汉卷郡名注记里的别名与非郡国单位名由 `engine_geom.unit_lines` 补） |
@@ -263,7 +264,7 @@ v1 里所有时间都是**月序号** `t = 年 × 12 + (月 − 1)`。
 | `[projection]` | 新页面的投影参数（第 4 步起各卷统一，以 `core/geo/config.toml` 为准）；`legacy` 记旧版页面的原点纬线、中央经线 |
 | `[engine]` | 统一疆域引擎的设置（各卷都有）。各卷都写 `geometry = "engine"`（第 7 步换到引擎；秦汉卷原写 `production = true`、两遍构建，2026-11 元明清第 0 批起同其余各卷），页面疆域取 `eras/<短名>/engine.json`，生成 v1 时换进去，见 `core/v1/engine_geom.py`；`unit_lines`、`unit_label_min`（秦汉卷的郡界、郡名）也在那里用。`outer` 为 `frontier`（手绘外缘）、`reach`（按可达代价，另写推算范围 `box`、写 `R=` 倍数的 `seeds` 文件（可以是几个文件的列表：元明卷读宋元卷的 seeds.txt 加本卷的）、设置文件 `config`、国界墙 `walls` 与省界 `prov_walls`）或 `box`（推算范围内的陆地都分给最近的点，春秋、战国）；`reach` 为本卷的默认可达代价（不写取 `core/engine/config.toml` 的 130；史前卷写 45），也可在 `[[engine.pass]]` 里改写；另有 `simplify`、`zones`、`sub`、`labels` 等，逐项见 `core/engine/data.py` 的 `spec()` 与 `core/engine/README.md` |
 | `[junction.prev]` `[junction.next]` | 与前后两卷的衔接 |
-| `[reads]` | 第 1 段读别的卷的卷才写（秦汉、元明、清、史前（读春秋卷的山川几何）；小修第 2 批起，原先分写在根 `run.py` 与 `core/v1/registry.py` 几处）：`eras` 读哪几卷（根 `run.py` 据此把这几卷排在前面构建）、`rerun`（所读的卷重建时本卷第 1 段跟着重跑）、`seeds` 共用哪几卷的归属点（`registry.py` 据此补齐共用点的引用、核对两卷的全局 ID 与坐标改正）、`check`（`era`、`year`、`by_id`：`--check` 比所读那一卷的点与末节点、本卷首节点，`run.py` 的 `stale_reader`）、`late`（清卷 1842 年起读其点的卷，`--check` 的 `stale_late`）、`physical`（山脉、水系照搬哪一卷：史前卷照搬春秋卷，全局山川表取 ID、今名、英文时不算本卷的票）。怎么读写在各卷 `src/`；`[engine] seeds` 另列推算时读的文件 |
+| `[reads]` | 第 1 段读别的卷的卷才写（秦汉、元明、清、史前（读春秋卷的山川几何）、夏商西周（读史前、春秋两卷的归属点与山川几何）；小修第 2 批起，原先分写在根 `run.py` 与 `core/v1/registry.py` 几处）：`eras` 读哪几卷（根 `run.py` 据此把这几卷排在前面构建）、`rerun`（所读的卷重建时本卷第 1 段跟着重跑）、`seeds` 共用哪几卷的归属点（`registry.py` 据此补齐共用点的引用、核对两卷的全局 ID 与坐标改正）、`check`（`era`、`year`、`by_id`：`--check` 比所读那一卷的点与末节点、本卷首节点，`run.py` 的 `stale_reader`）、`late`（清卷 1842 年起读其点的卷，`--check` 的 `stale_late`）、`physical`（山脉、水系照搬哪一卷：史前卷照搬春秋卷，全局山川表取 ID、今名、英文时不算本卷的票）。怎么读写在各卷 `src/`；`[engine] seeds` 另列推算时读的文件；`points` 读邻卷的归属点（夏商西周卷：`[{ era = "shiqian", to = -2070 }, { era = "chunqiu", from = -772, since = -1038 }]`，to 卷的点只参与到那一年，from 卷的点从 since 起参与、from 起照原样，此前的归属由本卷 seeds.txt 的 `@点名` 行改写；读法见 `core/v1/legacy.py` 的 `seeds_txt`） |
 | `[legacy]` | 旧仓库、旧网址、新网址 |
 | `[web]` | 新页面各卷不同的文字与开关（统一模板 `core/web/template.html` 读；春秋、战国两卷还没有）：标题、视野、图例、索引分组名、对照表与年表的导语等中英文字，以及时间单位 `time`、斜线画法 `hatch` 等少数开关。每项的含义写在该项上面的注释，总的说明见 `core/web/README.md` |
 

@@ -119,7 +119,7 @@ def run(era, zhen=False, mode="light"):
         for k, pk, g in R:
             p = pinfo(pk)
             c = (col.get(k) or p["color"])[0 if mode == "light" else 1]
-            a = OP[mode][1 if p["kind"] == "tribe" else 0]
+            a = OP[mode][1 if p["kind"] in ("tribe", "trad") else 0]   # trad：夏商西周卷「文献所载」的夏，照部族淡画
             info.append((p["n"], p["kind"], c, lab(blend(c, LAND[mode], a)), g, p["key"]))
         for i in range(len(info)):
             for j in range(i + 1, len(info)):

@@ -1,0 +1,2002 @@
+{
+ "arch:三星堆文化": {
+  "note": "A Bronze Age culture of the Chengdu Plain centred on Sanxingdui at Guanghan, regarded by most scholars as the culture of ancient Shu.",
+  "old": "Sanxingdui culture",
+  "yt": "c. 1700–1150 BC"
+ },
+ "arch:二里头文化": {
+  "note": "Represented by the Erlitou site at Yanshi; found in western and central Henan, southern Shanxi (the Dongxiafeng variant), eastern Guanzhong and the Nanyang basin. Most scholars in China regard it as the culture of middle and late Xia; it lasted for some time into early Shang.",
+  "old": "Erlitou culture",
+  "yt": "c. 1750–1530 BC"
+ },
+ "arch:二里岗文化": {
+  "note": "The culture of early Shang, represented by the Erligang site at Zhengzhou; at its widest it reached southern Hebei to the north, Panlongcheng on the Yangtze to the south, eastern Guanzhong to the west and Jinan to the east.",
+  "old": "Erligang culture",
+  "yt": "c. 1600–1400 BC"
+ },
+ "arch:十二桥文化": {
+  "note": "The culture of the Chengdu Plain after Sanxingdui, represented by the Shi'erqiao and Jinsha sites in Chengdu; scholars often speak of the two together as \"Sanxingdui–Shi'erqiao\".",
+  "old": "Shi'erqiao culture",
+  "yt": "c. 1150–600 BC"
+ },
+ "arch:卡约文化": {
+  "note": "A Bronze Age culture of the Huangshui and upper Yellow River in eastern Qinghai; one view takes it as the remains of the Qiang.",
+  "old": "Kayue culture",
+  "yt": "c. 1600–700 BC"
+ },
+ "arch:吴城文化": {
+  "note": "A Bronze Age culture of the middle Gan River, represented by Wucheng at Zhangshu, with a walled town and incised signs; the great tomb at Dayangzhou, Xin'gan, belongs to it.",
+  "old": "Wucheng culture",
+  "yt": "c. 1550–1000 BC"
+ },
+ "arch:四坝文化": {
+  "note": "An early Bronze Age culture of the Hexi Corridor.",
+  "old": "Siba culture",
+  "yt": "c. 1950–1550 BC"
+ },
+ "arch:夏家店上层文化": {
+  "note": "A Bronze Age culture of the West Liao River basin and north of the Yan Mountains; one view takes it as the remains of the Mountain Rong or the Donghu.",
+  "old": "Upper Xiajiadian culture",
+  "yt": "c. 1000–300 BC"
+ },
+ "arch:夏家店下层文化": {
+  "note": "An early Bronze Age culture north and south of the Yan Mountains and in the West Liao River basin, with clusters of stone- and earth-walled settlements.",
+  "old": "Lower Xiajiadian culture",
+  "yt": "c. 2000–1400 BC"
+ },
+ "arch:寺洼文化": {
+  "note": "A Bronze Age culture of southeastern and southern Gansu; one view takes it as the remains of the Quanrong or of the Di (氐) and Qiang.",
+  "old": "Siwa culture",
+  "yt": "c. 1350–700 BC"
+ },
+ "arch:岳石文化": {
+  "note": "The culture of the Eastern Yi in the Xia and Shang periods; from the Erligang period it withdrew to eastern Shandong and Jiaodong.",
+  "old": "Yueshi culture",
+  "yt": "c. 1900–1500 BC"
+ },
+ "arch:新砦期": {
+  "note": "The transition from the Wangwan III culture to the Erlitou culture, represented by the Xinzhai site at Xinmi, Henan; found on the eastern flank of Mount Song and around Zhengzhou.",
+  "old": "Xinzhai phase",
+  "yt": "c. 1850–1750 BC"
+ },
+ "arch:朱开沟文化": {
+  "note": "An early Bronze Age culture of the Hetao and the Ordos.",
+  "old": "Zhukaigou culture",
+  "yt": "c. 2000–1500 BC"
+ },
+ "arch:李家崖文化": {
+  "note": "A Bronze Age culture on both banks of the Yellow River in northern Shaanxi and western Shanxi, with walled towns; one view takes it as the remains of the Guifang.",
+  "old": "Lijiaya culture",
+  "yt": "c. 1300–1046 BC"
+ },
+ "arch:殷墟文化": {
+  "note": "The culture of late Shang, represented by Yinxu at Anyang; smaller than in the Erligang period, centred on northern Henan, southern Hebei and western and northern Shandong.",
+  "old": "Yinxu culture",
+  "yt": "c. 1300–1046 BC"
+ },
+ "arch:湖熟文化": {
+  "note": "A Bronze Age culture of the Nanjing–Zhenjiang area, which in Western Zhou belonged to Wu.",
+  "old": "Hushu culture",
+  "yt": "c. 1500–1046 BC"
+ },
+ "arch:炭河里文化": {
+  "note": "A Bronze Age culture of the lower Xiang River centred on the walled town of Tanheli at Ningxiang, with large bronzes such as the Four-Ram fang zun (one view: a people who came from the north in late Shang and early Zhou).",
+  "old": "Tanheli culture",
+  "yt": "c. 1200–950 BC"
+ },
+ "arch:辛店文化": {
+  "note": "A Bronze Age culture of the lower Tao and Huangshui valleys; one view takes it as the remains of the Qiang.",
+  "old": "Xindian culture",
+  "yt": "c. 1400–700 BC"
+ },
+ "arch:马桥文化": {
+  "note": "A Bronze Age culture around Lake Tai, with stamped pottery and proto-porcelain.",
+  "old": "Maqiao culture",
+  "yt": "c. 1900–1200 BC"
+ },
+ "arch:齐家文化": {
+  "note": "A Chalcolithic culture of Gansu and Qinghai, with many bronze objects in its late phase.",
+  "old": "Qijia culture",
+  "yt": "c. 2300–1500 BC"
+ },
+ "battle:丧六师于汉": {
+  "cmd": "King Zhao of Zhou",
+  "mod": "Middle Han River, Hubei (one view)",
+  "note": "Old text of the Bamboo Annals: \"In the 19th year of King Zhao of Zhou, the sky grew dark, pheasants and hares all trembled, and the six armies were lost on the Han.\" The king died in the Han River.",
+  "old": "Six armies lost on the Han",
+  "sides": "Zhou vs. Chu-Jing",
+  "yt": "19th year of King Zhao"
+ },
+ "battle:伐土方": {
+  "cmd": "Wu Ding and Fu Hao",
+  "mod": "Northern Shanxi (one view)",
+  "note": "Bin-group inscriptions repeatedly record levies of men against the Tufang (for example, \"raising five thousand men\"); Fu Hao also led troops against them. One view places the Tufang in today's northern Shanxi and southern Inner Mongolia.",
+  "old": "Campaigns against the Tufang",
+  "sides": "Shang vs. the Tufang",
+  "yt": "Reign of Wu Ding"
+ },
+ "battle:伐燕京之戎": {
+  "cmd": "Jili",
+  "mod": "Ningwu, Shanxi (one view)",
+  "note": "Old text of the Bamboo Annals: in the 2nd year of Tai Ding (that is, Wen Ding), the Zhou attacked the Rong of Yanjing, and the Rong defeated the Zhou army. One view places the Rong of Yanjing at the Guancen Mountains, Ningwu, Shanxi.",
+  "old": "Campaign against the Rong of Yanjing",
+  "sides": "Zhou vs. the Rong of Yanjing",
+  "yt": "Reign of Wen Ding"
+ },
+ "battle:伐玁狁": {
+  "cmd": "Yin Jifu and Xi Jia",
+  "mod": "N of Jingyang, Shaanxi (one view)",
+  "note": "Odes, \"Liu yue\": the Xianyun \"settled at Jiaohuo, invaded Hao and Fang, and reached Jingyang\"; Yin Jifu \"struck at the Xianyun as far as Dayuan\". The Xi Jia pan records that in King Xuan's 5th year Xi Jia followed the king against the Xianyun.",
+  "old": "Campaign against the Xianyun",
+  "sides": "Zhou vs. the Xianyun",
+  "yt": "5th year of King Xuan"
+ },
+ "battle:伐鄂": {
+  "cmd": "Duke Wu and Yu (禹)",
+  "mod": "Suizhou, Hubei (one view)",
+  "note": "Yu ding: Yufang, marquis of E, led the Southern Huai Yi and the Eastern Yi to ravage the southern and eastern lands; the king (King Li in most views) sent the Six Armies of the West and the Eight Armies of Yin against E, without success. Duke Wu then sent Yu (禹) with a hundred of his own chariots, two hundred grooms and a thousand foot soldiers; Yu, \"sparing neither old nor young\", captured Yufang, marquis of E.",
+  "old": "Campaign against E",
+  "sides": "Zhou vs. Yufang of E, the Southern Huai Yi and the Eastern Yi",
+  "yt": "Reign of King Li"
+ },
+ "battle:千亩之战": {
+  "cmd": "King Xuan of Zhou",
+  "mod": "S of Jiexiu, Shanxi (one view: N of Anze)",
+  "note": "\"In the 39th year there was a battle at Qianmu, and the royal army was defeated by the Jiang Rong\" (Guoyu, Discourses of Zhou, part 1). The Shiji (House of Jin) instead records that Marquis Mu of Jin won merit attacking Qianmu in his 10th year (802 BC): two accounts.",
+  "old": "Battle of Qianmu",
+  "sides": "Zhou vs. the Jiang Rong",
+  "yt": "39th year of King Xuan"
+ },
+ "battle:征夷方": {
+  "cmd": "Di Xin",
+  "mod": "Huai River area (one view)",
+  "note": "Huang-group inscriptions record the king's campaign against the Yifang in his 10th year, passing the Huai River on the way out and back and lasting more than two hundred days. The Yifang are placed either among the Huai Yi or in Shandong.",
+  "old": "Campaigns against the Yifang",
+  "sides": "Shang vs. the Yifang",
+  "yt": "10th year of Di Xin (one view: Di Yi)"
+ },
+ "battle:牧野之战": {
+  "cmd": "King Wu of Zhou and Taigong Wang vs. Di Xin",
+  "mod": "Between Xinxiang and Qi County (Hebi), Henan",
+  "note": "King Wu, with three hundred chariots and three thousand \"tiger warriors\", joined the lords at Muye; the front ranks of the Shang army turned their weapons around, and Di Xin burned himself to death on the Deer Terrace (Documents, \"Mu shi\"; Shiji, Basic Annals of Zhou). The Li gui inscription reads \"King Wu attacked Shang, on the morning of the jiazi day\".",
+  "old": "Battle of Muye",
+  "sides": "Zhou and the western peoples vs. Shang",
+  "yt": "c. 1046 BC, on a jiazi day"
+ },
+ "battle:甘之战": {
+  "cmd": "Qi, ruler of Xia",
+  "mod": "Huyi District, Xi'an, Shaanxi (one view)",
+  "note": "When Qi succeeded Yu, the Youhu would not submit; Qi attacked them, fought a great battle at Gan, made the \"Oath at Gan\" and destroyed the Youhu (Documents, \"Gan shi\"; Shiji, Basic Annals of Xia). Placing Gan around today's Huyi, Shaanxi, is the traditional view; the date is unknown.",
+  "old": "Battle of Gan",
+  "sides": "Qi of Xia vs. the Youhu",
+  "yt": "Reign of Qi of Xia"
+ },
+ "battle:盂伐鬼方": {
+  "cmd": "Yu (盂)",
+  "mod": "Northern Shaanxi (one view)",
+  "note": "The Xiao Yu ding records that Yu (盂) attacked the Guifang, seized three chieftains, took more than 4,800 left ears from the slain and more than 13,000 captives, together with chariots, horses, cattle and sheep.",
+  "old": "Yu (盂) attacks the Guifang",
+  "sides": "Zhou vs. the Guifang",
+  "yt": "25th year of King Kang"
+ },
+ "battle:秦仲伐西戎": {
+  "cmd": "Qin Zhong",
+  "mod": "around Tianshui, Gansu",
+  "note": "King Xuan made Qin Zhong a grandee to attack the Western Rong, and Qin Zhong was killed by them (the old text of the Bamboo Annals puts this in King Xuan's 4th year); the king then summoned his son Duke Zhuang and his four brothers, gave them seven thousand troops, and they defeated the Western Rong (Shiji, Basic Annals of Qin).",
+  "old": "Qin Zhong attacks the Western Rong",
+  "sides": "Zhou and Qin vs. the Western Rong",
+  "yt": "6th year of King Xuan"
+ },
+ "battle:穆王征犬戎": {
+  "cmd": "King Mu of Zhou",
+  "mod": "Upper Jing River (one view)",
+  "note": "King Mu ignored the remonstrance of Moufu, duke of Zhai, and attacked the Quanrong; \"he came back with four white wolves and four white deer, and from then on the peoples of the wild zone (huangfu) no longer came to court\" (Guoyu, Discourses of Zhou, part 1).",
+  "old": "King Mu attacks the Quanrong",
+  "sides": "Zhou vs. the Quanrong",
+  "yt": "Reign of King Mu"
+ },
+ "battle:虢季子白伐玁狁": {
+  "cmd": "Guo Ji Zibai",
+  "mod": "North of the Northern Luo River (one view)",
+  "note": "The Guo Ji Zibai pan records that in King Xuan's 12th year Zibai \"struck at the Xianyun north of the Luo, taking five hundred heads and fifty prisoners for questioning\".",
+  "old": "Guo Ji Zibai attacks the Xianyun",
+  "sides": "Zhou vs. the Xianyun",
+  "yt": "12th year of King Xuan"
+ },
+ "battle:践奄": {
+  "cmd": "Duke of Zhou",
+  "mod": "Qufu, Shandong",
+  "note": "The Duke of Zhou, on his eastern campaign, \"trampled Yan in the third year\" (Shangshu dazhuan) and planned to move its ruler to Bogu (Preface to the Documents); the land of Bogu was later given to Taigong as Qi, and the land of Yan to Boqin as Lu.",
+  "old": "Conquest of Yan",
+  "sides": "Zhou vs. Yan and Bogu",
+  "yt": "Early reign of King Cheng"
+ },
+ "battle:高宗伐鬼方": {
+  "cmd": "Wu Ding",
+  "mod": "Qingjian, Shaanxi (one view)",
+  "note": "Yijing, hexagram Jiji: \"Gaozong attacked the Guifang and subdued it in three years\"; Gaozong is Wu Ding. The Guifang is placed in northern Shaanxi or western Shanxi.",
+  "old": "Gaozong attacks the Guifang",
+  "sides": "Shang vs. the Guifang",
+  "yt": "Reign of Wu Ding"
+ },
+ "battle:鸣条之战": {
+  "cmd": "Tang and Yi Yin",
+  "mod": "Xia County, Shanxi (one view: Fengqiu, Henan)",
+  "note": "Tang first destroyed Wei (韦) and Gu (顾), then attacked Kunwu, and fought Jie in the field of Mingtiao (Preface to the Documents); Jie was defeated and fled to Nanchao (old text of the Bamboo Annals; the Shiji, Basic Annals of Xia, says instead that \"Jie fled to Mingtiao and died in exile\"). Mingtiao is placed either at Xia County, Shanxi, or at Fengqiu, Henan.",
+  "old": "Battle of Mingtiao",
+  "sides": "Tang of Shang vs. Jie of Xia",
+  "yt": "c. 1600 BC"
+ },
+ "capital:上庸": {
+  "mod": "SW of Zhushan, Hubei",
+  "note": "Capital of the state of Yong, which had joined King Wu in his campaign against King Zhou of Shang. In 611 BC the people of Yong led the Man tribes, and the people of Jun the Hundred Pu, in revolt against Chu, and Chu, allied with Qin and Ba, destroyed Yong.",
+  "old": "Shangyong"
+ },
+ "capital:上蔡": {
+  "mod": "Shangcai, Henan",
+  "note": "Capital of Cai, enfeoffed to Shu Du, younger brother of King Wu. Chu destroyed Cai in 531 BC; in 529 BC King Ping of Chu restored Cai, which moved to Xincai.",
+  "old": "Shangcai"
+ },
+ "capital:东虢": {
+  "mod": "NE of Xingyang, Henan",
+  "note": "Descendants of Guo Shu, younger brother of King Wen of Zhou, holding the stronghold of Zhi (Hulao). Destroyed by Duke Wu of Zheng in 767 BC.",
+  "old": "East Guo"
+ },
+ "capital:丰": {
+  "mod": "West bank of the Feng River, Chang'an District, Xi'an, Shaanxi",
+  "note": "The city King Wen built after defeating Chong (Odes, \"Wen Wang you sheng\": \"having attacked Chong, he built his city at Feng\"); with Haojing east of the river, the two are known together as Feng-Hao.",
+  "old": "Feng"
+ },
+ "capital:临淄": {
+  "mod": "Linzi District, Zibo, Shandong",
+  "note": "Capital of Qi (Yingqiu). Duke Huan of Qi employed Guan Zhong and \"nine times assembled the lords and set the whole realm aright\"; Linzi was the greatest city of the east in the Spring and Autumn.",
+  "old": "Linzi"
+ },
+ "capital:丹阳": {
+  "mod": "Xichuan, Henan (confluence of the Dan and Xi rivers; location disputed)",
+  "note": "Early capital of Chu, where Xiong Yi lived. Its location is much debated: one view puts it where the Dan and Xi rivers meet, another at Zigui or Zhijiang in Hubei.",
+  "old": "Danyang"
+ },
+ "capital:二里头": {
+  "mod": "Zhai Town, Yanshi District, Luoyang, Henan",
+  "note": "The centre of the Erlitou culture: a palace enclosure with groups of palaces, a grid of roads, bronze-casting and turquoise workshops, and finds such as the turquoise dragon and bronze jue and jia vessels. A series of radiocarbon dates gives c. 1750–1530 BC. Most scholars in China regard it as a Xia capital of the middle and late periods, one view identifying it with Zhenxun; no writing has yet been found at the site.",
+  "old": "Erlitou"
+ },
+ "capital:亳": {
+  "mod": "Guancheng District, Zhengzhou, Henan (Zhengzhou Shang City)",
+  "note": "Zhengzhou Shang City: an inner city nearly 7 km round with an outer wall beyond, the centre of the Erligang culture. One view of Tang's capital Bo (the other is Yanshi Shang City); another takes it as Ao, to which Zhong Ding moved.",
+  "old": "Bo"
+ },
+ "capital:六": {
+  "mod": "N of Lu'an, Anhui",
+  "note": "The Yan-surnamed state of Lu, descended from Gaoyao. Destroyed by Cheng Daxin of Chu in 622 BC.",
+  "old": "Lu"
+ },
+ "capital:古魏城": {
+  "mod": "N of Ruicheng, Shanxi",
+  "note": "The Ji-surnamed state of Wei, enfeoffed under the Western Zhou. In 661 BC Duke Xian of Jin destroyed Wei and gave it to Bi Wan: the origin of the Warring States Wei lineage.",
+  "old": "Old Wei City"
+ },
+ "capital:唐": {
+  "mod": "Tangxian Town, NW of Suizhou, Hubei",
+  "note": "The Qi-surnamed state of Tang. Duke Cheng of Tang was detained by Zichang, the Chu chief minister, over his Sushuang horses; in 506 BC he joined Wu in attacking Chu, and in 505 BC Chu destroyed Tang.",
+  "old": "Tang"
+ },
+ "capital:商丘": {
+  "mod": "Suiyang District, Shangqiu, Henan",
+  "note": "Capital of Song, enfeoffed to Weizi Qi, home of the descendants of the Shang; Duke Xiang of Song's bid for hegemony and Xiang Xu's effort to end war both centred here.",
+  "old": "Shangqiu"
+ },
+ "capital:奄": {
+  "mod": "Qufu, Shandong",
+  "note": "The capital to which Nan Geng moved; Pan Geng later moved from Yan to Yin. After that Yan was an eastern polity under Shang.",
+  "old": "Yan"
+ },
+ "capital:奄国": {
+  "mod": "Qufu, Shandong",
+  "note": "Yan was an eastern polity under Shang. In early Zhou it rebelled together with the Three Overseers and Bogu; \"the Duke of Zhou trampled Yan\", and its land was given to Boqin as Lu.",
+  "old": "Yan (state)"
+ },
+ "capital:孤竹": {
+  "mod": "Lulong, Hebei (one view: Kazuo, Liaoning)",
+  "note": "Capital of Guzhu, homeland of Bo Yi and Shu Qi.",
+  "old": "Guzhu"
+ },
+ "capital:宛丘": {
+  "mod": "Huaiyang District, Zhoukou, Henan",
+  "note": "Capital of Chen, enfeoffed to Gui Man, descendant of Shun: \"boom goes the drum below Wanqiu\" (Odes, \"Airs of Chen\"). Destroyed by King Hui of Chu in 478 BC.",
+  "old": "Wanqiu"
+ },
+ "capital:密须": {
+  "mod": "Lingtai, Gansu",
+  "note": "The state of Mixu, of the Ji (姞) surname, attacked by King Wen.",
+  "old": "Mixu"
+ },
+ "capital:少梁": {
+  "mod": "Zhichuan Town, Hancheng, Shaanxi",
+  "note": "The Ying-surnamed state of Liang, of the same ancestry as Qin. The earl of Liang was fond of building works until his worn-out people deserted; in 641 BC Qin destroyed Liang, and its land was later called Shaoliang.",
+  "old": "Shaoliang"
+ },
+ "capital:岐周": {
+  "mod": "Between Qishan and Fufeng, Shaanxi (Zhouyuan)",
+  "note": "Gugong Danfu moved below Mount Qi and \"set up the five offices and their officials\". The Zhouyuan site has yielded many oracle bones and hoards of bronzes; in Western Zhou it remained a great centre of Zhou ancestral temples.",
+  "old": "Qizhou"
+ },
+ "capital:崇": {
+  "mod": "Huyi District, Xi'an, Shaanxi (one view)",
+  "note": "State of Hu, marquis of Chong; after defeating Chong, King Wen built Feng in this area. One view places it at Song County, Henan.",
+  "old": "Chong"
+ },
+ "capital:巢": {
+  "mod": "NE of Chaohu, Anhui",
+  "note": "The state of Chao, a key place between the Yangtze and the Huai contested by Wu and Chu. In 548 BC Zhufan, king of Wu, attacked the gate of Chao and died of an arrow wound; Wu destroyed Chao in 518 BC.",
+  "old": "Chao"
+ },
+ "capital:庇": {
+  "mod": "Xingtai, Hebei (one view)",
+  "note": "The capital to which Zu Yi moved, written Xing in the Shiji and Bi in the old text of the Bamboo Annals; it is placed variously at Xingtai, Hebei, Wen County, Henan, or Yuncheng, Shandong, and this map uses Xingtai.",
+  "old": "Bi"
+ },
+ "capital:应": {
+  "mod": "W of Pingdingshan, Henan",
+  "note": "Capital of Ying; the Ying cemetery at Zhiyangling, Pingdingshan, has yielded bronzes of the marquises of Ying.",
+  "old": "Ying"
+ },
+ "capital:徐": {
+  "mod": "S of Sihong, Jiangsu (Daxutaizi)",
+  "note": "The Ying-surnamed state of Xu, which rivalled Zhou in the Western Zhou (King Yan of Xu). In the Spring and Autumn it was caught between Qi, Chu and Wu; Wu destroyed Xu in 512 BC.",
+  "old": "Xu"
+ },
+ "capital:息": {
+  "mod": "SW of Xi County, Henan",
+  "note": "The Ji-surnamed state of Xi. In 684 BC the marquis of Xi drew Chu into attacking Cai; in 680 BC King Wen of Chu destroyed Xi and took Xi Gui as his consort.",
+  "old": "Xi"
+ },
+ "capital:成周": {
+  "mod": "Both banks of the Chan River, Luoyang, Henan (Luoyi)",
+  "note": "The eastern capital built after the eastern campaign of the Duke of Zhou; the He zun records that King Cheng \"first moved to reside at Chengzhou\". The Eight Armies of Chengzhou (one view: the same as the Eight Armies of Yin) were stationed here, and it and Zongzhou (Haojing) were the two capitals.",
+  "old": "Chengzhou"
+ },
+ "capital:新砦": {
+  "mod": "Liuzhai Town, Xinmi, Henan",
+  "note": "A large moated settlement of the Xinzhai phase, with three rings of ditches and a large semi-subterranean building. Some scholars take it as the Huangtai mound where Qi lived, or an early Xia centre (one view).",
+  "old": "Xinzhai"
+ },
+ "capital:曲阜": {
+  "mod": "Qufu, Shandong",
+  "note": "Capital of Lu, enfeoffed to Boqin, son of the Duke of Zhou: \"the rites of Zhou are all in Lu\". The Chunqiu (Spring and Autumn Annals) is the record kept by the Lu court historians.",
+  "old": "Qufu"
+ },
+ "capital:朝歌": {
+  "mod": "Qi County (Hebi), Henan",
+  "note": "Originally a late Shang capital; the Duke of Zhou enfeoffed Kang Shu here to found Wey. In 660 BC the Di crushed Wey, Duke Yi died, and the survivors crossed the Yellow River to the east.",
+  "old": "Zhaoge"
+ },
+ "capital:梅里": {
+  "mod": "Meicun, Wuxi, Jiangsu (one view)",
+  "note": "By tradition where Taibo lived after fleeing to Wu. The location of the Wu capital before Shoumeng is uncertain; one view puts it at Meili.",
+  "old": "Meili"
+ },
+ "capital:殷": {
+  "mod": "Anyang, Henan (Yinxu)",
+  "note": "The capital of late Shang: after Pan Geng moved to Yin, \"the capital never moved again\". After Huanbei Shang City on the north bank of the Huan (c. 1350–1300 BC), the palaces and temples stood at Xiaotun and the royal tombs at Xibeigang; about 150,000 pieces of oracle bone have been found.",
+  "old": "Yin"
+ },
+ "capital:殷（武庚）": {
+  "mod": "Anyang, Henan",
+  "note": "King Wu enfeoffed Zhou Xin's son Wu Geng at Yin to continue the Shang sacrifices; abolished after the rebellion of the Three Overseers.",
+  "old": "Yin (Wu Geng)"
+ },
+ "capital:江": {
+  "mod": "SE of Zhengyang, Henan",
+  "note": "The Ying-surnamed state of Jiang. When Chu destroyed Jiang in 623 BC, Duke Mu of Qin, for its sake, wore plain clothes, moved out of his chambers and gave up his full meals.",
+  "old": "Jiang"
+ },
+ "capital:汧": {
+  "mod": "SE of Long County, Shaanxi",
+  "note": "In the 2nd year of Duke Xiang of Qin (776 BC) the capital moved to Qian, and the Qin people stepped out of Longyou onto the western edge of Guanzhong.",
+  "old": "Qian"
+ },
+ "capital:沈": {
+  "mod": "N of Pingyu, Henan (Shen state ruins)",
+  "note": "The Ji-surnamed state of Shen. When Shen stayed away from the Assembly at Shaoling in 506 BC, Cai destroyed it on Jin's orders.",
+  "old": "Shen"
+ },
+ "capital:滑": {
+  "mod": "Goushi Town, Yanshi, Henan",
+  "note": "The Ji-surnamed state of Hua, with its capital at Fei. In 627 BC the Qin army, having failed in its surprise attack on Zheng, destroyed Hua and turned back, and on the way home was ambushed by Jin at Xiao.",
+  "old": "Hua"
+ },
+ "capital:滕": {
+  "mod": "SW of Tengzhou, Shandong (Teng state ruins)",
+  "note": "Capital of Teng, enfeoffed to Cuo Shu Xiu, son of King Wen of Zhou. Small as it was, Teng took its place at covenants, and disputed precedence with Xue at the court of Lu.",
+  "old": "Teng"
+ },
+ "capital:犬丘": {
+  "mod": "SE of Xingping, Shaanxi (Huaili)",
+  "note": "King Yi (懿) made Quanqiu his capital (Hanshu, treatise on geography), later renamed Huaili.",
+  "old": "Quanqiu"
+ },
+ "capital:王城岗": {
+  "mod": "Gaocheng Town, Dengfeng, Henan",
+  "note": "A walled site of the Wangwan III culture with a small and a large enclosure; the large one is radiocarbon-dated to around 2100 BC. The old text of the Bamboo Annals says \"Yu had his capital at Yangcheng\", and one view identifies Wangchenggang as Yangcheng.",
+  "old": "Wangchenggang"
+ },
+ "capital:琉璃河": {
+  "mod": "Fangshan District, Beijing (Dongjialin walled town)",
+  "note": "Capital of Yan in Western Zhou: the walled town and cemetery have yielded the Ke lei and Ke he, recording that the Zhou king ordered Ke to \"be lord at Yan\". When Yan moved to Ji is unknown; to join the Spring and Autumn volume, this map puts it in late Western Zhou.",
+  "old": "Liulihe"
+ },
+ "capital:申": {
+  "mod": "N of Nanyang, Henan",
+  "note": "King Xuan ordered the earl of Shao to build the city of Xie and enfeoffed the earl of Shen there (Odes, \"Song gao\").",
+  "old": "Shen"
+ },
+ "capital:相": {
+  "mod": "Neihuang, Henan (one view)",
+  "note": "The capital where Hedan Jia lived; one view places it at today's Neihuang, Henan, another identifies it with Huanbei Shang City at Anyang.",
+  "old": "Xiang"
+ },
+ "capital:秦": {
+  "mod": "Qingshui, Gansu (one view: Zhangjiachuan)",
+  "note": "King Xiao enfeoffed Feizi at Qin as a dependency, with the title Qin Ying (Shiji, Basic Annals of Qin).",
+  "old": "Qin"
+ },
+ "capital:管": {
+  "mod": "Zhengzhou, Henan",
+  "note": "Fief of Guan Shu Xian, around today's Zhengzhou, Henan.",
+  "old": "Guan"
+ },
+ "capital:纪": {
+  "mod": "S of Shouguang, Shandong (Jitai)",
+  "note": "The Jiang-surnamed state of Ji, a hereditary enemy of Qi. In 693 BC Qi relocated the three Ji towns of Ping, Zi and Wu; in 690 BC the marquis of Ji \"left his state for good\".",
+  "old": "Ji"
+ },
+ "capital:翼": {
+  "mod": "SE of Yicheng, Shanxi (one view: Tianma–Qucun site)",
+  "note": "Early capital of Jin. In 745 BC Marquis Zhao enfeoffed his uncle Huan Shu at Quwo, after which Quwo and Yi fought each other for more than sixty years.",
+  "old": "Yi"
+ },
+ "capital:耆": {
+  "mod": "Licheng, Shanxi (one view: SW of Changzhi)",
+  "note": "Capital of Li (Qi 耆). After the Western Lord conquered Li, Zhou re-enfeoffed a marquis of Li.",
+  "old": "Qi (耆)"
+ },
+ "capital:耿": {
+  "mod": "SE of Hejin, Shanxi",
+  "note": "A small Ji-surnamed state. In 661 BC Duke Xian of Jin destroyed Geng and gave it to Zhao Su: the first fief of the Zhao lineage in Jin.",
+  "old": "Geng"
+ },
+ "capital:胡": {
+  "mod": "Fuyang, Anhui",
+  "note": "The Gui-surnamed state of Hu (one view: Ji surname). The ruler of Hu was killed by Wu at the Battle of Jifu in 519 BC; Chu destroyed Hu in 495 BC.",
+  "old": "Hu"
+ },
+ "capital:舒": {
+  "mod": "SW of Lujiang, Anhui (one view: Shucheng)",
+  "note": "One of the Qunshu, of the Yan surname. The Qunshu included Shu, Shuliao, Shuyong, Shujiu and others; Chu destroyed Shuliao in 601 BC and Shujiu in 548 BC, and all the Qunshu passed to Chu.",
+  "old": "Shu"
+ },
+ "capital:芮": {
+  "mod": "S of Chaoyi Town, Dali, Shaanxi",
+  "note": "The Ji-surnamed state of Rui, destroyed by Duke Mu of Qin in 640 BC. The great Rui tombs at Liangdai Village in Hancheng may mark Rui's early capital.",
+  "old": "Rui"
+ },
+ "capital:莒": {
+  "mod": "Ju County, Shandong",
+  "note": "Capital of the Ji-surnamed state of Ju, a great power in the east: When Duke Huan of Qi fled abroad he took refuge in Ju: \"do not forget the time in Ju\". Chu destroyed Ju in 431 BC.",
+  "old": "Ju"
+ },
+ "capital:莱": {
+  "mod": "Guicheng, SE of Longkou, Shandong (one view: SE of Changle)",
+  "note": "The Jiang-surnamed state of Lai, a great power of the Eastern Yi that once contended with Qi for Yingqiu. In 567 BC Duke Ling of Qi destroyed Lai and moved Duke Gong of Lai to Ni.",
+  "old": "Lai"
+ },
+ "capital:营丘": {
+  "mod": "Linzi District, Zibo, Shandong (one view: Changle)",
+  "note": "The first capital of Taigong Wang's fief; \"the marquis of Lai came to attack and contested Yingqiu with him\".",
+  "old": "Yingqiu"
+ },
+ "capital:蓟": {
+  "mod": "around Xicheng District, Beijing",
+  "note": "Capital of Yan. In the Spring and Autumn Yan lay remote in the north and was harried by the Mountain Rong; only Duke Huan of Qi's northern campaign of 663 BC brought it security.",
+  "old": "Ji"
+ },
+ "capital:蓼": {
+  "mod": "NE of Gushi, Henan",
+  "note": "Descendants of Gaoyao and Tingjian. When Chu destroyed Liao in 622 BC, Zang Wenzhong lamented: \"Gaoyao and Tingjian, so suddenly left without sacrifice!\"",
+  "old": "Liao"
+ },
+ "capital:薄姑": {
+  "mod": "SE of Boxing, Shandong",
+  "note": "Capital of Bogu, an eastern polity under Shang, destroyed by the Duke of Zhou in early Zhou.",
+  "old": "Bogu"
+ },
+ "capital:薄姑（齐）": {
+  "mod": "SE of Boxing, Shandong",
+  "note": "After King Yi (夷) boiled Duke Ai of Qi, Duke Hu moved the capital here from Yingqiu; Duke Xian killed Duke Hu and moved again, to Linzi.",
+  "old": "Bogu (Qi)"
+ },
+ "capital:薛": {
+  "mod": "SE of Tengzhou, Shandong",
+  "note": "The Ren-surnamed state of Xue, descended from Xi Zhong. In the Warring States it was annexed by Qi (date unknown), and in 321 BC Qi enfeoffed Tian Ying there.",
+  "old": "Xue"
+ },
+ "capital:虞": {
+  "mod": "NE of Pinglu, Shanxi",
+  "note": "The Ji-surnamed state of Yu, descended from Taibo and Yuzhong. The duke of Yu, coveting Jin's jade disc and horses, let Jin borrow a road to attack Guo (\"when the lips are gone, the teeth are cold\"), and in 655 BC Yu fell along with Guo.",
+  "old": "Yu"
+ },
+ "capital:西亳": {
+  "mod": "Yanshi District, Luoyang, Henan (Yanshi Shang City)",
+  "note": "Yanshi Shang City, only a few kilometres from Erlitou and founded at about the same time as Zhengzhou Shang City. One view of Tang's capital Bo (\"Western Bo\"); some scholars take it as a secondary capital or as the Tong Palace where Yi Yin exiled Tai Jia.",
+  "old": "Western Bo"
+ },
+ "capital:西垂": {
+  "mod": "NE of Li County, Gansu (around Dabaozishan)",
+  "note": "Also called Western Quanqiu, seat of the Daluo branch of the Ying surname. In the reign of King Li it was destroyed by the Western Rong; under King Xuan, Duke Zhuang defeated the Western Rong, regained it and became Grandee of the Western March.",
+  "old": "Xichui"
+ },
+ "capital:西郑": {
+  "mod": "Huazhou District, Weinan, Shaanxi",
+  "note": "Where Duke Huan of Zheng was first enfeoffed. In 774 BC Duke Huan lodged his household between Guo and Kuai; his son Duke Wu followed King Ping east and built a new capital, Xinzheng.",
+  "old": "West Zheng"
+ },
+ "capital:许": {
+  "mod": "E of Xuchang, Henan",
+  "note": "The Jiang-surnamed state of Xu, descended from the Four Mountains (Siyue). Duke Zhuang of Zheng entered Xu in 712 BC; in 576 BC Duke Ling of Xu, fearing Zheng, asked to be moved into Chu.",
+  "old": "Xu"
+ },
+ "capital:谭": {
+  "mod": "W of Zhangqiu District, Jinan, Shandong (around Chengziya)",
+  "note": "The Zi-surnamed state of Tan. When Duke Huan of Qi passed through Tan in exile, Tan showed him no courtesy; in 684 BC Qi destroyed Tan, and the viscount of Tan fled to Ju.",
+  "old": "Tan"
+ },
+ "capital:豳": {
+  "mod": "Xunyi and Binzhou area, Shaanxi",
+  "note": "Gongliu moved to Bin, where the Zhou people \"worked at farming and used the land well\" (Shiji, Basic Annals of Zhou); one view takes the Nianzipo site at Changwu as a pre-dynastic Zhou site.",
+  "old": "Bin"
+ },
+ "capital:遂": {
+  "mod": "NW of Ningyang, Shandong",
+  "note": "The Gui-surnamed state of Sui, descended from Shun. When the men of Sui failed to attend the Assembly at Beixing in 681 BC, Qi destroyed Sui and garrisoned it; in 677 BC the people of Sui killed the whole Qi garrison.",
+  "old": "Sui"
+ },
+ "capital:邓": {
+  "mod": "N of Fancheng District, Xiangyang, Hubei (Dengcheng)",
+  "note": "The Man-surnamed state of Deng. When King Wen of Chu passed through Deng on his way to attack Shen, Marquis Qi of Deng rejected the advice of the \"three nephews\" to kill him; in 678 BC Chu destroyed Deng.",
+  "old": "Deng"
+ },
+ "capital:邘": {
+  "mod": "NW of Qinyang, Henan",
+  "note": "Capital of Yu (邘), attacked by King Wen.",
+  "old": "Yu (邘)"
+ },
+ "capital:邢": {
+  "mod": "Xingtai, Hebei",
+  "note": "Fief of a son of the Duke of Zhou. The Di attacked Xing in 661 BC; in 659 BC Qi, Song and Cao came to its rescue and moved Xing to Yiyi.",
+  "old": "Xing"
+ },
+ "capital:邾": {
+  "mod": "SE of Qufu, Shandong (one view)",
+  "note": "Early capital of Zhu; its location is unknown, one view placing it SE of modern Qufu. In 614 BC Duke Wen of Zhu moved to Yi.",
+  "old": "Zhu"
+ },
+ "capital:郐": {
+  "mod": "SE of Xinmi, Henan",
+  "note": "The Yun-surnamed state of Kuai, between the Zhen and Wei rivers. Destroyed by Duke Wu of Zheng in 769 BC, after which the people of Zheng settled its land.",
+  "old": "Kuai"
+ },
+ "capital:郫": {
+  "mod": "Pidu District, Chengdu, Sichuan",
+  "note": "By tradition Duyu, styled Emperor Wang, had his capital at Pi; after the Kaiming lineage replaced Duyu, the ninth Kaiming ruler moved the seat to Chengdu (date unknown). The Jinsha site in Chengdu also belongs to this period.",
+  "old": "Pi"
+ },
+ "capital:郯": {
+  "mod": "N of Tancheng, Shandong",
+  "note": "The Ji-surnamed state of Tan, descended from Shaohao. In 525 BC the viscount of Tan paid court to Lu, and Confucius went to him to learn about the ancient offices: \"when the Son of Heaven has lost his offices, learning survives among the four Yi\".",
+  "old": "Tan"
+ },
+ "capital:鄂": {
+  "mod": "Anju Town, Suizhou, Hubei (Yangzishan area)",
+  "note": "Capital of E (噩) in early Western Zhou; the Yangzishan cemetery has yielded bronzes of the marquises of E decorated with divine masks.",
+  "old": "E"
+ },
+ "capital:鄂（南阳）": {
+  "mod": "Nanyang, Henan (Xiaxiangpu area)",
+  "note": "After Yufang, marquis of E, was captured, the ruling house of E moved here.",
+  "old": "E (Nanyang)"
+ },
+ "capital:鄫": {
+  "mod": "NW of Lanling, Shandong (one view: E of Zaozhuang)",
+  "note": "The Si-surnamed state of Zeng, descended from Shaokang of Xia. Destroyed by Ju in 567 BC.",
+  "old": "Zeng"
+ },
+ "capital:钟离": {
+  "mod": "NE of Fengyang, Anhui",
+  "note": "The Ying-surnamed state of Zhongli (the tomb of Bai, lord of Zhongli, is at Shuangdun in Fengyang). Lying between Wu and Chu, it was destroyed by Wu in 518 BC.",
+  "old": "Zhongli"
+ },
+ "capital:镐京": {
+  "mod": "Chang'an District, Xi'an, Shaanxi",
+  "note": "Capital of Western Zhou (Zongzhou). In 771 BC the marquis of Shen, allied with Zeng and the Quanrong, sacked Haojing; King You died at the foot of Mount Li, and the next year King Ping moved east.",
+  "old": "Haojing"
+ },
+ "capital:陶丘": {
+  "mod": "NW of Dingtao District, Heze, Shandong",
+  "note": "Capital of Cao, enfeoffed to Cao Shu Zhenduo, on the Ji River. Song destroyed Cao in 487 BC, and the place later became Tao, \"the centre of the realm\".",
+  "old": "Taoqiu"
+ },
+ "capital:随": {
+  "mod": "Suizhou, Hubei",
+  "note": "The Ji-surnamed state of Sui (that is, Zeng), the great power east of the Han. In 506 BC King Zhao of Chu fled to Sui, and the people of Sui refused Wu's demand to hand him over. Absorbed into Chu in the early Warring States; date unknown.",
+  "old": "Sui"
+ },
+ "capital:隞": {
+  "mod": "Xiaoshuangqiao, Huiji District, Zhengzhou, Henan (one view)",
+  "note": "The capital to which Zhong Ding moved, also written 嚣. The Xiaoshuangqiao site at Zhengzhou has large rammed-earth platforms and sacrificial pits; one view identifies it with Ao.",
+  "old": "Ao"
+ },
+ "capital:雍丘": {
+  "mod": "Qi County (Kaifeng), Henan",
+  "note": "Where the state of Qi was first enfeoffed, to Duke Donglou, a descendant of Yu of Xia. Qi had moved east to Shandong before the late Western Zhou; the date is unknown.",
+  "old": "Yongqiu"
+ },
+ "capital:霍": {
+  "mod": "SW of Huozhou, Shanxi",
+  "note": "Fief of Huo Shu Chu, son of King Wen of Zhou. Destroyed by Duke Xian of Jin in 661 BC.",
+  "old": "Huo"
+ },
+ "capital:顿": {
+  "mod": "N of Shangshui, Henan",
+  "note": "First capital of the Ji-surnamed state of Dun. Pressed by Chen, Dun moved to Nandun c. 635 BC: Chu walled Dun in 637 BC and installed the viscount of Dun there in 635 BC.",
+  "old": "Dun"
+ },
+ "capital:黄": {
+  "mod": "NW of Huangchuan, Henan (Huang state ruins)",
+  "note": "The Ying-surnamed state of Huang. Relying on Qi, it failed to render its dues to Chu, and Chu destroyed Huang in 648 BC.",
+  "old": "Huang"
+ },
+ "city:三星堆": {
+  "mod": "Guanghan, Sichuan",
+  "note": "The centre of the Sanxingdui culture: walls and eight pits of buried objects, with bronze sacred trees, a standing figure, masks with protruding eyes and a gold staff (c. 1200–1010 BC); most scholars regard it as the centre of ancient Shu.",
+  "old": "Sanxingdui"
+ },
+ "city:上村岭": {
+  "mod": "Sanmenxia, Henan",
+  "note": "Cemetery of the state of Guo; the great tombs of Guo Ji, Guo Zhong and others are mostly late Western Zhou to early Spring and Autumn.",
+  "old": "Shangcunling"
+ },
+ "city:下七垣": {
+  "mod": "Ci County, Hebei",
+  "note": "Type site of the Xiaqiyuan culture, which most scholars regard as the proto-Shang culture.",
+  "old": "Xiaqiyuan"
+ },
+ "city:东下冯": {
+  "mod": "Dongxiafeng Village, Xia County, Shanxi",
+  "note": "Type site of the Dongxiafeng variant of the Erlitou culture; in the Erligang period a Shang walled town, with rows of round building foundations, one view taking them as salt stores.",
+  "old": "Dongxiafeng"
+ },
+ "city:东岳石": {
+  "mod": "Pingdu, Shandong",
+  "note": "Type site of the Yueshi culture, generally regarded as the culture of the Eastern Yi in the Xia and Shang periods.",
+  "old": "Dongyueshi"
+ },
+ "city:二道井子": {
+  "mod": "Hongshan District, Chifeng, Inner Mongolia",
+  "note": "A moated settlement of the Lower Xiajiadian culture, with houses and lanes well preserved.",
+  "old": "Erdaojingzi"
+ },
+ "city:前掌大": {
+  "mod": "Tengzhou, Shandong",
+  "note": "A cemetery of the \"Shi\" lineage of late Shang and early Zhou, one view taking it as the forerunner of the state of Xue.",
+  "old": "Qianzhangda"
+ },
+ "city:台西": {
+  "mod": "Gaocheng, Hebei",
+  "note": "A middle Shang site with a bronze yue axe with a meteoric-iron blade and remains of brewing.",
+  "old": "Taixi"
+ },
+ "city:叶家山": {
+  "mod": "Suizhou, Hubei",
+  "note": "Early Western Zhou cemetery of the state of Zeng, with bronzes of Marquis Jian and Marquis Kang of Zeng; Zeng and the Spring and Autumn state of Sui were one state with two names (one view).",
+  "old": "Yejiashan"
+ },
+ "city:吴城": {
+  "mod": "Zhangshu, Jiangxi",
+  "note": "Type site of the Wucheng culture, with a town wall and incised signs; one view links it with the Hufang.",
+  "old": "Wucheng"
+ },
+ "city:四坝滩": {
+  "mod": "Shandan, Gansu",
+  "note": "Type site of the Siba culture.",
+  "old": "Sibatan"
+ },
+ "city:垣曲商城": {
+  "mod": "Gucheng Town, Yuanqu, Shanxi",
+  "note": "A Shang walled town of the Erligang period, commanding the copper of the Zhongtiao Mountains and a crossing of the Yellow River.",
+  "old": "Yuanqu Shang City"
+ },
+ "city:大师姑": {
+  "mod": "Guangwu Town, Xingyang, Henan",
+  "note": "A walled town of the Erlitou culture with walls and a moat, a major Erlitou centre in the Zhengzhou area (one view identifies it with Wei (韦) or Gu (顾)).",
+  "old": "Dashigu"
+ },
+ "city:大河口": {
+  "mod": "Yicheng, Shanxi",
+  "note": "Western Zhou cemetery of the state of Ba (霸), a small state not recorded in the texts.",
+  "old": "Dahekou"
+ },
+ "city:大洋洲": {
+  "mod": "Xin'gan, Jiangxi",
+  "note": "A large late Shang tomb with more than 480 bronzes, many decorated with tigers.",
+  "old": "Dayangzhou"
+ },
+ "city:大甸子": {
+  "mod": "Aohan Banner, Inner Mongolia",
+  "note": "A large cemetery of the Lower Xiajiadian culture, with painted pottery and pottery copies of bronze jue and gui (鬶) vessels that show contact with the Central Plains.",
+  "old": "Dadianzi"
+ },
+ "city:大辛庄": {
+  "mod": "Licheng District, Jinan, Shandong",
+  "note": "A Shang stronghold in the Haidai region with oracle-bone inscriptions, rare outside Yinxu.",
+  "old": "Daxinzhuang"
+ },
+ "city:天湖": {
+  "mod": "Mangzhang Township, Luoshan, Henan",
+  "note": "A late Shang cemetery (Yinxu phases II–IV) of the \"Xi\" lineage, which some scholars see as continuous with the Zhou state of Xi (one view).",
+  "old": "Tianhu"
+ },
+ "city:宝山": {
+  "mod": "Chenggu, Shaanxi",
+  "note": "One of the Chenggu–Yangxian bronze-hoard sites in the Hanzhong basin; one view takes it as the remains of the Bafang.",
+  "old": "Baoshan"
+ },
+ "city:曲村": {
+  "mod": "Between Quwo and Yicheng, Shanxi",
+  "note": "The Tianma–Qucun site: the cemetery of the marquises of Jin, with finds such as the bells of Marquis Su of Jin, shows that the Western Zhou seat of Jin lay in this area (the location of Tang, where Shu Yu was first enfeoffed, is still disputed).",
+  "old": "Qucun"
+ },
+ "city:望京楼": {
+  "mod": "Xinzheng, Henan",
+  "note": "A site walled first in the Erlitou culture and again in the Erligang culture.",
+  "old": "Wangjinglou"
+ },
+ "city:朱开沟": {
+  "mod": "Ejin Horo Banner, Inner Mongolia",
+  "note": "Type site of the Zhukaigou culture; its late phase has Shang-style bronze dagger-axes and knives.",
+  "old": "Zhukaigou"
+ },
+ "city:李家崖": {
+  "mod": "Qingjian, Shaanxi",
+  "note": "A walled town of the Lijiaya culture; one view takes it as the remains of the Guifang.",
+  "old": "Lijiaya"
+ },
+ "city:梁带村": {
+  "mod": "Hancheng, Shaanxi",
+  "note": "Cemetery of the state of Rui, late Western Zhou to early Spring and Autumn.",
+  "old": "Liangdaicun"
+ },
+ "city:横水": {
+  "mod": "Jiangxian, Shanxi",
+  "note": "Western Zhou cemetery of the state of Peng (倗).",
+  "old": "Hengshui"
+ },
+ "city:洹北商城": {
+  "mod": "North bank of the Huan River, Anyang, Henan",
+  "note": "A large middle Shang walled city (c. 1350–1300 BC) with a vast palace area, later destroyed by fire; one view takes it as Xiang, where Hedan Jia lived, another as the Yin to which Pan Geng moved.",
+  "old": "Huanbei Shang City"
+ },
+ "city:火烧沟": {
+  "mod": "Yumen, Gansu",
+  "note": "A Siba culture cemetery with gold, silver and bronze objects.",
+  "old": "Huoshaogou"
+ },
+ "city:炭河里": {
+  "mod": "Ningxiang, Hunan",
+  "note": "A walled town of late Shang and early Zhou; large bronzes such as the Four-Ram fang zun and the human-face fang ding have been found around it.",
+  "old": "Tanheli"
+ },
+ "city:烟墩山": {
+  "mod": "Dantu District, Zhenjiang, Jiangsu",
+  "note": "Find-spot of the Yi Hou Ze gui (reign of King Kang), recording that Ze was re-enfeoffed at Yi (one view: Yi was here).",
+  "old": "Yandunshan"
+ },
+ "city:盘龙城": {
+  "mod": "Huangpi District, Wuhan, Hubei",
+  "note": "The southernmost walled town of the Erligang culture (c. 1500–1300 BC); its palace foundations and elite tombs have yielded sets of bronzes. It was a Shang base for the copper of the middle Yangtze, abandoned around 1300 BC.",
+  "old": "Panlongcheng"
+ },
+ "city:老牛坡": {
+  "mod": "Baqiao District, Xi'an, Shaanxi",
+  "note": "A Shang site in the eastern suburbs of Xi'an with large tombs and chariot pits; one view takes it as the state of Chong.",
+  "old": "Laoniupo"
+ },
+ "city:苏埠屯": {
+  "mod": "Qingzhou, Shandong",
+  "note": "Large late Shang tombs with bronzes inscribed \"Ya Chou\"; one view takes them as tombs of the rulers of Bogu.",
+  "old": "Subutun"
+ },
+ "city:茹家庄": {
+  "mod": "Baoji, Shaanxi",
+  "note": "Western Zhou cemetery of the state of Yu (弓鱼).",
+  "old": "Rujiazhuang"
+ },
+ "city:荆南寺": {
+  "mod": "Jingzhou, Hubei",
+  "note": "An Erligang-period site in the western Jianghan plain, where Shang and local cultures existed side by side.",
+  "old": "Jingnansi"
+ },
+ "city:辛村": {
+  "mod": "Xun County, Henan",
+  "note": "Western Zhou cemetery of the state of Wey.",
+  "old": "Xincun"
+ },
+ "city:金沙": {
+  "mod": "Qingyang District, Chengdu, Sichuan",
+  "note": "The central site of the Shi'erqiao culture after Sanxingdui, where the gold \"sun and immortal birds\" ornament was found.",
+  "old": "Jinsha"
+ },
+ "city:铜鼓山": {
+  "mod": "Yueyang, Hunan",
+  "note": "An Erligang-period Shang outpost on the east shore of Dongting Lake.",
+  "old": "Tonggushan"
+ },
+ "city:马桥": {
+  "mod": "Minhang District, Shanghai",
+  "note": "Type site of the Maqiao culture.",
+  "old": "Maqiao"
+ },
+ "city:鹿台岗": {
+  "mod": "Qi County (Kaifeng), Henan",
+  "note": "A Yueshi culture site in eastern Henan, with large ritual remains.",
+  "old": "Lutaigang"
+ },
+ "city:齐家坪": {
+  "mod": "Guanghe, Gansu",
+  "note": "Type site of the Qijia culture.",
+  "old": "Qijiaping"
+ },
+ "culture:三星堆器物坑": {
+  "mod": "Guanghan, Sichuan",
+  "note": "Eight pits of buried objects inside the Sanxingdui walls, with bronze sacred trees, a standing figure, masks with protruding eyes, a gold staff and gold masks; dated to about 1200–1010 BC (published 2025), corresponding to late Shang.",
+  "old": "Sanxingdui object pits",
+  "yt": "c. 1200–1010 BC"
+ },
+ "culture:仲丁征蓝夷": {
+  "mod": "Haidai region",
+  "note": "\"When Zhong Ding came to the throne he attacked the Lan Yi\" (old text of the Bamboo Annals); the Hou Hanshu (Treatise on the Eastern Yi) says \"under Zhong Ding the Lan Yi raided\".",
+  "old": "Zhong Ding attacks the Lan Yi",
+  "yt": "Reign of Zhong Ding"
+ },
+ "culture:伊尹放太甲": {
+  "mod": "Yanshi, Henan (one view: the Tong Palace)",
+  "note": "When Tai Jia came to the throne he did not follow the laws of Tang, and Yi Yin exiled him to the Tong Palace, bringing him back three years later (Mencius; Shiji, Basic Annals of Yin). The old text of the Bamboo Annals says instead that \"Yi Yin exiled Tai Jia to Tong and made himself king\", and that seven years later Tai Jia slipped out and killed Yi Yin. Both accounts are given.",
+  "old": "Yi Yin exiles Tai Jia",
+  "yt": "Early Shang"
+ },
+ "culture:何尊": {
+  "mod": "Found at Baoji, Shaanxi",
+  "note": "Its inscription records that King Cheng \"first moved to reside at Chengzhou\" and quotes King Wu: \"I shall dwell in this central land (Zhongguo)\", the earliest known use of the word \"Zhongguo\".",
+  "old": "He zun",
+  "yt": "5th year of King Cheng"
+ },
+ "culture:克罍、克盉": {
+  "mod": "Liulihe, Fangshan, Beijing",
+  "note": "Their inscriptions record that the Zhou king ordered Ke to \"be lord at Yan\", Ke being a son of the Duke of Shao (one view), confirming that Yan was first enfeoffed here.",
+  "old": "Ke lei and Ke he",
+  "yt": "Early Western Zhou"
+ },
+ "culture:利簋": {
+  "mod": "Found at Lintong District, Xi'an, Shaanxi",
+  "note": "A bronze gui made by Li, Scribe of the Right, with a gift from King Wu after the conquest of Shang; its inscription, \"King Wu attacked Shang, on the morning of the jiazi day\", confirms that the Battle of Muye took place on the morning of a jiazi day.",
+  "old": "Li gui",
+  "yt": "Year of the conquest of Shang"
+ },
+ "culture:古公亶父迁岐": {
+  "mod": "Qishan, Shaanxi (Zhouyuan)",
+  "note": "Pressed by the Rong and Di, Gugong Danfu led his people from Bin over Mount Liang to settle below Mount Qi, where he \"set up the five offices and their officials\" (Odes, \"Mian\"; Shiji, Basic Annals of Zhou).",
+  "old": "Gugong Danfu moves to Mount Qi",
+  "yt": "Reign of Wu Yi (one view)"
+ },
+ "culture:召穆公平淮夷": {
+  "mod": "Lower Huai River",
+  "note": "The Odes (\"Jiang Han\") records that Hu, Duke Mu of Shao, was sent to pacify the Huai Yi, \"opening up the four quarters and setting our borders in order\".",
+  "old": "Duke Mu of Shao pacifies the Huai Yi",
+  "yt": "Reign of King Xuan"
+ },
+ "culture:史墙盘": {
+  "mod": "Found at Zhuangbai, Fufeng, Shaanxi",
+  "note": "The scribe Qiang recounts the deeds of six kings, Wen, Wu, Cheng, Kang, Zhao and Mu, saying King Zhao \"greatly subdued Chu-Jing\"; a precious record of the Western Zhou reigns.",
+  "old": "Shi Qiang pan",
+  "yt": "Reign of King Gong"
+ },
+ "culture:后母戊鼎": {
+  "mod": "Yinxu, Anyang, Henan",
+  "note": "The heaviest Shang bronze that survives (832 kg), found in the royal cemetery at Yinxu in 1939.",
+  "old": "Houmuwu ding",
+  "yt": "Late Shang"
+ },
+ "culture:启杀益": {
+  "mod": "Dengfeng, Henan (one view)",
+  "note": "Yu passed the throne to Yi (益), but on Yu's death Qi seized it. The old text of the Bamboo Annals says \"Yi usurped Qi's place, and Qi killed him\", unlike the abdication story in Mencius and the Shiji.",
+  "old": "Qi kills Yi (益)",
+  "yt": "Reign of Qi of Xia"
+ },
+ "culture:国人暴动": {
+  "mod": "Xi'an, Shaanxi (Zongzhou)",
+  "note": "King Li let Duke Yi of Rong monopolise resources and set a shaman of Wey to watch for critics; \"the people dared not speak and only exchanged glances on the road\". Three years later they besieged the palace, and the king fled to Zhi (Guoyu, Discourses of Zhou, part 1).",
+  "old": "Rising of the capital's people",
+  "yt": "841 BC"
+ },
+ "culture:大盂鼎": {
+  "mod": "Found at Li Village, Qishan, Shaanxi (formerly in Mei County)",
+  "note": "King Kang's charge to Yu (盂): it recalls how King Wen and King Wu received the Mandate, warns that Yin was lost through drink, and grants Yu renli (人鬲) numbering more than 1,700.",
+  "old": "Da Yu ding",
+  "yt": "23rd year of King Kang"
+ },
+ "culture:大禹治水（传说）": {
+  "mod": "Between Hejin, Shanxi, and Hancheng, Shaanxi (Longmen, i.e. Yumenkou)",
+  "note": "The \"Yu gong\" chapter of the Documents, Mencius (\"Teng Wen Gong\") and other texts tell how, when floodwaters rose to the sky, Yu led the rivers to the sea and divided the realm into nine provinces; the \"Yu gong\" says he \"guided the Yellow River from Jishi to Longmen\", and Yu is said to have cut through Longmen to let the river pass. A 2016 study proposed that a great flood around 1920 BC, released when a landslide dam burst in the Jishi Gorge on the upper Yellow River, may lie behind the legend (one view, much disputed).",
+  "old": "Yu tames the flood (legend)",
+  "yt": "Time of Yu (legend)"
+ },
+ "culture:太康失国": {
+  "mod": "Luoyang area, Henan (one view)",
+  "note": "Taikang was absorbed in hunting; Hou Yi of the Youqiong \"used the people of Xia to take over the government of Xia\", and Han Zhuo in turn killed Hou Yi; Shaokang, sheltered by the Youyu and Youreng, restored the dynasty, an episode known as the \"revival under Shaokang\" (Zuozhuan, Duke Xiang 4 and Duke Ai 1).",
+  "old": "Taikang loses the realm",
+  "yt": "Early Xia"
+ },
+ "culture:妇好墓": {
+  "mod": "Yinxu, Anyang, Henan",
+  "note": "Tomb of Fu Hao, consort of Wu Ding (excavated 1976), with more than 460 bronzes and 750 jades; the oracle bones record her presiding over sacrifices and leading armies.",
+  "old": "Tomb of Fu Hao",
+  "yt": "Reign of Wu Ding"
+ },
+ "culture:宜侯夨簋": {
+  "mod": "Found at Dantu District, Zhenjiang, Jiangsu",
+  "note": "Its inscription records that the king re-enfeoffed Ze, marquis of Yu (虞), at Yi, granting him land and people; an important source on the early Zhou enfeoffments and the origins of Wu (the location of Yi is disputed).",
+  "old": "Yi Hou Ze gui",
+  "yt": "Reign of King Kang"
+ },
+ "culture:料民于太原": {
+  "mod": "Taiyuan (one view: Taiyuan, Shanxi; another: Guyuan, Ningxia)",
+  "note": "King Xuan, \"having lost the army of the southern lands, took a census of the people at Taiyuan\", against the advice of Zhong Shanfu (Guoyu, Discourses of Zhou, part 1).",
+  "old": "Census of the people at Taiyuan",
+  "yt": "After the Battle of Qianmu"
+ },
+ "culture:毛公鼎": {
+  "mod": "Found at Qishan, Shaanxi",
+  "note": "King Xuan's charge to the Duke of Mao, nearly five hundred characters long: the longest inscription on any surviving bronze.",
+  "old": "Mao Gong ding",
+  "yt": "Reign of King Xuan"
+ },
+ "culture:甲骨卜辞": {
+  "mod": "Yinxu, Anyang, Henan",
+  "note": "About 150,000 pieces of inscribed bone and shell have been found at Yinxu, the earliest systematic Chinese writing that survives; the Bin-group inscriptions of Wu Ding's time record much on wars, sacrifices and royal affairs.",
+  "old": "Oracle-bone inscriptions",
+  "yt": "After Pan Geng moved to Yin"
+ },
+ "culture:绿松石龙形器": {
+  "mod": "Erlitou, Yanshi District, Luoyang, Henan",
+  "note": "Found in an elite tomb in the Erlitou palace area, made of more than two thousand pieces of turquoise and about 70 cm long.",
+  "old": "Turquoise dragon",
+  "yt": "c. 1700 BC"
+ },
+ "people:七闽": {
+  "note": "Peoples of the Min region; the Zhouli speaks of the \"Seven Min\".",
+  "old": "Seven Min"
+ },
+ "people:三朡": {
+  "note": "After defeating Jie, Tang attacked Sanzong and seized its precious jades (Preface to the Documents); one view places it at today's Dingtao, Shandong.",
+  "old": "Sanzong"
+ },
+ "people:余无之戎": {
+  "note": "Jili attacked and defeated them and was appointed Pastor-General of Yin (old text of the Bamboo Annals); one view places them around today's Tunliu, Shanxi.",
+  "old": "Rong of Yuwu"
+ },
+ "people:北戎": {
+  "note": "Invaded Zheng in 714 BC and attacked Qi in 706 BC, when Crown Prince Hu of Zheng came to Qi's rescue; one view identifies them with the Mountain Rong.",
+  "old": "Northern Rong"
+ },
+ "people:南巢": {
+  "note": "Where Jie fled after his defeat by Tang; one view places it around today's Chaohu, Anhui.",
+  "old": "Nanchao"
+ },
+ "people:南淮夷": {
+  "note": "The Huai Yi of the middle Huai, who fought Zhou again and again in middle and late Western Zhou (Yu ding and other bronzes).",
+  "old": "Southern Huai Yi"
+ },
+ "people:卢": {
+  "note": "One of the western peoples who joined King Wu against Zhou Xin (Documents, \"Mu shi\"); one view places the Lu Rong around today's Nanzhang, Hubei.",
+  "old": "Lu (卢)"
+ },
+ "people:大骆": {
+  "note": "Of the Ying surname, the senior line of the ancestors of Qin, living at Western Quanqiu; allied by marriage with the marquis of Shen, it guarded the western march for Zhou, and in the reign of King Li was destroyed by the Western Rong (Shiji, Basic Annals of Qin).",
+  "old": "Daluo"
+ },
+ "people:姜氏之戎": {
+  "note": "The Rong who defeated the royal army at the Battle of Qianmu (Guoyu, Discourses of Zhou, part 1).",
+  "old": "Jiang Rong"
+ },
+ "people:扬越": {
+  "note": "One of the Hundred Yue south of the Jiang; Xiong Qu of Chu once \"attacked Yong and the Yang Yue, reaching E\".",
+  "old": "Yang Yue"
+ },
+ "people:昆吾": {
+  "note": "Of the Ji (己) surname, an ally of Xia, destroyed by Tang before he attacked Xia (Odes, \"Chang fa\": \"Wei and Gu were struck, then Kunwu and Jie of Xia\"); it is placed either at Xuchang or at Puyang, Henan.",
+  "old": "Kunwu"
+ },
+ "people:有仍氏": {
+  "note": "Home of Hou Min, Shaokang's mother; Shaokang was born here (Zuozhuan, Duke Ai 1); one view places it around today's Jining, Shandong.",
+  "old": "Youreng"
+ },
+ "people:有扈氏": {
+  "note": "A people who disputed the throne with Qi of Xia and were destroyed at the Battle of Gan (Documents, \"Gan shi\"); traditionally placed around today's Huyi, Shaanxi.",
+  "old": "Youhu"
+ },
+ "people:有穷氏": {
+  "note": "The Eastern Yi people of Hou Yi, who \"moved from Chu (鉏) to Qiongshi and used the people of Xia to take over the government of Xia\" (Zuozhuan, Duke Xiang 4); one view places Chu around today's Hua County, Henan, and Qiongshi south of Luoyang.",
+  "old": "Youqiong"
+ },
+ "people:有莘氏": {
+  "note": "Yi Yin came from the fields of Youshen, and Tang married a daughter of the Youshen; it is placed variously at Cao County, Shandong; Kaifeng, Henan; or Heyang, Shaanxi.",
+  "old": "Youshen"
+ },
+ "people:有虞氏": {
+  "note": "Shaokang fled to Youyu and became its chief cook; the Youyu gave him two daughters of the Yao surname as wives and the town of Lun as his fief (Zuozhuan, Duke Ai 1); one view places it at today's Yucheng, Henan.",
+  "old": "Youyu"
+ },
+ "people:朝鲜": {
+  "note": "By tradition enfeoffed to Jizi; east of Liaodong.",
+  "old": "Joseon"
+ },
+ "people:杨粤": {
+  "note": "Xiong Qu attacked Yong and Yang Yue (杨粤) and reached E (Shiji, House of Chu); the same as the Yang Yue (扬越), south of the middle Yangtze.",
+  "old": "Yang Yue"
+ },
+ "people:氐": {
+  "note": "Lived in the mountains of southern Gansu and northern Sichuan.",
+  "old": "Di"
+ },
+ "people:濊貊": {
+  "note": "Peoples of the northeast: \"the Zhui and the Mo\" (Odes, Greater Odes, \"Han Yi\").",
+  "old": "Yemaek"
+ },
+ "people:濮": {
+  "note": "The \"Hundred Pu\", peoples south of the Jianghan region, who joined King Wu against Zhou Xin (Documents, \"Mu shi\").",
+  "old": "Pu"
+ },
+ "people:燕京之戎": {
+  "note": "Attacked by Jili, whose army was badly defeated (old text of the Bamboo Annals); one view places them around the Guancen Mountains at Ningwu, Shanxi.",
+  "old": "Rong of Yanjing"
+ },
+ "people:百濮": {
+  "note": "Peoples southwest of the Jiang and the Han, in western Hubei and western Hunan. In 611 BC the men of Jun led the Hundred Pu to gather at Xuan, intending to attack Chu.",
+  "old": "Hundred Pu"
+ },
+ "people:百越": {
+  "note": "The Yue peoples of Lingnan.",
+  "old": "Hundred Yue"
+ },
+ "people:羌": {
+  "note": "The Western Qiang tribes, living in the He–Huang region and west of Longxi.",
+  "old": "Qiang"
+ },
+ "people:群蛮": {
+  "note": "Peoples of the hills southwest of Chu. In 611 BC, during a great famine in Chu, the Man tribes followed the people of Yong in revolt against Chu.",
+  "old": "Man tribes"
+ },
+ "people:肃慎": {
+  "note": "A people of the northeast, who after the conquest of Shang came to offer hu-wood arrows and stone arrowheads (Guoyu, Discourses of Lu, part 2).",
+  "old": "Sushen"
+ },
+ "people:荆蛮": {
+  "note": "Peoples south of the Jianghan region; under King Xuan, Fang Shu attacked the Jing Man (Odes, \"Cai qi\").",
+  "old": "Jing Man"
+ },
+ "people:蓝夷": {
+  "note": "One of the Eastern Yi, hostile to Shang under Zhong Ding (Hou Hanshu, Treatise on the Eastern Yi).",
+  "old": "Lan Yi"
+ },
+ "people:西南夷": {
+  "note": "Peoples south of Ba and Shu.",
+  "old": "Southwestern Yi"
+ },
+ "people:西落鬼戎": {
+  "note": "Attacked by Jili, who captured twenty of their Di kings (old text of the Bamboo Annals); one view places them in today's eastern Gansu.",
+  "old": "Guirong of Xiluo"
+ },
+ "people:韦": {
+  "note": "One view identifies it with Shiwei; an ally of Xia destroyed by Tang, around today's Hua County, Henan (one view).",
+  "old": "Wei (韦)"
+ },
+ "people:顾": {
+  "note": "Of the Ji (己) surname, an ally of Xia destroyed by Tang, around today's Fan County, Henan (one view).",
+  "old": "Gu (顾)"
+ },
+ "people:骊戎": {
+  "note": "Lived around Mount Li. Duke Xian of Jin attacked the Li Rong and won Li Ji (672 BC; one view puts the Li Rong in southern Jin).",
+  "old": "Li Rong"
+ },
+ "people:髳": {
+  "note": "One of the western peoples who joined King Wu against Zhou Xin (Documents, \"Mu shi\"); one view places them around today's Pinglu, Shanxi.",
+  "old": "Mao (髳)"
+ },
+ "range:中条山": {
+  "mod": "Zhongtiao Mountains",
+  "note": "The southern screen of the Yuncheng basin, with the salt lake at its northern foot.",
+  "old": "Zhongtiao Mountains"
+ },
+ "range:五岭": {
+  "mod": "Nanling Mountains",
+  "note": "The uplands between Lingnan on one side and Hunan and Jiangxi on the other.",
+  "old": "Five Ridges"
+ },
+ "range:伏牛山": {
+  "mod": "Funiu Mountains",
+  "note": "The northern screen of the Nanyang basin, gateway to the southern lands of Western Zhou.",
+  "old": "Funiu Mountains"
+ },
+ "range:会稽山": {
+  "mod": "Kuaiji Mountains",
+  "note": "The uplands south of the Ningbo–Shaoxing plain.",
+  "old": "Kuaiji Mountains"
+ },
+ "range:医巫闾山": {
+  "mod": "Yiwulü Mountains",
+  "note": "The uplands on the north side of the Liaoxi corridor.",
+  "old": "Yiwulü Mountains"
+ },
+ "range:华山": {
+  "mod": "Mount Hua",
+  "note": "Anciently called Taihua.",
+  "old": "Mount Hua"
+ },
+ "range:南山": {
+  "mod": "Qinling Mountains",
+  "note": "The southern screen of the Guanzhong basin, anciently called the Nan Mountains.",
+  "old": "Nan Mountains"
+ },
+ "range:吕梁山": {
+  "mod": "Lüliang Mountains",
+  "note": "The barrier on the western side of the Shanxi plateau.",
+  "old": "Lüliang Mountains"
+ },
+ "range:大别山": {
+  "mod": "Dabie Mountains",
+  "note": "The uplands between the Yangtze and the Huai.",
+  "old": "Dabie Mountains"
+ },
+ "range:大巴山": {
+  "mod": "Daba Mountains",
+  "note": "The barrier between Hanzhong and eastern Sichuan.",
+  "old": "Daba Mountains"
+ },
+ "range:太行山": {
+  "mod": "Taihang Mountains",
+  "note": "The divide between the North China Plain and the Shanxi plateau.",
+  "old": "Taihang Mountains"
+ },
+ "range:岷山": {
+  "mod": "Min Mountains",
+  "note": "The uplands northwest of the Chengdu Plain.",
+  "old": "Min Mountains"
+ },
+ "range:崤山": {
+  "mod": "Xiao Mountains",
+  "note": "The uplands of western Henan, between Xiao and Hangu.",
+  "old": "Xiao Mountains"
+ },
+ "range:嵩山": {
+  "mod": "Mount Song",
+  "note": "The heart of the Xia homeland: Xinzhai lies to its east and Erlitou to its northwest.",
+  "old": "Mount Song"
+ },
+ "range:巫山": {
+  "mod": "Wu Mountains",
+  "note": "Site of the Three Gorges of the Yangtze.",
+  "old": "Wu Mountains"
+ },
+ "range:恒山": {
+  "mod": "Mount Heng",
+  "note": "The uplands between the Sanggan and Hutuo rivers.",
+  "old": "Mount Heng"
+ },
+ "range:桐柏山": {
+  "mod": "Tongbai Mountains",
+  "note": "Where the Huai River rises.",
+  "old": "Tongbai Mountains"
+ },
+ "range:武夷山": {
+  "mod": "Wuyi Mountains",
+  "note": "The uplands between Fujian and Jiangxi.",
+  "old": "Wuyi Mountains"
+ },
+ "range:武陵山": {
+  "mod": "Wuling Mountains",
+  "note": "The uplands of western Hunan and western Hubei.",
+  "old": "Wuling Mountains"
+ },
+ "range:泰山·沂山": {
+  "mod": "Tai–Yi uplands",
+  "note": "The central uplands of the Haidai region.",
+  "old": "Mount Tai · Mount Yi"
+ },
+ "range:燕山": {
+  "mod": "Yan Mountains",
+  "note": "The northern screen of the North China Plain; beyond it lies the West Liao River basin.",
+  "old": "Yan Mountains"
+ },
+ "range:贺兰山": {
+  "mod": "Helan Mountains",
+  "note": "The western screen of the Ningxia plain.",
+  "old": "Helan Mountains"
+ },
+ "range:阴山": {
+  "mod": "Yin Mountains",
+  "note": "The barrier north of the Hetao.",
+  "old": "Yin Mountains"
+ },
+ "range:陇山": {
+  "mod": "Liupan Mountains",
+  "note": "The divide between the Guanzhong basin and Longyou.",
+  "old": "Long Mountains"
+ },
+ "river:丹水": {
+  "mod": "Dan River",
+  "note": "The Dan River, where the early Chu people lived (one view places Danyang here).",
+  "old": "Dan River"
+ },
+ "river:云梦泽": {
+  "mod": "Jianghan Plain (Honghu and nearby lakes are its remnants)",
+  "old": "Yunmeng Marsh"
+ },
+ "river:伊水": {
+  "mod": "Yi River",
+  "old": "Yi River"
+ },
+ "river:圃田泽": {
+  "mod": "E of Zhengzhou, Henan (silted up)",
+  "old": "Putian Marsh"
+ },
+ "river:大野泽": {
+  "mod": "N of Juye, Shandong (silted up)",
+  "old": "Daye Marsh"
+ },
+ "river:大陆泽": {
+  "mod": "between Longyao and Julu, Hebei (silted up)",
+  "old": "Dalu Marsh"
+ },
+ "river:奢延水": {
+  "mod": "Wuding River",
+  "note": "The Wuding River, the main river of northern Shaanxi.",
+  "old": "Sheyan River"
+ },
+ "river:孟诸泽": {
+  "mod": "NE of Shangqiu, Henan (silted up)",
+  "old": "Mengzhu Marsh"
+ },
+ "river:巢湖": {
+  "mod": "Lake Chao",
+  "old": "Lake Chao"
+ },
+ "river:延江": {
+  "mod": "Wu River",
+  "old": "Yan River"
+ },
+ "river:彭蠡泽": {
+  "mod": "Poyang Lake",
+  "old": "Pengli Marsh"
+ },
+ "river:易水": {
+  "mod": "Yi River (Southern Juma River)",
+  "old": "Yi River"
+ },
+ "river:汉水": {
+  "mod": "Han River",
+  "note": "The Han River, in the southern lands of Western Zhou; here King Zhao lost his six armies.",
+  "old": "Han River"
+ },
+ "river:汝水": {
+  "mod": "Ru River",
+  "old": "Ru River"
+ },
+ "river:江": {
+  "mod": "Yangtze River",
+  "note": "The Yangtze.",
+  "old": "Jiang"
+ },
+ "river:江（岷江）": {
+  "mod": "Min River",
+  "old": "Jiang (Min River)"
+ },
+ "river:汶水": {
+  "mod": "Dawen River",
+  "old": "Wen River"
+ },
+ "river:汾水": {
+  "mod": "Fen River",
+  "note": "The great river of southern and central Shanxi; Jin was first enfeoffed near its lower course.",
+  "old": "Fen River"
+ },
+ "river:沁水": {
+  "mod": "Qin River",
+  "old": "Qin River"
+ },
+ "river:沂水": {
+  "mod": "Yi River",
+  "old": "Yi River"
+ },
+ "river:沅水": {
+  "mod": "Yuan River",
+  "old": "Yuan River"
+ },
+ "river:河": {
+  "mod": "Yellow River",
+  "note": "The lower course drawn here is the old northern channel described in the \"Yu gong\" and the Classic of Mountains and Seas (after Tan Qixiang), schematic only, reaching the sea near today's Huanghua.",
+  "old": "He"
+ },
+ "river:治水": {
+  "mod": "Sanggan and Yongding rivers",
+  "old": "Zhi River"
+ },
+ "river:泗水": {
+  "mod": "Si River (ancient Si)",
+  "old": "Si River"
+ },
+ "river:泾水": {
+  "mod": "Jing River",
+  "note": "The Jing River; the pre-dynastic Zhou seat of Bin lay around its middle course.",
+  "old": "Jing River"
+ },
+ "river:洛水": {
+  "mod": "Beiluo River",
+  "old": "Luo River"
+ },
+ "river:洞庭": {
+  "mod": "Dongting Lake",
+  "old": "Dongting"
+ },
+ "river:济水": {
+  "mod": "ancient Ji River (now vanished)",
+  "note": "The ancient Ji River, long since silted up.",
+  "old": "Ji River"
+ },
+ "river:浙江": {
+  "mod": "Qiantang and Fuchun rivers",
+  "note": "The Qiantang River.",
+  "old": "Zhe River"
+ },
+ "river:淇水": {
+  "mod": "Qi River",
+  "old": "Qi River"
+ },
+ "river:淮水": {
+  "mod": "Huai River",
+  "note": "The Huai River.",
+  "old": "Huai River"
+ },
+ "river:淯水": {
+  "mod": "Bai River",
+  "old": "Yu River"
+ },
+ "river:渭水": {
+  "mod": "Wei River",
+  "note": "The great river of Guanzhong, where the Zhou rose.",
+  "old": "Wei River"
+ },
+ "river:湘水": {
+  "mod": "Xiang River",
+  "old": "Xiang River"
+ },
+ "river:滹沱": {
+  "mod": "Hutuo River",
+  "old": "Hutuo River"
+ },
+ "river:漳水": {
+  "mod": "Zhang River",
+  "old": "Zhang River"
+ },
+ "river:澧水": {
+  "mod": "Li River",
+  "old": "Li River"
+ },
+ "river:濡水": {
+  "mod": "Luan River",
+  "old": "Nan River"
+ },
+ "river:白狼水": {
+  "mod": "Daling River",
+  "old": "Bailang River"
+ },
+ "river:荥泽": {
+  "mod": "NE of Xingyang, Henan (silted up)",
+  "old": "Xing Marsh"
+ },
+ "river:西汉水": {
+  "mod": "Jialing River",
+  "old": "Xihan River"
+ },
+ "river:西海": {
+  "mod": "Qinghai Lake",
+  "old": "Xihai"
+ },
+ "river:豫章水": {
+  "mod": "Gan River",
+  "old": "Yuzhang River"
+ },
+ "river:资水": {
+  "mod": "Zi River",
+  "old": "Zi River"
+ },
+ "river:辽水": {
+  "mod": "Liao River",
+  "old": "Liao River"
+ },
+ "river:雒水": {
+  "mod": "Luo River (western Henan)",
+  "old": "Luo River"
+ },
+ "river:雷夏泽": {
+  "mod": "SE of Juancheng, Shandong (silted up)",
+  "old": "Leixia Marsh"
+ },
+ "river:震泽": {
+  "mod": "Lake Tai",
+  "old": "Zhen Marsh"
+ },
+ "river:颍水": {
+  "mod": "Ying River",
+  "old": "Ying River"
+ },
+ "river:饶乐水": {
+  "mod": "Xar Moron River",
+  "note": "The Xar Moron River; the Lower and Upper Xiajiadian cultures lay north and south of it.",
+  "old": "Raole River"
+ },
+ "river:马訾水": {
+  "mod": "Yalu River",
+  "old": "Mazi River"
+ },
+ "state:下七垣文化": {
+  "mod": "c. 1850–1600 BC",
+  "note": "Named after the Xiaqiyuan site at Ci County, Hebei; found in southern Hebei and northern Henan, reaching north to Baoding. Most scholars regard it as the proto-Shang culture, that of the Shang people before Tang overthrew Xia.",
+  "old": "Xiaqiyuan culture"
+ },
+ "state:东夷": {
+  "mod": "Yi",
+  "note": "The Yi peoples east of the Haidai region. Zhong Ding \"attacked the Lan Yi\" (old text of the Bamboo Annals), and \"when Wu Yi grew weak, the Eastern Yi grew strong\" (Hou Hanshu, Treatise on the Eastern Yi); archaeologically they correspond to the Yueshi culture and the later Zhenzhumen culture.",
+  "old": "Eastern Yi"
+ },
+ "state:东虢": {
+  "mod": "Ji surname",
+  "note": "Capital: Zhi (around Sishui Town, modern Xingyang, Henan). Enfeoffed to Guoshu, younger brother of King Wen.\nAt the end of the Western Zhou Duke Huan of Zheng lodged his family between Kuai and East Guo; in 767 BC Duke Wu of Zheng destroyed East Guo, and its Hulao (Zhi) later became the key stronghold at Zheng's western gate.",
+  "old": "East Guo"
+ },
+ "state:中山": {
+  "mod": "Ji surname (Xianyu of the White Di)",
+  "note": "Called Xianyu in the Spring and Autumn, a branch of the White Di, living around modern Zhengding, Hebei (Xinshi).\nJin repeatedly attacked Xianyu: it destroyed Fei, a kindred tribe, in 530 BC and Gu in 520 BC. In 506 BC the name \"Zhongshan\" first appears in the Zuozhuan, and thereafter Zhongshan and Xianyu are both used.\nAt the end of the Spring and Autumn Xianyu helped Qi and Wey attack Jin and also aided the Fan and Zhonghang lineages against Jin. In the Warring States it founded the state of Zhongshan.",
+  "old": "Zhongshan"
+ },
+ "state:义渠": {
+  "mod": "Western Rong",
+  "note": "One of the Western Rong, living in walled towns in what is now Qingyang in Gansu and southern Ningxia. In the Spring and Autumn it alternately fought and made peace with Qin and grew steadily stronger; in the Warring States it fought Qin for a long time and was destroyed by Qin in 272 BC.",
+  "old": "Yiqu"
+ },
+ "state:伊洛之戎": {
+  "mod": "Rong",
+  "note": "The Rong between the Yi and Luo rivers (the Yangju, the Quangao and the Rong of the Yi and Luo); in 649 BC, summoned by Prince Dai, they attacked and entered Wangcheng.\nIn 638 BC Qin and Jin moved the Luhun Rong, of the Yun surname, to Yichuan (around modern Song County and Yichuan, Henan), and from then on they were called the Luhun Rong. In 606 BC King Zhuang of Chu attacked the Luhun Rong and paraded his troops on the Zhou border; in 525 BC Xun Wu of Jin destroyed Luhun.",
+  "old": "Rong of the Yi and Luo"
+ },
+ "state:六": {
+  "mod": "Yan surname",
+  "note": "Capital: Lu (N of modern Lu'an, Anhui). Descendants of Gaoyao. In 622 BC Lu broke with Chu and attached itself to the Eastern Yi, and Cheng Daxin and Zhong Gui of Chu led an army that destroyed Lu.",
+  "old": "Lu"
+ },
+ "state:卫": {
+  "mod": "Ji surname",
+  "note": "Capitals: Zhaoge → Caoyi (660 BC) → Chuqiu (658 BC) → Diqiu (Puyang, 629 BC). Enfeoffed to Kang Shu, younger brother of King Wu, in the old lands of Yin-Shang.\nDuke Yi loved cranes; when the Di attacked Wey in 660 BC, the people said, \"Send the cranes: the cranes have the ranks and stipends; how can we fight?\" The Wey army was routed, Duke Yi was killed and the state all but perished; the survivors crossed the river and set up Duke Dai at Caoyi. Duke Huan of Qi led the lords in walling Chuqiu to re-establish Wey, and \"Wey forgot it had been lost\".\nDuke Wen revived the state and destroyed Xing in 635 BC. Thereafter Wey was wedged between Jin and Qi, and its old lands at Zhaoge and in Henei gradually passed to Jin.\nJi Zha said, \"Wey has many gentlemen; it will come to no harm\"; Confucius stayed longer in Wey than anywhere else, and Duke Ling of Wey, Nanzi and the Kuaikui troubles all belong to the end of the Spring and Autumn.",
+  "old": "Wey"
+ },
+ "state:古魏": {
+  "mod": "Ji surname",
+  "note": "Capital: Wei (N of modern Ruicheng, Shanxi). The Wei of the Ji surname enfeoffed in the early Western Zhou, called \"Old Wei\" on the map to distinguish it from the Wei of the Warring States.\nIn 661 BC Duke Xian of Jin destroyed Wei and granted its land to the grandee Bi Wan: the Wei lineage of the Three Jin took its name from here.",
+  "old": "Old Wei"
+ },
+ "state:后冈二期文化": {
+  "mod": "c. 2600–2000 BC",
+  "note": "A branch of the Henan Longshan culture, named after the second phase at Hougang, Anyang; found in northern Henan and southern Hebei, reaching north into central Hebei. Mengzhuang at Huixian has a walled town.",
+  "old": "Hougang II culture"
+ },
+ "state:后石家河文化": {
+  "mod": "c. 2200–1800 BC",
+  "note": "Also called the Xiaojiawuji culture. Its jades – human heads, phoenixes, a pair of eagles on a tiger base – are exquisite; its pottery takes in many Central Plains Longshan features, which some scholars link to the tradition that \"Yu campaigned against the Sanmiao\" (one view).",
+  "old": "Late Shijiahe culture"
+ },
+ "state:吕": {
+  "mod": "Jiang surname",
+  "note": "Also written Fu (甫); descended from the Four Peaks and of the same lineage as Shen. Under King Xuan it lay with Shen in the Nanyang basin (Odes, \"Song gao\": \"they begot Fu and Shen\"), west of today's Nanyang, Henan. It was destroyed by Chu in the Spring and Autumn period (in the 772 BC snapshot this map follows the Spring and Autumn volume and merges it into Shen).",
+  "old": "Lü"
+ },
+ "state:吴": {
+  "mod": "Ji surname",
+  "note": "Capital: Wu (Helü's Great City, modern Suzhou, Jiangsu; one view puts Wu's early capital at Meili, in modern Wuxi). Founded by Taibo and Zhongyong, who fled to the Jing Man; it called itself Gouwu.\nIn 584 BC Wuchen, Duke of Shen, an exile from Chu, came to Wu as an envoy from Jin and taught the people of Wu chariot driving, archery and battle formations; Wu began to attack Chu and entered Zhoulai, and Shoumeng took the title of king.\nHelü (514–496 BC) employed Wu Zixu and Sun Wu, destroyed Xu and Zhongwu (512 BC), and after the Battle of Baiju fought his way into Ying in five battles (506 BC); wounded in the foot at the Battle of Zuili, he died.\nFuchai defeated Yue at Fujiao (494 BC), cut the Hangou Canal and the He River to push north, routed the Qi army at Ailing (484 BC) and contested precedence with Jin at Huangchi (482 BC). Yue struck Wu while it was undefended; Wu was defeated again at Li Marsh in 478 BC, from 475 BC Yue besieged Wu, and in 473 BC Wu fell.",
+  "old": "Wu"
+ },
+ "state:周（王畿）": {
+  "mod": "Ji surname",
+  "note": "Descendants of Hou Ji. Gongliu settled at Bin (around today's Xunyi and Binzhou, Shaanxi); Gugong Danfu, pressed by the Rong and Di, moved to the Zhouyuan plain below Mount Qi, and Jili and King Wen in turn extended the land; after defeating Chong, King Wen built the city of Feng.\nAround 1046 BC King Wu conquered Shang and made Haojing (Zongzhou) his capital; after the eastern campaign of the Duke of Zhou, Luoyi (Chengzhou) was built, and the land between the two capitals formed the royal domain. Kinsmen were enfeoffed as a screen around Zhou. Western Zhou had twelve kings in eleven generations.\nKing Zhao went south and did not return, and from King Mu on the Rong and Di pressed in from all sides; in 841 BC the people of the capital rose and the Gonghe Regency began; King Xuan revived the dynasty, and in the last year of King You (771 BC) the marquis of Shen, with the Quanrong, sacked Haojing, and Western Zhou fell.",
+  "old": "Zhou (royal domain)"
+ },
+ "state:唐": {
+  "mod": "Qi surname",
+  "note": "Capital: Tang (Tangxian Town, NW of modern Suizhou, Hubei). Duke Cheng of Tang was detained for three years for refusing to give horses to the Chu chief minister Zichang, and so joined Cai in bringing Wu to attack Chu (506 BC). In 505 BC, after Chu was restored, it destroyed Tang.",
+  "old": "Tang"
+ },
+ "state:商（王畿）": {
+  "mod": "Zi surname",
+  "note": "Descendants of Xie. Tang set out from Bo against Xia and founded Shang after overthrowing it around 1600 BC. The capital moved many times: Bo (Zhengzhou Shang City or Yanshi Shang City, two views) → Ao → Xiang → Xing (Bi) → Yan → Yin. After Pan Geng moved to Yin (around 1300 BC) \"the capital never moved again\", so Shang is also called Yin.\nBeyond the royal domain ruled directly by the king (the inner zone) lay the enfeoffed hou and bo lords (the outer zone) and polities that now submitted and now rebelled. Wu Ding waged war on every side; around 1046 BC Di Xin was defeated at Muye and Shang fell.\nThis map draws Shang only as the royal domain and the major Shang strongholds; the locations of the polities are mostly inferred from oracle-bone geography.",
+  "old": "Shang (royal domain)"
+ },
+ "state:四坝文化": {
+  "mod": "c. 1950–1550 BC",
+  "note": "Named after the Sibatan site at Shandan, Gansu; found in the Hexi Corridor and rich in gold, silver and bronze objects.",
+  "old": "Siba culture"
+ },
+ "state:土方": {
+  "mod": "Regional polity (fangguo)",
+  "note": "A powerful enemy to the north in the time of Wu Ding, which raided the northern frontier of Shang again and again; Wu Ding \"raised five thousand men\" against it. One view places it in today's northern Shanxi and southern Inner Mongolia.",
+  "old": "Tufang"
+ },
+ "state:夏": {
+  "mod": "Si surname (recorded in texts)",
+  "note": "The Shiji (Basic Annals of Xia) and other texts record that Yu received the throne from Shun and founded the Xia dynasty, passing it to his son Qi; in all there were seventeen kings in fourteen generations, the last of whom, Jie, was overthrown by Tang of Shang. The Xia–Shang–Zhou Chronology Project dates the start of Xia to about 2070 BC and the change from Xia to Shang to about 1600 BC.\nThe texts name Yangcheng, Zhenxun, Diqiu, Laoqiu and Xihe, among others, as Xia capitals; most scholars in China regard the Erlitou site at Yanshi as a Xia capital of the middle and late periods (one view identifies it with Zhenxun), though no writing has yet been found there, and the existence and extent of Xia are still debated.\nThis map draws the Xia of the texts around Mount Song, in the Yi and Luo valleys and in southern Shanxi (the \"Ruins of Xia\"), in the style used for tribal peoples: pale and dashed, and schematic only.",
+  "old": "Xia"
+ },
+ "state:夏家店下层文化": {
+  "mod": "c. 2000–1400 BC",
+  "note": "Named after the lower layer at Xiajiadian, Chifeng, Inner Mongolia; found north and south of the Yan Mountains and in the West Liao River basin, with clusters of stone- and earth-walled settlements. Its painted pottery and pottery copies of bronze ritual vessels show contact with the Central Plains.",
+  "old": "Lower Xiajiadian culture"
+ },
+ "state:大荔": {
+  "mod": "Rong",
+  "note": "The Dali Rong lived around modern Dali, Shaanxi, built a royal city (Wangcheng) and styled their ruler king. At the end of the Spring and Autumn they held out against Qin; in 461 BC Duke Ligong of Qin attacked Dali with twenty thousand troops and took its Wangcheng (later renamed Linjin).",
+  "old": "Dali Rong"
+ },
+ "state:夷方": {
+  "mod": "Regional polity (fangguo)",
+  "note": "Also written Renfang in the oracle bones; a powerful enemy to the southeast in late Shang. Huang-group inscriptions and the Xiaochen Yu zun record two great campaigns against the Yifang in the king's 10th and 15th years, passing the Huai River on the way out and back. Its location is placed either among the Huai Yi or in Shandong; this map puts it between southern Shandong, northern Jiangsu and the land north of the Huai (one view).",
+  "old": "Yifang"
+ },
+ "state:奄": {
+  "mod": "Regional polity (fangguo)",
+  "note": "Also called Shang-Yan, around today's Qufu, Shandong. Nan Geng moved the Shang capital from Bi to Yan, and Pan Geng from Yan to Yin; after that Yan was an eastern polity under Shang. In early Zhou it rebelled together with the Three Overseers and Bogu; \"the Duke of Zhou trampled Yan\", and its land was given to Boqin as Lu.",
+  "old": "Yan"
+ },
+ "state:孤竹": {
+  "mod": "Regional polity (fangguo)",
+  "note": "Of the Moyi lineage (one view: of the Zi surname); a northern polity of the Shang and Zhou periods, around today's Lulong, Hebei (one view: Kazuo, Liaoning, where bronzes inscribed \"Guzhu\" have been found). Bo Yi and Shu Qi were sons of the ruler of Guzhu. In the Spring and Autumn period its land was held by the Mountain Rong.",
+  "old": "Guzhu"
+ },
+ "state:宋": {
+  "mod": "Zi surname (descendants of the Shang kings)",
+  "note": "Capital: Shangqiu (Suiyang). Enfeoffed to Weizi; the Zhou treated Song with the rites due to a \"guest\", and its ruler ranked as a duke.\nDuke Xiang (650–637 BC) sought hegemony but was seized by Chu at the Assembly at Yu (639 BC); at the Battle of Hong (638 BC) he \"would not drum the attack on an enemy not yet in formation\", and was wounded in the thigh and died.\nIn 595–594 BC King Zhuang of Chu besieged Song for nine months; inside the city \"they exchanged children to eat and split bones for firewood\"; Hua Yuan slipped into the Chu camp by night, and Song made peace with Chu.\nThe two assemblies to end war, in 579 and 546 BC, were both initiated by men of Song (Hua Yuan and Xiang Xu); at the second, Jin and Chu shared the leadership of the covenant.\nIn 487 BC Duke Jing destroyed Cao, extending Song's territory to Taoqiu. People: Hua Yuan, Xiang Xu, Zihan; according to one view, Mozi was also from Song.",
+  "old": "Song"
+ },
+ "state:宝墩文化": {
+  "mod": "c. 2500–1700 BC",
+  "note": "Named after Baodun at Xinjin, Sichuan. Eight walled towns are known on the Chengdu Plain (Baodun, Mangcheng, Yufucheng, Pixian Gucheng, Gaoshan Gucheng and others), and the first phase at Sanxingdui also belongs to this culture.",
+  "old": "Baodun culture"
+ },
+ "state:客省庄二期文化": {
+  "mod": "c. 2500–2000 BC",
+  "note": "Also called the Shaanxi Longshan culture; named after the second phase at Keshengzhuang, Chang'an District, Xi'an, and found in the Guanzhong basin.",
+  "old": "Keshengzhuang II culture"
+ },
+ "state:密须": {
+  "mod": "Regional polity (fangguo)",
+  "note": "Of the Ji (姞) surname, around today's Lingtai, Gansu; attacked by King Wen (Odes, \"Huang yi\": \"the people of Mi were not respectful\").",
+  "old": "Mixu"
+ },
+ "state:山戎": {
+  "mod": "Rong",
+  "note": "Also called the Northern Rong, living around the Yan Mountains in modern northern Hebei; Lingzhi and others belonged to them. In 714 BC the Northern Rong raided Zheng, and in 706 BC they attacked Qi. In 664 BC the Mountain Rong attacked Yan; Duke Huan of Qi marched north, \"struck Lingzhi and cut down Guzhu\", and returned. After this they are no longer drawn on the map.",
+  "old": "Mountain Rong"
+ },
+ "state:岳石文化": {
+  "mod": "c. 1900–1500 BC",
+  "note": "Named after Dongyueshi village at Pingdu, Shandong; found across the Haidai region and west into eastern Henan, and generally regarded as the culture of the Eastern Yi in the Xia and Shang periods. From the Erligang period the Shang culture pushed east, and the Yueshi culture withdrew to eastern Shandong and the Jiaodong Peninsula.",
+  "old": "Yueshi culture"
+ },
+ "state:崇": {
+  "mod": "Regional polity (fangguo)",
+  "note": "Hu, marquis of Chong, was a leading western vassal of Shang who slandered the Western Lord to Zhou Xin. King Wen attacked Chong and built the city of Feng on its land (Odes, \"Wen Wang you sheng\"). One view places it around today's Huyi, Xi'an (one view takes the Laoniupo site in the eastern suburbs of Xi'an as its remains); another at Song County, Henan.",
+  "old": "Chong"
+ },
+ "state:巢": {
+  "mod": "(surname unknown)",
+  "note": "Capital: Chao (NE of modern Chaohu, Anhui; one view: around Wabu Lake). A small state between Wu and Chu, subject to Chu. In 548 BC Zhufan, king of Wu, attacked Chu and assaulted the gate of Chao, where he was hit by an arrow from Niu Chen of Chao and died; Wu destroyed Chao in 518 BC.",
+  "old": "Chao"
+ },
+ "state:巴": {
+  "mod": "Ji surname (one view: descendants of Lord Lin)",
+  "note": "In the Spring and Autumn the state of Ba lay roughly on the upper Han River, north and south of the Daba Mountains (location disputed). In 703 BC the viscount of Ba sent Han Fu to Chu, \"asking to establish friendly relations with Deng\"; thereafter it was sometimes at war and sometimes at peace with Chu, and it joined Chu and Qin in destroying Yong (611 BC).\nIn the middle and late Spring and Autumn it gradually moved south, and in the Warring States it was centred on Jiangzhou (modern Chongqing).",
+  "old": "Ba"
+ },
+ "state:巴方": {
+  "mod": "Regional polity (fangguo)",
+  "note": "A southern polity of Shang in the time of Wu Ding, attacked by Fu Hao. Its location is placed on the upper Han or in western Hubei; this map puts it in the Hanzhong basin (one view, linking it with the Chenggu–Yangxian bronze hoards).",
+  "old": "Bafang"
+ },
+ "state:广富林文化": {
+  "mod": "c. 2100–1900 BC",
+  "note": "Named after Guangfulin, Songjiang District, Shanghai. Its material culture shows elements of the Wangyoufang type (Zaolütai culture) of eastern Henan, thought to be linked to people moving south from the north.",
+  "old": "Guangfulin culture"
+ },
+ "state:应": {
+  "mod": "Ji surname",
+  "note": "Fief of a son of King Wu, at today's Pingdingshan, Henan (the Ying cemetery at Zhiyangling), a key point in the southern lands of Zhou. It was absorbed by Chu in the Spring and Autumn period (in the 772 BC snapshot this map follows the Spring and Autumn volume and merges it into Shen).",
+  "old": "Ying"
+ },
+ "state:庸": {
+  "mod": "(surname unknown)",
+  "note": "Capital: Shangyong (SW of modern Zhushan, Hubei). It once joined King Wu in attacking the Shang king Zhou: one of the \"men of Yong, Shu, Qiang, Mao, Wei, Lu, Peng and Pu\".\nIn 611 BC, during a great famine in Chu, the people of Yong led the Man tribes, and the people of Jun the Hundred Pu, in revolt against Chu; King Zhuang of Chu joined with Qin and Ba to destroy Yong, and its land passed to Chu.",
+  "old": "Yong"
+ },
+ "state:徐": {
+  "mod": "Ying surname",
+  "note": "Capital: Xu (Daxucheng, S of modern Sihong, Jiangsu). Descendants of Boyi; by tradition King Yan of Xu practised benevolence and righteousness in the Western Zhou, and \"thirty-six states came overland to pay him court\".\nIn the Spring and Autumn a great state of the Huai Yi, repeatedly attacked by Qi, Chu and Wu; in 512 BC Helü, king of Wu, \"dammed the hills to flood it\" and destroyed Xu, and Zhangyu, viscount of Xu, fled to Chu.",
+  "old": "Xu"
+ },
+ "state:息": {
+  "mod": "Ji surname",
+  "note": "A late Shang cemetery at Tianhu, Luoshan, Henan, has yielded bronzes of the \"Xi\" lineage, which some scholars see as continuous with the Zhou state of Xi (one view).\nThe Zhou state of Xi lay at today's Xi County, Henan; around 680 BC it was destroyed by King Wen of Chu, and Xi Gui was taken to Chu.",
+  "old": "Xi"
+ },
+ "state:昙石山文化": {
+  "mod": "c. 3000–2000 BC",
+  "note": "Named after Tanshishan at Minhou, Fujian; found on the lower Min River. Dates differ between authors; approximate figures are given.",
+  "old": "Tanshishan culture"
+ },
+ "state:晋": {
+  "mod": "Ji surname",
+  "note": "Capitals: Yi (Old Jiang, around modern Yicheng, Shanxi) → Jiang (walled by Duke Xian in 669 BC) → Xintian (modern Houma, Shanxi; moved there by Duke Jing in 585 BC, still called Jiang, also New Jiang).\nIn 745 BC Marquis Zhao enfeoffed his uncle Chengshi at Quwo, and the cadet branch fought the senior line for sixty-seven years; in 678 BC Duke Wu of Quwo destroyed Yi and was invested as marquis of Jin.\nDuke Xian (676–651 BC) \"annexed seventeen states and subjugated thirty-eight\": he destroyed Huo, Wei and Geng (661 BC) and, borrowing a road through Yu, destroyed Guo and Yu (655 BC). After the Li Ji Unrest, Prince Chong'er spent nineteen years in exile.\nDuke Wen (636–628 BC) came to the king's aid and gained Nanyang, defeated Chu at Chengpu (632 BC) and was invested as leader of the lords (houbo) at the Covenant of Jiantu. For more than a century thereafter Jin presided over the covenants and assemblies of the Central Plains: defeat at Bi (597 BC), victory at An (589 BC), victory at Yanling (575 BC), Duke Dao regaining hegemony (562 BC).\nDuke Jing destroyed the Red Di (594–588 BC); under Dukes Zhao and Qing, Jin also destroyed Fei, Luhun and Gu.\nPower passed gradually to the Six Ministerial Lineages: in 497–490 BC the Fan and Zhonghang lineages were defeated and destroyed, the four ministerial lineages of Zhi, Zhao, Han and Wei divided Jin among themselves, and by the end of the Spring and Autumn the ruler of Jin reigned in name only.",
+  "old": "Jin"
+ },
+ "state:曹": {
+  "mod": "Ji surname",
+  "note": "Capital: Taoqiu (modern Dingtao District, Heze, Shandong). Enfeoffed to Shu Zhenduo, younger brother of King Wu; a small state lying between Song, Wey and Lu.\nWhen Chong'er passed through Cao in exile, Duke Gong of Cao spied on his fused ribs; in 632 BC Duke Wen of Jin attacked Cao, entered its capital and seized Duke Gong. In the Spring and Autumn Cao mostly followed Jin.\nIn 487 BC Duke Jing of Song destroyed Cao and carried off Yang, earl of Cao.",
+  "old": "Cao"
+ },
+ "state:朱开沟文化": {
+  "mod": "c. 2000–1500 BC",
+  "note": "Named after the Zhukaigou site in Ejin Horo Banner, Inner Mongolia; found in the Hetao, the Ordos and the far north of Shaanxi, following the decline of Shimao. Its late phase has Shang-style bronzes.",
+  "old": "Zhukaigou culture"
+ },
+ "state:杞": {
+  "mod": "Si surname",
+  "note": "Capitals: Yongqiu (modern Qi County, Henan) → moved east into Shandong (early Spring and Autumn) → Yuanling (646 BC; SE of modern Changle, Shandong) → Chunyu (544 BC; NE of modern Anqiu, Shandong). Descendants of Yu of Xia.\nSmall and weak, it was repeatedly harassed by the Huai Yi, Ju and Lu; Duke Huan of Qi led the lords in walling Yuanling and moved it there, and Duke Ping of Jin in turn led the lords in walling Chunyu. Confucius lamented that \"Qi does not furnish enough evidence\".\nDestroyed by King Hui of Chu in 445 BC.",
+  "old": "Qi"
+ },
+ "state:梁": {
+  "mod": "Ying surname",
+  "note": "Capital: Shaoliang (S of modern Hancheng, Shaanxi). Of the Ying surname, like Qin.\nThe earl of Liang loved building works, \"walling towns again and again without settling them, until the people were exhausted and could bear no more\"; in 641 BC Qin took Liang when its people scattered. Its land later became Shaoliang, the key Hexi stronghold fought over again and again by Qin and Jin, and by Qin and Wei.",
+  "old": "Liang"
+ },
+ "state:楚": {
+  "mod": "Mi surname, Xiong lineage",
+  "note": "Capitals: Danyang (location disputed) → Ying (first made the capital by King Wen in 689 BC; generally placed around Jinancheng in modern Jingzhou, Hubei, though scholars still debate where the Spring and Autumn Ying lay); in 504 BC King Zhao, to escape Wu, moved the capital to Ruo for a time.\nIn the Western Zhou it lay remote in the Jing Mountains, \"in rough carts and ragged clothes opening up the hills and forests\". In 704 BC Xiong Tong proclaimed himself King Wu, attacked Sui and destroyed Quan; King Wen destroyed Shen, Xi and Deng and pushed north beyond Fangcheng.\nKing Cheng made a covenant with Duke Huan of Qi at Shaoling (656 BC), defeated Duke Xiang of Song at the Hong (638 BC) and was defeated at Chengpu (632 BC). King Zhuang (613–591 BC) destroyed Yong, asked about the tripods of the Central Plains, routed the Jin army at the Battle of Bi and became hegemon.\nKing Gong was defeated by Jin at Yanling (575 BC). King Ling destroyed Chen and Cai (534 and 531 BC) and hanged himself after the revolt at Ganxi; King Ping restored Chen and Cai.\nIn 506 BC the Wu army fought five battles and entered Ying; King Zhao fled, and Shen Baoxu begged Qin for an army to restore the state. King Hui destroyed Chen (478 BC).\nChu annexed more states than any other in the Spring and Autumn: \"of the Ji states north of the Han, Chu has swallowed them all\"; Shen, Xi, Deng, Huang, Jiang, Lu, Liao, Yong, Qunshu, Tang, Dun, Hu and others all passed to Chu, most of them governed as counties.",
+  "old": "Chu"
+ },
+ "state:殷（武庚）": {
+  "mod": "Zi surname",
+  "note": "After conquering Shang, King Wu enfeoffed Zhou Xin's son Wu Geng (Lufu) at Yin to continue the Shang sacrifices, with Guan Shu and Cai Shu set to watch over him. After King Wu died, Wu Geng rebelled with the Three Overseers and was put to death in the eastern campaign of the Duke of Zhou; the people of Yin were divided among Wey, Lu, Song and other states.",
+  "old": "Yin (Wu Geng)"
+ },
+ "state:江": {
+  "mod": "Ying surname",
+  "note": "Capital: Jiang (SE of modern Zhengyang, Henan). Like Huang it attached itself to Duke Huan of Qi. Destroyed by King Mu of Chu in 623 BC; Duke Mu of Qin put on plain mourning clothes and moved out of his chambers for it.",
+  "old": "Jiang"
+ },
+ "state:沈": {
+  "mod": "Ji surname",
+  "note": "Capital: Shen (N of modern Pingyu, Henan). A Chu dependency. In 506 BC Shen did not attend the Assembly at Shaoling, so Jin had Cai attack Shen; Cai destroyed Shen and killed Jia, viscount of Shen.",
+  "old": "Shen"
+ },
+ "state:海岱龙山文化": {
+  "mod": "c. 2600–2000 BC",
+  "note": "The Longshan culture in the narrow sense, named after Chengziya at Longshan Town, Zhangqiu (discovered in 1928); distributed across Shandong and northern Jiangsu.\nIts eggshell-thin black pottery is exceptionally fine; large settlements and walled towns such as Chengziya, Liangchengzhen, Yaowangcheng and Tonglin stand side by side.\nIt was later replaced by the Yueshi culture; in the texts this is the land of the Eastern Yi.",
+  "old": "Haidai Longshan culture"
+ },
+ "state:淮夷": {
+  "mod": "Yi",
+  "note": "The Eastern Yi peoples of the middle and lower Huai. Western Zhou bronze inscriptions often call them the \"Huai Yi\" or \"Southern Huai Yi\" and record repeated wars with Zhou (Yu ding, Yu gui, Xi Jia pan and others); under King Xuan, Duke Mu of Shao pacified the Huai Yi (Odes, \"Jiang Han\"). In Western Zhou this map includes in the Huai Yi the lands of Jiang, Huang, Liao, Lu (六), the Shu states, Chao, Zhongli and other states that first appear in the Spring and Autumn records.\nIn the Spring and Autumn period they repeatedly raided Qi (杞) and Zeng (鄫); Duke Huan of Qi therefore led the lords to wall Yuanling and move Qi (杞) there (646 BC), and met the lords on the Huai (644 BC). In 538 BC the Huai Yi also attended King Ling of Chu's meeting at Shen; afterwards they were gradually absorbed by Wu and Chu.",
+  "old": "Huai Yi"
+ },
+ "state:滑": {
+  "mod": "Ji surname",
+  "note": "Capital: Fei (Goushi Town, modern Yanshi, Henan). A small state between Zhou and Zheng, wavering between Zheng and Wey.\nIn 627 BC a Qin army marching to surprise Zheng reached Hua and met the Zheng merchant Xian Gao, who feasted the troops; realising that Zheng was prepared, the Qin destroyed Hua and turned back, and on the way home the army was wiped out by Jin at Xiao. The land of Hua later passed to Jin.",
+  "old": "Hua"
+ },
+ "state:滕": {
+  "mod": "Ji surname",
+  "note": "Capital: Teng (SW of modern Tengzhou, Shandong). Enfeoffed to Cuo Shu Xiu, a son of King Wen. One of the small states on the Si; in the Spring and Autumn it mostly followed Lu and Song and paid court to Jin.\nIn the Warring States Duke Wen of Teng asked Mencius about government (c. 326 BC); Teng was later destroyed by Song.",
+  "old": "Teng"
+ },
+ "state:燕": {
+  "mod": "Ji surname",
+  "note": "Enfeoffed to Shi, Duke of Shao; the duke stayed at court to assist the king and sent his eldest son to the fief (the Ke lei and Ke he record that the Zhou king ordered Ke to \"be lord at Yan\", Ke being a son of the Duke of Shao in one view). The Western Zhou capital was at today's Liulihe, Fangshan, Beijing (Dongjialin walled town); when Yan moved to Ji is unknown.\nIn the Spring and Autumn period it lay remote in the north, had little contact with the lords of the Central Plains, and was repeatedly raided by the Mountain Rong. In 664 BC the Mountain Rong attacked Yan; Duke Huan of Qi marched north against them, going as far as Guzhu before turning back.",
+  "old": "Yan"
+ },
+ "state:犬戎": {
+  "mod": "Rong",
+  "note": "Also called the Kunyi or Quanyi; Rong people of the upper Jing and the Long Mountains. King Wen and King Mu both attacked them; at the end of Western Zhou the Quanrong joined the marquis of Shen in killing King You.",
+  "old": "Quanrong"
+ },
+ "state:王湾三期文化": {
+  "mod": "c. 2500–1900 BC",
+  "note": "A branch of the Henan Longshan culture, named after the third phase at Wangwan, Luoyang; found in western Henan, Zhengzhou–Luoyang and the Ying and Ru valleys.\nWalled towns cluster around Mount Song: Wangchenggang at Dengfeng and Guchengzhai at Xinmi have rammed-earth walls, and Wadian at Yuzhou is a large moated settlement. The large walled town at Wangchenggang (radiocarbon-dated to around 2100 BC) is linked to the tradition that \"Yu had his capital at Yangcheng\".\nAfter about 2200 BC it reached south into the Nanyang basin; by way of the Xinzhai phase it developed into the Erlitou culture.",
+  "old": "Wangwan III culture"
+ },
+ "state:申": {
+  "mod": "Jiang surname",
+  "note": "Capital: Shen (around Wancheng District, modern Nanyang, Henan). Enfeoffed to the earl of Shen, maternal uncle of King Xuan (at Xie), to shield the southern lands; a marquis of Shen joined the Quanrong in attacking and killing King You and set up his daughter's son, King Ping.\nDestroyed by King Wen of Chu around 688 BC and made the county of Shen; the levies of Shen and Lü became the mainstay of Chu's defence against the north.",
+  "old": "Shen"
+ },
+ "state:白狄": {
+  "mod": "Di",
+  "note": "Lived around Xihe (modern northern Shaanxi and northwestern Shanxi) and later moved east into central Hebei; their states included Xianyu, Fei, Gu and Qiuyou. They alternately fought and made peace with Jin; Prince Chong'er spent twelve years among the Di during his exile.\nJin destroyed Fei in 530 BC and Gu in 520 BC; Xianyu later founded the state of Zhongshan.",
+  "old": "White Di"
+ },
+ "state:石峁文化": {
+  "mod": "c. 2300–1800 BC",
+  "note": "A late Longshan-period culture of the Ordos loop, northern Shaanxi and northwestern Shanxi, centred on the walled town of Shimao at Shenmu: built no later than 2300 BC and abandoned around 1800 BC, it covers more than 4 million square metres, with the Huangchengtai platform and inner and outer stone walls. Stone-walled towns such as Bicun at Xingxian were its dependencies. Scholars also speak of the \"Shimao group\", or name local types such as the Yongxingdian culture.",
+  "old": "Shimao culture"
+ },
+ "state:秦": {
+  "mod": "Ying surname, Zhao lineage",
+  "note": "Capitals: Xichui (Quanqiu) → Confluence of the Qian and Wei (762 BC) → Pingyang (714 BC) → Yong (677 BC).\nIn the Western Zhou a dependency that bred horses for the Zhou king. In 770 BC Duke Xiang escorted King Ping on his move east, and Qin was first ranked among the feudal lords; King Ping promised it \"the land west of Mount Qi\", which Qin had to win by driving out the Rong itself: Duke Wen defeated the Rong and took in the remaining Zhou people (750 BC), and Duke Wu attacked the Rong of Gui and Ji and first set up counties (688 BC).\nDuke Mu (659–621 BC) employed Baili Xi, Jian Shu and You Yu: he captured Duke Hui of Jin at the Battle of Hanyuan (645 BC) and gained Jin's Hexi; destroyed Liang and Rui (641 and 640 BC); and, after his advance east was checked at Xiao (627 BC), turned west, \"adding twelve states and opening up a thousand li of land, and so became hegemon of the Western Rong\" (623 BC).\nThereafter Qin and Jin long contested Hexi; remote in Yongzhou, Qin rarely joined the covenants and assemblies of the Central Plains. In 505 BC Duke Ai sent five hundred chariots to rescue Chu and defeated Wu.",
+  "old": "Qin"
+ },
+ "state:管": {
+  "mod": "Ji surname",
+  "note": "Fief of King Wu's brother Guan Shu Xian, around today's Zhengzhou, Henan; one of the \"Three Overseers\" set over Yin. After King Wu died he rebelled with Wu Geng and was put to death by the Duke of Zhou.",
+  "old": "Guan"
+ },
+ "state:纪": {
+  "mod": "Jiang surname",
+  "note": "Capital: Ji (Jitai, S of modern Shouguang, Shandong). Of the Jiang surname like Qi; by tradition a marquis of Ji slandered Duke Ai of Qi to the Zhou king, who had Duke Ai boiled.\nDuke Xiang of Qi attacked Ji on the pretext of avenging a wrong done nine generations before; in 690 BC the marquis of Ji \"left his state for good\", and Ji fell to Qi.",
+  "old": "Ji"
+ },
+ "state:羌方": {
+  "mod": "Regional polity (fangguo)",
+  "note": "A powerful enemy to the west of Shang; the oracle bones record great numbers of Qiang people used as sacrificial victims. The Qiangfang of the oracle bones lay west of Shang: most scholars place it in southern Shanxi and Shaanxi, others in Gansu and Qinghai. This map follows the Gansu–Qinghai view and puts it west of the Long Mountains, on the upper Wei and the Tao, linked archaeologically with the Xindian and Siwa cultures. The Qiang later joined King Wu against Shang.",
+  "old": "Qiangfang"
+ },
+ "state:群舒": {
+  "mod": "Yan surname",
+  "note": "Shu, Shuyong, Shuliao, Shujiu, Shulong, Shubao, Shugong and other small states of the Yan surname, scattered around modern Shucheng, Lujiang and Tongcheng in Anhui, between Wu and Chu.\nIn 657 BC Xu took Shu; King Zhuang of Chu destroyed Shuliao (601 BC), Chu destroyed Shuyong in 574 BC and Shujiu in 548 BC, and all of Qunshu passed to Chu.",
+  "old": "Qunshu"
+ },
+ "state:耿": {
+  "mod": "Ji surname",
+  "note": "Capital: Geng (SE of modern Hejin, Shanxi). In 661 BC Duke Xian of Jin destroyed Geng and granted its land to the grandee Zhao Su: the first fief of the Zhao lineage in Jin.",
+  "old": "Geng"
+ },
+ "state:胡": {
+  "mod": "Gui surname",
+  "note": "Capital: Hu (NW of modern Fuyang, Anhui). A small state on the Huai and a Chu dependency. In 506 BC, when Wu entered Ying, the viscount of Hu carried off all the people of the Chu towns near Hu; in 495 BC King Zhao of Chu destroyed Hu and seized Bao, viscount of Hu.",
+  "old": "Hu"
+ },
+ "state:舌方": {
+  "mod": "Regional polity (fangguo)",
+  "note": "A powerful enemy to the northwest in the time of Wu Ding, often named alongside the Tufang in the oracle bones; the character is read in several ways, and one view places it in today's northern Shaanxi and northwestern Shanxi.",
+  "old": "Shefang"
+ },
+ "state:芮": {
+  "mod": "Ji surname",
+  "note": "Capital: Rui (around Chaoyi Town, modern Dali, Shaanxi; the large Rui tombs at Liangdai Village, Hancheng, may mark its earlier seat). An old state of the Western Zhou. In 709 BC Wan, earl of Rui, was driven out by his mother Rui Jiang and went to live in Wei.\nWedged between Qin and Jin, it was destroyed by Duke Mu of Qin in 640 BC.",
+  "old": "Rui"
+ },
+ "state:莒": {
+  "mod": "Ji surname (one view: Ying surname)",
+  "note": "Capital: Ju (modern Ju County, Shandong). An ancient state of the Eastern Yi and one of the stronger states of the east in the Spring and Autumn; it contested Yun with Lu and destroyed Zeng in 567 BC.\nPrince Xiaobai of Qi (Duke Huan) once took refuge in Ju. Destroyed by King Jian of Chu in 431 BC; its land later passed to Qi and became one of Qi's \"Five Capitals\".",
+  "old": "Ju"
+ },
+ "state:莱": {
+  "mod": "Jiang surname (Eastern Yi)",
+  "note": "Capital: Lai (the Guicheng ruins, SE of modern Longkou, Shandong; one view: around Changle). A great state of the Eastern Yi, holding the Jiaodong Peninsula with its wealth in fish and salt.\nWhen Taigong was first enfeoffed at Yingqiu, \"the marquis of Lai came to attack and contested Yingqiu with him\". In 567 BC Duke Ling of Qi destroyed Lai and moved Lai to Ni, and Qi held the whole of Jiaodong.",
+  "old": "Lai"
+ },
+ "state:蓼": {
+  "mod": "Ji surname (one view: Yan surname)",
+  "note": "Capital: Liao (NE of modern Gushi, Henan). In 622 BC Chu destroyed Lu and Liao, and Zang Wenzhong of Lu sighed: \"So Gaoyao and Tingjian are suddenly left without sacrifices!\"",
+  "old": "Liao"
+ },
+ "state:蔡": {
+  "mod": "Ji surname",
+  "note": "Capitals: Shangcai → Xincai (moved there after the restoration of 529 BC) → Zhoulai (Xiacai, modern Fengtai, Anhui; moved there in 493 BC). Enfeoffed to Shu Du, younger brother of King Wu.\nWedged between Chu, Chen and Zheng, it was long a dependency of Chu. In 684 BC Chu defeated Cai at Shen and captured Marquis Ai. In 531 BC King Ling of Chu lured Marquis Ling to his death and made Cai a county; in 529 BC King Ping restored it.\nMarquis Zhao of Cai, extorted by the Chu chief minister Zichang, brought in Wu to attack Chu, and after the Battle of Baiju in 506 BC Wu entered Ying; the same year Cai destroyed Shen. Thereafter, fearing Chu, Cai moved to Zhoulai to rely on Wu.\nKing Hui of Chu destroyed Cai in 447 BC.",
+  "old": "Cai"
+ },
+ "state:薄姑": {
+  "mod": "Regional polity (fangguo)",
+  "note": "Also written Pugu; a large eastern polity under Shang, around today's Boxing, Shandong. One view takes the great \"Ya Chou\" tomb at Subutun, Qingzhou, as the tomb of its ruler. In early Zhou it rebelled together with Yan and was destroyed by the Duke of Zhou; its land was later given to Taigong as Qi.",
+  "old": "Bogu"
+ },
+ "state:薛": {
+  "mod": "Ren surname",
+  "note": "Capital: Xue (the Xue state ruins at Guanqiao Town, SE of modern Tengzhou, Shandong). Descendants of Xi Zhong, who by tradition was master of chariots under the Xia and first made carts.\nIn the Spring and Autumn, like Teng and Zhu, a small state on the Si. Annexed by Qi in the early Warring States (date unknown); in 321 BC Qi enfeoffed Tian Ying at Xue, and his son was Tian Wen, Lord Mengchang.",
+  "old": "Xue"
+ },
+ "state:虎方": {
+  "mod": "Regional polity (fangguo)",
+  "note": "A southern polity of Shang; the oracle bones record the king ordering generals to campaign against the Hufang. One view places it south of the Jianghan region around Dongting Lake; the finds at Dayangzhou (Xin'gan) and Wucheng in Jiangxi often bear tiger motifs, and some scholars link them with the Hufang.",
+  "old": "Hufang"
+ },
+ "state:虞": {
+  "mod": "Ji surname",
+  "note": "Capital: Yu (N of modern Pinglu, Shanxi). Enfeoffed to Yuzhong, a descendant of Taibo and Zhongyong.\nDuke Xian of Jin, offering horses bred at Qu and jade discs from Chuiji, twice asked Yu for passage to attack Guo; Gong Zhiqi remonstrated that \"when the lips are gone, the teeth are cold\", but the duke of Yu would not listen. In 655 BC Jin destroyed Guo, fell on Yu on the way back and seized the duke of Yu; the grandee Baili Xi was taken captive to Jin and later became chancellor of Qin.",
+  "old": "Yu"
+ },
+ "state:虢": {
+  "mod": "Ji surname",
+  "note": "Capital: Shangyang (modern Sanmenxia, Henan); on the north bank of the Yellow River lay Xiayang (NE of modern Pinglu, Shanxi). West Guo moved east to here and straddled the river, so it was known as both South Guo and North Guo.\nThe dukes of Guo were hereditary ministers of the Zhou king and once led the royal army against Quwo. In 658 BC Jin borrowed a road through Yu and took Xiayang; in 655 BC it borrowed the road again, besieged Shangyang and destroyed Guo: this is the origin of \"when the lips are gone, the teeth are cold\".",
+  "old": "Guo"
+ },
+ "state:蜀": {
+  "mod": "Duyu · Kaiming lineage",
+  "note": "The ancient state of Shu, centred on the Chengdu Plain; the Sanxingdui and Jinsha sites represent the civilisation of its forerunners.\nIn the Spring and Autumn it had little contact with the Central Plains; by legend, after Duyu (Emperor Wang), Bieling, who had tamed the floods, received the throne by abdication and became the Kaiming lineage.",
+  "old": "Shu"
+ },
+ "state:西戎": {
+  "mod": "Rong",
+  "note": "The Rong in and around the Long Mountains: the Quanrong, the Rong of Gui and Ji, Mianzhu, the Gun Rong, Di, Huan, the Pengxi lineage and others. In 771 BC the Quanrong attacked and killed King You below Mount Li.\nDukes Xiang, Wen, Ning and Wu of Qin drove out the Rong and extended their territory: in 688 BC Duke Wu of Qin attacked the Rong of Gui and Ji and first made their lands counties. In 623 BC Duke Mu of Qin, following You Yu's counsel, \"added twelve states, opened up a thousand li of land, and became hegemon of the Western Rong\", and most of the Rong submitted to Qin.",
+  "old": "Western Rong"
+ },
+ "state:许": {
+  "mod": "Jiang surname",
+  "note": "Capitals: Xu (E of modern Xuchang, Henan) → She (576 BC) → Yi (533 BC) → She (529 BC) → Baiyu (524 BC) → Rongcheng (506 BC). Descended from Boyi, the Taiyue.\nWedged between Zheng and Chu: in 712 BC Duke Zhuang of Zheng entered Xu together with Qi and Lu. To escape pressure from Zheng the rulers of Xu moved again and again, ending up as a Chu dependency. In 504 BC Zheng destroyed Xu, but Xu was soon restored.\nIt fell early in the Warring States, whether to Chu or to Wei, at an unknown date.",
+  "old": "Xu"
+ },
+ "state:谭": {
+  "mod": "Zi surname",
+  "note": "Capital: Tan (around Longshan Town, Zhangqiu District, modern Jinan, Shandong). When Duke Huan of Qi passed through Tan in exile, Tan showed him no courtesy; when he came to the throne and the lords all sent congratulations, Tan again did not come. In 684 BC Qi destroyed Tan, and the viscount of Tan fled to Ju.",
+  "old": "Tan"
+ },
+ "state:赤狄": {
+  "mod": "Di (Kui surname)",
+  "note": "Lived around Shangdang at the western foot of the Taihang Mountains; its groups included the Lu lineage, the Jia lineage, Liuxu, Duochen, the Dongshan Gaoluo lineage and Qianggaoru. Strongest in the early Spring and Autumn: they attacked Xing in 662–661 BC and destroyed Wey in 660 BC, and they repeatedly raided Jin and Zhou.\nIn 594 BC Xun Linfu of Jin destroyed the Lu lineage; in 593 BC Shi Hui destroyed the Jia lineage and Liuxu; in 588 BC Qianggaoru was destroyed, and all the Red Di passed to Jin.",
+  "old": "Red Di"
+ },
+ "state:越": {
+  "mod": "Si surname",
+  "note": "Capital: Kuaiji (modern Shaoxing, Zhejiang). It claimed descent from Wuyu, a son of Shaokang of Xia by a secondary consort; its people cut their hair short and tattooed their bodies.\nAt the end of the Spring and Autumn Yunchang first took the title of king; Yue and Wu were hereditary enemies. In 496 BC Goujian defeated Wu at Zuili, and Helü died of his wound; after the defeat at Fujiao in 494 BC Goujian went to Wu as a vassal, and on returning home he slept on brushwood and tasted gall, and with Fan Li and Wen Zhong spent \"ten years building up the people and their wealth, and ten years teaching and training them\".\nIn 482 BC, while Fuchai was away in the north at the Assembly at Huangchi, Yue fell on the Wu capital; in 478 BC it routed the Wu army at Li Marsh; from 475 BC it besieged Wu for three years, and in 473 BC it destroyed Wu.",
+  "old": "Yue"
+ },
+ "state:造律台文化": {
+  "mod": "c. 2500–2000 BC",
+  "note": "Also called the Wangyoufang type; named after Zaolütai at Yongcheng, Henan, and found in eastern Henan, northern Anhui and southwestern Shandong. The walled town at Pingliangtai, Huaiyang, is a regular square with ceramic drainpipes.",
+  "old": "Zaolütai culture"
+ },
+ "state:遂": {
+  "mod": "Gui surname",
+  "note": "Capital: Sui (NW of modern Ningyang, Shandong). Descendants of Shun. In 681 BC Duke Huan of Qi assembled the lords at Beixing; the men of Sui did not come, so Qi destroyed Sui and garrisoned it; in 677 BC the men of Sui killed the entire Qi garrison.",
+  "old": "Sui"
+ },
+ "state:邓": {
+  "mod": "Man surname",
+  "note": "Capital: Deng (the Dengcheng ruins, Fancheng District, modern Xiangyang, Hubei; one view: Dengzhou, Henan). Deng Man, wife of King Wu of Chu, was a daughter of Deng.\nIn 688 BC King Wen of Chu passed through Deng on his way to attack Shen; the three nephews of Deng urged that he be killed, but Marquis Qi of Deng refused. Chu destroyed Deng in 678 BC.",
+  "old": "Deng"
+ },
+ "state:邘": {
+  "mod": "Regional polity (fangguo)",
+  "note": "NW of today's Qinyang, Henan; attacked by King Wen (Shiji, Basic Annals of Zhou: \"the next year he attacked Yu\").",
+  "old": "Yu (邘)"
+ },
+ "state:邢": {
+  "mod": "Ji surname",
+  "note": "Capitals: Xing (modern Xingtai, Hebei) → Yiyi (659 BC; SW of modern Liaocheng, Shandong; one view: W of Xingtai, Hebei). Enfeoffed to a son of the Duke of Zhou.\nIn 662–661 BC the Di attacked Xing; Duke Huan of Qi came to its rescue and in 659 BC moved Xing to Yiyi, and \"Xing moved as if coming home\".\nDuke Wen of Wey destroyed Xing in 635 BC.",
+  "old": "Xing"
+ },
+ "state:邾": {
+  "mod": "Cao surname",
+  "note": "Capitals: Zhu → Yi (614 BC; the Jiwangcheng ruins south of Mount Yi, modern Zoucheng, Shandong). Descendants of Zhuanxu; called Zou in the Warring States.\nBordering Lu, it fought Lu for generations: \"the watchmen's clappers of Lu can be heard in Zhu\". Duke Wen of Zhu, divining about a move to Yi, said: \"My mandate lies in nourishing the people; whether my death comes early or late is a matter of time.\"\nIn the Warring States it was the state of Zou; Mencius was a man of Zou.",
+  "old": "Zhu"
+ },
+ "state:郐": {
+  "mod": "Yun surname",
+  "note": "Capital: Kuai (SE of modern Xinmi, Henan). Descendants of Zhurong. Duke Wu of Zheng destroyed Kuai in 769 BC. The \"Airs of Kuai\" in the Shijing are the songs of Kuai; when Ji Zha listened to the music of the states, \"from Kuai on he made no comment\".",
+  "old": "Kuai"
+ },
+ "state:郑": {
+  "mod": "Ji surname",
+  "note": "Capital: Xinzheng (from 767 BC; in the Spring and Autumn simply called \"Zheng\"). King Xuan enfeoffed his younger brother You (Duke Huan) at Zheng (around modern Huazhou District, Weinan, Shaanxi); at the end of the Western Zhou Duke Huan lodged his family between Kuai and East Guo, and Duke Wu destroyed Kuai (769 BC) and East Guo (767 BC) and founded the state east of the He and the Luo.\nDuke Zhuang (743–701 BC) defeated Duan at Yan and defeated King Huan of Zhou at the Battle of Xuge, and was called the \"lesser hegemon\".\nLying at \"the centre of the realm\", with Jin to the north and Chu to the south, Zheng sided with Jin in the morning and Chu in the evening, and suffered more Jin and Chu invasions than any other state in the Spring and Autumn: the Battles of Bi (597 BC) and Yanling (575 BC) both arose over Zheng; after the Assembly at Xiaoyu in 562 BC it went over to Jin.\nZichan governed the state (543–522 BC), instituted the qiu levy and cast the penal code (536 BC), and \"did not close the village schools\"; under him Zheng, a small state, held its own between Jin and Chu.\nDestroyed by Han in 375 BC.",
+  "old": "Zheng"
+ },
+ "state:郯": {
+  "mod": "Ji surname (descendants of Shaohao)",
+  "note": "Capital: Tan (N of modern Tancheng, Shandong). An ancient state of the Eastern Yi. In 525 BC the viscount of Tan visited the Lu court and, answering a question from Shusun Zhaozi, explained how Shaohao had named his officials after birds; Confucius heard of it and went to learn from him, sighing that \"when the Son of Heaven has lost his offices, learning survives among the four Yi\".\nDestroyed by Yue around 414 BC.",
+  "old": "Tan"
+ },
+ "state:鄂": {
+  "mod": "Ji (姞) surname",
+  "note": "Also written E (噩). In late Shang the marquis of E was one of Zhou Xin's Three Dukes; in early Western Zhou the state of E lay around today's Anju, Suizhou, Hubei (Yangzishan cemetery), and with Zeng it guarded the southern lands of Zhou. Around 860 BC Yufang, marquis of E, led the Southern Huai Yi and the Eastern Yi in revolt and was captured by an army under Yu (禹) (Yu ding); the state of E was destroyed, and the later E is found at Nanyang, Henan (Xiaxiangpu cemetery).",
+  "old": "E"
+ },
+ "state:鄫": {
+  "mod": "Si surname",
+  "note": "Capital: Zeng (E of Yicheng District, modern Zaozhuang, Shandong). Descendants of Yu of Xia, wedged between Lu and Ju. In 641 BC Duke Xiang of Song had Duke Wen of Zhu sacrifice the viscount of Zeng at the altar of Cisui, using a man as the offering. Destroyed by Ju in 567 BC.",
+  "old": "Zeng"
+ },
+ "state:钟离": {
+  "mod": "Ying surname",
+  "note": "Capital: Zhongli (Linhuaiguan, NE of modern Fengyang, Anhui). A small state on the Wu–Chu border. In 518 BC women of the Wu border town of Beiliang and the Chu border town of Zhongli quarrelled over mulberry leaves, the two states went to war, and Wu destroyed Zhongli and Chao.",
+  "old": "Zhongli"
+ },
+ "state:陈": {
+  "mod": "Gui surname",
+  "note": "Capital: Wanqiu (modern Huaiyang District, Zhoukou, Henan). Enfeoffed to Duke Hu Man, a descendant of Shun.\nLying at Chu's northern gate, it suffered repeated Chu invasions once Chu rose. In 599 BC Xia Zhengshu killed Duke Ling; the next year King Zhuang of Chu entered Chen and briefly made it a county, but soon restored it.\nIn 534 BC King Ling of Chu destroyed Chen and made it a county; in 529 BC King Ping restored it. Prince Wan of Chen fled to Qi in 672 BC: he was the ancestor of the Tian lineage.\nConfucius was once \"in distress between Chen and Cai\" (489 BC). In 478 BC King Hui of Chu killed Duke Min of Chen, and Chen fell.",
+  "old": "Chen"
+ },
+ "state:陶寺文化": {
+  "mod": "c. 2300–1900 BC",
+  "note": "Named after the Taosi site at Xiangfen, Shanxi; found in the Linfen basin and the northern Yuncheng basin.\nThe walled town at Taosi (about 4,300–3,900 years ago) has a palace enclosure, an observatory and royal-scale tombs, and has yielded a painted dragon plate, a flat flask with characters written in red, and a copper bell.\nThe texts say \"Yao had his capital at Pingyang\", and many scholars take Taosi to be Yao's capital (one view).",
+  "old": "Taosi culture"
+ },
+ "state:随": {
+  "mod": "Ji surname",
+  "note": "Capital: Sui (modern Suizhou, Hubei). Leader of the Ji states east of the Han: \"of the states east of the Han, Sui is the greatest\". The state of Zeng known from archaeology is Sui, and the tomb of Marquis Yi of Zeng (c. 433 BC) is the tomb of one of its rulers.\nKing Wu of Chu attacked Sui three times (706, 704 and 690 BC), and Sui submitted to Chu. In 506 BC King Zhao of Chu fled from Wu to Sui, and the people of Sui refused to hand him over.\nAbsorbed by Chu in the early Warring States, at an unknown date.",
+  "old": "Sui"
+ },
+ "state:霍": {
+  "mod": "Ji surname",
+  "note": "Capital: Huo (SW of modern Huozhou, Shanxi). Enfeoffed to Huo Shu Chu, younger brother of King Wu, one of the \"Three Overseers\". Destroyed by Duke Xian of Jin in 661 BC; Mount Huotai (modern Mount Huo) takes its name from the state.",
+  "old": "Huo"
+ },
+ "state:顿": {
+  "mod": "Ji surname",
+  "note": "Capital: Dun (N of modern Shangshui, Henan), moved c. 635 BC to Nandun (W of modern Xiangcheng, Henan). Repeatedly pressed by Chen, it relied on Chu. Chu destroyed Dun in 496 BC.",
+  "old": "Dun"
+ },
+ "state:马家窑文化": {
+  "mod": "c. 3300–2050 BC",
+  "note": "Named after Majiayao at Lintao, Gansu; found in Gansu–Qinghai and the Hexi Corridor. It is divided into three phases – Majiayao, Banshan and Machang – and marks the high point of painted pottery. A bronze knife from Linjia at Dongxiang (c. 3000 BC) is among the earliest known bronzes in China.",
+  "old": "Majiayao culture"
+ },
+ "state:马桥文化": {
+  "mod": "c. 1900–1200 BC",
+  "note": "Named after the Maqiao site in Minhang, Shanghai; found around Lake Tai, with stamped pottery and proto-porcelain.",
+  "old": "Maqiao culture"
+ },
+ "state:鬼方": {
+  "mod": "Regional polity (fangguo)",
+  "note": "A powerful northern enemy of Shang and Zhou. \"Gaozong attacked the Guifang and subdued it in three years\" (Yijing, hexagram Jiji); under King Kang of Zhou, Yu (盂) attacked the Guifang and took more than 13,000 captives (Xiao Yu ding). One view places it in northern Shaanxi and western Shanxi, and one view takes the Lijiaya culture of Qingjian, northern Shaanxi, as its remains. In middle and late Western Zhou the great northern enemy was called the Xianyun, which Wang Guowei held to be the same people as the Guifang (one view); this map follows that view and draws the two as one unit.",
+  "old": "Guifang"
+ },
+ "state:鲁": {
+  "mod": "Ji surname",
+  "note": "Capital: Qufu. First enfeoffed to Boqin, son of the Duke of Zhou; \"the rites of Zhou are all in Lu\".\nThe Chunqiu (Spring and Autumn Annals) is the chronicle of Lu, running from the first year of Duke Yin (722 BC) to the fourteenth year of Duke Ai (481 BC), ending with the \"capture of the qilin on the western hunt\".\nUnder Duke Zhuang, Cao Gui gave his counsel on battle, and Lu defeated Qi at Changshao (684 BC). From Duke Xi onward Lu relied on Qi and Jin. In 594 BC Duke Xuan introduced the \"first land tax by area\" (chushuimu), taxing land by acreage and so recognising private fields.\nPower passed to the \"Three Huan\", the Jisun, Shusun and Mengsun: in 562 BC they divided the ducal domain into three, in 537 BC into four; Duke Zhao's attack on the Jisun failed, and he fled to Qi and died in exile at Ganhou.\nConfucius (551–479 BC) served as minister of crime of Lu; in 498 BC he led the \"razing of the three cities\", which failed; after fourteen years travelling among the states he returned to Lu and edited and transmitted the Six Classics.",
+  "old": "Lu"
+ },
+ "state:黄": {
+  "mod": "Ying surname",
+  "note": "Capital: Huang (the Huang state ruins, NW of modern Huangchuan, Henan). Relying on support from Qi, it did not serve Chu, saying, \"From Ying to us is nine hundred li; how can they harm us?\" Chu destroyed Huang in 648 BC.",
+  "old": "Huang"
+ },
+ "state:黎": {
+  "mod": "Regional polity (fangguo)",
+  "note": "Also written Qi (耆), around today's Changzhi and Licheng, Shanxi: the Shang screen west of the Taihang. \"When the Western Lord had conquered Li, Zu Yi (祖伊) was afraid\" (Documents, \"Xi Bo kan Li\"); one view puts the conquest of Li in the time of King Wu, and the Tsinghua bamboo text \"Qi ye\" records an attack on Qi in King Wu's 8th year. In Western Zhou it was re-enfeoffed as the marquisate of Li.",
+  "old": "Li"
+ },
+ "state:齐": {
+  "mod": "Jiang surname, Lü lineage (Jiang Qi)",
+  "note": "Capital: Linzi (Yingqiu). First enfeoffed to Taigong Wang, who \"promoted the work of merchants and artisans and made the most of fish and salt\".\nDuke Xiang destroyed Ji (690 BC). Duke Huan (685–643 BC) made Guan Zhong his chancellor and \"assembled the lords nine times and set all under Heaven in order\": he attacked the Mountain Rong in the north to rescue Yan (664–663 BC), preserved Xing and re-established Wey (659–658 BC), attacked Chu in the south and made a covenant at Shaoling (656 BC), and held a great assembly of the lords at Kuiqiu (651 BC), becoming the first hegemon of the Spring and Autumn; he also destroyed Tan, Sui and Zhang.\nAfter Duke Huan's death five of his sons fought over the succession, and Qi's hegemony faded. Duke Qing was defeated at An (589 BC); Duke Ling destroyed Lai (567 BC) and took the whole of Jiaodong.\nUnder Duke Jing, Yan Ying was chancellor. Prince Wan of Chen fled to Qi, and his line became the Tian lineage, which won people's hearts by lending with a large measure and collecting with a small one; in 481 BC Tian Chang killed Duke Jian and took control of the government of Qi: the usurpation of Qi by Tian began here.\nPeople: Guan Zhong, Bao Shuya, Xi Peng, Yan Ying, Sima Rangju; Sun Wu was also a man of Qi, who later went to Wu.",
+  "old": "Qi"
+ },
+ "state:齐家文化": {
+  "mod": "c. 2300–1500 BC",
+  "note": "Named after Qijiaping at Guanghe, Gansu. Spreading west from eastern Gansu and Tianshui to the Yellow River–Huangshui region and the Hexi Corridor, it replaced the Majiayao culture; copper and bronze objects are fairly common.",
+  "old": "Qijia culture"
+ }
+}

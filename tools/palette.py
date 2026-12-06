@@ -91,8 +91,9 @@ CO_W = .15   # 史前卷同一节点不相邻的两种文化的权重
 
 
 def tribe(kind):
-    """页面上淡色填充的几类（core/web/template.html 的 soft）：填色不透明度再乘 0.62（史前卷的考古学文化只画虚线边，填色照常，不在此列）"""
-    return kind in ("tribe", "waste", "misc")
+    """页面上淡色填充的几类（core/web/template.html 的 soft）：填色不透明度再乘 0.62（史前卷的考古学文化只画虚线边，填色照常，不在此列；
+    夏商西周卷「文献所载」的夏 trad 照部族画）"""
+    return kind in ("tribe", "waste", "misc", "trad")
 
 
 def blended(col, mode, kind):

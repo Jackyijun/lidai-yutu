@@ -14,8 +14,9 @@ v1：每卷一份 JSON（build/v1/<短名>.json），字段与写法各卷统一
 
 v1 是从各卷第 1 段的产物派生出来的交换格式，不是手写的源文件。
 
-旧格式有两套（战国式：春秋、战国；唐宋系：其余七卷），v1 只有一种「点 → 单位 → 政权」的分层写法（2026-11-20 起）。
-战国式的旧格式里没有分区用的归属点，转换时取两卷共用的 content/seeds.txt，奉周与否取 DATA.alleg（春秋）。
+旧格式有两套（战国式：史前、夏商西周、春秋、战国；唐宋系：其余各卷），v1 只有一种「点 → 单位 → 政权」的分层写法（2026-11-20 起）。
+战国式的旧格式里没有分区用的归属点，转换时取各卷的 content/seeds.txt（春秋、战国两卷共用一份；夏商西周卷另读史前、春秋两卷的，见 seeds_txt），
+奉周与否取 DATA.alleg（春秋、夏商西周），共主是谁取 DATA.overlord（夏商西周：商、周随年代换；没写的卷一律是周）。
 """
 import json
 from pathlib import Path
@@ -160,7 +161,7 @@ def item_to_v1(it, clock, slug):
         else:                            # 两晋、隋唐的为都年段带小数（年中迁都），元明卷的整数年第 1 段换成「年 + 0.999」：换算后另存原值
             out["spans"] = [[round(a * 12, 3), round(b * 12, 3)] for a, b in it["yrs"]]
             out["_yrs"] = it["yrs"]
-    if "y0" in it and ("y1" in it or it.get("c") in ("capital", "people", "region", "jun")):
+    if "y0" in it and ("y1" in it or it.get("c") in ("capital", "people", "region", "jun", "arch")):
         out["t"], out["t1"] = clock.span(it["y0"], it.get("y1", it["y0"]))
         if "y1" not in it:
             out["t1"] = None
@@ -205,7 +206,7 @@ def item_from_v1(o, clock, slug):
             if "m1" in tf:
                 it["m1"] = t1 % 12 + 1
     if "y0" in tf:
-        if "y1" in tf or it.get("c") in ("capital", "people", "region", "jun"):
+        if "y1" in tf or it.get("c") in ("capital", "people", "region", "jun", "arch"):
             a, b = clock.span_back([o["t"], o["t1"] if o["t1"] is not None else o["t"] + 11])
             it["y0"] = a
             if "y1" in tf:
@@ -245,15 +246,89 @@ def _order(d, ref):
 # ---------------------------------------------------------------- 节点
 
 def seeds_txt(slug):
-    """春秋、战国两卷共用的归属点 content/seeds.txt：[(名称, 经, 纬, [(起年, 归属键或 None)], 退出年或 None, 加入年或 None)]。
+    """战国式各卷（春秋、战国共用一份，史前、夏商西周各一份）的归属点 content/seeds.txt：[(名称, 经, 纬, [(起年, 归属键或 None)], 退出年或 None, 加入年或 None)]。
     写法见文件开头：「名称 经度 纬度 初始归属 [年份归属 …] [^年份] [~年份]」，· 为不属任何诸侯国，
-    ^年份 起才参与分区，~年份 起不再参与分区"""
-    out = []
+    ^年份 起才参与分区，~年份 起不再参与分区。
+    era.toml [reads] points（夏商西周卷）：读邻卷的点，如 [{ era = "shiqian", to = -2070 }, { era = "chunqiu", from = -772, since = -1038 }]：
+      to 卷的点只参与到那一年（此后退出）；from 卷的点从 since 那一年起参与（不写 since 取 from），from 那一年起照邻卷原样。
+      本卷 seeds.txt 里「@名称 初始归属 [年份归属 …] [^年份]」一行改写 from 卷那个点在 from 那一年以前的归属
+      （^年份：那一年起才参与，须不早于 since）；没改写的点在 from 以前取它在邻卷的初始归属。
+      本卷的点夹在中间：参与的年份一律夹进 to 之后、from 之前（^、~ 只能再往里收）。
+      to、from 各最多一项；不支持链式读取（邻卷自己的 @ 行、[reads] points 不再往下读）。
+    次序：to 卷的点、本卷的点、from 卷的点；名称不许重复"""
+    own, ov = _seeds_file(slug, overrides=True)
+    rd = []
+    p = ROOT / "eras" / slug / "era.toml"
+    if p.exists():
+        import tomllib
+        rd = tomllib.loads(p.read_text(encoding="utf8")).get("reads", {}).get("points", [])
+    if not rd:
+        if ov:
+            raise ValueError(f"{slug} seeds.txt：有 @ 改写行，era.toml [reads] 却没有 points")
+        return own
+    head, tail, lo, hi = [], [], None, None
+    used = set()
+    w = f"{slug} era.toml [reads] points"
+    for r in rd:
+        bad = set(r) - {"era", "to", "from", "since"}
+        if bad or len({"to", "from"} & set(r)) != 1 or ("since" in r and "from" not in r):
+            raise ValueError(f"{w}：每项写 era 与 to（或 from，可加 since），不认得 {'、'.join(sorted(bad)) or '这种组合'}")
+        if not all(isinstance(r[k], int) for k in ("to", "from", "since") if k in r):
+            raise ValueError(f"{w}：年份要写成整数")
+        if ("to" in r and lo is not None) or ("from" in r and hi is not None):
+            raise ValueError(f"{w}：to、from 各只能写一项")
+        pts = _seeds_file(r["era"])
+        if "to" in r:
+            lo = r["to"]
+            head += [(n, a, b, tl, lo + 1 if e is None else min(e, lo + 1), s) for n, a, b, tl, e, s in pts]
+        elif "from" in r:
+            hi = r["from"]
+            since = r.get("since", hi)
+            if since > hi:
+                raise ValueError(f"{slug} era.toml [reads] points：{r['era']} 的 since 不能晚于 from")
+            for n, a, b, tl, e, s in pts:
+                st = since if s is None else max(s, since)
+                if n in ov:
+                    otl, ost = ov[n]
+                    used.add(n)
+                    if ost is not None and not since <= ost <= hi:
+                        raise ValueError(f"{slug} seeds.txt：@{n} 的 ^{ost} 要在 [reads] 的 since {since} 与 from {hi} 之间")
+                    if any(t >= hi for t, _ in otl[1:]):
+                        raise ValueError(f"{slug} seeds.txt：@{n} 只改写 {hi} 年以前的归属，不能写 {hi} 年及以后的")
+                    at_hi = None
+                    for t, o in tl:
+                        if hi >= t:
+                            at_hi = o
+                    tl = [x for x in otl if x[0] < hi] + [(hi, at_hi)] + [x for x in tl if x[0] > hi]
+                    st = max(st, ost) if ost is not None else st
+                tail.append((n, a, b, tl, e, st))
+    if lo is not None and hi is not None and not lo < min(r.get("since", hi) for r in rd if "from" in r):
+        raise ValueError(f"{w}：to 的年份要早于 since、from")
+    if set(ov) - used:
+        raise ValueError(f"{slug} seeds.txt：这些 @ 改写行在 [reads] points 的 from 卷里找不到：{'、'.join(sorted(set(ov) - used))}")
+    mid = [(n, a, b, tl, e if hi is None else (hi if e is None else min(e, hi)), s if lo is None else (lo + 1 if s is None else max(s, lo + 1)))
+           for n, a, b, tl, e, s in own]
+    out = head + mid + tail
+    names = [x[0] for x in out]
+    if len(set(names)) != len(names):
+        dup = sorted({n for n in names if names.count(n) > 1})
+        raise ValueError(f"{slug}：归属点重名（本卷内、本卷与 [reads] points 读的邻卷、或两个邻卷之间）：{'、'.join(dup[:20])}")
+    return out
+
+
+def _seeds_file(slug, overrides=False):
+    out, ov = [], {}
     for line in (ROOT / "eras" / slug / "content" / "seeds.txt").read_text(encoding="utf8").splitlines():
         line = line.strip()
         if not line or line.startswith("#"):
             continue
         t = line.split()
+        if t[0].startswith("@"):                   # 改写邻卷的点（见 seeds_txt）：@名称 初始归属 [年份归属 …] [^年份]
+            if not overrides:
+                raise ValueError(f"{slug} seeds.txt：{t[0]} 只能写在读邻卷点的卷里（被读的卷不能再写 @ 行：不支持链式读取）")
+            if len(t) < 2:
+                raise ValueError(f"{slug} seeds.txt：{t[0]} 没写归属")
+            t = [t[0][1:], "0", "0"] + t[1:]
         tl = [(-10 ** 9, None if t[3] == "·" else t[3])]
         end = start = None
         for tok in t[4:]:
@@ -271,16 +346,41 @@ def seeds_txt(slug):
             tl.append((int(tok[:i]), None if tok[i:] == "·" else tok[i:]))
         if start is not None and end is not None and start >= end:
             raise ValueError(f"{slug} seeds.txt：{t[0]} 的 ^{start} 不早于 ~{end}，这个点永远不参与分区")
+        if line.startswith("@"):
+            if end is not None:
+                raise ValueError(f"{slug} seeds.txt：@{t[0]} 不能写 ~年份（邻卷的点在衔接年以后照原样）")
+            if t[0] in ov:
+                raise ValueError(f"{slug} seeds.txt：@{t[0]} 写了两遍")
+            ov[t[0]] = (tl, start)
+            continue
         out.append((t[0], float(t[1]), float(t[2]), tl, end, start))
-    return out
+    return (out, ov) if overrides else out
 
 
-def node_a_to_v1(sn, pool, keys, ix, seeds, alleg, kinds):
+SOFT_KINDS = ("tribe", "culture", "trad")     # 不算共主下属的单位：部族、考古学文化、文献所载（夏）
+
+
+def overlord_at(overlord, y):
+    """共主：DATA.overlord（夏商西周卷：[[起年, 共主键或 None], …]）推到 y 年；没写的卷（春秋）一律是「周」"""
+    if overlord is None:
+        return "周"
+    o = None
+    for y0, k in overlord:
+        if y >= y0:
+            o = k
+    return o
+
+
+def node_a_to_v1(sn, pool, keys, ix, seeds, alleg, kinds, overlord=None):
     """战国式节点 → v1 分层写法。单位是诸侯国（polities 的序号）；各点归属按 seeds.txt 推到本节点的年份；
-    春秋的政权层是共主：奉周的诸侯归「周」（DATA.alleg，缺省奉周；部族与周自己不算），周天下外缘就是政权「周」的疆域 pu"""
+    春秋的政权层是共主：奉周的诸侯归「周」（DATA.alleg，缺省奉周；部族与周自己不算），周天下外缘就是政权「周」的疆域 pu。
+    夏商西周卷的共主随年代换（DATA.overlord：商、周；夏的节点没有共主），年号写在节点的 era、erae"""
     y = sn["y"]
     n = {"t": year_end(y), "tp": "y", "title": sn["t"], "desc": sn["d"], "short": sn["sh"],
          "en": {"title": sn["te"], "desc": sn["de"], "short": sn["she"]}}
+    if "era" in sn:
+        n["era"] = sn["era"]
+        n["en"]["era"] = sn["erae"]
     n["u"] = {str(ix[k]): pool.add(v) for k, v in sn.get("s", {}).items()}     # source.json 里没有几何，由引擎补上
     n["ul"] = {str(ix[k]): v for k, v in sn.get("l", {}).items()}
     n["pu"], n["pul"] = {}, {}
@@ -292,25 +392,29 @@ def node_a_to_v1(sn, pool, keys, ix, seeds, alleg, kinds):
         for t0, k in tl:
             if y >= t0:
                 o = k
+        if o is not None and o not in ix and (end is None or y < end) and (start is None or y >= start):
+            raise ValueError(f"节点 {y}：归属点的归属「{o}」不是本卷的单位（features.py 的 STATES；读邻卷的点时，邻卷改了初始归属要在本卷补上）")
         u = ix.get(o, -1) if o is not None else -1
         own.append(u)
         if u >= 0 and (end is None or y < end) and (start is None or y >= start):
             live.add(u)
     pol = {}
+    ov = overlord_at(overlord, y)
     for u in sorted(live):
         k, p = keys[u], u
-        if alleg is not None and k != "周" and kinds.get(k) != "tribe":
+        if alleg is not None and ov is not None and k != ov and kinds.get(k) not in SOFT_KINDS:
             st = "f"
             for y0, s_, *_ in alleg.get(k, []):
                 if y >= y0:
                     st = s_
             if st == "f":
-                p = ix["周"]
+                p = ix[ov]
         pol[str(u)] = p
     n["pol"], n["own"] = pol, own
     if "lab" in sn:
         n["lab"] = {str(ix[k]): v for k, v in sn["lab"].items()}
-        n["en"]["lab"] = {str(ix[k]): v for k, v in sn["labe"].items()}
+        if "labe" in sn:                           # 预览（--draft）缺译时没有 labe：不写，页面退回单位名
+            n["en"]["lab"] = {str(ix[k]): v for k, v in sn["labe"].items()}
     n["ext"] = {"j": sn.get("j", {})}    # 秦郡界：旧格式每个节点都有（春秋卷一律是空的），由引擎的细分块 zp 补上
     return n
 
@@ -324,6 +428,8 @@ def node_a_from_v1(n, pool, keys, zhou):
     sn = {"y": (n["t"] - 11) // 12, "t": n["title"], "d": n["desc"],
           "s": order({u: pool[i] for u, i in n["u"].items()}), "l": order(n["ul"]),
           "sh": n["short"], "te": n["en"]["title"], "she": n["en"]["short"], "de": n["en"]["desc"]}
+    if "era" in n:
+        sn["era"], sn["erae"] = n["era"], n["en"]["era"]
     sn.update(n.get("ext", {}))
     if zhou is not None:
         g = n["pu"].get(zhou, n["u"].get(zhou))
@@ -428,7 +534,7 @@ def to_v1(slug, G, D, inline=None):
         form = "y"
         seeds, keys = seeds_txt(slug), list(D["states"])
         ix = {k: i for i, k in enumerate(keys)}
-        nodes = [node_a_to_v1(sn, pool, keys, ix, seeds, D.get("alleg"), D.get("kinds", {})) for sn in G["snaps"]]
+        nodes = [node_a_to_v1(sn, pool, keys, ix, seeds, D.get("alleg"), D.get("kinds", {}), D.get("overlord")) for sn in G["snaps"]]
     else:
         if inline is None:
             z0 = next((v for sn in G["snaps"] for v in sn.get("z", {}).values()), 0)   # source.json 都不带疆域：缺省按几何池
@@ -501,7 +607,7 @@ def to_v1(slug, G, D, inline=None):
     else:
         first_t = first
     ext = {}
-    for k in ("alleg", "playms", "p0"):                # 灭国表不经 v1：页面直接读 content/falls.tsv
+    for k in ("alleg", "overlord", "playms", "p0"):                # 灭国表不经 v1：页面直接读 content/falls.tsv
         if k in D:
             ext[k] = D[k]
     if "zhoue" in G:
@@ -535,7 +641,7 @@ def from_v1(b):
         G["zhoue"] = b["ext"]["zhoue"]
     if fam == "A":
         keys = [p["key"] for p in b["polities"]]
-        zhou = str(keys.index("周")) if "alleg" in b["ext"] else None
+        zhou = str(keys.index("周")) if "alleg" in b["ext"] and "overlord" not in b["ext"] else None   # 周天下外缘 w 只有春秋卷
         G["snaps"] = [node_a_from_v1(n, pool, keys, zhou) for n in b["nodes"]]
     else:
         G["snaps"] = [node_from_v1(n, form, pool, inline, clock.monthly) for n in b["nodes"]]
@@ -588,7 +694,7 @@ def from_v1(b):
             seeds.append(s)
         D["seeds"] = seeds
         D["items"] = [item_from_v1(o, clock, slug) for o in b["items"]]
-    for k in ("alleg", "playms", "p0"):                # 灭国表不经 v1：页面直接读 content/falls.tsv
+    for k in ("alleg", "overlord", "playms", "p0"):                # 灭国表不经 v1：页面直接读 content/falls.tsv
         if k in b["ext"]:
             D[k] = b["ext"][k]
     if "en" in b["ext"]:

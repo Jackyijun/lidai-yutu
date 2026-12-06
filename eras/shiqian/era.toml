@@ -145,6 +145,8 @@ legsub = [["本期文化", "Cultures"], ["本期文化", "Cultures"]]
 closed = ["pref", "people", "other", "range", "pass"]
 # 「政权」的说法：顶栏计数 [中, 英单数, 英复数]、索引分组
 pol_word = ["种文化", "culture", "cultures"]
+# 顶栏计数照计的淡画种类（考古学文化）
+count_soft = ["culture"]
 pol_group = ["考古学文化", "Archaeological cultures"]
 # 重要遗址：1.8 倍起画点、3.4 倍起标名（照春秋卷名城）
 pref_zoom = [1.8, 3.4]

@@ -28,8 +28,8 @@ import legacy
 ROOT = Path(__file__).resolve().parents[2]
 GLOBAL = ROOT / "global"
 REVIEW = GLOBAL / "review"
-ERAS = ["shiqian", "chunqiu", "zhanguo", "qinhan", "hanmosanguo", "liangjin-nanbeichao", "suitang", "tangsong", "songyuan", "yuanming", "qing", "minguo-xinzhongguo"]
-ERA_ZH = {"shiqian": "史前", "chunqiu": "春秋", "zhanguo": "战国", "qinhan": "秦汉", "hanmosanguo": "汉末", "liangjin-nanbeichao": "两晋",
+ERAS = ["shiqian", "xiashang-xizhou", "chunqiu", "zhanguo", "qinhan", "hanmosanguo", "liangjin-nanbeichao", "suitang", "tangsong", "songyuan", "yuanming", "qing", "minguo-xinzhongguo"]
+ERA_ZH = {"shiqian": "史前", "xiashang-xizhou": "夏商西周", "chunqiu": "春秋", "zhanguo": "战国", "qinhan": "秦汉", "hanmosanguo": "汉末", "liangjin-nanbeichao": "两晋",
           "suitang": "隋唐", "tangsong": "唐宋", "songyuan": "宋元", "yuanming": "元明", "qing": "清", "minguo-xinzhongguo": "民国"}
 
 
@@ -891,7 +891,7 @@ def build_physical(B, dec):
 
 # ---------------------------------------------------------------- 衔接
 
-JUNCTIONS = [("chunqiu", "zhanguo"), ("zhanguo", "qinhan"), ("qinhan", "hanmosanguo"), ("hanmosanguo", "liangjin-nanbeichao"),
+JUNCTIONS = [("shiqian", "xiashang-xizhou"), ("xiashang-xizhou", "chunqiu"), ("chunqiu", "zhanguo"), ("zhanguo", "qinhan"), ("qinhan", "hanmosanguo"), ("hanmosanguo", "liangjin-nanbeichao"),
              ("liangjin-nanbeichao", "suitang"), ("suitang", "tangsong"), ("tangsong", "songyuan"),
              ("songyuan", "yuanming"), ("yuanming", "qing"), ("qing", "minguo-xinzhongguo")]
 

@@ -1,0 +1,218 @@
+# 夏商西周卷：卷的基本信息。统一前端、总页时间轴和全局表都从这里读。
+# 字段说明见 core/v1/FORMAT.md「era.toml」一节。写法照春秋卷（点 → 单位 → 政权）：夏画成「文献所载」的单位，夏时期其余地方画考古学文化；
+# 商画王畿与方国，西周画王畿、封国与戎狄；另有一层「考古学文化」的虚线圈（content/features.py 的 ARCH）。
+
+slug = "xiashang-xizhou"
+volume = 0                  # 卷次：第 3 批上首页时全部卷次按年代重排一次（本卷为卷二），此前暂记 0
+title = "夏商西周形势图"
+title_en = "Xia, Shang and Western Zhou"
+short = "夏商西周"         # 总页与时间轴上的短名
+short_en = "Xia–Shang–W. Zhou"
+
+years = [-2070, -772]         # 起止年（含），公元前记负数；前841 以前都是约数（据夏商周断代工程）
+time = "year"             # 节点的时间精度：year 按年，month 按月
+first = -1038                # 打开页面时停在哪一年的节点
+nodes = 25                 # 节点数（构建时核对）
+
+[coloring]                  # 着色切换：同春秋卷
+modes = [{ label = "诸侯", key = "st" }, { label = "共主", key = "gz" }]
+default = "诸侯"
+
+[layers]                    # 本卷用到的条目类别及条数（核对用）
+capital = 86
+river = 51
+city = 40
+people = 35
+range = 24
+arch = 20
+culture = 21
+battle = 16
+
+[projection]                # 投影：各卷统一，参数以 core/geo/config.toml 为准
+kind = "albers"
+parallels = [25, 47]
+origin_lat = 35
+central_lon = 105
+seam = -30                  # 接缝经度，小于它的经度加 360°
+legacy = [35, 105]          # 新卷没有旧版页面，照统一投影写
+
+[junction.next]
+era = "chunqiu"
+at = "-772"
+note = "共用节点：前772 年的归属点、归属、别名、斜线与文字照春秋卷开篇节点"
+
+[reads]                       # 第 1 段读别的卷（《规范-数据与构建》第一节）：根 run.py 据此排构建顺序、连带重跑
+eras = ["shiqian", "chunqiu"] # 史前卷的点与约前2070 节点；春秋卷的点（前1038 起）、山脉水系几何与前772 节点
+rerun = true                  # 两卷重建时，本卷第 1 段跟着重跑
+physical = "chunqiu"          # 山脉、水系照搬春秋卷：全局山川表取 ID、今名、英文时不算本卷的票（core/v1/registry.py 的 PHYS_COPY）
+# 归属点（core/v1/legacy.seeds_txt）：史前卷的点只参与到约前2070；春秋卷的点前1038 起参与，前772 起照春秋卷原样，
+# 此前的归属由本卷 content/seeds.txt 的「@点名」行改写；本卷自己的点在约前2069—前773 之间
+points = [{ era = "shiqian", to = -2070 }, { era = "chunqiu", from = -772, since = -1038 }]
+
+[engine]                    # 统一疆域引擎（core/engine/）
+outer = "reach"             # 按可达代价定外缘：夏、商的单位是遗址、都邑周围的一片，远处留白
+reach = 45                  # 夏各节点的可达代价（约 290 km 平地，同史前卷；各卷缺省 130）：考古学文化是遗址周围的一片
+geometry = "engine"         # 页面疆域由统一引擎出：eras/xiashang-xizhou/engine.json（构建时重算，入库）
+box = [97.0, 128.5, 18.0, 44.5]   # 推算范围 [西, 东, 南, 北]，同春秋、战国两卷
+simplify = 0.25             # 覆盖简化容差（格，约 1.8 km）
+labels = "zhanguo"          # 单位注记照春秋卷的写法：陆上最大的一块另加飞地，最多 3 处
+
+[[engine.pass]]             # 商（约前1600 起）：王畿与方国画成都邑、据点周围的一片，可达代价再收一些（约 245 km 平地），周边留白
+from = "-1600.01"
+reach = 38
+
+[[engine.pass]]             # 前1038（营建成周·大封诸侯）起用春秋卷的点，外缘照春秋卷由不属任何一方的点（·）定：可达代价放宽到缺省
+from = "-1038.01"
+reach = 130
+
+[legacy]                    # 新卷没有旧版
+new_url = "https://jackyijun.github.io/lidai-yutu/xiashang-xizhou/"
+
+[web]                       # 新页面（core/web/template.html）各卷不同的文字与开关，说明见 core/web/README.md
+# 时间单位：year 年
+time = "year"
+# 此年以前的年份都写成约数（「约前1300」「c. 1300 BC」；共和元年前841 起为确数）
+approx_before = -841
+# 旧版页面记界面语言用的键（新卷没有旧版，照写一个不会撞的键）
+lang_key = "xiashang-xizhou-lang"
+# 标签页标题 [中, 英]
+doc_title = ["夏商西周形势图", "Xia, Shang and Western Zhou, c. 2070–772 BC"]
+# 顶栏标题
+h1 = ["夏商西周形势图", "Xia, Shang and Western Zhou"]
+# 顶栏副题
+sub = ["约前2070 — 前772 · 禹立夏至西周之末 · 古今地名对照", "c. 2070–772 BC · from Yu to the end of Western Zhou · historical and modern place names"]
+# 地图的无障碍名称
+map_label = ["夏商西周形势图", "Map of Xia, Shang and Western Zhou"]
+# 视野：[代号, 中文名, 英文名, [西, 东, 南, 北]]，第一项为默认
+fits = [
+  ["all", "全域", "All", [100.5, 124.5, 26.5, 43.0]],
+  ["zy", "中原", "Central Plains", [110.0, 118.0, 32.5, 37.2]],
+  ["gz", "关中·晋南", "Guanzhong & S. Shanxi", [105.5, 113.5, 33.3, 37.8]],
+  ["hd", "海岱", "Haidai", [114.5, 122.8, 33.0, 38.3]],
+  ["jh", "江汉·江淮", "Jiang–Han & Jiang–Huai", [109.0, 120.0, 28.5, 34.0]],
+  ["hb", "北方", "North", [106.5, 123.5, 36.5, 43.5]],
+]
+# 打开页面时的视野
+fit0 = "all"
+# 打开页面时的着色：zhen = 诸侯（各国本色），pol = 共主（服属商、周的方国与诸侯并入共主，加斜线）
+cmode = "zhen"
+# 图例里的图层开关：[代号, 中文名, 英文名]，按显示次序
+layers = [
+  ["terr", "疆域", "Territory"],
+  ["relief", "地形", "Relief"],
+  ["arch", "考古学文化", "Archaeological cultures"],
+  ["capital", "都城", "Capitals"],
+  ["battle", "本期战役", "Battles"],
+  ["pref", "遗址·城邑", "Sites and towns"],
+  ["event", "事件·铜器·文献", "Events · bronzes · texts"],
+  ["range", "山脉", "Mountains"],
+  ["river", "水系", "Rivers and lakes"],
+  ["people", "周边诸族", "Neighbouring peoples"],
+  ["prov", "今省界", "Mod. provinces"],
+]
+# 图例的斜线说明
+key2 = ["服属：奉商、周王为共主的方国与诸侯", "Acknowledges Shang or Zhou: states that accept the Shang or Zhou king as suzerain"]
+# 图例是否列「行军路线」
+key_route = false
+# 图例脚注 [中, 英]
+foot = ["前841 以前的年代都是约数，商代后期与西周的王年据夏商周断代工程，夏与商代前期按考古分期放置。夏画成「文献所载」（淡色虚线）：《史记》等书记载禹建立夏朝，夏商周断代工程推定夏始年约前2070；国内多数学者认为二里头遗址是夏代中晚期都城，遗址至今未出土文字；夏时期其余地方画考古学文化（虚线范围）。商、西周的疆域据谭其骧《中国历史地图集》第一册、甲骨与金文地理研究大意推定，方国地望多有争议，取一说的在说明里注明；春秋时才见于记载的淮水小国（江、黄、蓼、六、群舒、巢、钟离等），西周文献与金文里这一带只称「淮夷」「南淮夷」，本图西周段并入淮夷，汝颍之间的胡、沈、顿留白，前772 照春秋卷画出；边界都是示意。「考古学文化」图层只画分布的虚线圈与名称，西周起只留文献里没有名称的周边文化。「共主」着色：奉商、周王为共主的方国与诸侯同用共主之色加斜线，敌对或自立者用本色。战役、事件只显示本期（上一节点之后至本节点）。", "Dates before 841 BC are approximate; the reign years of the later Shang and Western Zhou kings follow the Xia–Shang–Zhou Chronology Project, while Xia and early Shang snapshots are placed by archaeological phase. Xia is drawn as \"recorded in texts\" (pale, dashed): the Shiji and other texts record that Yu founded the Xia dynasty, and the Xia–Shang–Zhou Chronology Project dates its start to around 2070 BC; most scholars in China regard the Erlitou site as a Xia capital of the middle and late periods, though no writing has yet been found there. Elsewhere in the Xia period, archaeological cultures are shown (dashed areas). Shang and Western Zhou territories are broadly reconstructed from vol. 1 of Tan Qixiang's Historical Atlas of China and studies of oracle-bone and bronze-inscription geography; the locations of many polities are disputed, and where one view is followed the notes say so. The small states of the Huai valley that first appear in the Spring and Autumn records (Jiang, Huang, Liao, Lu (六), the Shu states, Chao, Zhongli and others) are known in Western Zhou texts and bronze inscriptions only as the \"Huai Yi\" or \"Southern Huai Yi\": in Western Zhou this map includes them in the Huai Yi and leaves Hu, Shen and Dun between the Ru and Ying rivers blank, drawing the states as in the Spring and Autumn volume from 772 BC. All boundaries are schematic. The \"Archaeological cultures\" layer draws only dashed outlines and names; from Western Zhou on it keeps only peripheral cultures that have no name in the texts. In Suzerain colouring, polities that accept the Shang or Zhou king as suzerain share his colour, hatched; enemies and independent polities keep their own colour. Battles and events are shown for the current period only (after the previous snapshot, up to this one)."]
+# 索引图高度（宽 140）
+inset_h = 112
+# 索引图范围 [西, 东, 南, 北]
+inset_box = [97, 129, 20, 45.5]
+# 经纬网：[经线起, 止, 纬度起, 止, 步长, 纬线起, 止, 经度起, 止, 步长]
+grat = [95, 130, 18, 46, 1, 20, 45, 95, 130, 1]
+# 斜线单位当藩属另画细虚线轮廓与国名
+vassal = true
+# 斜线画法：pol 只在政权（共主）着色下画
+hatch = "pol"
+# 旧版链接的着色代号：st 诸侯、gz 共主
+cm_alias = { st = "zhen", gz = "pol" }
+# 诸侯着色下各国一律按政权画
+zhen_flat = true
+# 诸侯着色下，图例列各国
+legend_units = true
+# 斜线单位在国的说明里的种类标签与「共主」的说法
+vassal_tag = ["国", "State"]
+overlord_word = ["共主", "Suzerain:"]
+# 共主着色的说法：[王畿, 服属（{o} 为共主）, 自立]；共主随年代换
+alleg_words = [["王畿", "royal domain"], ["奉{o}", "acknowledges {o}"], ["自立", "independent"]]
+overlord_names = { "商" = ["商", "Shang"], "周" = ["周", "Zhou"] }
+# 顶栏计数里二级单位的说法 [中, 英单数, 英复数]（{o} 为当时的共主）
+count_zhen = ["国奉{o}", "state acknowledges {o}", "states acknowledge {o}"]
+# 政权说明里「领 N 处」的说法
+holds = ["领 {n} 处遗址、城邑", "site or town", "sites and towns"]
+# 所领地点一行的标题
+holds_label = ["遗址·城邑", "Holds"]
+# 不属任何政权的地点
+unowned = ["本图未画出所属", "not assigned on this map"]
+# 诸族年代：[起界, 起界文字, 止界, 止界文字, 「约」放最前]
+people = [-2070, ["夏以前", "before the Xia"], -772, ["春秋以后", "after the Spring and Autumn period began"], true]
+# 运河开凿年份（本卷没有运河）
+canal = [-9999, false, false]
+# 播放每节点毫秒数
+play_ms = 2400
+# 时间轴刻度：前841 以前是约年，圆点画成点线
+era_cls = [["y", "<", -841, "era-y"]]
+# 图例政权一栏的小标题：[诸侯着色, 共主着色]
+legsub = [["本期列国", "States"], ["本期政权（按共主）", "States (by suzerain)"]]
+# 索引里默认收起的组
+closed = ["pref", "people", "other", "range", "arch"]
+# 「政权」的说法：顶栏计数 [中, 英单数, 英复数]、索引分组
+pol_word = ["国", "state", "states"]
+pol_group = ["列国", "States"]
+# 顶栏计数照计的淡画种类：夏（文献所载）算一国；部族与考古学文化不计
+count_soft = ["trad"]
+# 考古层的索引分组名
+arch_group = ["考古学文化", "Archaeological cultures"]
+# 遗址与城邑：1.8 倍起画点、3.4 倍起标名
+pref_zoom = [1.8, 3.4]
+# 都城一组的名称；国的信息里「都 某地」与城邑的「某都」
+cap_group = ["都城", "Capitals"]
+seat_word = ["都", "capital:", "capital of"]
+# 索引分组名与对照表的类别
+pref_group = ["遗址·城邑", "Sites and towns"]
+pref_sub = ["古名 → 今地", "historical → modern"]
+town_group = ["", ""]
+pref_kind = ["遗址·城邑", "Site or town"]
+town_kind = ["", ""]
+other_group = ["其他时期的国与文化", "States and cultures of other periods"]
+zhen_group = ["", ""]
+vassal_group = ["服属商、周者", "Acknowledging Shang or Zhou"]
+event_group = ["事件 · 铜器 · 文献", "Events, bronzes & texts"]
+road_group = ["", ""]
+# 英文检索框提示
+q_en = "Search names"
+# 英文对照表、年表导语里的年代说明
+date_note_en = "Years are BC; dates before 841 BC are approximate."
+# 对照表导语（{n} 为节点数）
+table_intro = ["<p>地图所标全部条目，一名一行。遗址、城邑的「归属沿革」取自地图上 {n} 个时间节点，连续相同的归属合并显示。经纬度取今日遗址或所在城市，可在任何地图应用中直接定位；山脉、河流给出注记点。点击任一行回到地图并定位。</p>", "<p>Every entry on the map, one name per row. The allegiance of sites and towns is taken from the map’s {n} snapshots, with consecutive identical entries merged. Coordinates are those of today’s site or town and can be found in any map app; mountains and rivers give their label point. Click a row to return to the map and locate it.</p><p>{date_note}</p>"]
+# 年表导语
+chron_intro = ["<p>把地图上的战役、迁都、铜器铭文与文献所记的事件按时间排成一条线，与地图上的 {n} 个时间节点并列；前841 以前的年代都是约数。灰底为地图节点；点击任一事件，地图会跳到该事件之后最近的节点并定位。</p>", "<p>Battles, capital moves, bronze inscriptions and events recorded in the texts, in order of time, together with the map’s {n} snapshots; dates before 841 BC are approximate. Grey rows are map snapshots; click any event to jump to the nearest snapshot after it and locate it on the map.</p><p>{date_note}</p>"]
+# 年表里都城一行的写法与收哪些年份 [起, 止, 起是否不含]
+cap_text = "{old}为{st}都"
+chron_cap = [false, false, true]
+# 修长城进年表（本卷没有）
+road_chron = false
+
+[web.kind_txt]  # 单位种类的称呼
+state = ["国", "State"]
+zhen = ["服属者", "Acknowledges suzerain"]
+trad = ["文献所载", "Recorded in texts"]
+culture = ["考古学文化", "Archaeological culture"]
+tribe = ["部族", "Tribe"]
+
+[web.cm]  # 着色按钮：zhen 名称与提示、pol 提示（pol 按钮名照模板写「政权」，本卷另写「共主」）
+zhen = ["诸侯", "States"]
+pol = ["共主", "Suzerain"]
+zhen_title = ["按诸侯着色：各国本色", "Colour by state: each state in its own colour"]
+pol_title = ["按共主着色：奉商、周王为共主的方国与诸侯同用共主之色", "Colour by suzerain: polities that accept the Shang or Zhou king as suzerain share his colour"]
+
+[web.catname]  # 对照表的类别名
+capital = ["都城", "Capital"]
+battle = ["战役", "Battle"]
+event = ["事件", "Event"]
+range = ["山脉", "Mountains"]
+river = ["水系", "Water"]
+people = ["诸族", "People"]
+arch = ["考古学文化", "Archaeological culture"]

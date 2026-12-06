@@ -9,7 +9,7 @@
 
 注记中英两套都画：<g class="t-lab zh"> 用中文名，<g class="t-lab en"> 用该图数据里的英文名
 （依次取当年别名 labe、地图短名 se、全称 ne，去掉括注；--flat 依次取 labe、ne），
-中文注记取当年别名 lab 或单位名（去括注）；单位种类为 tribe 的部族、culture 的考古学文化（史前卷）画淡色虚线。
+中文注记取当年别名 lab 或单位名（去括注）；单位种类为 tribe 的部族、culture 的考古学文化（史前卷）、trad 的「文献所载」（夏商西周卷的夏）画淡色虚线。
 节点若带 kd（本节点改单位种类，如两晋图的高句丽 313 年起由部族改按政权画）、
 col（本节点覆盖单位的浅、深两色），按节点所记的画。
 由总览页按当前语言显示其一。英文按估算字宽避让，长名在空格处折两行，放不下就不标。
@@ -372,7 +372,7 @@ def flat_model(mid, src, data, sn, view):
         var = f"--{mid}-{u}"
         d = rings_d(view, rings)
         if not d: continue
-        tribe = units[u]["kind"] in ("tribe", "culture") or units[u].get("k") == "义渠"     # 义渠：缩略图向来画作部族（图里按国画）
+        tribe = units[u]["kind"] in ("tribe", "culture", "trad") or units[u].get("k") == "义渠"     # 义渠：缩略图向来画作部族（图里按国画）
         terr += terr_path(d, var, tribe=tribe)
         light.append(f"{var}:{lc[k]}"); dark.append(f"{var}:{dc[k]}")
         anc = max(sn.get("lz", {}).get(k, []), key=lambda a: a[2], default=None)
@@ -406,7 +406,7 @@ def layered_model(mid, src, data, sn, view, mode):
         if mode != "zhen" and p in multi: continue
         d = rings_d(view, rings)
         if d:
-            terr += terr_path(d, f"--{mid}-{u}", tribe=kind(u) in ("tribe", "culture"), sub=p != u)
+            terr += terr_path(d, f"--{mid}-{u}", tribe=kind(u) in ("tribe", "culture", "trad"), sub=p != u)
             used.add(u)
     if mode != "zhen":
         for k, rings in sn["p"].items():
@@ -418,7 +418,7 @@ def layered_model(mid, src, data, sn, view, mode):
         if pol.get(p, p) != p and p not in multi: continue
         key = str(p)
         rings = sn["p"].get(key) if p in multi else sn["z"].get(key)
-        if rings and kind(p) not in ("tribe", "culture"):
+        if rings and kind(p) not in ("tribe", "culture", "trad"):
             d = rings_d(view, rings, .5)
             if d: outl += f'<path class="t-polb{" strong" if p in multi else ""}" d="{d}"/>'
         anc = sn["lp"].get(key) if p in multi else sn["lz"].get(key)

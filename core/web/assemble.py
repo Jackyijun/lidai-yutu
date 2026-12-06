@@ -198,7 +198,11 @@ def render(slug, b):
         gids, alias = tokens(b)
     for sn in G["snaps"]:
         sn.pop("zn", None)                          # 汉末：各点的州块只给统一引擎分块用，页面不用
-    F = falls.load(slug, D["units"], web_config(slug).get("time", "year"))   # 灭国表 content/falls.tsv（core/web/falls.py）
+    W = web_config(slug)
+    ov = {k for _, k in D.get("overlord", []) if k}   # 共主随年代换的卷（夏商西周）：页面文字里的 {o} 要有每个共主的中英文名
+    if ov - set(W.get("overlord_names", {})):
+        sys.exit(f"eras/{slug}/era.toml [web] overlord_names 缺这些共主的 [中, 英] 名字：{'、'.join(sorted(ov - set(W.get('overlord_names', {}))))}")
+    F = falls.load(slug, D["units"], W.get("time", "year"))   # 灭国表 content/falls.tsv（core/web/falls.py）
     if F:
         D["falls"] = F
     t = web_template(slug)

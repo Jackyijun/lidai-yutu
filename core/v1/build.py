@@ -108,6 +108,7 @@ GLOBAL_INPUTS = ("decisions.toml", "corrections.toml", "palette.toml", "junction
 
 def input_files(slug):
     """本卷 v1 所依据的入库文件（相对仓库根）：本卷的 source.json、engine.json、era.toml、short.tsv、content/seeds.txt（有才算），
+    era.toml [reads] points 所读邻卷的 content/seeds.txt，
     以本卷之外一卷为准的衔接节点所照搬的那一卷的 source.json、engine.json、era.toml，页面上照某一卷改画的山川所取的那一卷的
     source.json，global/ 的人工决定、改正、配色、衔接与全局表，大漠、沙地，以及生成 v1 的代码（core/v1/*.py、core/engine/data.py）。
     条目文字、灭国表、页面设置、页面代码、晕渲与全球底图由 --check 直接比页面查得出，不在这里；底图（geodata/ne 等）同 engine.json
@@ -117,6 +118,8 @@ def input_files(slug):
     for j in load_toml(GLOBAL / "junctions.toml").get("junction", []):
         if j.get("kind") == "shared" and slug in (j["from"], j["to"]) and j.get("owner") != slug:
             out += e(j["owner"])
+    for r in load_toml(ROOT / "eras" / slug / "era.toml").get("reads", {}).get("points", []):   # 读邻卷的归属点（夏商西周卷）
+        out.append(f"eras/{r['era']}/content/seeds.txt")
     dec = load_toml(GLOBAL / "decisions.toml")
     for pf in dec.get("physical", {}).get("prefer", {}).values():    # 页面上照某一卷改画的山川：线取那一卷的 source.json
         if pf.get("page") and f"eras/{pf['era']}/source.json" not in out:

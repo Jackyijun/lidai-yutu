@@ -7,6 +7,7 @@
   诸侯国、戎狄部族        → 单位 units（kind state / tribe），政权层取 v1 节点的 pol（春秋：奉周的诸侯归「周」）
   名城要邑、一般城邑条目  → 州府 seeds（t = z / t），各节点的归属 own 按条目的归属变化 tl 推到节点年份
   事件·变法（culture）    → 事件 event
+  考古学文化圈（arch）    → 原样保留（夏商西周卷的考古层：虚线圈与名称，年段内显示）
   长城、驰道直道          → 线状地物 road（sub = wall / road），长城的废弃年记 gone
   水系里的运河            → 运河 canal
   秦郡（jun）、秦郡界 j   → 原样保留，统一模板另画（有数据就画）
@@ -118,8 +119,8 @@ def layered(b):
             o["y"] = it["y"]
             if c == "culture":
                 o["c"] = "event"
-        elif c == "people":
-            o["y0"], o["y1"] = it["y0"], it["y1"]
+        elif c in ("people", "arch"):
+            o["y0"], o["y1"] = it["y0"], it["y1"]        # arch：考古学文化圈（夏商西周卷），geo 是手绘的范围点列、lon/lat 是注记点
         elif c == "jun":
             o["y0"] = it["y0"]
             o["tl"] = parse_tl(it["tl"]) if it.get("tl") else []
@@ -159,12 +160,13 @@ def layered(b):
         idx = lambda d: {str(ix[k]): v for k, v in d.items()}
         lz = {str(ix[k]): [[lo, la, a * 0.0025, r] for lo, la, a, r in v] for k, v in s0["l"].items()}   # 面积：0.05° 格数 → 平方度
         pol = {u: int(p) for u, p in n["pol"].items()}
-        sn = {"y": y, "t": s0["t"], "d": s0["d"], "te": s0["te"], "de": s0["de"], "era": "", "erae": "",
+        sn = {"y": y, "t": s0["t"], "d": s0["d"], "te": s0["te"], "de": s0["de"], "era": s0.get("era", ""), "erae": s0.get("erae", ""),
               "z": idx(s0["s"]), "lz": lz, "p": {}, "lp": {}, "pol": pol, "seat": {},
               "own": [ix.get(owner_at(tl, y), -1) if owner_at(tl, y) is not None else -1 for tl in seed_tl],
               "lab": idx(s0.get("lab", {})), "labe": idx(s0.get("labe", {}))}
-        if "周" in ix and str(ix["周"]) not in sn["lab"] and units[ix["周"]]["n"] != "周":
-            sn["lab"][str(ix["周"])] = "周"           # 王畿在图上只标「周」（战国式页面的写法）
+        for ov in ["周"] + [k for _, k in D0.get("overlord", []) if k and k != "周"]:   # 共主（夏商西周卷另有商）
+            if ov in ix and str(ix[ov]) not in sn["lab"] and units[ix[ov]]["n"] != ov:
+                sn["lab"][str(ix[ov])] = ov          # 王畿在图上只标「周」「商」（战国式页面的写法）
         multi = {p for u, p in pol.items() if int(u) != p}
         for p in multi:                                   # 奉周的诸侯并入「周」：周天下外缘就是政权「周」的疆域
             sp = str(p)
@@ -186,7 +188,7 @@ def layered(b):
         o.pop("tl", None)
 
     D = {"units": units, "seeds": seeds, "items": out}
-    for k in ("alleg", "p0"):
+    for k in ("alleg", "overlord", "p0"):
         if k in D0:
             D[k] = D0[k]
 
