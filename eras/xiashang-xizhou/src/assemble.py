@@ -1,7 +1,7 @@
 """把 build/geo.json 与 content/ 的条目（连同 content/en/ 的英文）汇编成本卷的 source.json（单仓第 1 段的产物）。
 
   python src/assemble.py           严格：英文有缺译或过期就停下
-  python src/assemble.py --draft   允许缺译（临时显示中文）与过期
+  python src/assemble.py --draft   允许缺译（留空，不填中文）与过期
 
 source.json 是旧版页面里内嵌的 GEO、DATA，不含疆域与配色：疆域由统一疆域引擎推算（本卷的 engine.json），
 颜色由单仓的 global/palette.toml 定，新页面由单仓 core/web/ 生成（架构整理第三批起本卷不再出页面）。

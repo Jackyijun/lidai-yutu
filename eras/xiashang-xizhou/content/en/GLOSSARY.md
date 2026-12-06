@@ -9,7 +9,7 @@
 - 外服、内服 the outer zone、the inner zone；侯、伯 hou and bo lords；服属 acknowledges（共主着色的说法，同春秋卷的「奉周」）。
 - 东夷 the Eastern Yi，淮夷 the Huai Yi，南淮夷 the Southern Huai Yi，蓝夷 the Lan Yi，犬戎 the Quanrong（又称昆夷 Kunyi、畎夷 Quanyi），玁狁 the Xianyun，西戎 the Western Rong，姜氏之戎 the Jiang Rong，某某之戎 the Rong of X（燕京之戎 the Rong of Yanjing），荆蛮 the Jing Man，楚荆 Chu-Jing，濮 the Pu。
 - 有扈氏、有穷氏这类「有某氏」作 the Youhu、the Youqiong（连写，不译「氏」）。
-- 同音字加注汉字以区别：邘 Yu (邘)、盂 Yu (盂)、禹（禹鼎的禹）Yu (禹)、益 Yi (益)、耆 Qi (耆)、懿王 King Yi (懿)、夷王 King Yi (夷)、姞姓 Ji (姞) surname、己姓 Ji (己) surname、韦 Wei (韦)、顾 Gu (顾)、微 Wei (微)、卢 Lu (卢)、髳 Mao (髳)、氐 Di (氐)（与戎狄的狄 Di 区别）、鬶 gui (鬶)（与簋 gui 区别）。
+- 同音字加注汉字以区别：邘 Yu (邘)、盂 Yu (盂)、禹（禹鼎的禹）Yu (禹)、益 Yi (益)、耆 Qi (耆)、懿王 King Yi (懿)、夷王 King Yi (夷)、姞姓 Ji (姞) surname、己姓 Ji (己) surname、韦 Wei (韦)、顾 Gu (顾)、微 Wei (微)、卢 Lu (卢)、髳 Mao (髳)、氐 Di (氐)（与戎狄的狄 Di 区别）、鬶 gui (鬶)（与簋 gui 区别）；本卷新写的说明里，六 Lu (六)（与鲁 Lu 区别）、杞 Qi (杞)（与齐 Qi 区别）、鄫 Zeng (鄫)（与曾 Zeng 区别）也括注（照搬春秋卷的地图注记与说明不改）。
 - 姓作 surname（同春秋卷：Si surname、Zi surname），氏作 lineage（墨胎氏 Moyi lineage）。后羿 Hou Yi（同后稷 Hou Ji）。荒服 the wild zone (huangfu)，与商的外服 the outer zone 区别。人鬲 renli (人鬲)。
 
 ## 二、人物与王年

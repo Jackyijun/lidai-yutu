@@ -2,7 +2,7 @@
 
   python run.py              底图缺失则下载 → 底图与点要素归属（build/geo.json）→ 汇编 source.json
   python run.py --html       跳过底图与归属，只重新汇编（只改了 content/features.py 里的文字或英文译文时用）
-  python run.py --draft      英文有缺译时也照样汇编（缺译处临时显示中文），只供预览
+  python run.py --draft      英文有缺译时也照样汇编（缺译处留空，不填中文），只供预览
 
 疆域由统一疆域引擎推算（单仓根目录 python run.py xiashang-xizhou），本卷不再自己算疆域、出页面（2026-11 架构整理第三批起）。
 """

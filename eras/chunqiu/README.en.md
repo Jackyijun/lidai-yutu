@@ -6,6 +6,8 @@ An interactive historical map of the Spring and Autumn period (770–476 BC): th
 
 The map runs straight into the [Warring States map](https://jackyijun.github.io/zhanguo-map/): the two share the same ownership points and the same travel-cost grid, so the last node here (476 BC) and the first Warring States node (475 BC) have pixel-identical territories and colours.
 
+It is preceded by the [Xia, Shang and Western Zhou map](https://jackyijun.github.io/lidai-yutu/xiashang-xizhou/) (compiled in December 2026, Volume II): that map reads this map's ownership points (`content/seeds.txt`) from 1038 BC, and the two share the 772 BC node, with this map authoritative; the junction matches unit by unit.
+
 ---
 
 ## 1. Just open it
@@ -142,13 +144,14 @@ Examples:
 许叶 113.52 33.58 申 -688楚 -576许 -533楚 -529许 -524楚 -506许 -390楚 ~-350
 ```
 
-### 4. Continuity with the Warring States map
+### 4. Continuity with the Warring States and Xia–Shang–Western Zhou maps
 
 - `content/seeds.txt` is identical in both volumes; the unified engine computes both volumes' territories from the same ownership points, cost grid and computed area (in the old build the geometry and barrier weights of the mountains and hand-drawn boundary rivers also had to match, checked by `COST_SHA`).
 - No line changes owner in 475 BC, so this map's 476 BC node and the Warring States map's 475 BC node use the same points, the same grid and the same ownership: their territory polygons and label positions are byte-for-byte identical.
 - States on both maps (28 of them, including Qin, Chu, Qi, Jin, Zheng, Wu and Yue) have the same key and the same colour: colours are set by global polity ID in the monorepo's `global/palette.toml`.
 - The continuity applies to States colouring. Suzerain colouring exists only on this map, not on the Warring States map.
 - When you change `seeds.txt` or the mountains and boundary rivers on one map, make the same change on the other and rebuild both.
+- The Xia, Shang and Western Zhou map reads the points in this map's `seeds.txt` (they take part from 1038 BC, and their owners before 772 BC are rewritten by the `@name` lines at the end of its own `seeds.txt`), and copies this map's mountains, rivers, states and capitals; this map is authoritative for the 772 BC node. Rebuilding this map in the monorepo re-runs that map's first stage too (`[reads] rerun` in that map's `era.toml`). Renaming or removing a point that one of its `@` lines names makes that map's first stage stop with an error.
 
 ### 5. What is in `features.py`
 

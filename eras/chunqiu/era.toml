@@ -1,8 +1,8 @@
-# 第一卷 春秋：卷的基本信息。统一前端、总页时间轴和全局表都从这里读。
+# 第三卷 春秋：卷的基本信息。统一前端、总页时间轴和全局表都从这里读。
 # 字段说明见 core/v1/FORMAT.md「era.toml」一节。
 
 slug = "chunqiu"
-volume = 1
+volume = 3
 title = "春秋列国形势图"
 title_en = "The Spring and Autumn Period"
 short = "春秋"            # 总页与时间轴上的短名
