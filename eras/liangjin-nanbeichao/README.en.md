@@ -54,7 +54,7 @@ eras/liangjin-nanbeichao/
 ├── README.md           description (Chinese)
 ├── README.en.md        description (English), matching README.md section by section
 ├── content/            historical data (hand-written)
-│   ├── seeds.py        560 allegiance points: 192 commandery/county seats and 133 towns (shown), 235 helper points used only for partitioning; with modern locations and name histories
+│   ├── seeds.py        560 allegiance points: 193 commandery/county seats and 133 towns (shown), 234 helper points used only for partitioning; with modern locations and name histories
 │   ├── groups.py       point groups (#关中 Guanzhong, #河西 Hexi, #淮南 Huainan …) used when writing snapshots
 │   ├── units.py        186 units: 101 states, 44 regional commands, 41 tribes; names, notes
 │   ├── snaps.py        how snapshots are written, and their collection; the snapshots themselves are in the four files below

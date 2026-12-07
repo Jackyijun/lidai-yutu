@@ -23,12 +23,20 @@
 - 条目名作「地名 (某某 legend)」：涿鹿（黄帝传说）Zhuolu (Yellow Emperor legend)；涂山 Mount Tu；姜水 the Jiang River。
 - 书名：《史记·五帝本纪》Shiji, Basic Annals of the Five Emperors；《国语·晋语四》Guoyu, Discourses of Jin, part 4；《左传·昭公十七年》Zuozhuan, Duke Zhao, 17th year；《战国策·魏策一》Zhanguo ce, Strategies of Wei, part 1；《帝王世纪》Diwang shiji；古本《竹书纪年》the old text of the Bamboo Annals；《汉书·地理志》the Hanshu treatise on geography。
 - 「一说」作 (one view)，同各卷。
+- 帝喾 Di Ku，伏羲 Fuxi，女娲 Nüwa，神农 Shennong，燧人 Suiren，契 Xie；亳 Bo；三皇五帝 the Three Sovereigns and Five Emperors；传说地望 legendary places（不写 seats）。书名：《括地志》Kuodi zhi；《书序》的伪孔传 the pseudo-Kong commentary on the Preface to the Documents（《书序》同夏商西周卷）。
 
 ## 四、年代
 
 - 阳翟 Yangzhai（同汉末、战国卷）。
 - 全卷年份都是约数：c. 2300 BC，起止 c. 3300–2300 BC（en dash）；页面上的年份由模板按 `[web] approx_before` 自动加「c.」，条目里的年代文字照写 c.。
 
-## 五、维护
+## 五、年表里的考古时代（小修第 6 批）
+
+- 旧石器时代 Palaeolithic，早、中、晚期 Lower, Middle, Upper Palaeolithic；中石器时代 Mesolithic；新石器时代 Neolithic，早、中、晚期 Early, Middle, Late Neolithic；铜石并用时代 Chalcolithic；青铜时代 Bronze Age。广义、狭义的龙山时代 the Longshan period in the broad / narrow sense。直立人 Homo erectus，早期智人 archaic Homo sapiens，晚期智人 modern humans。
+- 类别字：考古时代 Archaeological age，分期 Stage，传说 Legend。
+- 年份栏：距今的写 c. 2 million–10,000 years ago、c. 15,000–10,000 years ago（「c.」后用不换行空格，百万写 million）；公元前的照第四节。正文里的「距今约 N 年」照第二节作 about N years ago。
+- 「中原」作 the Central Plains（复数，同全卷）；界面上的「年表」作 the Timeline（视图按钮的名字），不写 chronology。
+
+## 六、维护
 
 同春秋卷：译文在 `content/en/`，每条英文登记所据中文的指纹（`zh.lock.json`），改了中文须补改英文后 `python tools/i18n.py lock`。

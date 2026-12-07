@@ -305,6 +305,7 @@
 {"id":"瓦西特","n":"瓦西特","names":["瓦西特"],"mod":"伊拉克库特西北","lon":46.3,"lat":32.18,"eras":["songyuan","yuanming","qing"],"refs":["qing:瓦西特","songyuan:瓦西特","yuanming:瓦西特"],"en":"Wasit"}
 {"id":"戈里斯","n":"戈里斯","names":["戈里斯"],"mod":"亚美尼亚戈里斯（赞格祖尔）","lon":46.34,"lat":39.51,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:戈里斯","qing:戈里斯"],"en":"Goris"}
 {"id":"甘贾","n":"甘贾","names":["伊丽莎白波尔","基洛瓦巴德","甘贾","甘贾（阿兰）"],"mod":"阿塞拜疆占贾","lon":46.36,"lat":40.68,"eras":["songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:甘贾","qing:甘贾","songyuan:甘贾","yuanming:甘贾"],"en":"Ganja"}
+{"id":"苏格舒尤赫","n":"苏格舒尤赫","names":["苏格舒尤赫"],"mod":"伊拉克济加尔苏格舒尤赫","lon":46.47,"lat":30.89,"eras":["qing"],"refs":["qing:苏格舒尤赫"]}
 {"id":"德拉伊耶","n":"德拉伊耶","names":["德拉伊耶"],"mod":"沙特利雅得德拉伊耶","lon":46.57,"lat":24.73,"eras":["qing"],"refs":["qing:i:357","qing:德拉伊耶"],"en":"Diriyah"}
 {"id":"利雅得","n":"利雅得","names":["利雅得"],"mod":"沙特利雅得","lon":46.72,"lat":24.71,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:i:378","minguo-xinzhongguo:利雅得","qing:i:358","qing:利雅得"],"en":"Riyadh"}
 {"id":"舒沙","n":"舒沙","names":["舒沙"],"mod":"阿塞拜疆舒沙（卡拉巴赫）","lon":46.75,"lat":39.76,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:舒沙","qing:舒沙"],"en":"Shusha"}
@@ -318,7 +319,7 @@
 {"id":"米桑","n":"米桑","names":["米桑"],"mod":"伊拉克米桑省底格里斯河东岸","lon":47.25,"lat":31.7,"eras":["yuanming","qing"],"refs":["qing:米桑","yuanming:米桑"]}
 {"id":"德赫洛兰","n":"德赫洛兰","names":["德赫洛兰"],"mod":"伊朗伊拉姆省德赫洛兰","lon":47.27,"lat":32.69,"eras":["yuanming","qing"],"refs":["qing:德赫洛兰","yuanming:德赫洛兰"]}
 {"id":"巴士拉","n":"巴士拉","names":["巴士拉"],"mod":"伊拉克巴士拉","lon":47.78,"lat":30.51,"eras":["songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:巴士拉","qing:巴士拉","songyuan:巴士拉","yuanming:巴士拉"],"en":"Basra"}
-{"id":"科威特","n":"科威特","names":["科威特"],"mod":"科威特","lon":47.98,"lat":29.37,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:科威特","qing:科威特"],"en":"Kuwait"}
+{"id":"科威特","n":"科威特","names":["古赖因","科威特"],"mod":"科威特","lon":47.98,"lat":29.37,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:科威特","qing:古赖因","qing:科威特"],"en":"Kuwait"}
 {"id":"撒克辛","n":"撒克辛","names":["撒克辛","阿斯特拉罕"],"mod":"伏尔加河三角洲","lon":48.0,"lat":46.3,"eras":["songyuan","yuanming"],"refs":["songyuan:撒克辛","yuanming:撒克辛"],"en":"Saqsin"}
 {"id":"哈只塔儿罕","n":"哈只塔儿罕","names":["哈只塔儿罕"],"mod":"俄罗斯阿斯特拉罕","lon":48.03,"lat":46.35,"eras":["yuanming"],"refs":["yuanming:i:428"],"en":"Hajji Tarkhan"}
 {"id":"霍韦宅","n":"霍韦宅","names":["霍韦宅"],"mod":"伊朗胡齐斯坦霍韦宅","lon":48.07,"lat":31.46,"eras":["yuanming","qing"],"refs":["qing:霍韦宅","yuanming:霍韦宅"]}

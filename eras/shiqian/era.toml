@@ -22,7 +22,7 @@ capital = 12
 river = 51
 range = 24
 pass = 10
-people = 8
+people = 9
 culture = 6
 
 [projection]                # 投影：各卷统一，参数以 core/geo/config.toml 为准
@@ -107,7 +107,7 @@ pbs = ["event", ["本期事件", "Events"]]
 # 图例是否列「行军路线」
 key_route = false
 # 图例脚注 [中, 英]
-foot = ["文化分布据中国社会科学院考古研究所《中国考古学·新石器时代卷》、谭其骧《中国历史地图集》第一册原始社会遗址图与各遗址发掘报告大意推定，由统一疆域引擎按遗址推算，仅为示意；虚线范围为考古学文化，不是政权。年代都是约数，「距今」换算公元前取到百年；分期采用中华文明探源工程的古国时代三阶段。传说地望只在龙山时代的节点出现，与遗址的对应都是一说；三皇是神话人物，本图不标。旧石器时代遗址不随节点变化。事件只显示本期（上一节点之后至本节点）。", "The distribution of cultures is broadly inferred from Chinese Archaeology: The Neolithic (Institute of Archaeology, CASS), the prehistoric site maps in vol. 1 of Tan Qixiang's Historical Atlas of China and the excavation reports of individual sites, and computed from the sites by the unified territory engine; it is schematic only. Dashed areas are archaeological cultures, not states. All dates are approximate, with \"years ago\" converted to BC and rounded to the century; the periodisation follows the Chinese Civilization Origin Project's three stages of the age of early states. Legendary places appear only in the Longshan-period snapshots, and any identification with a site is only one view; the Three Sovereigns are mythical and not shown. Palaeolithic sites do not change between snapshots. Events are shown for the current period only (after the previous snapshot, up to this one)."]
+foot = ["文化分布据中国社会科学院考古研究所《中国考古学·新石器时代卷》、谭其骧《中国历史地图集》第一册原始社会遗址图与各遗址发掘报告大意推定，由统一疆域引擎按遗址推算，仅为示意；虚线范围为考古学文化，不是政权。年代都是约数，「距今」换算公元前取到百年；分期采用中华文明探源工程的古国时代三阶段。传说地望只在约前2500 年起（狭义的龙山时代）的节点出现，与遗址的对应都是一说；伏羲、女娲等更早的神话人物不标（见年表「三皇五帝」条）。旧石器时代遗址不随节点变化。本图约前3500—前2070 年，属新石器时代晚期与其后约前3000 年起的广义龙山时代，龙山时代一说称铜石并用时代；各时代的年代见年表。事件只显示本期（上一节点之后至本节点）。", "The distribution of cultures is broadly inferred from Chinese Archaeology: The Neolithic (Institute of Archaeology, CASS), the prehistoric site maps in vol. 1 of Tan Qixiang's Historical Atlas of China and the excavation reports of individual sites, and computed from the sites by the unified territory engine; it is schematic only. Dashed areas are archaeological cultures, not states. All dates are approximate, with \"years ago\" converted to BC and rounded to the century; the periodisation follows the Chinese Civilization Origin Project's three stages of the age of early states. Legendary places appear only in the snapshots from c. 2500 BC on (the Longshan period in the narrow sense), and any identification with a site is only one view; earlier mythical figures such as Fuxi and Nüwa are not shown (see \"Three Sovereigns and Five Emperors\" in the Timeline). Palaeolithic sites do not change between snapshots. The map covers c. 3500–2070 BC: the Late Neolithic and the Longshan period in the broad sense that follows it from c. 3000 BC, which by one view is called the Chalcolithic. For the dates of each age, see the Timeline. Events are shown for the current period only (after the previous snapshot, up to this one)."]
 # 索引图高度（宽 140）
 inset_h = 100
 # 索引图范围 [西, 东, 南, 北]
@@ -129,10 +129,14 @@ unowned = ["本图未画出所属文化", "no culture shown"]
 # 遗址提示框「某年 属 某文化」的「属」[中, 英]（缺省 属 / under，本卷英文作 within）
 own_word = ["属", "within"]
 # 传说地望：不写年代，写这一句；索引分组名
-people_txt = ["传说，本图只在龙山时代的节点标出", "Legendary; shown only in the Longshan-period snapshots"]
+people_txt = ["传说，本图只在约前2500 年起的节点标出", "Legendary; shown only from the c. 2500 BC snapshot on"]
 people_group = ["传说地望", "Legendary places"]
 # 关隘一组的名称（本卷借用关隘的菱形记号画旧石器时代遗址）
 pass_group = ["旧石器遗址", "Palaeolithic sites"]
+# 旧石器遗址一组组名下的说明
+pass_cap = ["旧石器时代，约 200 万—1 万年前；遗址不随节点变化，各时期的年代见年表。", "Palaeolithic: about 2 million to 10,000 years ago. The sites do not change between snapshots; for the dates of each stage, see the Timeline."]
+# 传说地望画成星形记号（--c-legend），星画在文化名之上，注记排在当期都邑与大河的注记之后、一般遗址之前（Jack 2026-12-06 定，免得全图上河、济水、渭水放不下）；索引同色
+people_star = true
 # 运河开凿年份（本卷没有运河）
 canal = [-9999, false, false]
 # 播放每节点毫秒数
@@ -167,11 +171,11 @@ road_group = ["", ""]
 # 英文检索框提示
 q_en = "Search names"
 # 英文对照表、年表导语里的年代说明
-date_note_en = "All dates are approximate and BC."
+date_note_en = "All dates are approximate; years are BC unless given as \"years ago\"."
 # 对照表导语（{n} 为节点数）
 table_intro = ["<p>地图所标全部条目，一名一行。遗址的「所属文化」取自地图上 {n} 个时间节点，连续相同的合并显示。经纬度取今日遗址所在，可在任何地图应用中直接定位；山脉、河流给出注记点。点击任一行回到地图并定位。</p>", "<p>Every entry on the map, one name per row. The culture of each site is taken from the map’s {n} snapshots, with consecutive identical entries merged. Coordinates are those of the site today and can be found in any map app; mountains and rivers give their label point. Click a row to return to the map and locate it.</p><p>{date_note}</p>"]
 # 年表导语
-chron_intro = ["<p>把地图上的城址始建、工程与都邑性遗址按时间排成一条线，与地图上的 {n} 个时间节点并列；年代都是约数。灰底为地图节点；点击任一事件，地图会跳到该事件之后最近的节点并定位。</p>", "<p>Walled towns founded, works and major centres on the map, in order of time, together with the map’s {n} snapshots. Grey rows are map snapshots; click any event to jump to the nearest snapshot after it and locate it on the map.</p><p>{date_note}</p>"]
+chron_intro = ["<p>把地图上的城址始建、工程与都邑性遗址按时间排成一条线，与地图上的 {n} 个时间节点并列；年代都是约数。各考古时代的条目写大致年代，早于地图的排在最前，其余按年代插入。灰底为地图节点；点击任一事件，地图会跳到该事件之后最近的节点并定位。</p>", "<p>Walled towns founded, works and major centres on the map, in order of time, together with the map’s {n} snapshots. The archaeological ages, with their approximate dates, are listed at the start or where they fall in time. Grey rows are map snapshots; click any event to jump to the nearest snapshot after it and locate it on the map.</p><p>{date_note}</p>"]
 # 年表里都邑性遗址一行的写法（{st} 文化名，{old} 遗址名）；事件一行的类别
 cap_text = "{old}兴起（{st}）"
 event_kd = ["事件", "Event"]
@@ -179,6 +183,9 @@ event_kd = ["事件", "Event"]
 chron_cap = [false, false, true]
 # 修长城、驰道进年表（本卷没有）
 road_chron = false
+
+[web.sym]  # 图例图标：传说地望用星形
+people = "<path d=\"M7 1.6L8.3 5.2L12 5.3L9.1 7.6L10.1 11.2L7 9.1L3.9 11.2L4.9 7.6L2 5.3L5.7 5.2Z\" fill=\"var(--c-legend)\"/>"
 
 [web.kind_txt]  # 单位种类的称呼
 state = ["文化", "Culture"]
@@ -203,3 +210,112 @@ people = ["传说地望", "Legendary place"]
 of = ["为中心", "Centre of"]
 now = ["时为中心", "a centre at this date"]
 kd = ["都邑", "Major centre · {st}"]
+
+# 年表里的考古时代与传说（模板 buildChron）：按年代插入，同年的排在事件之前、按此次序；y、go 与节点同一时间单位（本卷为公元年）；
+# sub 为分期（缩进）；go 为点了跳到的年代（不写则不跳）；href、link 为链到别卷；年代依据见 README「资料与可靠程度」
+[[web.ages]]
+y = -2000000
+yt = ["约200万—1万年前", "c. 2 million–10,000 years ago"]
+t = ["旧石器时代", "Palaeolithic"]
+kd = ["考古时代", "Archaeological age"]
+col = "#8E8571"
+p = ["以打制石器为标志。蓝田上陈（约 212 万年前）是中国已知最早的人类活动遗迹之一。早、中、晚三期大致对应直立人、早期智人、晚期智人，分界各说不一。本图标出的十处遗址不随节点变化。", "Marked by chipped stone tools. Shangchen at Lantian (about 2.12 million years ago) is among the earliest known traces of human activity in China. The Lower, Middle and Upper Palaeolithic correspond roughly to Homo erectus, archaic Homo sapiens and modern humans; views differ on where the boundaries fall. The ten sites on this map do not change between snapshots."]
+
+[[web.ages]]
+y = -2000000
+sub = true
+yt = ["约200万—25万年前", "c. 2 million–250,000 years ago"]
+t = ["旧石器时代早期", "Lower Palaeolithic"]
+kd = ["分期", "Stage"]
+col = "#8E8571"
+p = ["直立人阶段：元谋人（约 170 万年前）、蓝田公王岭（约 163 万年前）、北京人（周口店第 1 地点，下部堆积约 77 万年前）。", "The Homo erectus stage: Yuanmou Man (about 1.7 million years ago), Gongwangling at Lantian (about 1.63 million years ago) and Peking Man (Zhoukoudian Locality 1, lower deposits about 770,000 years ago)."]
+
+[[web.ages]]
+y = -250000
+sub = true
+yt = ["约25万—5万年前", "c. 250,000–50,000 years ago"]
+t = ["旧石器时代中期", "Middle Palaeolithic"]
+kd = ["分期", "Stage"]
+col = "#8E8571"
+p = ["早期智人阶段：大荔人、金牛山人、许家窑人、丁村人、许昌人（灵井）。", "The archaic Homo sapiens stage: Dali Man, Jinniushan Man, Xujiayao Man, Dingcun Man and Xuchang Man (Lingjing)."]
+
+[[web.ages]]
+y = -50000
+sub = true
+yt = ["约5万—1万年前", "c. 50,000–10,000 years ago"]
+t = ["旧石器时代晚期", "Upper Palaeolithic"]
+kd = ["分期", "Stage"]
+col = "#8E8571"
+p = ["晚期智人阶段：水洞沟（约 4 万—3 万年前）、山顶洞人（距今三万多年）。后段细石器流行，江西万年仙人洞、湖南道县玉蟾岩已出现陶器。", "The modern human stage: Shuidonggou (about 40,000–30,000 years ago) and Upper Cave Man (more than 30,000 years ago). In the later part of the period microliths become widespread, and pottery already appears at Xianrendong in Wannian, Jiangxi, and Yuchanyan in Dao County, Hunan."]
+
+[[web.ages]]
+y = -13000
+yt = ["约1.5万—1万年前", "c. 15,000–10,000 years ago"]
+t = ["中石器时代（有争议）", "Mesolithic (disputed)"]
+kd = ["考古时代 · 一说", "Archaeological age · one view"]
+col = "#A69D88"
+p = ["欧洲在旧、新石器时代之间有中石器时代；中国是否有单独的中石器时代，学界有争议，多称旧石器向新石器的过渡阶段：细石器流行，陶器与局部磨光的石器已经出现。旧、新石器时代的分界各说不一，约在距今 1.2 万—1 万年之间。", "In Europe a Mesolithic is recognised between the Palaeolithic and the Neolithic; whether China had a separate Mesolithic is disputed, and most scholars speak instead of a transitional stage from the Palaeolithic to the Neolithic, when microliths were widespread and pottery and partly ground stone tools had already appeared. Views differ on where the Palaeolithic ends and the Neolithic begins, somewhere between about 12,000 and 10,000 years ago."]
+
+[[web.ages]]
+y = -10000
+yt = ["约前10000—前2000", "c. 10,000–2000 BC"]
+t = ["新石器时代", "Neolithic"]
+kd = ["考古时代", "Archaeological age"]
+col = "#7E8F5A"
+p = ["以磨制石器、陶器与农业定居为标志。这里照严文明分早、中、晚三期；其后约前3000—前2000 年的广义龙山时代另有铜石并用时代一说。中原约前2000 年前后出现青铜冶铸，二里头文化时期（约前1800 年起）进入青铜时代，各地早晚不一。", "Marked by ground stone tools, pottery and settled farming. The early, middle and late stages here follow Yan Wenming; the Longshan period in the broad sense that comes after them (c. 3000–2000 BC) is by one view called the Chalcolithic. Bronze casting appears in the Central Plains around 2000 BC, and the Bronze Age begins there with the Erlitou culture (from c. 1800 BC); the timing varied from region to region."]
+
+[[web.ages]]
+y = -10000
+sub = true
+yt = ["约前10000—前7000", "c. 10,000–7000 BC"]
+t = ["新石器时代早期", "Early Neolithic"]
+kd = ["分期", "Stage"]
+col = "#7E8F5A"
+p = ["已有少量陶器，开始栽培稻、粟，生计仍以采集狩猎为主：上山、南庄头、东胡林等。", "There is already a little pottery, and rice and millet begin to be cultivated, but people still live mainly by hunting and gathering. Examples include Shangshan, Nanzhuangtou and Donghulin."]
+
+[[web.ages]]
+y = -7000
+sub = true
+yt = ["约前7000—前5000", "c. 7000–5000 BC"]
+t = ["新石器时代中期", "Middle Neolithic"]
+kd = ["分期", "Stage"]
+col = "#7E8F5A"
+p = ["农业村落普遍出现，北方种粟、黍，南方种稻：裴李岗、贾湖、磁山、兴隆洼、彭头山、跨湖桥等。", "Farming villages become widespread, with millet grown in the north and rice in the south. Examples include Peiligang, Jiahu, Cishan, Xinglongwa, Pengtoushan and Kuahuqiao."]
+
+[[web.ages]]
+y = -5000
+sub = true
+go = -3500
+yt = ["约前5000—前3000", "c. 5000–3000 BC"]
+t = ["新石器时代晚期", "Late Neolithic"]
+kd = ["分期", "Stage"]
+col = "#7E8F5A"
+p = ["仰韶、大汶口、红山、大溪、崧泽等文化大发展，出现中心聚落与高等级大墓。本图从约前3500 年的节点开始。", "The Yangshao, Dawenkou, Hongshan, Daxi, Songze and other cultures flourish, and central settlements and large high-status tombs appear. This map begins with the snapshot of c. 3500 BC."]
+
+[[web.ages]]
+y = -3000
+go = -3000
+yt = ["约前3000—前2000", "c. 3000–2000 BC"]
+t = ["铜石并用时代（一说）", "Chalcolithic (one view)"]
+kd = ["考古时代 · 一说", "Archaeological age · one view"]
+col = "#B07A4A"
+p = ["严文明主张把约前3000—前2000 年的广义龙山时代列为铜石并用时代：各地已零星出现红铜、青铜小件（如甘肃东乡林家青铜刀，约前3000 年），但铜器很少，生产仍以石器为主。也有学者认为中国没有经历欧洲、西亚意义上的铜石并用时代。约前2500 年起各地进入狭义的龙山时代，图上的传说地望从这时起标出。", "Yan Wenming proposed classing the Longshan period in the broad sense (c. 3000–2000 BC) as Chalcolithic: small objects of copper and bronze appear here and there (such as the bronze knife from Linjia, Dongxiang, Gansu, c. 3000 BC), but metal is rare and tools are still mostly of stone. Other scholars hold that China never had a Chalcolithic in the European or West Asian sense. From c. 2500 BC the regions enter the Longshan period in the narrow sense, from which the map marks the legendary places."]
+
+[[web.ages]]
+y = -2600
+go = -2500
+yt = ["传说", "Legend"]
+t = ["三皇五帝", "Three Sovereigns and Five Emperors"]
+kd = ["传说", "Legend"]
+col = "var(--c-legend)"
+p = ["三皇是神话人物，诸书所列不一（伏羲、女娲、神农；燧人、伏羲、神农；伏羲、神农、黄帝），本图不标伏羲、女娲、燧人等。五帝据《史记·五帝本纪》是黄帝、颛顼、帝喾、尧、舜，没有可靠的年代；学界常拿五帝传说与仰韶晚期至龙山时代对照（一说）。黄帝是五帝之首，炎帝后世多与神农合为一人；本图按五帝传说，在约前2500 年起的节点标出黄帝、炎帝、颛顼、帝喾、尧、舜、禹的传说地望。", "The Three Sovereigns are mythical, and the texts list them differently (Fuxi, Nüwa and Shennong; Suiren, Fuxi and Shennong; Fuxi, Shennong and the Yellow Emperor); Fuxi, Nüwa, Suiren and the like are not shown. The Five Emperors, according to the Basic Annals of the Five Emperors in the Shiji, are the Yellow Emperor, Zhuanxu, Di Ku, Yao and Shun, and have no reliable dates; scholars often correlate these legends with the late Yangshao and Longshan periods (one view). The Yellow Emperor heads the Five Emperors, and later tradition often merged the Yan Emperor with Shennong; following the Five Emperors legends, the snapshots from c. 2500 BC on mark the legendary places associated with the Yellow Emperor, the Yan Emperor, Zhuanxu, Di Ku, Yao, Shun and Yu."]
+
+[[web.ages]]
+y = -1800
+yt = ["约前1800 起", "from c. 1800 BC"]
+t = ["青铜时代（中原）", "Bronze Age (Central Plains)"]
+kd = ["考古时代", "Archaeological age"]
+col = "#4F8A80"
+href = "https://jackyijun.github.io/lidai-yutu/xiashang-xizhou/"
+link = ["接夏商西周卷 →", "Continued in the Xia, Shang and Western Zhou map →"]
+p = ["中原的青铜冶铸约前2000 年前后出现于龙山时代末期；约前1800 年二里头文化兴起，一般以此为青铜时代的开端，约前1700 年前后青铜冶铸迅速兴盛。", "Bronze casting appears in the Central Plains at the very end of the Longshan period, around 2000 BC; the rise of the Erlitou culture around 1800 BC is generally taken as the start of the Bronze Age, and bronze casting develops rapidly from around 1700 BC."]
