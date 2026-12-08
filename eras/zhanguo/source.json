@@ -503,7 +503,7 @@
 {"c":"town","old":"乌伤","mod":"浙江义乌","lon":120.07,"lat":29.3,"note":"","tl":"-9999:;-500:越;-306:;-222:秦","i":287,"eold":"Wushang","emod":"Yiwu, Zhejiang"},
 {"c":"town","old":"鸠兹","mod":"安徽芜湖东","lon":118.38,"lat":31.33,"note":"","tl":"-9999:;-584:吴;-473:楚;-222:秦","i":288,"eold":"Jiuzi","emod":"E of Wuhu, Anhui"},
 {"c":"town","old":"番","mod":"江西鄱阳","lon":116.7,"lat":29.0,"note":"楚国东南境（番君）。","tl":"-9999:;-540:楚;-504:吴;-473:越;-385:楚;-222:秦","i":289,"eold":"Po","emod":"Poyang, Jiangxi","enote":"Southeastern frontier of Chu (Lord of Po)."},
-{"c":"town","old":"艾","mod":"江西修水西","lon":114.55,"lat":29.03,"note":"","tl":"-9999:;-506:吴;-473:越;-385:楚;-222:秦","i":290,"eold":"Ai","emod":"W of Xiushui, Jiangxi"},
+{"c":"town","old":"艾","mod":"江西修水西","lon":114.55,"lat":29.03,"note":"","tl":"-9999:;-504:吴;-473:越;-385:楚;-222:秦","i":290,"eold":"Ai","emod":"W of Xiushui, Jiangxi"},
 {"c":"town","old":"竟陵","mod":"湖北潜江西北","lon":112.9,"lat":30.45,"note":"","tl":"-9999:随;-690:楚;-506:吴;-505:楚;-278:秦","i":291,"eold":"Jingling","emod":"NW of Qianjiang, Hubei"},
 {"c":"town","old":"夷陵","mod":"湖北宜昌东南","lon":111.3,"lat":30.7,"note":"楚先王陵墓所在，前278 为白起所焚。","tl":"-9999:楚;-278:秦","i":292,"eold":"Yiling","emod":"SE of Yichang, Hubei","enote":"Site of the tombs of the Chu kings, burned by Bai Qi in 278 BC."},
 {"c":"town","old":"当阳","mod":"湖北当阳东","lon":111.8,"lat":30.82,"note":"","tl":"-9999:楚;-506:吴;-505:楚;-278:秦","i":293,"eold":"Dangyang","emod":"E of Dangyang, Hubei"},

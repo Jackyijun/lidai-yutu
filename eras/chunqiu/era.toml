@@ -18,7 +18,7 @@ modes = [{ label = "诸侯", key = "st" }, { label = "共主", key = "gz" }]
 default = "诸侯"
 
 [layers]                    # 本卷用到的条目类别及条数（核对用）
-town = 94
+town = 95
 capital = 92
 battle = 64
 river = 53
