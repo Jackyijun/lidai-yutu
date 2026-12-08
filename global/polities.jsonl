@@ -41,26 +41,26 @@
 {"id":"卫","n":"卫","kind":"state","eras":["xiashang-xizhou","chunqiu","zhanguo","qinhan"],"refs":["xiashang-xizhou:卫","chunqiu:卫","zhanguo:卫","qinhan:卫"],"colors":{"xiashang-xizhou":["#C3B6DF","#D8C7FB"],"chunqiu":["#C3B6DF","#D8C7FB"],"zhanguo":["#C3B6DF","#D8C7FB"],"qinhan":["#C3B6DF","#D8C7FB"]},"en":"Wey"}
 {"id":"古魏","n":"古魏","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:古魏","chunqiu:古魏"],"colors":{"xiashang-xizhou":["#A69D66","#B7AE78"],"chunqiu":["#A69D66","#B7AE78"]},"en":"Old Wei"}
 {"id":"吕","n":"吕","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:吕"],"colors":{"xiashang-xizhou":["#997B46","#B08C4A"]},"en":"Lü"}
-{"id":"吴","n":"吴","kind":"state","eras":["xiashang-xizhou","chunqiu","zhanguo"],"refs":["xiashang-xizhou:吴","chunqiu:吴","zhanguo:吴"],"colors":{"xiashang-xizhou":["#AA6C75","#C57985"],"chunqiu":["#AA6C75","#C57985"],"zhanguo":["#AA6C75","#C57985"]},"en":"Wu"}
-{"id":"周（王畿）","n":"周（王畿）","kind":"state","eras":["xiashang-xizhou","chunqiu","zhanguo"],"refs":["xiashang-xizhou:周","chunqiu:周","zhanguo:周"],"colors":{"xiashang-xizhou":["#C7B271","#D4C083"],"chunqiu":["#C7B271","#D4C083"],"zhanguo":["#C7B271","#D4C083"]},"en":"Zhou (royal domain)"}
+{"id":"吴","n":"吴","kind":"state","eras":["xiashang-xizhou","chunqiu","zhanguo"],"refs":["xiashang-xizhou:吴","chunqiu:吴","zhanguo:吴"],"colors":{"xiashang-xizhou":["#A9BCF2","#C0D0FD"],"chunqiu":["#A9BCF2","#C0D0FD"],"zhanguo":["#A9BCF2","#C0D0FD"]},"en":"Wu"}
+{"id":"周（王畿）","n":"周（王畿）","kind":"state","eras":["xiashang-xizhou","chunqiu","zhanguo"],"refs":["xiashang-xizhou:周","chunqiu:周","zhanguo:周"],"colors":{"xiashang-xizhou":["#B26A5E","#CD7869"],"chunqiu":["#B26A5E","#CD7869"],"zhanguo":["#B26A5E","#CD7869"]},"en":"Zhou (royal domain)"}
 {"id":"唐·春秋","n":"唐","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:唐","chunqiu:唐"],"colors":{"xiashang-xizhou":["#D19C7F","#E2AE91"],"chunqiu":["#D19C7F","#E2AE91"]},"en":"Tang"}
-{"id":"商（王畿）","n":"商（王畿）","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:商"],"colors":{"xiashang-xizhou":["#3B8F93","#39A4A9"]},"en":"Shang (royal domain)"}
+{"id":"商（王畿）","n":"商（王畿）","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:商"],"colors":{"xiashang-xizhou":["#94A0AE","#A0B3CA"]},"en":"Shang (royal domain)"}
 {"id":"四坝文化","n":"四坝文化","kind":"culture","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:四坝"],"colors":{"xiashang-xizhou":["#898065","#9F926B"]},"en":"Siba culture"}
 {"id":"土方","n":"土方","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:土方"],"colors":{"xiashang-xizhou":["#708A56","#7E9E5E"]},"en":"Tufang"}
-{"id":"夏","n":"夏","kind":"trad","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:夏"],"colors":{"xiashang-xizhou":["#5B84AE","#6497CA"]},"en":"Xia"}
+{"id":"夏","n":"夏","kind":"trad","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:夏"],"colors":{"xiashang-xizhou":["#4A5E6A","#698595"]},"en":"Xia"}
 {"id":"夏家店下层文化","n":"夏家店下层文化","kind":"culture","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:夏家店下层"],"colors":{"xiashang-xizhou":["#917788","#AA859D"]},"en":"Lower Xiajiadian culture"}
 {"id":"大荔","n":"大荔","kind":"tribe","eras":["xiashang-xizhou","chunqiu","zhanguo"],"refs":["xiashang-xizhou:大荔","chunqiu:大荔","zhanguo:大荔"],"colors":{"xiashang-xizhou":["#80BE9D","#88D4AC"],"chunqiu":["#80BE9D","#88D4AC"],"zhanguo":["#80BE9D","#88D4AC"]},"en":"Dali Rong"}
 {"id":"夷方","n":"夷方","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:夷方"],"colors":{"xiashang-xizhou":["#977872","#B2867E"]},"en":"Yifang"}
-{"id":"奄","n":"奄","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:奄"],"colors":{"xiashang-xizhou":["#9BC4E1","#A4D9FD"]},"en":"Yan"}
+{"id":"奄","n":"奄","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:奄"],"colors":{"xiashang-xizhou":["#7CCED2","#7FE4E9"]},"en":"Yan"}
 {"id":"孤竹","n":"孤竹","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:孤竹"],"colors":{"xiashang-xizhou":["#84AB7B","#91C086"]},"en":"Guzhu"}
 {"id":"宋·春秋","n":"宋","kind":"state","eras":["xiashang-xizhou","chunqiu","zhanguo"],"refs":["xiashang-xizhou:宋","chunqiu:宋","zhanguo:宋"],"colors":{"xiashang-xizhou":["#C9BF83","#DFD289"],"chunqiu":["#C9BF83","#DFD289"],"zhanguo":["#C9BF83","#DFD289"]},"en":"Song"}
 {"id":"密须","n":"密须","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:密须"],"colors":{"xiashang-xizhou":["#3B8F93","#39A4A9"]},"en":"Mixu"}
 {"id":"山戎","n":"山戎","kind":"tribe","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:山戎","chunqiu:山戎"],"colors":{"xiashang-xizhou":["#987B4B","#B09364"],"chunqiu":["#987B4B","#B09364"]},"en":"Mountain Rong"}
 {"id":"岳石文化","n":"岳石文化","kind":"culture","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:岳石"],"colors":{"xiashang-xizhou":["#708A56","#7E9E5E"]},"en":"Yueshi culture"}
-{"id":"崇","n":"崇","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:崇"],"colors":{"xiashang-xizhou":["#96777B","#B1858B"]},"en":"Chong"}
-{"id":"巢","n":"巢","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:巢","chunqiu:巢"],"colors":{"xiashang-xizhou":["#D39A86","#E4AC98"],"chunqiu":["#D39A86","#E4AC98"]},"en":"Chao"}
+{"id":"崇","n":"崇","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:崇"],"colors":{"xiashang-xizhou":["#668C5E","#72A068"]},"en":"Chong"}
+{"id":"巢","n":"巢","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:巢","chunqiu:巢"],"colors":{"xiashang-xizhou":["#D6B6AB","#F2C6B6"],"chunqiu":["#D6B6AB","#F2C6B6"]},"en":"Chao"}
 {"id":"巴","n":"巴","kind":"state","eras":["xiashang-xizhou","chunqiu","zhanguo"],"refs":["xiashang-xizhou:巴","chunqiu:巴","zhanguo:巴"],"colors":{"xiashang-xizhou":["#B9A374","#C8B386"],"chunqiu":["#B9A374","#C8B386"],"zhanguo":["#B9A374","#C8B386"]},"en":"Ba"}
-{"id":"巴方","n":"巴方","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:巴方"],"colors":{"xiashang-xizhou":["#5B84AE","#6497CA"]},"en":"Bafang"}
+{"id":"巴方","n":"巴方","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:巴方"],"colors":{"xiashang-xizhou":["#D9B982","#F2CB88"]},"en":"Bafang"}
 {"id":"应","n":"应","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:应"],"colors":{"xiashang-xizhou":["#D6B5AF","#F3C5BC"]},"en":"Ying"}
 {"id":"庸","n":"庸","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:庸","chunqiu:庸"],"colors":{"xiashang-xizhou":["#3B8F93","#39A4A9"],"chunqiu":["#3B8F93","#39A4A9"]},"en":"Yong"}
 {"id":"徐","n":"徐","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:徐","chunqiu:徐"],"colors":{"xiashang-xizhou":["#5586A9","#6E9EC1"],"chunqiu":["#5586A9","#6E9EC1"]},"en":"Xu"}
@@ -71,9 +71,9 @@
 {"id":"杞","n":"杞","kind":"state","eras":["xiashang-xizhou","chunqiu","zhanguo"],"refs":["xiashang-xizhou:杞","chunqiu:杞","zhanguo:杞"],"colors":{"xiashang-xizhou":["#B09FD2","#C1B1E3"],"chunqiu":["#B09FD2","#C1B1E3"],"zhanguo":["#B09FD2","#C1B1E3"]},"en":"Qi"}
 {"id":"梁·春秋","n":"梁","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:梁","chunqiu:梁"],"colors":{"xiashang-xizhou":["#72BFB0","#76D5C3"],"chunqiu":["#72BFB0","#76D5C3"]},"en":"Liang"}
 {"id":"楚","n":"楚","kind":"state","eras":["xiashang-xizhou","chunqiu","zhanguo","qinhan"],"refs":["xiashang-xizhou:楚","chunqiu:楚","zhanguo:楚","qinhan:楚"],"colors":{"xiashang-xizhou":["#7E9A6A","#8FAE7B"],"chunqiu":["#7E9A6A","#8FAE7B"],"zhanguo":["#7E9A6A","#8FAE7B"],"qinhan":["#7E9A6A","#8FAE7B"]},"en":"Chu"}
-{"id":"殷（武庚）","n":"殷（武庚）","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:殷"],"colors":{"xiashang-xizhou":["#A77254","#C1815C"]},"en":"Yin (Wu Geng)"}
+{"id":"殷（武庚）","n":"殷（武庚）","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:殷"],"colors":{"xiashang-xizhou":["#AEB7CF","#BDCAED"]},"en":"Yin (Wu Geng)"}
 {"id":"江","n":"江","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:江","chunqiu:江"],"colors":{"xiashang-xizhou":["#7DCCDA","#80E2F3"],"chunqiu":["#7DCCDA","#80E2F3"]},"en":"Jiang"}
-{"id":"沈","n":"沈","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:沈","chunqiu:沈"],"colors":{"xiashang-xizhou":["#AA705B","#C57E65"],"chunqiu":["#AA705B","#C57E65"]},"en":"Shen"}
+{"id":"沈","n":"沈","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:沈","chunqiu:沈"],"colors":{"xiashang-xizhou":["#D2BA92","#EBCC99"],"chunqiu":["#D2BA92","#EBCC99"]},"en":"Shen"}
 {"id":"淮夷","n":"淮夷","kind":"tribe","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:淮夷","chunqiu:淮夷"],"colors":{"xiashang-xizhou":["#C598C0","#D6AAD1"],"chunqiu":["#C598C0","#D6AAD1"]},"en":"Huai Yi"}
 {"id":"滑","n":"滑","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:滑","chunqiu:滑"],"colors":{"xiashang-xizhou":["#7F79AA","#8F8ABA"],"chunqiu":["#7F79AA","#8F8ABA"]},"en":"Hua"}
 {"id":"滕","n":"滕","kind":"state","eras":["xiashang-xizhou","chunqiu","zhanguo"],"refs":["xiashang-xizhou:滕","chunqiu:滕","zhanguo:滕"],"colors":{"xiashang-xizhou":["#A98A55","#C19B5A"],"chunqiu":["#A98A55","#C19B5A"],"zhanguo":["#A98A55","#C19B5A"]},"en":"Teng"}
@@ -85,7 +85,7 @@
 {"id":"管","n":"管","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:管"],"colors":{"xiashang-xizhou":["#4A9079","#4EA589"]},"en":"Guan"}
 {"id":"纪","n":"纪","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:纪","chunqiu:纪"],"colors":{"xiashang-xizhou":["#CA97B8","#DBA9C9"],"chunqiu":["#CA97B8","#DBA9C9"]},"en":"Ji"}
 {"id":"羌方","n":"羌方","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:羌方"],"colors":{"xiashang-xizhou":["#99CDA3","#A4E3B0"]},"en":"Qiangfang"}
-{"id":"群舒","n":"群舒","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:舒","chunqiu:舒"],"colors":{"xiashang-xizhou":["#9FA5D8","#B0B6E9"],"chunqiu":["#9FA5D8","#B0B6E9"]},"en":"Qunshu"}
+{"id":"群舒","n":"群舒","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:舒","chunqiu:舒"],"colors":{"xiashang-xizhou":["#87B2DF","#91C6FC"],"chunqiu":["#87B2DF","#91C6FC"]},"en":"Qunshu"}
 {"id":"耿","n":"耿","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:耿","chunqiu:耿"],"colors":{"xiashang-xizhou":["#70A2C5","#82B3D6"],"chunqiu":["#70A2C5","#82B3D6"]},"en":"Geng"}
 {"id":"胡","n":"胡","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:胡","chunqiu:胡"],"colors":{"xiashang-xizhou":["#71BAD1","#75CFEB"],"chunqiu":["#71BAD1","#75CFEB"]},"en":"Hu"}
 {"id":"舌方","n":"舌方","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:舌方"],"colors":{"xiashang-xizhou":["#4989A7","#4D9DC1"]},"en":"Shefang"}
@@ -95,7 +95,7 @@
 {"id":"蓼","n":"蓼","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:蓼","chunqiu:蓼"],"colors":{"xiashang-xizhou":["#8F73A4","#A482BE"],"chunqiu":["#8F73A4","#A482BE"]},"en":"Liao"}
 {"id":"蔡","n":"蔡","kind":"state","eras":["xiashang-xizhou","chunqiu","zhanguo"],"refs":["xiashang-xizhou:蔡","chunqiu:蔡","zhanguo:蔡"],"colors":{"xiashang-xizhou":["#CE96B0","#DFA8C1"],"chunqiu":["#CE96B0","#DFA8C1"],"zhanguo":["#CE96B0","#DFA8C1"]},"en":"Cai"}
 {"id":"薄姑","n":"薄姑","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:薄姑"],"colors":{"xiashang-xizhou":["#7F78AD","#9188C9"]},"en":"Bogu"}
-{"id":"薛","n":"薛","kind":"state","eras":["xiashang-xizhou","chunqiu","zhanguo"],"refs":["xiashang-xizhou:薛","chunqiu:薛","zhanguo:薛"],"colors":{"xiashang-xizhou":["#6F7EAE","#808FBE"],"chunqiu":["#6F7EAE","#808FBE"],"zhanguo":["#6F7EAE","#808FBE"]},"en":"Xue"}
+{"id":"薛","n":"薛","kind":"state","eras":["xiashang-xizhou","chunqiu","zhanguo"],"refs":["xiashang-xizhou:薛","chunqiu:薛","zhanguo:薛"],"colors":{"xiashang-xizhou":["#797DA4","#898EC0"],"chunqiu":["#797DA4","#898EC0"],"zhanguo":["#797DA4","#898EC0"]},"en":"Xue"}
 {"id":"虎方","n":"虎方","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:虎方"],"colors":{"xiashang-xizhou":["#4989A7","#4D9DC1"]},"en":"Hufang"}
 {"id":"虞","n":"虞","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:虞","chunqiu:虞"],"colors":{"xiashang-xizhou":["#A3B17B","#B4C28D"],"chunqiu":["#A3B17B","#B4C28D"]},"en":"Yu"}
 {"id":"虢","n":"虢","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:虢","chunqiu:虢"],"colors":{"xiashang-xizhou":["#4A9079","#4EA589"],"chunqiu":["#4A9079","#4EA589"]},"en":"Guo"}
@@ -106,8 +106,8 @@
 {"id":"赤狄","n":"赤狄","kind":"tribe","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:赤狄","chunqiu:赤狄"],"colors":{"xiashang-xizhou":["#C48C78","#D59D8A"],"chunqiu":["#C48C78","#D59D8A"]},"en":"Red Di"}
 {"id":"越","n":"越","kind":"state","eras":["xiashang-xizhou","chunqiu","zhanguo"],"refs":["xiashang-xizhou:越","chunqiu:越","zhanguo:越"],"colors":{"xiashang-xizhou":["#91B5BC","#97CBD5"],"chunqiu":["#91B5BC","#97CBD5"],"zhanguo":["#91B5BC","#97CBD5"]},"en":"Yue"}
 {"id":"遂","n":"遂","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:遂","chunqiu:遂"],"colors":{"xiashang-xizhou":["#84BBAF","#8AD1C2"],"chunqiu":["#84BBAF","#8AD1C2"]},"en":"Sui"}
-{"id":"邓","n":"邓","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:邓","chunqiu:邓"],"colors":{"xiashang-xizhou":["#C68A80","#D79B91"],"chunqiu":["#C68A80","#D79B91"]},"en":"Deng"}
-{"id":"邘","n":"邘","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:邘"],"colors":{"xiashang-xizhou":["#5B84AE","#6497CA"]},"en":"Yu (邘)"}
+{"id":"邓","n":"邓","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:邓","chunqiu:邓"],"colors":{"xiashang-xizhou":["#A68781","#C1968D"],"chunqiu":["#A68781","#C1968D"]},"en":"Deng"}
+{"id":"邘","n":"邘","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:邘"],"colors":{"xiashang-xizhou":["#937E45","#A98F49"]},"en":"Yu (邘)"}
 {"id":"邢","n":"邢","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:邢","chunqiu:邢"],"colors":{"xiashang-xizhou":["#A36E86","#B47F96"],"chunqiu":["#A36E86","#B47F96"]},"en":"Xing"}
 {"id":"邾","n":"邾","kind":"state","eras":["xiashang-xizhou","chunqiu","zhanguo"],"refs":["xiashang-xizhou:邾","chunqiu:邾","zhanguo:邾"],"colors":{"xiashang-xizhou":["#C59ECE","#DDADE8"],"chunqiu":["#C59ECE","#DDADE8"],"zhanguo":["#C59ECE","#DDADE8"]},"en":"Zhu"}
 {"id":"郐","n":"郐","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:郐","chunqiu:郐"],"colors":{"xiashang-xizhou":["#84AB7B","#91C086"],"chunqiu":["#84AB7B","#91C086"]},"en":"Kuai"}
@@ -123,14 +123,14 @@
 {"id":"马桥文化","n":"马桥文化","kind":"culture","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:马桥"],"colors":{"xiashang-xizhou":["#C1B8D4","#D6C9F0"]},"en":"Maqiao culture"}
 {"id":"鬼方","n":"鬼方","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:鬼方"],"colors":{"xiashang-xizhou":["#A3A9E0","#B4BBFD"]},"en":"Guifang"}
 {"id":"鲁","n":"鲁","kind":"state","eras":["xiashang-xizhou","chunqiu","zhanguo"],"refs":["xiashang-xizhou:鲁","chunqiu:鲁","zhanguo:鲁"],"colors":{"xiashang-xizhou":["#C9926F","#D6A382"],"chunqiu":["#C9926F","#D6A382"],"zhanguo":["#C9926F","#D6A382"]},"en":"Lu"}
-{"id":"黄","n":"黄","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:黄","chunqiu:黄"],"colors":{"xiashang-xizhou":["#B67E6B","#C78F7C"],"chunqiu":["#B67E6B","#C78F7C"]},"en":"Huang"}
+{"id":"黄","n":"黄","kind":"state","eras":["xiashang-xizhou","chunqiu"],"refs":["xiashang-xizhou:黄","chunqiu:黄"],"colors":{"xiashang-xizhou":["#B99964","#D1AA69"],"chunqiu":["#B99964","#D1AA69"]},"en":"Huang"}
 {"id":"黎","n":"黎","kind":"state","eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:黎"],"colors":{"xiashang-xizhou":["#99CDA3","#A4E3B0"]},"en":"Li"}
 {"id":"齐","n":"齐","kind":"state","eras":["xiashang-xizhou","chunqiu","zhanguo","qinhan"],"refs":["xiashang-xizhou:齐","chunqiu:齐","zhanguo:齐","qinhan:齐"],"colors":{"xiashang-xizhou":["#6993BE","#73A6DA"],"chunqiu":["#6993BE","#73A6DA"],"zhanguo":["#6993BE","#73A6DA"],"qinhan":["#6993BE","#73A6DA"]},"en":"Qi"}
 {"id":"曲沃","n":"曲沃","kind":"state","eras":["chunqiu"],"refs":["chunqiu:曲沃"],"colors":{"chunqiu":["#CEB0E5","#E3C1FE"]},"en":"Quwo"}
 {"id":"苴","n":"苴","kind":"state","eras":["zhanguo"],"refs":["zhanguo:苴"],"colors":{"zhanguo":["#C49AA0","#D5ACB2"]},"en":"Ju"}
 {"id":"赵","n":"赵","kind":"state","eras":["zhanguo","qinhan"],"refs":["zhanguo:赵","qinhan:赵"],"colors":{"zhanguo":["#A28D54","#B89F58"],"qinhan":["#A28D54","#B89F58"]},"en":"Zhao"}
 {"id":"韩","n":"韩","kind":"state","eras":["zhanguo","qinhan"],"refs":["zhanguo:韩","qinhan:韩"],"colors":{"zhanguo":["#4E9F9A","#4FB5AF"],"qinhan":["#4E9F9A","#4FB5AF"]},"en":"Han"}
-{"id":"魏","n":"魏","kind":"state","eras":["zhanguo","qinhan"],"refs":["zhanguo:魏","qinhan:魏"],"colors":{"zhanguo":["#B7868C","#C9979D"],"qinhan":["#B7868C","#C9979D"]},"en":"Wei"}
+{"id":"魏","n":"魏","kind":"state","eras":["zhanguo","qinhan"],"refs":["zhanguo:魏","qinhan:魏"],"colors":{"zhanguo":["#EDAB9F","#FFBFB4"],"qinhan":["#EDAB9F","#FFBFB4"]},"en":"Wei"}
 {"id":"三川郡","n":"三川郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:三川郡"],"colors":{"qinhan":["#EAA9BB","#FEBCCE"]},"en":"Sanchuan Commandery"}
 {"id":"上党郡","n":"上党郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:上党郡"],"colors":{"qinhan":["#96C6DD","#9DDBF9"]},"en":"Shangdang Commandery"}
 {"id":"上谷郡","n":"上谷郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:上谷郡"],"colors":{"qinhan":["#A28D54","#B89F58"]},"en":"Shanggu Commandery"}
