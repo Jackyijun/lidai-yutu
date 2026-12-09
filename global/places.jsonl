@@ -502,24 +502,28 @@
 {"id":"塔里寒","n":"塔里寒","names":["塔里寒"],"mod":"阿富汗塔卢坎","lon":69.53,"lat":36.73,"eras":["songyuan","yuanming","qing"],"refs":["qing:塔里寒","songyuan:塔里寒","yuanming:塔里寒"],"en":"Talaqan"}
 {"id":"奇姆肯特","n":"奇姆肯特","names":["奇姆肯特"],"mod":"哈萨克斯坦奇姆肯特","lon":69.59,"lat":42.32,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:奇姆肯特","qing:奇姆肯特"],"en":"Chimkent"}
 {"id":"苦盏","n":"忽毡","names":["列宁纳巴德","忽毡","苦盏"],"mod":"塔吉克斯坦苦盏","lon":69.62,"lat":40.28,"eras":["songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:苦盏","qing:忽毡","songyuan:忽毡","yuanming:忽毡"],"en":"Khujand"}
-{"id":"布杰","n":"布杰","names":["布杰"],"mod":"印度布杰（卡奇）","lon":69.67,"lat":23.25,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:布杰","qing:布杰"],"en":"Bhuj"}
+{"id":"布杰","n":"布杰","names":["布杰"],"mod":"印度古吉拉特布杰（卡奇）","lon":69.67,"lat":23.25,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:布杰","qing:布杰","yuanming:布杰"],"en":"Bhuj"}
 {"id":"库利亚布","n":"库利亚布","names":["库利亚布"],"mod":"塔吉克斯坦库洛布","lon":69.78,"lat":37.91,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:库利亚布","qing:库利亚布"],"en":"Kulyab"}
 {"id":"白水城","n":"白水城","names":["伊斯菲贾布（白水城）","白水城"],"mod":"哈萨克斯坦赛兰（伊斯菲贾布）","lon":69.78,"lat":42.3,"eras":["songyuan","yuanming","qing"],"refs":["qing:白水城","songyuan:白水城","yuanming:白水城"],"en":"Isfijab"}
 {"id":"骨咄","n":"骨咄","names":["骨咄"],"mod":"塔吉克斯坦库利亚布一带","lon":69.8,"lat":37.9,"eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:骨咄","suitang:骨咄"]}
 {"id":"瓦济里斯坦","n":"瓦济里斯坦","names":["瓦济里斯坦"],"mod":"巴基斯坦瓦济里斯坦","lon":69.9,"lat":32.6,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:瓦济里斯坦","qing:瓦济里斯坦"]}
 {"id":"塔尔帕卡尔","n":"塔尔帕卡尔","names":["塔尔帕卡尔"],"mod":"巴基斯坦塔尔帕卡尔","lon":70.0,"lat":25.2,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:塔尔帕卡尔","qing:塔尔帕卡尔"]}
 {"id":"亚马尔","n":"亚马尔","names":["亚马尔"],"mod":"俄罗斯亚马尔半岛","lon":70.0,"lat":69.5,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:亚马尔","qing:亚马尔"]}
+{"id":"贾姆讷格尔","n":"贾姆讷格尔","names":["贾姆讷格尔"],"mod":"印度古吉拉特贾姆讷格尔一带","lon":70.07,"lat":22.47,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:贾姆讷格尔","qing:贾姆讷格尔","yuanming:贾姆讷格尔"]}
 {"id":"贾拉拉巴德","n":"贾拉拉巴德","names":["贾拉拉巴德"],"mod":"阿富汗贾拉拉巴德","lon":70.45,"lat":34.43,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:贾拉拉巴德","qing:贾拉拉巴德"],"en":"Jalalabad"}
-{"id":"朱纳格特","n":"朱纳格特","names":["朱纳格特"],"mod":"印度朱纳格特","lon":70.46,"lat":21.52,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:朱纳格特","qing:朱纳格特"],"en":"Junagadh"}
+{"id":"朱纳格特","n":"朱纳格特","names":["朱纳格特"],"mod":"印度古吉拉特朱纳格特","lon":70.46,"lat":21.52,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:朱纳格特","qing:朱纳格特","yuanming:朱纳格特"],"en":"Junagadh"}
 {"id":"康居北","n":"康居北","names":["康居北"],"mod":"","lon":70.5,"lat":44.8,"eras":["qinhan"],"refs":["qinhan:康居北"],"en":"Kangju (north)"}
 {"id":"楚河下游","n":"楚河下游","names":["楚河下游"],"mod":"哈萨克斯坦楚河下游草原","lon":70.5,"lat":45.8,"eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:楚河下游","suitang:楚河下游"]}
 {"id":"法扎巴德","n":"巴达赫尚","names":["巴达赫尚","法扎巴德"],"mod":"阿富汗法扎巴德","lon":70.58,"lat":37.12,"eras":["songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:法扎巴德","qing:巴达赫尚","qing:法扎巴德","songyuan:巴达赫尚","yuanming:巴达赫尚"],"en":"Faizabad"}
+{"id":"科迪纳尔","n":"科迪纳尔","names":["科迪纳尔"],"mod":"印度古吉拉特科迪纳尔","lon":70.7,"lat":20.79,"eras":["yuanming","qing"],"refs":["qing:科迪纳尔","yuanming:科迪纳尔"]}
 {"id":"大宛西","n":"大宛西","names":["大宛西"],"mod":"","lon":70.7,"lat":40.9,"eras":["qinhan"],"refs":["qinhan:大宛西"],"en":"Dayuan (west)"}
+{"id":"莫尔比","n":"莫尔比","names":["莫尔比"],"mod":"印度古吉拉特莫尔比一带","lon":70.83,"lat":22.82,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:莫尔比","qing:莫尔比","yuanming:莫尔比"]}
 {"id":"德拉伊斯梅尔汗","n":"德拉伊斯梅尔汗","names":["德拉伊斯梅尔汗"],"mod":"巴基斯坦德拉伊斯梅尔汗","lon":70.9,"lat":31.83,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:德拉伊斯梅尔汗","qing:德拉伊斯梅尔汗"],"en":"Dera Ismail Khan"}
 {"id":"杰伊瑟尔梅尔","n":"杰伊瑟尔梅尔","names":["杰伊瑟尔梅尔"],"mod":"印度杰伊瑟尔梅尔","lon":70.91,"lat":26.91,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:杰伊瑟尔梅尔","qing:杰伊瑟尔梅尔"],"en":"Jaisalmer"}
 {"id":"浩罕","n":"浩罕","names":["浩罕"],"mod":"乌兹别克斯坦浩罕","lon":70.94,"lat":40.53,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:浩罕","qing:i:361","qing:浩罕"],"en":"Kokand"}
 {"id":"第乌","n":"第乌","names":["第乌"],"mod":"印度达曼-第乌第乌","lon":70.98,"lat":20.71,"eras":["yuanming","qing"],"refs":["qing:第乌","yuanming:第乌"],"en":"Diu"}
 {"id":"巴达赫尚","n":"巴达赫尚","names":["巴达赫尚"],"mod":"","lon":71.0,"lat":36.8,"eras":["qinhan"],"refs":["qinhan:巴达赫尚"],"en":"Badakhshan"}
+{"id":"乌纳","n":"乌纳","names":["乌纳"],"mod":"印度古吉拉特乌纳","lon":71.04,"lat":20.82,"eras":["yuanming","qing"],"refs":["qing:乌纳","yuanming:乌纳"]}
 {"id":"乌奇","n":"乌奇","names":["乌奇"],"mod":"巴基斯坦乌奇谢里夫","lon":71.07,"lat":29.24,"eras":["songyuan","yuanming","qing"],"refs":["qing:乌奇","songyuan:乌奇","yuanming:乌奇"],"en":"Uch"}
 {"id":"开伯尔山口","n":"开伯尔山口","names":["开伯尔山口"],"mod":"巴基斯坦白沙瓦西","lon":71.15,"lat":34.1,"eras":["songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:i:880","qing:i:528","songyuan:i:562","yuanming:i:624"],"en":"Khyber Pass","sites":[{"lon":71.1,"lat":34.1,"eras":["qing"]},{"lon":71.14,"lat":34.1,"eras":["minguo-xinzhongguo"]},{"lon":71.15,"lat":34.1,"eras":["songyuan","yuanming"]}]}
 {"id":"怛逻斯","n":"怛逻斯城","names":["怛逻斯","怛逻斯城","怛逻斯（塔剌思）"],"mod":"哈萨克斯坦塔拉兹","lon":71.37,"lat":42.9,"eras":["liangjin-nanbeichao","suitang","songyuan","yuanming","qing"],"refs":["liangjin-nanbeichao:怛逻斯","qing:怛逻斯城","songyuan:怛逻斯城","suitang:怛逻斯","yuanming:怛逻斯城"],"en":"Talas City","en_variants":["Talas","Talas City"]}
@@ -537,6 +541,7 @@
 {"id":"护密","n":"护密","names":["护密"],"mod":"阿富汗瓦罕","lon":72.0,"lat":37.0,"eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:护密","suitang:护密"]}
 {"id":"哈萨克丘陵（哈萨克斯坦萨雷阿尔卡丘陵）","n":"哈萨克丘陵","names":["哈萨克丘陵"],"mod":"哈萨克斯坦萨雷阿尔卡丘陵","lon":72.0,"lat":48.5,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:哈萨克丘陵","qing:哈萨克丘陵·清末"]}
 {"id":"古吉拉特","n":"古吉拉特","names":["古吉拉特","安希尔瓦拉"],"mod":"印度古吉拉特帕坦","lon":72.12,"lat":23.85,"eras":["songyuan","yuanming","qing"],"refs":["qing:古吉拉特","songyuan:古吉拉特","yuanming:古吉拉特"],"en":"Gujarat"}
+{"id":"包纳加尔","n":"包纳加尔","names":["包纳加尔"],"mod":"印度古吉拉特包纳加尔一带","lon":72.15,"lat":21.76,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:包纳加尔","qing:包纳加尔","yuanming:包纳加尔"]}
 {"id":"艾哈迈达巴德","n":"艾哈迈达巴德","names":["艾哈迈达巴德","阿沙瓦尔"],"mod":"印度古吉拉特艾哈迈达巴德","lon":72.58,"lat":23.03,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:艾哈迈达巴德","qing:艾哈迈达巴德","yuanming:i:451","yuanming:艾哈迈达巴德"],"en":"Ahmedabad"}
 {"id":"拉克沙群岛","n":"拉克沙群岛","names":["拉克沙群岛"],"mod":"印度拉克沙群岛","lon":72.6,"lat":10.6,"eras":["yuanming","qing"],"refs":["qing:拉克沙群岛","yuanming:拉克沙群岛"]}
 {"id":"怛逻斯（哈萨克斯坦塔拉兹）","n":"怛逻斯","names":["怛逻斯"],"mod":"哈萨克斯坦塔拉兹东","lon":72.6,"lat":42.7,"eras":["tangsong","songyuan","yuanming","qing"],"refs":["qing:怛逻斯","songyuan:怛逻斯","tangsong:怛逻斯","yuanming:怛逻斯"]}
@@ -573,18 +578,28 @@
 {"id":"萨利","n":"萨利","names":["萨利"],"mod":"哈萨克斯坦中部草原","lon":73.5,"lat":47.8,"eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:萨利","suitang:萨利"]}
 {"id":"马累","n":"马累","names":["马累"],"mod":"马尔代夫马累","lon":73.51,"lat":4.17,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:马累","qing:马累"],"en":"Malé"}
 {"id":"宋加德","n":"宋加德","names":["宋加德"],"mod":"印度古吉拉特宋加德","lon":73.56,"lat":21.17,"eras":["qing"],"refs":["qing:宋加德"]}
+{"id":"文古尔拉","n":"文古尔拉","names":["文古尔拉"],"mod":"印度马哈拉施特拉文古尔拉","lon":73.63,"lat":15.86,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:文古尔拉","qing:文古尔拉","yuanming:文古尔拉"]}
 {"id":"乌代布尔","n":"乌代布尔","names":["乌代布尔"],"mod":"印度拉贾斯坦乌代布尔","lon":73.71,"lat":24.58,"eras":["yuanming","qing"],"refs":["qing:乌代布尔","yuanming:乌代布尔"],"en":"Udaipur"}
 {"id":"乌代浦尔","n":"乌代浦尔","names":["乌代浦尔"],"mod":"印度乌代布尔","lon":73.71,"lat":24.58,"eras":["minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:乌代浦尔"],"en":"Udaipur"}
 {"id":"米尔布尔","n":"米尔布尔","names":["米尔布尔"],"mod":"巴控克什米尔米尔布尔","lon":73.75,"lat":33.15,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:米尔布尔","qing:米尔布尔"],"en":"Mirpur"}
+{"id":"马普萨","n":"马普萨","names":["马普萨"],"mod":"印度果阿马普萨（巴尔德斯）","lon":73.81,"lat":15.59,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:马普萨","qing:马普萨","yuanming:马普萨"]}
 {"id":"浦那","n":"浦那","names":["浦那"],"mod":"印度马哈拉施特拉浦那","lon":73.86,"lat":18.52,"eras":["qing"],"refs":["qing:i:336","qing:浦那"],"en":"Poona"}
 {"id":"果阿","n":"果阿","names":["果阿"],"mod":"印度果阿旧果阿","lon":73.91,"lat":15.5,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:果阿","qing:i:343","qing:果阿","yuanming:i:417","yuanming:果阿"],"en":"Goa"}
+{"id":"马尔冈","n":"马尔冈","names":["马尔冈"],"mod":"印度果阿马尔冈（萨尔塞特）","lon":73.96,"lat":15.27,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:马尔冈","qing:马尔冈","yuanming:马尔冈"]}
 {"id":"帕米尔哨所","n":"帕米尔哨所","names":["帕米尔哨所"],"mod":"塔吉克斯坦穆尔加布","lon":73.97,"lat":38.18,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:帕米尔哨所","qing:帕米尔哨所"],"en":"Pamirsky Post"}
 {"id":"萨塔拉","n":"萨塔拉","names":["萨塔拉"],"mod":"印度马哈拉施特拉萨塔拉","lon":74.0,"lat":17.69,"eras":["qing"],"refs":["qing:i:335"],"en":"Satara"}
+{"id":"蓬达","n":"蓬达","names":["蓬达"],"mod":"印度果阿蓬达","lon":74.01,"lat":15.4,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:蓬达","qing:蓬达","yuanming:蓬达"]}
+{"id":"萨卡利","n":"萨卡利","names":["萨卡利"],"mod":"印度果阿萨卡利（比乔林，近萨塔里）","lon":74.03,"lat":15.56,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:萨卡利","qing:萨卡利","yuanming:萨卡利"]}
+{"id":"卡纳科纳","n":"卡纳科纳","names":["卡纳科纳"],"mod":"印度果阿卡纳科纳","lon":74.05,"lat":15.01,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:卡纳科纳","qing:卡纳科纳","yuanming:卡纳科纳"]}
 {"id":"蓬奇","n":"蓬奇","names":["蓬奇"],"mod":"印控克什米尔蓬奇","lon":74.1,"lat":33.77,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:蓬奇","qing:蓬奇"],"en":"Poonch"}
+{"id":"卡尔瓦尔","n":"卡尔瓦尔","names":["卡尔瓦尔"],"mod":"印度卡纳塔克卡尔瓦尔","lon":74.13,"lat":14.81,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:卡尔瓦尔","qing:卡尔瓦尔","yuanming:卡尔瓦尔"]}
 {"id":"小勃律","n":"小勃律","names":["勃律","吉尔吉特","小勃律","小勃律（归仁军）"],"mod":"巴基斯坦吉尔吉特","lon":74.3,"lat":35.92,"eras":["suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:吉尔吉特","qing:小勃律","songyuan:小勃律","suitang:小勃律","tangsong:小勃律","yuanming:小勃律"],"en":"Little Balur","en_variants":["Gilgit","Little Balur"],"alias":["吉尔吉特"]}
 {"id":"拉合尔","n":"拉合尔","names":["拉合尔","拉合尔（莫卧儿）","拉合尔（锡克）"],"mod":"巴基斯坦拉合尔","lon":74.34,"lat":31.55,"eras":["songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:拉合尔","qing:i:347","qing:拉合尔","songyuan:i:348","songyuan:拉合尔","yuanming:i:449","yuanming:拉合尔"],"en":"Lahore","en_variants":["Lahore","Lahore (Mughals)","Lahore (Sikhs)"]}
 {"id":"塔拉","n":"塔拉","names":["塔拉"],"mod":"俄罗斯鄂木斯克州塔拉","lon":74.4,"lat":56.9,"eras":["yuanming","qing"],"refs":["qing:塔拉","yuanming:塔拉"],"en":"Tara"}
+{"id":"乔伊达","n":"乔伊达","names":["乔伊达"],"mod":"印度卡纳塔克乔伊达（苏帕）","lon":74.48,"lat":15.17,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:乔伊达","qing:乔伊达","yuanming:乔伊达"]}
+{"id":"贝尔高姆","n":"贝尔高姆","names":["贝尔高姆"],"mod":"印度卡纳塔克贝拉加维（贝尔高姆）","lon":74.5,"lat":15.85,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:贝尔高姆","qing:贝尔高姆","yuanming:贝尔高姆"]}
 {"id":"哈萨克丘陵","n":"哈萨克丘陵","names":["哈萨克丘陵"],"mod":"哈萨克斯坦卡拉干达","lon":74.5,"lat":48.5,"eras":["suitang","tangsong","songyuan","yuanming","qing"],"refs":["qing:哈萨克丘陵","songyuan:哈萨克丘陵","suitang:哈萨克丘陵","tangsong:哈萨克丘陵","yuanming:哈萨克丘陵"]}
+{"id":"卡纳布尔","n":"卡纳布尔","names":["卡纳布尔"],"mod":"印度卡纳塔克卡纳布尔","lon":74.51,"lat":15.64,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:卡纳布尔","qing:卡纳布尔","yuanming:卡纳布尔"]}
 {"id":"奢羯罗","n":"奢羯罗","names":["奢羯罗"],"mod":"巴基斯坦锡亚尔科特","lon":74.53,"lat":32.5,"eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:奢羯罗"],"en":"Sakala"}
 {"id":"伏龙芝","n":"伏龙芝","names":["伏龙芝","比什凯克","皮什佩克"],"mod":"吉尔吉斯斯坦比什凯克","lon":74.59,"lat":42.87,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:i:360","minguo-xinzhongguo:比什凯克","qing:比什凯克"],"en":"Pishpek","en_variants":["Bishkek","Frunze","Pishpek"]}
 {"id":"楚河","n":"楚河","names":["楚河"],"mod":"","lon":74.6,"lat":42.9,"eras":["qinhan"],"refs":["qinhan:楚河"],"en":"Chu River"}
@@ -666,11 +681,13 @@
 {"id":"钱德拉吉里","n":"钱德拉吉里","names":["钱德拉吉里"],"mod":"印度安得拉钱德拉吉里","lon":79.31,"lat":13.58,"eras":["yuanming"],"refs":["yuanming:i:460"],"en":"Chandragiri"}
 {"id":"阿尔果德","n":"阿尔果德","names":["阿尔果德"],"mod":"印度泰米尔纳德阿尔果德","lon":79.37,"lat":12.9,"eras":["qing"],"refs":["qing:i:346"],"en":"Arcot"}
 {"id":"金吉","n":"金吉","names":["金吉"],"mod":"印度泰米尔纳德金吉","lon":79.42,"lat":12.25,"eras":["qing"],"refs":["qing:i:334"],"en":"Gingee"}
+{"id":"维卢普拉姆","n":"维卢普拉姆","names":["维卢普拉姆"],"mod":"印度泰米尔纳德维卢普拉姆","lon":79.49,"lat":11.94,"eras":["qing"],"refs":["qing:维卢普拉姆"]}
 {"id":"伊丽水（伊犁河谷）","n":"伊丽水","names":["伊丽水"],"mod":"伊犁河谷","lon":79.5,"lat":44.2,"eras":["tangsong","songyuan","yuanming","qing"],"refs":["qing:伊丽水","songyuan:伊丽水","tangsong:伊丽水","yuanming:伊丽水"]}
 {"id":"瓦朗加尔","n":"瓦朗加尔","names":["瓦朗加尔"],"mod":"印度特伦甘纳瓦朗加尔","lon":79.58,"lat":17.97,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:瓦朗加尔","qing:瓦朗加尔","yuanming:i:351","yuanming:瓦朗加尔"],"en":"Warangal"}
 {"id":"阿尔莫拉","n":"阿尔莫拉","names":["阿尔莫拉"],"mod":"印度北阿坎德阿尔莫拉","lon":79.66,"lat":29.6,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:阿尔莫拉","qing:阿尔莫拉"],"en":"Almora"}
 {"id":"甘吉布勒姆","n":"甘吉布勒姆","names":["甘吉布勒姆"],"mod":"印度泰米尔纳德甘吉布勒姆","lon":79.7,"lat":12.83,"eras":["yuanming","qing"],"refs":["qing:甘吉布勒姆","yuanming:甘吉布勒姆"],"en":"Kanchipuram"}
 {"id":"跋罗婆","n":"跋罗婆","names":["建志补罗（跋罗婆）"],"mod":"印度甘吉布勒姆","lon":79.7,"lat":12.83,"eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:建志补罗"],"en":"Kanchipuram (Pallava)"}
+{"id":"古德洛尔","n":"古德洛尔","names":["古德洛尔"],"mod":"印度泰米尔纳德古德洛尔","lon":79.77,"lat":11.75,"eras":["qing"],"refs":["qing:古德洛尔"]}
 {"id":"本地治里","n":"本地治里","names":["本地治里"],"mod":"印度本地治里","lon":79.83,"lat":11.93,"eras":["qing"],"refs":["qing:i:342","qing:本地治里"],"en":"Pondicherry"}
 {"id":"科伦坡","n":"科伦坡","names":["科伦坡"],"mod":"斯里兰卡科伦坡","lon":79.86,"lat":6.93,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:i:345","minguo-xinzhongguo:科伦坡","qing:科伦坡"],"en":"Colombo"}
 {"id":"科特","n":"科特","names":["科特"],"mod":"斯里兰卡科特","lon":79.92,"lat":6.89,"eras":["yuanming","qing"],"refs":["qing:科特","yuanming:i:463","yuanming:科特"],"en":"Kotte"}
@@ -678,6 +695,7 @@
 {"id":"曲女城","n":"曲女城","names":["曲女城","曲女城（戒日王都）"],"mod":"印度卡瑙季","lon":79.92,"lat":27.05,"eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:曲女城","suitang:i:49","suitang:曲女城"],"en":"Kanyakubja"}
 {"id":"于阗","n":"于阗","names":["于阗","于阗国都（西山城）","于阗镇","和田","和阗","斡端","西城（于阗）"],"mod":"新疆和田","lon":79.92,"lat":37.08,"eras":["qinhan","hanmosanguo","liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["hanmosanguo:于阗","liangjin-nanbeichao:于阗","minguo-xinzhongguo:和田","qing:于阗","qinhan:于阗","songyuan:i:341","songyuan:于阗","suitang:于阗","tangsong:i:227","tangsong:于阗","yuanming:于阗"],"en":"Khotan","en_variants":["Hotan","Khotan","Xicheng (Khotan)"],"sites":[{"lon":79.92,"lat":37.08,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing"]},{"lon":79.92,"lat":37.11,"eras":["minguo-xinzhongguo"]},{"lon":79.93,"lat":37.1,"eras":["qinhan","hanmosanguo"]}]}
 {"id":"贾巴尔普尔","n":"贾巴尔普尔","names":["贾巴尔普尔"],"mod":"印度贾巴尔普尔","lon":79.93,"lat":23.18,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:贾巴尔普尔","qing:贾巴尔普尔"],"en":"Jubbulpore"}
+{"id":"马拉卡南","n":"马拉卡南","names":["马拉卡南"],"mod":"印度泰米尔纳德马拉卡南","lon":79.95,"lat":12.2,"eras":["qing"],"refs":["qing:马拉卡南"]}
 {"id":"贾夫纳","n":"贾夫纳","names":["贾夫纳"],"mod":"斯里兰卡贾夫纳","lon":80.01,"lat":9.66,"eras":["yuanming","qing"],"refs":["qing:贾夫纳","yuanming:贾夫纳"],"en":"Jaffna"}
 {"id":"穹窿银城","n":"羊同","names":["古格","穹窿银城","穹窿银城（羊同都）","穹窿银城（象雄）","羊同"],"mod":"西藏阿里（古格）","lon":80.1,"lat":31.1,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing"],"refs":["liangjin-nanbeichao:i:67","liangjin-nanbeichao:羊同","qing:羊同","songyuan:羊同","suitang:i:50","suitang:羊同","tangsong:羊同","yuanming:羊同"],"en":"Zhangzhung","en_variants":["Khyunglung Ngulkhar","Khyunglung Ngulkhar (Zhangzhung)","Zhangzhung"]}
 {"id":"塞米巴拉金斯克","n":"塞米巴拉金斯克","names":["塞米巴拉金斯克"],"mod":"哈萨克斯坦塞米伊","lon":80.25,"lat":50.4,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:塞米巴拉金斯克","qing:塞米巴拉金斯克"],"en":"Semipalatinsk"}

@@ -139,7 +139,7 @@
 - **新疆、中亚**：大小和卓 the Khoja brothers，霍集占 Khoja Jihan，张格尔 Jahangir Khoja（行文 Jahangir）；玉兹作 Horde（大玉兹 Senior Horde、中玉兹 Middle Horde、小玉兹 Junior Horde）；布鲁特 Burut (Kyrgyz)；浩罕 Kokand。
 - **西藏**：甘丹颇章 Ganden Phodrang；五世、七世达赖 the Fifth / Seventh Dalai Lama；噶厦 Kashag；金瓶掣签 Golden Urn。
 - **俄国与东北亚**：俄国人名用通行英文写法（Khabarov、Stepanov、Tolbuzin、Beiton、Golovin）；尼布楚 Nerchinsk，雅克萨 Yaksa (Albazin)，恰克图 Kyakhta；西伯利亚诸城用当时的俄文名（Verkhneudinsk、Nizhnekamchatsk），今地一栏写今名。
-- **南亚**：英属诸城用当时的英文名（Calcutta、Madras、Bombay、Poona、Seringapatam、Pondicherry），今地一栏写今名（Kolkata、Chennai、Mumbai、Pune、Srirangapatna、Puducherry）；马拉塔 Marathas，佩什瓦 Peshwa；锡克诸部 Sikh misls，锡克（兰吉特·辛格）Sikh Empire (Ranjit Singh)；尼扎姆 Nizam。
+- **南亚**：英属诸城用当时的英文名（Calcutta、Madras、Bombay、Poona、Seringapatam、Pondicherry），今地一栏写今名（Kolkata、Chennai、Mumbai、Pune、Srirangapatna、Puducherry）；马拉塔 Marathas，佩什瓦 Peshwa；锡克诸部 Sikh misls，锡克（兰吉特·辛格）Sikh Empire (Ranjit Singh)；尼扎姆 Nizam；卡奇 Cutch、卡提阿瓦诸邦 Kathiawar states 同元明卷，巴比家族的纳瓦布 the Babi nawabs，盖克瓦德 Gaekwads，英国驻巴罗达官 the British Resident at Baroda（沃克 Walker），政务官 Political Agent，信德的卡尔霍拉王朝 the Kalhora dynasty of Sindh；蒙塔菲克部 the Muntafiq tribe（西印度校正）。
 - **越南、东南亚**：后黎 Later Lê，郑主 Trịnh lords，阮主 Nguyễn lords，西山朝 Tây Sơn dynasty，阮朝 Nguyễn dynasty，富春 Phú Xuân，阮惠 Nguyễn Huệ，阮福映 Nguyễn Ánh；暹罗（曼谷王朝）Siam (Chakri dynasty)，郑信 Taksin。
 - **山川**：与他卷共用的山川，古名一栏的英文用全局统一的写法（同元明卷第八节；`global/corrections.md`「英文」各行）。清代本卷新加的：柏海儿湖 Lake Baikal、精奇里江 Jingqili River（今结雅河 Zeya River）、亨滚河 Henggun River（今阿姆贡河 Amgun River）、乌第河 Udi River（今乌达河 Uda River）、外兴安岭 Outer Hinggan Mountains（全局统一的写法；今斯塔诺夫山脉 Stanovoy Range）、柳条边 Willow Palisade（老边 Old Palisade、新边 New Palisade）。
 

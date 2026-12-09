@@ -749,12 +749,23 @@ for f in sorted((C.MINGUO / "content" / "items").glob("*.py")):
     ns = {}
     exec(f.read_text(encoding="utf8"), ns)
     for k in MG_LINES: MG_LINES[k] += ns.get(k, [])
-MG_SKIP = getattr(IM, "MINGUO_SKIP", set())          # 民国卷有、本卷不照搬的（如本地治里：本卷已作都城）
+MG_SKIP = getattr(IM, "MINGUO_SKIP", set())          # 民国卷有、本卷不照搬的
 MG_NAME = getattr(IM, "MINGUO_RENAME", {})          # 照搬时改用清代名称（民国卷名带后来的改称）
-for k in MG_SKIP | set(MG_NAME):
+MG_FROM = getattr(IM, "MINGUO_FROM", {})            # 照搬时改晚起始（如本地治里：1842 年以前本卷画作法属疆域，此后才画小旗）
+for k in MG_SKIP | set(MG_NAME) | set(MG_FROM):
     assert any(x[0] == k for x in MG_LINES["CONCS"] + MG_LINES["RAILS"]), ("民国卷没有这一条", k)
+assert not MG_SKIP & set(MG_FROM), ("MINGUO_SKIP 与 MINGUO_FROM 重名", MG_SKIP & set(MG_FROM))
+for k, v in MG_FROM.items():
+    assert ym_t(v, k) < 1911 + 1 / 12, ("MINGUO_FROM 要早于 1911 年 1 月，不然这一条照搬不进来", k)
 def mg_rows(rows, i):
-    return [(MG_NAME.get(x[0], x[0]),) + tuple(x[1:]) for x in rows if ym_t(x[i], x[0]) < 1911 + 1 / 12 and x[0] not in MG_SKIP]
+    out = []
+    for x in rows:
+        if x[0] in MG_SKIP: continue
+        if x[0] in MG_FROM:
+            assert ym_t(MG_FROM[x[0]], x[0]) > ym_t(x[i], x[0]), ("MINGUO_FROM 要晚于民国卷的起始", x[0])
+            x = tuple(x[:i]) + (MG_FROM[x[0]],) + tuple(x[i + 1:])
+        if ym_t(x[i], x[0]) < 1911 + 1 / 12: out.append((MG_NAME.get(x[0], x[0]),) + tuple(x[1:]))
+    return out
 for src, rows in (("民国卷", mg_rows(MG_LINES["CONCS"], 5)), ("本卷", getattr(IM, "CONCS", []))):
     for nm, mod, lo, la, st, a, b, note in rows:
         where = f"{src}租界 {nm}"

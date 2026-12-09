@@ -4,7 +4,7 @@
 
 An interactive historical map of China and all of Asia from the 1911 Revolution to victory in the War to Resist US Aggression and Aid Korea and the Geneva Conference (1911–1954, opening in 1910 with the last years of the Qing), in Chinese and English. It has 115 monthly snapshots: from the late Qing, Beiyang rule and the warlord wars, through the founding of the Communist Party of China, the first KMT–CPC cooperation and the Northern Expedition, the Central Plains War, the Nanchang and Autumn Harvest Uprisings, the revolutionary base areas and the Long March of the Red Army, to Japan's invasion of China and the nationwide War of Resistance, the Pacific War, the War of Liberation and the founding of the People's Republic of China, the War to Resist US Aggression and Aid Korea and the Vietnamese people's war of resistance against France, ending with the Geneva Conference of 1954. The view covers all of Asia: Japanese expansion, Korea, Siberia, Indochina, Southeast, South, Central and West Asia are all on the map.
 
-The map has 330 states, factions, base areas and colonial divisions; the allegiance over time of 1,486 cities and towns; 471 battles, 499 events and 82 campaign routes (the four Long March routes and the Western Route Army, the Korean War, the advance into Xizang and the Indochina War are marked stage by stage with arrival dates); 134 capitals and seats, 85 railways, 56 concessions and leased territories and 33 passes.
+The map has 330 states, factions, base areas and colonial divisions; the allegiance over time of 1,499 cities and towns; 471 battles, 499 events and 82 campaign routes (the four Long March routes and the Western Route Army, the Korean War, the advance into Xizang and the Indochina War are marked stage by stage with arrival dates); 134 capitals and seats, 85 railways, 56 concessions and leased territories and 33 passes.
 
 It continues the *Qing* map (1644–1911): the two maps share the August 1910 snapshot, and this map is authoritative for it. The Qing map copies its territories (the Qing's outline as is, its interior divided into the Qing map's provinces and dependencies), and every point must belong to the same state in both. From 1842 the Qing map reads this map's allegiance points (`content/seeds/`) and the concessions and railways opened before 1911 (`content/items/`), so when `python run.py minguo-xinzhongguo` rebuilds this volume in the monorepo, the Qing volume's stage 1 and territories are recomputed as well.
 
@@ -76,7 +76,7 @@ eras/minguo-xinzhongguo/
 │   ├── AGENTS.md          content format and style rules (shared conventions when several people write)
 │   ├── nodes.txt          115 snapshots: year.month | era | title
 │   ├── desc/              snapshot descriptions, one file per period
-│   ├── seeds/             1,486 places: cn China (incl. Outer Mongolia, Xizang, Taiwan), ne Northeast Asia, se Southeast Asia and the Pacific, sw South, Central and West Asia
+│   ├── seeds/             1,499 places: cn China (incl. Outer Mongolia, Xizang, Taiwan), ne Northeast Asia, se Southeast Asia and the Pacific, sw South, Central and West Asia
 │   ├── snaps/             allegiance at each snapshot: cn1–cn7 seven periods of China, ne, se, sw three regions
 │   ├── units/             states, factions, base areas, colonial divisions: core.py the shared core, the rest by period and region
 │   ├── notes/             notes for the shared units in core.py

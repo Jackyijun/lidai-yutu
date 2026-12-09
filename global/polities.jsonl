@@ -941,8 +941,10 @@
 {"id":"单马令","n":"单马令","kind":"state","eras":["yuanming","qing"],"refs":["yuanming:单马令","qing:单马令"],"colors":{"yuanming":["#A7B67C","#B9CB84"],"qing":["#A7B67C","#B9CB84"]},"en":"Tambralinga"}
 {"id":"南直隶","n":"南直隶","kind":"zhen","eras":["yuanming","qing"],"refs":["yuanming:南直隶","qing:南直隶"],"colors":{"yuanming":["#8775A9","#9B84C4"],"qing":["#8775A9","#9B84C4"]},"en":"Southern Zhili"}
 {"id":"卡卡提亚王朝","n":"卡卡提亚王朝","kind":"state","eras":["yuanming"],"refs":["yuanming:卡卡提亚"],"colors":{"yuanming":["#4A9079","#4EA589"]},"en":"Kakatiyas"}
+{"id":"卡奇","n":"卡奇","kind":"state","eras":["yuanming","qing"],"refs":["yuanming:卡奇","qing:卡奇"],"colors":{"yuanming":["#5C8E67","#65A373"],"qing":["#5C8E67","#65A373"]},"en":"Cutch"}
 {"id":"卡尔特王朝","n":"卡尔特王朝","kind":"state","eras":["yuanming"],"refs":["yuanming:卡尔特"],"colors":{"yuanming":["#3B8F93","#39A4A9"]},"en":"Kartids"}
 {"id":"卡拉曼贝伊国","n":"卡拉曼贝伊国","kind":"state","eras":["yuanming"],"refs":["yuanming:卡拉曼"],"colors":{"yuanming":["#D2BC82","#E9CF88"]},"en":"Beylik of Karaman"}
+{"id":"卡提阿瓦诸邦","n":"卡提阿瓦诸邦","kind":"state","eras":["yuanming","qing"],"refs":["yuanming:卡提阿瓦诸邦","qing:卡提阿瓦诸邦"],"colors":{"yuanming":["#7CCED2","#7FE4E9"],"qing":["#7CCED2","#7FE4E9"]},"en":"Kathiawar states"}
 {"id":"卡雷西贝伊国","n":"卡雷西贝伊国","kind":"state","eras":["yuanming"],"refs":["yuanming:卡雷西"],"colors":{"yuanming":["#7A8750","#8B9A57"]},"en":"Beylik of Karasi"}
 {"id":"古吉拉特苏丹国","n":"古吉拉特苏丹国","kind":"state","eras":["yuanming"],"refs":["yuanming:古吉拉特"],"colors":{"yuanming":["#E6A9C5","#FFB9D9"]},"en":"Gujarat Sultanate"}
 {"id":"古里（卡利卡特）","n":"古里（卡利卡特）","kind":"state","eras":["yuanming","qing"],"refs":["yuanming:古里","qing:古里"],"colors":{"yuanming":["#6D7EB1","#7B8FCD"],"qing":["#6D7EB1","#7B8FCD"]},"en":"Calicut"}
