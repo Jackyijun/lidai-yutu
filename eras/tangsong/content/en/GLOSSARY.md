@@ -21,7 +21,11 @@
 | 州（多音节专名） | 分写 Zhou | 安乐州 Anle Zhou、万安州 Wan'an Zhou |
 | 府 / 军 | 分写，不意译 | 京兆府 Jingzhao Fu、兴王府 Xingwang Fu、天雄军 Tianxiong Jun |
 | 县 / 郡 | County / Commandery | 马邑县 Mayi County、东平郡 Dongping Commandery |
-| 州下县（「Y县（属X州）」） | Y County (under X州名) | 上元县（属润州）Shangyuan County (under Runzhou)、舍城县（属琼州）Shecheng County (under Qiongzhou) |
+| 州下县、郡下县（「X州Y县」「X郡Y县」） | Y County, X州名；Y County, X Commandery | 徐州符离县 Fuli County, Xuzhou、彭城郡符离县 Fuli County, Pengcheng Commandery |
+| 「X州地」「X州Y县地」 | part of X州名；part of Y County, X州名 | 合州地 part of Hezhou、恩州阳江县地 part of Yangjiang County, Enzhou |
+| 「X故城」「古X城」「X故郡城」「X故都」 | Old city of X；Old X City；Old seat of X Commandery；Old X capital | 原州故城 Old city of Yuanzhou、古回鹘城 Old Uyghur City、辽西故郡城 Old seat of Liaoxi Commandery、渤海故都 Old Balhae capital |
+| 侨置的「行X州」 | X州名 (provisional seat) | 行原州 Yuanzhou (provisional seat)、行渭州 Weizhou (provisional seat) |
+| 县降为镇（「X州Y镇」） | Y Town, X州名 | 澶州顿丘镇 Dunqiu Town, Chanzhou（与军镇 Garrison 区别） |
 | 城 | City；英文已有定名的从定名 | 太和城 Taihe City、中受降城 Central Shouxiang City、石堡城 Shibao Fortress |
 | 城址 / 遗址（今地括注） | X city site / X ruins | （珠崖岭城址）(Zhuyaling city site) |
 | 镇（军镇）/ 守捉 | Garrison | 播仙镇 Boxian Garrison、葱岭守捉 Congling Garrison、清海镇 Cheonghae Garrison |
@@ -50,8 +54,8 @@
 | 吐蕃 | Tibetan Empire（短名 Tibet） | 842 年后的吐蕃诸部作 Tibetan tribes |
 | 契丹 | Khitan | 作政权名用于胜负、标题（Khitan defeated Balhae）；947 年后的当年别名作 Liao |
 | 渤海 | Balhae | 渤海的府州用拼音（同宋元）；渤海人名用新罗马字（大諲譔 Dae Inseon） |
-| 新罗、后百济、泰封 | Silla、Later Baekje、Taebong | 新罗州名用新罗马字（汉州 Hanju、武珍州 Mujinju），不套用同名的中国州名拼音 |
-| 越南 | 越南读音，保留声调符号 | 州名同宋元（交州 Giao Châu、爱州 Ái Châu）；人名 Ngô Quyền、Khúc Hạo；唐的建置名用拼音（安南 Annan、静海 Jinghai）；今地里有英文通行名的大城市不加声调（Hanoi、Haiphong、Da Nang），其余保留（Ninh Bình、Quảng Nam） |
+| 新罗、后百济、泰封、高丽 | Silla、Later Baekje、Taebong、Goryeo | 州名用新罗马字（汉州 Hanju、武珍州 Mujinju），与中国州名同字的也一样（广州、光州都作 Gwangju），不套用中国州名的拼音；郡作 -gun（永丰郡 Yeongpung-gun、铁城郡 Cheolseong-gun）；京、都照读音（东原京 Dongwongyeong、皇都 Hwangdo、西都 Seodo）；都护府作新罗马字 + Protectorate（高丽安南都护府 Annam Protectorate，与唐的安南 Annan 有意区别） |
+| 越南 | 越南读音，保留声调符号 | 州名同宋元（交州 Giao Châu、爱州 Ái Châu）；人名 Ngô Quyền、Khúc Hạo；唐的建置名用拼音（安南 Annan、静海 Jinghai）；今地里有英文通行名的大城市不加声调（Hanoi、Haiphong、Da Nang），其余保留（Ninh Bình、Quảng Nam）；「X州Y县」县名用拼音、州名用越南字（驩州怀驩县 Huaihuan County, Hoan Châu） |
 | 环王、文单 | Huanwang (Champa)、Wendan (Land Chenla) | 唐人自起的国名照拼音，括注通行名 |
 | 安史之乱 | An Lushan Rebellion | 通行写法；燕（安史）作 Yan (An Lushan and Shi Siming) |
 

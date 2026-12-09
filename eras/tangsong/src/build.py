@@ -62,15 +62,23 @@ for line in open(C.CONTENT / "seeds.txt", encoding="utf8"):
     if not line or line.startswith("#"): continue
     t = line.split()
     sid, lo, la, mod = t[0], float(t[1]), float(t[2]), t[3]
-    typ, names = "z", None
+    typ, names, vis = "z", None, None
     for x in t[4:]:
         if x in ("c", "r", "z"): typ = x
         elif x.startswith("N="):
             names = []
             for part in x[2:].split(","):
                 y, n = part.split(":", 1); names.append([int(y), n])
+        elif x.startswith("V="): vis = int(x[2:])   # 从这一年起才显示（州未置、城未建以前的节点不画、不列沿革；仍照常参与分区）
+        elif x.startswith("R="): pass               # 可达代价倍数：只有统一引擎读（core/engine/data.py 的 reach_mult），第 1 段不用
+        else: raise SystemExit(f"seeds.txt 看不懂的写法：{sid} {x}")
+    if names:
+        ys = [y for y, _ in names]
+        assert ys[0] == 0 and ys == sorted(set(ys)), ("N= 须从 0: 写起、年份递增", sid)
+    if vis is not None:
+        assert typ != "r" and 755 < vis <= 979, ("V= 只给显示的点用，年份在 756—979 之间", sid, vis)
     disp = sid.split("·")[0]   # “新州·岭南” 显示为 “新州”
-    SEEDS.append(dict(id=sid, n=disp, lon=lo, lat=la, mod=mod, t=typ, names=names))
+    SEEDS.append(dict(id=sid, n=disp, lon=lo, lat=la, mod=mod, t=typ, names=names, v=vis))
 SID = {s["id"]: i for i, s in enumerate(SEEDS)}
 assert len(SID) == len(SEEDS), "seeds.txt 中有重复的 ID"
 print("seeds", len(SEEDS))
@@ -91,6 +99,11 @@ for sn in SNAPS:
     if missing: print("  unassigned at", sn["y"], missing)
 
 def pol_of(st, uk): return st["pol"].get(uk, UNITS[UK[uk]]["pol"])
+
+for sn in SNAPS:   # 治所不许落在还没显示的点上（页面会把它悄悄丢掉）
+    for uk, sid in sn["st"]["seat"].items():
+        v = SEEDS[SID[sid]]["v"]
+        assert v is None or sn["y"] >= v, ("治所落在还没显示的点上", sn["y"], uk, sid, v)
 
 # ======================================================================
 # 3. 读底图：陆地、湖泊、Natural Earth 地理区（荒漠）、河道
@@ -263,6 +276,8 @@ for nm, mod, nename, note in IM.DESERTS:
 
 for nm, mod, lo, la, st, yrs, note, at in IM.CAPITALS:
     assert st in UK, ("都城所属政权不存在", st)
+    v = SEEDS[SID[at]]["v"] if at in SID else None   # 都城所在的点要在为都之年已经显示
+    assert v is None or all(a >= v for a, _ in yrs), ("都城为都之年早于所在点的显示年", nm, at, v)
     add_item(dict(c="capital", old=nm, mod=mod, lon=lo, lat=la, st=UK[st], yrs=yrs, note=note, at=SID.get(at) if at else None))
 for nm, mod, lo, la, y, yt, sides, cmd, note in IM.BATTLES:
     add_item(dict(c="battle", old=nm, mod=mod, lon=lo, lat=la, y=y, yt=yt, sides=sides, cmd=cmd, note=note))
@@ -302,7 +317,8 @@ print("regions", [(ITEMS[r["it"]]["old"], [g["n"] for g in r["groups"]]) for r i
 GEO = dict(land=LAND_OUT, prov=PROV, border=BORDER, rivers=RIV_OUT, lakes=LAKES, canals=CAN, deserts=DES, snaps=OUTSN, regions=REG_OUT, routes=ROUTES,
            ext=[LON0, LON1, LAT0, LAT1], first=C.FIRST)
 UOUT = [dict(k=u["k"], n=u["n"], kind=u["kind"], note=u["note"]) for i, u in enumerate(UNITS)]
-SOUT = [dict(id=s["id"], n=s["n"], mod=s["mod"], lon=s["lon"], lat=s["lat"], t=s["t"], **({"nm": s["names"]} if s["names"] else {})) for s in SEEDS]
+SOUT = [dict(id=s["id"], n=s["n"], mod=s["mod"], lon=s["lon"], lat=s["lat"], t=s["t"], **({"nm": s["names"]} if s["names"] else {}),
+             **({"v": s["v"]} if s["v"] is not None else {})) for s in SEEDS]
 DATA = dict(units=UOUT, seeds=SOUT, items=ITEMS)
 C.BUILD.mkdir(exist_ok=True)
 json.dump(GEO, open(C.BUILD / "geo.json", "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))

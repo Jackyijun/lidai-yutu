@@ -898,7 +898,9 @@
    "海陵": "Hailing",
    "海陵县": "Hailing County",
    "吴州": "Wuzhou",
-   "海陵郡": "Hailing Commandery"
+   "海陵郡": "Hailing Commandery",
+   "广陵郡海陵县": "Hailing County, Guangling Commandery",
+   "扬州海陵县": "Hailing County, Yangzhou"
   }
  },
  "楚州": {
@@ -1984,7 +1986,8 @@
   "n": {
    "振州": "Zhenzhou",
    "临振郡": "Linzhen Commandery",
-   "临振县": "Linzhen County"
+   "临振县": "Linzhen County",
+   "延德郡": "Yande Commandery"
   }
  },
  "交州": {

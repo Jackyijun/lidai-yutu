@@ -185,7 +185,7 @@ The template has four placeholders: `__GEO__`, `__DATA__`, `__UCSS_LIGHT__` and 
 2. assign it to a unit in the `@755` block of `snaps.txt` (the first snapshot must give every point an allegiance, otherwise the build prints an `unassigned` warning)
 3. run `python run.py tangsong` at the monorepo root and open `docs/tangsong/index.html` to check that the territories in 755 look right
 
-**Rename a prefecture**: add `N=0:old-name,year:new-name` to its line in `seeds.txt`, e.g. `N=0:汴州,907:开封府`.
+**Rename a prefecture**: add `N=0:old-name,year:new-name` to its line in `seeds.txt`, e.g. `N=0:汴州,907:开封府`. While the prefecture does not yet exist, has been abolished, or has its seat elsewhere, a point that is a county seat is named after the county and the prefecture it belongs to (the commandery in 755–757), e.g. `N=0:彭城郡符离县,758:徐州符离县,809:宿州`; a point with no county seat is written "part of" a prefecture (「某州地」). A point that has neither a county seat nor a town until the prefecture is set up or the town built gets `V=` with that year, and earlier snapshots do not draw it (`儒州 … V=907`); it still takes part in the territory computation, so the 755 snapshot must still assign it. The conventions are written at the head of `seeds.txt`.
 
 **Add a snapshot** (790, say): insert between `@787` and `@794` in `snaps.txt`:
 
