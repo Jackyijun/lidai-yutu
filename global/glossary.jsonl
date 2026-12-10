@@ -1438,7 +1438,6 @@
 {"id":"灵州","kind":"place","zh":"灵州","en":"Lingzhou"}
 {"id":"灵州","kind":"place","zh":"西平府（灵州）","en":"Xiping Fu (Lingzhou)"}
 {"id":"宁夏","kind":"place","zh":"宁夏","en":"Ningxia"}
-{"id":"固原","kind":"place","zh":"固原","en":"Guyuan"}
 {"id":"广源州","kind":"place","zh":"高平","en":"Cao Bằng"}
 {"id":"广源州","kind":"place","zh":"高平（莫朝）","en":"Cao Bằng (Mạc dynasty)"}
 {"id":"广源州","kind":"place","zh":"广源州","en":"Quảng Nguyên Châu"}
@@ -1450,6 +1449,7 @@
 {"id":"合州","kind":"place","zh":"合州","en":"Hezhou"}
 {"id":"兴庆府","kind":"place","zh":"兴庆府","en":"Xingqing Fu"}
 {"id":"原州","kind":"place","zh":"高平","en":"Gaoping"}
+{"id":"原州","kind":"place","zh":"固原","en":"Guyuan"}
 {"id":"原州","kind":"place","zh":"镇戎军","en":"Zhenrong Jun"}
 {"id":"原州","kind":"place","zh":"原州","en":"Yuanzhou"}
 {"id":"钓鱼城","kind":"place","zh":"钓鱼城","en":"Diaoyu Fortress"}
@@ -1469,9 +1469,9 @@
 {"id":"东溪","kind":"place","zh":"东溪","en":"Đông Khê"}
 {"id":"渝州","kind":"place","zh":"江州","en":"Jiangzhou"}
 {"id":"渝州","kind":"place","zh":"江州（巴郡）","en":"Jiangzhou (Ba Commandery)"}
+{"id":"渝州","kind":"place","zh":"重庆","en":"Chongqing"}
 {"id":"渝州","kind":"place","zh":"渝州","en":"Yuzhou"}
 {"id":"渝州","kind":"place","zh":"重庆（夏）","en":"Chongqing (Xia)"}
-{"id":"重庆","kind":"place","zh":"重庆","en":"Chongqing"}
 {"id":"陇关","kind":"place","zh":"陇关","en":"Long Pass"}
 {"id":"泗城","kind":"place","zh":"泗城","en":"Sicheng"}
 {"id":"镇安","kind":"place","zh":"镇安","en":"Zhen'an"}
@@ -3180,7 +3180,6 @@
 {"id":"凌源","kind":"place","zh":"凌源","en":"Lingyuan"}
 {"id":"广德","kind":"place","zh":"广德","en":"Guangde"}
 {"id":"望加锡","kind":"place","zh":"望加锡","en":"Makassar"}
-{"id":"镇江","kind":"place","zh":"镇江","en":"Zhenjiang"}
 {"id":"扬州","kind":"place","zh":"邗","en":"Han"}
 {"id":"扬州","kind":"place","zh":"广陵","en":"Guangling"}
 {"id":"扬州","kind":"place","zh":"扬州","en":"Yangzhou"}
@@ -3190,6 +3189,7 @@
 {"id":"扬州","kind":"place","zh":"广陵（江都）","en":"Guangling (Jiangdu)"}
 {"id":"润州","kind":"place","zh":"朱方","en":"Zhufang"}
 {"id":"润州","kind":"place","zh":"京口","en":"Jingkou"}
+{"id":"润州","kind":"place","zh":"镇江","en":"Zhenjiang"}
 {"id":"润州","kind":"place","zh":"润州","en":"Runzhou"}
 {"id":"高邮","kind":"place","zh":"高邮","en":"Gaoyou"}
 {"id":"高邮","kind":"place","zh":"高邮（大周）","en":"Gaoyou (Great Zhou)"}
@@ -3439,6 +3439,7 @@
 {"id":"新城","kind":"place","zh":"抚顺","en":"Fushun"}
 {"id":"长春州","kind":"place","zh":"长春州","en":"Changchun Zhou"}
 {"id":"齐齐哈尔","kind":"place","zh":"齐齐哈尔","en":"Qiqihar"}
+{"id":"韩州","kind":"place","zh":"韩州","en":"Hanzhou"}
 {"id":"乌骨城","kind":"place","zh":"凤城","en":"Fengcheng"}
 {"id":"乌骨城","kind":"place","zh":"开州","en":"Kaizhou"}
 {"id":"乌骨城","kind":"place","zh":"乌骨城","en":"Ogol Fortress"}

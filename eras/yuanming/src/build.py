@@ -57,7 +57,7 @@ def ne(name): return json.load(open(C.NE_DIR / f"{name}.geojson", encoding="utf8
 # ======================================================================
 # 1. 归属点（州府、城邑、区域辅助点）
 # ======================================================================
-def read_seeds(path):
+def read_seeds(path, songyuan=False):   # songyuan=True：读宋元卷的点，放过它的 V=
     """seeds.txt：ID 经度 纬度 今地 [类型] [N=年:名,…] [R=可达代价倍数] [^年份] [~年份]（写法同宋元卷；^ ~ 见本卷 seeds.txt「明代补的点」一节）"""
     out = []
     for line in open(path, encoding="utf8"):
@@ -74,6 +74,7 @@ def read_seeds(path):
                 for part in x[2:].split(","):
                     y, n = part.split(":", 1); names.append([int(y), n])
             elif x.startswith("R="): reach = float(x[2:])
+            elif x.startswith("V=") and songyuan: int(x[2:])   # 宋元卷的起显年（1279 年以前），本卷用不到
             else: raise SystemExit(f"{path.name} 无法识别的字段：{line}")
         assert LON0 < lo < LON1 and LAT0 < la < LAT1, ("归属点在全图范围外", sid)
         if a != [None, None] and not (a[0] is None or a[1] is None or a[0] < a[1]):
@@ -83,7 +84,7 @@ def read_seeds(path):
     return out
 
 
-SHARED = read_seeds(C.SONGYUAN / "content" / "seeds.txt")      # 宋元卷的点：共用，坐标、今地、1279 年以前的名称照它
+SHARED = read_seeds(C.SONGYUAN / "content" / "seeds.txt", songyuan=True)      # 宋元卷的点：共用，坐标、今地、1279 年以前的名称照它
 OWN = read_seeds(C.CONTENT / "seeds.txt")                       # 本卷补的点
 SEEDS = SHARED + OWN
 for line in open(C.CONTENT / "names.txt", encoding="utf8"):     # 宋元卷的点 1280 年以后的改名，接在它原有的沿革后面

@@ -41,6 +41,13 @@
 | 羁縻 | loose-rein | 羁縻州 loose-rein prefectures |
 | 蛮 / 蛮地 | tribes / tribal land（不用 barbarian） | 两林蛮 Lianglin tribes |
 | 行在 / 行朝 | temporary capital / court in flight | 临安府（行在）Lin'an Fu (temporary capital) |
+| 州下县（「X州Y县」「X府Y县」「X军Y县」） | Y County, X | 岚州静乐县 Jingle County, Lanzhou；平定军辽山县 Liaoshan County, Pingding Jun |
+| 「X州地」 | part of X | 沅州地 part of Yuanzhou |
+| 故城 / 州废 | Old city of X / X (abandoned) | 虢州故城 Old city of Guozhou；瓜州（废）Guazhou (abandoned) |
+| 寨 | X Fort | 米脂寨 Mizhi Fort、定川寨 Dingchuan Fort |
+| 元代路名（中文不带「路」） | 只拼专名，两州合称连写；与他名易混的意译 | 平江 Pingjiang、怀孟 Huaimeng；开封 1233 年的「南京」作 Southern Capital（免与今南京混） |
+| 高丽 府 / 县 / 都护府 / 镇 | 新罗马字 -bu / -hyeon，Protectorate，Garrison | 河西府 Haseo-bu、海阳县 Haeyang-hyeon、庆兴都护府 Gyeongheung Protectorate、咸新镇 Hamsin Garrison |
+| 越南 府 / 州 | 越南读音 Phủ / Châu | 长安府 Trường Yên Phủ、顺州 Thuận Châu |
 
 ## 三、政区层级
 

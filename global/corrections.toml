@@ -21,14 +21,6 @@ what = "「文单（陆真腊）」改为「真腊（吴哥）」。疆域在本
 why = "802 年阇耶跋摩二世统一陆、水真腊，建吴哥王朝。979 年节点照宋元卷。"
 
 [[fix]]
-id = "songyuan-indrapura"
-step = 3
-era = "songyuan、yuanming、qing"
-at = "1000 年以后各节点"
-what = "州府「因陀罗补罗」1000 年改名「毗阇耶（迁都）」不对：迁都的是占城朝廷，因陀罗补罗这个点没动，名字应保留；毗阇耶另有一点"
-why = "1000 年占城迁都毗阇耶（今平定），因陀罗补罗仍是占城北部的城邑。"
-
-[[fix]]
 id = "daxing"
 step = 3
 era = "liangjin-nanbeichao、suitang"

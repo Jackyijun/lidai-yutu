@@ -10,7 +10,8 @@
   "n": {
    "万安军": "Wan'an Jun",
    "万安州": "Wan'an Zhou",
-   "万州": "Wanzhou"
+   "万州": "Wanzhou",
+   "琼州万宁县": "Wanning County, Qiongzhou"
   }
  },
  "万州": {
@@ -38,8 +39,7 @@
  "下诺夫哥罗德": {
   "mod": "Nizhny Novgorod, Russia",
   "n": {
-   "下诺夫哥罗德": "Nizhny Novgorod",
-   "奥卡河口": "Mouth of the Oka"
+   "下诺夫哥罗德": "Nizhny Novgorod"
   }
  },
  "不里阿耳": {
@@ -78,7 +78,8 @@
   "mod": "Baita, Hohhot, Inner Mongolia",
   "n": {
    "丰州": "Fengzhou",
-   "归化城": "Guihua City"
+   "归化城": "Guihua City",
+   "天德府": "Tiande Fu"
   }
  },
  "临安·滇": {
@@ -189,7 +190,7 @@
   "n": {
    "五国城": "Wuguo City",
    "五国头城": "Wuguotou City",
-   "胡里改": "Huligai"
+   "胡里改（五国城）": "Huligai (Wuguo City)"
   }
  },
  "亚丁": {
@@ -234,7 +235,8 @@
    "京兆府": "Jingzhao Fu",
    "奉元": "Fengyuan",
    "安西府": "Anxi Fu",
-   "西安府": "Xi'an Fu"
+   "西安府": "Xi'an Fu",
+   "安西": "Anxi"
   }
  },
  "亳州": {
@@ -342,8 +344,8 @@
   "n": {
    "保定": "Baoding",
    "保州": "Baozhou",
-   "顺天府": "Shuntian Fu",
-   "保定府": "Baoding Fu"
+   "保定府": "Baoding Fu",
+   "顺天": "Shuntian"
   }
  },
  "保州·鸭绿": {
@@ -352,7 +354,8 @@
    "义州（高丽）": "Uiju (Goryeo)",
    "保州": "Baozhou",
    "来远城": "Laiyuan City",
-   "义州": "Uiju"
+   "义州": "Uiju",
+   "咸新镇": "Hamsin Garrison"
   }
  },
  "保靖": {
@@ -385,7 +388,9 @@
   "mod": "Zhonghe, Danzhou, Hainan",
   "n": {
    "儋州": "Danzhou",
-   "昌化军": "Changhua Jun"
+   "昌化军": "Changhua Jun",
+   "琼州宜伦县": "Yilun County, Qiongzhou",
+   "南宁军": "Nanning Jun"
   }
  },
  "儒州": {
@@ -393,7 +398,12 @@
   "n": {
    "儒州": "Ruzhou",
    "隆庆州": "Longqing Zhou",
-   "延庆州": "Yanqing Zhou"
+   "延庆州": "Yanqing Zhou",
+   "奉圣州缙山县": "Jinshan County, Fengsheng Zhou",
+   "德兴府缙山县": "Jinshan County, Dexing Fu",
+   "镇州": "Zhenzhou",
+   "奉圣州地": "part of Fengsheng Zhou",
+   "龙庆州": "Longqing Zhou"
   }
  },
  "元江": {
@@ -406,7 +416,8 @@
  "光州": {
   "mod": "Huangchuan, Henan",
   "n": {
-   "光州": "Guangzhou"
+   "光州": "Guangzhou",
+   "蒋州": "Jiangzhou"
   }
  },
  "克什米尔": {
@@ -491,7 +502,9 @@
   "mod": "Putian, Fujian",
   "n": {
    "兴化军": "Xinghua Jun",
-   "兴化府": "Xinghua Fu"
+   "兴化府": "Xinghua Fu",
+   "兴化军莆田县": "Putian County, Xinghua Jun",
+   "兴化": "Xinghua"
   }
  },
  "兴州": {
@@ -509,7 +522,8 @@
    "兴庆府": "Xingqing Fu",
    "宁夏": "Ningxia",
    "怀远镇": "Huaiyuan Town",
-   "宁夏卫": "Ningxia Guard"
+   "宁夏卫": "Ningxia Guard",
+   "中兴府": "Zhongxing Fu"
   }
  },
  "养吉干": {
@@ -528,8 +542,7 @@
  "净州": {
   "mod": "Siziwang Banner (Ongud lands), Inner Mongolia",
   "n": {
-   "净州": "Jingzhou",
-   "黑水新城": "Heishui New City"
+   "净州": "Jingzhou"
   }
  },
  "凉州": {
@@ -537,7 +550,8 @@
   "n": {
    "凉州": "Liangzhou",
    "凉州（西凉府）": "Liangzhou (Xiliang Fu)",
-   "凉州卫": "Liangzhou Guard"
+   "凉州卫": "Liangzhou Guard",
+   "西凉州": "Xiliang Zhou"
   }
  },
  "凤州": {
@@ -562,7 +576,11 @@
   "mod": "Guangyuan, Sichuan",
   "n": {
    "利州": "Lizhou",
-   "广元县": "Guangyuan County"
+   "广元县": "Guangyuan County",
+   "利州（废）": "Lizhou (abandoned)",
+   "广元": "Guangyuan",
+   "广元府": "Guangyuan Fu",
+   "广元州": "Guangyuan Zhou"
   }
  },
  "利沃夫": {
@@ -587,7 +605,8 @@
   "mod": "Rey, south of Tehran, Iran",
   "n": {
    "剌夷": "Rayy",
-   "剌夷（雷伊）": "Rayy"
+   "剌夷（雷伊）": "Rayy",
+   "剌夷故城（雷伊）": "Old city of Rayy"
   }
  },
  "剑川": {
@@ -599,7 +618,8 @@
  "剑州": {
   "mod": "Jiange, Sichuan",
   "n": {
-   "剑州": "Jianzhou"
+   "剑州": "Jianzhou",
+   "隆庆府": "Longqing Fu"
   }
  },
  "加兹尼": {
@@ -643,7 +663,8 @@
  "勒克瑙蒂": {
   "mod": "Gaur, West Bengal, India",
   "n": {
-   "勒克瑙蒂": "Lakhnauti"
+   "勒克瑙蒂": "Lakhnauti",
+   "高尔": "Gaur"
   }
  },
  "北大年": {
@@ -659,7 +680,8 @@
    "应天府": "Yingtian Fu",
    "建康府": "Jiankang Fu",
    "江宁府": "Jiangning Fu",
-   "集庆": "Jiqing"
+   "集庆": "Jiqing",
+   "建康": "Jiankang"
   }
  },
  "华州": {
@@ -705,7 +727,9 @@
   "n": {
    "南州": "Nanzhou",
    "南平军": "Nanping Jun",
-   "綦江县": "Qijiang County"
+   "綦江县": "Qijiang County",
+   "南州（羁縻）": "Nanzhou (loose-rein)",
+   "怀化军": "Huaihua Jun"
   }
  },
  "南巫里": {
@@ -739,7 +763,8 @@
   "mod": "Liaocheng, Shandong",
   "n": {
    "博州": "Bozhou",
-   "东昌府": "Dongchang Fu"
+   "东昌府": "Dongchang Fu",
+   "东昌": "Dongchang"
   }
  },
  "占碑": {
@@ -783,7 +808,8 @@
   "n": {
    "卫州": "Weizhou",
    "卫辉": "Weihui",
-   "卫辉府": "Weihui Fu"
+   "卫辉府": "Weihui Fu",
+   "卫州汲县": "Ji County, Weizhou"
   }
  },
  "叙州": {
@@ -791,7 +817,9 @@
   "n": {
    "叙州": "Xuzhou",
    "叙州（蛮地）": "Xuzhou (tribal land)",
-   "沅州": "Yuanzhou"
+   "沅州地": "part of Yuanzhou",
+   "沅州黔阳县": "Qianyang County, Yuanzhou",
+   "黔阳县": "Qianyang County"
   }
  },
  "叠州": {
@@ -811,7 +839,8 @@
   "mod": "Firuzkuh, Ghor Province, Afghanistan",
   "n": {
    "古尔": "Ghor",
-   "菲鲁兹库赫": "Firuzkuh"
+   "菲鲁兹库赫": "Firuzkuh",
+   "菲鲁兹库赫故城": "Old city of Firuzkuh"
   }
  },
  "古尔伯加": {
@@ -953,7 +982,8 @@
  "哈兰": {
   "mod": "Harran, Turkey",
   "n": {
-   "哈兰": "Harran"
+   "哈兰": "Harran",
+   "哈兰故城": "Old city of Harran"
   }
  },
  "哈勒比德": {
@@ -1018,7 +1048,7 @@
   "mod": "Đồng Dương, Đà Nẵng, Vietnam",
   "n": {
    "因陀罗补罗": "Indrapura",
-   "毗阇耶（迁都）": "Vijaya (capital moved)"
+   "因陀罗补罗（故都）": "Indrapura (former capital)"
   }
  },
  "图尔库": {
@@ -1051,13 +1081,15 @@
   "mod": "Huangling, Shaanxi",
   "n": {
    "坊州": "Fangzhou",
-   "中部县": "Zhongbu County"
+   "中部县": "Zhongbu County",
+   "鄜州中部县": "Zhongbu County, Fuzhou"
   }
  },
  "坎大哈": {
   "mod": "Kandahar, Afghanistan",
   "n": {
-   "坎大哈": "Kandahar"
+   "坎大哈": "Kandahar",
+   "特吉纳巴德（坎大哈）": "Teginabad (Kandahar)"
   }
  },
  "坎瑙季": {
@@ -1070,7 +1102,8 @@
   "mod": "Heraklion, Crete, Greece",
   "n": {
    "坎迪亚": "Candia",
-   "坎迪亚（克里特）": "Candia (Crete)"
+   "坎迪亚（克里特）": "Candia (Crete)",
+   "汉达克斯（克里特）": "Chandax (Crete)"
   }
  },
  "坦焦尔": {
@@ -1188,7 +1221,9 @@
   "mod": "Tongjiang, Sichuan",
   "n": {
    "壁州": "Bizhou",
-   "通江县": "Tongjiang County"
+   "通江县": "Tongjiang County",
+   "巴州通江县": "Tongjiang County, Bazhou",
+   "巴州地": "part of Bazhou"
   }
  },
  "士麦那": {
@@ -1208,8 +1243,10 @@
   "mod": "Tianmen, Hubei",
   "n": {
    "复州": "Fuzhou",
-   "沔阳": "Mianyang",
-   "沔阳州": "Mianyang Zhou"
+   "安州景陵县": "Jingling County, Anzhou",
+   "复州景陵县": "Jingling County, Fuzhou",
+   "沔阳府景陵县": "Jingling County, Mianyang Fu",
+   "景陵县": "Jingling County"
   }
  },
  "复州·辽东": {
@@ -1243,7 +1280,7 @@
   "mod": "Skardu, Pakistan",
   "n": {
    "大勃律": "Great Balur",
-   "巴尔蒂": "Baltistan"
+   "大勃律（巴尔蒂）": "Great Balur (Baltistan)"
   }
  },
  "大名府": {
@@ -1275,7 +1312,8 @@
  "天德军": {
   "mod": "around Urad Front Banner, Inner Mongolia",
   "n": {
-   "天德军": "Tiande Jun"
+   "天德军": "Tiande Jun",
+   "天德军故城": "Old city of Tiande Jun"
   }
  },
  "天津": {
@@ -1298,7 +1336,9 @@
    "冀宁": "Jining",
    "太原府": "Taiyuan Fu",
    "太原府（晋阳）": "Taiyuan Fu (Jinyang)",
-   "并州": "Bingzhou"
+   "并州": "Bingzhou",
+   "并州地": "part of Bingzhou",
+   "太原": "Taiyuan"
   }
  },
  "太和城": {
@@ -1324,7 +1364,8 @@
   "mod": "Dangtu, Anhui",
   "n": {
    "太平州": "Taiping Zhou",
-   "太平府": "Taiping Fu"
+   "太平府": "Taiping Fu",
+   "太平": "Taiping"
   }
  },
  "夷州": {
@@ -1333,7 +1374,9 @@
    "夷州": "Yizhou",
    "夷州（羁縻）": "Yizhou (loose-rein)",
    "龙泉县": "Longquan County",
-   "龙泉坪长官司": "Longquanping Chieftaincy"
+   "龙泉坪长官司": "Longquanping Chieftaincy",
+   "承州": "Chengzhou",
+   "珍州绥阳县": "Suiyang County, Zhenzhou"
   }
  },
  "奄美": {
@@ -1395,7 +1438,11 @@
   "n": {
    "可汗州": "Kehan Zhou",
    "妫州": "Guizhou",
-   "怀来": "Huailai"
+   "怀来": "Huailai",
+   "奉圣州妫川县": "Guichuan County, Fengsheng Zhou",
+   "德兴府妫川县": "Guichuan County, Dexing Fu",
+   "奉圣州怀来县": "Huailai County, Fengsheng Zhou",
+   "龙庆州怀来县": "Huailai County, Longqing Zhou"
   }
  },
  "姚州": {
@@ -1467,8 +1514,7 @@
  "宁江州": {
   "mod": "Songyuan, Jilin",
   "n": {
-   "宁江州": "Ningjiang Zhou",
-   "肇州": "Zhaozhou"
+   "宁江州": "Ningjiang Zhou"
   }
  },
  "宁远": {
@@ -1531,13 +1577,15 @@
   "mod": "Jeonju, South Korea",
   "n": {
    "全州": "Jeonju",
-   "完山州": "Wansanju"
+   "完山州": "Wansanju",
+   "安南大都护府": "Annam Grand Protectorate"
   }
  },
  "宕州": {
   "mod": "Dangchang, Gansu",
   "n": {
-   "宕州": "Dangzhou"
+   "宕州": "Dangzhou",
+   "宕昌寨": "Dangchang Fort"
   }
  },
  "定州": {
@@ -1557,21 +1605,27 @@
   "mod": "Yizhou, Guangxi",
   "n": {
    "宜州": "Yizhou",
-   "庆远府": "Qingyuan Fu"
+   "庆远府": "Qingyuan Fu",
+   "庆远": "Qingyuan",
+   "庆远南丹安抚司": "Qingyuan–Nandan Pacification Office"
   }
  },
  "宜州·辽": {
   "mod": "Yi County, Liaoning",
   "n": {
    "宜州": "Yizhou",
-   "义州": "Yizhou"
+   "义州": "Yizhou",
+   "弘政县": "Hongzheng County"
   }
  },
  "宣州": {
   "mod": "Xuancheng, Anhui",
   "n": {
    "宁国府": "Ningguo Fu",
-   "宣州": "Xuanzhou"
+   "宣州": "Xuanzhou",
+   "宁国": "Ningguo",
+   "宣城府": "Xuancheng Fu",
+   "宣州府": "Xuanzhou Fu"
   }
  },
  "宥州": {
@@ -1584,7 +1638,10 @@
   "mod": "Jingle, Shanxi",
   "n": {
    "宪州": "Xianzhou",
-   "静乐县": "Jingle County"
+   "静乐县": "Jingle County",
+   "岚州静乐县": "Jingle County, Lanzhou",
+   "静乐军": "Jingle Jun",
+   "管州": "Guanzhou"
   }
  },
  "容州": {
@@ -1634,7 +1691,13 @@
  "富州": {
   "mod": "Zhaoping, Guangxi",
   "n": {
-   "富州": "Fuzhou"
+   "富州": "Fuzhou",
+   "昭州龙平县": "Longping County, Zhaozhou",
+   "梧州龙平县": "Longping County, Wuzhou",
+   "平乐府龙平县": "Longping County, Pingle Fu",
+   "龙平县": "Longping County",
+   "平乐府地": "part of Pingle Fu",
+   "昭平县": "Zhaoping County"
   }
  },
  "察里津": {
@@ -1647,7 +1710,8 @@
   "mod": "east of Shuozhou (around Mayi), Shanxi",
   "n": {
    "寰州": "Huanzhou",
-   "马邑县": "Mayi County"
+   "马邑县": "Mayi County",
+   "朔州马邑县": "Mayi County, Shuozhou"
   }
  },
  "对马": {
@@ -1669,27 +1733,32 @@
    "安丰": "Anfeng",
    "安丰军": "Anfeng Jun",
    "寿州": "Shouzhou",
-   "寿春府": "Shouchun Fu"
+   "寿春府": "Shouchun Fu",
+   "寿州寿春县": "Shouchun County, Shouzhou",
+   "寿春府寿春县": "Shouchun County, Shouchun Fu",
+   "安丰军寿春县": "Shouchun County, Anfeng Jun",
+   "安丰府": "Anfeng Fu"
   }
  },
  "封州": {
   "mod": "Fengkai, Guangdong",
   "n": {
    "封州": "Fengzhou",
-   "封川县": "Fengchuan County"
+   "封川县": "Fengchuan County",
+   "德庆府封川县": "Fengchuan County, Deqing Fu"
   }
  },
  "小勃律": {
   "mod": "Gilgit, Pakistan",
   "n": {
-   "勃律": "Balur",
    "小勃律": "Little Balur"
   }
  },
  "尚州": {
   "mod": "Sangju, South Korea",
   "n": {
-   "尚州": "Sangju"
+   "尚州": "Sangju",
+   "安东大都护府": "Andong Grand Protectorate"
   }
  },
  "尼什": {
@@ -1701,7 +1770,8 @@
  "尼克萨尔": {
   "mod": "Niksar, Turkey",
   "n": {
-   "尼克萨尔": "Niksar"
+   "尼克萨尔": "Niksar",
+   "新凯撒利亚": "Neocaesarea"
   }
  },
  "尼沙普尔": {
@@ -1739,20 +1809,23 @@
   "mod": "Lan County, Shanxi",
   "n": {
    "岚州": "Lanzhou",
-   "岚县": "Lan County"
+   "岚县": "Lan County",
+   "管州地": "part of Guanzhou"
   }
  },
  "岳州": {
   "mod": "Yueyang, Hunan",
   "n": {
    "岳州": "Yuezhou",
-   "岳州府": "Yuezhou Fu"
+   "岳州府": "Yuezhou Fu",
+   "纯州": "Chunzhou"
   }
  },
  "岷州": {
   "mod": "Min County, Gansu",
   "n": {
-   "岷州": "Minzhou"
+   "岷州": "Minzhou",
+   "西和州祐川县": "Youchuan County, Xihe Zhou"
   }
  },
  "峡州": {
@@ -1782,7 +1855,8 @@
    "巩州": "Gongzhou",
    "通远军": "Tongyuan Jun",
    "陇西": "Longxi",
-   "巩昌府": "Gongchang Fu"
+   "巩昌府": "Gongchang Fu",
+   "古渭寨": "Guwei Fort"
   }
  },
  "巴勒克埃西尔": {
@@ -1839,7 +1913,8 @@
   "mod": "Bamyan, Afghanistan",
   "n": {
    "巴米扬": "Bamyan",
-   "范延（巴米扬）": "Bamyan"
+   "范延（巴米扬）": "Bamyan",
+   "范延故城（巴米扬）": "Old city of Bamyan"
   }
  },
  "巴赫奇萨赖": {
@@ -1937,7 +2012,10 @@
    "东宁府": "Dongning Fu",
    "平壤": "Pyongyang",
    "西京": "Seogyeong",
-   "西京（平壤）": "Seogyeong (Pyongyang)"
+   "西京（平壤）": "Seogyeong (Pyongyang)",
+   "西都（平壤）": "Seodo (Pyongyang)",
+   "镐京（平壤）": "Hogyeong (Pyongyang)",
+   "东宁": "Dongning"
   }
  },
  "平安京": {
@@ -1951,7 +2029,11 @@
   "n": {
    "平州": "Pingzhou",
    "永平": "Yongping",
-   "永平府": "Yongping Fu"
+   "永平府": "Yongping Fu",
+   "平州（南京）": "Pingzhou (Southern Capital)",
+   "兴平府": "Xingping Fu",
+   "平滦": "Pingluan",
+   "平滦府": "Pingluan Fu"
   }
  },
  "平泉": {
@@ -2008,7 +2090,8 @@
   "mod": "Cao Bằng, Vietnam (loose-rein prefecture)",
   "n": {
    "广源州": "Quảng Nguyên Châu",
-   "广源州（侬氏）": "Quảng Nguyên Châu (Nùng clan)"
+   "广源州（侬氏）": "Quảng Nguyên Châu (Nùng clan)",
+   "顺州": "Thuận Châu"
   }
  },
  "广西府": {
@@ -2039,7 +2122,9 @@
  "庆州·辽": {
   "mod": "Soboriga, Bairin Right Banner, Inner Mongolia",
   "n": {
-   "庆州": "Qingzhou"
+   "庆州": "Qingzhou",
+   "黑河州": "Heihe Zhou",
+   "黑河州故城": "Old city of Heihe Zhou"
   }
  },
  "庐州": {
@@ -2102,7 +2187,8 @@
   "mod": "Fugu, Shaanxi",
   "n": {
    "府州": "Fuzhou",
-   "府谷县": "Fugu County"
+   "府谷县": "Fugu County",
+   "葭州府谷县": "Fugu County, Jiazhou"
   }
  },
  "庭州": {
@@ -2131,13 +2217,15 @@
   "mod": "Hepu, Guangxi",
   "n": {
    "廉州": "Lianzhou",
-   "廉州府": "Lianzhou Fu"
+   "廉州府": "Lianzhou Fu",
+   "太平军": "Taiping Jun"
   }
  },
  "廓州": {
   "mod": "near Guide, Qinghai",
   "n": {
-   "廓州": "Kuozhou"
+   "廓州": "Kuozhou",
+   "宁塞城": "Ningsai City"
   }
  },
  "延州": {
@@ -2179,7 +2267,8 @@
  "开塞利": {
   "mod": "Kayseri, Turkey",
   "n": {
-   "开塞利": "Kayseri"
+   "开塞利": "Kayseri",
+   "凯撒利亚": "Caesarea"
   }
  },
  "开封府": {
@@ -2190,7 +2279,8 @@
    "开封府（南京）": "Kaifeng Fu (Southern Capital)",
    "汴京": "Bianjing",
    "汴京（南京）": "Bianjing (Southern Capital)",
-   "汴梁": "Bianliang"
+   "汴梁": "Bianliang",
+   "南京": "Southern Capital"
   }
  },
  "开州": {
@@ -2315,7 +2405,8 @@
   "n": {
    "德顺军": "Deshun Jun",
    "陇干": "Longgan",
-   "静宁州": "Jingning Zhou"
+   "静宁州": "Jingning Zhou",
+   "德顺州": "Deshun Zhou"
   }
  },
  "忠州": {
@@ -2342,7 +2433,9 @@
   "n": {
    "怀州": "Huaizhou",
    "怀庆": "Huaiqing",
-   "怀庆府": "Huaiqing Fu"
+   "怀庆府": "Huaiqing Fu",
+   "南怀州": "Nanhuai Zhou",
+   "怀孟": "Huaimeng"
   }
  },
  "怛逻斯城": {
@@ -2356,7 +2449,8 @@
   "mod": "Wuchuan, Guizhou",
   "n": {
    "思州": "Sizhou",
-   "务川县": "Wuchuan County"
+   "务川县": "Wuchuan County",
+   "黔州务川城": "Wuchuan City, Qianzhou"
   }
  },
  "思恩": {
@@ -2378,7 +2472,8 @@
   "n": {
    "南恩州": "Nan'en Zhou",
    "恩州": "Enzhou",
-   "阳江县": "Yangjiang County"
+   "阳江县": "Yangjiang County",
+   "南恩": "Nan'en"
   }
  },
  "惠州": {
@@ -2393,7 +2488,9 @@
   "mod": "Ji County, Shanxi",
   "n": {
    "慈州": "Cizhou",
-   "吉州": "Jizhou"
+   "吉州": "Jizhou",
+   "隰州吉乡县": "Jixiang County, Xizhou",
+   "耿州": "Gengzhou"
   }
  },
  "戈尔康达": {
@@ -2421,14 +2518,16 @@
   "mod": "Cheng County, Gansu",
   "n": {
    "成州": "Chengzhou",
-   "成县": "Cheng County"
+   "成县": "Cheng County",
+   "同庆府": "Tongqing Fu"
   }
  },
  "成都府": {
   "mod": "Chengdu, Sichuan",
   "n": {
    "成都府": "Chengdu Fu",
-   "益州": "Yizhou"
+   "益州": "Yizhou",
+   "成都": "Chengdu"
   }
  },
  "房州": {
@@ -2476,7 +2575,10 @@
   "n": {
    "扶余府": "Fuyu Fu",
    "隆州": "Longzhou",
-   "黄龙府": "Huanglong Fu"
+   "黄龙府": "Huanglong Fu",
+   "黄龙府故城": "Old city of Huanglong Fu",
+   "济州": "Jizhou",
+   "隆安府": "Long'an Fu"
   }
  },
  "抚州": {
@@ -2491,7 +2593,10 @@
   "n": {
    "兴和": "Xinghe",
    "抚州": "Fuzhou",
-   "隆兴": "Longxing"
+   "隆兴": "Longxing",
+   "宣德州柔远县": "Rouyuan County, Xuande Zhou",
+   "隆兴府": "Longxing Fu",
+   "源州": "Yuanzhou"
   }
  },
  "抚顺": {
@@ -2555,7 +2660,6 @@
  "拨换城": {
   "mod": "Aksu, Xinjiang",
   "n": {
-   "姑墨": "Gumo",
    "拨换城": "Bohuan City"
   }
  },
@@ -2565,7 +2669,8 @@
    "吉阳军": "Jiyang Jun",
    "崖州": "Yazhou",
    "振州": "Zhenzhou",
-   "朱崖军": "Zhuya Jun"
+   "朱崖军": "Zhuya Jun",
+   "琼州宁远县": "Ningyuan County, Qiongzhou"
   }
  },
  "提尔": {
@@ -2671,7 +2776,8 @@
   "n": {
    "奉圣州": "Fengsheng Zhou",
    "新州": "Xinzhou",
-   "保安州": "Bao'an Zhou"
+   "保安州": "Bao'an Zhou",
+   "德兴府": "Dexing Fu"
   }
  },
  "新州·岭南": {
@@ -2713,7 +2819,8 @@
    "庆元府": "Qingyuan Fu",
    "明州": "Mingzhou",
    "明州府": "Mingzhou Fu",
-   "宁波府": "Ningbo Fu"
+   "宁波府": "Ningbo Fu",
+   "庆元": "Qingyuan"
   }
  },
  "明斯克": {
@@ -2732,7 +2839,8 @@
   "mod": "Yangchun, Guangdong",
   "n": {
    "春州": "Chunzhou",
-   "阳春县": "Yangchun County"
+   "阳春县": "Yangchun County",
+   "南恩州阳春县": "Yangchun County, Nan'en Zhou"
   }
  },
  "昭州": {
@@ -2746,7 +2854,8 @@
   "mod": "Beizhen, Liaoning",
   "n": {
    "显州": "Xianzhou",
-   "广宁": "Guangning"
+   "广宁": "Guangning",
+   "广宁府": "Guangning Fu"
   }
  },
  "晋州": {
@@ -2754,7 +2863,8 @@
   "n": {
    "平阳府": "Pingyang Fu",
    "晋宁": "Jinning",
-   "晋州": "Jinzhou"
+   "晋州": "Jinzhou",
+   "平阳": "Pingyang"
   }
  },
  "普列斯拉夫": {
@@ -2802,21 +2912,25 @@
    "定远军": "Dingyuan Jun",
    "景州": "Jingzhou",
    "永静军": "Yongjing Jun",
-   "东光县": "Dongguang County"
+   "东光县": "Dongguang County",
+   "观州": "Guanzhou",
+   "景州东光县": "Dongguang County, Jingzhou"
   }
  },
  "景州·辽": {
   "mod": "Zunhua, Hebei",
   "n": {
    "景州": "Jingzhou",
-   "遵化县": "Zunhua County"
+   "遵化县": "Zunhua County",
+   "蓟州遵化县": "Zunhua County, Jizhou"
   }
  },
  "曹州": {
   "mod": "southwest of Dingtao, Shandong",
   "n": {
    "兴仁府": "Xingren Fu",
-   "曹州": "Caozhou"
+   "曹州": "Caozhou",
+   "曹州故城": "Old city of Caozhou"
   }
  },
  "曼杜": {
@@ -2843,7 +2957,8 @@
   "n": {
    "常德府": "Changde Fu",
    "朗州": "Langzhou",
-   "鼎州": "Dingzhou"
+   "鼎州": "Dingzhou",
+   "常德": "Changde"
   }
  },
  "望加锡": {
@@ -2879,7 +2994,9 @@
  "来州": {
   "mod": "Suizhong, Liaoning",
   "n": {
-   "来州": "Laizhou"
+   "来州": "Laizhou",
+   "宗州": "Zongzhou",
+   "瑞州": "Ruizhou"
   }
  },
  "杭州": {
@@ -2908,7 +3025,8 @@
   "n": {
    "开京": "Gaegyeong",
    "松岳": "Songak",
-   "开城": "Gaeseong"
+   "开城": "Gaeseong",
+   "皇都": "Hwangdo"
   }
  },
  "松州": {
@@ -2961,7 +3079,8 @@
   "mod": "Liuzhou, Guangxi",
   "n": {
    "柳州": "Liuzhou",
-   "柳州府": "Liuzhou Fu"
+   "柳州府": "Liuzhou Fu",
+   "柳州马平县": "Maping County, Liuzhou"
   }
  },
  "桂州": {
@@ -2969,7 +3088,8 @@
   "n": {
    "桂州": "Guizhou",
    "静江府": "Jingjiang Fu",
-   "桂林府": "Guilin Fu"
+   "桂林府": "Guilin Fu",
+   "静江": "Jingjiang"
   }
  },
  "桑多梅日": {
@@ -3018,7 +3138,8 @@
   "n": {
    "棣州": "Dizhou",
    "乐安州": "Le'an Zhou",
-   "武定州": "Wuding Zhou"
+   "武定州": "Wuding Zhou",
+   "滨棣": "Bindi"
   }
  },
  "楚州": {
@@ -3026,7 +3147,9 @@
   "n": {
    "楚州": "Chuzhou",
    "淮安": "Huai'an",
-   "淮安府": "Huai'an Fu"
+   "淮安府": "Huai'an Fu",
+   "淮安军": "Huai'an Jun",
+   "淮安州": "Huai'an Zhou"
   }
  },
  "楚雄": {
@@ -3077,14 +3200,21 @@
    "宣德府": "Xuande Fu",
    "归化州": "Guihua Zhou",
    "武州": "Wuzhou",
-   "宣府": "Xuanfu"
+   "宣府": "Xuanfu",
+   "宣化州": "Xuanhua Zhou"
   }
  },
  "武珍州": {
   "mod": "Gwangju, South Korea",
   "n": {
    "光州": "Gwangju",
-   "武珍州": "Mujinju"
+   "武珍州": "Mujinju",
+   "海阳县": "Haeyang-hyeon",
+   "翼州": "Ikju",
+   "化平府": "Hwapyeong-bu",
+   "光州牧": "Gwangju-mok",
+   "武珍郡": "Mujin-gun",
+   "光山县": "Gwangsan-hyeon"
   }
  },
  "比列尔": {
@@ -3148,7 +3278,6 @@
   "mod": "Baoshan, Yunnan",
   "n": {
    "永昌": "Yongchang",
-   "金齿卫": "Jinchi Guard",
    "永昌府": "Yongchang Fu",
    "金齿军民指挥使司": "Jinchi Military and Civil Command"
   }
@@ -3175,9 +3304,11 @@
  "汉州·新罗": {
   "mod": "Seoul, South Korea",
   "n": {
-   "杨州（南京）": "Yangju (Namgyeong)",
    "汉州": "Hanju",
-   "汉城": "Hanseong"
+   "汉城": "Hanseong",
+   "杨州": "Yangju",
+   "南京（杨州）": "Namgyeong (Yangju)",
+   "汉阳府": "Hanyang-bu"
   }
  },
  "汝州": {
@@ -3223,7 +3354,8 @@
   "n": {
    "中兴": "Zhongxing",
    "江陵府": "Jiangling Fu",
-   "荆州府": "Jingzhou Fu"
+   "荆州府": "Jingzhou Fu",
+   "江陵": "Jiangling"
   }
  },
  "池州": {
@@ -3244,7 +3376,7 @@
   "mod": "Qin County, Shanxi",
   "n": {
    "沁州": "Qinzhou",
-   "沁州（威胜军）": "Qinzhou (Weisheng Jun)"
+   "威胜军": "Weisheng Jun"
   }
  },
  "沂州": {
@@ -3269,7 +3401,8 @@
  "沙州": {
   "mod": "Dunhuang, Gansu",
   "n": {
-   "沙州": "Shazhou"
+   "沙州": "Shazhou",
+   "沙州（废）": "Shazhou (abandoned)"
   }
  },
  "沙马基": {
@@ -3359,7 +3492,8 @@
  "泰州·辽": {
   "mod": "around Baicheng, Jilin",
   "n": {
-   "泰州": "Taizhou"
+   "泰州": "Taizhou",
+   "泰州故城": "Old city of Taizhou"
   }
  },
  "泷州": {
@@ -3367,19 +3501,24 @@
   "n": {
    "泷州": "Shuangzhou",
    "泷水县": "Shuangshui County",
-   "罗定州": "Luoding Zhou"
+   "罗定州": "Luoding Zhou",
+   "康州泷水县": "Shuangshui County, Kangzhou",
+   "德庆府泷水县": "Shuangshui County, Deqing Fu",
+   "德庆路泷水县": "Shuangshui County, Deqing Circuit"
   }
  },
  "泸州": {
   "mod": "Luzhou, Sichuan",
   "n": {
-   "泸州": "Luzhou"
+   "泸州": "Luzhou",
+   "江安州": "Jiang'an Zhou"
   }
  },
  "泽州": {
   "mod": "Jincheng, Shanxi",
   "n": {
-   "泽州": "Zezhou"
+   "泽州": "Zezhou",
+   "南泽州": "Nanze Zhou"
   }
  },
  "泾州": {
@@ -3401,7 +3540,8 @@
    "洪都府": "Hongdu Fu",
    "隆兴府": "Longxing Fu",
    "龙兴": "Longxing",
-   "南昌府": "Nanchang Fu"
+   "南昌府": "Nanchang Fu",
+   "隆兴": "Longxing"
   }
  },
  "洮州": {
@@ -3415,14 +3555,18 @@
   "n": {
    "广平": "Guangping",
    "洺州": "Mingzhou",
-   "广平府": "Guangping Fu"
+   "广平府": "Guangping Fu",
+   "邢洺": "Xingming",
+   "洺磁": "Mingci"
   }
  },
  "济州": {
   "mod": "Jeju, South Korea",
   "n": {
    "济州": "Jeju",
-   "耽罗": "Tamna"
+   "耽罗": "Tamna",
+   "耽罗郡": "Tamna-gun",
+   "耽罗县": "Tamna-hyeon"
   }
  },
  "浔州": {
@@ -3435,7 +3579,9 @@
  "海州": {
   "mod": "Haizhou, Lianyungang, Jiangsu",
   "n": {
-   "海州": "Haizhou"
+   "海州": "Haizhou",
+   "海州朐山县": "Qushan County, Haizhou",
+   "西海州": "Xihai Zhou"
   }
  },
  "海州·辽东": {
@@ -3462,7 +3608,8 @@
   "mod": "Zhenjiang, Jiangsu",
   "n": {
    "润州": "Runzhou",
-   "镇江府": "Zhenjiang Fu"
+   "镇江府": "Zhenjiang Fu",
+   "镇江": "Zhenjiang"
   }
  },
  "涪州": {
@@ -3482,7 +3629,9 @@
   "n": {
    "淄州": "Zizhou",
    "般阳": "Banyang",
-   "淄川县": "Zichuan County"
+   "淄川县": "Zichuan County",
+   "淄莱": "Zilai",
+   "淄川州": "Zichuan Zhou"
   }
  },
  "淡目": {
@@ -3494,7 +3643,8 @@
  "深州": {
   "mod": "around Jiachengxi Village, Shenzhou, Hebei",
   "n": {
-   "深州": "Shenzhou"
+   "深州": "Shenzhou",
+   "深州故城": "Old city of Shenzhou"
   }
  },
  "清莱": {
@@ -3515,7 +3665,8 @@
   "n": {
    "恭州": "Gongzhou",
    "渝州": "Yuzhou",
-   "重庆府": "Chongqing Fu"
+   "重庆府": "Chongqing Fu",
+   "重庆": "Chongqing"
   }
  },
  "渠州": {
@@ -3565,13 +3716,19 @@
   "n": {
    "湟州": "Huangzhou",
    "邈川": "Miaochuan",
-   "碾伯": "Nianbo"
+   "碾伯": "Nianbo",
+   "鄯州": "Shanzhou",
+   "乐州": "Lezhou"
   }
  },
  "溟州": {
   "mod": "Gangneung, South Korea",
   "n": {
-   "溟州": "Myeongju"
+   "溟州": "Myeongju",
+   "河西府": "Haseo-bu",
+   "庆兴都护府": "Gyeongheung Protectorate",
+   "江陵府": "Gangneung-bu",
+   "江陵大都护府": "Gangneung Grand Protectorate"
   }
  },
  "溪州": {
@@ -3592,7 +3749,8 @@
   "mod": "east of Hua County, Henan",
   "n": {
    "滑州": "Huazhou",
-   "滑县": "Hua County"
+   "滑县": "Hua County",
+   "开封府白马县": "Baima County, Kaifeng Fu"
   }
  },
  "满剌加": {
@@ -3661,7 +3819,9 @@
   "mod": "Shanglin, Guangxi",
   "n": {
    "澄州": "Chengzhou",
-   "上林县": "Shanglin County"
+   "上林县": "Shanglin County",
+   "邕州上林县": "Shanglin County, Yongzhou",
+   "宾州上林县": "Shanglin County, Binzhou"
   }
  },
  "澧州": {
@@ -3683,7 +3843,8 @@
   "n": {
    "濠州": "Haozhou",
    "临濠府": "Linhao Fu",
-   "凤阳府": "Fengyang Fu"
+   "凤阳府": "Fengyang Fu",
+   "中立府": "Zhongli Fu"
   }
  },
  "濮州": {
@@ -3696,7 +3857,8 @@
   "mod": "Hejian, Hebei",
   "n": {
    "河间府": "Hejian Fu",
-   "瀛州": "Yingzhou"
+   "瀛州": "Yingzhou",
+   "河间": "Hejian"
   }
  },
  "灵州": {
@@ -3709,7 +3871,8 @@
  "灵璧": {
   "mod": "Lingbi, Anhui",
   "n": {
-   "灵璧": "Lingbi"
+   "灵璧": "Lingbi",
+   "零壁": "Lingbi"
   }
  },
  "焉耆": {
@@ -3721,7 +3884,8 @@
  "熊州": {
   "mod": "Gongju, South Korea",
   "n": {
-   "熊州": "Ungju"
+   "熊州": "Ungju",
+   "公州": "Gongju"
   }
  },
  "熙州": {
@@ -3729,7 +3893,9 @@
   "n": {
    "武胜（蕃部）": "Wusheng (Tibetan tribes)",
    "熙州": "Xizhou",
-   "临洮府": "Lintao Fu"
+   "临洮府": "Lintao Fu",
+   "临州": "Linzhou",
+   "临洮": "Lintao"
   }
  },
  "爱州": {
@@ -3744,7 +3910,8 @@
   "n": {
    "春州": "Chunju",
    "牛首州": "Usuju",
-   "春川": "Chuncheon"
+   "春川": "Chuncheon",
+   "安阳都护府": "Anyang Protectorate"
   }
  },
  "特尔诺沃": {
@@ -3801,7 +3968,8 @@
  "瓜州": {
   "mod": "Suoyang City, Guazhou, Gansu",
   "n": {
-   "瓜州": "Guazhou"
+   "瓜州": "Guazhou",
+   "瓜州（废）": "Guazhou (abandoned)"
   }
  },
  "瓜廖尔": {
@@ -3837,7 +4005,8 @@
  "甘州": {
   "mod": "Zhangye, Gansu",
   "n": {
-   "甘州": "Ganzhou"
+   "甘州": "Ganzhou",
+   "甘肃": "Gansu"
   }
  },
  "甘贾": {
@@ -3861,7 +4030,9 @@
    "信阳军": "Xinyang Jun",
    "申州": "Shenzhou",
    "信阳州": "Xinyang Zhou",
-   "信阳县": "Xinyang County"
+   "信阳县": "Xinyang County",
+   "信阳府": "Xinyang Fu",
+   "信阳州信阳县": "Xinyang County, Xinyang Zhou"
   }
  },
  "疏勒": {
@@ -3883,7 +4054,8 @@
   "mod": "Bobai, Guangxi",
   "n": {
    "白州": "Baizhou",
-   "博白县": "Bobai County"
+   "博白县": "Bobai County",
+   "郁林州博白县": "Bobai County, Yulin Zhou"
   }
  },
  "白水城": {
@@ -3935,14 +4107,19 @@
   "n": {
    "盱眙": "Xuyi",
    "盱眙军": "Xuyi Jun",
-   "盱眙县": "Xuyi County"
+   "盱眙县": "Xuyi County",
+   "泗州盱眙县": "Xuyi County, Sizhou",
+   "招信军": "Zhaoxin Jun",
+   "昭信": "Zhaoxin",
+   "临淮府": "Linhuai Fu"
   }
  },
  "相州": {
   "mod": "Anyang, Henan",
   "n": {
    "彰德府": "Zhangde Fu",
-   "相州": "Xiangzhou"
+   "相州": "Xiangzhou",
+   "彰德": "Zhangde"
   }
  },
  "眉州": {
@@ -3957,7 +4134,9 @@
    "严州": "Yanzhou",
    "建德府": "Jiande Fu",
    "睦州": "Muzhou",
-   "严州府": "Yanzhou Fu"
+   "严州府": "Yanzhou Fu",
+   "建德": "Jiande",
+   "建安府": "Jian'an Fu"
   }
  },
  "石城郡": {
@@ -3965,7 +4144,8 @@
   "n": {
    "石城": "Shicheng",
    "石城郡": "Shicheng Commandery",
-   "曲靖府": "Qujing Fu"
+   "曲靖府": "Qujing Fu",
+   "曲靖": "Qujing"
   }
  },
  "石城镇": {
@@ -4004,7 +4184,8 @@
  "祁州": {
   "mod": "Anguo, Hebei",
   "n": {
-   "祁州": "Qizhou"
+   "祁州": "Qizhou",
+   "定州蒲阴县": "Puyin County, Dingzhou"
   }
  },
  "福宁": {
@@ -4025,7 +4206,8 @@
   "mod": "Jiaxing, Zhejiang",
   "n": {
    "嘉兴府": "Jiaxing Fu",
-   "秀州": "Xiuzhou"
+   "秀州": "Xiuzhou",
+   "嘉兴": "Jiaxing"
   }
  },
  "秋明": {
@@ -4127,8 +4309,9 @@
  "索非亚": {
   "mod": "Sofia, Bulgaria",
   "n": {
-   "塞尔迪卡": "Serdica",
-   "索非亚": "Sofia"
+   "索非亚": "Sofia",
+   "斯雷德茨": "Sredets",
+   "特里亚迪察": "Triaditsa"
   }
  },
  "纳尔瓦": {
@@ -4140,7 +4323,8 @@
  "绛州": {
   "mod": "Xinjiang County, Shanxi",
   "n": {
-   "绛州": "Jiangzhou"
+   "绛州": "Jiangzhou",
+   "晋安府": "Jin'an Fu"
   }
  },
  "绥州": {
@@ -4148,7 +4332,8 @@
   "n": {
    "绥州": "Suizhou",
    "绥德军": "Suide Jun",
-   "绥德州": "Suide Zhou"
+   "绥德州": "Suide Zhou",
+   "绥德城": "Suide City"
   }
  },
  "维也纳": {
@@ -4179,9 +4364,11 @@
  "罗州": {
   "mod": "Lianjiang, Guangdong",
   "n": {
-   "化州（罗州故地）": "Huazhou (former Luozhou)",
    "罗州": "Luozhou",
-   "石城县": "Shicheng County"
+   "石城县": "Shicheng County",
+   "辩州吴川县地": "part of Wuchuan County, Bianzhou",
+   "化州吴川县地": "part of Wuchuan County, Huazhou",
+   "化州石城县": "Shicheng County, Huazhou"
   }
  },
  "罗得": {
@@ -4244,7 +4431,10 @@
   "mod": "Qianshan, Anhui",
   "n": {
    "安庆府": "Anqing Fu",
-   "舒州": "Shuzhou"
+   "舒州": "Shuzhou",
+   "舒州故城": "Old city of Shuzhou",
+   "安庆路潜山县": "Qianshan County, Anqing Circuit",
+   "潜山县": "Qianshan County"
   }
  },
  "良州": {
@@ -4309,14 +4499,15 @@
   "mod": "Jinzhou, Dalian, Liaoning",
   "n": {
    "苏州": "Suzhou",
-   "金州": "Jinzhou"
+   "金州": "Jinzhou",
+   "复州化成县": "Huacheng County, Fuzhou"
   }
  },
  "苏毗": {
   "mod": "around Nagqu, Tibet",
   "n": {
    "苏毗": "Sumpa",
-   "那曲": "Nagqu"
+   "苏毗（那曲）": "Sumpa (Nagqu)"
   }
  },
  "苏禄": {
@@ -4376,7 +4567,8 @@
   "n": {
    "兴中府": "Xingzhong Fu",
    "营州": "Yingzhou",
-   "霸州": "Bazhou"
+   "霸州": "Bazhou",
+   "兴中州": "Xingzhong Zhou"
   }
  },
  "萨拉托夫": {
@@ -4406,7 +4598,6 @@
  "萨莱": {
   "mod": "Selitrennoye, north of Astrakhan, Russia",
   "n": {
-   "伊的勒河下游": "Lower Itil",
    "撒莱": "Sarai",
    "萨莱": "Sarai"
   }
@@ -4453,7 +4644,13 @@
  "蒙州": {
   "mod": "Mengshan, Guangxi",
   "n": {
-   "蒙州": "Mengzhou"
+   "蒙州": "Mengzhou",
+   "昭州立山县": "Lishan County, Zhaozhou",
+   "平乐府立山县": "Lishan County, Pingle Fu",
+   "立山县": "Lishan County",
+   "平乐府地": "part of Pingle Fu",
+   "永安州": "Yong'an Zhou",
+   "永安长官司": "Yong'an Chieftaincy"
   }
  },
  "蒲与路": {
@@ -4519,7 +4716,8 @@
   "mod": "Lingbao, Henan",
   "n": {
    "虢州": "Guozhou",
-   "灵宝县": "Lingbao County"
+   "灵宝县": "Lingbao County",
+   "虢州故城": "Old city of Guozhou"
   }
  },
  "虹县": {
@@ -4568,14 +4766,17 @@
   "mod": "Xiangyang, Hubei",
   "n": {
    "襄州": "Xiangzhou",
-   "襄阳府": "Xiangyang Fu"
+   "襄阳府": "Xiangyang Fu",
+   "襄阳": "Xiangyang"
   }
  },
  "西京鸭渌府": {
   "mod": "Linjiang, Jilin",
   "n": {
    "西京鸭渌府": "Yalu Fu (Western Capital)",
-   "鸭渌府（定安国）": "Yalu Fu (Jeongan)"
+   "鸭渌府（定安国）": "Yalu Fu (Jeongan)",
+   "鸭渌府": "Yalu Fu",
+   "渌州": "Luzhou"
   }
  },
  "西州": {
@@ -4645,7 +4846,8 @@
  "象州": {
   "mod": "Xiangzhou, Guangxi",
   "n": {
-   "象州": "Xiangzhou"
+   "象州": "Xiangzhou",
+   "象州阳寿县": "Yangshou County, Xiangzhou"
   }
  },
  "贝尔格莱德": {
@@ -4659,7 +4861,8 @@
   "n": {
    "恩州": "Enzhou",
    "贝州": "Beizhou",
-   "恩县": "En County"
+   "大名府清河县": "Qinghe County, Daming Fu",
+   "清河县": "Qinghe County"
   }
  },
  "贝鲁特": {
@@ -4735,14 +4938,16 @@
   "mod": "Zhao County, Hebei",
   "n": {
    "庆源府": "Qingyuan Fu",
-   "赵州": "Zhaozhou"
+   "赵州": "Zhaozhou",
+   "沃州": "Wozhou"
   }
  },
  "越州": {
   "mod": "Shaoxing, Zhejiang",
   "n": {
    "绍兴府": "Shaoxing Fu",
-   "越州": "Yuezhou"
+   "越州": "Yuezhou",
+   "绍兴": "Shaoxing"
   }
  },
  "车里": {
@@ -4789,7 +4994,9 @@
  "辽州": {
   "mod": "Zuoquan, Shanxi",
   "n": {
-   "辽州": "Liaozhou"
+   "辽州": "Liaozhou",
+   "平定军辽山县": "Liaoshan County, Pingding Jun",
+   "南辽州": "Nanliao Zhou"
   }
  },
  "达州": {
@@ -4825,8 +5032,8 @@
  "逻些": {
   "mod": "Lhasa, Tibet",
   "n": {
-   "拉萨": "Lhasa",
-   "逻些": "Rasa"
+   "逻些": "Rasa",
+   "逻些（拉萨）": "Rasa (Lhasa)"
   }
  },
  "遂州": {
@@ -4894,7 +5101,8 @@
   "mod": "Shaoyang, Hunan",
   "n": {
    "宝庆府": "Baoqing Fu",
-   "邵州": "Shaozhou"
+   "邵州": "Shaozhou",
+   "宝庆": "Baoqing"
   }
  },
  "邵武": {
@@ -4907,7 +5115,8 @@
  "郑州": {
   "mod": "Zhengzhou, Henan",
   "n": {
-   "郑州": "Zhengzhou"
+   "郑州": "Zhengzhou",
+   "开封府管城县": "Guancheng County, Kaifeng Fu"
   }
  },
  "郓州": {
@@ -4915,16 +5124,18 @@
   "n": {
    "东平府": "Dongping Fu",
    "郓州": "Yunzhou",
-   "东平州": "Dongping Zhou"
+   "东平州": "Dongping Zhou",
+   "东平府（东京）": "Dongping Fu (Eastern Capital)",
+   "东平": "Dongping"
   }
  },
  "郢州": {
   "mod": "Zhongxiang, Hubei",
   "n": {
-   "安陆": "Anlu",
    "郢州": "Yingzhou",
    "安陆州": "Anlu Zhou",
-   "承天府": "Chengtian Fu"
+   "承天府": "Chengtian Fu",
+   "安陆府": "Anlu Fu"
   }
  },
  "郧阳": {
@@ -4984,7 +5195,6 @@
  "里加": {
   "mod": "Riga, Latvia",
   "n": {
-   "道加瓦河口": "Mouth of the Daugava",
    "里加": "Riga"
   }
  },
@@ -4992,7 +5202,9 @@
   "mod": "Gyeongju, South Korea",
   "n": {
    "东京（庆州）": "Donggyeong (Gyeongju)",
-   "金城": "Geumseong"
+   "金城": "Geumseong",
+   "庆州": "Gyeongju",
+   "安东大都护府": "Andong Grand Protectorate"
   }
  },
  "金州": {
@@ -5011,14 +5223,14 @@
  "钓鱼城": {
   "mod": "Mount Diaoyu, Hechuan, Chongqing",
   "n": {
-   "钓鱼城": "Diaoyu Fortress",
-   "钓鱼山": "Mount Diaoyu"
+   "钓鱼城": "Diaoyu Fortress"
   }
  },
  "钦州": {
   "mod": "northeast of Qinzhou, Guangxi",
   "n": {
-   "钦州": "Qinzhou"
+   "钦州": "Qinzhou",
+   "钦州故城": "Old city of Qinzhou"
   }
  },
  "铁圆": {
@@ -5059,20 +5271,24 @@
   "mod": "Jingdong, Yunnan",
   "n": {
    "银生城": "Yinsheng City",
-   "景东府": "Jingdong Fu"
+   "景东府": "Jingdong Fu",
+   "开南州": "Kainan Zhou",
+   "景东州": "Jingdong Zhou"
   }
  },
  "锡利斯特拉": {
   "mod": "Silistra, Bulgaria",
   "n": {
    "多罗斯托隆": "Dorostolon",
-   "锡利斯特拉": "Silistra"
+   "锡利斯特拉": "Silistra",
+   "德拉斯塔尔": "Drastar"
   }
  },
  "锡瓦斯": {
   "mod": "Sivas, Turkey",
   "n": {
-   "锡瓦斯": "Sivas"
+   "锡瓦斯": "Sivas",
+   "塞巴斯蒂亚": "Sebasteia"
   }
  },
  "锡诺普": {
@@ -5086,7 +5302,8 @@
   "n": {
    "锦州": "Jinzhou",
    "锦州（蛮地）": "Jinzhou (tribal land)",
-   "麻阳县": "Mayang County"
+   "麻阳县": "Mayang County",
+   "沅州地": "part of Yuanzhou"
   }
  },
  "锦州·辽": {
@@ -5106,7 +5323,8 @@
   "mod": "Zhengding, Hebei",
   "n": {
    "真定府": "Zhending Fu",
-   "镇州": "Zhenzhou"
+   "镇州": "Zhenzhou",
+   "真定": "Zhending"
   }
  },
  "镇戎军": {
@@ -5114,7 +5332,10 @@
   "n": {
    "原州故城": "Old city of Yuanzhou",
    "镇戎军": "Zhenrong Jun",
-   "固原州": "Guyuan Zhou"
+   "固原州": "Guyuan Zhou",
+   "镇戎州": "Zhenrong Zhou",
+   "固原": "Guyuan",
+   "固原卫": "Guyuan Guard"
   }
  },
  "镇番": {
@@ -5128,7 +5349,8 @@
   "n": {
    "金齿": "Jinchi",
    "镇西城": "Zhenxi City",
-   "干崖": "Ganya"
+   "干崖": "Ganya",
+   "镇西": "Zhenxi"
   }
  },
  "镇远": {
@@ -5148,13 +5370,16 @@
   "mod": "Ninh Bình (around Hoa Lư), Vietnam",
   "n": {
    "华闾": "Hoa Lư",
-   "长州": "Trường Châu"
+   "长州": "Trường Châu",
+   "长安府": "Trường Yên Phủ"
   }
  },
  "长春州": {
   "mod": "Tahu City, Qian Gorlos, Jilin",
   "n": {
-   "长春州": "Changchun Zhou"
+   "长春州": "Changchun Zhou",
+   "肇州长春县": "Changchun County, Zhaozhou",
+   "泰州": "Taizhou"
   }
  },
  "阆州": {
@@ -5246,7 +5471,8 @@
  "阿斯卡隆": {
   "mod": "Ashkelon, Israel",
   "n": {
-   "阿斯卡隆": "Ascalon"
+   "阿斯卡隆": "Ascalon",
+   "阿斯卡隆故城": "Old city of Ascalon"
   }
  },
  "阿斯旺": {
@@ -5336,7 +5562,8 @@
    "仙井监": "Xianjing Jian",
    "陵州": "Lingzhou",
    "隆州": "Longzhou",
-   "仁寿县": "Renshou County"
+   "仁寿县": "Renshou County",
+   "陵井监": "Lingjing Jian"
   }
  },
  "随州": {
@@ -5348,7 +5575,8 @@
  "隰州": {
   "mod": "Xi County, Shanxi",
   "n": {
-   "隰州": "Xizhou"
+   "隰州": "Xizhou",
+   "南隰州": "Nanxi Zhou"
   }
  },
  "雄州": {
@@ -5401,7 +5629,9 @@
   "mod": "Nanjiang, Sichuan",
   "n": {
    "集州": "Jizhou",
-   "南江县": "Nanjiang County"
+   "南江县": "Nanjiang County",
+   "巴州难江县": "Nanjiang County, Bazhou",
+   "巴州地": "part of Bazhou"
   }
  },
  "雷州": {
@@ -5457,7 +5687,8 @@
   "n": {
    "益都府": "Yidu Fu",
    "青州": "Qingzhou",
-   "青州府": "Qingzhou Fu"
+   "青州府": "Qingzhou Fu",
+   "益都": "Yidu"
   }
  },
  "靖州": {
@@ -5563,7 +5794,8 @@
  "马拉蒂亚": {
   "mod": "Malatya, Turkey",
   "n": {
-   "马拉蒂亚": "Malatya"
+   "马拉蒂亚": "Malatya",
+   "梅利泰内": "Melitene"
   }
  },
  "马斯喀特": {
@@ -5608,7 +5840,8 @@
   "mod": "Gaozhou, Guangdong",
   "n": {
    "高州": "Gaozhou",
-   "高州府": "Gaozhou Fu"
+   "高州府": "Gaozhou Fu",
+   "窦州": "Douzhou"
   }
  },
  "高邮": {
@@ -5716,21 +5949,24 @@
   "mod": "Jinan, Shandong",
   "n": {
    "济南府": "Jinan Fu",
-   "齐州": "Qizhou"
+   "齐州": "Qizhou",
+   "济南": "Jinan"
   }
  },
  "龙州": {
   "mod": "Pingwu, Sichuan",
   "n": {
    "龙州": "Longzhou",
-   "龙安府": "Long'an Fu"
+   "龙安府": "Long'an Fu",
+   "政州": "Zhengzhou"
   }
  },
  "龚州": {
   "mod": "Pingnan, Guangxi",
   "n": {
    "龚州": "Gongzhou",
-   "平南县": "Pingnan County"
+   "平南县": "Pingnan County",
+   "浔州平南县": "Pingnan County, Xunzhou"
   }
  },
  "龟兹": {
@@ -5816,6 +6052,23 @@
   "mod": "Bhuj, Gujarat, India (Kutch)",
   "n": {
    "布杰": "Bhuj"
+  }
+ },
+ "米脂": {
+  "mod": "Mizhi, Shaanxi",
+  "n": {
+   "米脂": "Mizhi",
+   "静州": "Jingzhou",
+   "米脂寨": "Mizhi Fort",
+   "米脂县": "Mizhi County"
+  }
+ },
+ "韩州": {
+  "mod": "Bamiancheng, Changtu, Liaoning",
+  "n": {
+   "韩州": "Hanzhou",
+   "韩州柳河县": "Liuhe County, Hanzhou",
+   "韩州故城": "Old city of Hanzhou"
   }
  }
 }

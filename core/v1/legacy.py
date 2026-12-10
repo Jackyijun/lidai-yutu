@@ -585,7 +585,7 @@ def to_v1(slug, G, D, inline=None):
                     p["t0"] = s["a"][0] * 12
                 if s["a"][1] is not None:
                     p["t1"] = s["a"][1] * 12 - 1
-            if "v" in s:                         # 从这一年起才在页面上显示（州未置以前不画；隋唐卷）
+            if "v" in s:                         # 从这一年起才在页面上显示（州未置、城未建以前不画；隋唐、唐宋、宋元卷）
                 p["v0"] = s["v"] * 12
             if "nm" in s:
                 p["names"] = [[clock.since(t), nm] for t, nm in s["nm"]]

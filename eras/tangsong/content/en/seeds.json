@@ -188,7 +188,8 @@
  "天德军": {
   "mod": "around Urad Front Banner, Inner Mongolia",
   "n": {
-   "天德军": "Tiande Jun"
+   "天德军": "Tiande Jun",
+   "天德军故城": "Old city of Tiande Jun"
   }
  },
  "中受降城": {
@@ -2799,6 +2800,13 @@
   "n": {
    "毗罗补罗": "Virapura",
    "奔陀浪": "Panduranga"
+  }
+ },
+ "米脂": {
+  "mod": "Mizhi, Shaanxi",
+  "n": {
+   "米脂": "Mizhi",
+   "静州": "Jingzhou"
   }
  }
 }

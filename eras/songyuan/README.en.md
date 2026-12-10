@@ -58,7 +58,7 @@ eras/songyuan/
 ├── README.md              this guide in Chinese
 ├── README.en.md           this guide in English
 ├── content/               ★ historical content (hand-written; most edits happen here)
-│   ├── seeds.txt          792 points (346 prefectures, 293 towns, 153 helper points): historical names, coordinates, modern locations, name changes
+│   ├── seeds.txt          794 points (348 prefectures, 293 towns, 153 helper points): historical names, coordinates, modern locations, name changes
 │   ├── snaps.txt          62 snapshots: which unit and which state each point belongs to in that year
 │   ├── units.py           names and descriptions of 179 states, circuits, khanates and tribes
 │   ├── items.py           capitals, battles, passes, events, peoples
@@ -133,7 +133,7 @@ The template has four placeholders: `__GEO__`, `__DATA__`, `__UCSS_LIGHT__` and 
 
 **Add a point**: add a line `ID longitude latitude modern-location [type] [N=year:name,…]` to `seeds.txt`, assign it to a unit in the first snapshot of `snaps.txt` (or the one where it appears), rebuild with `python run.py songyuan` at the monorepo root, and check the result in `docs/songyuan/index.html`.
 
-**Rename a place**: add `N=0:old-name,year:new-name` to its line in `seeds.txt`, e.g. `N=0:杭州,1129:临安府`.
+**Rename a place**: add `N=0:old-name,year:new-name` to its line in `seeds.txt`, e.g. `N=0:杭州,1129:临安府`. While the prefecture does not yet exist, has been abolished, or has its seat elsewhere, a point that is a county seat is named after the county and the prefecture it belongs to (「某州某县」); a point with no county seat is written "part of" a prefecture (「某州地」). A point that has neither a county seat nor a town until the prefecture is set up or the town built gets `V=` with that year, and earlier snapshots do not draw it (`咸州 … V=1019`); it still takes part in the territory computation, so the 979 snapshot must still assign it. If a name in force in 1279 changes, `content/names.txt` of the Yuan–Ming volume must follow: a first entry identical to the new name stops the build, and after a Yuan name the Ming name has to be added back. The conventions are written at the head of `seeds.txt`.
 
 **Add a snapshot**: insert `@year | reign era | title | description` between two snapshots in `snaps.txt` and write what changed that year relative to the previous one. The front end adds a tick automatically.
 

@@ -63,7 +63,7 @@ def ne(name): return json.load(open(C.NE_DIR / f"{name}.geojson", encoding="utf8
 # ======================================================================
 # 1. 归属点（州府、城邑、区域辅助点）
 # ======================================================================
-def read_seeds(path, own=True):
+def read_seeds(path, own=True, songyuan=False):   # songyuan=True：读宋元卷的点，放过它的 V=
     """seeds.txt：ID 经度 纬度 今地 [类型] [N=年:名,…] [R=可达代价倍数] [^年份] [~年份]（写法同宋元卷、元明卷）。
     own：本卷的点须在推算范围以内；共用的点（宋元卷、元明卷的）不查，读完再按推算范围取舍"""
     out = []
@@ -81,6 +81,7 @@ def read_seeds(path, own=True):
                 for part in x[2:].split(","):
                     y, n = part.split(":", 1); names.append([int(y), n])
             elif x.startswith("R="): reach = float(x[2:])
+            elif x.startswith("V=") and songyuan: int(x[2:])   # 宋元卷的起显年（1279 年以前），本卷用不到
             else: raise SystemExit(f"{path.name} 无法识别的字段：{line}")
         if own and not REGION.contains(Point(lo, la)):
             raise SystemExit(f"{path.name} {sid}：归属点在推算范围外")
@@ -115,7 +116,7 @@ def add_names(pts, path, y0, who):
 
 # 明清共用的点：宋元卷的点（元明卷 names.txt 接写 1280—1644 年的改名）+ 元明卷补的点，坐标、今地、1644 年以前的名称照它们。
 # 两卷推算范围不同，只取本卷推算范围以内的（以外的欧洲、北非诸点本卷不要，元明卷照用）
-SY_PTS = read_seeds(C.SONGYUAN / "content" / "seeds.txt", own=False)
+SY_PTS = read_seeds(C.SONGYUAN / "content" / "seeds.txt", own=False, songyuan=True)
 add_names(SY_PTS, C.YUANMING / "content" / "names.txt", 1280, "宋元卷")
 YM_ALL = SY_PTS + read_seeds(C.YUANMING / "content" / "seeds.txt", own=False)
 SHARED = [s for s in YM_ALL if REGION.contains(Point(s["lon"], s["lat"]))]

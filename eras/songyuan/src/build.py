@@ -60,7 +60,7 @@ for line in open(C.CONTENT / "seeds.txt", encoding="utf8"):
     if not line or line.startswith("#"): continue
     t = line.split()
     sid, lo, la, mod = t[0], float(t[1]), float(t[2]), t[3]
-    typ, names, reach = "z", None, 1.0
+    typ, names, reach, vis = "z", None, 1.0, None
     for x in t[4:]:
         if x in ("c", "r", "z"): typ = x
         elif x.startswith("N="):
@@ -68,9 +68,18 @@ for line in open(C.CONTENT / "seeds.txt", encoding="utf8"):
             for part in x[2:].split(","):
                 y, n = part.split(":", 1); names.append([int(y), n])
         elif x.startswith("R="): reach = float(x[2:])
+        elif x.startswith("V="):   # 从这一年起才显示（州未置、城未建以前的节点不画、不列沿革；仍照常参与分区）
+            if vis is not None or not x[2:].isdigit(): raise SystemExit(f"seeds.txt V= 写错或重复：{line}")
+            vis = int(x[2:])
         else: raise SystemExit(f"seeds.txt 无法识别的字段：{line}")
     assert LON0 < lo < LON1 and LAT0 < la < LAT1, ("归属点在全图范围外", sid)
-    SEEDS.append(dict(id=sid, n=sid.split("·")[0], lon=lo, lat=la, mod=mod, t=typ, names=names, R=reach))
+    if names:
+        ys = [y for y, _ in names]
+        assert ys[0] == 0 and ys == sorted(set(ys)), ("N= 须从 0: 写起、年份递增", sid)
+    if vis is not None:
+        assert typ != "r" and 979 < vis <= 1279, ("V= 只给显示的点用，年份在 980—1279 之间（元明、清两卷读本卷的点时不再管显示年）", sid, vis)
+        assert all(y == 0 or y > vis for y, _ in names or []), ("沿革里的改名年份早于显示年", sid, vis)
+    SEEDS.append(dict(id=sid, n=sid.split("·")[0], lon=lo, lat=la, mod=mod, t=typ, names=names, R=reach, v=vis))
 SID = {s["id"]: i for i, s in enumerate(SEEDS)}
 assert len(SID) == len(SEEDS), "seeds.txt 中有重复的 ID：" + str([s["id"] for s in SEEDS if [x["id"] for x in SEEDS].count(s["id"]) > 1][:5])
 print("seeds", len(SEEDS))
@@ -142,6 +151,10 @@ for ln, raw in enumerate(open(C.CONTENT / "snaps.txt", encoding="utf8"), 1):
 history[cur["y"]] = snapshot()
 SNAPS.append(dict(cur, st=history[cur["y"]]))
 print("snaps", len(SNAPS), [s["y"] for s in SNAPS])
+for sn in SNAPS:   # 治所不许落在还没显示的点上（页面不画那个点）
+    for uk, sid in sn["st"]["seat"].items():
+        v = SEEDS[SID[sid]]["v"]
+        assert v is None or sn["y"] >= v, ("治所落在还没显示的点上", sn["y"], uk, sid, v)
 for sn in SNAPS:
     missing = [s["id"] for s in SEEDS if s["id"] not in sn["st"]["own"]]
     if missing: print("  未分配 at", sn["y"], missing[:30], "…" if len(missing) > 30 else "")
@@ -335,6 +348,8 @@ for nm, mod, nename, note in IM.DESERTS:
 for nm, mod, lo, la, st, yrs, note, at in IM.CAPITALS:
     assert st in UK, ("都城所属政权不存在", st)
     if at: assert at in SID, ("都城关联的归属点不存在", at)
+    if at and SEEDS[SID[at]]["v"] is not None:
+        assert all(a >= SEEDS[SID[at]]["v"] for a, _ in yrs), ("都城为都之年早于所在点的显示年", nm, at)
     add_item(dict(c="capital", old=nm, mod=mod, lon=lo, lat=la, st=UK[st], yrs=yrs, note=note, at=SID.get(at) if at else None))
 for nm, mod, lo, la, y, yt, sides, cmd, note in IM.BATTLES:
     add_item(dict(c="battle", old=nm, mod=mod, lon=lo, lat=la, y=y, yt=yt, sides=sides, cmd=cmd, note=note))
@@ -378,7 +393,8 @@ SEAS = [[n, lo, la, lv] for n, lo, la, lv in getattr(IM, "SEAS", [])]
 GEO = dict(land=LAND_OUT, prov=PROV, border=BORDER, rivers=RIV_OUT, lakes=LAKES, canals=CAN, deserts=DES,
            snaps=OUTSN, regions=REG_OUT, routes=ROUTES, seas=SEAS, ext=[LON0, LON1, LAT0, LAT1], base=list(C.BASE_EXTENT), proj=list(C.PROJ))
 UOUT = [dict(k=u["k"], n=u["n"], kind=u["kind"], note=u["note"]) for i, u in enumerate(UNITS)]
-SOUT = [dict(id=s["id"], n=s["n"], mod=s["mod"], lon=s["lon"], lat=s["lat"], t=s["t"], **({"nm": s["names"]} if s["names"] else {})) for s in SEEDS]
+SOUT = [dict(id=s["id"], n=s["n"], mod=s["mod"], lon=s["lon"], lat=s["lat"], t=s["t"], **({"nm": s["names"]} if s["names"] else {}),
+             **({"v": s["v"]} if s["v"] is not None else {})) for s in SEEDS]
 DATA = dict(units=UOUT, seeds=SOUT, items=ITEMS)
 C.BUILD.mkdir(exist_ok=True)
 json.dump(GEO, open(C.BUILD / "geo.json", "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))

@@ -63,16 +63,6 @@ def fix_tangsong_chenla(b):
     return "唐宋卷「文单（陆真腊）」：802 年以后标「真腊（吴哥）」"
 
 
-def fix_songyuan_indrapura(b):
-    for p in b["places"]:
-        if p["key"] == "因陀罗补罗":
-            p["names"] = [x for x in p["names"] if x[1] != "毗阇耶（迁都）"]
-            p["en"]["names"] = [x for x in p["en"]["names"] if x != "Vijaya (capital moved)"]
-            who = {"yuanming": "元明卷（点取自宋元卷）", "qing": "清卷（点取自宋元卷）"}.get(b["era"], "宋元卷")
-            return f"{who}州府「因陀罗补罗」：去掉 1000 年改名「毗阇耶（迁都）」"
-    raise KeyError("因陀罗补罗")
-
-
 HAN_CHANGAN = {"lon": 108.88, "lat": 34.31, "mod": "陕西西安西北（汉长安城）", "mode": "Northwest of Xi'an, Shaanxi (Han Chang'an)"}
 
 
@@ -105,7 +95,6 @@ def fix_daxing(b):
 CONTENT = {
     "tangsong-zhancheng": fix_tangsong_zhancheng,
     "tangsong-chenla": fix_tangsong_chenla,
-    "songyuan-indrapura": fix_songyuan_indrapura,
     "daxing": fix_daxing,
 }
 

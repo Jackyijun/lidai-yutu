@@ -2499,7 +2499,7 @@
   "old": "Li Jipeng surrenders his lands",
   "mod": "Baichengzi, Jingbian, Shaanxi",
   "yt": "982",
-  "note": "Li Jipeng, military governor of the Dingnan Jun, came to the Song court and surrendered the five prefectures of Xia, Sui, Yin, You and Jing; his clansman Li Jiqian fled to Dijin Marsh and rebelled against Song, and the Western Xia problem began."
+  "note": "Li Jipeng, military governor of the Dingnan Jun, came to the Song court and surrendered the four prefectures of Xia, Sui, Yin and You, with their eight counties; his clansman Li Jiqian fled to Dijin Marsh and rebelled against Song, and the Western Xia problem began."
  },
  "event:喀喇汗入布哈拉": {
   "old": "Kara-Khanids take Bukhara",
@@ -2866,15 +2866,16 @@
   "yt": "1127–1130",
   "p": {
    "开封": "Kaifeng",
-   "相州": "Xiangzhou",
+   "滑州": "Huazhou",
    "真定": "Zhending",
+   "中山": "Zhongshan",
    "燕京": "Yanjing",
    "中京": "Central Capital",
    "上京": "Supreme Capital",
    "韩州": "Hanzhou",
    "五国城": "Wuguo City"
   },
-  "note": "In Jingkang 2 (1127) the Jin army took the emperors Huizong and Qinzong, with imperial clansmen, consorts and ministers, more than three thousand people, north through Yanjing and the Central Capital to the Supreme Capital, where they were presented as captives at the temple of Aguda; Huizong was named \"Duke of Befuddled Virtue\" and Qinzong \"Marquis of Double Befuddlement\". In 1130 they were moved to Wuguo City, where Huizong died in 1135."
+  "note": "In Jingkang 2 (1127) the Jin army took the emperors Huizong and Qinzong, with imperial clansmen, consorts and ministers, more than three thousand people, north by two routes: Huizong was taken by Wanyan Zongwang's army by way of Huazhou, Zhending and Zhongshan and reached Yanjing in the fifth month; Qinzong was taken by Wanyan Zonghan's army by way of Daizhou and Yunzhong and reached Yanjing in the seventh month. In the ninth month both were moved to the Central Capital. In the eighth month of 1128 they reached the Supreme Capital at Huining, where they were presented as captives at the temple of Aguda; Huizong was named \"Duke of Befuddled Virtue\" and Qinzong \"Marquis of Double Befuddlement\". They were then moved to Hanzhou (around today's Bamiancheng, Changtu, Liaoning), and in the seventh month of 1130 to Wuguo City, where Huizong died in 1135. The map shows Huizong's route."
  },
  "route:兀术搜山检海": {
   "old": "Wuzhu's pursuit by land and sea",
@@ -2909,7 +2910,7 @@
    "的黎波里": "Tripoli",
    "西顿": "Sidon",
    "耶路撒冷": "Jerusalem",
-   "凯撒利亚": "Caesarea (Kayseri)",
+   "凯撒利亚": "Caesarea",
    "马拉什": "Marash"
   },
   "note": "In 1095 Pope Urban II called for the crusade at Clermont. The crusaders gathered at Constantinople in 1097 and crossed the strait; they took Nicaea, fought at Dorylaeum, crossed Anatolia, besieged Antioch for eight months, and took Jerusalem in July 1099."
@@ -2979,7 +2980,7 @@
    "渡多瑙河": "crossing the Danube",
    "达尔马提亚": "Dalmatia",
    "保加利亚": "Bulgaria",
-   "撒莱": "Sarai"
+   "伏尔加河下游": "Lower Volga"
   },
   "note": "In 1235 Ögedei sent the eldest sons of the princes on a western campaign under Batu, with Subutai leading the vanguard. They destroyed Volga Bulgaria in 1236, overran the principalities of northeastern Rus' in the winter of 1237–1238, took Kyiv in 1240, and in 1241 invaded Poland and Hungary in two columns; in 1242, on news of Ögedei's death, they turned back east, and Batu founded the Golden Horde on the lower Volga."
  },
@@ -3293,7 +3294,7 @@
  "capital:撒莱": {
   "old": "Sarai",
   "mod": "Selitrennoye, north of Astrakhan, Russia",
-  "note": "Built by Batu on the lower Volga after his western campaign, the capital of the Golden Horde, where the Rus' princes had to come to receive their patents."
+  "note": "Built by Batu on the lower Volga after his western campaign (the city itself was begun around 1250), the capital of the Golden Horde, where the Rus' princes had to come to receive their patents."
  },
  "capital:阿力麻里": {
   "old": "Almaliq",
