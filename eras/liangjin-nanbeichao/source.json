@@ -1128,7 +1128,7 @@
 {"id":"辰州","n":"沅陵","mod":"湖南沅陵","lon":110.4,"lat":28.4,"t":"z","nm":[[0,"沅陵"],[581,"沅陵郡"]],"ne":"Yuanling","nme":["Yuanling","Yuanling Commandery"],"mode":"Yuanling, Hunan"},
 {"id":"牂州","n":"牂州","mod":"贵州福泉一带（羁縻）","lon":107.5,"lat":26.65,"t":"r"},
 {"id":"叙州","n":"叙州","mod":"湖南洪江黔城","lon":109.82,"lat":27.33,"t":"r"},
-{"id":"锦州","n":"锦州","mod":"湖南麻阳","lon":109.8,"lat":27.87,"t":"r"},
+{"id":"锦州","n":"锦州","mod":"湖南麻阳锦和镇","lon":109.6,"lat":27.72,"t":"r"},
 {"id":"费州","n":"费州","mod":"贵州思南","lon":108.25,"lat":27.94,"t":"r"},
 {"id":"江宁","n":"建邺","mod":"江苏南京","lon":118.78,"lat":32.06,"t":"z","nm":[[0,"建邺"],[313,"建康"]],"ne":"Jianye","nme":["Jianye","Jiankang"],"mode":"Nanjing, Jiangsu"},
 {"id":"润州","n":"京口","mod":"江苏镇江","lon":119.45,"lat":32.2,"t":"z","nm":[[0,"京口"],[581,"南徐州"]],"ne":"Jingkou","nme":["Jingkou","Nanxu Zhou"],"mode":"Zhenjiang, Jiangsu"},

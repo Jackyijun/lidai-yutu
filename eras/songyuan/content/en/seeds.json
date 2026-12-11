@@ -873,11 +873,11 @@
   }
  },
  "锦州": {
-  "mod": "Mayang, Hunan",
+  "mod": "Jinhe, Mayang, Hunan",
   "n": {
    "锦州": "Jinzhou",
    "锦州（蛮地）": "Jinzhou (tribal land)",
-   "沅州地": "part of Yuanzhou"
+   "沅州麻阳县": "Mayang County, Yuanzhou"
   }
  },
  "溪州": {
@@ -1974,7 +1974,13 @@
  "勃固": {
   "mod": "Bago, Myanmar",
   "n": {
-   "勃固": "Pegu",
+   "勃固": "Pegu"
+  }
+ },
+ "直通": {
+  "mod": "Thaton, Mon State, Myanmar",
+  "n": {
+   "直通": "Thaton",
    "直通（孟人）": "Thaton (Mon)"
   }
  },
@@ -2266,6 +2272,13 @@
   "n": {
    "钦州": "Qinzhou",
    "钦州故城": "Old city of Qinzhou"
+  }
+ },
+ "安远": {
+  "mod": "Qinzhou, Guangxi",
+  "n": {
+   "安远": "Qinzhou",
+   "钦州": "Qinzhou"
   }
  },
  "邕州": {
@@ -2691,7 +2704,7 @@
   }
  },
  "净州": {
-  "mod": "Siziwang Banner (Ongud lands), Inner Mongolia",
+  "mod": "Chengbuzi, Siziwang Banner, Inner Mongolia",
   "n": {
    "净州": "Jingzhou"
   }
@@ -2746,7 +2759,7 @@
   }
  },
  "泰州·辽": {
-  "mod": "around Baicheng, Jilin",
+  "mod": "Tazicheng, Tailai, Heilongjiang",
   "n": {
    "泰州": "Taizhou",
    "泰州故城": "Old city of Taizhou"
@@ -3687,6 +3700,12 @@
    "士麦那": "Smyrna"
   }
  },
+ "费拉德尔菲亚": {
+  "mod": "Alaşehir, Turkey",
+  "n": {
+   "费拉德尔菲亚": "Philadelphia"
+  }
+ },
  "安卡拉": {
   "mod": "Ankara, Turkey",
   "n": {
@@ -4035,7 +4054,7 @@
   }
  },
  "布达": {
-  "mod": "Óbuda, Budapest, Hungary",
+  "mod": "Castle Hill, Budapest, Hungary",
   "n": {
    "布达": "Buda"
   }

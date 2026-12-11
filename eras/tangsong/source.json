@@ -815,7 +815,7 @@
 {"id":"南州","n":"南州","mod":"重庆綦江","lon":106.65,"lat":28.95,"t":"z","nm":[[0,"南川郡"],[758,"南州"]],"ne":"Nanzhou","nme":["Nanchuan Commandery","Nanzhou"],"mode":"Qijiang, Chongqing"},
 {"id":"叙州","n":"叙州","mod":"湖南洪江黔城","lon":109.82,"lat":27.33,"t":"z","nm":[[0,"潭阳郡"],[758,"巫州"],[770,"叙州"]],"ne":"Xuzhou","nme":["Tanyang Commandery","Wuzhou","Xuzhou"],"mode":"Qiancheng, Hongjiang, Hunan"},
 {"id":"辰州","n":"辰州","mod":"湖南沅陵","lon":110.4,"lat":28.4,"t":"z","nm":[[0,"卢溪郡"],[758,"辰州"]],"ne":"Chenzhou","nme":["Luxi Commandery","Chenzhou"],"mode":"Yuanling, Hunan"},
-{"id":"锦州","n":"锦州","mod":"湖南麻阳","lon":109.8,"lat":27.87,"t":"z","nm":[[0,"卢阳郡"],[758,"锦州"]],"ne":"Jinzhou","nme":["Luyang Commandery","Jinzhou"],"mode":"Mayang, Hunan"},
+{"id":"锦州","n":"锦州","mod":"湖南麻阳锦和镇","lon":109.6,"lat":27.72,"t":"z","nm":[[0,"卢阳郡"],[758,"锦州"]],"ne":"Jinzhou","nme":["Luyang Commandery","Jinzhou"],"mode":"Jinhe, Mayang, Hunan"},
 {"id":"溪州","n":"溪州","mod":"湖南永顺东南","lon":109.95,"lat":28.95,"t":"z","nm":[[0,"灵溪郡"],[758,"溪州"]],"ne":"Xizhou","nme":["Lingxi Commandery","Xizhou"],"mode":"southeast of Yongshun, Hunan"},
 {"id":"奖州","n":"奖州","mod":"贵州岑巩","lon":108.82,"lat":27.17,"t":"z","nm":[[0,"龙溪郡"],[758,"业州"],[770,"奖州"]],"ne":"Jiangzhou","nme":["Longxi Commandery","Yezhou","Jiangzhou"],"mode":"Cengong, Guizhou"},
 {"id":"襄州","n":"襄州","mod":"湖北襄阳","lon":112.14,"lat":32.02,"t":"z","nm":[[0,"襄阳郡"],[758,"襄州"]],"ne":"Xiangzhou","nme":["Xiangyang Commandery","Xiangzhou"],"mode":"Xiangyang, Hubei"},

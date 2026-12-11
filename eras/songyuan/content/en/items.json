@@ -2707,9 +2707,9 @@
  },
  "event:德里苏丹国建立": {
   "old": "Founding of the Delhi Sultanate",
-  "mod": "Delhi, India",
-  "yt": "1206",
-  "note": "Aybak, a slave commander of the Ghurids, made himself independent at Lahore and Delhi, founding the Delhi Sultanate (the Slave dynasty)."
+  "mod": "Lahore, Pakistan",
+  "yt": "June 1206",
+  "note": "Aybak, a slave commander of the Ghurids, was enthroned at Lahore, founding the Delhi Sultanate (the Slave dynasty)."
  },
  "event:吴曦之变": {
   "old": "Wu Xi's revolt",
@@ -3439,7 +3439,7 @@
  "capital:德里": {
   "old": "Delhi",
   "mod": "Delhi, India",
-  "note": "The capital of the Delhi Sultanate, where Aybak began the Qutb Minar."
+  "note": "Iltutmish was enthroned here in 1211 and made it his capital; from then on it was the capital of the Delhi Sultanate. Aybak began the Qutb Minar."
  },
  "capital:玉龙杰赤": {
   "old": "Gurganj",
@@ -3624,7 +3624,7 @@
  "capital:西斯": {
   "old": "Sis",
   "mod": "Kozan, Turkey",
-  "note": "The capital of Cilician Armenia."
+  "note": "The Rubenids first held castles in the Taurus Mountains; Thoros I took Sis in 1107, and around 1186 Prince Leo II (crowned King Leo I in 1198) rebuilt Sis and made it his capital."
  },
  "capital:特拉比松": {
   "old": "Trebizond",
@@ -3925,5 +3925,10 @@
   "old": "Horqin Sandy Land",
   "mod": "Horqin Sandy Land",
   "note": "Sandy land on the middle reaches of the West Liao River. Before the Liao it was open woodland and grassland; from the late 10th century it turned rapidly to sand; this is put down either to a drier climate or to farming around Liao prefectural towns, or to both. Under the Yuan it was mostly grazed and the vegetation slowly recovered. The name is modern."
+ },
+ "capital:拉合尔（德里苏丹国）": {
+  "old": "Lahore (Delhi Sultanate)",
+  "mod": "Lahore, Pakistan",
+  "note": "Aybak was enthroned at Lahore in June 1206 and stayed in the city to guard against Yildiz of Ghazni; he died there after a fall from his horse in 1210, and his son Aram Shah succeeded him in Lahore."
  }
 }

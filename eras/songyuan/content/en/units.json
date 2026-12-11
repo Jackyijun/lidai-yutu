@@ -287,7 +287,7 @@
  },
  "咸平路": {
   "n": "Xianping Circuit",
-  "note": "With its seat at Xianping Fu (today's Kaiyuan)."
+  "note": "In the early Jin this was the Xianzhou Circuit, under a military command; in 1150 Xianzhou was raised to Xianping Fu and the circuit was renamed accordingly. It also included Hanzhou, and its seat was Xianping Fu (today's Kaiyuan)."
  },
  "东京路": {
   "n": "Dongjing Circuit",
@@ -295,7 +295,7 @@
  },
  "北京路": {
   "n": "Beijing Circuit",
-  "note": "Early in the Jin, Linhuang Fu was still called the Supreme Capital (before 1138 the map labels this circuit Linhuang Fu); it became the Northern Capital in 1138, and in 1150 the circuit was renamed the Linhuang Fu Circuit. In 1153 Dading Fu (the former Liao Central Capital) was made the Northern Capital instead, and from then on the circuit had its seat there, governing Linhuang Fu and the prefectures of the former Liao Central Capital Circuit."
+  "note": "Early in the Jin, Linhuang Fu was still called the Supreme Capital (before 1138 the map labels this circuit Linhuang Fu); it became the Northern Capital in 1138, and in 1150 the circuit was renamed the Linhuang Fu Circuit. In 1153 Dading Fu (the former Liao Central Capital) was made the Northern Capital instead, and from then on the circuit had its seat there, governing Linhuang Fu and the prefectures of the former Liao Central Capital Circuit. In 1198 Taizhou moved its seat to Changchun County and was transferred to this circuit."
  },
  "西京路": {
   "n": "Xijing Circuit",
@@ -424,11 +424,11 @@
  "古尔": {
   "n": "Ghurid dynasty",
   "s": "Ghurids",
-  "note": "A Tajik dynasty from the mountains of Ghor in central Afghanistan, with its capital at Firuzkuh (the Minaret of Jam is its relic). In 1151 Ala al-Din \"the World-Burner\" sacked Ghazni. It reached its height under the brothers Ghiyath al-Din and Muhammad: they took Ghazni in 1173, destroyed the Ghaznavids in 1186, defeated the Rajput coalition at the second Battle of Tarain in 1192 and took Delhi. Muhammad was assassinated in 1206, and his Turkish slave commander Aybak made himself independent at Delhi; the Ghurid homeland was annexed by Khwarazm in 1215."
+  "note": "A Tajik dynasty from the mountains of Ghor in central Afghanistan, with its capital at Firuzkuh (the Minaret of Jam is its relic). In 1151 Ala al-Din \"the World-Burner\" sacked Ghazni. It reached its height under the brothers Ghiyath al-Din and Muhammad: they took Ghazni in 1173, destroyed the Ghaznavids in 1186, defeated the Rajput coalition at the second Battle of Tarain in 1192 and took Delhi. Muhammad was assassinated in 1206, and his Turkish slave commander Aybak was enthroned at Lahore; the Ghurid homeland was annexed by Khwarazm in 1215."
  },
  "德里苏丹国": {
   "n": "Delhi Sultanate",
-  "note": "In 1206 Qutb al-Din Aybak, a Turkish slave commander of the Ghurids, made himself independent at Delhi, founding the Slave (Mamluk) dynasty. Iltutmish (1211–1236) consolidated the realm and refused to shelter Jalal al-Din so as not to provoke the Mongols; Balban (1266–1287) repeatedly fought off Mongol invasions in the Punjab."
+  "note": "In 1206 Qutb al-Din Aybak, a Turkish slave commander of the Ghurids, was enthroned at Lahore, founding the Slave (Mamluk) dynasty. Iltutmish (1211–1236) made Delhi his capital, consolidated the realm and refused to shelter Jalal al-Din so as not to provoke the Mongols; Balban (1266–1287) repeatedly fought off Mongol invasions in the Punjab."
  },
  "花剌子模": {
   "n": "Khwarazmian Empire",
@@ -460,7 +460,7 @@
  },
  "达尼什曼德": {
   "n": "Danishmendids",
-  "note": "A Turkish dynasty founded after Manzikert in north-central Anatolia (Sivas, Kayseri, Niksar), which captured Bohemond of Antioch in 1100. It long contended with the Sultanate of Rum for supremacy and was swallowed by Rum in 1178."
+  "note": "A Turkish dynasty founded after Manzikert in north-central Anatolia (Sivas, Kayseri, Niksar), which captured Bohemond of Antioch in 1100. It long contended with the Sultanate of Rum for supremacy; Kayseri, Sivas and its other cities fell to Rum in 1169–1175, and the Malatya branch ended in 1178."
  },
  "木剌夷": {
   "n": "Nizari Ismailis (Assassins)",
@@ -494,7 +494,7 @@
  "阿尤布": {
   "n": "Ayyubid dynasty",
   "s": "Ayyubids",
-  "note": "The Kurd Saladin became vizier of Egypt in 1169, deposed the Fatimid caliph in 1171 and founded the Ayyubid dynasty. In 1174–1186 he took Damascus, Aleppo, Mosul and other lands; in 1187 he routed the Crusaders at Hattin and retook Jerusalem; in 1191–1192 he faced Richard the Lionheart and made the Treaty of Jaffa.\nAfter Saladin's death his sons and nephews divided Cairo, Damascus, Aleppo, Hama and the Jazira, with the sultan of Egypt as overlord. In 1229 al-Kamil made a treaty with Frederick II returning Jerusalem. In 1250 the Egyptian regime was seized by the Mamluks, and the Syrian branches fell to the Mongols and Mamluks in 1260."
+  "note": "The Kurd Saladin became vizier of Egypt in 1169, deposed the Fatimid caliph in 1171 and founded the Ayyubid dynasty. In 1174–1186 he took Damascus, Aleppo, Mosul and other lands; in 1187 he routed the Crusaders at Hattin and retook Jerusalem; in 1191–1192 he faced Richard the Lionheart and made the Treaty of Jaffa.\nAfter Saladin's death his sons and nephews divided Cairo, Damascus, Aleppo, Hama and the Jazira, with the sultan of Egypt as overlord. In 1229 al-Kamil made a treaty with Frederick II returning Jerusalem. In 1250 the Egyptian regime was seized by the Mamluks, and the Syrian branches fell to the Mongols and Mamluks in 1260, though the Kerak branch lasted until 1263."
  },
  "马穆鲁克": {
   "n": "Mamluk Sultanate",
@@ -537,7 +537,7 @@
  },
  "亚美尼亚": {
   "n": "Bagratid Armenia",
-  "note": "The Bagratid dynasty, with its capital at Ani (\"city of a thousand churches\"). Annexed by Byzantium in 1045; Ani was taken by the Seljuk Alp Arslan in 1064."
+  "note": "The Bagratid dynasty, with its capital at Ani (\"city of a thousand churches\"). Annexed by Byzantium in 1045; Ani was taken by the Seljuk Alp Arslan in 1064. The cadet kingdom of Kars (Vanand) lasted until 1064 or 1065."
  },
  "格鲁吉亚": {
   "n": "Kingdom of Georgia",
@@ -546,7 +546,7 @@
  },
  "希尔万": {
   "n": "Shirvanshahs",
-  "note": "The Shirvanshahs on the western shore of the Caspian, with their capital at Shamakhi, controlled the pass of Derbent. They acknowledged in turn the Seljuks, Georgia and the Mongols as overlords, and the dynasty lasted for centuries."
+  "note": "The Shirvanshahs on the western shore of the Caspian, with their capital at Shamakhi, controlled the pass of Derbent from the early 13th century. They acknowledged in turn the Seljuks, Georgia and the Mongols as overlords, and the dynasty lasted for centuries."
  },
  "阿塞拜疆阿塔贝格": {
   "n": "Eldiguzids (Atabegs of Azerbaijan)",
@@ -574,7 +574,7 @@
  "伊庇鲁斯": {
   "n": "Despotate of Epirus",
   "s": "Epirus",
-  "note": "A Byzantine successor state founded in northwestern Greece in 1205 by the nobleman Michael Komnenos Doukas, with its capital at Arta. In 1224 it briefly took Thessalonica and claimed the imperial title, contending with Nicaea for legitimacy."
+  "note": "A Byzantine successor state founded in northwestern Greece in 1205 by the nobleman Michael Komnenos Doukas, with its capital at Arta. In 1224 its ruler Theodore took Thessalonica and for a time claimed the imperial title, contending with Nicaea for legitimacy. After Theodore was defeated and captured in 1230, Thessalonica was held by his brother Manuel and then by his son John, as vassals first of Bulgaria and then of Nicaea (on this map it is merged with Epirus for 1227–1241)."
  },
  "保加利亚": {
   "n": "Bulgaria",
@@ -610,16 +610,16 @@
  },
  "威尼斯": {
   "n": "Venice",
-  "note": "The merchant republic of the Adriatic. In the Fourth Crusade it gained Crete (ruled directly from 1211) and other footholds in the eastern Mediterranean."
+  "note": "The merchant republic of the Adriatic. In the Fourth Crusade it gained Crete (ruled directly from 1211) and other footholds in the eastern Mediterranean, and held Durazzo in 1205–1213."
  },
  "西西里": {
   "n": "Kingdom of Sicily",
   "s": "Sicily",
-  "note": "The Norman Robert Guiscard took Bari in 1071, the last Byzantine stronghold in Italy; his brother Roger I took Sicily in 1091. Roger II became king of Sicily in 1130, with his capital at Palermo. The kingdom passed to the Hohenstaufen Henry VI in 1194, and his son Frederick II succeeded in 1198; it was seized by Charles of Anjou in 1266."
+  "note": "The Norman Robert Guiscard took Bari in 1071, the last Byzantine stronghold in Italy; his brother Roger I took Sicily in 1091. Roger II became king of Sicily in 1130, with his capital at Palermo. The kingdom passed to the Hohenstaufen Henry VI in 1194, and his son Frederick II succeeded in 1198; it was seized by Charles of Anjou in 1266. Frederick II's son Manfred seized Durazzo and the Albanian coast in 1257–1258 but lost Durazzo to Nicaea in 1259 (by another account Nicaea failed to take the city and Manfred held it until 1266); in 1272 Durazzo submitted to Charles of Anjou, who founded the Kingdom of Albania."
  },
  "条顿骑士团": {
   "n": "Teutonic Order",
-  "note": "A German military order founded before Acre in 1190. Invited by the duke of Masovia in 1226 to fight the Prussians, it built Toruń in 1231 and Königsberg in 1255; absorbing the Livonian Brothers of the Sword in 1237, it gained Livonia (Riga). In 1242 it was defeated by Alexander Nevsky of Novgorod in the Battle on the Ice on Lake Peipus."
+  "note": "A German military order founded before Acre in 1190. Invited by the duke of Masovia in 1226 to fight the Prussians, it built Toruń in 1231 and Königsberg in 1255. In 1237 it absorbed the Livonian Brothers of the Sword, which Bishop Albert of Riga had founded in 1202; the Brothers had conquered Livonia but were crushed at Saule in 1236, and the Order thereby gained Livonia (Riga). In 1242 it was defeated by Alexander Nevsky of Novgorod in the Battle on the Ice on Lake Peipus."
  },
  "立陶宛": {
   "n": "Lithuania",
@@ -767,6 +767,11 @@
   "n": "Khmer Empire (Angkor)",
   "s": "Khmer",
   "note": "The Angkorian dynasty of the Khmers, with its capital at Yasodharapura (Angkor). Suryavarman II (1113–1150) built Angkor Wat; after Champa took the capital in 1177, Jayavarman VII restored the kingdom, built Angkor Thom and the Bayon, and annexed Champa in 1203."
+ },
+ "素可泰": {
+  "n": "Sukhothai (Xian)",
+  "s": "Sukhothai",
+  "note": "The kingdom founded by the Thai at Sukhothai, traditionally in 1238 (Coedès puts it at c. 1220, Wyatt at c. 1243); called Xian in Yuan times. It reached its height under Ram Khamhaeng (c. 1279–1298)."
  },
  "蒲甘": {
   "n": "Pagan Kingdom",

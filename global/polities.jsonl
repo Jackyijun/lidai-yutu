@@ -843,7 +843,7 @@
 {"id":"斡亦剌","n":"斡亦剌","kind":"tribe","eras":["songyuan"],"refs":["songyuan:斡亦剌"],"colors":{"songyuan":["#D9A7BC","#F4B6D0"]},"en":"Oirats"}
 {"id":"斯摩棱斯克","n":"斯摩棱斯克","kind":"zhen","eras":["songyuan","yuanming"],"refs":["songyuan:斯摩棱斯克","yuanming:斯摩棱斯克"],"colors":{"songyuan":["#CCB488","#E5C68E"],"yuanming":["#CCB488","#E5C68E"]},"en":"Smolensk"}
 {"id":"旭烈兀兀鲁思","n":"旭烈兀兀鲁思","kind":"state","eras":["songyuan","yuanming"],"refs":["songyuan:旭烈兀兀鲁思","yuanming:旭烈兀兀鲁思"],"colors":{"songyuan":["#61A5AD","#64BBC4"],"yuanming":["#61A5AD","#64BBC4"]},"en":"Ulus of Hulagu","kinds":{"songyuan":"zhen","yuanming":"state"}}
-{"id":"木剌夷（阿萨辛派）","n":"木剌夷（阿萨辛派）","kind":"state","eras":["songyuan","yuanming"],"refs":["songyuan:木剌夷","yuanming:木剌夷"],"colors":{"songyuan":["#96BCDF","#A0D0FC"],"yuanming":["#96BCDF","#A0D0FC"]},"en":"Nizari Ismailis (Assassins)"}
+{"id":"木剌夷（阿萨辛派）","n":"木剌夷（阿萨辛派）","kind":"state","eras":["songyuan"],"refs":["songyuan:木剌夷"],"colors":{"songyuan":["#96BCDF","#A0D0FC"]},"en":"Nizari Ismailis (Assassins)"}
 {"id":"术赤兀鲁思","n":"术赤兀鲁思","kind":"state","eras":["songyuan","yuanming"],"refs":["songyuan:术赤兀鲁思","yuanming:术赤兀鲁思"],"colors":{"songyuan":["#CCB484","#E4C78A"],"yuanming":["#CCB484","#E4C78A"]},"en":"Ulus of Jochi","kinds":{"songyuan":"zhen","yuanming":"state"}}
 {"id":"条顿骑士团","n":"条顿骑士团","kind":"state","eras":["songyuan","yuanming"],"refs":["songyuan:条顿骑士团","yuanming:条顿骑士团"],"colors":{"songyuan":["#CEB0E5","#E3C1FE"],"yuanming":["#CEB0E5","#E3C1FE"]},"en":"Teutonic Order"}
 {"id":"格鲁吉亚·宋元","n":"格鲁吉亚","kind":"state","eras":["songyuan","yuanming","qing"],"refs":["songyuan:格鲁吉亚","yuanming:格鲁吉亚","qing:格鲁吉亚"],"colors":{"songyuan":["#B3B9F1","#C7CDFF"],"yuanming":["#B3B9F1","#C7CDFF"],"qing":["#B3B9F1","#C7CDFF"]},"en":"Kingdom of Georgia"}
@@ -883,6 +883,7 @@
 {"id":"秦凤路","n":"秦凤路","kind":"zhen","eras":["songyuan"],"refs":["songyuan:秦凤路"],"colors":{"songyuan":["#C3B888","#D9CB8F"]},"en":"Qinfeng Circuit"}
 {"id":"窝阔台兀鲁思","n":"窝阔台兀鲁思","kind":"state","eras":["songyuan","yuanming"],"refs":["songyuan:窝阔台兀鲁思","yuanming:窝阔台兀鲁思"],"colors":{"songyuan":["#7CCED2","#7FE4E9"],"yuanming":["#7CCED2","#7FE4E9"]},"en":"Ulus of Ögedei","kinds":{"songyuan":"zhen","yuanming":"state"}}
 {"id":"立陶宛","n":"立陶宛","kind":"state","eras":["songyuan","yuanming"],"refs":["songyuan:立陶宛","yuanming:立陶宛"],"colors":{"songyuan":["#A4C3D3","#ACD8EF"],"yuanming":["#A4C3D3","#ACD8EF"]},"en":"Lithuania"}
+{"id":"素可泰（暹）","n":"素可泰（暹）","kind":"state","eras":["songyuan","yuanming"],"refs":["songyuan:素可泰","yuanming:素可泰"],"colors":{"songyuan":["#A7B67C","#B9CB84"],"yuanming":["#A7B67C","#B9CB84"]},"en":"Sukhothai (Xian)"}
 {"id":"罗姆苏丹国","n":"罗姆苏丹国","kind":"state","eras":["songyuan","yuanming"],"refs":["songyuan:罗姆","yuanming:罗姆"],"colors":{"songyuan":["#BA9869","#D3A96F"],"yuanming":["#BA9869","#D3A96F"]},"en":"Sultanate of Rum"}
 {"id":"耶路撒冷王国","n":"耶路撒冷王国","kind":"zhen","eras":["songyuan","yuanming"],"refs":["songyuan:耶路撒冷王国","yuanming:耶路撒冷王国"],"colors":{"songyuan":["#4F9A9D","#50B0B3"],"yuanming":["#4F9A9D","#50B0B3"]},"en":"Kingdom of Jerusalem"}
 {"id":"腹里（中书省）","n":"腹里（中书省）","kind":"zhen","eras":["songyuan","yuanming"],"refs":["songyuan:腹里","yuanming:腹里"],"colors":{"songyuan":["#5198A7","#53ADC0"],"yuanming":["#5198A7","#53ADC0"]},"en":"Central Region (Central Secretariat)"}
@@ -1043,7 +1044,6 @@
 {"id":"穆苏努里纳亚克","n":"穆苏努里纳亚克","kind":"state","eras":["yuanming"],"refs":["yuanming:穆苏努里"],"colors":{"yuanming":["#96777B","#B1858B"]},"en":"Musunuri Nayakas"}
 {"id":"立窝尼亚骑士团","n":"立窝尼亚骑士团","kind":"state","eras":["yuanming"],"refs":["yuanming:立窝尼亚"],"colors":{"yuanming":["#83854A","#96984F"]},"en":"Livonian Order"}
 {"id":"米南加保","n":"米南加保","kind":"state","eras":["yuanming","qing"],"refs":["yuanming:米南加保","qing:米南加保"],"colors":{"yuanming":["#6D7EB1","#7B8FCD"],"qing":["#6D7EB1","#7B8FCD"]},"en":"Minangkabau (Pagaruyung)"}
-{"id":"素可泰（暹）","n":"素可泰（暹）","kind":"state","eras":["yuanming"],"refs":["yuanming:素可泰"],"colors":{"yuanming":["#A7B67C","#B9CB84"]},"en":"Sukhothai (Xian)"}
 {"id":"艾哈迈德讷格尔苏丹国","n":"艾哈迈德讷格尔苏丹国","kind":"state","eras":["yuanming"],"refs":["yuanming:艾哈迈德讷格尔"],"colors":{"yuanming":["#7DCCDA","#80E2F3"]},"en":"Ahmadnagar Sultanate"}
 {"id":"艾登贝伊国","n":"艾登贝伊国","kind":"state","eras":["yuanming"],"refs":["yuanming:艾登"],"colors":{"yuanming":["#5B84AE","#6497CA"]},"en":"Beylik of Aydın"}
 {"id":"苏尔王朝","n":"苏尔王朝","kind":"state","eras":["yuanming"],"refs":["yuanming:苏尔"],"colors":{"yuanming":["#E5B28A","#FEC395"]},"en":"Sur Empire"}
