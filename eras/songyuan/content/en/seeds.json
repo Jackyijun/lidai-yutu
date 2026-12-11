@@ -309,7 +309,8 @@
   "mod": "Min County, Gansu",
   "n": {
    "岷州": "Minzhou",
-   "西和州祐川县": "Youchuan County, Xihe Zhou"
+   "西和州祐川县": "Youchuan County, Xihe Zhou",
+   "祐州": "Youzhou"
   }
  },
  "叠州": {
@@ -1169,6 +1170,16 @@
    "曹州": "Caozhou",
    "兴仁府": "Xingren Fu",
    "曹州故城": "Old city of Caozhou"
+  }
+ },
+ "菏泽": {
+  "mod": "Heze, Shandong",
+  "n": {
+   "菏泽": "Heze",
+   "曹州乘氏县": "Chengshi County, Caozhou",
+   "兴仁府乘氏县": "Chengshi County, Xingren Fu",
+   "曹州地": "part of Caozhou",
+   "曹州": "Caozhou"
   }
  },
  "濮州": {

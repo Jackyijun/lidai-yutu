@@ -172,11 +172,22 @@ for sn in SNAPS:
         if uk is not None: own_seed[SID[sid]] = UK[uk]
     present = sorted({u for u in own_seed if u >= 0})
     polmap = {u: UK[pol_of(st, UNITS[u]["k"])] for u in present}
+    # 治所点在这一期不归本单位、也不归它下属（各层）单位的，即治所已失守，不画；占领方自己以此城为治所的照画（2026-12 小修）
+    def ups(u):                       # u 与它各层上级
+        seen = []
+        while u >= 0 and u not in seen:
+            seen.append(u); p = UK[pol_of(st, UNITS[u]["k"])]
+            if p == u: break
+            u = p
+        return seen
+    lost = sorted(k for k, v in st["seat"].items() if UK[k] in polmap and UK[k] not in ups(own_seed[SID[v]]))
+    if lost: print("  治所失守不画", sn["y"], " ".join(f"{k}{{{st['seat'][k]}}}" for k in lost))
+    if lost and sn is SNAPS[-1]: print("  WARN 末节点有失守治所：元明卷 1279 年照搬本卷末节点，这些单位在元明卷读不到治所")
     OUTSN.append(dict(y=sn["y"], era=sn["era"], t=sn["t"], d=sn["d"],
              own=own_seed,
              pol={str(u): p for u, p in polmap.items()},
              lab={str(UK[k]): v for k, v in sorted(st["lab"].items()) if UK[k] in polmap or UK[k] in polmap.values()},
-             seat={str(UK[k]): SID[v] for k, v in sorted(st["seat"].items()) if UK[k] in polmap},
+             seat={str(UK[k]): SID[v] for k, v in sorted(st["seat"].items()) if UK[k] in polmap and k not in lost},
              h=sorted(UK[k] for k in st["hatch"] if UK[k] in polmap)))
     print("snap", sn["y"], "units", len(present), "polities", len(set(polmap.values())), flush=True)
 

@@ -2,7 +2,7 @@
 
 [![中文](https://img.shields.io/badge/lang-%E4%B8%AD%E6%96%87-red.svg)](README.md) [![English](https://img.shields.io/badge/lang-English-blue.svg)](README.en.md)
 
-An interactive historical map of East Asia and Eurasia from the Song reunification to the fall of the Song at Yamen (979–1279), in Chinese and English: the territories of states, circuits, uluses and provinces at 62 snapshots, with historical and modern names for 644 prefectures and towns, from central Europe and Egypt in the west to Japan in the east. It also shows 101 capitals, 147 battles, 15 campaign routes, 30 passes, 58 events, 70 mountain ranges, more than a hundred rivers and lakes, the Sixteen Prefectures of Yan and Yun, and the peoples on the periphery.
+An interactive historical map of East Asia and Eurasia from the Song reunification to the fall of the Song at Yamen (979–1279), in Chinese and English: the territories of states, circuits, uluses and provinces at 62 snapshots, with historical and modern names for 645 prefectures and towns, from central Europe and Egypt in the west to Japan in the east. It also shows 101 capitals, 147 battles, 15 campaign routes, 30 passes, 58 events, 70 mountain ranges, more than a hundred rivers and lakes, the Sixteen Prefectures of Yan and Yun, and the peoples on the periphery.
 
 It continues the *Between Tang and Song* map (755–979): the colors of the states at the 979 snapshot match the last snapshot of that map.
 
@@ -58,7 +58,7 @@ eras/songyuan/
 ├── README.md              this guide in Chinese
 ├── README.en.md           this guide in English
 ├── content/               ★ historical content (hand-written; most edits happen here)
-│   ├── seeds.txt          801 points (349 prefectures, 295 towns, 157 helper points): historical names, coordinates, modern locations, name changes
+│   ├── seeds.txt          802 points (350 prefectures, 295 towns, 157 helper points): historical names, coordinates, modern locations, name changes
 │   ├── snaps.txt          62 snapshots: which unit and which state each point belongs to in that year
 │   ├── units.py           names and descriptions of 180 states, circuits, khanates and tribes
 │   ├── items.py           capitals, battles, passes, events, peoples
@@ -166,7 +166,7 @@ unit: @other-unit@year                          take over the points that belong
 # comment
 ```
 
-If the state is omitted, the default from `units.py` is used. A label, seat or overlord, once set, carries over to later snapshots until it is changed again.
+If the state is omitted, the default from `units.py` is used. A label, seat or overlord, once set, carries over to later snapshots until it is changed again. A unit whose seat point, in a given snapshot, belongs neither to the unit nor to any unit under it has lost its seat, and the page draws no seat for it: `src/build.py` detects this automatically and lists the cases in the build log, on lines beginning `治所失守不画` ("seat lost, not drawn"). If the occupier uses the same city as its own seat, the occupier's seat is still drawn. Where the place the seat moved to is known, write `unit{new seat}:`.
 
 ## 7. The English version
 

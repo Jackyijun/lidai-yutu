@@ -566,9 +566,9 @@ sites = [{lon = 115.56, lat = 35.08, note = "陶丘、定陶、济阴；隋唐�
 
 [[place]]
 id = "菏泽"
-refs = ["minguo-xinzhongguo:菏泽"]
+refs = ["minguo-xinzhongguo:菏泽", "songyuan:菏泽", "yuanming:菏泽", "qing:菏泽"]   # 金大定八年起的曹州治所；清卷 1842 年起的点原先被并进「定陶」（2026-12 小修）
 mod = "山东菏泽"
-sites = [{lon = 115.48, lat = 35.24, note = "明代曹州移治于此"}]
+sites = [{lon = 115.48, lat = 35.24, note = "古乘氏；金大定八年起曹州治所，明正统十年复置曹州，清曹州府菏泽县"}]
 
 [[place]]
 id = "慰礼城"
