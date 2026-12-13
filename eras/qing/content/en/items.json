@@ -964,10 +964,10 @@
   "mod": "Nanjing, Jiangsu",
   "note": "In the 5th month of 1644 Zhu Yousong, Prince of Fu, took the throne here, with the era name Hongguang from the next year. In the 5th month of 1645 the Qing army crossed the Yangtze; the Hongguang Emperor fled, Nanjing fell, and the city was renamed Jiangning Fu."
  },
- "capital:西安（大顺）": {
-  "old": "Xi'an (Great Shun)",
+ "capital:长安（大顺）": {
+  "old": "Chang'an (Great Shun)",
   "mod": "Xi'an, Shaanxi",
-  "note": "In the 1st month of 1644 Li Zicheng founded the state of Great Shun here, making Xi'an his Western Capital. In the 1st month of 1645 the Qing army broke through Tong Pass, and Li Zicheng abandoned the city and fled south."
+  "note": "Li Zicheng entered Xi'an in the 10th month of 1643, renamed it Chang'an and made it the Western Capital; in the 1st month of 1644 he founded the state of Great Shun here. In the 1st month of 1645 the Qing army broke through Tong Pass, and Li Zicheng abandoned the city and fled south."
  },
  "capital:成都（大西）": {
   "old": "Chengdu (Great Xi)",
@@ -1426,7 +1426,7 @@
  "event:大顺建国": {
   "old": "Great Shun founded",
   "mod": "Xi'an, Shaanxi",
-  "note": "At Xi'an Li Zicheng proclaimed the state of Great Shun, with the era name Yongchang, and made Xi'an his Western Capital; he then crossed the Yellow River and marched east.",
+  "note": "At Chang'an (Xi'an, renamed in the 10th month of the previous year) Li Zicheng proclaimed the state of Great Shun, with the era name Yongchang, and made Chang'an his Western Capital; he then crossed the Yellow River and marched east.",
   "yt": "1st month, 1644"
  },
  "event:崇祯帝自缢": {

@@ -234,3 +234,8 @@ people = ["诸族", "People"]
 road = ["边墙", "Wall"]
 conc = ["租界", "Concession"]
 rail = ["铁路", "Railway"]
+
+[seats]                       # 治所失守不画（core/v1/engine_geom.py 的 drop_lost_seats）的例外：有意画在别处的治所，都是键
+keep = [
+  { unit = "青海", place = "青唐", owner = "甘肃", note = "西宁办事大臣（青海办事大臣）驻西宁府城，西宁府属甘肃；1871 年西宁为回民军所据，不在例外" },
+]

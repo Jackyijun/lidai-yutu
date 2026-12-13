@@ -239,3 +239,10 @@ range = ["山脉", "Mountains"]
 river = ["水系", "Water"]
 canal = ["运河", "Canal"]
 desert = ["荒漠", "Desert"]
+
+[seats]                       # 治所失守不画（core/v1/engine_geom.py 的 drop_lost_seats）的例外：有意画在别处的治所，都是键
+keep = [
+  { unit = "内蒙古自治政府", place = "张家口", owner = "晋察冀", note = "1945—1946 年内蒙古自治运动联合会设在晋察冀边区的张家口；1946 年 10 月国民党军占张家口后不在例外" },
+  { unit = "内蒙古自治政府", place = "张家口", owner = "华北解放区", note = "1949 年 11 月底中央决定自治区机关由乌兰浩特迁驻张家口（察哈尔省），待蒙绥合并再迁归绥" },
+  { unit = "内蒙古自治政府", place = "归绥", owner = "华北解放区", note = "迁驻绥远省的归绥，到 1954 年绥远省撤销并入" },
+]

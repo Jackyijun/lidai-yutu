@@ -32,6 +32,8 @@ engine.json 记着引擎输入的指纹（core/engine/data.py 的 fingerprint）
   统一引擎读的是 own_src（core/engine/data.py 的 view），所以引擎的输入与指纹不变。
   衔接节点是本卷的首节点或末节点，年份须与 global/junctions.toml 记的一致，否则停下。
 
+治所失守不画（drop_lost_seats，2026-12）：在 align_retired 之后、按页面上的归属判断；见该函数的说明与 FORMAT.md 的 seat 一行。
+
 区划界（汉末卷的州界，节点 ext 的 zb / zl）：引擎按 era.toml [engine] 的 zones 分块时出。
 单位界（秦汉卷的郡界，同样写在 ext 的 zb / zl）：era.toml [engine] 写 unit_lines = true 的卷，在这里按最后画出来的各单位出
 （unit_lines：多单位政权内部、部族除外；单位名只标注记面积不小于 unit_label_min 的）。
@@ -535,6 +537,73 @@ def align_retired(slug, b):
 
 
 # ---------------- 换几何 ----------------
+def node_when(n):
+    """节点时间的写法（日志用）：按年的节点写年份，按月的写「年.月」"""
+    return str(n["t"] // 12) if n.get("tp", "y") == "y" else f"{n['t'] // 12}.{n['t'] % 12 + 1}"
+
+
+def drop_lost_seats(slug, b):
+    """治所失守不画（2026-12 元明卷名称审查，各卷通用；宋元卷 2026-12 小修起已在本卷第 1 段先做）：某节点上，单位的治所点既不归这个单位，
+    也不归它下属的单位（v1 只有两层：单位 → 所属政权，政权一层的单位领着 pol 指向它的各单位），这个单位的治所就算失守，
+    从节点的 seat 里去掉；占领方自己以此城为治所的照画（那是占领方的 seat）。点归上级、归同一政权的兄弟单位也算失守。
+    这一期已不在场的单位（不在节点的 pol 里，如秦汉卷前111 年以后的南越）留下的治所一并去掉，另记一句，不算失守。
+    era.toml [seats] keep 列有意画在别处的治所（游牧君长寄居塞下、办事大臣驻在邻省的城等）：{unit, place[, owner][, from][, to][, note]}，
+    都是键；owner 是这一点当时所归的单位（无主写「无主」），from、to 是节点年份（含），不写即不限；每一条至少要用上一处，用不上的报出来
+    （免得例外清单过期）。
+    返回 (记进 meta.overlay 的几句话（list），逐处清单 [(单位键, 点键, 归属单位键, 节点时间)], 用不上的例外)"""
+    keep = era_toml(slug).get("seats", {}).get("keep", [])
+    for e in keep:
+        bad = set(e) - {"unit", "place", "owner", "from", "to", "note"}
+        if bad or not {"unit", "place"} <= set(e):
+            sys.exit(f"{slug}：era.toml [seats] keep 这一条写错了（键只能是 unit、place、owner、from、to、note，unit、place 必写）：{e}")
+    P, PL = b["polities"], b["places"]
+    used = [0] * len(keep)
+    lost, ghost = [], []
+    for n in b["nodes"]:
+        seat = n.get("seat")
+        if not seat:
+            continue
+        own, pol = n["own"], n.get("pol", {})
+        here = set(pol) | {str(v) for v in pol.values()}
+        y = n["t"] // 12
+        for k in list(seat):
+            if k not in here:
+                ghost.append((P[int(k)]["key"], PL[seat[k]]["key"], node_when(n)))
+                del seat[k]
+                continue
+            o = own[seat[k]]
+            o = -1 if o is None else o
+            if o >= 0 and int(k) in (o, pol.get(str(o), o)):
+                continue
+            uk, pk, ok = P[int(k)]["key"], PL[seat[k]]["key"], (P[o]["key"] if o >= 0 else "无主")
+            hit = [i for i, e in enumerate(keep) if e["unit"] == uk and e["place"] == pk and e.get("owner", ok) == ok
+                   and e.get("from", -9999) <= y <= e.get("to", 9999)]
+            if hit:
+                for i in hit:
+                    used[i] += 1
+                continue
+            lost.append((uk, pk, ok, node_when(n)))
+            del seat[k]
+    unused = ["{0}{{{1}}}".format(e["unit"], e["place"]) + "".join(f" {x}={e[x]}" for x in ("owner", "from", "to") if x in e)
+              for e, c in zip(keep, used) if not c]
+
+    def runs(items):
+        groups = {}
+        for *key, w in items:
+            groups.setdefault(tuple(key), []).append(w)
+        return groups
+    out = []
+    if lost:
+        txt = "；".join(f"{uk}{{{pk}}}归{ok} {w[0]}" + (f"—{w[-1]}（{len(w)} 个节点）" if len(w) > 1 else "")
+                       for (uk, pk, ok), w in runs(lost).items())
+        out.append(f"治所失守不画 {len(lost)} 处：{txt}")
+    if ghost:
+        txt = "；".join(f"{uk}{{{pk}}} {w[0]}" + (f"—{w[-1]}（{len(w)} 个节点）" if len(w) > 1 else "")
+                       for (uk, pk), w in runs(ghost).items())
+        out.append(f"单位已不在场、治所不画 {len(ghost)} 处：{txt}")
+    return out, lost, unused
+
+
 def put_after(d, after, kv):
     """把 kv 的各键写进 d、放在 after 键之后（after 不在 d 里就放在最后），其余键的次序不变：
     source.json 里没有这些几何键，补上后与旧格式的次序一致，页面逐字节不变"""

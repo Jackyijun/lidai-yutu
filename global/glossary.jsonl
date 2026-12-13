@@ -355,6 +355,7 @@
 {"id":"海塞卜","kind":"place","zh":"海塞卜","en":"Khasab"}
 {"id":"阿巴斯港","kind":"place","zh":"阿巴斯港","en":"Bandar Abbas"}
 {"id":"霍尔木兹海峡","kind":"place","zh":"霍尔木兹海峡","en":"Strait of Hormuz"}
+{"id":"忽鲁谟斯","kind":"place","zh":"忽鲁谟斯","en":"Hormuz"}
 {"id":"霍尔木兹","kind":"place","zh":"霍尔木兹","en":"Hormuz"}
 {"id":"克尔曼","kind":"place","zh":"起儿漫","en":"Kerman"}
 {"id":"克尔曼","kind":"place","zh":"克尔曼","en":"Kerman"}
@@ -1016,9 +1017,9 @@
 {"id":"羌10","kind":"place","zh":"羌10","en":"Qiang10"}
 {"id":"南塔","kind":"place","zh":"南塔","en":"Namtha"}
 {"id":"廓州","kind":"place","zh":"浇河","en":"Jiaohe"}
+{"id":"廓州","kind":"place","zh":"贵德","en":"Guide"}
 {"id":"廓州","kind":"place","zh":"廓州","en":"Kuozhou"}
 {"id":"巴莱","kind":"place","zh":"巴莱","en":"Paklay"}
-{"id":"贵德","kind":"place","zh":"贵德","en":"Guide"}
 {"id":"北干巴鲁","kind":"place","zh":"北干巴鲁","en":"Pekanbaru"}
 {"id":"赛音诺颜","kind":"place","zh":"赛音诺颜","en":"Sain Noyon"}
 {"id":"定莋","kind":"place","zh":"定莋","en":"Dingzuo"}
@@ -1708,7 +1709,7 @@
 {"id":"长安","kind":"place","zh":"长安","en":"Chang'an"}
 {"id":"长安","kind":"place","zh":"大兴城（长安）","en":"Daxing City (Chang'an)"}
 {"id":"长安","kind":"place","zh":"西安","en":"Xi'an"}
-{"id":"长安","kind":"place","zh":"西安（大顺）","en":"Xi'an (Great Shun)"}
+{"id":"长安","kind":"place","zh":"长安（大顺）","en":"Chang'an (Great Shun)"}
 {"id":"长安","kind":"place","zh":"京兆府","en":"Jingzhao Fu"}
 {"id":"长安","kind":"place","zh":"常安","en":"Chang'an (Xin)"}
 {"id":"长安","kind":"place","zh":"雍州","en":"Yongzhou"}

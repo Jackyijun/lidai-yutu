@@ -342,6 +342,7 @@ merge = [
 "开原" = "minguo-xinzhongguo:开原"                                  # 并入「咸州」
 "狼林" = "suitang:狼林"                                            # 并入「江界」
 "固原" = "minguo-xinzhongguo:固原"                                  # 元明卷镇戎军接上「固原」后并入「原州」（宋元卷名称审查，2026-12）
+"贵德" = "minguo-xinzhongguo:贵德"                                  # 元明卷廓州一点明代作归德守御千户所，清卷接写贵德、贵德厅，与民国卷的贵德并成一处（元明卷名称审查，2026-12）
 "重庆" = "minguo-xinzhongguo:重庆"                                  # 宋元卷渝州补元代「重庆」后并入「渝州」
 "镇江" = "minguo-xinzhongguo:镇江"                                  # 宋元卷润州补元代「镇江」后并入「润州」
 "南巫里" = "yuanming:南巫里"                                        # 元明卷第 1 批的南巫里与民国卷的亚齐并为「亚齐」
@@ -563,6 +564,11 @@ id = "定陶"
 anchor = "tangsong:曹州"
 mod = "山东菏泽定陶区"
 sites = [{lon = 115.56, lat = 35.08, note = "陶丘、定陶、济阴；隋唐宋曹州治所"}]
+
+[[place]]
+id = "原州"
+refs = ["hanmosanguo:高平", "liangjin-nanbeichao:原州", "minguo-xinzhongguo:固原", "qing:镇戎军", "qinhan:高平",
+        "songyuan:镇戎军", "suitang:原州", "tangsong:原州", "yuanming:镇戎军"]   # 元明卷镇戎军 1452 年起写正式名「固原守御千户所」，名字不再与民国卷「固原」相同，钉住原组（2026-12 元明卷名称审查）
 
 [[place]]
 id = "菏泽"

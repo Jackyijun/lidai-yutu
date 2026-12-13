@@ -152,11 +152,6 @@
    "河内": "Hà Nội"
   }
  },
- "和林": {
-  "n": {
-   "额尔德尼召": "Erdene Zuu"
-  }
- },
  "宁江州": {
   "n": {
    "伯都讷": "Bedune"
@@ -164,8 +159,7 @@
  },
  "沈州": {
   "n": {
-   "奉天府": "Fengtian Fu",
-   "盛京": "Shengjing"
+   "奉天府": "Fengtian Fu"
   }
  },
  "会宁府": {
@@ -191,12 +185,14 @@
  },
  "庄浪": {
   "n": {
-   "平番县": "Pingfan County"
+   "平番县": "Pingfan County",
+   "庄浪所": "Zhuanglang Battalion"
   }
  },
  "赤斤": {
   "n": {
-   "赤金": "Chijin"
+   "赤金": "Chijin",
+   "赤斤卫": "Chijin Guard"
   }
  },
  "乌蒙": {
@@ -206,7 +202,8 @@
  },
  "乌撒": {
   "n": {
-   "威宁府": "Weining Fu"
+   "威宁府": "Weining Fu",
+   "威宁州": "Weining Zhou"
   }
  },
  "盐井": {
@@ -762,11 +759,6 @@
    "密支那": "Myitkyina"
   }
  },
- "文单": {
-  "n": {
-   "万象": "Vientiane"
-  }
- },
  "广源州": {
   "n": {
    "高平": "Cao Bằng"
@@ -1090,6 +1082,166 @@
  "复州": {
   "n": {
    "天门县": "Tianmen County"
+  }
+ },
+ "韦州": {
+  "n": {
+   "韦州堡": "Weizhou Fort"
+  }
+ },
+ "盐州": {
+  "n": {
+   "定边县": "Dingbian County"
+  }
+ },
+ "湟州": {
+  "n": {
+   "碾伯县": "Nianbo County"
+  }
+ },
+ "廓州": {
+  "n": {
+   "归德": "Guide",
+   "贵德": "Guide",
+   "贵德厅": "Guide Subprefecture"
+  }
+ },
+ "洮州": {
+  "n": {
+   "洮州厅": "Taozhou Subprefecture"
+  }
+ },
+ "黎州": {
+  "n": {
+   "清溪县": "Qingxi County"
+  }
+ },
+ "维州": {
+  "n": {
+   "保县故城": "Old city of Bao County",
+   "杂谷厅": "Zagu Subprefecture"
+  }
+ },
+ "营州": {
+  "n": {
+   "三座塔厅": "Sanzuota Subprefecture",
+   "朝阳县": "Chaoyang County",
+   "朝阳府": "Chaoyang Fu"
+  }
+ },
+ "弘州": {
+  "n": {
+   "西宁县": "Xining County"
+  }
+ },
+ "东胜州": {
+  "n": {
+   "托克托城厅": "Tuoketuo Subprefecture"
+  }
+ },
+ "田州": {
+  "n": {
+   "百色厅": "Baise Subprefecture"
+  }
+ },
+ "独石": {
+  "n": {
+   "独石口": "Dushikou",
+   "独石口厅": "Dushikou Subprefecture"
+  }
+ },
+ "中卫": {
+  "n": {
+   "中卫县": "Zhongwei County"
+  }
+ },
+ "镇番": {
+  "n": {
+   "镇番县": "Zhenfan County"
+  }
+ },
+ "永昌·河西": {
+  "n": {
+   "永昌县": "Yongchang County"
+  }
+ },
+ "永宁·川南": {
+  "n": {
+   "永宁县": "Yongning County",
+   "叙永厅": "Xuyong Subprefecture",
+   "永宁州": "Yongning Zhou"
+  }
+ },
+ "石砫": {
+  "n": {
+   "石砫厅": "Shizhu Subprefecture"
+  }
+ },
+ "平越": {
+  "n": {
+   "平越府": "Pingyue Fu",
+   "平越州": "Pingyue Zhou"
+  }
+ },
+ "鹤庆": {
+  "n": {
+   "鹤庆州": "Heqing Zhou"
+  }
+ },
+ "元江": {
+  "n": {
+   "元江州": "Yuanjiang Zhou"
+  }
+ },
+ "腾冲": {
+  "n": {
+   "腾越厅": "Tengyue Subprefecture"
+  }
+ },
+ "海州·辽东": {
+  "n": {
+   "海城县": "Haicheng County"
+  }
+ },
+ "复州·辽东": {
+  "n": {
+   "复州厅": "Fuzhou Subprefecture"
+  }
+ },
+ "抚顺": {
+  "n": {
+   "抚顺城": "Fushun City",
+   "抚顺县": "Fushun County"
+  }
+ },
+ "松州": {
+  "n": {
+   "松潘厅": "Songpan Subprefecture"
+  }
+ },
+ "芒部": {
+  "n": {
+   "镇雄州": "Zhenxiong Zhou"
+  }
+ },
+ "宁武": {
+  "n": {
+   "宁武府": "Ningwu Fu"
+  }
+ },
+ "偏关": {
+  "n": {
+   "偏关县": "Pianguan County"
+  }
+ },
+ "来州": {
+  "n": {
+   "中后所": "Zhonghousuo"
+  }
+ },
+ "文单": {
+  "n": {
+   "万象故城": "Old city of Vientiane"
   }
  }
 }

@@ -215,3 +215,8 @@ river = ["水系", "Water"]
 canal = ["运河", "Canal"]
 desert = ["荒漠", "Desert"]
 people = ["诸族", "People"]
+
+[seats]                       # 治所失守不画（core/v1/engine_geom.py 的 drop_lost_seats）的例外：有意画在别处的治所，都是键
+keep = [
+  { unit = "安东", place = "平州", owner = "唐", note = "开元二年（714）移安东都护于平州置，天宝二年（743）移辽西故郡城（《旧唐书·地理志》）" },
+]

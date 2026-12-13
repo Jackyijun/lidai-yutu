@@ -14,6 +14,7 @@
   4. 坐标改正（core/v1/overlay.py 的 apply_coords：条目点位与归属点，按全局地点表的城址）；
   5. 疆域换成 eras/<短名>/engine.json（core/v1/engine_geom.py），它是按改后的归属点算的（各卷都是；秦汉卷 2026-11 起）；
      对方为准的衔接节点上，对方推算范围以内各点的归属按照搬来的疆域对齐（engine_geom.align_own，原归属存在 own_src）；
+     再按页面上的归属去掉失守的治所（engine_geom.drop_lost_seats，例外写在 era.toml [seats] keep）；
   6. 其余改正（core/v1/overlay.py：英文译名、山脉改画、标了 step = 3 的内容、时间轴短标题、全局配色、大漠、沙地），记在 meta.overlay。
 global/ 各表与 build/v1/fixes.json 须先由 core/v1/registry.py 生成；本脚本只读不写。build/ 不入库。
 """
@@ -177,7 +178,14 @@ def main():
         eg = engine_geom.apply(slug, b, strict=not lenient)
         al = engine_geom.align_own(slug, b)
         ar = engine_geom.align_retired(slug, b)
-        b["meta"]["overlay"] = ([f"坐标 {c} 处"] if c else []) + ([eg] if eg else []) + ([al] if al else []) + ([ar] if ar else []) + overlay.apply(slug, b, fixes, content, draft_colors)
+        ls, _, unused = engine_geom.drop_lost_seats(slug, b)     # 在对齐归属之后：按页面上的归属判断治所是否失守
+        if unused:
+            msg = f"era.toml [seats] keep 有 {len(unused)} 条用不上（例外清单过期？）：{'、'.join(unused)}"
+            if lenient:                                       # 这一遍归属可能还没对齐（疆域没算），只提示
+                print(f"    {slug}：{msg}（--lenient，先不算问题）")
+            else:
+                probs.append(msg)
+        b["meta"]["overlay"] = ([f"坐标 {c} 处"] if c else []) + ([eg] if eg else []) + ([al] if al else []) + ([ar] if ar else []) + ls + overlay.apply(slug, b, fixes, content, draft_colors)
         probs += check_layers(meta, b)
         path = OUT / f"{slug}.json"
         path.write_text(json.dumps(b, ensure_ascii=False, separators=(",", ":")), encoding="utf8")

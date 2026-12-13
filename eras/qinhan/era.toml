@@ -207,3 +207,8 @@ road = ["古道", "Road"]
 route = ["行军", "Campaign"]
 desert = ["荒漠", "Desert"]
 people = ["诸族", "People"]
+
+[seats]                       # 治所失守不画（core/v1/engine_geom.py 的 drop_lost_seats）的例外：有意画在别处的治所，都是键
+keep = [
+  { unit = "呼韩邪", place = "光禄塞", owner = "五原郡", note = "前51—前43 呼韩邪单于愿留居光禄塞下（《汉书·匈奴传》）" },
+]

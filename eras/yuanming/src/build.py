@@ -58,14 +58,16 @@ def ne(name): return json.load(open(C.NE_DIR / f"{name}.geojson", encoding="utf8
 # 1. 归属点（州府、城邑、区域辅助点）
 # ======================================================================
 def read_seeds(path, songyuan=False):   # songyuan=True：读宋元卷的点，放过它的 V=
-    """seeds.txt：ID 经度 纬度 今地 [类型] [N=年:名,…] [R=可达代价倍数] [^年份] [~年份]（写法同宋元卷；^ ~ 见本卷 seeds.txt「明代补的点」一节）"""
+    """seeds.txt：ID 经度 纬度 今地 [类型] [N=年:名,…] [R=可达代价倍数] [V=年份] [^年份] [~年份]（写法同宋元卷；^ ~ 见本卷 seeds.txt「明代补的点」一节）。
+    V=：本卷补的点从这一年起才在页面上显示（城未建、卫所未设以前的节点不画、不列沿革；仍照常参与分区），同宋元卷；
+    读宋元卷的点时放过它的 V=（1279 年以前的起显年，本卷用不到）"""
     out = []
     for line in open(path, encoding="utf8"):
         line = line.strip()
         if not line or line.startswith("#"): continue
         t = line.split()
         sid, lo, la, mod = t[0], float(t[1]), float(t[2]), t[3]
-        typ, names, reach, a = "z", None, 1.0, [None, None]
+        typ, names, reach, a, vis = "z", None, 1.0, [None, None], None
         for x in t[4:]:
             if x in ("c", "r", "z"): typ = x
             elif x[0] in "^~" and x[1:].isdigit(): a[x[0] == "~"] = int(x[1:])
@@ -75,12 +77,17 @@ def read_seeds(path, songyuan=False):   # songyuan=True：读宋元卷的点，�
                     y, n = part.split(":", 1); names.append([int(y), n])
             elif x.startswith("R="): reach = float(x[2:])
             elif x.startswith("V=") and songyuan: int(x[2:])   # 宋元卷的起显年（1279 年以前），本卷用不到
+            elif x.startswith("V="):
+                if vis is not None or not x[2:].isdigit(): raise SystemExit(f"{path.name} V= 写错或重复：{line}")
+                vis = int(x[2:])
             else: raise SystemExit(f"{path.name} 无法识别的字段：{line}")
         assert LON0 < lo < LON1 and LAT0 < la < LAT1, ("归属点在全图范围外", sid)
+        if vis is not None and not (typ != "r" and 1280 <= vis <= 1644 and (a[0] is None or vis > a[0]) and (a[1] is None or vis < a[1])):
+            raise SystemExit(f"{path.name} {sid}：V= 只给显示的点用，年份在 1280—1644 之间、晚于 ^ 加入年、早于 ~ 退出年")
         if a != [None, None] and not (a[0] is None or a[1] is None or a[0] < a[1]):
             raise SystemExit(f"{path.name} {sid}：^ 加入年须早于 ~ 退出年")
         out.append(dict(id=sid, n=sid.split("·")[0], lon=lo, lat=la, mod=mod, t=typ, names=names, R=reach,
-                        **({"a": a} if a != [None, None] else {})))
+                        **({"a": a} if a != [None, None] else {}), **({"v": vis} if vis is not None else {})))
     return out
 
 
@@ -104,6 +111,9 @@ for line in open(C.CONTENT / "names.txt", encoding="utf8"):     # 宋元卷的�
         if a[1] == b[1]:
             raise SystemExit(f"names.txt 的 {sid}：{b[0]} 年的名称与上一个相同（{b[1]}）")
     s["names"] = old + add
+for s in OWN:
+    if "v" in s and s["names"] and any(0 < y < s["v"] for y, _ in s["names"]):
+        raise SystemExit(f"seeds.txt 的 {s['id']}：改名年份早于 V= 显示年")
 SID = {s["id"]: i for i, s in enumerate(SEEDS)}
 if len(SID) != len(SEEDS):
     dup = sorted({s["id"] for s in SEEDS if [x["id"] for x in SEEDS].count(s["id"]) > 1})
@@ -253,6 +263,9 @@ for sn in SNAPS:
              lab={str(UK[k]): v for k, v in sorted(st["lab"].items()) if UK[k] in polmap or UK[k] in polmap.values()},
              seat={str(UK[k]): SID[v] for k, v in sorted(st["seat"].items()) if UK[k] in polmap},
              h=sorted(UK[k] for k in st["hatch"] if UK[k] in polmap)))
+    early_seat = [f"{k}{{{v}}}" for k, v in st["seat"].items() if UK[k] in polmap and SEEDS[SID[v]].get("v", 0) > sn["y"]]
+    if early_seat:
+        sys.exit(f"snaps.txt {skey(sn)}：治所落在还没显示的点上（V=）：{'、'.join(early_seat)}")
     print("snap", skey(sn), "units", len(present), "polities", len(set(polmap.values())), flush=True)
 
 # 湖泊的取舍（底图用）、Natural Earth 地理区里的荒漠
@@ -426,6 +439,8 @@ for nm, mod, nename, note in IM.DESERTS:
 for nm, mod, lo, la, st, yrs, note, at in IM.CAPITALS:
     assert st in UK, ("都城所属政权不存在", st)
     if at: assert at in SID, ("都城关联的归属点不存在", at)
+    if at and "v" in SEEDS[SID[at]]:
+        assert all(a >= SEEDS[SID[at]]["v"] for a, _ in yrs if isinstance(a, (int, float))), ("都城为都之年早于所在点的显示年", nm, at)
     # 页面按年 + 月计时（[web] time = "ym"）：年末节点的时间是「次年初」，年段 [起, 止) 的整数年按年末节点的口径换成
     # 起 + 0.999、止 + 0.999（起年年末起为都、止年年末起不为都，与按年的卷相同）；1644 年前后写小数年的照原样
     yrs = [[v + 0.999 if isinstance(v, int) else v for v in ab] for ab in yrs]
@@ -498,7 +513,7 @@ GEO = dict(land=LAND_OUT, prov=PROV, border=BORDER, rivers=RIV_OUT, lakes=LAKES,
            snaps=OUTSN, regions=REG_OUT, routes=ROUTES, seas=SEAS, ext=[LON0, LON1, LAT0, LAT1], base=list(C.BASE_EXTENT), proj=list(C.PROJ))
 UOUT = [dict(k=u["k"], n=u["n"], kind=u["kind"], note=u["note"]) for i, u in enumerate(UNITS)]
 SOUT = [dict(id=s["id"], n=s["n"], mod=s["mod"], lon=s["lon"], lat=s["lat"], t=s["t"], **({"nm": s["names"]} if s["names"] else {}),
-             **({"a": s["a"]} if "a" in s else {})) for s in SEEDS]
+             **({"a": s["a"]} if "a" in s else {}), **({"v": s["v"]} if "v" in s else {})) for s in SEEDS]
 DATA = dict(units=UOUT, seeds=SOUT, items=ITEMS)
 C.BUILD.mkdir(exist_ok=True)
 json.dump(GEO, open(C.BUILD / "geo.json", "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
