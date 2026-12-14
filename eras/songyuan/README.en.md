@@ -166,7 +166,7 @@ unit: @other-unit@year                          take over the points that belong
 # comment
 ```
 
-If the state is omitted, the default from `units.py` is used. A label, seat or overlord, once set, carries over to later snapshots until it is changed again. A unit whose seat point, in a given snapshot, belongs neither to the unit nor to any unit under it has lost its seat, and the page draws no seat for it: `src/build.py` detects this automatically and lists the cases in the build log, on lines beginning `治所失守不画` ("seat lost, not drawn"). If the occupier uses the same city as its own seat, the occupier's seat is still drawn. Where the place the seat moved to is known, write `unit{new seat}:`.
+If the state is omitted, the default from `units.py` is used. A label, seat or overlord, once set, carries over to later snapshots until it is changed again. A unit whose seat point, in a given snapshot, belongs neither to the unit nor to any unit under it has lost its seat, and the page draws no seat for it: the shared `core/v1/engine_geom.py` detects this automatically when it builds the v1 data and records the cases in the v1 data's `meta.overlay` (before December 2026 this volume's `src/build.py` did this). If the occupier uses the same city as its own seat, the occupier's seat is still drawn. Where the place the seat moved to is known, write `unit{new seat}:`.
 
 ## 7. The English version
 

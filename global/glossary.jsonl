@@ -206,6 +206,7 @@
 {"id":"麦地那","kind":"place","zh":"麦地那","en":"Medina"}
 {"id":"特拉比松","kind":"place","zh":"特拉布宗","en":"Trebizond","by_era":{"Trapezus":["两晋"],"Trebizond":["民国"]}}
 {"id":"特拉比松","kind":"place","zh":"特拉比松","en":"Trebizond"}
+{"id":"梁赞（俄罗斯梁赞）","kind":"place","zh":"梁赞","en":"Ryazan"}
 {"id":"麦加","kind":"place","zh":"麦加","en":"Mecca"}
 {"id":"焦夫","kind":"place","zh":"焦夫","en":"Jawf"}
 {"id":"雅罗斯拉夫尔","kind":"place","zh":"雅罗斯拉夫尔","en":"Yaroslavl"}
@@ -348,6 +349,7 @@
 {"id":"耶兹德","kind":"place","zh":"耶兹德（穆扎法尔）","en":"Yazd (Muzaffarids)"}
 {"id":"戈尔甘","kind":"place","zh":"古尔甘","en":"Gurgan"}
 {"id":"戈尔甘","kind":"place","zh":"戈尔甘","en":"Gorgan"}
+{"id":"戈尔甘","kind":"place","zh":"阿斯特拉巴德","en":"Astarabad"}
 {"id":"戈尔甘（伊朗贡巴德卡武斯）","kind":"place","zh":"戈尔甘","en":"Gurgan"}
 {"id":"沙迦","kind":"place","zh":"沙迦","en":"Sharjah"}
 {"id":"赫卡通皮洛斯","kind":"place","zh":"赫卡通皮洛斯","en":"Hecatompylos"}
@@ -1168,6 +1170,7 @@
 {"id":"邛州","kind":"place","zh":"邛州","en":"Qiongzhou"}
 {"id":"高山古城","kind":"place","zh":"高山古城","en":"Gaoshan Gucheng"}
 {"id":"三隆","kind":"place","zh":"三隆","en":"Samraong"}
+{"id":"洮州（甘肃临潭）","kind":"place","zh":"洮州","en":"Taozhou"}
 {"id":"芒城","kind":"place","zh":"芒城","en":"Mangcheng"}
 {"id":"松州","kind":"place","zh":"松潘","en":"Songpan"}
 {"id":"松州","kind":"place","zh":"松州","en":"Songzhou"}
@@ -1276,6 +1279,7 @@
 {"id":"戎州","kind":"place","zh":"宜宾","en":"Yibin"}
 {"id":"戎州","kind":"place","zh":"戎州","en":"Rongzhou"}
 {"id":"乌栋","kind":"place","zh":"乌栋","en":"Oudong"}
+{"id":"普安","kind":"place","zh":"普安","en":"Pu'an"}
 {"id":"资州","kind":"place","zh":"资中","en":"Zizhong"}
 {"id":"资州","kind":"place","zh":"资州","en":"Zizhou"}
 {"id":"文州","kind":"place","zh":"阴平","en":"Yinping"}
@@ -1309,7 +1313,6 @@
 {"id":"武州","kind":"place","zh":"武都","en":"Wudu"}
 {"id":"武州","kind":"place","zh":"阶州","en":"Jiezhou"}
 {"id":"武州","kind":"place","zh":"武州","en":"Wuzhou"}
-{"id":"普安","kind":"place","zh":"普安","en":"Pu'an"}
 {"id":"扶南","kind":"place","zh":"特牧城（扶南都）","en":"Vyadhapura (Funan capital)"}
 {"id":"扶南","kind":"place","zh":"特牧（扶南都）","en":"Vyadhapura (Funan capital)"}
 {"id":"河江","kind":"place","zh":"河江","en":"Hà Giang"}
@@ -1461,6 +1464,7 @@
 {"id":"威州","kind":"place","zh":"安乐州","en":"Anle Zhou"}
 {"id":"威州","kind":"place","zh":"威州","en":"Weizhou"}
 {"id":"海阳","kind":"place","zh":"海阳","en":"Hải Dương"}
+{"id":"灵州（宁夏灵武）","kind":"place","zh":"灵州","en":"Lingzhou"}
 {"id":"美萩","kind":"place","zh":"美萩","en":"Mỹ Tho"}
 {"id":"石嘴山","kind":"place","zh":"石嘴山","en":"Shizuishan"}
 {"id":"萧关","kind":"place","zh":"萧关","en":"Xiao Pass"}
@@ -1641,6 +1645,7 @@
 {"id":"基廉斯克","kind":"place","zh":"基廉斯克","en":"Kirensk"}
 {"id":"涪陵","kind":"place","zh":"涪陵","en":"Fuling"}
 {"id":"吴起镇","kind":"place","zh":"吴起镇","en":"Wuqizhen"}
+{"id":"思恩","kind":"place","zh":"思恩","en":"Si'en"}
 {"id":"打横","kind":"place","zh":"打横","en":"Tegal"}
 {"id":"土伦","kind":"place","zh":"土伦","en":"Tourane"}
 {"id":"石阡","kind":"place","zh":"石阡","en":"Shiqian"}
@@ -1650,7 +1655,6 @@
 {"id":"因陀罗补罗","kind":"place","zh":"因陀罗补罗","en":"Indrapura"}
 {"id":"典冲","kind":"place","zh":"典冲（林邑都）","en":"Simhapura (Linyi capital)"}
 {"id":"典冲","kind":"place","zh":"林邑郡","en":"Linyi Commandery"}
-{"id":"思恩","kind":"place","zh":"思恩","en":"Si'en"}
 {"id":"丰州","kind":"place","zh":"沃野镇","en":"Woye Garrison"}
 {"id":"丰州","kind":"place","zh":"丰州","en":"Fengzhou"}
 {"id":"五原","kind":"place","zh":"五原","en":"Wuyuan"}
@@ -1735,8 +1739,8 @@
 {"id":"老牛坡","kind":"place","zh":"老牛坡","en":"Laoniupo"}
 {"id":"振州","kind":"place","zh":"振州","en":"Zhenzhou"}
 {"id":"频阳","kind":"place","zh":"频阳","en":"Pinyang"}
-{"id":"庆和","kind":"place","zh":"庆和","en":"Khánh Hòa"}
 {"id":"芽庄","kind":"place","zh":"芽庄","en":"Nha Trang"}
+{"id":"古笪罗","kind":"place","zh":"庆和","en":"Khánh Hòa"}
 {"id":"古笪罗","kind":"place","zh":"古笪罗","en":"Kauthara"}
 {"id":"铜仁","kind":"place","zh":"铜仁","en":"Tongren"}
 {"id":"合浦郡","kind":"place","zh":"合浦郡","en":"Hepu Commandery"}
@@ -4753,6 +4757,7 @@
 {"id":"万丹","kind":"polity","zh":"万丹","en":"Banten Sultanate"}
 {"id":"万全都司","kind":"polity","zh":"万全都司","en":"Wanquan Regional Military Commission"}
 {"id":"三佛齐（末罗游）","kind":"polity","zh":"三佛齐（末罗游）","en":"Srivijaya (Malayu)"}
+{"id":"不丹","kind":"polity","zh":"不丹","en":"Bhutan"}
 {"id":"东吁","kind":"polity","zh":"东吁","en":"Toungoo"}
 {"id":"东察合台汗国","kind":"polity","zh":"东察合台汗国","en":"Eastern Chagatai Khanate"}
 {"id":"东恒伽王朝（奥里萨）","kind":"polity","zh":"东恒伽王朝（奥里萨）","en":"Eastern Gangas (Odisha)"}
@@ -4802,6 +4807,7 @@
 {"id":"埃雷特纳","kind":"polity","zh":"埃雷特纳","en":"Eretnids"}
 {"id":"夏（明玉珍）","kind":"polity","zh":"夏（明玉珍）","en":"Xia (Ming Yuzhen)"}
 {"id":"大宁都司","kind":"polity","zh":"大宁都司","en":"Daning Regional Military Commission"}
+{"id":"大理·元明","kind":"polity","zh":"大理","en":"Dali"}
 {"id":"大西","kind":"polity","zh":"大西","en":"Great Xi"}
 {"id":"大顺","kind":"polity","zh":"大顺","en":"Great Shun"}
 {"id":"天完","kind":"polity","zh":"天完","en":"Tianwan"}
@@ -4841,6 +4847,7 @@
 {"id":"明","kind":"polity","zh":"明","en":"Ming"}
 {"id":"曷萨拉王朝","kind":"polity","zh":"曷萨拉王朝","en":"Hoysalas"}
 {"id":"朝鲜王朝","kind":"polity","zh":"朝鲜","en":"Joseon"}
+{"id":"木尔坦苏丹国","kind":"polity","zh":"木尔坦苏丹国","en":"Multan Sultanate"}
 {"id":"札剌亦儿王朝","kind":"polity","zh":"札剌亦儿王朝","en":"Jalayirids"}
 {"id":"朵甘","kind":"polity","zh":"朵甘","en":"Dokham"}
 {"id":"柔佛","kind":"polity","zh":"柔佛","en":"Johor Sultanate"}
@@ -4883,6 +4890,7 @@
 {"id":"米南加保","kind":"polity","zh":"米南加保","en":"Minangkabau (Pagaruyung)"}
 {"id":"艾哈迈德讷格尔苏丹国","kind":"polity","zh":"艾哈迈德讷格尔苏丹国","en":"Ahmadnagar Sultanate"}
 {"id":"艾登贝伊国","kind":"polity","zh":"艾登贝伊国","en":"Beylik of Aydın"}
+{"id":"苏兹达尔—下诺夫哥罗德","kind":"polity","zh":"苏兹达尔—下诺夫哥罗德","en":"Suzdal–Nizhny Novgorod"}
 {"id":"苏尔王朝","kind":"polity","zh":"苏尔王朝","en":"Sur Empire"}
 {"id":"苏禄","kind":"polity","zh":"苏禄","en":"Sulu Sultanate"}
 {"id":"苏门答剌（须文答剌）","kind":"polity","zh":"苏门答剌（须文答剌）","en":"Samudera Pasai"}
@@ -4920,7 +4928,6 @@
 {"id":"七河（俄国侵占）","kind":"polity","zh":"七河（俄国侵占）","en":"Semirechye (Russian encroachment)"}
 {"id":"万象","kind":"polity","zh":"万象","en":"Vientiane"}
 {"id":"上海小刀会","kind":"polity","zh":"上海小刀会","en":"Small Swords Society (Shanghai)"}
-{"id":"不丹","kind":"polity","zh":"不丹","en":"Bhutan"}
 {"id":"东京（北圻）","kind":"polity","zh":"东京（北圻）","en":"Tonkin (Bắc Kỳ)"}
 {"id":"也门","kind":"polity","zh":"也门（卡西姆伊玛目国）","en":"Yemen (Qasimid Imamate)"}
 {"id":"也门","kind":"polity","zh":"也门","en":"Yemen"}

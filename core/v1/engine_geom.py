@@ -543,8 +543,8 @@ def node_when(n):
 
 
 def drop_lost_seats(slug, b):
-    """治所失守不画（2026-12 元明卷名称审查，各卷通用；宋元卷 2026-12 小修起已在本卷第 1 段先做）：某节点上，单位的治所点既不归这个单位，
-    也不归它下属的单位（v1 只有两层：单位 → 所属政权，政权一层的单位领着 pol 指向它的各单位），这个单位的治所就算失守，
+    """治所失守不画（2026-12 元明卷名称审查，各卷通用；宋元卷原在本卷第 1 段先做，2026-12 元明卷归属与点位修正起也改由这里统一处理）：某节点上，单位的治所点既不归这个单位，
+    也不归它下属（各层）的单位（沿节点的 pol 逐层往上找：单位 → 所属政权，个别节点有三层，如单马令 → 阿瑜陀耶 → 东吁），这个单位的治所就算失守，
     从节点的 seat 里去掉；占领方自己以此城为治所的照画（那是占领方的 seat）。点归上级、归同一政权的兄弟单位也算失守。
     这一期已不在场的单位（不在节点的 pol 里，如秦汉卷前111 年以后的南越）留下的治所一并去掉，另记一句，不算失守。
     era.toml [seats] keep 列有意画在别处的治所（游牧君长寄居塞下、办事大臣驻在邻省的城等）：{unit, place[, owner][, from][, to][, note]}，
@@ -573,7 +573,11 @@ def drop_lost_seats(slug, b):
                 continue
             o = own[seat[k]]
             o = -1 if o is None else o
-            if o >= 0 and int(k) in (o, pol.get(str(o), o)):
+            ups, u = set(), o
+            while u >= 0 and u not in ups:          # 治所点所归的单位及其各层上级（带环检测）
+                ups.add(u)
+                u = pol.get(str(u), u)
+            if int(k) in ups:
                 continue
             uk, pk, ok = P[int(k)]["key"], PL[seat[k]]["key"], (P[o]["key"] if o >= 0 else "无主")
             hit = [i for i, e in enumerate(keep) if e["unit"] == uk and e["place"] == pk and e.get("owner", ok) == ok

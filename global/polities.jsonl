@@ -918,6 +918,7 @@
 {"id":"万丹","n":"万丹","kind":"state","eras":["yuanming","qing"],"refs":["yuanming:万丹","qing:万丹"],"colors":{"yuanming":["#4989A7","#4D9DC1"],"qing":["#4989A7","#4D9DC1"]},"en":"Banten Sultanate"}
 {"id":"万全都司","n":"万全都司","kind":"zhen","eras":["yuanming"],"refs":["yuanming:万全都司"],"colors":{"yuanming":["#A2C4D0","#A9DAEB"]},"en":"Wanquan Regional Military Commission"}
 {"id":"三佛齐（末罗游）","n":"三佛齐（末罗游）","kind":"state","eras":["yuanming"],"refs":["yuanming:三佛齐"],"colors":{"yuanming":["#5B84AE","#6497CA"]},"en":"Srivijaya (Malayu)"}
+{"id":"不丹","n":"不丹","kind":"state","eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["yuanming:不丹","qing:不丹","minguo-xinzhongguo:不丹"],"colors":{"yuanming":["#95855A","#AB9760"],"qing":["#95855A","#AB9760"],"minguo-xinzhongguo":["#95855A","#AB9760"]},"en":"Bhutan"}
 {"id":"东吁","n":"东吁","kind":"state","eras":["yuanming","qing"],"refs":["yuanming:东吁","qing:东吁"],"colors":{"yuanming":["#DFB585","#F9C68C"],"qing":["#DFB585","#F9C68C"]},"en":"Toungoo"}
 {"id":"东察合台汗国","n":"东察合台汗国","kind":"state","eras":["yuanming"],"refs":["yuanming:东察合台"],"colors":{"yuanming":["#428BA1","#439FBA"]},"en":"Eastern Chagatai Khanate"}
 {"id":"东恒伽王朝（奥里萨）","n":"东恒伽王朝（奥里萨）","kind":"state","eras":["yuanming"],"refs":["yuanming:东恒伽"],"colors":{"yuanming":["#6D7EB1","#7B8FCD"]},"en":"Eastern Gangas (Odisha)"}
@@ -967,6 +968,7 @@
 {"id":"埃雷特纳","n":"埃雷特纳","kind":"state","eras":["yuanming"],"refs":["yuanming:埃雷特纳"],"colors":{"yuanming":["#708A56","#7E9E5E"]},"en":"Eretnids"}
 {"id":"夏（明玉珍）","n":"夏（明玉珍）","kind":"state","eras":["yuanming"],"refs":["yuanming:明夏"],"colors":{"yuanming":["#DCABD6","#F5BAEE"]},"en":"Xia (Ming Yuzhen)"}
 {"id":"大宁都司","n":"大宁都司","kind":"zhen","eras":["yuanming"],"refs":["yuanming:大宁都司"],"colors":{"yuanming":["#7A8750","#8B9A57"]},"en":"Daning Regional Military Commission"}
+{"id":"大理·元明","n":"大理","kind":"state","eras":["yuanming"],"refs":["yuanming:大理"],"colors":{"yuanming":["#4989A7","#4D9DC1"]},"en":"Dali"}
 {"id":"大西","n":"大西","kind":"state","eras":["yuanming","qing"],"refs":["yuanming:大西","qing:大西"],"colors":{"yuanming":["#DFB585","#F9C68C"],"qing":["#DFB585","#F9C68C"]},"en":"Great Xi"}
 {"id":"大顺","n":"大顺","kind":"state","eras":["yuanming","qing"],"refs":["yuanming:大顺","qing:大顺"],"colors":{"yuanming":["#708A56","#7E9E5E"],"qing":["#708A56","#7E9E5E"]},"en":"Great Shun"}
 {"id":"天完","n":"天完","kind":"state","eras":["yuanming"],"refs":["yuanming:天完"],"colors":{"yuanming":["#937E45","#A98F49"]},"en":"Tianwan"}
@@ -1004,6 +1006,7 @@
 {"id":"明","n":"明","kind":"state","eras":["yuanming","qing"],"refs":["yuanming:明","qing:明"],"colors":{"yuanming":["#B26A5E","#CD7869"],"qing":["#B26A5E","#CD7869"]},"en":"Ming"}
 {"id":"曷萨拉王朝","n":"曷萨拉王朝","kind":"state","eras":["yuanming"],"refs":["yuanming:曷萨拉"],"colors":{"yuanming":["#907C67","#A88C6E"]},"en":"Hoysalas"}
 {"id":"朝鲜王朝","n":"朝鲜","kind":"state","eras":["yuanming","qing"],"refs":["yuanming:朝鲜","qing:朝鲜"],"colors":{"yuanming":["#3B8F93","#39A4A9"],"qing":["#3B8F93","#39A4A9"]},"en":"Joseon"}
+{"id":"木尔坦苏丹国","n":"木尔坦苏丹国","kind":"state","eras":["yuanming"],"refs":["yuanming:木尔坦"],"colors":{"yuanming":["#4A9079","#4EA589"]},"en":"Multan Sultanate"}
 {"id":"札剌亦儿王朝","n":"札剌亦儿王朝","kind":"state","eras":["yuanming"],"refs":["yuanming:札剌亦儿"],"colors":{"yuanming":["#3B8F93","#39A4A9"]},"en":"Jalayirids"}
 {"id":"朵甘","n":"朵甘","kind":"zhen","eras":["yuanming"],"refs":["yuanming:朵甘"],"colors":{"yuanming":["#5B84AE","#6497CA"]},"en":"Dokham"}
 {"id":"柔佛","n":"柔佛","kind":"state","eras":["yuanming","qing"],"refs":["yuanming:柔佛","qing:柔佛"],"colors":{"yuanming":["#8775A9","#9B84C4"],"qing":["#8775A9","#9B84C4"]},"en":"Johor Sultanate"}
@@ -1046,6 +1049,7 @@
 {"id":"米南加保","n":"米南加保","kind":"state","eras":["yuanming","qing"],"refs":["yuanming:米南加保","qing:米南加保"],"colors":{"yuanming":["#6D7EB1","#7B8FCD"],"qing":["#6D7EB1","#7B8FCD"]},"en":"Minangkabau (Pagaruyung)"}
 {"id":"艾哈迈德讷格尔苏丹国","n":"艾哈迈德讷格尔苏丹国","kind":"state","eras":["yuanming"],"refs":["yuanming:艾哈迈德讷格尔"],"colors":{"yuanming":["#7DCCDA","#80E2F3"]},"en":"Ahmadnagar Sultanate"}
 {"id":"艾登贝伊国","n":"艾登贝伊国","kind":"state","eras":["yuanming"],"refs":["yuanming:艾登"],"colors":{"yuanming":["#5B84AE","#6497CA"]},"en":"Beylik of Aydın"}
+{"id":"苏兹达尔—下诺夫哥罗德","n":"苏兹达尔—下诺夫哥罗德","kind":"zhen","eras":["yuanming"],"refs":["yuanming:苏兹达尔—下诺夫哥罗德"],"colors":{"yuanming":["#5B84AE","#6497CA"]},"en":"Suzdal–Nizhny Novgorod"}
 {"id":"苏尔王朝","n":"苏尔王朝","kind":"state","eras":["yuanming"],"refs":["yuanming:苏尔"],"colors":{"yuanming":["#E5B28A","#FEC395"]},"en":"Sur Empire"}
 {"id":"苏禄","n":"苏禄","kind":"state","eras":["yuanming","qing"],"refs":["yuanming:苏禄","qing:苏禄"],"colors":{"yuanming":["#4A9079","#4EA589"],"qing":["#4A9079","#4EA589"]},"en":"Sulu Sultanate"}
 {"id":"苏门答剌（须文答剌）","n":"苏门答剌（须文答剌）","kind":"state","eras":["yuanming"],"refs":["yuanming:苏门答剌"],"colors":{"yuanming":["#8775A9","#9B84C4"]},"en":"Samudera Pasai"}
@@ -1083,7 +1087,6 @@
 {"id":"七河（俄国侵占）","n":"七河（俄国侵占）","kind":"zhen","eras":["qing"],"refs":["qing:俄占七河"],"colors":{"qing":["#907C67","#A88C6E"]},"en":"Semirechye (Russian encroachment)"}
 {"id":"万象","n":"万象","kind":"state","eras":["qing"],"refs":["qing:万象"],"colors":{"qing":["#A7B67C","#B9CB84"]},"en":"Vientiane"}
 {"id":"上海小刀会","n":"上海小刀会","kind":"state","eras":["qing"],"refs":["qing:小刀会"],"colors":{"qing":["#4989A7","#4D9DC1"]},"en":"Small Swords Society (Shanghai)"}
-{"id":"不丹","n":"不丹","kind":"state","eras":["qing","minguo-xinzhongguo"],"refs":["qing:不丹","minguo-xinzhongguo:不丹"],"colors":{"qing":["#95855A","#AB9760"],"minguo-xinzhongguo":["#95855A","#AB9760"]},"en":"Bhutan"}
 {"id":"东京（北圻）","n":"东京（北圻）","kind":"zhen","eras":["qing","minguo-xinzhongguo"],"refs":["qing:北圻","minguo-xinzhongguo:北圻"],"colors":{"qing":["#7DB8B1","#82CEC5"],"minguo-xinzhongguo":["#7DB8B1","#82CEC5"]},"en":"Tonkin (Bắc Kỳ)"}
 {"id":"也门","n":"也门","kind":"state","eras":["qing","minguo-xinzhongguo"],"refs":["qing:也门","minguo-xinzhongguo:也门"],"colors":{"qing":["#7CB8B6","#80CECC"],"minguo-xinzhongguo":["#7CB8B6","#80CECC"]},"en":"Yemen (Qasimid Imamate)","names":["也门","也门（卡西姆伊玛目国）"]}
 {"id":"亚丁","n":"亚丁","kind":"zhen","eras":["qing","minguo-xinzhongguo"],"refs":["qing:亚丁","minguo-xinzhongguo:亚丁"],"colors":{"qing":["#83B8A5","#8ACEB6"],"minguo-xinzhongguo":["#83B8A5","#8ACEB6"]},"en":"Aden"}

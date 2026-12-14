@@ -549,12 +549,6 @@
    "廓尔喀": "Gorkha"
   }
  },
- "不丹": {
-  "mod": "Thimphu–Punakha, Bhutan",
-  "n": {
-   "不丹": "Bhutan"
-  }
- },
  "阿萨姆": {
   "mod": "Sivasagar (Garhgaon), Assam, India",
   "n": {
@@ -714,12 +708,6 @@
   "mod": "Perak, Malaysia",
   "n": {
    "霹雳": "Perak"
-  }
- },
- "列城": {
-  "mod": "Leh, Ladakh, India",
-  "n": {
-   "列城": "Leh"
   }
  },
  "阿尔莫拉": {
@@ -1106,11 +1094,6 @@
    "贵德厅": "Guide Subprefecture"
   }
  },
- "洮州": {
-  "n": {
-   "洮州厅": "Taozhou Subprefecture"
-  }
- },
  "黎州": {
   "n": {
    "清溪县": "Qingxi County"
@@ -1242,6 +1225,23 @@
  "文单": {
   "n": {
    "万象故城": "Old city of Vientiane"
+  }
+ },
+ "洮州·明": {
+  "n": {
+   "洮州厅": "Taozhou Subprefecture"
+  }
+ },
+ "庆和": {
+  "n": {
+   "延宁府": "Diên Ninh Phủ",
+   "延庆府": "Diên Khánh Phủ"
+  }
+ },
+ "灵州": {
+  "n": {
+   "金积堡": "Jinji Fort",
+   "宁灵厅": "Ningling Subprefecture"
   }
  }
 }

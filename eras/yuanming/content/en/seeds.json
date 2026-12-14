@@ -1414,7 +1414,8 @@
   "mod": "Chongzuo, Guangxi",
   "n": {
    "太平": "Taiping",
-   "太平府": "Taiping Fu"
+   "太平府": "Taiping Fu",
+   "太平路": "Taiping Circuit"
   }
  },
  "太平州": {
@@ -1492,7 +1493,8 @@
  "妙乌": {
   "mod": "Mrauk U, Rakhine State, Myanmar",
   "n": {
-   "妙乌": "Mrauk U"
+   "妙乌": "Mrauk U",
+   "朗杰": "Launggyet"
   }
  },
  "妫州": {
@@ -2214,7 +2216,8 @@
  "庆和": {
   "mod": "Nha Trang, Khánh Hòa, Vietnam",
   "n": {
-   "庆和": "Khánh Hòa"
+   "庆和": "Khánh Hòa",
+   "古笪罗": "Kauthara"
   }
  },
  "庆州": {
@@ -2576,7 +2579,7 @@
   }
  },
  "思恩": {
-  "mod": "around Wuming, Guangxi",
+  "mod": "Fucheng Town, Wuming District, Nanning, Guangxi",
   "n": {
    "思恩": "Si'en",
    "思恩府": "Si'en Fu",
@@ -2588,7 +2591,8 @@
   "mod": "Ningming, Guangxi",
   "n": {
    "思明": "Siming",
-   "思明府": "Siming Fu"
+   "思明府": "Siming Fu",
+   "思明路": "Siming Circuit"
   }
  },
  "恩州": {
@@ -2627,7 +2631,8 @@
   "mod": "Gonbad-e Kavus, Iran",
   "n": {
    "戈尔甘": "Gurgan",
-   "朱尔詹": "Jurjan"
+   "朱尔詹": "Jurjan",
+   "朱尔詹故城": "Old city of Jurjan"
   }
  },
  "戎州": {
@@ -3010,7 +3015,7 @@
   }
  },
  "普安": {
-  "mod": "Panzhou, Guizhou",
+  "mod": "old town of Panzhou, Guizhou (walled town of the Ming Pu'an Guard)",
   "n": {
    "普安": "Pu'an",
    "普安州": "Pu'an Zhou",
@@ -3264,7 +3269,8 @@
  "梁赞": {
   "mod": "Staraya Ryazan, Russia",
   "n": {
-   "梁赞": "Ryazan"
+   "梁赞": "Ryazan",
+   "梁赞故城": "Old city of Ryazan"
   }
  },
  "梅尔夫": {
@@ -3726,7 +3732,8 @@
   "n": {
    "洮州": "Taozhou",
    "洮州千户所": "Taozhou Battalion",
-   "洮州卫": "Taozhou Guard"
+   "洮州卫": "Taozhou Guard",
+   "旧洮堡": "Old Taozhou Fort"
   }
  },
  "洺州": {
@@ -4056,7 +4063,8 @@
    "灵州": "Lingzhou",
    "西平府": "Xiping Fu",
    "灵州（废）": "Lingzhou (abandoned)",
-   "灵州守御千户所": "Lingzhou Independent Battalion"
+   "灵州守御千户所": "Lingzhou Independent Battalion",
+   "灵州故城": "Old city of Lingzhou"
   }
  },
  "灵璧": {
@@ -4772,7 +4780,8 @@
   "mod": "Maozhou Town, Renqiu, Hebei",
   "n": {
    "莫州": "Mozhou",
-   "任丘县": "Renqiu County"
+   "任丘县": "Renqiu County",
+   "莫州任丘县": "Renqiu County, Mozhou"
   }
  },
  "莫斯科": {
@@ -5591,7 +5600,8 @@
   "mod": "Debao, Guangxi",
   "n": {
    "镇安": "Zhen'an",
-   "镇安府": "Zhen'an Fu"
+   "镇安府": "Zhen'an Fu",
+   "镇安路": "Zhen'an Circuit"
   }
  },
  "镇州": {
@@ -6112,7 +6122,8 @@
   "mod": "Pingshan, Sichuan",
   "n": {
    "马湖": "Mahu",
-   "马湖府": "Mahu Fu"
+   "马湖府": "Mahu Fu",
+   "马湖路": "Mahu Circuit"
   }
  },
  "马都八": {
@@ -6405,6 +6416,57 @@
   "mod": "Mashhad, Iran",
   "n": {
    "马什哈德": "Mashhad"
+  }
+ },
+ "卑谬": {
+  "mod": "Pyay, Myanmar",
+  "n": {
+   "卑谬": "Prome"
+  }
+ },
+ "阿斯特拉巴德": {
+  "mod": "Gorgan, Iran",
+  "n": {
+   "阿斯特拉巴德": "Astarabad"
+  }
+ },
+ "灵州·明": {
+  "mod": "Lingwu, Ningxia",
+  "n": {
+   "灵州": "Lingzhou",
+   "灵州守御千户所": "Lingzhou Independent Battalion"
+  }
+ },
+ "洮州·明": {
+  "mod": "Xincheng, Lintan, Gansu",
+  "n": {
+   "洮州": "Taozhou",
+   "洮州卫": "Taozhou Guard"
+  }
+ },
+ "梁赞·新": {
+  "mod": "Ryazan, Russia",
+  "n": {
+   "梁赞": "Ryazan",
+   "佩列亚斯拉夫尔-梁赞斯基": "Pereyaslavl-Ryazansky"
+  }
+ },
+ "列城": {
+  "mod": "Leh, Ladakh, India",
+  "n": {
+   "列城": "Leh"
+  }
+ },
+ "不丹": {
+  "mod": "Thimphu–Punakha, Bhutan",
+  "n": {
+   "不丹": "Bhutan"
+  }
+ },
+ "三宝颜": {
+  "mod": "Zamboanga City, Philippines",
+  "n": {
+   "三宝颜": "Zamboanga"
   }
  }
 }
