@@ -10,7 +10,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from nodes import t_of  # noqa: E402
-from items_data import CAPITALS, BATTLES, EVENTS, PEOPLES, PASSES, PASS_YRS, WALLS, ROUTES, PHYS_NEW, PHYS_MAJOR, BASE_EDIT  # noqa: E402
+from items_data import CAPITALS, BATTLES, EVENTS, EVENT_END, EVENT_YT, EVENT_LAST, PEOPLES, PASSES, PASS_YRS, WALLS, ROUTES, PHYS_NEW, PHYS_MAJOR, BASE_EDIT  # noqa: E402
 
 
 def ylab(y, en=False):
@@ -84,9 +84,21 @@ def build(base, SEEDS, UK, zg_items):
     for (old, en_old, lon, lat, y, m, sides, en_sides, cmd, en_cmd, mod, en_mod, note, en_note) in BATTLES:
         add(dict(c="battle", old=old, mod=mod, note=note, lon=lon, lat=lat, y=t_of(y, m or 6), yt=ytext(y), sides=sides, cmd=cmd,
                  e=dict(old=en_old, mod=en_mod, note=en_note, yt=ytext(y, en=True), sides=en_sides, cmd=en_cmd)))
+    names = {r[0] for r in EVENTS}
+    if set(EVENT_END) - names or set(EVENT_YT) - names or not EVENT_LAST <= set(EVENT_END):
+        sys.exit(f"items_data.py 的 EVENT_END / EVENT_YT / EVENT_LAST 与 EVENTS 对不上，或存续的没写止年：{sorted((set(EVENT_END) | set(EVENT_YT) | EVENT_LAST) - names)} {sorted(EVENT_LAST - set(EVENT_END))}")
     for (old, en_old, lon, lat, y, m, mod, en_mod, note, en_note) in EVENTS:
-        add(dict(c="event", old=old, mod=mod, note=note, lon=lon, lat=lat, y=t_of(y, m or 6), yt=ytext(y),
-                 e=dict(old=en_old, mod=en_mod, note=en_note, yt=ytext(y, en=True))))
+        y1 = EVENT_END.get(old)                    # 止年（各卷事件审查）：跨期的事年代写起讫；存续的东西年代照写起年
+        zh_yt, en_yt = EVENT_YT.get(old) or ((ytext(y), ytext(y, en=True)) if y1 is None or old in EVENT_LAST else (ytext(y, y1), ytext(y, y1, en=True)))
+        o = dict(c="event", old=old, mod=mod, note=note, lon=lon, lat=lat, y=t_of(y, m or 6), yt=zh_yt,
+                 e=dict(old=en_old, mod=en_mod, note=en_note, yt=en_yt))
+        if y1 is not None:
+            if y1 <= y:
+                sys.exit(f"items_data.py EVENT_END「{old}」止年 {y1} 不晚于起年 {y}")
+            o["y1"] = t_of(y1, 12 if y1 >= -104 else 9)   # 止年整年都算（太初以前年终九月），与 PEOPLES 一样
+        if old in EVENT_LAST:
+            o["last"] = 1
+        add(o)
     for (old, en_old, lon, lat, a, b, note, en_note) in PEOPLES:
         add(dict(c="people", old=old, mod="", note=note, lon=lon, lat=lat, y0=t_of(a, 1 if a > -104 else 10),
                  y1=t_of(b, 12 if b >= -104 else 9), e=dict(old=en_old, note=en_note)))

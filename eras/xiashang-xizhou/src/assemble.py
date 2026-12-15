@@ -67,8 +67,18 @@ def make():
         add(c="city", old=n, mod=mod, lon=lo, lat=la, note=note, tl=own[n + "@" + str(lo)])
     for n, mod, lo, la, note in F.TOWNS:
         add(c="town", old=n, mod=mod, lon=lo, lat=la, note=note, tl=own[n + "@" + str(lo)])
+    ev_end, ev_last = getattr(F, "EVENT_END", {}), getattr(F, "EVENT_LAST", set())   # 止年、存续（各卷事件审查）
+    names = {r[0] for r in F.CULTURE}
+    if set(ev_end) - names or set(ev_last) - names or ev_last - set(ev_end):
+        sys.exit(f"content/features.py 的 EVENT_END / EVENT_LAST 有 CULTURE 里没有的条目，或存续的没写止年：{sorted((set(ev_end) | ev_last) - names) or sorted(ev_last - set(ev_end))}")
     for n, mod, lo, la, y, yt, note in F.CULTURE:
-        add(c="culture", old=n, mod=mod, lon=lo, lat=la, y=y, yt=yt, note=note, tl=own[n + "@" + str(lo)])
+        c = add(c="culture", old=n, mod=mod, lon=lo, lat=la, y=y, yt=yt, note=note, tl=own[n + "@" + str(lo)])
+        if n in ev_end:
+            if ev_end[n] <= y:
+                sys.exit(f"content/features.py EVENT_END「{n}」止年 {ev_end[n]} 不晚于起年 {y}")
+            c["y1"] = ev_end[n]
+        if n in ev_last:
+            c["last"] = 1
     for n, mod, y, yt, note, pts in getattr(F, "WALLS", []):
         w = add(c="wall", old=n, mod=mod, y=y, yt=yt, note=note, geo=[[round(a, 3), round(b, 3)] for a, b in pts], anc=midpt(pts))
         if n in getattr(F, "WALL_END", {}):

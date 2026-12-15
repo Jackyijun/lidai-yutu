@@ -119,6 +119,10 @@ def layered(b):
             o["y"] = it["y"]
             if c == "culture":
                 o["c"] = "event"
+                if "y1" in it:                   # 跨期的事、存续的东西（各卷事件审查）：止年
+                    o["y1"] = it["y1"]
+                if it.get("last"):               # 存续：起建那一期以后画空心三角
+                    o["last"] = 1
         elif c in ("people", "arch"):
             o["y0"], o["y1"] = it["y0"], it["y1"]        # arch：考古学文化圈（夏商西周卷），geo 是手绘的范围点列、lon/lat 是注记点
         elif c == "jun":

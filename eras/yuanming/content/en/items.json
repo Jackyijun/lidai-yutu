@@ -2084,7 +2084,7 @@
  "event:东林书院": {
   "old": "Donglin Academy",
   "mod": "Wuxi, Jiangsu",
-  "yt": "1604",
+  "yt": "restored 1604",
   "note": "Gu Xiancheng, Gao Panlong and others restored the Donglin Academy, where they lectured and debated the affairs of the court; the \"Donglin faction\" that grew out of it later stood against the eunuch faction."
  },
  "event:丰臣秀吉统一日本": {
@@ -2441,12 +2441,6 @@
   "yt": "5th month, 1344",
   "note": "After more than twenty days of heavy rain the Yellow River burst its banks and broke north through the Baimao dike; in the 6th month it broke north through the Jindi dike as well. Jining, Caozhou, Dongming and other prefectures and counties along the river were all flooded; the waters spread north into the Huitong Canal and threatened the saltworks of Jinan and Hejian, and for seven years the breach could not be closed."
  },
- "event:立永宁寺碑": {
-  "old": "Yongning Temple stele erected",
-  "mod": "Tyr, Khabarovsk Krai, Russia",
-  "yt": "1413",
-  "note": "The eunuch Yishiha led more than a thousand officers and men in twenty-five great ships to the Nurgan Regional Military Commission. At Tyr he built the Yongning Temple and set up a stele, the Record of the Imperially Commissioned Yongning Temple of Nurgan, its inscription carved in four scripts: Chinese, Mongolian, Jurchen and Tibetan. In 1433 another stele was set up, the Record of the Rebuilding of the Yongning Temple."
- },
  "event:编造黄册": {
   "old": "Yellow Registers compiled",
   "mod": "Nanjing, Jiangsu",
@@ -2483,12 +2477,6 @@
   "yt": "1st month, 1635",
   "note": "According to the History of Ming and other sources, the leaders of the rebel \"thirteen houses and seventy-two camps\" met at Xingyang to confer and then divided their forces to strike out in all directions (scholars doubt whether the meeting really took place). In the same month Gao Yingxiang and Zhang Xianzhong took Fengyang and burned the Ming imperial tombs."
  },
- "event:荷兰据大员": {
-  "old": "Dutch take Tayouan",
-  "mod": "Anping, Tainan, Taiwan",
-  "yt": "1624",
-  "note": "After withdrawing from Penghu the Dutch occupied Tayouan in southwestern Taiwan and built Fort Zeelandia, using it as an entrepôt for Chinese silk and porcelain and Japanese silver."
- },
  "event:莫登庸降附": {
   "old": "Mạc Đăng Dung submits",
   "mod": "Zhennan Pass (Friendship Pass), Pingxiang, Guangxi",
@@ -2506,12 +2494,6 @@
   "mod": "Tabriz, Iran",
   "yt": "1501",
   "note": "Ismail, head of the Safavid order, defeated the Aq Qoyunlu at Sharur, entered Tabriz and took the title of shah, proclaiming Twelver Shi'ism the state religion."
- },
- "event:葡人入居澳门": {
-  "old": "Portuguese settle in Macau",
-  "mod": "Macau",
-  "yt": "from 1553",
-  "note": "Claiming that their ships had been caught in a storm and their cargo needed drying, the Portuguese bribed Wang Bo, vice commissioner for coastal defense, and were allowed ashore. From 1557 they built houses and settled at Haojing (Macau); the Ming court appointed officials to administer them and collected ground rent."
  },
  "event:葡萄牙人至屯门": {
   "old": "Portuguese reach Tunmen",
@@ -2536,12 +2518,6 @@
   "mod": "Manila, Philippines",
   "yt": "6th month, 1571",
   "note": "Miguel López de Legazpi took Manila and made it the capital of the Spanish Philippines. From then on galleons sailed each year between Acapulco and Manila, carrying American silver to exchange for Chinese silk and porcelain."
- },
- "event:西班牙据鸡笼": {
-  "old": "Spain takes Jilong",
-  "mod": "Keelung, Taiwan",
-  "yt": "1626",
-  "note": "The Spanish came north from Manila, occupied Jilong in northern Taiwan and built Fort San Salvador; they were driven out by the Dutch in 1642."
  },
  "event:西西里晚祷": {
   "mod": "Messina, Italy",
@@ -4570,5 +4546,29 @@
   },
   "yt": "1291–1295",
   "note": "Early in 1291 Marco Polo, with his father and uncle, sailed from Quanzhou with the fleet escorting Princess Kököchin to her marriage with the Ilkhan Arghun. By way of Champa, Sumatra (where they waited five months for the monsoon), Ceylon and Ma'bar they reached Hormuz around 1293. Arghun had died in the meantime, and the princess was married instead to his son Ghazan. The three Polos went on by Tabriz, Trebizond and Constantinople and reached Venice in 1295."
+ },
+ "event:永宁寺碑": {
+  "old": "Yongning Temple Steles",
+  "mod": "Tyr, Khabarovsk Krai, Russia",
+  "yt": "erected 1413",
+  "note": "In 1411 the eunuch Yishiha led more than a thousand officers and men in twenty-five great ships to Nurgan and formally opened the Nurgan Regional Military Commission; in 1413 at Tyr he built the Yongning Temple and set up a stele, the Record of the Imperially Commissioned Yongning Temple of Nurgan, its inscription carved in four scripts: Chinese, Mongolian, Jurchen and Tibetan. In 1433 another stele was set up, the Record of the Rebuilding of the Yongning Temple."
+ },
+ "event:澳门葡人居留地": {
+  "old": "Portuguese settlement at Macau",
+  "mod": "Macau",
+  "yt": "from 1553",
+  "note": "Claiming that their ships had been caught in a storm and their cargo needed drying, the Portuguese bribed Wang Bo, vice commissioner for coastal defense, and were allowed ashore. From 1557 they built houses and settled at Haojing (Macau); the Ming court appointed officials to administer them and collected ground rent."
+ },
+ "event:热兰遮城": {
+  "old": "Fort Zeelandia",
+  "mod": "Anping, Tainan, Taiwan",
+  "yt": "begun 1624",
+  "note": "After withdrawing from Penghu the Dutch occupied Tayouan in southwestern Taiwan and built Fort Zeelandia, using it as an entrepôt for Chinese silk and porcelain and Japanese silver."
+ },
+ "event:圣萨尔瓦多城": {
+  "old": "Fort San Salvador",
+  "mod": "Heping Island, Keelung, Taiwan",
+  "yt": "begun 1626",
+  "note": "The Spanish came north from Manila, occupied Jilong in northern Taiwan and built Fort San Salvador; they were driven out by the Dutch in 1642."
  }
 }

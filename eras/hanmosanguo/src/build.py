@@ -224,8 +224,16 @@ def build_items(base):
         add(dict(c="battle", old=o, mod=m, note=n, lon=lon, lat=lat, y=y, yt=yt, sides=sides, cmd=cmd))
     for (o, m, lon, lat, n) in I.PASSES:
         add(dict(c="pass", old=o, mod=m, note=n, lon=lon, lat=lat))
+    ev_end, ev_last = getattr(I, "EVENT_END", {}), getattr(I, "EVENT_LAST", set())   # 止年、存续（各卷事件审查）
+    assert not (set(ev_end) - {r[0] for r in I.EVENTS}) and ev_last <= set(ev_end), ("EVENT_END / EVENT_LAST 与 EVENTS 对不上，或存续的没写止年", sorted((set(ev_end) | ev_last) - {r[0] for r in I.EVENTS}), sorted(ev_last - set(ev_end)))
     for (o, m, lon, lat, y, yt, n) in I.EVENTS:
-        add(dict(c="event", old=o, mod=m, note=n, lon=lon, lat=lat, y=y, yt=yt))
+        d = dict(c="event", old=o, mod=m, note=n, lon=lon, lat=lat, y=y, yt=yt)
+        if o in ev_end:
+            assert ev_end[o] > y, ("止年要晚于起年", o)
+            d["y1"] = ev_end[o]
+        if o in ev_last:
+            d["last"] = 1
+        add(d)
     for (o, lon, lat, y0, y1, n) in I.PEOPLE:
         add(dict(c="people", old=o, mod="", note=n, lon=lon, lat=lat, y0=y0, y1=y1))
 

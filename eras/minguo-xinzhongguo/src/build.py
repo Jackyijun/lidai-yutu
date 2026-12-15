@@ -255,7 +255,7 @@ for x in IT["battles"]:
 for x in IT["passes"]:
     add_item(dict(c="pass", old=x["old"], mod=x["mod"], lon=x["lon"], lat=x["lat"], note=x["note"]))
 for x in IT["events"]:
-    add_item(dict(c="event", old=x["old"], mod=x["mod"], lon=x["lon"], lat=x["lat"], t=x["t"], t1=x["t1"], yt=x["yt"], note=x["note"]))
+    add_item(dict(c="event", old=x["old"], mod=x["mod"], lon=x["lon"], lat=x["lat"], t=x["t"], t1=x["t1"], yt=x["yt"], note=x["note"], **({"last": 1} if x["last"] else {})))
 for x in IT["concs"]:
     add_item(dict(c="conc", old=x["old"], mod=x["mod"], lon=x["lon"], lat=x["lat"], st=UK[x["st"]], t0=x["t0"], t1=x["t1"] if x["t1"] is not None else 9999 * 12, note=x["note"]))
 for x in IT["lines"]:

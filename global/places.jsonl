@@ -1860,7 +1860,7 @@
 {"id":"下王岗","n":"下王岗","names":["下王岗"],"mod":"河南淅川","lon":111.5,"lat":32.9,"eras":["shiqian"],"refs":["shiqian:i:65"],"en":"Xiawanggang"}
 {"id":"南乡","n":"南乡","names":["南乡"],"mod":"河南淅川东南","lon":111.5,"lat":32.95,"eras":["qinhan","hanmosanguo"],"refs":["hanmosanguo:南乡","qinhan:南乡"],"en":"Nanxiang"}
 {"id":"白羽","n":"白羽","names":["白羽"],"mod":"河南西峡","lon":111.5,"lat":33.28,"eras":["chunqiu"],"refs":["chunqiu:i:131"],"en":"Baiyu"}
-{"id":"陶寺","n":"陶寺","names":["陶寺"],"mod":"山西襄汾陶寺镇","lon":111.5,"lat":35.88,"eras":["shiqian"],"refs":["shiqian:i:42"],"en":"Taosi"}
+{"id":"陶寺","n":"陶寺","names":["陶寺"],"mod":"山西襄汾陶寺乡","lon":111.5,"lat":35.88,"eras":["shiqian"],"refs":["shiqian:i:42"],"en":"Taosi"}
 {"id":"偏头关","n":"偏头关","names":["偏关","偏关县","偏头关"],"mod":"山西偏关","lon":111.5,"lat":39.44,"eras":["yuanming","qing"],"refs":["qing:偏关","yuanming:i:631","yuanming:偏关"],"en":"Pianguan","en_variants":["Pianguan","Piantou Pass"]}
 {"id":"漠南","n":"漠南","names":["漠南"],"mod":"内蒙古四子王旗一带","lon":111.5,"lat":42.5,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing"],"refs":["liangjin-nanbeichao:漠南","qing:漠南","songyuan:漠南","suitang:漠南","tangsong:漠南","yuanming:漠南"]}
 {"id":"戈壁东","n":"戈壁东","names":["戈壁东"],"mod":"","lon":111.5,"lat":44.8,"eras":["qinhan"],"refs":["qinhan:戈壁东"],"en":"Gobi (east)"}

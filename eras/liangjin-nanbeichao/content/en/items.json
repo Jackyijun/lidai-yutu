@@ -1406,12 +1406,6 @@
   "note": "On the third day of the third month Wang Xizhi, Xie An, Sun Chuo and others, forty-one men in all, held the spring purification at the Orchid Pavilion in Shanyin, Kuaiji, floating wine cups down a winding stream, and Wang Xizhi wrote the Preface to the Orchid Pavilion Poems.",
   "yt": "3rd month, 353"
  },
- "event:莫高窟开凿": {
-  "old": "Mogao Caves begun",
-  "mod": "eastern foot of Mingsha Mountain, Dunhuang, Gansu",
-  "note": "The monk Le Zun cut the first cave at the eastern foot of Mingsha Mountain; later generations went on cutting more — the Mogao Caves of Dunhuang.",
-  "yt": "366"
- },
  "event:佛教传入高句丽": {
   "old": "Buddhism reaches Goguryeo",
   "mod": "Ji'an, Jilin",
@@ -1445,8 +1439,8 @@
  "event:鸠摩罗什至长安": {
   "old": "Kumarajiva reaches Chang'an",
   "mod": "northwest of Xi'an, Shaanxi",
-  "note": "Yao Xing of the Later Qin brought the eminent Kuchean monk Kumarajiva to Chang'an, where he led the translation of scriptures in the Ximing Pavilion of the Xiaoyao Garden, producing in a little over ten years more than three hundred scrolls of sutras and treatises, among them the Lotus, the Vimalakirti and the Middle Treatise.",
-  "yt": "12th month, 401"
+  "note": "Yao Xing of the Later Qin brought the eminent Kuchean monk Kumarajiva to Chang'an, where he led the translation of scriptures in the Ximing Pavilion and the Xiaoyao Garden, producing in a little over ten years more than three hundred scrolls of sutras and treatises, among them the Lotus, the Vimalakirti and the Middle Treatise.",
+  "yt": "401–413"
  },
  "event:社仑称可汗": {
   "old": "Shelun proclaims himself Qaghan",
@@ -1464,7 +1458,7 @@
   "old": "Tao Yuanming withdraws to the countryside",
   "mod": "Jiujiang, Jiangxi",
   "note": "Tao Yuanming served as magistrate of Pengze for little more than eighty days; refusing to \"bow for five pecks of rice\", he resigned his post and withdrew to the countryside, writing \"Homeward Bound\".",
-  "yt": "11th month, 405"
+  "yt": "405–427"
  },
  "event:统万城筑成": {
   "old": "Tongwan City completed",
@@ -1475,7 +1469,7 @@
  "event:好太王碑": {
   "old": "Gwanggaeto Stele",
   "mod": "Ji'an, Jilin",
-  "note": "King Jangsu of Goguryeo set up a stele to his father King Gwanggaeto recording his deeds, including his campaigns south against Baekje and Silla and his repulse of the Wa.",
+  "note": "King Jangsu of Goguryeo set up a stele to his father, King Gwanggaeto, recording the late king's deeds, including his campaign south against Baekje, his relief of Silla and his repulse of the Wa.",
   "yt": "414"
  },
  "event:刘宋建立": {
@@ -1493,7 +1487,7 @@
  "event:倭五王遣使": {
   "old": "The Five Kings of Wa send envoys",
   "mod": "Nara Basin, Japan",
-  "note": "The Wa kings San, Chin, Sei, Kō and Bu sent envoys to Liu Song more than ten times between 421 and 478, seeking the titles \"Grand General Who Pacifies the East, King of Wa\" and command over the armies of several states.",
+  "note": "The Wa kings San, Chin, Sei, Kō and Bu sent envoys to Liu Song about ten times between 421 and 478, seeking the titles \"Grand General Who Pacifies the East, King of Wa\" and command over the armies of several states.",
   "yt": "421–478"
  },
  "event:太武帝灭佛": {
@@ -1507,12 +1501,6 @@
   "mod": "Datong, Shanxi",
   "note": "Cui Hao directed the compilation of the state history and had it carved on stone outside the city, recording plainly the affairs of the early Tuoba; he was executed and his clan wiped out, and the Cui of Qinghe and their relatives by marriage — the Lu of Fanyang, the Guo of Taiyuan and the Liu of Hedong — were drawn in.",
   "yt": "6th month, 450"
- },
- "event:云冈石窟开凿": {
-  "old": "Yungang Grottoes begun",
-  "mod": "Wuzhou Mountains, Datong, Shanxi",
-  "note": "Emperor Wencheng revived Buddhism, and Tanyao, Superintendent of Monks, cut five caves in the Wuzhou Mountains with images seventy and sixty feet tall.",
-  "yt": "460"
  },
  "event:祖冲之《大明历》": {
   "old": "Zu Chongzhi's Daming Calendar",
@@ -1532,18 +1520,6 @@
   "note": "Ostensibly marching south, Emperor Xiaowen moved the capital to Luoyang; thereafter Xianbei dress and the northern language were given up, Chinese surnames adopted, family ranks fixed, and intermarriage with Chinese encouraged.",
   "yt": "493–494"
  },
- "event:龙门石窟开凿": {
-  "old": "Longmen Grottoes begun",
-  "mod": "Yique, Luoyang, Henan",
-  "note": "After the move of the capital the Northern Wei imperial house cut grottoes at Yique, completing the Guyang and Binyang caves in turn.",
-  "yt": "from 494"
- },
- "event:少林寺创建": {
-  "old": "Shaolin Monastery founded",
-  "mod": "Mount Shaoshi, Dengfeng, Henan",
-  "note": "Emperor Xiaowen founded the Shaolin Monastery on the north side of Mount Shaoshi for the Indian monk Batuo.",
-  "yt": "495"
- },
  "event:浮山堰": {
   "old": "Fushan Dam",
   "mod": "between Wuhe, Anhui and Sihong, Jiangsu",
@@ -1559,7 +1535,7 @@
  "event:梁武帝舍身同泰寺": {
   "old": "Emperor Wu of Liang gives himself to Tongtai Temple",
   "mod": "Nanjing, Jiangsu",
-  "note": "Emperor Wu of Liang four times gave himself to Tongtai Temple as a temple slave and was redeemed by his ministers for huge sums; the Buddhist temples of Jiankang numbered more than five hundred — \"the 480 temples of the Southern Dynasties\".",
+  "note": "Emperor Wu of Liang four times gave himself to Tongtai Temple as a temple slave and the last three times was redeemed by his ministers for huge sums; the Buddhist temples of Jiankang numbered more than five hundred — \"the 480 temples of the Southern Dynasties\".",
   "yt": "527–547"
  },
  "event:河阴之变": {
@@ -1675,12 +1651,6 @@
   "mod": "Istanbul, Türkiye",
   "note": "After the death of Theodosius I the empire was divided between his two sons, the Eastern Roman Empire having its capital at Constantinople.",
   "yt": "395"
- },
- "event:那烂陀寺兴建": {
-  "old": "Nalanda founded",
-  "mod": "Nalanda, Bihar, India",
-  "note": "Nalanda was founded under Kumaragupta I of the Gupta dynasty (c. 415–455), and later became the greatest center of Buddhist learning in India.",
-  "yt": "mid-5th century"
  },
  "event:蚕种西传": {
   "old": "Silkworms reach the West",
@@ -3081,5 +3051,35 @@
   "old": "Slavic tribes",
   "mod": "western Ukraine",
   "note": "Recorded in Eastern Roman histories from the 6th century, they came south from beyond the Danube to raid the Balkans."
+ },
+ "event:莫高窟": {
+  "old": "Mogao Caves",
+  "mod": "eastern foot of Mingsha Mountain, Dunhuang, Gansu",
+  "note": "The monk Le Zun cut the first cave at the eastern foot of Mingsha Mountain; later generations went on cutting more — the Mogao Caves of Dunhuang.",
+  "yt": "begun 366"
+ },
+ "event:云冈石窟": {
+  "old": "Yungang Grottoes",
+  "mod": "Wuzhou Mountains, Datong, Shanxi",
+  "note": "Emperor Wencheng revived Buddhism, and Tanyao, Superintendent of Monks, cut five caves in the Wuzhou Mountains with images seventy and sixty feet tall.",
+  "yt": "begun 460"
+ },
+ "event:龙门石窟": {
+  "old": "Longmen Grottoes",
+  "mod": "Yique, Luoyang, Henan",
+  "note": "Around the time the capital was moved, the Northern Wei imperial house cut grottoes at Yique; the Guyang Cave and the Central Binyang Cave were completed one after the other.",
+  "yt": "begun c. 493"
+ },
+ "event:少林寺": {
+  "old": "Shaolin Monastery",
+  "mod": "Mount Shaoshi, Dengfeng, Henan",
+  "note": "Emperor Xiaowen founded the Shaolin Monastery on the north side of Mount Shaoshi for the Indian monk Batuo.",
+  "yt": "founded 495 (closed 577, restored 580)"
+ },
+ "event:那烂陀寺": {
+  "old": "Nalanda Monastery",
+  "mod": "Nalanda, Bihar, India",
+  "note": "Nalanda was founded under Kumaragupta I of the Gupta dynasty (c. 415–455), and later became the greatest center of Buddhist learning in India.",
+  "yt": "founded between c. 415 and 455"
  }
 }

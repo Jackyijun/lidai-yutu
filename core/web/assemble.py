@@ -95,7 +95,7 @@ def web_template(slug):
     if w.get("css"):
         i = t.index("\n</style>")
         t = t[:i] + "\n  /* 本卷专属（era.toml [web] css） */\n" + "".join("  " + l + "\n" for l in w["css"].strip().splitlines()) + t[i + 1:]
-    js = {k: v for k, v in w.items() if k != "css"}
+    js = {k: v for k, v in w.items() if k not in ("css", "item_alias")}   # item_alias 已并进深链接的 ALIAS，页面不再用
     return t.replace("__WEB__", dumps(js))
 
 
@@ -181,6 +181,21 @@ def place_alias(gids, alias):
                     alias.setdefault(f"{c}:{old}{rest[len(g):]}", key)
 
 
+def item_alias(slug, W, gids, alias):
+    """条目改了名以后，已发布的旧标识照旧认得（era.toml [web] item_alias：「旧标识」=「新标识」，如 "event:莫高窟开凿" = "event:莫高窟"；
+    2026-12 各卷事件审查把存续的东西改成东西本身的名字）。新标识须在本卷，旧标识不许还被别的条目用着"""
+    ia = W.get("item_alias", {})
+    if not ia:
+        return
+    pos = {t: k for k, t in enumerate(gids["i"])}
+    for old, new in ia.items():
+        if new not in pos:
+            sys.exit(f"eras/{slug}/era.toml [web] item_alias：新标识「{new}」不在本卷")
+        if old in pos or old in alias:
+            sys.exit(f"eras/{slug}/era.toml [web] item_alias：旧标识「{old}」还被用着")
+        alias[old] = f"i:{pos[new]}"
+
+
 def shorts(b, G):
     """时间轴短标题：节点自带的 short / en.short"""
     for n, s in zip(b["nodes"], G["snaps"]):
@@ -212,6 +227,7 @@ def render(slug, b):
     dark = " ".join(f"--u-{i}:{c[1]};" for i, c in enumerate(colors))
     place_alias(gids, alias)
     polity_alias(gids, alias)
+    item_alias(slug, W, gids, alias)
     t = t.replace("__GIDS__", dumps(gids)).replace("__ALIAS__", dumps(alias))
     t = t.replace("__UCSS_LIGHT__", light).replace("__UCSS_DARK__", dark)
     t = t.replace("__GEO__", dumps(G)).replace("__DATA__", dumps(D))

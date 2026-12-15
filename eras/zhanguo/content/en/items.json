@@ -813,7 +813,7 @@
   "mod": "around Hancheng and Heyang, Shaanxi (Xihe; one view: in Shanxi)",
   "note": "Zixia, a disciple of Confucius, lived and taught at Xihe. Marquis Wen of Wei took him as his teacher, and Tian Zifang, Duangan Mu, Li Kui, Wu Qi and others all came under his influence; Wei became strong through honouring worthy men.",
   "old": "Zixia teaches at Xihe",
-  "yt": "c. 400 BC"
+  "yt": "c. 445–400 BC"
  },
  "culture:孟子故里": {
   "mod": "Zoucheng, Shandong",
@@ -882,7 +882,7 @@
   "yt": "355–337 BC"
  },
  "culture:碣石刻辞": {
-  "mod": "N of Changli, Hebei",
+  "mod": "N of Changli, Hebei (Mount Jieshi; location disputed)",
   "note": "On his tour to Jieshi, the First Emperor had an inscription carved saying he had \"pulled down city walls, cut through river dykes and levelled strongholds\": the walls, forts and dykes between the six states were demolished, and the interior long walls were abandoned after unification as a result.",
   "old": "Jieshi inscription",
   "yt": "215 BC"
@@ -894,7 +894,7 @@
   "yt": "384 BC"
  },
  "culture:稷下学宫": {
-  "mod": "Linzi District, Zibo, Shandong",
+  "mod": "Linzi District, Zibo, Shandong (outside the west gate of the Small City, Qi capital ruins)",
   "note": "Qi set up an academy outside the Ji Gate of its capital; Mencius, Xunzi (three times its libationer), Zou Yan, Chunyu Kun, Shen Dao and others gathered there, \"not governing but debating\": the centre of the contention of the Hundred Schools.",
   "old": "Jixia Academy",
   "yt": "founded c. 374 BC"
@@ -909,25 +909,13 @@
   "mod": "Lanling, Shandong",
   "note": "In his later years Xunzi was made magistrate of Lanling by Lord Chunshen and spent the rest of his life there writing; Han Fei and Li Si were both his students.",
   "old": "Xunzi · Lanling",
-  "yt": "c. 255 BC"
- },
- "culture:西门豹治邺": {
-  "mod": "Linzhang, Hebei",
-  "note": "Ximen Bao ended the custom of \"brides for the River Lord\" and had the people dig twelve canals to irrigate the land with water from the Zhang River; Ye was well governed.",
-  "old": "Ximen Bao governs Ye",
-  "yt": "c. 420 BC"
+  "yt": "c. 255–238 BC"
  },
  "culture:郑国渠": {
   "mod": "Jingyang, Shaanxi (canal head)",
   "note": "Zheng Guo, a hydraulic engineer from Han, went to Qin to build a canal as a plan to \"exhaust Qin\"; when the plot came out, Qin still had him finish it. The canal led the Jing River east to the Luo and irrigated more than forty thousand qing of fields: \"Guanzhong became fertile land\".",
   "old": "Zhengguo Canal",
   "yt": "begun 246 BC"
- },
- "culture:郭店楚简": {
-  "mod": "Jingmen, Hubei",
-  "note": "Bamboo slips from a Chu tomb, including the earliest known manuscript of the Laozi and several lost Confucian texts.",
-  "old": "Guodian Chu slips",
-  "yt": "c. 300 BC"
  },
  "culture:都江堰": {
   "mod": "Dujiangyan, Sichuan",
@@ -2722,5 +2710,17 @@
   "note": "One of the earliest surviving long walls, running from Pingyin (Fangmen) in the west along the Tai–Yi uplands east to Langya and the sea, more than six hundred kilometres long, against Lu, Chu and Yue. Abandoned after the Qin unification (c. 215 BC; Jieshi inscription: \"pulled down city walls … levelled strongholds\").",
   "old": "Qi Long Wall",
   "yt": "from c. the 5th century BC"
+ },
+ "culture:郭店一号楚墓": {
+  "mod": "Guodian Village, Jishan Town, Shayang, Hubei",
+  "note": "Bamboo slips from a Chu tomb, including the earliest known manuscript of the Laozi and several lost Confucian texts.",
+  "old": "Guodian Chu Tomb No. 1",
+  "yt": "c. 300 BC"
+ },
+ "culture:引漳十二渠": {
+  "mod": "Linzhang, Hebei – Anyang, Henan",
+  "note": "Ximen Bao ended the custom of \"brides for the River Lord\" and had the people dig twelve canals to irrigate the land with water from the Zhang River (the Lüshi chunqiu and the Hanshu credit them to Shi Qi, magistrate of Ye under King Xiang of Wei); Ye was well governed.",
+  "old": "Twelve Canals of the Zhang River",
+  "yt": "begun c. 420 BC"
  }
 }

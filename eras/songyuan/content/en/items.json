@@ -2507,12 +2507,6 @@
   "yt": "October 999",
   "note": "The Kara-Khanid Nasr broke into Bukhara and captured the last Samanid ruler; the Samanid dynasty ended, and Transoxiana was ruled by Turks from then on."
  },
- "event:藏经洞封闭": {
-  "old": "Library Cave sealed",
-  "mod": "Mogao Caves, Dunhuang, Gansu",
-  "yt": "c. 1000",
-  "note": "Cave 17 of the Mogao Caves at Dunhuang was sealed with more than 50,000 manuscripts and documents from the 4th to the 11th centuries; they were not discovered until 1900."
- },
  "event:澶渊之盟": {
   "old": "Treaty of Chanyuan",
   "mod": "Puyang, Henan",
@@ -2793,7 +2787,7 @@
   "old": "William of Rubruck reaches Karakorum",
   "mod": "Kharkhorin, Övörkhangai, Mongolia",
   "yt": "1253–1254",
-  "note": "King Louis IX of France sent the Franciscan William of Rubruck on a mission to the Mongols; he was received by Möngke and left a detailed account of his travels."
+  "note": "King Louis IX of France sent the Franciscan William of Rubruck on a missionary journey to the Mongols; he was received by Möngke and left a detailed account of his travels."
  },
  "event:开平建城": {
   "old": "Founding of Kaiping",
@@ -2816,7 +2810,7 @@
  "event:八思巴任国师": {
   "old": "Phagpa appointed State Preceptor",
   "mod": "Sakya, Shigatse, Tibet",
-  "yt": "1260–1264",
+  "yt": "1260–1270",
   "note": "Kublai honored Phagpa as State Preceptor and in 1264 set up the Supreme Control Commission under him to administer Tibet and Buddhism throughout the realm; in 1269 Phagpa created the new Mongolian script."
  },
  "event:塔剌思会盟": {
@@ -3930,5 +3924,11 @@
   "old": "Lahore (Delhi Sultanate)",
   "mod": "Lahore, Pakistan",
   "note": "Aybak was enthroned at Lahore in June 1206 and stayed in the city to guard against Yildiz of Ghazni; he died there after a fall from his horse in 1210, and his son Aram Shah succeeded him in Lahore."
+ },
+ "event:藏经洞": {
+  "old": "Library Cave",
+  "mod": "Mogao Caves, Dunhuang, Gansu",
+  "yt": "sealed early 11th century",
+  "note": "Cave 17 of the Mogao Caves at Dunhuang was sealed with more than 50,000 manuscripts and documents from the 4th to the 11th centuries; they were not discovered until 1900."
  }
 }

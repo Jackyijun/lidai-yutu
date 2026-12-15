@@ -266,6 +266,24 @@ BATTLES = [
      "内蒙古锡林郭勒一带", "Xilingol, Inner Mongolia", "汉三道出塞二千余里，为鲜卑所败，死者十七八。", "Three Han columns marched over two thousand li beyond the frontier and were routed by the Xianbei, seven or eight in ten killed."),
 ]
 
+# 事件的止年（各卷事件审查）：跨期的事（年代写起讫）与存续的东西（EVENT_LAST：起建那一期以后画空心三角，年代照写起年）
+EVENT_END = {
+    "马援铜柱": 184,
+    "白马寺": 184,
+    "熹平石经": 184,
+    "燕然山铭": 184,
+}
+EVENT_LAST = {
+    "马援铜柱",
+    "白马寺",
+    "熹平石经",
+    "燕然山铭",
+}
+# 年代栏另写的：名 → (中文, 英文)
+EVENT_YT = {
+    "熹平石经": ['175—183', 'AD 175–183'],
+}
+
 # (名, 英文名, 经, 纬, 年, 月, 今地, 英文今地, 说明, 英文说明)
 EVENTS = [
     ("焚书坑儒", "Burning of the books, burying of the scholars", 108.72, 34.37, -213, None, "陕西咸阳", "Xianyang, Shaanxi",
@@ -294,9 +312,9 @@ EVENTS = [
     ("王莽改制", "Wang Mang's reforms", 108.88, 34.31, 9, None, "陕西西安", "Xi'an, Shaanxi", "王田、私属，五均六筦，屡改币制，改官名地名，扰民尤甚。", "Nationalised land, a ban on selling slaves, price controls and monopolies, repeated changes of coinage and of official and place names — all deeply disruptive."),
     ("黄河南徙", "The Yellow River shifts south", 115.3, 36.0, 11, None, "河北大名、山东一带", "Daming, Hebei and Shandong", "河决魏郡，东南流经清河以东数郡入海，王莽以元城祖坟无水患而不塞，泛滥近六十年。", "The river broke its banks in Wei Commandery and flowed south-east through several commanderies east of Qinghe to the sea; Wang Mang left the breach open because his ancestral tombs at Yuancheng were safe, and the floods went on for nearly sixty years."),
     ("光武即位", "Guangwu's accession", 114.75, 37.65, 25, 6, "河北柏乡北", "north of Baixiang, Hebei", "刘秀即皇帝位于鄗南千秋亭，改元建武。", "Liu Xiu took the throne at the Qianqiu Pavilion south of Hao, with the era name Jianwu."),
-    ("马援铜柱", "Ma Yuan's bronze pillars", 107.5, 18.0, 43, None, "越南中部（地望不详）", "central Vietnam (site unknown)", "马援平交趾后立铜柱为汉之极界（传说）。", "After pacifying Jiaozhi Ma Yuan is said to have set up bronze pillars at the limit of Han territory."),
+    ("马援铜柱", "Ma Yuan's bronze pillars", 108.25, 15.8, 43, None, "越南岘港一带（汉日南郡象林县南界，地望不详）", "Đà Nẵng area, Vietnam (southern border of Xianglin County, Rinan Commandery; location unknown)", "马援平交趾后立铜柱为汉之极界（传说）。", "After pacifying Jiaozhi Ma Yuan is said to have set up bronze pillars at the limit of Han territory."),
     ("倭奴国奉贡", "The Wa state of Na sends tribute", 130.35, 33.67, 57, 1, "日本福冈志贺岛", "Shikanoshima, Fukuoka, Japan", "倭奴国遣使奉贡，光武赐以印绶；1784 年志贺岛出土「汉委奴国王」金印。", "The Wa state of Na sent envoys and Emperor Guangwu gave it a seal; the gold seal 'King of Na of Wa of Han' was found on Shikanoshima in 1784."),
-    ("白马寺", "White Horse Temple", 112.6, 34.72, 68, None, "河南洛阳东", "east of Luoyang, Henan", "明帝遣使求法，迦叶摩腾、竺法兰以白马驮经至洛阳，建白马寺。", "Emperor Ming sent envoys to seek the Buddhist teaching; Kasyapa Matanga and Dharmaratna brought scriptures to Luoyang on a white horse, and the White Horse Temple was built."),
+    ("白马寺", "White Horse Temple", 112.6, 34.72, 68, None, "河南洛阳东", "east of Luoyang, Henan", "相传明帝遣使求法，迦叶摩腾、竺法兰以白马驮经至洛阳，建白马寺。", "According to tradition, Emperor Ming sent envoys to seek the Buddhist teaching; Kasyapa Matanga and Dharmaratna brought scriptures to Luoyang on a white horse, and the White Horse Temple was built."),
     ("王景治河", "Wang Jing tames the Yellow River", 116.0, 36.1, 69, 4, "河南、山东", "Henan and Shandong", "王景、王吴发卒数十万修汴渠、筑河堤千余里，黄河自此安流八百年。", "Wang Jing and Wang Wu led hundreds of thousands of workers to restore the Bian Canal and build over a thousand li of dykes; the river then flowed quietly for eight hundred years."),
     ("甘英使大秦", "Gan Ying's mission to Da Qin", 61.83, 37.6, 97, None, "（经安息）", "(via Parthia)", "班超遣甘英出使大秦，经安息至条支海滨，闻海广难渡而还。", "Ban Chao sent Gan Ying towards Da Qin; he crossed Parthia to the shore of the sea of Tiaozhi but turned back, told it was too wide to cross."),
     ("蔡伦造纸", "Cai Lun's paper", 112.6, 34.72, 105, None, "河南洛阳", "Luoyang, Henan", "尚方令蔡伦用树皮、麻头、敝布、鱼网造纸，奏上，「天下咸称蔡侯纸」。", "Cai Lun, director of the imperial workshops, made paper from bark, hemp waste, rags and fishing nets and presented it; 'everyone called it Marquis Cai's paper'."),
@@ -304,7 +322,7 @@ EVENTS = [
     ("张衡地动仪", "Zhang Heng's seismoscope", 112.6, 34.72, 132, None, "河南洛阳", "Luoyang, Henan", "太史令张衡作候风地动仪，138 年测得陇西地震。", "Zhang Heng, the Grand Astrologer, built his seismoscope, which detected an earthquake in Longxi in 138."),
     ("永和羌乱", "The Yonghe Qiang war", 106.5, 35.6, 140, None, "甘肃、宁夏", "Gansu and Ningxia", "且冻、傅难羌反，寇三辅，烧园陵，杀长吏，历五年乃平。", "The Qiedong and Funan Qiang rebelled, raiding the capital region, burning imperial tombs and killing officials; it took five years to suppress."),
     ("党锢之祸", "The Partisan Prohibitions", 112.6, 34.72, 166, None, "河南洛阳", "Luoyang, Henan", "宦官诬李膺等结党，禁锢终身；169 年再兴党狱，死者百余人。", "The eunuchs accused Li Ying and others of forming factions and barred them from office for life; a second purge in 169 killed over a hundred."),
-    ("熹平石经", "The Xiping Stone Classics", 112.6, 34.72, 175, None, "河南洛阳（太学）", "Luoyang, Henan (Imperial Academy)", "蔡邕等正定六经文字，刻石立于太学门外。", "Cai Yong and others fixed the texts of the Six Classics, carved them in stone and set them up outside the Imperial Academy."),
+    ("熹平石经", "The Xiping Stone Classics", 112.66, 34.68, 175, None, "河南洛阳偃师区（汉魏洛阳故城太学遗址）", "Yanshi District, Luoyang, Henan (Imperial Academy ruins, Han–Wei Luoyang city site)", "蔡邕等正定六经文字，刻石立于太学门外。", "Cai Yong and others fixed the texts of the Six Classics, carved them in stone and set them up outside the Imperial Academy."),
     ("浑邪王降", "Surrender of the Hunye king", 103.7, 37.0, -121, 8, "甘肃兰州以北黄河西岸一带（大致）", "west bank of the Yellow River north of Lanzhou, Gansu (approx.)",
      "单于怒浑邪王屡败，欲诛之；浑邪王与休屠王谋降汉，休屠王中悔，浑邪王杀之，并其众。霍去病渡河受降，浑邪王部众多欲遁去，霍去病驰入营中"
      "斩欲亡者八千人，降者四万余，号称十万，汉分处于五郡塞外为五属国。休屠王太子金日磾没入官养马，后为武帝顾命大臣。",
@@ -331,7 +349,7 @@ EVENTS = [
      "tally, holding it waking and sleeping until all its tassels had fallen off. When Han and the Xiongnu made peace in 81 BC, a Han envoy "
      "confronted the chanyu with the tale that the emperor had shot a wild goose in the Shanglin park with a silk letter tied to its foot, and Su "
      "Wu was at last allowed home after nineteen years among the Xiongnu."),
-    ("勒石燕然", "Inscription on Mount Yanran", 104.554, 45.178, 89, None, "蒙古国中戈壁省德勒格尔杭爱", "Delgerkhangai, Dundgovi Province, Mongolia",
+    ("燕然山铭", "Inscription on Mount Yanran", 104.554, 45.178, 89, None, "蒙古国中戈壁省德勒格尔杭爱", "Delgerkhangai, Dundgovi Province, Mongolia",
      "窦宪大破北单于后登燕然山，去塞三千余里，令中护军班固作《封燕然山铭》，刻石勒功。摩崖于 1990 年代为当地人发现，2017 年中蒙联合考察队"
      "释读确认，「勒石燕然」从此有了确切的地点。",
      "After crushing the northern chanyu, Dou Xian climbed Mount Yanran, more than three thousand li beyond the frontier, and had his army "

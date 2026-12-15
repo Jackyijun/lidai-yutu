@@ -840,12 +840,6 @@
   "yt": "589–590",
   "note": "On hearing that Chen had fallen, Lady Xian, leader of the Li people of Lingnan, led her followers to welcome the Sui envoy Wei Guang, and the prefectures of Lingnan submitted to Sui. The next year she also put down Wang Zhongxuan's rising, and she was enfeoffed as Lady of Qiao."
  },
- "event:营建仁寿宫": {
-  "old": "Building of the Renshou Palace",
-  "mod": "Linyou, Shaanxi",
-  "yt": "593–595",
-  "note": "Built under Yang Su's supervision at the cost of tens of thousands of laborers' lives, it was completed in 595. Emperor Wen often stayed here in his later years and died of illness in its Dabao Hall in the 7th month of 604. The Tang renamed it the Jiucheng Palace, and Wei Zheng wrote the Inscription on the Sweet Spring of the Jiucheng Palace (Jiuchenggong liquan ming)."
- },
  "event:史万岁南征": {
   "old": "Shi Wansui's southern campaign",
   "mod": "around Qujing, Yunnan",
@@ -860,15 +854,9 @@
  },
  "event:启民南投·筑大利城": {
   "old": "Qimin comes south to submit · Dali City built",
-  "mod": "Horinger, Inner Mongolia",
+  "mod": "Tuchengzi, Horinger, Inner Mongolia",
   "yt": "10th month, 599",
   "note": "Tuli Qaghan of the Eastern Turks, who had married the Sui Princess Anyi, was crushed by Dulan Qaghan and fled south to Sui. Sui invested him as Yili Zhendou Qimin Qaghan and built Dali City in Shuozhou to house his people."
- },
- "event:赵州桥建成": {
-  "old": "Zhaozhou Bridge completed",
-  "mod": "Zhao County, Hebei",
-  "yt": "between 595 and 605",
-  "note": "A single-span open-spandrel stone arch bridge (the Anji Bridge), designed and built by the craftsman Li Chun, crossing the Xiao River. The main arch spans about 37 meters, with two small arches opened in each spandrel. It is the oldest surviving open-spandrel stone arch bridge."
  },
  "event:仁寿宫变": {
   "old": "Renshou Palace incident",
@@ -2744,12 +2732,6 @@
   "yt": "733",
   "note": "The realm was divided into fifteen circuits—the Capital District, Guannei, the Eastern Capital District, Henan, Hedong, Hebei, Longyou, Shannan East, Shannan West, Jiannan, Huainan, Jiangnan East, Jiangnan West, Qianzhong and Lingnan—each with a surveillance commissioner."
  },
- "event:赤岭立碑": {
-  "old": "Stele erected at Chiling",
-  "mod": "Riyue Mountain, Huangyuan, Qinghai",
-  "yt": "6th month, 734 (9th month, 733 in the Tang huiyao)",
-  "note": "Tang and Tibet fixed their boundary at Chiling (today's Riyue Mountain) and erected a stele there. Earlier Tibet had asked to open border markets at Gansong Pass; Tang refused because Gansong was too rugged, and the markets were held at Chiling instead. In the 6th month of 738 the Tang court ordered the stele destroyed."
- },
  "event:斩可突于": {
   "old": "Ketuyu beheaded",
   "mod": "around Chifeng, Inner Mongolia",
@@ -2791,12 +2773,6 @@
   "mod": "around Chifeng, Inner Mongolia",
   "yt": "9th month, 745",
   "note": "Seeking imperial favor through frontier exploits, An Lushan repeatedly attacked the Khitan and the Xi. The two peoples each killed the princess given to them in a marriage alliance—Princess Jingle and Princess Yifang—and rebelled against Tang; An Lushan attacked and defeated them."
- },
- "event:筑应龙城": {
-  "old": "Building of Yinglong City",
-  "mod": "Haixin Island, Qinghai Lake",
-  "yt": "748",
-  "note": "Geshu Han built Yinglong City on Longju Island in Qinghai Lake and also built the Shenwei Jun by the lake, and Tibet did not dare come near Qinghai Lake."
  },
  "event:王正见破碎叶": {
   "old": "Wang Zhengjian takes Suyab",
@@ -3094,5 +3070,29 @@
   "old": "Six Hu Prefectures",
   "mod": "around Otog Front Banner, Inner Mongolia",
   "note": "In 679 Tang set up six prefectures on the southern borders of Lingzhou and Xiazhou for the Sogdians among the surrendered Turks: Luzhou, Lizhou, Hanzhou, Saizhou, Yizhou and Qizhou, called the Six Hu Prefectures. In 721–722 Kang Daibin and Kang Yuanzi rose one after the other; after they were put down, over 50,000 of their people were moved to the Central Plains, and in 738 Tang set up Youzhou to resettle those who returned."
+ },
+ "event:赤岭碑": {
+  "old": "Chiling Stele",
+  "mod": "Riyue Mountain, Huangyuan, Qinghai",
+  "yt": "erected 6th month, 734 (9th month, 733 in the Tang huiyao); destroyed 6th month, 738",
+  "note": "Tang and Tibet fixed their boundary at Chiling (today's Riyue Mountain) and erected a stele there. Earlier Tibet had asked to open border markets at Gansong Pass; Tang refused because Gansong was too rugged, and the markets were held at Chiling instead. In the 6th month of 738 the Tang court ordered the stele destroyed."
+ },
+ "event:仁寿宫（九成宫）": {
+  "old": "Renshou Palace (Jiucheng Palace)",
+  "mod": "Linyou, Shaanxi",
+  "yt": "built 593–595",
+  "note": "Built under Yang Su's supervision at the cost of tens of thousands of laborers' lives, it was completed in 595. Emperor Wen often stayed here in his later years and died of illness in its Dabao Hall in the 7th month of 604. The Tang renamed it the Jiucheng Palace, and Wei Zheng wrote the Inscription on the Sweet Spring of the Jiucheng Palace (Jiuchenggong liquan ming)."
+ },
+ "event:赵州桥": {
+  "old": "Zhaozhou Bridge",
+  "mod": "Zhao County, Hebei",
+  "yt": "built between 595 and 605",
+  "note": "A single-span open-spandrel stone arch bridge (the Anji Bridge), designed and built by the craftsman Li Chun, crossing the Xiao River. The main arch spans about 37 meters, with two small arches opened in each spandrel. It is the oldest surviving open-spandrel stone arch bridge."
+ },
+ "event:应龙城": {
+  "old": "Yinglong City",
+  "mod": "Haixin Island, Qinghai Lake",
+  "yt": "built 748; garrison wiped out, winter 749",
+  "note": "Geshu Han built Yinglong City on Longju Island in Qinghai Lake and also built the Shenwei Jun by the lake, and Tibet did not dare come near Qinghai Lake."
  }
 }

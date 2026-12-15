@@ -227,12 +227,14 @@ def load_snaps(nodes, seeds, units):
 def load_items(units, seeds):
     UK = {u["k"] for u in units}; SID = {s["id"] for s in seeds}
     L = {k: [] for k in ("BATTLES", "EVENTS", "CAPITALS", "PASSES", "CONCS", "RAILS", "ROADS", "AIRS", "ROUTES", "RANGES", "SEAS")}
+    LAST = {}
     for f in sorted((CONTENT / "items").glob("*.py")):
         if f.name.startswith("_"): continue
         try: mod = _import(f)
         except Exception as e: err(f"items/{f.name} 无法导入：{e}"); continue
         for k in L:
             for x in getattr(mod, k, []): L[k].append((f.name, x))
+        for nm in getattr(mod, "EVENT_LAST", ()): LAST.setdefault(nm, []).append(f.name)      # 存续的东西（各卷事件审查）：起建那一期以后画空心三角，须写止
     out = dict(battles=[], events=[], capitals=[], passes=[], concs=[], lines=[], routes=[])
     def chk_ll(where, lo, la):
         if not (isinstance(lo, (int, float)) and isinstance(la, (int, float)) and -180 <= lo <= 360 and -60 <= la <= 85): err(f"{where} 经纬度不对：{lo}, {la}")
@@ -253,7 +255,15 @@ def load_items(units, seeds):
         if len(x) != 8: err(f"{where} 应有 8 项：名, 今地, 经, 纬, 起, 止, 年代文字, 按语"); continue
         nm, mod, lo, la, a, b, yt, note = x; chk_ll(where, lo, la)
         ta, tb = tt(where, a), tt(where, b, False)
-        out["events"].append(dict(old=nm, mod=mod, lon=lo, lat=la, t=ta, t1=tb if tb is not None else ta, yt=yt, note=note, file=fn))
+        last = fn in LAST.get(nm, ())
+        if ta is not None and tb is not None and tb < ta: err(f"{where} 止日期早于起日期")
+        if last and (tb is None or ta is not None and tb <= ta): err(f"{where} 列在 EVENT_LAST，须写晚于起日期的止日期")
+        out["events"].append(dict(old=nm, mod=mod, lon=lo, lat=la, t=ta, t1=tb if tb is not None else ta, yt=yt, note=note, file=fn, last=last))
+    ev_in = {(fn, x[0]) for fn, x in L["EVENTS"] if x}
+    for nm, fns in LAST.items():
+        if len(fns) > 1: err(f"EVENT_LAST 的「{nm}」列在 {len(fns)} 个文件里：{', '.join(fns)}")
+        for fn in fns:
+            if (fn, nm) not in ev_in: err(f"items/{fn} EVENT_LAST 的「{nm}」不是本文件的事件")
     for fn, x in L["CAPITALS"]:
         where = f"items/{fn} 都城 {x[0] if x else '?'}"
         if len(x) != 8: err(f"{where} 应有 8 项：名, 今地, 经, 纬, 所属单位键, 为都时段, 按语, 关联归属点"); continue

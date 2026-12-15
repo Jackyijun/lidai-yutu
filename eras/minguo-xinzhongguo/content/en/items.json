@@ -7277,12 +7277,6 @@
   "old": "Rongxian declares independence",
   "yt": "25 September 1911"
  },
- "event:荷兰迪亚建港": {
-  "mod": "Jayapura, Indonesia",
-  "note": "The Netherlands set up a post on Humboldt Bay on the north coast of New Guinea, named it Hollandia, and asserted its rule over the western half of New Guinea. In 1944 MacArthur set up his Southwest Pacific headquarters here.",
-  "old": "Port of Hollandia built",
-  "yt": "March 1910"
- },
  "event:莫普拉起义": {
   "mod": "Tirurangadi, Malappuram, India",
   "note": "During the Khilafat Movement, Muslim Moplah peasants in Malabar rose in revolt, attacking British government offices and Hindu landlords; the rising turned into communal conflict and was crushed by British troops, with thousands dead. More than sixty prisoners suffocated to death while being transported in a closed goods wagon.",
@@ -7372,12 +7366,6 @@
   "note": "With parliament surrounded by a “citizens' corps”, it elected Yuan Shikai formal President. In November Yuan ordered the Kuomintang dissolved and its members' parliamentary credentials confiscated; left without a quorum, parliament was suspended in January 1914.",
   "old": "Yuan Shikai formally elected President",
   "yt": "6 October 1913"
- },
- "event:西南联合大学成立": {
-  "mod": "Kunming, Yunnan",
-  "note": "Peking University, Tsinghua University and Nankai University first combined as a temporary university in Changsha, then moved west on foot to Kunming, where they were renamed National Southwestern Associated University; they returned to their home campuses in 1946.",
-  "old": "National Southwestern Associated University founded",
-  "yt": "April 1938"
  },
  "event:西卜条约": {
   "mod": "Seeb, Oman",
@@ -7708,12 +7696,6 @@
   "note": "MacArthur publicly advocated bombing Northeast China and using the KMT forces on Taiwan, in conflict with Truman's “limited war” policy, and was relieved of all his posts; Ridgway succeeded him as Commander-in-Chief of the “UN Command” and Supreme Commander for the Allied Powers in Japan.",
   "old": "MacArthur dismissed",
   "yt": "11 April 1951"
- },
- "event:黄埔军校开学": {
-  "mod": "Changzhou Island, Huangpu, Guangzhou, Guangdong",
-  "note": "The Army Officers' Academy, founded through KMT–CPC cooperation, held its opening ceremony on Changzhou Island at Huangpu, Guangzhou, with Sun Yat-sen as director-general, Chiang Kai-shek as commandant and Liao Zhongkai as Party representative; the Soviet Union provided funds and weapons. The Whampoa student army became the backbone of the National Revolutionary Army.",
-  "old": "Whampoa Military Academy opens",
-  "yt": "16 June 1924"
  },
  "event:黄花岗起义": {
   "mod": "Guangzhou, Guangdong",
@@ -10703,5 +10685,23 @@
   "old": "Lüshunkou Naval Base (Soviet)",
   "mod": "Lüshunkou District, Dalian, Liaoning",
   "note": "In February 1950 the Sino-Soviet Treaty of Friendship, Alliance and Mutual Assistance and the Agreement on the Chinese Changchun Railway, Lüshun and Dalian provided for Soviet withdrawal from the Lüshunkou naval base by the end of 1952, which was postponed at China's request because of the War to Resist US Aggression and Aid Korea; in October 1954 the withdrawal was agreed, and in May 1955 Soviet forces left and the facilities were handed over to China. From 1950 the civil affairs of Lüda belonged to the Northeast People's Government."
+ },
+ "event:黄埔军校": {
+  "mod": "Changzhou Island, Huangpu, Guangzhou, Guangdong",
+  "note": "The Army Officers' Academy, founded through KMT–CPC cooperation, held its opening ceremony on Changzhou Island at Huangpu, Guangzhou, with Sun Yat-sen as director-general, Chiang Kai-shek as commandant and Liao Zhongkai as Party representative; the Soviet Union provided funds and weapons. The Whampoa student army became the backbone of the National Revolutionary Army.",
+  "old": "Whampoa Military Academy",
+  "yt": "opened 16 June 1924"
+ },
+ "event:西南联合大学": {
+  "mod": "Kunming, Yunnan",
+  "note": "Peking University, Tsinghua University and Nankai University first combined as a temporary university in Changsha, then moved west to Kunming by three routes, where the combined university was renamed National Southwestern Associated University; the three universities returned to their home campuses in 1946.",
+  "old": "National Southwestern Associated University",
+  "yt": "founded April 1938"
+ },
+ "event:荷兰迪亚": {
+  "mod": "Jayapura, Indonesia",
+  "note": "The Netherlands set up a post on Humboldt Bay on the north coast of New Guinea, named it Hollandia, and asserted its rule over the western half of New Guinea. In 1944 MacArthur set up his Southwest Pacific headquarters here.",
+  "old": "Hollandia",
+  "yt": "founded March 1910"
  }
 }

@@ -61,6 +61,8 @@ url = "https://jackyijun.github.io/songyuan-map/"
 new_url = "https://jackyijun.github.io/lidai-yutu/songyuan/"
 
 [web]                       # 新页面（core/web/template.html）各卷不同的文字与开关，说明见 core/web/README.md
+# 条目改了名，已发布的旧深链接标识照旧认得（各卷事件审查 2026-12）
+item_alias = { "event:藏经洞封闭" = "event:藏经洞" }
 # 时间单位：year 年；ym 年 + 月（隋唐、两晋）；t 月序号（民国）；qinhan 月序号、通鉴纪年（秦汉）
 time = "year"
 # 旧版页面记界面语言用的键（读一次，兼容旧访客）
@@ -124,7 +126,7 @@ key2 = ["藩属·附庸", "Vassal or tributary"]
 # 图例是否列「行军路线」
 key_route = true
 # 图例脚注 [中, 英]
-foot = ["疆域据《宋史》《辽史》《金史》《元史》《续资治通鉴长编》《建炎以来系年要录》及谭其骧《中国历史地图集》第六、七册大意推定；中亚、西亚、欧洲部分据通行史地图集大意推定。以州府城邑为单位、沿山川划界，仅为示意。斜线为藩属或附庸。战役、事件与行军路线只显示当前节点所涵盖的年份（上一节点之后至本节点）。红色虚线为燕云十六州（至 1125 年）。", "Borders are reconstructed from the Song, Liao, Jin and Yuan dynastic histories, Li Tao’s Xu zizhi tongjian changbian and Li Xinchuan’s Jianyan yilai xinian yaolu, following in outline vols. 6–7 of Tan Qixiang’s Historical Atlas of China; Central Asia, West Asia and Europe follow standard historical atlases. Territory is assigned prefecture by prefecture and bounded along mountains and rivers, so it is only indicative. Hatching marks vassals and tributaries. Battles, events and campaign routes are shown only for the years covered by the current snapshot (after the previous snapshot, up to this one). The red dashed line marks the Sixteen Prefectures (until 1125)."]
+foot = ["疆域据《宋史》《辽史》《金史》《元史》《续资治通鉴长编》《建炎以来系年要录》及谭其骧《中国历史地图集》第六、七册大意推定；中亚、西亚、欧洲部分据通行史地图集大意推定。以州府城邑为单位、沿山川划界，仅为示意。斜线为藩属或附庸。战役、事件与行军路线只显示当前节点所涵盖的年份（上一节点之后至本节点）。藏经洞封存以后各期画空心三角。红色虚线为燕云十六州（至 1125 年）。", "Borders are reconstructed from the Song, Liao, Jin and Yuan dynastic histories, Li Tao’s Xu zizhi tongjian changbian and Li Xinchuan’s Jianyan yilai xinian yaolu, following in outline vols. 6–7 of Tan Qixiang’s Historical Atlas of China; Central Asia, West Asia and Europe follow standard historical atlases. Territory is assigned prefecture by prefecture and bounded along mountains and rivers, so it is only indicative. Hatching marks vassals and tributaries. Battles, events and campaign routes are shown only for the years covered by the current snapshot (after the previous snapshot, up to this one). The Library Cave is shown as a hollow triangle in the periods after it was sealed. The red dashed line marks the Sixteen Prefectures (until 1125)."]
 # 索引图高度（宽 140）
 inset_h = 84
 # 索引图范围 [西, 东, 南, 北]

@@ -1697,7 +1697,7 @@
  },
  "event:永州八记": {
   "old": "Eight Records of Yongzhou",
-  "mod": "Yongzhou, Hunan",
+  "mod": "Lingling, Yongzhou, Hunan",
   "yt": "805–815",
   "note": "After the failure of the Yongzhen Reform, Liu Zongyuan spent ten years banished as adjutant of Yongzhou, where he wrote the Eight Records of Yongzhou and \"The Snake Catcher\"."
  },
@@ -1716,13 +1716,13 @@
  "event:唐蕃会盟碑": {
   "old": "Tang–Tibet Treaty Pillar",
   "mod": "Lhasa, Tibet",
-  "yt": "821–823",
-  "note": "Tang and Tibet swore treaties first at Chang'an and then at Rasa (the Treaty of Changqing), agreeing that \"each shall keep to its own territory and neither shall invade the other\"; the text was carved in Chinese and Tibetan in front of the Jokhang Temple."
+  "yt": "treaty sworn 821–822; pillar erected 823",
+  "note": "Tang and Tibet swore a treaty first at Chang'an and then at Rasa (the Treaty of Changqing), agreeing that each would keep to its own territory and neither would invade the other; the text was carved in Chinese and Tibetan in front of the Jokhang Temple."
  },
  "event:清海镇": {
   "old": "Cheonghae Garrison",
   "mod": "Wando, South Korea",
-  "yt": "828",
+  "yt": "set up 828; abolished 851",
   "note": "The Silla man Jang Bogo set up the Cheonghae Garrison on Wando, controlling the Yellow Sea trade route and sailing between Dengzhou, Chuzhou and Hakata in Japan."
  },
  "event:维州受降": {

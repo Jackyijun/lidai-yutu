@@ -357,9 +357,15 @@ for nm, mod, lo, la, y, yt, sides, cmd, note in IM.BATTLES:
 for nm, mod, lo, la, note in IM.PASSES:
     add_item(dict(c="pass", old=nm, mod=mod, lon=lo, lat=la, note=note))
 EVENT_END = getattr(IM, "EVENT_END", {})
+EVENT_LAST = getattr(IM, "EVENT_LAST", set())   # 存续的东西（各卷事件审查）：起建那一期以后画空心三角，须写止年
+assert EVENT_LAST <= set(EVENT_END), ("EVENT_LAST 里的条目要在 EVENT_END 写止年", sorted(EVENT_LAST - set(EVENT_END)))
+assert not (set(EVENT_END) - {r[0] for r in IM.EVENTS}), ("EVENT_END 有 EVENTS 里没有的条目", sorted(set(EVENT_END) - {r[0] for r in IM.EVENTS}))
+_bad = [r[0] for r in IM.EVENTS if r[0] in EVENT_END and (EVENT_END[r[0]] < r[4] or r[0] in EVENT_LAST and EVENT_END[r[0]] == r[4])]
+assert not _bad, ("EVENT_END 的止年早于起年，或存续的东西止年不晚于起年", _bad)
 for nm, mod, lo, la, y, yt, note in IM.EVENTS:
     d = dict(c="event", old=nm, mod=mod, lon=lo, lat=la, y=y, yt=yt, note=note)
     if nm in EVENT_END: d["y1"] = EVENT_END[nm]
+    if nm in EVENT_LAST: d["last"] = 1
     add_item(d)
 for nm, lo, la, y0, y1, note in IM.PEOPLES:
     add_item(dict(c="people", old=nm, mod="", lon=lo, lat=la, y0=y0, y1=y1, note=note))

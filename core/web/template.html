@@ -189,13 +189,14 @@
   .mono { font-family:var(--f-mono); font-size:10.5px; color:var(--ink-3); margin-right:6px; }
   .tag { display:inline-block; font-size:10.5px; padding:0 5px; border-radius:2px; background:var(--paper-2); color:var(--ink-2); margin-right:4px; letter-spacing:.04em; }
   .tag.st { background:color-mix(in srgb, var(--k) 34%, transparent); color:var(--ink); }
+  .tag.lst { background:none; color:var(--c-culture); box-shadow:inset 0 0 0 1px var(--c-culture); margin:0 4px; }
 
-  /* 索引 */
+  /* 索引（组名不在字中间折行；组头放不下时计数挪到下一行靠右，事件组加了「存续 M」常会这样） */
   .index { border-left:1px solid var(--rule); background:var(--paper); overflow-y:auto; overscroll-behavior:contain; min-height:0; }
   .grp { border-bottom:1px solid var(--rule-soft); }
-  .grp > h2 { position:sticky; top:0; z-index:2; margin:0; display:flex; align-items:center; gap:8px; padding:7px 14px; background:var(--paper-2); border-bottom:1px solid var(--rule-soft); font-size:11px; font-weight:600; letter-spacing:.16em; color:var(--ink-2); cursor:pointer; user-select:none; }
+  .grp > h2 { position:sticky; top:0; z-index:2; margin:0; display:flex; flex-wrap:wrap; align-items:center; gap:2px 8px; white-space:nowrap; padding:7px 14px; background:var(--paper-2); border-bottom:1px solid var(--rule-soft); font-size:11px; font-weight:600; letter-spacing:.16em; color:var(--ink-2); cursor:pointer; user-select:none; }
   .grp > h2 .bar { width:3px; height:12px; background:var(--k); border-radius:1px; }
-  .grp > h2 .sub { margin-left:auto; font-family:var(--f-mono); font-size:10px; letter-spacing:.04em; color:var(--ink-3); font-weight:400; }
+  .grp > h2 .sub { margin-left:auto; white-space:normal; font-family:var(--f-mono); font-size:10px; letter-spacing:.04em; color:var(--ink-3); font-weight:400; }
   .grp > h2 .chev { font-size:9px; color:var(--ink-3); transition:transform .15s; }
   .grp[data-closed="1"] > h2 .chev { transform:rotate(-90deg); }
   .grp[data-closed="1"] ol { display:none; }
@@ -357,7 +358,7 @@
         <div class="body" id="legbody">
           <div class="sub" id="legsub">本时期政权</div>
           <div class="states" id="legstates"></div>
-          <div class="key"><span><svg width="14" height="12"><rect x="1" y="1" width="12" height="10" fill="none" stroke="var(--ink)" stroke-width="1.8"/></svg><span id="key1">政权疆界</span></span><span><svg width="14" height="12"><rect x="1" y="1" width="12" height="10" fill="url(#lgh)" stroke="var(--ink-3)" stroke-width=".8"/><defs><pattern id="lgh" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="4" stroke="var(--hatch)" stroke-width="1.6"/></pattern></defs></svg><span id="key2">{{key2}}</span></span>{{key_route}}</div>
+          <div class="key"><span><svg width="14" height="12"><rect x="1" y="1" width="12" height="10" fill="none" stroke="var(--ink)" stroke-width="1.8"/></svg><span id="key1">政权疆界</span></span><span><svg width="14" height="12"><rect x="1" y="1" width="12" height="10" fill="url(#lgh)" stroke="var(--ink-3)" stroke-width=".8"/><defs><pattern id="lgh" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="4" stroke="var(--hatch)" stroke-width="1.6"/></pattern></defs></svg><span id="key2">{{key2}}</span></span>{{key_route}}<span id="keylast" hidden><svg width="14" height="12"><path d="M7 1.6L12.2 10.6H1.8Z" fill="var(--paper)" stroke="var(--c-culture)" stroke-width="1.5" stroke-linejoin="round"/></svg><span id="key4">此前建成、仍存</span></span></div>
           <ul id="legend"></ul>
           <div class="foot" id="legfoot">{{foot}}</div>
         </div>
@@ -757,6 +758,12 @@ __SHELL_JS__
   const perHi = j => NT(SNAPS[j]);
   const inPer = TIME === "ym" ? (x, j) => x > perLo(j) && x <= perHi(j) : (x, j) => x >= perLo(j) && x <= perHi(j);
   const inPeriod = TIME === "ym" ? (it, j) => IT0(it) <= perHi(j) && IT1(it) > perLo(j) : (it, j) => IT0(it) <= perHi(j) && IT1(it) >= perLo(j);
+  // 存续的东西（条目 last：陵墓、水利、学宫寺观、碑刻、城宫桥等）：起建那一期照常是本期的事；此后到止年的各期是「存续」，画空心三角，不算本期发生的事
+  const lastNow = (it, j) => !!it.last && inPeriod(it, j) && (TIME === "ym" ? IT0(it) <= perLo(j) : IT0(it) < perLo(j));
+  const HAS_LAST = ITEMS.some(it => it.last);
+  const lastEnd = it => TIME === "t" ? tShort(it.t1) : TIME === "qinhan" ? yTxt(yParts(it.y1)[0]) : yTxt(it.y1);   // 存续到卷末以前就止的，写止年（史前、夏商西周照写「约」）
+  // 止年早于卷末节点那一年才写「至 X」（按年比：秦汉止年记在年终，比末节点的月份可能还早）
+  const lastStops = it => TIME === "t" ? it.t1 < SNAPS[SNAPS.length - 1].t : TIME === "qinhan" ? yParts(it.y1)[0] < yParts(SNAPS[SNAPS.length - 1].y)[0] : it.y1 < SNAPS[SNAPS.length - 1].y;
   const ymMon = (y, m) => y >= GREG ? LZ(`${y} 年 ${m} 月`, `${MON_EN[m]} ${y}`) : LZ(`${yTxt(y)} 年${MN[m]}月`, `${ORD(m)} month, ${yTxt(y)}`);
   const ymText = sn => sn.m && sn.m !== 12 ? ymMon(sn.y, sn.m) : LZ(`${sn.y} 年`, `${sn.y}`);
   const perText = { year: j => j > 0 ? (perLo(j) === perHi(j) ? yTxt(perHi(j)) : `${yTxt(WEB.approx_before != null && SNAPS[j - 1].y < WEB.approx_before ? SNAPS[j - 1].y : perLo(j))}${DASH()}${yTxt(perHi(j))}`) : LZ(`${yTxt(perHi(j))} 年以前`, `up to ${yTxt(perHi(j))}`), ym: j => j > 0 ? LZ(`${ymText(SNAPS[j - 1])}后—${ymText(SNAPS[j])}`, `after ${ymText(SNAPS[j - 1])}, up to ${ymText(SNAPS[j])}`) : LZ(`${ymText(SNAPS[j])}以前`, `up to ${ymText(SNAPS[j])}`), t: j => j > 0 ? tRange(perLo(j), perHi(j)) : LZ(`${tShort(perHi(j))} 以前`, `up to ${tShort(perHi(j))}`), qinhan: j => j > 0 ? (sLab(SNAPS[j - 1]) === sLab(SNAPS[j]) ? sLab(SNAPS[j]) : `${yLab(perLo(j), SNAPS[j - 1].tp)}${DASH()}${sLab(SNAPS[j])}`) : LZ(`${sLab(SNAPS[j])} 以前`, `up to ${sLab(SNAPS[j])}`) }[TIME];
@@ -1002,8 +1009,9 @@ __SHELL_JS__
       return d + 1;
     }
     if (kind === "event") {
-      const s = on ? 7 : 5.6;
-      g.append(el("path", { d: `M${x} ${y - s}L${x + s * .9} ${y + s * .62}L${x - s * .9} ${y + s * .62}Z`, fill: "var(--c-culture)", stroke: "var(--paper)", "stroke-width": 1.3, opacity: opt.fut ? .4 : 1 }));
+      const s = on ? 7 : 5.6, d = `M${x} ${y - s}L${x + s * .9} ${y + s * .62}L${x - s * .9} ${y + s * .62}Z`;
+      if (opt.lst) g.append(el("path", { d, fill: "var(--paper)", stroke: "var(--c-culture)", "stroke-width": on ? 1.8 : 1.5, "stroke-linejoin": "round" }));   // 存续：此前建成、仍在
+      else g.append(el("path", { d, fill: "var(--c-culture)", stroke: "var(--paper)", "stroke-width": 1.3, opacity: opt.fut ? .4 : 1 }));
       return s;
     }
     if (kind === "legend") {   // 传说地望（史前卷 [web] people_star）：五角星
@@ -1135,7 +1143,7 @@ __SHELL_JS__
       // 战役、事件只画本节点涵盖年份内的，关隘只画本节点时已设、未废的；其他的仅在悬停或选中时淡显
       const off = it.c === "pass" ? !passOn(it, YY) : timed(it) && !inPeriod(it, si);
       if (off && !isOn(k)) continue;
-      pts.push({ kind: it.c, k, xy: it.xy, ord: it.c === "pass" ? 2 : it.c === "event" ? 1.5 : 4, it, fut: off, recent: it.c === "battle" && !off });
+      pts.push({ kind: it.c, k, xy: it.xy, ord: it.c === "pass" ? 2 : it.c === "event" ? 1.5 : 4, it, fut: off, recent: it.c === "battle" && !off, lst: it.c === "event" && !off && lastNow(it, si) });
     }
     pts.sort((a, b) => a.ord - b.ord);
     const forced = new Set();
@@ -1156,7 +1164,7 @@ __SHELL_JS__
       }
       nShown++;
       const g = el("g", { class: "marker", "data-k": p.k, style: "cursor:pointer" });
-      const r = drawMarker(g, p.kind, x, y, on, { act: p.act, u: p.u, fut: p.fut, recent: p.recent, c: p.c, tw: p.tw, oc: p.oc && (on || query || K >= 2.4) });   // 治所 1.05 倍起就画，外框照旧都框 2.4 倍起
+      const r = drawMarker(g, p.kind, x, y, on, { act: p.act, u: p.u, fut: p.fut, recent: p.recent, c: p.c, tw: p.tw, oc: p.oc && (on || query || K >= 2.4), lst: p.lst });   // 治所 1.05 倍起就画，外框照旧都框 2.4 倍起
       g.append(el("circle", { cx: x, cy: y, r: 11, fill: "transparent" }));
       gMark.append(g);
       if (p.kind === "legend" || (WEB.people_star && p.kind === "capital" && p.act)) topMarks.push([p.kind, g]);
@@ -1174,7 +1182,7 @@ __SHELL_JS__
       else if (p.kind === "conc") { if (!on && K < 3.2) continue; size = on ? 13 : 11; base = 64; }
       else if (p.kind === "jun") { if (!on && K < 2.3) continue; size = on ? 14 : 12; base = 58; sub = LZ(`治 ${p.it.zhi}`, `seat: ${iF(p.it, "zhi")}`); }
       else if (p.kind === "legend") { size = on ? 13.5 : 12; base = 50; }   // 排在当期都邑与大河（45）之后、关隘与一般遗址之前
-      else { if (!on && K < 2.2) continue; size = on ? 13.5 : 11.5; base = 62; }
+      else { if (!on && K < 2.2) continue; size = on ? 13.5 : 11.5; base = p.lst ? 67 : 62; }   // 存续的（空心三角）让本期发生的事先放
       const twoLine = on || (p.tw ? K > 7.5 : zoomedIn);
       items.push({ kind: "site", p, x, y, r, size, twoLine, on, text, sub,
         w: isEN() ? Math.max(mw(text, size, "d", p.kind === "pref" ? 500 : 600), twoLine && sub ? mw(sub, 10.5) : 0) : Math.max(textW(text, size), twoLine ? textW(sub, 10.5) : 0), h: twoLine ? size + 13 : size + 2,
@@ -1524,7 +1532,7 @@ __SHELL_JS__
     let meta = "";
     if (it.c === "capital") meta = `<span class="tag st" style="--k:${uVar(it.st)}">${esc(uShort(it.st))}</span><span class="mono">${yrsText(it.yrs)}</span>` + (capActive(it, NT(sn)) ? (CAPW.now ? pick(CAPW.now) : LZ("时为都城", "capital at this date")) : "");
     else if (it.c === "battle") meta = `<span class="mono">${esc(iF(it, "yt"))}</span>${esc(iF(it, "sides"))}` + (it.cmd ? `<br><span class="mono">${LZ("主将", "Commanders")}</span>${esc(iF(it, "cmd"))}` : "");
-    else if (it.c === "event") meta = `<span class="mono">${esc(iF(it, "yt"))}</span>`;
+    else if (it.c === "event") meta = `<span class="mono">${esc(iF(it, "yt"))}</span>` + (lastNow(it, si) ? `<span class="tag lst">${LZ("存续", "Extant")}</span>` + (lastStops(it) ? LZ(`至 ${lastEnd(it)}`, `until ${lastEnd(it)}`) : "") : "");
     else if (it.c === "road" && it.yt) meta = `<span class="mono">${esc(iF(it, "yt"))}</span>` + (it.y > YY ? LZ("（尚未修筑）", " (not yet built)") : it.gone != null && YY >= it.gone ? LZ(`（${yTxt(it.gone, true)} 前后废弃）`, ` (abandoned c. ${yTxt(it.gone, true)})`) : "");
     else if (it.c === "jun") meta = `<span class="mono">${it.y0 > -9000 ? LZ(`${yTxt(it.y0)} 置`, `est. ${yTxt(it.y0)}`) : LZ("京畿", "capital region")}</span>` + LZ(` 郡治 ${esc(it.zhi)}`, ` · seat ${esc(iF(it, "zhi"))}`) + (junLive(it) ? "" : LZ(`（${yTxt(YY)} 尚未设置或不在秦境）`, ` (not yet established in ${yTxt(YY)}, or outside Qin)`));
     else if (it.c === "conc") meta = `<span class="tag st" style="--k:${uVar(it.st)}">${esc(uShort(it.st))}</span><span class="mono">${lnS(it.t0)}${DASH()}${it.t1 >= OPEN ? "" : lnS(it.t1)}</span>` + (lineOn(it, TT) ? "" : LZ("（本期不在）", " (not at this date)"));
@@ -1760,7 +1768,7 @@ __SHELL_JS__
     if (fa === nextBtn && nextBtn.disabled && !prevBtn.disabled) prevBtn.focus(); else if (fa === prevBtn && prevBtn.disabled && !nextBtn.disabled) nextBtn.focus();   // 到头变灰时焦点移到另一个，不丢
     const s = SNAPS[j];
     const [pbC, pbW] = WEB.pbs || ["battle", ["本期战役", "Battles"]];   // 说明下一行列本期哪一类条目（史前卷没有战役，列事件）
-    const bs = ITEMS.filter(it => it.c === pbC && inPeriod(it, j)).sort((a, b) => IT0(a) - IT0(b));
+    const bs = ITEMS.filter(it => it.c === pbC && inPeriod(it, j) && !lastNow(it, j)).sort((a, b) => IT0(a) - IT0(b));   // 存续的不列
     document.getElementById("caption").innerHTML = `<span class="y">${TIME === "t" ? tLong(s.t) : TIME === "qinhan" ? sLab(s) : yTxt(s.y)}${snEra(s) ? " · " + esc(snEra(s)) : ""}</span>${s.era2 ? `<span class="y2">${esc(snEra2(s))}</span>` : ""}${s.jn && WEB.jn ? `<span class="jn">${pick(WEB.jn[s.jn])}</span>` : ""}<b>${esc(snT(s))}</b>${esc(snD(s))}` +
       `<div class="pbs"><span class="pl">${pick(pbW)} <span class="mono">${perText(j)}</span></span>` +
       (bs.length ? bs.map(it => `<button class="chip${pbC === "event" ? " evc" : ""}" data-k="${keyOf("i", it.i)}" aria-pressed="${selected === keyOf("i", it.i)}">${esc(iF(it, "old"))}<i>${TIME === "t" ? tShort(it.t) : TIME === "qinhan" ? esc(iF(it, "yt")) : yTxt(it.y)}</i></button>`).join("")
@@ -1981,8 +1989,8 @@ __SHELL_JS__
     };
     const periodic = (c, id, name) => {
       const list = ITEMS.filter(it => it.c === c && match(keyOf("i", it.i))).sort((a, b) => IT0(a) - IT0(b));
-      const cur = list.filter(it => inPeriod(it, si)), rest = list.filter(it => !inPeriod(it, si));
-      total += group(id, name, LZ(`本期 ${cur.length} · 共 ${list.length}`, `${cur.length} this period · ${list.length} total`), K_OF[c], [...cur, ...rest].map(it => { const k = keyOf("i", it.i), f = info(k, "row"); return rowEl(k, K_OF[c], f.old, f.mod, f.meta, f.note, f.chain || null, !inPeriod(it, si), null, f.zh); }));
+      const cur = list.filter(it => inPeriod(it, si) && !lastNow(it, si)), lst = list.filter(it => lastNow(it, si)), rest = list.filter(it => !inPeriod(it, si));   // 存续的排在本期发生的之后，不算进「本期」
+      total += group(id, name, LZ(`本期 ${cur.length}${lst.length ? ` · 存续 ${lst.length}` : ""} · 共 ${list.length}`, `${cur.length} this period${lst.length ? ` · ${lst.length} extant` : ""} · ${list.length} total`), K_OF[c], [...cur, ...lst, ...rest].map(it => { const k = keyOf("i", it.i), f = info(k, "row"); return rowEl(k, K_OF[c], f.old, f.mod, f.meta, f.note, f.chain || null, !inPeriod(it, si), null, f.zh); }));
     };
     periodic("battle", "battle", LZ("战役", "Battles"));
     periodic("route", "route", pick(WEB.route_group || ["行军路线", "Campaign routes"]));
@@ -2186,7 +2194,8 @@ __SHELL_JS__
     txt("zreset", "复位", "Reset");
     txt("legtitle", "图例", "Legend"); if (!WEB.legsub) txt("legsub", "本时期政权", "States in this period");
     txt("key1", ...(WEB.key1 || ["政权疆界", "State border"])); $("key1").parentNode.hidden = WEB.key1 === false; txt("key2", ...WEB.key2); $("key2").parentNode.hidden = !WEB.key2[0]; if (WEB.key_route) txt("key3", "行军路线", "Campaign route");
-    if (WEB.key1 === false && !WEB.key2[0] && !WEB.key_route) $("key1").closest(".key").hidden = true;   // 三项都不列（史前卷）：整行收起，不留空行
+    $("keylast").hidden = !HAS_LAST; if (HAS_LAST) txt("key4", "此前建成、仍存", "Built earlier, still extant");   // 有存续条目的卷：空心三角
+    if (WEB.key1 === false && !WEB.key2[0] && !WEB.key_route && !HAS_LAST) $("key1").closest(".key").hidden = true;   // 都不列：整行收起，不留空行
     $("legfoot").textContent = LZ(FOOT_ZH, FOOT_EN);
     txt("repotxt", "源码", "Source");
     at($("repo"), "title", "在 GitHub 查看源码（新标签页打开）", "View source on GitHub (opens in a new tab)"); at($("repo"), "aria-label", "在 GitHub 查看源码（新标签页打开）", "View source on GitHub (opens in a new tab)");
