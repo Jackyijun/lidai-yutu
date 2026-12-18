@@ -58,7 +58,7 @@ eras/songyuan/
 ├── README.md              this guide in Chinese
 ├── README.en.md           this guide in English
 ├── content/               ★ historical content (hand-written; most edits happen here)
-│   ├── seeds.txt          805 points (351 prefectures, 295 towns, 159 helper points): historical names, coordinates, modern locations, name changes
+│   ├── seeds.txt          817 points (351 prefectures, 295 towns, 171 helper points): historical names, coordinates, modern locations, name changes
 │   ├── snaps.txt          62 snapshots: which unit and which state each point belongs to in that year
 │   ├── units.py           names and descriptions of 180 states, circuits, khanates and tribes
 │   ├── items.py           capitals, battles, passes, events, peoples
