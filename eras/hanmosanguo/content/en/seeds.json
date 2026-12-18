@@ -90,7 +90,7 @@
   "n": {
    "陈仓": "Chencang"
   },
-  "mod": "east of Chencang District, Baoji, Shaanxi",
+  "mod": "east of Baoji, Shaanxi (north of the Wei)",
   "note": "The western gate of Guanzhong. In winter 228 Hao Zhao held Chencang with a thousand-odd men for more than twenty days, and Zhuge Liang could not take it."
  },
  "雍县": {
@@ -103,14 +103,14 @@
   "n": {
    "临晋": "Linjin"
   },
-  "mod": "east of Dali, Shaanxi",
+  "mod": "southwest of Chaoyi, Dali, Shaanxi",
   "note": "West bank of Pujin Ford. In 211 Cao Cao's army crossed the Yellow River westward at Puban Ford to get behind Ma Chao and Han Sui."
  },
  "夏阳": {
   "n": {
    "夏阳": "Xiayang"
   },
-  "mod": "south of Hancheng, Shaanxi"
+  "mod": "Zhichuan, Hancheng, Shaanxi"
  },
  "蒲坂": {
   "n": {
@@ -136,7 +136,7 @@
   "n": {
    "温县": "Wen County"
   },
-  "mod": "west of Wen County, Henan",
+  "mod": "southwest of Wen County, Henan (Wen city site)",
   "note": "Home town of Sima Yi."
  },
  "朝歌": {
@@ -175,7 +175,7 @@
   "jn": {
    "汝南郡": "Runan Commandery"
   },
-  "mod": "north of Pingyu, Henan",
+  "mod": "north of Pingyu, Henan (Gucheng Village, Sheqiao Town)",
   "note": "A large commandery, second only to Nanyang in population; ancestral home of the Yuan family (Yuan Shao and Yuan Shu were from Ruyang in Runan)."
  },
  "梁国": {
@@ -253,7 +253,7 @@
   "n": {
    "项县": "Xiang County"
   },
-  "mod": "Shenqiu, Henan",
+  "mod": "Huaidian Town, Shenqiu, Henan",
   "note": "In 255 Guanqiu Jian and Wen Qin rose in Huainan and advanced to hold Xiang County."
  },
  "谯": {
@@ -407,7 +407,7 @@
   "n": {
    "任城国": "Rencheng Kingdom"
   },
-  "mod": "Jining, Shandong"
+  "mod": "Luqiao Town, Weishan, Shandong (Rencheng city site)"
  },
  "泰山郡": {
   "n": {
@@ -447,7 +447,7 @@
   "n": {
    "东武阳": "Dongwuyang"
   },
-  "mod": "south of Shen County, Shandong",
+  "mod": "Chaocheng area, Shen County, Shandong",
   "note": "Cao Cao governed from here as Administrator of Dong Commandery in 191."
  },
  "白马": {
@@ -558,7 +558,7 @@
   "jn": {
    "平原郡": "Pingyuan Commandery"
   },
-  "mod": "south of Pingyuan, Shandong",
+  "mod": "southwest of Pingyuan, Shandong",
   "note": "Liu Bei was once Chancellor of Pingyuan (191–194)."
  },
  "乐安国": {
@@ -566,7 +566,7 @@
    "乐安国": "Le'an Kingdom"
   },
   "mod": "southeast of Gaoqing, Shandong",
-  "note": "Seat at Linji."
+  "note": "Seat at Linji; Wei moved it to Gaoyuan (Yuancheng, northeast of Zouping, Shandong)."
  },
  "北海国": {
   "n": {
@@ -580,7 +580,7 @@
    "东莱郡": "Donglai Commandery"
   },
   "mod": "east of Longkou, Shandong",
-  "note": "Seat at Huang County. Taishi Ci was from Huang in Donglai."
+  "note": "Seat at Huang County; Wei moved it to Ye County (Laizhou, Shandong). Taishi Ci was from Huang in Donglai."
  },
  "齐国": {
   "n": {
@@ -689,7 +689,7 @@
   "n": {
    "南乡": "Nanxiang"
   },
-  "mod": "southeast of Xichuan, Henan",
+  "mod": "southwest of Xichuan, Henan",
   "note": "Wei set up Nanxiang Commandery here."
  },
  "上庸": {
@@ -725,7 +725,7 @@
   "n": {
    "秭归": "Zigui"
   },
-  "mod": "Zigui, Hubei"
+  "mod": "Guizhou Town, Zigui, Hubei (old county town)"
  },
  "公安": {
   "n": {
@@ -761,7 +761,7 @@
   "n": {
    "安陆": "Anlu"
   },
-  "mod": "Anlu, Hubei"
+  "mod": "Yunmeng, Hubei (Chuwang City site)"
  },
  "巴丘": {
   "n": {
@@ -926,7 +926,7 @@
   "n": {
    "章安": "Zhang'an"
   },
-  "mod": "northwest of Jiaojiang District, Taizhou, Zhejiang",
+  "mod": "Zhang'an Subdistrict, Jiaojiang District, Taizhou, Zhejiang",
   "note": "Wu split off the eastern part of Kuaiji as Linhai Commandery with its seat at Zhang'an (257). In 230 Sun Quan sent Wei Wen and Zhuge Zhi across the sea in search of Yizhou; they are said to have sailed from around here."
  },
  "东冶": {
@@ -954,7 +954,7 @@
   "n": {
    "庐陵": "Luling"
   },
-  "mod": "Ji'an, Jiangxi",
+  "mod": "southwest of Ji'an, Jiangxi",
   "note": "Sun Ce split Luling Commandery off from Yuzhang."
  },
  "汉中郡": {
@@ -1023,7 +1023,7 @@
    "益州郡": "Yizhou Commandery",
    "建宁郡": "Jianning Commandery"
   },
-  "mod": "east of Jinning District, Kunming, Yunnan",
+  "mod": "east of Jinning District, Kunming, Yunnan (Hebosuo site)",
   "note": "Seat at Dianchi. In 223 Yong Kai, of a powerful local clan, killed the Administrator and went over to Wu; after pacifying it Zhuge Liang renamed it Jianning Commandery and moved the seat to Wei County."
  },
  "永昌郡": {
@@ -1160,7 +1160,7 @@
   "n": {
    "安定郡": "Anding Commandery"
   },
-  "mod": "south of Zhenyuan, Gansu",
+  "mod": "southeast of Zhenyuan, Gansu",
   "note": "Seat at Linjing."
  },
  "北地郡": {
@@ -1247,7 +1247,7 @@
    "上党郡": "Shangdang Commandery"
   },
   "mod": "west of Zhangzi, Shanxi",
-  "note": "Seat at Zhangzi."
+  "note": "Seat at Zhangzi; in the late Han and under Wei it was at Huguan, and under Jin at Lu County (northeast of Lucheng, Shanxi)."
  },
  "太原郡": {
   "n": {
@@ -1290,7 +1290,7 @@
   "n": {
    "定襄郡": "Dingxiang Commandery"
   },
-  "mod": "southeast of Youyu, Shanxi",
+  "mod": "Youwei, Youyu, Shanxi",
   "note": "Seat at Shanwu."
  },
  "雁门郡": {
@@ -1298,7 +1298,7 @@
    "雁门郡": "Yanmen Commandery"
   },
   "mod": "southeast of Shuocheng District, Shuozhou, Shanxi",
-  "note": "Seat at Yinguan. Zhang Liao was from Mayi in Yanmen."
+  "note": "Seat at Yinguan; Wei moved it to Guangwu (southwest of Dai County, Shanxi). Zhang Liao was from Mayi in Yanmen."
  },
  "朔方郡": {
   "n": {
@@ -1345,7 +1345,7 @@
    "代郡": "Dai Commandery"
   },
   "mod": "southwest of Yanggao, Shanxi",
-  "note": "Seat at Gaoliu."
+  "note": "Seat at Gaoliu; Wei moved it back to Dai (Daiwangcheng, northeast of Yu County, Hebei)."
  },
  "上谷郡": {
   "n": {

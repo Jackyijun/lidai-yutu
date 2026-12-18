@@ -54,7 +54,7 @@ eras/liangjin-nanbeichao/
 ├── README.md           description (Chinese)
 ├── README.en.md        description (English), matching README.md section by section
 ├── content/            historical data (hand-written)
-│   ├── seeds.py        560 allegiance points: 193 commandery/county seats and 133 towns (shown), 234 helper points used only for partitioning; with modern locations and name histories
+│   ├── seeds.py        565 allegiance points: 193 commandery/county seats and 133 towns (shown), 239 helper points used only for partitioning; with modern locations and name histories
 │   ├── groups.py       point groups (#关中 Guanzhong, #河西 Hexi, #淮南 Huainan …) used when writing snapshots
 │   ├── units.py        186 units: 101 states, 44 regional commands, 41 tribes; names, notes
 │   ├── snaps.py        how snapshots are written, and their collection; the snapshots themselves are in the four files below
@@ -94,7 +94,7 @@ eras/liangjin-nanbeichao/
 
 1. **Grid**: the projected plane is cut into equal cells about 6.4 km across, built only inside the map's outer edge (about 1676 × 1281 cells). Sea and lakes larger than 0.15 square degrees are impassable.
 2. **Cost**: 1 on the flat, plus ETOPO20 slope and plateau altitude; mountain ridgelines burn in Gaussian bands of high cost (peak +8 for main ranges, +3.5 for minor ones) — this map adds the Hindu Kush, Caucasus, Taurus, Zagros, Alborz and Vindhya; the Yangtze, Yellow River, Huai and Han, the Oxus, the Jaxartes and the Euphrates add extra cost (the Huai weighs more than in the Sui–Tang map, since it was long the border between north and south); finally the cost is multiplied by ±38% multi-scale smoothed noise.
-3. **Partition**: one 16-neighbor (knight's-move) multi-source Dijkstra from all 560 points assigns every cell to the point nearest in cost distance, giving each point its "sphere" — computed once.
+3. **Partition**: one 16-neighbor (knight's-move) multi-source Dijkstra from all 565 points assigns every cell to the point nearest in cost distance, giving each point its "sphere" — computed once.
 4. **Outer edge**: hand-drawn in `content/frontier.py`. East and north as in the Sui–Tang map; west to the Aegean, taking in Eastern Roman Asia Minor, Syria and Egypt, the whole Sasanian realm, the Caucasus and the Arabian Peninsula, and the steppe north of the Black Sea and the Caspian; south to Simhala, the Malay Peninsula, Sumatra and Java.
 5. **Tracing and polygons**: boundaries are traced where the smoothed values of two neighboring classes are equal, once for the whole map and shared by both sides, then given three rounds of Laplacian smoothing and a smooth displacement field, and finally simplified together with GEOS `coverage_simplify`. Neighboring spheres share the same edge, with no gaps or overlaps.
 6. **Merging per snapshot**: each snapshot changes the allegiance of the one before (`own` overrides, `move` reassigns wholesale); `compile_data.py` merges the spheres into the territory of units (states, regional commands, tribes) and of states; labels go at the pole of inaccessibility of the largest landmass; geometry unchanged between snapshots is stored only once (`GEO.pool`).

@@ -173,7 +173,7 @@
   }
  },
  "泽州": {
-  "mod": "Jincheng, Shanxi",
+  "mod": "Gaodu, Zezhou County, Jincheng, Shanxi",
   "n": {
    "高都": "Gaodu",
    "建州": "Jianzhou"
@@ -212,6 +212,7 @@
   "mod": "Puzhou, Yongji, Shanxi",
   "n": {
    "蒲坂": "Puban",
+   "蒲坂（河东）": "Puban (Hedong)",
    "蒲州": "Puzhou"
   }
  },
@@ -230,7 +231,7 @@
   }
  },
  "怀戎": {
-  "mod": "old town of Huailai, Hebei",
+  "mod": "southeast of Huailai, Hebei (Juyang city site)",
   "n": {
    "沮阳（上谷）": "Juyang (Shanggu)",
    "燕州": "Yanzhou"
@@ -339,7 +340,7 @@
   }
  },
  "博州": {
-  "mod": "Liaocheng, Shandong",
+  "mod": "northwest of Liaocheng, Shandong",
   "n": {
    "聊城": "Liaocheng",
    "博州": "Bozhou",
@@ -347,7 +348,7 @@
   }
  },
  "德州": {
-  "mod": "south of Pingyuan, Shandong",
+  "mod": "southwest of Pingyuan, Shandong",
   "n": {
    "平原": "Pingyuan",
    "德州": "Dezhou",
@@ -355,7 +356,7 @@
   }
  },
  "棣州": {
-  "mod": "southeast of Huimin, Shandong",
+  "mod": "east of Huimin, Shandong (Sangluoshu)",
   "n": {
    "厌次（乐陵）": "Yanci (Leling)",
    "棣州": "Dizhou",
@@ -442,7 +443,7 @@
   }
  },
  "滑州": {
-  "mod": "east of Hua County, Henan",
+  "mod": "Chengguan, Hua County, Henan",
   "n": {
    "滑台": "Huatai",
    "东郡": "Dong Commandery"
@@ -530,7 +531,7 @@
   }
  },
  "泗州": {
-  "mod": "Suqian, Jiangsu",
+  "mod": "southeast of Suqian, Jiangsu",
   "n": {
    "宿预": "Suyu",
    "泗州": "Sizhou"
@@ -582,7 +583,7 @@
   }
  },
  "牟平": {
-  "mod": "Muping, Yantai, Shandong",
+  "mod": "northwest of Fushan District, Yantai, Shandong (Guxian)",
   "n": {
    "牟平": "Muping",
    "牟平县": "Muping County"
@@ -665,7 +666,7 @@
   }
  },
  "濠州": {
-  "mod": "Linhuai, Fengyang, Anhui",
+  "mod": "Linhuaiguan, Fengyang, Anhui (Haozhou city site)",
   "n": {
    "钟离": "Zhongli",
    "濠州": "Haozhou",
@@ -675,8 +676,7 @@
  "光州": {
   "mod": "Huangchuan, Henan",
   "n": {
-   "弋阳": "Yiyang",
-   "光州": "Guangzhou"
+   "弋阳": "Yiyang"
   }
  },
  "申州": {
@@ -694,18 +694,16 @@
   }
  },
  "蕲州": {
-  "mod": "Qichun, Hubei",
+  "mod": "northwest of Qizhou Town, Qichun, Hubei (Han–Jin Qichun city site; location uncertain)",
   "n": {
-   "蕲春": "Qichun",
-   "蕲州": "Qizhou"
+   "蕲春": "Qichun"
   }
  },
  "黄州": {
   "mod": "Huanggang, Hubei",
   "n": {
    "西阳": "Xiyang",
-   "黄州": "Huangzhou",
-   "衡州": "Hengzhou"
+   "黄州": "Huangzhou"
   }
  },
  "安州": {
@@ -744,7 +742,7 @@
   }
  },
  "复州": {
-  "mod": "Tianmen, Hubei",
+  "mod": "southwest of Qianjiang, Hubei",
   "n": {
    "竟陵": "Jingling",
    "复州": "Fuzhou",
@@ -866,7 +864,7 @@
   }
  },
  "资州": {
-  "mod": "Zizhong, Sichuan",
+  "mod": "Ziyang, Sichuan",
   "n": {
    "资中": "Zizhong",
    "资州": "Zizhou"
@@ -894,9 +892,9 @@
   }
  },
  "雅州": {
-  "mod": "Ya'an, Sichuan",
+  "mod": "Lushan, Sichuan",
   "n": {
-   "严道（汉嘉）": "Yandao (Hanjia)",
+   "汉嘉": "Hanjia",
    "雅州": "Yazhou",
    "蒙山郡": "Mengshan Commandery"
   }
@@ -1241,14 +1239,14 @@
   }
  },
  "高州": {
-  "mod": "Gaozhou, Guangdong",
+  "mod": "west of Yangjiang, Guangdong (Baisha)",
   "n": {
    "高凉": "Gaoliang",
    "高州": "Gaozhou"
   }
  },
  "雷州": {
-  "mod": "Leizhou, Guangdong",
+  "mod": "south of Xuwen, Guangdong",
   "n": {
    "徐闻": "Xuwen",
    "南合州": "Nanhe Zhou"
@@ -1284,7 +1282,7 @@
   }
  },
  "廉州": {
-  "mod": "Hepu, Guangxi",
+  "mod": "Jiuzhou, Pubei, Guangxi",
   "n": {
    "合浦": "Hepu",
    "越州": "Yuezhou"
@@ -1604,7 +1602,7 @@
   }
  },
  "姚州": {
-  "mod": "Yao'an, Yunnan",
+  "mod": "northwest of Yao'an, Yunnan",
   "n": {
    "弄栋": "Nongdong",
    "弄栋川": "Nongdongchuan"
@@ -1942,7 +1940,7 @@
   }
  },
  "代": {
-  "mod": "northeast of Yu County, Hebei",
+  "mod": "northeast of Yu County, Hebei (Daiwangcheng)",
   "n": {
    "代（代郡）": "Dai (Dai Commandery)"
   }
@@ -1950,7 +1948,8 @@
  "安邑": {
   "mod": "Yuwang City, Xia County, Shanxi",
   "n": {
-   "安邑（河东）": "Anyi (Hedong)"
+   "安邑（河东）": "Anyi (Hedong)",
+   "安邑": "Anyi"
   }
  },
  "长子": {

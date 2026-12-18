@@ -70,9 +70,24 @@ for f in json.load(open(G / 'ne_10m_lakes_historic.geojson', encoding='utf-8'))[
             lakes.append({'r': [(round(x, 2), round(y, 2)) for x, y in q.exterior.coords], 'ne': 'Aral historic'})
 
 # ---------- 河流 ----------
+# 2026-12 谭图审核改正第一批：唐宋卷底图快照里几处河道拐点随城址改正移动，与唐宋、宋元两卷手绘河道一致：
+# 黄河经滑台（今滑县城关镇）以北、黎阳以南；淮河经泗州城（临淮）与盱眙之间；通济渠在泗州城下入淮；永济渠经魏州城
+VFIX = {('rivers', 43): {(114.7, 35.55): [(114.55, 35.6), (114.75, 35.63)]},
+        ('rivers', 32): {(118.55, 33.15): [(118.5, 33.02)]},
+        ('canals', 116): {(118.55, 33.15): [(118.48, 33.03)]},
+        ('canals', 117): {(115.28, 36.28): [(115.21, 36.3)]}}
+def vfix(kind, it, pts):
+    f = VFIX.get((kind, it))
+    if not f:
+        return pts
+    out = []
+    for q in pts:
+        out += f.get(q, [q])
+    return out
+
 rivers = []
 for r in ts['rivers']:
-    rivers.append({'p': [(round(x, 2), round(y, 2)) for x, y in dec(r['p'])], 'k': r['k'], 'ts_it': r.get('it')})
+    rivers.append({'p': vfix('rivers', r.get('it'), [(round(x, 2), round(y, 2)) for x, y in dec(r['p'])]), 'k': r['k'], 'ts_it': r.get('it')})
 NEW_RIV = {  # NE 名称 → (等级, 键)
     'Amu  Darya': ('major', 'amu'), 'Panj': ('minor', 'amu'), 'Syr  Darya': ('major', 'syr'), 'Naryn': ('minor', 'syr'),
     'Zarafshon': ('minor', 'zer'), 'Harirud': ('faint', 'hari'), 'Helmand': ('minor', 'helm'), 'Indus': ('minor', 'indus'),
@@ -116,7 +131,7 @@ for key, (lx, ly) in TAG.items():
     best['key'] = key
 
 # ---------- 运河、荒漠 ----------
-canals = [{'p': [(round(x, 2), round(y, 2)) for x, y in dec(c['p'])], 'ts_it': c['it']} for c in ts['canals']]
+canals = [{'p': vfix('canals', c['it'], [(round(x, 2), round(y, 2)) for x, y in dec(c['p'])]), 'ts_it': c['it']} for c in ts['canals']]
 deserts = [{'r': [(round(x, 2), round(y, 2)) for x, y in dec(d['r'])], 'ts_it': d['it']} for d in ts['deserts']]
 reg = json.load(open(G / 'ne_10m_geography_regions_polys.geojson', encoding='utf-8'))['features']
 for f in reg:

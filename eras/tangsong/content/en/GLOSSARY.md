@@ -55,7 +55,7 @@
 | 契丹 | Khitan | 作政权名用于胜负、标题（Khitan defeated Balhae）；947 年后的当年别名作 Liao |
 | 渤海 | Balhae | 渤海的府州用拼音（同宋元）；渤海人名用新罗马字（大諲譔 Dae Inseon） |
 | 新罗、后百济、泰封、高丽 | Silla、Later Baekje、Taebong、Goryeo | 州名用新罗马字（汉州 Hanju、武珍州 Mujinju），与中国州名同字的也一样（广州、光州都作 Gwangju），不套用中国州名的拼音；郡作 -gun（永丰郡 Yeongpung-gun、铁城郡 Cheolseong-gun）；京、都照读音（东原京 Dongwongyeong、皇都 Hwangdo、西都 Seodo）；都护府作新罗马字 + Protectorate（高丽安南都护府 Annam Protectorate，与唐的安南 Annan 有意区别） |
-| 越南 | 越南读音，保留声调符号 | 州名同宋元（交州 Giao Châu、爱州 Ái Châu）；人名 Ngô Quyền、Khúc Hạo；唐的建置名用拼音（安南 Annan、静海 Jinghai）；今地里有英文通行名的大城市不加声调（Hanoi、Haiphong、Da Nang），其余保留（Ninh Bình、Quảng Nam）；「X州Y县」县名用拼音、州名用越南字（驩州怀驩县 Huaihuan County, Hoan Châu） |
+| 越南 | 越南读音，保留声调符号 | 州名同宋元（交州 Giao Châu、爱州 Ái Châu）；人名 Ngô Quyền、Khúc Hạo；唐的建置名用拼音（安南 Annan、静海 Jinghai）；今地里有英文通行名的大城市不加声调（Hanoi、Haiphong、Da Nang），其余保留（Ninh Bình、Quảng Nam）；「X州Y县」县名用拼音、州名用越南字（驩州怀驩县 Huaihuan County, Hoan Châu）；州治在今中国境内的作拼音（唐陆州治乌雷、罗浮，作 Luzhou；宋元以后李朝陆州在今越南广宁，作 Lục Châu，见全局表 `[glossary] by_era`；2026-12 谭图审核改正第三批） |
 | 环王、文单 | Huanwang (Champa)、Wendan (Land Chenla) | 唐人自起的国名照拼音，括注通行名 |
 | 安史之乱 | An Lushan Rebellion | 通行写法；燕（安史）作 Yan (An Lushan and Shi Siming) |
 

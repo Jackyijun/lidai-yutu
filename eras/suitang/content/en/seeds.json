@@ -226,7 +226,7 @@
   }
  },
  "岚州": {
-  "mod": "Lan County, Shanxi",
+  "mod": "Lancheng, north of Lan County, Shanxi",
   "n": {
    "岚州": "Lanzhou",
    "楼烦郡岚城县": "Lancheng County, Loufan Commandery",
@@ -410,7 +410,7 @@
   }
  },
  "怀戎": {
-  "mod": "old town of Huailai, Hebei",
+  "mod": "Huailai, Hebei",
   "n": {
    "怀戎": "Huairong",
    "怀戎县": "Huairong County",
@@ -552,7 +552,7 @@
   }
  },
  "魏县": {
-  "mod": "old town of Wei County, Hebei",
+  "mod": "southwest of Daming, Hebei (Wei County city site)",
   "n": {
    "魏县": "Wei County"
   }
@@ -565,7 +565,7 @@
   }
  },
  "博州": {
-  "mod": "Liaocheng, Shandong",
+  "mod": "northeast of Liaocheng, Shandong",
   "n": {
    "博州": "Bozhou",
    "武阳郡聊城县": "Liaocheng County, Wuyang Commandery",
@@ -684,7 +684,7 @@
   }
  },
  "滑州": {
-  "mod": "east of Hua County, Henan",
+  "mod": "Chengguan, Hua County, Henan",
   "n": {
    "滑州": "Huazhou",
    "东郡": "Dong Commandery",
@@ -791,7 +791,7 @@
   }
  },
  "泗州": {
-  "mod": "Suqian, Jiangsu",
+  "mod": "southeast of Suqian, Jiangsu",
   "n": {
    "泗州": "Sizhou",
    "下邳郡": "Xiapi Commandery",
@@ -948,7 +948,7 @@
   }
  },
  "濠州": {
-  "mod": "Linhuai, Fengyang, Anhui",
+  "mod": "Linhuaiguan, Fengyang, Anhui (Haozhou city site)",
   "n": {
    "濠州": "Haozhou",
    "钟离郡": "Zhongli Commandery",
@@ -982,14 +982,14 @@
   }
  },
  "蕲州": {
-  "mod": "Qichun, Hubei",
+  "mod": "northwest of Qichun, Hubei (Luozhou City site)",
   "n": {
    "蕲州": "Qizhou",
    "蕲春郡": "Qichun Commandery"
   }
  },
  "黄州": {
-  "mod": "Huanggang, Hubei",
+  "mod": "Xinzhou District, Wuhan, Hubei",
   "n": {
    "黄州": "Huangzhou",
    "永安郡": "Yong'an Commandery",
@@ -1444,7 +1444,7 @@
   }
  },
  "思州": {
-  "mod": "Wuchuan, Guizhou",
+  "mod": "Yanhe (east bank of the Wu River), Guizhou",
   "n": {
    "思州": "Sizhou",
    "务川县": "Wuchuan County",
@@ -1691,7 +1691,7 @@
   }
  },
  "道州": {
-  "mod": "Dao County, Hunan",
+  "mod": "west of Dao County, Hunan (Yingdao city site)",
   "n": {
    "道州": "Daozhou",
    "营州": "Yingzhou",
@@ -1806,7 +1806,7 @@
   }
  },
  "泷州": {
-  "mod": "Luoding, Guangdong",
+  "mod": "Luojing, Luoding, Guangdong",
   "n": {
    "泷州": "Shuangzhou",
    "永熙郡": "Yongxi Commandery",
@@ -1814,14 +1814,14 @@
   }
  },
  "高州": {
-  "mod": "Gaozhou, Guangdong",
+  "mod": "northeast of Gaozhou, Guangdong (Liangde city site)",
   "n": {
    "高州": "Gaozhou",
    "高凉郡": "Gaoliang Commandery"
   }
  },
  "罗州": {
-  "mod": "Lianjiang, Guangdong",
+  "mod": "northeast of Lianjiang, Guangdong (Hedi Reservoir)",
   "n": {
    "罗州": "Luozhou",
    "合浦郡石城县": "Shicheng County, Hepu Commandery",
@@ -1924,7 +1924,7 @@
   }
  },
  "廉州": {
-  "mod": "Hepu, Guangxi",
+  "mod": "Jiuzhou, Pubei, Guangxi",
   "n": {
    "廉州": "Lianzhou",
    "禄州": "Luzhou",
@@ -2059,7 +2059,7 @@
   }
  },
  "成州": {
-  "mod": "Cheng County, Gansu",
+  "mod": "northwest of Xihe, Gansu (Shanglu)",
   "n": {
    "成州": "Chengzhou",
    "汉阳郡": "Hanyang Commandery",
@@ -2137,7 +2137,7 @@
   }
  },
  "廓州": {
-  "mod": "around Guide, Qinghai",
+  "mod": "Qunke, Hualong, Qinghai",
   "n": {
    "廓州": "Kuozhou",
    "浇河郡": "Jiaohe Commandery",
@@ -2779,7 +2779,7 @@
    "黎州": "Lizhou",
    "洪源郡": "Hongyuan Commandery"
   },
-  "mod": "Hanyuan, Sichuan"
+  "mod": "Qingxi, Hanyuan, Sichuan"
  },
  "维州": {
   "n": {
@@ -2858,7 +2858,7 @@
    "泗州": "Sizhou",
    "临淮郡": "Linhuai Commandery"
   },
-  "mod": "opposite Xuyi, Jiangsu (now under Hongze Lake)"
+  "mod": "north bank of the Huai opposite Xuyi, Jiangsu (Sizhou city site)"
  },
  "宿州": {
   "n": {
@@ -3397,7 +3397,7 @@
    "蛮洞": "tribal settlements",
    "横山郡": "Hengshan Commandery"
   },
-  "mod": "around Baise, Guangxi"
+  "mod": "Jiuzhou, southeast of Tianyang, Guangxi"
  },
  "万安": {
   "mod": "Lingshui–Wanning, Hainan",
@@ -3409,11 +3409,10 @@
   }
  },
  "陆州": {
-  "mod": "Quảng Ninh, Vietnam",
+  "mod": "southeast of Qinnan District, Qinzhou, Guangxi (Wulei)",
   "n": {
-   "陆州": "Lục Châu",
-   "玉山县": "Yushan County",
-   "钦州玉山县": "Yushan County, Qinzhou",
+   "陆州": "Luzhou",
+   "钦州乌雷县": "Wulei County, Qinzhou",
    "玉山郡": "Yushan Commandery"
   }
  },
@@ -3524,6 +3523,28 @@
   "mod": "Ejin Banner, Inner Mongolia",
   "n": {
    "居延": "Juyan"
+  }
+ },
+ "黄州·黄冈": {
+  "mod": "Huangzhou District, Huanggang, Hubei",
+  "n": {
+   "黄州": "Huangzhou"
+  }
+ },
+ "澶州·濮阳": {
+  "mod": "Puyang, Henan",
+  "n": {
+   "澶州": "Chanzhou"
+  }
+ },
+ "光山": {
+  "mod": "Guangshan, Henan",
+  "n": {
+   "光山": "Guangshan",
+   "光州": "Guangzhou",
+   "弋阳郡": "Yiyang Commandery",
+   "光州光山县": "Guangshan County, Guangzhou",
+   "弋阳郡光山县": "Guangshan County, Yiyang Commandery"
   }
  }
 }

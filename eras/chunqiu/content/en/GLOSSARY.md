@@ -5,7 +5,7 @@
 ## 一、拼音
 
 - 汉语拼音，不标声调；音节界限有歧义时加撇号：Xi'an、Chang'an。
-- 多音字按地名旧读：乾时 Ganshi、乾溪 Ganxi、大原 Taiyuan（大读太）、不羹 Bulang、费 Bi、须句 Xuqu、华不注 Huafuzhu、栎 Li（郑之栎邑）、叶 She、六 Lu、番 Po、召陵 Shaoling、城父 Chengfu、句吴 Gouwu、会稽 Kuaiji、令支 Lingzhi、蓼 Liao、鄢 Yan、郪 Qi、繻葛 Xuge、鞌 An、邲 Bi、檇李 Zuili、柏举 Baiju、虢 Guo、郐 Kuai、鄫 Zeng、郯 Tan、莒 Ju、邾 Zhu。
+- 多音字按地名旧读：乾时 Ganshi、乾溪 Ganxi、大原 Taiyuan（大读太）、不羹 Bulang、费 Bi、须句 Xuqu、华不注 Huafuzhu、栎 Li（郑之栎邑）、叶 She、六 Lu、番 Po、召陵 Shaoling、城父 Chengfu、句吴 Gouwu、会稽 Kuaiji、令支 Lingzhi、蓼 Liao、鄢 Yan、郪 Qi、繻葛 Xuge、鞌 An、邲 Bi、檇李 Zuili、柏举 Baiju、虢 Guo、郐 Kuai、鄫 Zeng、郯 Tan、莒 Ju、邾 Zhu、解 Xie（解梁 Xieliang、解梁城 Xieliangcheng）。
 - 晋邑中牟（在今鹤壁一带）作 Zhongmou，英文著作多这样写。它与今河南中牟县不是一地；今县读 Zhongmu（汉末、民国卷的今地用），两者不要统一。
 - 人名多音字：管仲 Guan Zhong、伍员 Wu Yun（伍子胥 Wu Zixu）、子产 Zichan、叔向 Shuxiang、先轸 Xian Zhen、郤克 Xi Ke、栾书 Luan Shu。
 
@@ -29,7 +29,7 @@
 与战国图体例相同：通名 Pass / Ford / Mount / Mountains / River / Marsh / Canal；今地由小到大逗号分隔；君主“谥号 + 爵 + of + 国”（Duke Huan of Qi、King Zhuang of Chu、Viscount Jian of Zhao）；战役 Battle of X，胜负 A defeated B，主将 A vs. B；公元前写 BC 放在最后。
 
 春秋特有：
-- 故城、遗址：… ruins（Han–Wei Luoyang ruins、Zhu state ruins）；故绛 Old Jiang。
+- 故城、遗址：… ruins（Han–Wei Luoyang ruins、Zhu state ruins）；「某故城」「某县故城」作 X city ruins（Jimo city ruins），「某国故城」作 X state ruins（Xue state ruins），「某城遗址」照遗址名连写（Haocheng ruins），「旧县城」作 old county town；名称里的「城」连写（解梁城 Xieliangcheng）（2026-12 谭图审核改正第二批）；故绛 Old Jiang。
 - 之役、之战一律作 Battle of X（王官之役 Battle of Wangguan）；泽作 Marsh（笠泽之战 Battle of Li Marsh）；津作地名时照音（津之战 Battle of Jin），作渡口时作 Ford（茅津 Maojin Ford）。
 - 氏（部族）作 lineage：潞氏 Lu lineage、皋落氏 Gaoluo lineage。
 - 通行英文名优先：三家分晋 Partition of Jin，田氏代齐 Usurpation of Qi by Tian，弭兵之会 Assembly to end war，假道灭虢 Borrowing a road to conquer Guo，卧薪尝胆 Sleeping on brushwood and tasting gall，初税亩 First land tax by area (chushuimu)。

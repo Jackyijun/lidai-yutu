@@ -62,7 +62,7 @@ eras/chunqiu/
 ├── engine.json            territories at each node computed by the unified territory engine (checked in; recomputed by python run.py chunqiu in the monorepo)
 ├── README.md · README.en.md   Chinese · English documentation
 ├── content/               ★ historical content (hand-written; this is what you edit)
-│   ├── seeds.txt          491 ownership points: name, coordinates, which state held it when
+│   ├── seeds.txt          492 ownership points: name, coordinates, which state held it when
 │   │                      (shared with the Warring States volume; each keeps an identical copy)
 │   ├── links.txt          which ownership point each place entry (capital, city, pass, battle…) falls under; its ownership history follows from that (frozen)
 │   ├── features.py        state profiles, tribal peoples and aliases; 46 time nodes and their

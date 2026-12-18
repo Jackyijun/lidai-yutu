@@ -744,7 +744,7 @@
   }
  },
  "黎州": {
-  "mod": "Hanyuan, Sichuan",
+  "mod": "Qingxi, Hanyuan, Sichuan",
   "n": {
    "黎州": "Lizhou"
   }
@@ -1010,7 +1010,7 @@
   }
  },
  "蕲州": {
-  "mod": "Qichun, Hubei",
+  "mod": "Qizhou, Qichun, Hubei",
   "n": {
    "蕲州": "Qizhou"
   }
@@ -1133,7 +1133,7 @@
   }
  },
  "滑州": {
-  "mod": "east of Hua County, Henan",
+  "mod": "Chengguan, Hua County, Henan",
   "n": {
    "滑州": "Huazhou",
    "开封府白马县": "Baima County, Kaifeng Fu"
@@ -1263,7 +1263,7 @@
   }
  },
  "泗州": {
-  "mod": "opposite Xuyi, Jiangsu (now under Hongze Lake)",
+  "mod": "north bank of the Huai opposite Xuyi, Jiangsu (Sizhou city site)",
   "n": {
    "泗州": "Sizhou"
   }
@@ -1280,7 +1280,7 @@
   }
  },
  "濠州": {
-  "mod": "Linhuai, Fengyang, Anhui",
+  "mod": "Linhuaiguan, Fengyang, Anhui (Haozhou city site)",
   "n": {
    "濠州": "Haozhou",
    "临濠府": "Linhao Fu"
@@ -1319,7 +1319,7 @@
   }
  },
  "滨州": {
-  "mod": "Binzhou, Shandong",
+  "mod": "Bincheng District, Binzhou, Shandong",
   "n": {
    "滨州": "Binzhou"
   }
@@ -1525,7 +1525,7 @@
   }
  },
  "莫州": {
-  "mod": "Maozhou Town, Renqiu, Hebei",
+  "mod": "Renqiu, Hebei",
   "n": {
    "莫州": "Mozhou"
   }
@@ -1761,7 +1761,7 @@
   }
  },
  "岚州": {
-  "mod": "Lan County, Shanxi",
+  "mod": "Lancheng, north of Lan County, Shanxi",
   "n": {
    "岚州": "Lanzhou",
    "管州地": "part of Guanzhou"
@@ -1935,7 +1935,7 @@
   }
  },
  "镇西城": {
-  "mod": "Yingjiang, Yunnan",
+  "mod": "Jiucheng, Yingjiang, Yunnan",
   "n": {
    "镇西城": "Zhenxi City",
    "金齿": "Jinchi",
@@ -2101,7 +2101,7 @@
   }
  },
  "高州": {
-  "mod": "Gaozhou, Guangdong",
+  "mod": "northeast of Gaozhou, Guangdong (Dianbai city site)",
   "n": {
    "高州": "Gaozhou",
    "窦州": "Douzhou"
@@ -2123,7 +2123,7 @@
   }
  },
  "泷州": {
-  "mod": "Luoding, Guangdong",
+  "mod": "Luojing, Luoding, Guangdong",
   "n": {
    "泷州": "Shuangzhou",
    "康州泷水县": "Shuangshui County, Kangzhou",
@@ -2325,7 +2325,7 @@
   }
  },
  "田州": {
-  "mod": "around Baise, Guangxi (loose-rein prefecture)",
+  "mod": "Jiuzhou, southeast of Tianyang, Guangxi",
   "n": {
    "田州": "Tianzhou",
    "田州（羁縻）": "Tianzhou (loose-rein)"
@@ -4383,6 +4383,13 @@
   "n": {
    "韩州": "Hanzhou",
    "韩州柳河县": "Liuhe County, Hanzhou"
+  }
+ },
+ "蕲州·罗州城": {
+  "mod": "northwest of Qichun, Hubei (Luozhou City site)",
+  "n": {
+   "蕲州": "Qizhou",
+   "蕲州故城": "Old city of Qizhou"
   }
  }
 }

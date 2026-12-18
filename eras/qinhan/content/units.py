@@ -154,8 +154,8 @@ _P = [
      "Northern-route states (Kucha and Karasahr)", "Kucha, Gumo, Wensu, Weitou, Karasahr and Yuli on the northern rim of the Tarim Basin. Jian, king of Kucha, had been set up by the Xiongnu and, 'relying on the barbarians' power, held the northern route'; in 75 Karasahr and Kucha attacked and killed the Protector-General Chen Mu. Kucha, Gumo and Wensu submitted to Ban Chao in 91, and in 94 Ban Chao beheaded Guang, king of Karasahr, and the northern route was finally pacified. The map draws them separately in 74, 76 and 89, as subject to the Northern Xiongnu; in other years they are part of the States of the Western Regions."),
     ("班超", "班超所据诸国", "tribe", "班超经营西域时据为根本的南道诸国。73 年班超以三十六人使鄯善、于阗，皆降；74 年至疏勒，执龟兹所立的疏勒王兜题，立故王兄子忠。76 年罢都护，班超奉诏东归，于阗王侯抱马脚号泣，超遂还疏勒，与疏勒、于阗坚守，以其兵攻姑墨（78）、破莎车（87），91 年为西域都护。图上 73、76、89 年单独画出，画作内属于汉（斜线）。",
      "States held by Ban Chao", "The southern-route states that were Ban Chao's base in the Western Regions. In 73 he went with thirty-six men to Shanshan and Khotan, and both submitted; in 74 he reached Kashgar, seized Douti, the king Kucha had imposed there, and set up Zhong, a nephew of the former king. When the Protectorate was abandoned in 76 Ban Chao was ordered home, but at Khotan the king and nobles clung weeping to his horse's legs, and he went back to Kashgar and held on there and in Khotan, using their troops against Gumo (78) and Yarkand (87); in 91 he became Protector-General. The map draws them separately in 73, 76 and 89, as submitting to Han (hatched)."),
-    ("羌", "羌", "tribe", "河湟与青海一带的部族，种落繁多，先零、烧当最强。汉置护羌校尉，屡有反叛；东汉 107—118、140—145、159—169 年羌乱迭起，凉州残破。",
-     "Qiang tribes", "Peoples of the Yellow River and Huangshui valleys (Hehuang) and Qinghai, divided into many tribes of which the Xianlian and Shaodang were the strongest. Han appointed a Protector of the Qiang, but revolts were frequent; under the Eastern Han the Qiang wars of 107–118, 140–145 and 159–169 left Liang Province in ruins."),
+    ("羌", "羌", "tribe", "河湟与青海一带的部族，种落繁多，先零、烧当最强。汉置护羌校尉，屡有反叛；东汉 107—118、140—145、159—169 年羌乱迭起，凉州残破；北地郡 111—129 年与 141 年以后内徙冯翊，富平一带（宁夏平原）亦为羌胡所居。",
+     "Qiang tribes", "Peoples of the Yellow River and Huangshui valleys (Hehuang) and Qinghai, divided into many tribes of which the Xianlian and Shaodang were the strongest. Han appointed a Protector of the Qiang, but revolts were frequent; under the Eastern Han the Qiang wars of 107–118, 140–145 and 159–169 left Liang Province in ruins. While Beidi commandery was moved into Pingyi (111–129 and from 141), the Fuping area on the Ningxia plain was also held by Qiang and Hu."),
     # ---------------- 南方 ----------------
     ("南越", "南越", "state", "秦南海尉赵佗，秦亡后绝道自守，击并桂林、象郡，前204 年自立为南越武王，都番禺；前196 年受汉封，吕后时称帝，又攻并瓯雒。前112 年丞相吕嘉反汉，次年汉灭南越，置九郡。",
      "Nanyue", "Zhao Tuo, the Qin commandant of Nanhai, cut the roads after Qin fell and annexed Guilin and Xiang commanderies, making himself King Wu of Nanyue in 204 BC with his capital at Panyu. He accepted a Han title in 196 BC, proclaimed himself emperor under Empress Lü and annexed Âu Lạc. In 112 BC the chancellor Lü Jia rebelled against Han, and the next year Han destroyed Nanyue and set up nine commanderies."),
@@ -226,6 +226,10 @@ def units():
 
 # 郡的说明（得名、建郡年代）：接在「治某」之后。(中文, 英文)
 JUN_NOTE = {
+    # 2026-12 谭图审核改正第四批：北地郡单位从西汉用到 184 年，「治某」写的是西汉的马领，东汉的治所与内徙补在这里
+    "北地郡": ("东汉治富平；永初五年（111）徙池阳，永建四年（129）复归，永和六年（141）徙冯翊，富平一带弃为羌地。",
+            "Under the Eastern Han the seat was at Fuping; the commandery was moved to Chiyang in 111, returned in 129 and was moved into Pingyi "
+            "in 141, leaving the Fuping area to the Qiang."),
     "朔方郡": ("前127 年卫青收河南地后，用主父偃之议置，募民十万口徙之，筑朔方城。郡名取《诗·小雅·出车》「天子命我，城彼朔方」。",
             "Set up on Zhufu Yan's advice after Wei Qing recovered the Ordos in 127 BC; a hundred thousand settlers were recruited for it and the city "
             "of Shuofang was built. The name comes from 'Chu che' in the Odes: 'The Son of Heaven bade me wall the north (shuofang).'"),

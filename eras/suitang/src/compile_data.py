@@ -81,10 +81,10 @@ def build():
         it = {k: v for k, v in it.items() if v is not None}
         it['i'] = len(ITEMS); ITEMS.append(it); return it['i']
 
-    def near_seed(lon, lat):
-        for i, s in enumerate(SEEDS):
-            if abs(s['lon'] - lon) < .02 and abs(s['lat'] - lat) < .02 and s['t'] != 'r': return i
-        return None
+    def near_seed(lon, lat):        # 都城所在的点：±0.02° 以内最近的一个（2026-12 太和城改到遗址以后，取第一个会取到 2 km 外的洱海）
+        c = [(abs(s['lon'] - lon) + abs(s['lat'] - lat), i) for i, s in enumerate(SEEDS)
+             if abs(s['lon'] - lon) < .02 and abs(s['lat'] - lat) < .02 and s['t'] != 'r']
+        return min(c)[1] if c else None
 
     for c in IT.CAP:
         d = dict(c); d['st'] = UK[d['st']]; d['at'] = near_seed(d['lon'], d['lat']); add(d)

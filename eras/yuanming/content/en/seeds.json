@@ -1345,7 +1345,8 @@
   "mod": "northeast of Daming, Hebei",
   "n": {
    "大名府": "Daming Fu",
-   "大名府（北京）": "Daming Fu (Northern Capital)"
+   "大名府（北京）": "Daming Fu (Northern Capital)",
+   "大名府故城": "Old city of Daming Fu"
   }
  },
  "大员": {
@@ -1894,7 +1895,7 @@
   }
  },
  "岚州": {
-  "mod": "Lan County, Shanxi",
+  "mod": "Lancheng, north of Lan County, Shanxi",
   "n": {
    "岚州": "Lanzhou",
    "岚县": "Lan County",
@@ -3636,7 +3637,7 @@
   }
  },
  "泗州": {
-  "mod": "opposite Xuyi, Jiangsu (now under Hongze Lake)",
+  "mod": "north bank of the Huai opposite Xuyi, Jiangsu (Sizhou city site)",
   "n": {
    "泗州": "Sizhou"
   }
@@ -3679,14 +3680,13 @@
   }
  },
  "泷州": {
-  "mod": "Luoding, Guangdong",
+  "mod": "Luojing, Luoding, Guangdong",
   "n": {
    "泷州": "Shuangzhou",
-   "泷水县": "Shuangshui County",
-   "罗定州": "Luoding Zhou",
    "康州泷水县": "Shuangshui County, Kangzhou",
    "德庆府泷水县": "Shuangshui County, Deqing Fu",
-   "德庆路泷水县": "Shuangshui County, Deqing Circuit"
+   "德庆路泷水县": "Shuangshui County, Deqing Circuit",
+   "泷水故城": "Old city of Shuangshui"
   }
  },
  "泸州": {
@@ -3938,7 +3938,7 @@
   }
  },
  "滑州": {
-  "mod": "east of Hua County, Henan",
+  "mod": "Chengguan, Hua County, Henan",
   "n": {
    "滑州": "Huazhou",
    "滑县": "Hua County",
@@ -3952,7 +3952,7 @@
   }
  },
  "滨州": {
-  "mod": "Binzhou, Shandong",
+  "mod": "Bincheng District, Binzhou, Shandong",
   "n": {
    "滨州": "Binzhou"
   }
@@ -4035,12 +4035,12 @@
   }
  },
  "濠州": {
-  "mod": "Linhuai, Fengyang, Anhui",
+  "mod": "Linhuaiguan, Fengyang, Anhui (Haozhou city site)",
   "n": {
    "濠州": "Haozhou",
    "临濠府": "Linhao Fu",
-   "凤阳府": "Fengyang Fu",
-   "中立府": "Zhongli Fu"
+   "中立府": "Zhongli Fu",
+   "临淮县": "Linhuai County"
   }
  },
  "濮州": {
@@ -4223,7 +4223,7 @@
   }
  },
  "田州": {
-  "mod": "around Baise, Guangxi (loose-rein prefecture)",
+  "mod": "Jiuzhou, southeast of Tianyang, Guangxi",
   "n": {
    "田州": "Tianzhou",
    "田州（羁縻）": "Tianzhou (loose-rein)",
@@ -4777,7 +4777,7 @@
   }
  },
  "莫州": {
-  "mod": "Maozhou Town, Renqiu, Hebei",
+  "mod": "Renqiu, Hebei",
   "n": {
    "莫州": "Mozhou",
    "任丘县": "Renqiu County",
@@ -4931,7 +4931,7 @@
   }
  },
  "蕲州": {
-  "mod": "Qichun, Hubei",
+  "mod": "Qizhou, Qichun, Hubei",
   "n": {
    "蕲州": "Qizhou",
    "蕲州府": "Qizhou Fu"
@@ -4956,7 +4956,6 @@
   "mod": "Lingbao, Henan",
   "n": {
    "虢州": "Guozhou",
-   "灵宝县": "Lingbao County",
    "虢州故城": "Old city of Guozhou"
   }
  },
@@ -5633,7 +5632,7 @@
   }
  },
  "镇西城": {
-  "mod": "Yingjiang, Yunnan",
+  "mod": "Jiucheng, Yingjiang, Yunnan",
   "n": {
    "金齿": "Jinchi",
    "镇西城": "Zhenxi City",
@@ -6119,7 +6118,7 @@
   }
  },
  "马湖": {
-  "mod": "Pingshan, Sichuan",
+  "mod": "old county seat of Pingshan (Jinping), Sichuan",
   "n": {
    "马湖": "Mahu",
    "马湖府": "Mahu Fu",
@@ -6147,11 +6146,12 @@
   }
  },
  "高州": {
-  "mod": "Gaozhou, Guangdong",
+  "mod": "northeast of Gaozhou, Guangdong (Dianbai city site)",
   "n": {
    "高州": "Gaozhou",
-   "高州府": "Gaozhou Fu",
-   "窦州": "Douzhou"
+   "窦州": "Douzhou",
+   "电白县": "Dianbai County",
+   "电白故城": "Old city of Dianbai"
   }
  },
  "高邮": {
@@ -6212,7 +6212,7 @@
   }
  },
  "黎州": {
-  "mod": "Hanyuan, Sichuan",
+  "mod": "Qingxi, Hanyuan, Sichuan",
   "n": {
    "黎州": "Lizhou",
    "黎州长官司": "Lizhou Chieftaincy",
@@ -6467,6 +6467,50 @@
   "mod": "Zamboanga City, Philippines",
   "n": {
    "三宝颜": "Zamboanga"
+  }
+ },
+ "灵宝": {
+  "mod": "old town northeast of Lingbao, Henan",
+  "n": {
+   "灵宝县": "Lingbao County",
+   "灵宝": "Lingbao"
+  }
+ },
+ "大名府·明": {
+  "mod": "Daming, Hebei",
+  "n": {
+   "大名府": "Daming Fu"
+  }
+ },
+ "茂名": {
+  "mod": "Gaozhou, Guangdong",
+  "n": {
+   "茂名": "Maoming",
+   "高州": "Gaozhou",
+   "高州府": "Gaozhou Fu"
+  }
+ },
+ "罗定": {
+  "mod": "Luoding, Guangdong",
+  "n": {
+   "罗定": "Luoding",
+   "德庆路泷水县": "Shuangshui County, Deqing Circuit",
+   "泷水县": "Shuangshui County",
+   "罗定州": "Luoding Zhou"
+  }
+ },
+ "凤阳": {
+  "mod": "Fengyang, Anhui",
+  "n": {
+   "凤阳": "Fengyang",
+   "凤阳府": "Fengyang Fu"
+  }
+ },
+ "蕲州·罗州城": {
+  "mod": "northwest of Qichun, Hubei (Luozhou City site)",
+  "n": {
+   "蕲州": "Qizhou",
+   "蕲州故城": "Old city of Qizhou"
   }
  }
 }

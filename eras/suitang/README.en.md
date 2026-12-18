@@ -49,7 +49,7 @@ eras/suitang/
 ├── README.md           readme (Chinese)
 ├── README.en.md        readme (English)
 ├── content/            historical content (hand-written)
-│   ├── seeds.py        577 allegiance points: prefectures, commanderies and towns (shown) and helper points used only for partitioning, with modern locations and name changes (points added from 670 are read in from seeds_late.py)
+│   ├── seeds.py        588 allegiance points: prefectures, commanderies and towns (shown) and helper points used only for partitioning, with modern locations and name changes (points added from 670 are read in from seeds_late.py)
 │   ├── seeds_late.py   allegiance points from 670: points added from the Tang–Song map (IMPORT), points that stop partitioning (RETIRE), name changes 669–758 (NM_LATE, each line citing its sources), region points shown from 670 (SHOW)
 │   ├── units.py        states, protectorates, loose-rein prefectures, peoples: names, notes
 │   ├── snaps.py        42 time points: titles, summaries, the prefectures each unit holds, seats, alternative names
@@ -91,7 +91,7 @@ eras/suitang/
 
 1. **Grid**: 46°–148° E, 3°–60° N, cells about 6.4 km (0.057°). Sea and lakes of 0.15 square degrees or more are impassable.
 2. **Cost**: 1 on flat ground, plus ETOPO20 slope and plateau elevation; mountain ridgelines are burned in as Gaussian high-cost bands (peak +8 for main ranges, +3.5 for minor ones), with a little sideways wobble added to the hand-drawn ridgelines first; the Yangtze, Yellow River, Huai, Han, Oxus and Jaxartes add extra cost; finally everything is multiplied by ±38% multi-scale smooth noise.
-3. **Partition**: one multi-source Dijkstra from all 465 allegiance points over 16 neighbors (including knight's moves); each cell goes to the point nearest in cost distance, giving each point its "cell of influence". Borders therefore follow ridges and large rivers.
+3. **Partition**: one multi-source Dijkstra from all 470 allegiance points over 16 neighbors (including knight's moves); each cell goes to the point nearest in cost distance, giving each point its "cell of influence". Borders therefore follow ridges and large rivers.
 4. **Outer edge**: the outer edge of the map follows the hand-drawn line in `content/frontier.py` (from the north shore of the Aral Sea, along the northern edge of the Kazakh Uplands, the Irtysh, the Altai, the middle Yenisei, round the north end of Lake Baikal, then the Shilka and the Amur to its mouth). Sea, large lakes and near-shore islets go to the nearest point and the page clips to land; islands farther offshore with no allegiance point (Taiwan, Jeju, Tsushima) are left blank.
 5. **Tracing**: each class's indicator grid is Gaussian-smoothed (σ 1.2 cells) and borders are traced where two neighboring classes' smoothed values are equal, linearly interpolated along cell edges, with junctions of three or more classes placed at the mean of their crossings. The border network for the whole map is traced once and shared by both sides, then given three rounds of Laplacian smoothing to remove small kinks left by the grid interpolation.
 6. **Polygons**: the border network is polygonized, faces are assigned by cell center, and stray fragments merge into a neighbor; a smooth displacement field (about 1–2 cells, at two scales) then gives borders on the plains small river-like bends; finally GEOS `coverage_simplify` simplifies the whole coverage. Neighbouring cells share the same edge, with no gaps or overlaps.

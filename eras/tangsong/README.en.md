@@ -2,7 +2,7 @@
 
 [![中文](https://img.shields.io/badge/lang-%E4%B8%AD%E6%96%87-red.svg)](README.md) [![English](https://img.shields.io/badge/lang-English-blue.svg)](README.en.md)
 
-An interactive historical map from the An Lushan Rebellion to the early Song (755–979): the territories of fanzhen (military circuits) and states at 39 snapshots, historical and modern names for 382 prefectures and towns, a dedicated outline of the Sixteen Prefectures of Yan and Yun, the route of Huang Chao's campaigns, and 64 capitals, 63 battles, 26 passes, 34 events, 44 mountain ranges, more than a hundred rivers and lakes, and the peoples on the periphery. The interface is in Chinese and English, switched with "中 | EN" at the top right of the map.
+An interactive historical map from the An Lushan Rebellion to the early Song (755–979): the territories of fanzhen (military circuits) and states at 39 snapshots, historical and modern names for 385 prefectures and towns, a dedicated outline of the Sixteen Prefectures of Yan and Yun, the route of Huang Chao's campaigns, and 64 capitals, 63 battles, 26 passes, 34 events, 44 mountain ranges, more than a hundred rivers and lakes, and the peoples on the periphery. The interface is in Chinese and English, switched with "中 | EN" at the top right of the map.
 
 ---
 
@@ -62,7 +62,7 @@ eras/tangsong/
 ├── README.md              this guide in Chinese
 ├── README.en.md           this guide in English
 ├── content/               ★ historical content (hand-written; most edits happen here)
-│   ├── seeds.txt          480 points (313 prefectures, 73 towns, 94 helper points): historical names, coordinates, modern locations, name changes
+│   ├── seeds.txt          490 points (316 prefectures, 73 towns, 101 helper points): historical names, coordinates, modern locations, name changes
 │   ├── snaps.txt          39 snapshots: which fanzhen and which state each prefecture belongs to in that year
 │   ├── units.py           names and descriptions of 143 states, fanzhen and tribes
 │   ├── items.py           capitals, battles, passes, events, peoples, mountains, rivers, canals, deserts, key regions (the Sixteen Prefectures), campaign routes
@@ -107,7 +107,7 @@ There is no ready-made boundary data for the Tang fanzhen or the Five Dynasties 
 
 ### 2. What the old `build.py` did
 
-1. **Read the points**: the 480 points in `seeds.txt`. Type `z` is a prefecture, `c` a town or a place outside China, `r` a helper point that only claims territory and is not shown on the map (such as "Changtang" or "Siberia 1").
+1. **Read the points**: the 490 points in `seeds.txt`. Type `z` is a prefecture, `c` a town or a place outside China, `r` a helper point that only claims territory and is not shown on the map (such as "Changtang" or "Siberia 1").
 2. **Parse the snapshots**: `snaps.txt` is a small declarative language (syntax below). Each `@year` block inherits all the allegiances of the previous snapshot and only states what changed.
 3. **Land–sea grid**: the 64° × 39.5° extent is cut into cells of 0.08° (about 8 km), 800 × 494 ≈ 400,000 cells in all. Large lakes count as water.
 4. **Cost grid**: each cell has a base cost of 1.

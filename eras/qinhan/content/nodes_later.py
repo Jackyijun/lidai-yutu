@@ -138,11 +138,14 @@ def later(node, HSEAT):
     node("d94", 94, sys_="D", cent="汉", seat=DS, polmap={**DH, **NX}, h=["西域诸国", "南匈奴"], lab=LDH, lab_en=LDHE)
     node("d107", 107, sys_="D", cent="汉", seat=DS, polmap={**WYN, **NX}, h=["南匈奴"])
     LZS, LZSE = {"西域诸国": "西域长史（城郭诸国）"}, {"西域诸国": "Chief Clerk of the Western Regions (oasis states)"}
-    node("d127", 127, sys_="D", cent="汉", seat=DS, polmap={**DH, **NX}, h=["西域诸国", "南匈奴"], lab=LZS, lab_en=LZSE)
-    node("d156", 156, sys_="D", cent="汉", seat=DS, polmap={**DH, **NX}, h=["西域诸国", "南匈奴"], lab=LZS, lab_en=LZSE)
-    node("d169", 169, sys_="D", cent="汉", seat=DS, polmap=NX, h=["南匈奴"])
-    node("d177", 177, sys_="D", cent="汉", seat=DS, polmap=NX, h=["南匈奴"])
+    # 北地郡：永初五年（111）、永和六年（141）两度内徙冯翊（中间永建四年 129 年复归），富平一带弃给羌人（《后汉书·西羌传》）；
+    # 127 年与 141 年以后的节点北地郡一点随羌（2026-12 谭图审核改正第四批）
+    BD = {"北地郡": "羌"}
+    node("d127", 127, sys_="D", cent="汉", seat=DS, polmap={**DH, **NX}, h=["西域诸国", "南匈奴"], lab=LZS, lab_en=LZSE, ext=BD)
+    node("d156", 156, sys_="D", cent="汉", seat=DS, polmap={**DH, **NX}, h=["西域诸国", "南匈奴"], lab=LZS, lab_en=LZSE, ext=BD)
+    node("d169", 169, sys_="D", cent="汉", seat=DS, polmap=NX, h=["南匈奴"], ext=BD)
+    node("d177", 177, sys_="D", cent="汉", seat=DS, polmap=NX, h=["南匈奴"], ext=BD)
     node("d184", 184, sys_="D", cent="汉", seat=DS, junction="hanmosanguo", polmap=NX, h=["南匈奴"],
-         ext={"颍川郡": "黄巾", "汝南郡": "黄巾", "许": "黄巾", "长社": "黄巾", "襄城": "黄巾", "汝阴": "黄巾", "弋阳": "黄巾",
+         ext={**BD, "颍川郡": "黄巾", "汝南郡": "黄巾", "许": "黄巾", "长社": "黄巾", "襄城": "黄巾", "汝阴": "黄巾", "弋阳": "黄巾",
               "项县": "黄巾", "巨鹿郡": "黄巾", "安平国": "黄巾", "广宗": "黄巾", "下曲阳": "黄巾", "南阳郡": "黄巾", "新野": "黄巾",
               "穰": "黄巾", "鲁阳": "黄巾", "南乡": "黄巾", "金城郡": "凉州叛军", "西平": "凉州叛军", "令居": "凉州叛军", "枹罕": "宋建"})

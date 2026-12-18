@@ -7506,7 +7506,7 @@
   "yt": "from August 1942"
  },
  "event:通道会议": {
-  "mod": "Tongdao, Hunan",
+  "mod": "Xianxi Town, Tongdao, Hunan",
   "note": "After the Battle of the Xiang River, the central leaders held an ad hoc consultation at Tongdao and adopted Mao Zedong's proposal to give up going north to western Hunan to join the Red Second and Sixth Army Groups and to turn instead towards Guizhou, where KMT forces were weak.",
   "old": "Tongdao Meeting",
   "yt": "12 December 1934"
@@ -9316,12 +9316,12 @@
    "柳州": "Liuzhou",
    "桂林": "Guilin",
    "汨罗": "Miluo",
-   "河池": "Hechi",
    "湘潭": "Xiangtan",
    "独山": "Dushan",
    "祁阳": "Qiyang",
    "衡山": "Hengshan",
    "衡阳": "Hengyang",
+   "金城江": "Jinchengjiang",
    "长沙": "Changsha",
    "零陵": "Lingling"
   },
@@ -10188,9 +10188,9 @@
   "old": "Hainan Island Campaign",
   "p": {
    "万宁": "Wanning",
+   "三亚": "Sanya",
    "临高角": "Cape Lingao",
    "嘉积": "Jiaji",
-   "崖县": "Yaxian",
    "海口": "Haikou",
    "灯楼角": "Cape Denglou"
   },

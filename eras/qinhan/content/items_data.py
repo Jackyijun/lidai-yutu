@@ -3,7 +3,7 @@
 
 # (名, 英文名, 政权, 经, 纬, [(起, 止) 或 (起年, 月, 止年, 月)], 今地, 英文今地, 说明, 英文说明)
 CAPITALS = [
-    ("咸阳", "Xianyang", "秦", 108.72, 34.37, [(-212, -207)], "陕西咸阳东", "east of Xianyang, Shaanxi",
+    ("咸阳", "Xianyang", "秦", 108.86, 34.4, [(-212, -207)], "陕西咸阳渭城区窑店（秦咸阳城遗址）", "Yaodian, Weicheng District, Xianyang, Shaanxi (Qin Xianyang city site)",
      "秦都。始皇徙天下豪富十二万户于咸阳，渭南营阿房宫；前206 年为项羽所焚。", "The Qin capital. The First Emperor moved 120,000 wealthy households here and began the Epang Palace south of the Wei; Xiang Yu burned it in 206 BC."),
     ("陈", "Chen", "张楚", 114.88, 33.73, [(-209, 7, -208, 12)], "河南淮阳", "Huaiyang, Henan", "陈胜张楚之都。", "Capital of Chen Sheng's Zhang Chu."),
     ("彭城", "Pengcheng", "西楚", 117.18, 34.27, [(-208, 9, -202, 12)], "江苏徐州", "Xuzhou, Jiangsu",
@@ -113,19 +113,19 @@ BATTLES = [
      "河南封丘东", "east of Fengqiu, Henan", "章邯围临济，夜衔枚击破齐楚救兵，田儋战死，魏咎自焚。", "Zhang Han besieged Linji and broke the Qi–Chu relief army in a night attack; Tian Dan was killed and Wei Jiu burned himself to death."),
     ("定陶之战", "Battle of Dingtao", 115.55, 35.07, -208, 9, "秦 胜 楚", "Qin defeated Chu", "章邯 vs 项梁", "Zhang Han vs. Xiang Liang",
      "山东菏泽定陶区", "Dingtao District, Heze, Shandong", "项梁屡胜而骄，章邯得增援夜袭，项梁战死。", "Xiang Liang grew proud after many victories; Zhang Han, reinforced, attacked by night and killed him."),
-    ("巨鹿之战", "Battle of Julu", 115.0, 37.2, -207, 12, "楚 胜 秦", "Chu defeated Qin", "项羽 vs 王离、章邯", "Xiang Yu vs. Wang Li and Zhang Han",
+    ("巨鹿之战", "Battle of Julu", 114.91, 36.98, -207, 12, "楚 胜 秦", "Chu defeated Qin", "项羽 vs 王离、章邯", "Xiang Yu vs. Wang Li and Zhang Han",
      "河北平乡西南", "southwest of Pingxiang, Hebei", "项羽破釜沉舟，九战绝甬道，虏王离，秦军主力瓦解。", "Xiang Yu sank his boats and broke his pots, cut the Qin supply road in nine battles and captured Wang Li; the main Qin army fell apart."),
     ("新安坑卒", "Massacre at Xin'an", 112.15, 34.73, -206, 11, "楚 坑 秦降卒", "Chu massacred the surrendered Qin troops", "项羽", "Xiang Yu",
      "河南新安", "Xin'an, Henan", "项羽恐秦降卒入关生变，夜击坑二十余万人于新安城南。", "Fearing the surrendered Qin troops would rise once inside the passes, Xiang Yu had more than 200,000 of them killed and buried south of Xin'an by night."),
-    ("峣关之战", "Battle of the Yao Pass", 109.3, 34.12, -207, 9, "沛公 胜 秦", "The Lord of Pei defeated Qin", "刘邦 vs 秦将", "Liu Bang vs. Qin generals",
+    ("峣关之战", "Battle of the Yao Pass", 109.42, 34.07, -207, 9, "沛公 胜 秦", "The Lord of Pei defeated Qin", "刘邦 vs 秦将", "Liu Bang vs. Qin generals",
      "陕西蓝田东南", "southeast of Lantian, Shaanxi", "刘邦用张良计，以利诱秦将、绕关袭击，大破秦军于蓝田。", "On Zhang Liang's advice Liu Bang bribed the Qin generals, went round the pass and routed the Qin army at Lantian."),
-    ("陈仓之战", "Battle of Chencang", 107.37, 34.37, -206, 8, "汉 胜 雍", "Han defeated Yong", "刘邦、韩信 vs 章邯", "Liu Bang and Han Xin vs. Zhang Han",
+    ("陈仓之战", "Battle of Chencang", 107.23, 34.37, -206, 8, "汉 胜 雍", "Han defeated Yong", "刘邦、韩信 vs 章邯", "Liu Bang and Han Xin vs. Zhang Han",
      "陕西宝鸡东", "east of Baoji, Shaanxi", "汉军出故道袭雍，章邯败退废丘，是为「暗度陈仓」。", "The Han army came out by the Old Road and fell on Yong; Zhang Han retreated to Feiqiu — 'crossing secretly at Chencang'."),
     ("彭城之战", "Battle of Pengcheng", 117.18, 34.27, -205, 4, "楚 胜 汉", "Chu defeated Han", "项羽 vs 刘邦", "Xiang Yu vs. Liu Bang",
      "江苏徐州", "Xuzhou, Jiangsu", "汉军五十六万入彭城置酒高会，项羽以精兵三万晨袭，汉卒十余万人皆入睢水，睢水为之不流。", "The 560,000-strong Han army feasted in Pengcheng; Xiang Yu struck at dawn with 30,000 picked troops, and more than 100,000 Han soldiers went into the Sui, so that the river stopped flowing."),
     ("京索之战", "Battle of Jing and Suo", 113.4, 34.75, -205, 5, "汉 胜 楚", "Han defeated Chu", "灌婴 vs 楚骑", "Guan Ying vs. Chu cavalry",
      "河南荥阳东南", "southeast of Xingyang, Henan", "汉以灌婴为骑将，破楚骑于京、索之间，楚不能过荥阳而西。", "Han made Guan Ying its cavalry commander, and he beat the Chu horse between Jing and Suo, and Chu could not get past Xingyang to the west."),
-    ("安邑之战", "Battle of Anyi", 111.18, 35.12, -205, 9, "汉 胜 西魏", "Han defeated Western Wei", "韩信 vs 魏豹", "Han Xin vs. Wei Bao",
+    ("安邑之战", "Battle of Anyi", 111.16, 35.18, -205, 9, "汉 胜 西魏", "Han defeated Western Wei", "韩信 vs 魏豹", "Han Xin vs. Wei Bao",
      "山西夏县", "Xia County, Shanxi", "韩信疑兵临晋，以木罂缻自夏阳渡河袭安邑，虏魏豹。", "Han Xin feinted at Linjin, crossed at Xiayang on wooden jars, fell on Anyi and captured Wei Bao."),
     ("井陉之战", "Battle of Jingxing", 114.05, 38.03, -204, 10, "汉 胜 赵", "Han defeated Zhao", "韩信、张耳 vs 陈余", "Han Xin and Zhang Er vs. Chen Yu",
      "河北井陉东", "east of Jingxing, Hebei", "韩信背水列阵，伏兵拔赵壁立汉帜，斩陈余于泜水，擒赵歇。", "Han Xin drew up with his back to the river while hidden troops seized the Zhao camp and raised Han flags; Chen Yu was beheaded on the Zhi and Zhao Xie captured."),
@@ -286,7 +286,7 @@ EVENT_YT = {
 
 # (名, 英文名, 经, 纬, 年, 月, 今地, 英文今地, 说明, 英文说明)
 EVENTS = [
-    ("焚书坑儒", "Burning of the books, burying of the scholars", 108.72, 34.37, -213, None, "陕西咸阳", "Xianyang, Shaanxi",
+    ("焚书坑儒", "Burning of the books, burying of the scholars", 108.86, 34.4, -213, None, "陕西咸阳", "Xianyang, Shaanxi",
      "前213 年用李斯议焚《诗》《书》百家语；次年坑诸生四百六十余人于咸阳。", "In 213 BC, on Li Si's advice, the Odes, the Documents and the works of the hundred schools were burned; the next year more than 460 scholars were buried at Xianyang."),
     ("沙丘之变", "The Shaqiu plot", 115.2, 37.4, -210, 7, "河北广宗西北", "northwest of Guangzong, Hebei",
      "始皇东巡崩于沙丘平台，赵高、李斯秘不发丧，矫诏赐死扶苏，立胡亥。", "The First Emperor died on tour at Shaqiu; Zhao Gao and Li Si concealed his death, forged an order for Fusu to kill himself and enthroned Huhai."),
@@ -296,7 +296,7 @@ EVENTS = [
      "刘邦入咸阳后还军霸上，与关中父老约法三章：杀人者死，伤人及盗抵罪，余悉除去秦法。", "Back at Bashang after entering Xianyang, Liu Bang agreed three articles with the elders of Guanzhong — death for murder, punishment for injury and theft — abolishing the rest of Qin law."),
     ("鸿门宴", "The Hongmen banquet", 109.27, 34.38, -206, 12, "陕西西安临潼区", "Lintong District, Xi'an, Shaanxi",
      "项羽设宴鸿门，范增使项庄舞剑欲杀刘邦，项伯翼蔽，樊哙闯帐，刘邦脱身。", "At Xiang Yu's banquet at Hongmen, Fan Zeng had Xiang Zhuang perform a sword dance to kill Liu Bang; Xiang Bo shielded him, Fan Kuai burst in and Liu Bang got away."),
-    ("火烧咸阳", "Burning of Xianyang", 108.72, 34.37, -206, 12, "陕西咸阳", "Xianyang, Shaanxi", "项羽屠咸阳，杀子婴，烧秦宫室，火三月不灭。", "Xiang Yu sacked Xianyang, killed Ziying and burned the Qin palaces; the fire was not put out for three months."),
+    ("火烧咸阳", "Burning of Xianyang", 108.86, 34.4, -206, 12, "陕西咸阳", "Xianyang, Shaanxi", "项羽屠咸阳，杀子婴，烧秦宫室，火三月不灭。", "Xiang Yu sacked Xianyang, killed Ziying and burned the Qin palaces; the fire was not put out for three months."),
     ("乌江自刎", "Death at Wujiang", 118.35, 31.75, -202, 12, "安徽和县东北", "northeast of He County, Anhui", "项羽至乌江，「天之亡我，我何渡为」，自刎而死。", "Reaching Wujiang, Xiang Yu said 'Heaven is destroying me — why should I cross?' and cut his own throat."),
     ("诛韩信", "Execution of Han Xin", 108.88, 34.31, -196, 1, "陕西西安（长乐宫）", "Xi'an, Shaanxi (Changle Palace)", "吕后与萧何诱韩信入长乐宫钟室斩之，夷三族。", "Empress Lü and Xiao He lured Han Xin into the bell room of the Changle Palace and executed him with three branches of his family."),
     ("马邑之谋", "The Mayi ambush", 112.43, 39.33, -133, 6, "山西朔州", "Shuozhou, Shanxi", "汉伏兵三十万于马邑欲诱击单于，事泄未果，和亲遂绝。", "Han hid 300,000 men at Mayi to ambush the chanyu, but the plan leaked; the peace by marriage ended."),
@@ -512,31 +512,31 @@ ROUTES = [
     R("周文西攻", "Zhou Wen's drive west",
       "陈胜遣周文西击秦，沿途收兵，入函谷关时有车千乘、卒数十万，九月至戏。章邯发骊山刑徒击破之，周文退出关，止曹阳，再败于渑池，自刎。",
       "Chen Sheng sent Zhou Wen west against Qin. Gathering men along the way, he passed the Hangu Pass with a thousand chariots and several hundred thousand men and reached Xi in the 9th month. Zhang Han, arming the Lishan labourers, routed him; Zhou Wen fell back through the pass to Caoyang, was beaten again at Mianchi and cut his own throat.",
-      [("陈", "Chen", 114.88, 33.73, -209, 8), ("荥阳", "Xingyang", 113.4, 34.82, -209, 8), ("函谷关", "Hangu Pass", 110.87, 34.63, -209, 9),
+      [("陈", "Chen", 114.88, 33.73, -209, 8), ("荥阳", "Xingyang", 113.53, 34.87, -209, 8), ("函谷关", "Hangu Pass", 110.87, 34.63, -209, 9),
        ("戏", "Xi", 109.3, 34.4, -209, 9), ("曹阳", "Caoyang", 110.75, 34.6, -208, 10), ("渑池", "Mianchi", 111.75, 34.77, -208, 11)]),
     R("刘邦入关", "Liu Bang into Guanzhong",
       "楚怀王遣沛公西略地入关。沛公自砀北破东郡尉于成武，攻昌邑不下，西袭陈留，攻开封，破秦将杨熊于曲遇，南屠颍阳；入南阳，降宛，破武关，用张良计袭破峣关下秦军于蓝田，汉元年十月至霸上，子婴出降。",
       "King Huai of Chu sent the Lord of Pei west to win land and enter the passes. From Dang he struck north and beat the commandant of Dong Commandery at Chengwu, failed to take Changyi, fell on Chenliu, attacked Kaifeng, beat the Qin general Yang Xiong at Quyu and sacked Yingyang to the south. He then entered Nanyang, took the surrender of Wan, broke through the Wu Pass and, on Zhang Liang's advice, routed the Qin army below the Yao Pass at Lantian; in the 10th month of Han year 1 he reached Bashang, where Ziying surrendered.",
-      [("砀", "Dang", 116.35, 34.42, -208, 9), ("成武", "Chengwu", 115.9, 34.95, -207, 10), ("昌邑", "Changyi", 116.12, 35.25, -207, 2),
+      [("砀", "Dang", 116.48, 34.17, -208, 9), ("成武", "Chengwu", 115.9, 34.95, -207, 10), ("昌邑", "Changyi", 116.12, 35.14, -207, 2),
        ("陈留", "Chenliu", 114.55, 34.68, -207, 2), ("开封", "Kaifeng", 114.35, 34.75, -207, 3), ("曲遇", "Quyu", 114.0, 34.65, -207, 3),
        ("颍阳", "Yingyang", 113.35, 34.25, -207, 4), ("犨", "Chou", 113.0, 33.75, -207, 6), ("宛", "Wan", 112.53, 33.0, -207, 7),
-       ("丹水", "Danshui", 111.3, 33.05, -207, 7), ("武关", "Wu Pass", 110.65, 33.55, -207, 8), ("蓝田", "Lantian", 109.3, 34.12, -207, 9),
+       ("丹水", "Danshui", 111.3, 33.05, -207, 7), ("武关", "Wu Pass", 110.65, 33.55, -207, 8), ("蓝田", "Lantian", 109.2, 34.15, -207, 9),
        ("霸上", "Bashang", 109.05, 34.25, -206, 10)]),
     R("项羽救赵入关", "Xiang Yu relieves Zhao and enters Guanzhong",
       "宋义、项羽北救赵，宋义留安阳四十六日不进，项羽杀之，引兵渡河，破釜沉舟，大破秦军于巨鹿；章邯降于殷墟。项羽率诸侯兵西进，坑秦降卒二十余万于新安，破函谷关，军鸿门，引兵屠咸阳。",
       "Song Yi and Xiang Yu marched north to relieve Zhao. When Song Yi waited forty-six days at Anyang without advancing, Xiang Yu killed him, crossed the Yellow River, sank his boats, broke his pots and routed the Qin army at Julu; Zhang Han surrendered at the ruins of Yin. Leading the allied armies west, Xiang Yu buried over 200,000 surrendered Qin soldiers alive at Xin'an, forced the Hangu Pass, camped at Hongmen and then sacked Xianyang.",
-      [("彭城", "Pengcheng", 117.18, 34.27, -208, 9), ("安阳", "Anyang", 115.55, 34.83, -207, 10), ("巨鹿", "Julu", 115.0, 37.2, -207, 12),
+      [("彭城", "Pengcheng", 117.18, 34.27, -208, 9), ("安阳", "Anyang", 115.55, 34.83, -207, 10), ("巨鹿", "Julu", 114.91, 36.98, -207, 12),
        ("殷墟", "Ruins of Yin", 114.3, 36.12, -207, 7), ("新安", "Xin'an", 112.15, 34.73, -206, 11), ("函谷关", "Hangu Pass", 110.87, 34.63, -206, 12),
-       ("鸿门", "Hongmen", 109.27, 34.38, -206, 12), ("咸阳", "Xianyang", 108.72, 34.37, -206, 12)]),
+       ("鸿门", "Hongmen", 109.27, 34.38, -206, 12), ("咸阳", "Xianyang", 108.86, 34.4, -206, 12)]),
     R("还定三秦", "Retaking the Three Qins",
       "汉王用韩信计，自南郑出故道，袭雍王章邯于陈仓，围废丘，东至咸阳、栎阳，塞王司马欣、翟王董翳皆降。",
       "On Han Xin's plan the king of Han came out of Nanzheng by the Old Road, fell on Zhang Han, king of Yong, at Chencang and besieged Feiqiu, then moved east to Xianyang and Yueyang; Sima Xin, king of Sai, and Dong Yi, king of Di, both surrendered.",
-      [("南郑", "Nanzheng", 107.03, 33.07, -206, 8), ("故道", "Gudao (Old Road)", 106.52, 33.91, -206, 8), ("陈仓", "Chencang", 107.37, 34.37, -206, 8),
-       ("废丘", "Feiqiu", 108.42, 34.3, -206, 8), ("咸阳", "Xianyang", 108.72, 34.37, -206, 8), ("栎阳", "Yueyang", 109.23, 34.68, -206, 8)]),
+      [("南郑", "Nanzheng", 107.03, 33.07, -206, 8), ("故道", "Gudao (Old Road)", 106.52, 33.91, -206, 8), ("陈仓", "Chencang", 107.23, 34.37, -206, 8),
+       ("废丘", "Feiqiu", 108.42, 34.3, -206, 8), ("咸阳", "Xianyang", 108.86, 34.4, -206, 8), ("栎阳", "Yueyang", 109.23, 34.68, -206, 8)]),
     R("彭城之战·汉军东进", "Pengcheng: the Han advance",
       "汉王自临晋渡河，下河内，至洛阳为义帝发丧，率五诸侯兵五十六万东伐楚，四月入彭城，收其货宝美人，日置酒高会。",
       "The king of Han crossed the Yellow River at Linjin, took Henei and, at Luoyang, proclaimed mourning for the Righteous Emperor; leading 560,000 men of five allied lords east against Chu, he entered Pengcheng in the 4th month, seized its treasure and women, and feasted day after day.",
-      [("临晋", "Linjin", 109.95, 34.8, -205, 3), ("河内", "Henei", 113.25, 35.1, -205, 3), ("洛阳", "Luoyang", 112.63, 34.72, -205, 3),
+      [("临晋", "Linjin", 110.11, 34.78, -205, 3), ("河内", "Henei", 113.25, 35.1, -205, 3), ("洛阳", "Luoyang", 112.63, 34.72, -205, 3),
        ("外黄", "Waihuang", 114.9, 34.65, -205, 4), ("彭城", "Pengcheng", 117.18, 34.27, -205, 4)]),
     R("彭城之战·项羽回师", "Pengcheng: Xiang Yu's counterstroke",
       "项羽闻汉入彭城，留诸将击齐，自以精兵三万人南从鲁出胡陵，晨击汉军于萧，东至彭城，日中大破汉军；汉卒十余万人入睢水，水为之不流。",
@@ -546,8 +546,8 @@ ROUTES = [
     R("韩信北伐", "Han Xin's northern campaign",
       "韩信自临晋声言渡河，伏兵从夏阳以木罂渡军，袭安邑，虏魏豹；后九月破代于阏与；次年十月东下井陉，背水一战破赵；又东击齐，袭破历下，入临淄，十一月破龙且于潍水。",
       "Han Xin feinted a crossing at Linjin while his men crossed upstream at Xiayang on wooden jars, fell on Anyi and captured Wei Bao; in the intercalary 9th month he broke Dai at Yuyu; in the 10th month of the next year he came down Jingxing and, fighting with his back to the river, destroyed Zhao. He then struck east into Qi, overran Lixia, entered Linzi and in the 11th month beat Long Ju on the Wei River.",
-      [("临晋", "Linjin", 109.95, 34.8, -205, 8), ("夏阳", "Xiayang", 110.45, 35.48, -205, 9), ("安邑", "Anyi", 111.18, 35.12, -205, 9),
-       ("阏与", "Yuyu", 113.57, 37.33, -205, 9), ("井陉", "Jingxing", 114.05, 38.03, -204, 10), ("平原", "Pingyuan", 116.43, 37.17, -203, 10),
+      [("临晋", "Linjin", 110.11, 34.78, -205, 8), ("夏阳", "Xiayang", 110.41, 35.39, -205, 9), ("安邑", "Anyi", 111.16, 35.18, -205, 9),
+       ("阏与", "Yuyu", 113.57, 37.33, -205, 9), ("井陉", "Jingxing", 114.05, 38.03, -204, 10), ("平原", "Pingyuan", 116.35, 37.07, -203, 10),
        ("历下", "Lixia", 117.0, 36.65, -203, 10), ("临淄", "Linzi", 118.35, 36.85, -203, 10), ("潍水", "Wei River", 119.35, 36.5, -203, 11)]),
     # ---------------- 西汉 ----------------
     R("卫青龙城", "Wei Qing to Longcheng",
@@ -555,11 +555,11 @@ ROUTES = [
       "In Yuanguang 6, after the Xiongnu had raided Shanggu, killing and carrying off officials and people, Han sent four generals with ten thousand horsemen each against them. Wei Qing, as "
       "General of Chariots and Cavalry, went out from Shanggu to Longcheng and took seven hundred heads and prisoners; Gongsun Ao from Dai and Li "
       "Guang from Yanmen were both defeated, and Gongsun He from Yunzhong achieved nothing.",
-      [("上谷", "Shanggu", 115.5, 40.4, -129, 3), ("", "", 115.2, 41.7, -129, 3), ("龙城", "Longcheng", 113.8, 43.6, -129, 3)]),
+      [("上谷", "Shanggu", 115.68, 40.31, -129, 3), ("", "", 115.2, 41.7, -129, 3), ("龙城", "Longcheng", 113.8, 43.6, -129, 3)]),
     R("卫青取河南", "Wei Qing takes the Ordos",
       "卫青出云中，沿河西行至高阙，南下至陇西，包抄河南匈奴，走白羊、楼烦王，遂取河南地，置朔方、五原郡。",
       "Wei Qing set out from Yunzhong, followed the river west to Gaoque and swept south to Longxi, enveloping the Xiongnu of the Ordos; he drove off the Baiyang and Loufan kings, took the Ordos and set up Shuofang and Wuyuan commanderies.",
-      [("云中", "Yunzhong", 111.3, 40.3, -127, None), ("", "", 109.8, 40.8, -127, None), ("", "", 108.3, 41.0, -127, None),
+      [("云中", "Yunzhong", 111.33, 40.55, -127, None), ("", "", 109.8, 40.8, -127, None), ("", "", 108.3, 41.0, -127, None),
        ("高阙", "Gaoque", 107.35, 41.15, -127, None), ("", "", 106.6, 40.0, -127, None), ("", "", 106.0, 38.5, -127, None),
        ("", "", 105.5, 37.0, -127, None), ("陇西", "Longxi", 104.5, 36.0, -127, None)]),
     R("卫青夜袭右贤王", "Wei Qing's night raid on the Wise King of the Right",
@@ -577,13 +577,13 @@ ROUTES = [
       "3,000 heads and fell back to rest his men and horses in Dingxiang, Yunzhong and Yanmen; in the 4th month he went out from Dingxiang again "
       "and took over 10,000 heads and prisoners. The General of the Van, Zhao Xin, and the General of the Right, Su Jian, whose combined force of more than 3,000 horsemen ran into the "
       "chanyu on their own, fought for more than a day until their men were nearly all gone; Zhao Xin went over to the Xiongnu and Su Jian escaped alone.",
-      [("定襄", "Dingxiang", 111.65, 40.4, -123, 2), ("", "", 111.4, 41.6, -123, 4), ("漠南", "South of the Gobi", 111.0, 42.6, -123, 4)]),
+      [("定襄", "Dingxiang", 111.77, 40.47, -123, 2), ("", "", 111.4, 41.6, -123, 4), ("漠南", "South of the Gobi", 111.0, 42.6, -123, 4)]),
     R("霍去病八百骑", "Huo Qubing's eight hundred",
       "同年四月，年十八的剽姚校尉霍去病与轻勇骑八百，弃大军数百里赴利，斩首虏二千零二十八级，斩单于大父行籍若侯产，生捕季父罗姑比，功冠全军，封冠军侯。",
       "In the 4th month of the same year Huo Qubing, the eighteen-year-old Piaoyao Colonel, rode with eight hundred light horse several hundred "
       "li ahead of the main army, took 2,028 heads and prisoners, killed Chan, Marquis of Jiruo, a member of the chanyu's grandfather's "
       "generation, and captured the chanyu's uncle Luogubi; his feat outshone the whole army, and he was made Marquis of Guanjun.",
-      [("定襄", "Dingxiang", 111.65, 40.4, -123, 4), ("", "", 111.3, 41.8, -123, 4), ("", "", 110.6, 42.9, -123, 4),
+      [("定襄", "Dingxiang", 111.77, 40.47, -123, 4), ("", "", 111.3, 41.8, -123, 4), ("", "", 110.6, 42.9, -123, 4),
        ("深入数百里", "Several hundred li ahead", 110.0, 43.6, -123, 4)]),
     R("霍去病河西·春", "Huo Qubing in Hexi: spring",
       "元狩二年春，霍去病将万骑出陇西，转战六日，过焉支山千余里，杀折兰王、卢胡王，获休屠王祭天金人。",
@@ -595,7 +595,7 @@ ROUTES = [
       "That summer Huo Qubing set out from Beidi, passed Lake Juyan, turned south through the Lesser Yuezhi lands and struck at the Qilian Mountains, where he took the Qiutu king and 30,200 heads and "
       "prisoners, capturing five kings and five kings' mothers, the chanyu's consort, fifty-nine princes and sixty-three chancellors, generals, "
       "danghu and commandants. In the autumn the Hunye king killed the Xiutu king and surrendered with over 40,000 people, and Hexi passed to Han.",
-      [("北地", "Beidi", 107.6, 36.3, -121, 6), ("", "", 105.8, 38.8, -121, 6), ("", "", 103.2, 40.6, -121, 6),
+      [("北地", "Beidi", 107.64, 36.22, -121, 6), ("", "", 105.8, 38.8, -121, 6), ("", "", 103.2, 40.6, -121, 6),
        ("居延泽", "Lake Juyan", 101.0, 41.9, -121, 6), ("", "", 99.9, 40.4, -121, 6), ("祁连山", "Qilian Mountains", 98.6, 39.3, -121, 6)]),
     R("卫青漠北", "Wei Qing beyond the Gobi",
       "卫青出定襄，北行千余里，遇伊稚斜单于陈兵以待，以武刚车环为营，纵五千骑往击；日暮大风扬沙，汉益纵左右翼绕单于，单于溃围西北走。"
@@ -605,7 +605,7 @@ ROUTES = [
       "broke out to the north-west. Wei Qing pursued for over two hundred li without catching him, reached Zhao Xin's fort at Mount Tianyan, fed "
       "his army on the grain stored there, stayed one day, burned the rest and turned back. Li Guang, General of the Van, and Zhao Shiqi, General of the Right, sent together by the eastern "
       "road, lost their way and arrived after the battle; Li Guang cut his own throat.",
-      [("定襄", "Dingxiang", 111.65, 40.4, -119, None), ("", "", 110.8, 42.5, -119, None), ("", "", 108.5, 44.5, -119, None),
+      [("定襄", "Dingxiang", 111.77, 40.47, -119, None), ("", "", 110.8, 42.5, -119, None), ("", "", 108.5, 44.5, -119, None),
        ("", "", 105.5, 46.0, -119, None), ("窴颜山赵信城", "Zhao Xin's fort, Mount Tianyan", 103.2, 46.8, -119, None)]),
     R("霍去病漠北", "Huo Qubing beyond the Gobi",
       "霍去病出代二千余里，绝大幕，历涉离侯，济弓闾，破左贤王，斩首虏七万余，获屯头王、韩王等三人及将军、相国、当户、都尉八十三人，封狼居胥山，禅于姑衍，登临翰海而还。弓闾一般认为即弓卢水"
@@ -615,7 +615,7 @@ ROUTES = [
       "chancellors, danghu and commandants; he sacrificed to Heaven on Mount Langjuxu and to Earth on Mount Guyan, climbed to look out "
       "over the Hanhai and turned back. The Gonglü is usually taken to be the Gonglu River (Kherlen); views differ on what the Hanhai was, and the "
       "map follows the Lake Baikal identification.",
-      [("代郡", "Dai", 114.57, 39.84, -119, None), ("", "", 114.2, 42.0, -119, None), ("", "", 112.8, 44.6, -119, None),
+      [("代郡", "Dai", 114.67, 39.89, -119, None), ("", "", 114.2, 42.0, -119, None), ("", "", 112.8, 44.6, -119, None),
        ("弓闾", "Gonglü", 110.7, 47.3, -119, None), ("狼居胥山", "Mount Langjuxu", 108.9, 48.6, -119, None),
        ("姑衍山", "Mount Guyan", 107.1, 48.15, -119, None), ("", "", 106.0, 49.9, -119, None), ("瀚海", "Hanhai", 104.9, 51.5, -119, None)]),
     R("张骞西使·去程", "Zhang Qian's journey west: outbound",

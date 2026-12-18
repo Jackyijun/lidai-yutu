@@ -576,7 +576,7 @@
   "old": "Old Wei City"
  },
  "capital:叶": {
-  "mod": "S of Ye County, Henan",
+  "mod": "Yeyi Town, Ye County, Henan (Ye city ruins)",
   "note": "In 576 BC Chu moved Xu to She. In 533 BC it was moved for a time to Yi (Chengfu), returned to She in 529 BC, and in 524 BC was moved again, to Baiyu.",
   "old": "She"
  },
@@ -601,7 +601,7 @@
   "old": "Pizhong"
  },
  "capital:大荔王城": {
-  "mod": "E of Dali, Shaanxi",
+  "mod": "SW of Chaoyi Town, Dali, Shaanxi",
   "note": "The Dali Rong built dozens of walled towns, styled themselves king and had their capital at Wangcheng. In 461 BC Duke Ligong of Qin attacked Dali with twenty thousand troops and took its Wangcheng.",
   "old": "Dali Wangcheng"
  },
@@ -726,7 +726,7 @@
   "old": "Shen"
  },
  "capital:淳于": {
-  "mod": "NE of Anqiu, Shandong",
+  "mod": "NE of Anqiu, Shandong (Qicheng)",
   "note": "Originally the capital of the state of Zhou. In 544 BC Duke Ping of Jin assembled the lords to build walls for Qi, and Qi moved to Chunyu; in 445 BC King Hui of Chu destroyed Qi.",
   "old": "Chunyu"
  },
@@ -836,7 +836,7 @@
   "old": "Liao"
  },
  "capital:薛": {
-  "mod": "SE of Tengzhou, Shandong",
+  "mod": "Guanqiao Town, Tengzhou, Shandong (Xue state ruins)",
   "note": "The Ren-surnamed state of Xue, descended from Xi Zhong. In the Warring States it was annexed by Qi (date unknown), and in 321 BC Qi enfeoffed Tian Ying there.",
   "old": "Xue"
  },
@@ -976,7 +976,7 @@
   "old": "Bulang"
  },
  "city:中牟": {
-  "mod": "around Hebi, Henan",
+  "mod": "around Shancheng District, Hebi, Henan",
   "note": "A Jin town. Around 490 BC Bi Xi held Zhongmou in revolt against the Zhao lineage and invited Confucius, who wanted to go (Analects, \"Yang Huo\").",
   "old": "Zhongmou"
  },
@@ -1101,7 +1101,7 @@
   "old": "Yindi"
  },
  "city:高唐": {
-  "mod": "E of Gaotang, Shandong",
+  "mod": "Lunzhen Town, Yucheng, Shandong (Gaotang city ruins)",
   "note": "A key town in northwestern Qi. In 554 BC Susha Wei of Qi held Gaotang in revolt and was put down by Duke Zhuang of Qi.",
   "old": "Gaotang"
  },
@@ -1166,7 +1166,7 @@
   "yt": "after 494 BC"
  },
  "culture:召陵之盟": {
-  "mod": "E of Yancheng District, Luohe, Henan",
+  "mod": "Zhaoling Town, Zhaoling District, Luohe, Henan",
   "note": "Duke Huan of Qi led the armies of eight states to invade Cai and attack Chu. Chu sent Qu Wan to the army: \"Chu has Fangcheng for its wall and the Han River for its moat.\" A covenant was made at Shaoling, and the armies withdrew.",
   "old": "Covenant of Shaoling",
   "yt": "656 BC"
@@ -2282,7 +2282,7 @@
   "old": "Xiapi"
  },
  "town:临晋": {
-  "mod": "E of Dali, Shaanxi",
+  "mod": "SW of Chaoyi Town, Dali, Shaanxi",
   "note": "Site of the Wangcheng of the Dali Rong; taken by Qin in 461 BC.",
   "old": "Linjin"
  },
@@ -2302,7 +2302,7 @@
   "old": "Lingzhi"
  },
  "town:任": {
-  "mod": "Jining, Shandong",
+  "mod": "Around Luqiao Town, Weishan, Shandong (Rencheng city ruins)",
   "note": "The small Feng-surnamed state of Ren, by tradition descended from Taihao; it still existed in the Warring States (Mencius, Gaozi II: \"Ji Ren was keeping Ren for him\"). The map does not show it separately but within Lu.",
   "old": "Ren"
  },
@@ -2351,7 +2351,7 @@
   "old": "Gouzhang"
  },
  "town:夔": {
-  "mod": "Zigui, Hubei",
+  "mod": "Guizhou Town, Zigui, Hubei (old county town)",
   "note": "The Mi-surnamed state of Kui (a branch fief of Chu), destroyed by Chu in 634 BC for failing to sacrifice to Zhurong and Yuxiong.",
   "old": "Kui"
  },
@@ -2385,7 +2385,7 @@
   "old": "Qinqiu"
  },
  "town:屯留": {
-  "mod": "S of Tunliu District, Changzhi, Shanxi",
+  "mod": "Gucheng Village, Tunliu District, Changzhi, Shanxi",
   "note": "Former land of the Liuxu of the Red Di, destroyed by Jin in 593 BC.",
   "old": "Tunliu"
  },
@@ -2512,7 +2512,7 @@
  },
  "town:牟": {
   "mod": "E of Laiwu District, Jinan, Shandong",
-  "note": "The small state of Mou, a dependency of Lu.",
+  "note": "The small state of Mou, a dependency of Lu. The map does not show it separately but within the area of the nearby Qi town of Ying.",
   "old": "Mou"
  },
  "town:王官": {
@@ -2536,7 +2536,7 @@
   "old": "Wan"
  },
  "town:砀": {
-  "mod": "S of Dangshan, Anhui",
+  "mod": "Mangshan Town, Yongcheng, Henan (Dang city ruins)",
   "old": "Dang"
  },
  "town:祁": {
@@ -2565,7 +2565,7 @@
   "old": "Liao"
  },
  "town:艾": {
-  "mod": "W of Xiushui, Jiangxi",
+  "mod": "around Longping Village, Zhajin Town, Xiushui, Jiangxi",
   "note": "A Wu town. Zuozhuan, 20th year of Duke Ai (475 BC): \"Prince Qingji of Wu repeatedly remonstrated with the Viscount of Wu, saying, 'If you do not change, you will surely perish.' He was not heeded. He went out to live at Ai.\" Du Yu's commentary: \"Ai was a Wu town; Yuzhang Commandery has an Ai County.\"",
   "old": "Ai"
  },
@@ -2575,12 +2575,12 @@
   "old": "Ku"
  },
  "town:蒙": {
-  "mod": "NE of Shangqiu, Henan",
+  "mod": "Mengqiangsi Village, Liangyuan District, Shangqiu, Henan",
   "note": "A Song town.",
   "old": "Meng"
  },
  "town:解": {
-  "mod": "Xiezhou, Yuncheng, Shanxi",
+  "mod": "SW of Linyi, Shanxi (Xieliangcheng)",
   "note": "A Jin town (Xieliang). Before taking power, Duke Hui of Jin (Yiwu) promised Qin five walled towns beyond the He, \"east to the bounds of Guo, south to Mount Hua, and inward as far as the city of Xieliang\"; he later broke his word, which led to the Battle of Hanyuan (645 BC).",
   "old": "Xie"
  },
@@ -2659,7 +2659,7 @@
   "old": "Yu"
  },
  "town:鄗": {
-  "mod": "SE of Gaoyi, Hebei",
+  "mod": "Guchengdian Town, Baixiang, Hebei (Haocheng ruins)",
   "old": "Hao"
  },
  "town:酅": {
@@ -2688,7 +2688,7 @@
   "old": "Yangfan"
  },
  "town:陈仓": {
-  "mod": "E of Baoji, Shaanxi",
+  "mod": "E of Baoji, Shaanxi (north bank of the Wei River)",
   "note": "Duke Wen of Qin obtained the \"Treasure of Chen\" here and set up a shrine to sacrifice to it.",
   "old": "Chencang"
  },
@@ -2698,7 +2698,7 @@
   "old": "Yulou"
  },
  "town:项": {
-  "mod": "Shenqiu, Henan",
+  "mod": "Huaidian Town, Shenqiu, Henan",
   "note": "The small state of Xiang, destroyed by Lu in 643 BC (one view: by Qi).",
   "old": "Xiang"
  },

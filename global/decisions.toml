@@ -33,6 +33,7 @@ split = [
   "shiqian:i:芦山峁",
   "shiqian:i:鸳鸯池",
   "shiqian:i:大荔",
+  "shiqian:i:西王村",   # 西王村遗址与民国卷补的芮城区域辅助点同在芮城，各自成组（2026-12 谭图审核改正第三批审查后补）
   "xiashang-xizhou:i:鄂（南阳）",   # 夏商西周卷西周晚期南迁的鄂（南阳夏饷铺），名字带「南阳」会被并进宛（南阳）的一组，另成一组（2026-12，上古第 2 批）
   # 夏商西周卷的遗址、方国之都与后世同处的城邑不是一回事（荆南寺—江陵、耆—黎城、辛村—黎阳、上村岭虢国墓地—陕州、营丘（一说临淄）—临淄），
   # 商的奄与鲁同在曲阜而不是一国：各自成组，奄的两条（商都、方国之都）并成一处（2026-12，上古第 2 批）
@@ -46,8 +47,8 @@ split = [
   "qinhan:i:单于庭（漠南）",         # 同上，都城条目
   "chunqiu:i:焦",        # 焦城在陕城东北隅（2026-11-21 坐标改到陕州故城），是陕城中的小城，仍单列
   "zhanguo:i:焦",        # 同上
-  "liangjin-nanbeichao:汉州",  # 两晋卷 581、隋唐卷隋初改标广汉郡（2026-11-22）后会经「广汉郡」并入秦汉、汉末的「雒」，两组坐标相距 14 km，仍分两组
-  "suitang:汉州",        # 同上
+  # 两晋卷、隋唐卷的汉州原与秦汉、汉末的「雒」分两组（两组坐标相距约 11 km）；2026-12 谭图审核改正第一批把汉州各卷都改到雒县故城（今广汉），
+  # 与雒是同一城，不再拆，雒的 ID 记进 [places.alias]
   "liangjin-nanbeichao:汾州",  # 两晋卷 581、隋唐卷隋初改标介州（2026-11-23）后会经「介州」并入 29 km 外的介休，仍分两组
   "suitang:汾州",        # 同上
   "minguo-xinzhongguo:铁原",     # 元明卷铁圆 1369 年起名铁原、溪州明代名永顺、伊斯克尔 1587 年起名托博尔斯克，会把民国卷的铁原（旧邑）、
@@ -57,12 +58,13 @@ split = [
   "qing:新义州", "minguo-xinzhongguo:新义州",   # 新义州是 20 世纪初新起的城，与义州（保州）相距 7 km，另成一组
   "minguo-xinzhongguo:东京", "minguo-xinzhongguo:i:东京", "qing:东京",   # 民国卷东京的点取在新宿一带，与江户城相距 6 km；照第 1 批南宁的办法仍分两组，民国卷一批再议
   "yuanming:马打蓝", "yuanming:i:马打蓝（哥打格德）", "qing:马打蓝",   # 马打蓝（哥打格德）与 1755 年新建的日惹相距 6 km，是两城
+  # 2026-12 谭图审核改正第一批：民国卷公安改到民国县城南平，原坐标留作区域辅助点「斗湖堤」（县境仍归公安），与汉末公安城同处，不并进「公安」
+  "minguo-xinzhongguo:斗湖堤", "qing:斗湖堤",
 ]
 merge = [
   ["qinhan:单于庭（漠南）", "qinhan:i:单于庭（漠南）"],   # 拆出后两者仍是一处
   ["xiashang-xizhou:i:奄", "xiashang-xizhou:i:奄国"],   # 夏商西周卷：南庚所迁的奄与其后的奄国是一处
   ["chunqiu:i:焦", "zhanguo:i:焦"],         # 春秋、战国两卷的焦
-  ["liangjin-nanbeichao:汉州", "suitang:汉州", "tangsong:汉州"],   # 拆出后仍与唐宋以后各卷的汉州是一处
   ["liangjin-nanbeichao:汾州", "suitang:汾州", "tangsong:汾州"],   # 同上，汾州
   ["yuanming:渝州", "yuanming:i:重庆（夏）"],   # 夏（明玉珍）的都城在渝州（重庆府），仍与民国卷的重庆分开（2026-11-28，元明清第 1 批）
   ["minguo-xinzhongguo:永顺", "qing:永顺"],   # 拆出后与民国卷同一点合为一组（2026-12-01，元明清第 4 批）
@@ -72,11 +74,15 @@ merge = [
   ["minguo-xinzhongguo:新义州", "qing:新义州"],
   ["minguo-xinzhongguo:东京", "minguo-xinzhongguo:i:东京", "qing:东京"],
   ["yuanming:马打蓝", "yuanming:i:马打蓝（哥打格德）", "qing:马打蓝"],
+  ["minguo-xinzhongguo:斗湖堤", "qing:斗湖堤"],   # 2026-12 谭图审核改正第一批，见上
 ]
 
 [places.keep]
 # 坐标改正不套用的条目（引用 = 原因）：一个点只有一个坐标，照城址挪了反而不对的（2026-11-19）
 "liangjin-nanbeichao:瀛州" = "乐成与本卷乐寿同在献县，挪过去两点重合；留在河间（487 年起瀛州治所）"
+"suitang:澶州·濮阳" = "唐宋卷 938 年起的澶州治所（德胜寨），本卷只参与分区，照唐宋卷坐标（670 年起两卷用同一组点）"   # 2026-12 谭图审核改正第三批审查后补
+"qinhan:秦·咸阳" = "秦内史（咸阳）这一只参与分区的点照原坐标：挪到窑店会并进汉长安（京兆尹，相距约 10 km），三秦、三辅之间的界线大块变动；本卷的咸阳都城条目在窑店（eras/qinhan/src/build.py 的 QIN_SEAT_LL）"   # 2026-12 谭图审核改正第二批
+"qinhan:善无" = "区域辅助点（不显示，随雁门郡），只参与分区；善无城由同城的定襄郡点（东汉治善无）表示"   # 2026-12 谭图审核改正第二批
 
 [places.id]
 # 已发布的全局 ID 不改（深链接 sel=place:… 跨卷通用）。秦汉卷并入后自动取名会变的，在这里钉住原 ID（2026-11-16）
@@ -321,8 +327,7 @@ merge = [
 # 同上，本卷后期的点按年代起名（late.txt 的 N=，如南通 1842 年叫通州）以后自动取名又变的，一并钉回
 "liangjin-nanbeichao:文单"      = "文单"                                    # 自动取名为「万象」
 "minguo-xinzhongguo:钦县"       = "钦县"                                    # 自动取名为「钦州（广西钦州）」
-"minguo-xinzhongguo:崖县"       = "崖县"                                    # 自动取名为「崖州（海南三亚）」
-"minguo-xinzhongguo:儋县"       = "儋县"                                    # 自动取名为「儋州（海南儋州）」
+# （民国卷崖县、儋县原也钉在这里；2026-12 谭图审核改正第一批分别并进「振州」「儋州」，旧 ID 记进 [places.alias]）
 "minguo-xinzhongguo:宝安"       = "宝安"                                    # 自动取名为「新安」
 "minguo-xinzhongguo:寻乌"       = "寻乌"                                    # 自动取名为「长宁」
 "minguo-xinzhongguo:邳县"       = "邳县"                                    # 自动取名为「邳州」
@@ -334,6 +339,12 @@ merge = [
 "tangsong:骠国"                 = "骠国"                                    # 832 年起作室利差呾罗以后自动取名为「室利差呾罗」
 "tangsong:通州"                 = "通州"                                    # 965 年起作达州以后自动取名为「达州」，「通州」改指北京通州
 "minguo-xinzhongguo:通州"       = "通州（北京通州）"                        # 同上，免得占走四川通州的 ID
+# 2026-12 谭图审核改正第一批：点位改到城址以后与后世同城的点连成一组，钉回原 ID（并进来的一组的 ID 记进 [places.alias]；钦州、振州、儋州三组另写了 [[place]]）
+"yuanming:庄浪" = "庄浪"                                                # 与民国永登并成一组
+"yuanming:芒部" = "芒部"                                                # 与民国镇雄并成一组
+# 2026-12 谭图审核改正第四批：宋元、民国卷补区域辅助点「罗浮」，与隋唐卷「陆州·宁海」自动归成一组，钉回原 ID
+"suitang:陆州·宁海" = "陆州（广西东兴东（罗浮））"                        # 自动取名为「罗浮」
+
 [places.alias]
 # 两个已发布的组被新加的卷连成一处时只能留一个 ID，丢掉的 ID 记在这里（旧 ID = 现在那一组里任一条），
 # 写进 places.jsonl 的 alias，页面深链接照旧认得（core/web/assemble.py 的 place_alias）（2026-11-29，元明卷第 2 批）
@@ -364,6 +375,22 @@ merge = [
 "碎叶（吉尔吉斯斯坦托克马克）" = "suitang:i:碎叶（突骑施牙帐）"      # 并入「碎叶」
 # 2026-12 元明卷归属与点位修正：庆和一点元明卷改作古笪罗（1832 年才有庆和省），与隋唐、唐宋的「古笪罗」连成一组，丢掉的 ID 是「庆和」
 "庆和" = "yuanming:庆和"                                            # 即「古笪罗」（芽庄）
+# 2026-12 谭图审核改正第一批：点位改到城址以后两组连成一处
+"崖县" = "minguo-xinzhongguo:崖县"                                  # 并入「振州」
+"儋县" = "minguo-xinzhongguo:儋县"                                  # 并入「儋州」
+"永登" = "minguo-xinzhongguo:永登"                                  # 并入「庄浪」
+"镇雄" = "minguo-xinzhongguo:镇雄"                                  # 并入「芒部」
+"雒" = "hanmosanguo:广汉郡"                                         # 雒县即汉州，并入「汉州」
+"钟祥" = "minguo-xinzhongguo:钟祥"                                  # 并入「郢州」
+"安国" = "minguo-xinzhongguo:安国"                                  # 并入「祁州（河北安国）」
+"即墨（山东平度东南）" = "qinhan:即墨"                              # 秦汉卷即墨改到即墨故城，并入「即墨」
+"广宗西" = "qinhan:巨鹿"                                         # 第一批补的区域辅助点，第三批由西汉巨鹿郡治「巨鹿」代替
+"灵宝" = "qing:灵宝"                                               # 2026-12 谭图审核改正第三批：元明、清卷的灵宝（老城）先作一组，审查后并入「虢州」（民国卷灵宝本在这一组）
+"成乐" = "qinhan:成乐"                                             # 2026-12 谭图审核改正第三批：秦汉卷成乐与「盛乐」同是土城子古城，并入
+"上谷郡" = "qinhan:上谷郡"                                          # 秦汉、汉末上谷郡改到沮阳故城，与战国沮阳、晋怀戎、唐以后妫州并为「妫州」
+"秭归" = "hanmosanguo:秭归"                                       # 2026-12 谭图审核改正第二批：先秦、秦汉、汉末各卷秭归改到旧县城归州镇，与「归州」同城，并入
+"定襄郡" = "hanmosanguo:定襄郡"                                     # 同上：战国卷善无改到右卫镇，与汉末卷定襄郡（治善无）同城，并为一组
+"鄚" = "zhanguo:i:鄚"                                              # 2026-12 谭图审核改正第二批：战国卷鄚改到鄚州镇，与民国卷任丘一起并入「莫州」
 
 
 # ================================================================ 地点：人工定组
@@ -378,7 +405,7 @@ refs = ["chunqiu:i:邺", "zhanguo:i:邺", "hanmosanguo:i:邺", "hanmosanguo:魏�
         "liangjin-nanbeichao:i:邺@335", "liangjin-nanbeichao:i:邺@350", "liangjin-nanbeichao:i:邺@357",
         "liangjin-nanbeichao:i:邺@534", "liangjin-nanbeichao:i:邺@550"]
 mod = "河北临漳邺城遗址"
-sites = [{lon = 114.34, lat = 36.32, to = 580, note = "邺北城（三台）一带，临漳县城西南，南距安阳约 18 km"}]
+sites = [{lon = 114.41, lat = 36.27, to = 580, note = "邺城遗址（邺北城、三台）一带，临漳县城西南，南距安阳约 19 km"}]
 note = "春秋齐桓公始筑；曹魏、后赵、冉魏、前燕、东魏、北齐六朝都城。580 年杨坚平尉迟迥，焚邺，居民南迁安阳，相州移治安阳。"
 
 [[place]]
@@ -513,8 +540,8 @@ note = "大梁、浚仪、汴州、开封府、汴梁。北魏陈留郡治浚仪
 [[place]]
 id = "平原"
 refs = ["zhanguo:i:平原", "hanmosanguo:平原郡", "qinhan:平原郡"]
-mod = "山东平原南"
-sites = [{lon = 116.43, lat = 37.17}]
+mod = "山东平原西南"
+sites = [{lon = 116.35, lat = 37.07, note = "平原故城（平原县西南张官店）"}]
 
 [[place]]
 id = "德州（陵城）"
@@ -555,7 +582,8 @@ sites = [{lon = 105.55, lat = 33.80}]
 id = "成州"
 refs = ["suitang:成州", "tangsong:成州", "songyuan:成州"]
 mod = "甘肃成县"
-sites = [{lon = 105.72, lat = 33.75}]
+sites = [{lon = 105.16, lat = 34.07, to = 762, note = "上禄（西和西北）：隋唐成州、汉阳郡治，宝应元年（762）没于吐蕃（2026-12 谭图审核改正第三批）"},
+         {lon = 105.72, lat = 33.75, from = 763, note = "同谷（今成县）：咸通七年（866）复置以后"}]
 
 [[seat]]
 ref = "liangjin-nanbeichao:成州"
@@ -667,7 +695,8 @@ sites = [{lon = 126.91, lat = 36.28}]
 id = "淮阴"
 refs = ["zhanguo:i:淮阴", "hanmosanguo:淮阴", "qinhan:淮阴", "minguo-xinzhongguo:淮阴"]
 mod = "江苏淮安淮阴区"
-sites = [{lon = 119.02, lat = 33.60}]
+sites = [{lon = 118.93, lat = 33.54, to = 1913, note = "淮阴故城（码头镇甘罗城一带）"},
+         {lon = 119.02, lat = 33.60, from = 1914, note = "民国淮阴县（清江浦）"}]
 
 [[place]]
 id = "楚州"
@@ -712,7 +741,7 @@ sites = [{lon = 113.12, lat = 36.20}]
 
 [[place]]
 id = "濮阳"
-refs = ["chunqiu:i:濮阳", "zhanguo:i:濮阳", "zhanguo:i:东郡", "hanmosanguo:东郡", "qinhan:东郡", "songyuan:澶州", "minguo-xinzhongguo:濮阳"]
+refs = ["chunqiu:i:濮阳", "zhanguo:i:濮阳", "zhanguo:i:东郡", "hanmosanguo:东郡", "qinhan:东郡", "songyuan:澶州", "minguo-xinzhongguo:濮阳", "tangsong:澶州·濮阳", "suitang:澶州·濮阳"]
 mod = "河南濮阳"
 sites = [{lon = 115.03, lat = 35.72, to = 937, note = "濮阳故城（卫都、秦汉东郡治）"},
          {lon = 115.03, lat = 35.76, from = 938, note = "德胜寨，后晋起澶州治所"}]
@@ -765,7 +794,7 @@ sites = [{lon = 111.13, lat = 37.51, note = "离石"}]
 id = "平舆"
 refs = ["zhanguo:i:平舆", "hanmosanguo:汝南郡", "qinhan:汝南郡"]
 mod = "河南平舆北"
-sites = [{lon = 114.62, lat = 32.96, note = "汉汝南郡治"}]
+sites = [{lon = 114.57, lat = 33.16, note = "沈国故城、汉平舆县（射桥镇古城村），汉汝南郡治"}]
 
 [[place]]
 id = "蔡州"
@@ -798,9 +827,10 @@ sites = [{lon = 110.90, lat = 34.63, note = "汉弘农县"}]
 
 [[place]]
 id = "虢州"
-refs = ["suitang:虢州", "tangsong:虢州", "songyuan:虢州", "minguo-xinzhongguo:灵宝"]
+refs = ["suitang:虢州", "tangsong:虢州", "songyuan:虢州", "minguo-xinzhongguo:灵宝", "yuanming:灵宝", "qing:灵宝"]
 mod = "河南灵宝"
-sites = [{lon = 110.88, lat = 34.52}]
+sites = [{lon = 110.88, lat = 34.52, note = "虢略镇：隋唐宋虢州治、今灵宝市区"},
+         {lon = 110.94, lat = 34.68, note = "灵宝老城（大王镇老城村一带）：元明清民国灵宝县城，1959 年因三门峡水库迁虢略镇"}]
 
 [[seat]]
 ref = "liangjin-nanbeichao:虢州"
@@ -816,7 +846,7 @@ sites = [{lon = 113.65, lat = 34.76, note = "管、管城"}]
 id = "荥阳"
 refs = ["zhanguo:i:荥阳", "hanmosanguo:荥阳", "qinhan:荥阳"]
 mod = "河南荥阳东北（古荥镇）"
-sites = [{lon = 113.40, lat = 34.82, note = "荥阳故城"}]
+sites = [{lon = 113.53, lat = 34.87, note = "荥阳故城（郑州惠济区古荥镇）"}]
 
 [[seat]]
 ref = "liangjin-nanbeichao:郑州"
@@ -832,7 +862,7 @@ sites = [{lon = 102.85, lat = 29.80, note = "秦汉严道"}]
 id = "汉嘉"
 refs = ["hanmosanguo:汉嘉", "qinhan:汉嘉"]
 mod = "四川芦山"
-sites = [{lon = 103.00, lat = 30.15}]
+sites = [{lon = 102.92, lat = 30.16, note = "芦山县城：秦汉青衣县、东汉汉嘉县治（2026-12 谭图审核改正第一批由 103.00,30.15 改）"}]
 
 [[place]]
 id = "雅州"
@@ -1051,14 +1081,15 @@ sites = [{lon = 86.50, lat = 42.05}]
 [[place]]
 id = "盛乐"
 anchor = "liangjin-nanbeichao:大利城"
-mod = "内蒙古和林格尔土城子"
-sites = [{lon = 111.82, lat = 40.38, note = "土城子遗址（盛乐、大利城、单于都护府）"}]
+add = ["qinhan:成乐"]   # 2026-12 谭图审核改正第三批：秦汉卷成乐同城，并入（ID 记进 [places.alias]）
+mod = "内蒙古和林格尔北（土城子古城）"
+sites = [{lon = 111.77, lat = 40.47, note = "土城子古城（和林格尔县城北约 12 km）：汉定襄郡治成乐（东汉属云中郡）、拓跋盛乐、隋大利城、唐单于都护府"}]
 
 [[place]]
 id = "舒"
 anchor = "hanmosanguo:庐江郡"
 mod = "安徽庐江西南"
-sites = [{lon = 117.30, lat = 31.25}]
+sites = [{lon = 117.17, lat = 31.19, note = "舒县故城，庐江西南"}]
 
 [[place]]
 id = "萧关"
@@ -1070,19 +1101,19 @@ sites = [{lon = 106.40, lat = 35.90}]
 id = "葭萌"
 anchor = "hanmosanguo:葭萌"
 mod = "四川广元昭化古城"
-sites = [{lon = 105.85, lat = 32.32}]
+sites = [{lon = 105.72, lat = 32.33, note = "昭化古城"}]
 
 [[place]]
 id = "贺州"
 anchor = "liangjin-nanbeichao:贺州"
 mod = "广西贺州贺街镇"
-sites = [{lon = 111.67, lat = 24.47, note = "临贺故城"}]
+sites = [{lon = 111.66, lat = 24.33, note = "临贺故城（贺街镇河西）"}]
 
 [[place]]
 id = "酸枣"
 anchor = "chunqiu:i:酸枣"
 mod = "河南延津西南"
-sites = [{lon = 114.20, lat = 35.20}]
+sites = [{lon = 114.12, lat = 35.11, note = "酸枣故城，延津西南"}]
 
 [[place]]
 id = "铁门"
@@ -1110,8 +1141,23 @@ sites = [{lon = 106.55, lat = 34.88}]
 [[place]]
 id = "陈仓"
 anchor = "hanmosanguo:陈仓"
+add = ["qing:宝鸡", "minguo-xinzhongguo:宝鸡"]   # 2026-12 谭图审核改正第二批：春秋卷陈仓改到秦汉陈仓城以后，清、民国卷的宝鸡不再自动连进这一组，照旧收在这里
 mod = "陕西宝鸡"
-sites = [{lon = 107.15, lat = 34.37, note = "陈仓，757 年改名宝鸡；今陈仓区虢镇是另一处"}]
+sites = [{lon = 107.23, lat = 34.37, to = 612, note = "秦汉陈仓城，在宝鸡市区东渭水北岸"},
+         {lon = 107.15, lat = 34.37, from = 613, note = "隋以后陈仓县移今宝鸡城（CHGIS 613 年已在此），757 年改名宝鸡"}]
+
+[[place]]
+id = "咸阳"
+anchor = "zhanguo:i:咸阳"
+mod = "陕西咸阳"
+sites = [{lon = 108.86, lat = 34.40, to = 590, note = "秦咸阳城遗址（渭城区窑店）：秦都，汉渭城县（CHGIS 咸阳县、渭城 108.85,34.41）；隋开皇十一年（591）县治西移杜邮"},
+         {lon = 108.71, lat = 34.33, from = 1369, note = "今咸阳市区：明洪武初（一说二年，1369）移治于此，清、民国咸阳县"}]   # 2026-12 谭图审核改正第二批：战国、秦汉卷咸阳改到窑店以后写明两处城址
+
+[[place]]
+id = "善无"
+anchor = "zhanguo:i:善无"
+mod = "山西右玉右卫镇"
+sites = [{lon = 112.34, lat = 40.16, note = "善无故城（右玉右卫镇）：战国赵、秦、西汉雁门郡治，东汉定襄郡治（CHGIS 善无县 112.34,40.16）"}]   # 2026-12 谭图审核改正第二批
 
 
 [[place]]
@@ -1155,6 +1201,217 @@ add = ["qing:i:伊犁（准噶尔）"]                      # 准噶尔汗廷（
 id = "毗阇耶"
 anchor = "yuanming:毗阇耶"
 add = ["qing:i:归仁（西山）", "songyuan:i:毗阇耶"]   # 西山朝的都城在阇槃（毗阇耶）故地，不是今归仁市区；宋元卷的占城都城条目 at 指向这一点
+
+
+# 2026-12 谭图审核改正第一批：东汉安定郡治临泾，与北魏以后的泾州（泾川）不是一城，不并
+[[place]]
+id = "安定郡"
+refs = ["hanmosanguo:安定郡", "qinhan:安定郡"]
+
+# 2026-12 谭图审核改正第一批：点位改到城址以后，同一地方的几处城址记在一组。不写起止年的城址各卷都算，各条坐标只要在其中一处
+# 2 km 以内就不改正（core/v1/registry.py 的 site_for）；写了起止年的只对年代相交的卷算。
+# 原来同在一处、改正以后分处两地的，仍留在原来那一组，页面深链接照旧指到原处。
+[[place]]
+id = "妫州"
+refs = ["tangsong:妫州", "songyuan:妫州", "suitang:怀戎", "suitang:i:怀戎", "minguo-xinzhongguo:怀来",
+        "hanmosanguo:上谷郡", "qinhan:上谷郡", "liangjin-nanbeichao:怀戎", "zhanguo:i:沮阳"]
+        # 原有秦汉卷前212 年由战国卷城邑沮阳生成的辅助点「秦·沮阳」；第二批把战国卷沮阳改到大古城村北以后与秦汉卷上谷郡同点，不再生成，删去
+mod = "河北怀来旧城"
+sites = [{lon = 115.68, lat = 40.35, from = 702, note = "清夷军城：唐长安二年（702）起妫州治，辽可汗州，元明清怀来（旧城，今没于官厅水库）"},
+         {lon = 115.68, lat = 40.31, to = 580, note = "沮阳故城（怀来大古城村北）：燕、秦汉上谷郡治，晋沮阳"},
+         {lon = 115.55, lat = 40.40, from = 581, to = 701, note = "怀戎：北齐以后至长安二年以前妫州（北燕州）治，确址待考"}]
+note = "上谷郡（沮阳）与妫州（怀来）相距约 4 km，同在今怀来一带；上谷郡原单独一组，ID 记进 [places.alias]"
+
+[[place]]
+id = "任"
+refs = ["hanmosanguo:任城国", "qinhan:任城国", "chunqiu:i:任", "qing:济宁", "minguo-xinzhongguo:济宁"]
+mod = "山东济宁"
+sites = [{lon = 116.59, lat = 35.41, note = "济宁（后世任城县、济州、济宁州治）"},
+         {lon = 116.69, lat = 35.24, note = "任城故城（微山鲁桥镇仲浅村一带）：春秋任国（杜预「任，今任城县也」）、汉任城县、任城国治（CHGIS 任城县 -224—463）；春秋卷的任（2026-12 谭图审核改正第二批）"}]
+
+[[place]]
+id = "黄"
+refs = ["hanmosanguo:东莱郡", "qinhan:东莱郡", "zhanguo:i:黄", "qing:黄县", "minguo-xinzhongguo:黄县"]
+mod = "山东龙口"
+sites = [{lon = 120.48, lat = 37.65, note = "明清黄县城（今龙口市区）"},
+         {lon = 120.67, lat = 37.63, note = "黄县故城（龙口黄城集，明清黄县东二十五里）：东汉东莱郡治"}]
+
+[[place]]
+id = "夷维"
+refs = ["chunqiu:i:夷维", "zhanguo:i:夷维", "qinhan:高密"]
+mod = "山东高密"
+sites = [{lon = 119.75, lat = 36.38, note = "夷维邑（今高密城区，汉夷安县）"},
+         {lon = 119.53, lat = 36.33, note = "城阴城（井沟镇田庄村东）：秦汉高密县、西汉高密国治；唐武德六年（623）高密县移治夷安城"}]
+
+[[place]]
+id = "黔州"
+refs = ["liangjin-nanbeichao:黔州", "suitang:黔州", "tangsong:黔州", "songyuan:黔州"]
+mod = "重庆彭水"
+sites = [{lon = 108.16, lat = 29.29, note = "彭水（今彭水县城）：唐贞观四年（630）以后黔州治，元明清彭水县"},
+         {lon = 108.43, lat = 29.53, note = "黔州故城（彭水东九十里，郁山一带）：北周奉州、隋至唐初黔州治（《元和郡县志》）"}]
+
+[[place]]
+id = "田州"
+refs = ["liangjin-nanbeichao:田州", "suitang:田州", "tangsong:田州", "songyuan:田州"]
+mod = "广西田阳"
+sites = [{lon = 106.95, lat = 23.65, note = "旧州（田阳东南）：唐田州、元田州路、明田州府治（1526 年以前）；1529 年以后田州土州移今田阳（106.91,23.73），宋元、元明、清三卷共用这一点，取合计较长的旧州"},
+         {lon = 106.60, lat = 23.90, note = "两晋卷区域辅助点（百色一带，其时未置田州）"}]
+
+[[place]]
+id = "钦州"
+refs = ["liangjin-nanbeichao:钦州", "suitang:钦州", "tangsong:钦州", "songyuan:钦州"]
+mod = "广西钦州东北"
+sites = [{lon = 108.72, lat = 22.07, note = "钦江故城（钦州东北五十里高沙）：梁安州（宋寿）、隋唐钦州治。宋初治所与迁安远的年代各说不一（CHGIS 972—1126 年治灵山，迁安远有天圣元年 1023、南宋 1127 两说），宋元卷这一点待第三批再定；安远（今钦州市区）另成「钦县」一组"}]
+
+[[place]]
+id = "泗州"
+refs = ["liangjin-nanbeichao:泗州", "suitang:泗州", "qing:宿迁", "minguo-xinzhongguo:宿迁"]
+mod = "江苏宿迁"
+sites = [{lon = 118.28, lat = 33.96, note = "宿迁县城（今宿迁市区）"},
+         {lon = 118.46, lat = 33.80, note = "宿预故城（宿迁东南古城山）：晋宿预，东魏以后东楚州、泗州治，唐开元二十三年（735）泗州移治临淮"}]
+
+[[place]]
+id = "安州"
+anchor = "liangjin-nanbeichao:安州"
+mod = "湖北安陆"
+sites = [{lon = 113.68, lat = 31.27, note = "今安陆：东晋太元十九年（394）以后安陆县，南北朝以后安州治"},
+         {lon = 113.76, lat = 31.03, note = "云梦楚王城：战国秦安陆（前278 年入秦，睡虎地秦简《编年记》「廿九年，攻安陆」）、秦汉安陆县（-278—393，CHGIS）；战国卷安陆（2026-12 谭图审核改正第二批）。春秋郧国在今安陆"}]
+
+[[place]]
+id = "泷州"
+anchor = "suitang:泷州"
+mod = "广东罗定"
+sites = [{lon = 111.44, lat = 22.55, note = "罗镜：泷水县（598—1303），梁至宋初（972）泷州治"},
+         {lon = 111.55, lat = 22.75, note = "罗定：元大德八年（1304）泷水县徙治羊禄坪，明罗定州；宋元、元明、清三卷共用这一点，取较长的一段"}]
+
+[[place]]
+id = "吉州"
+anchor = "liangjin-nanbeichao:吉州"
+mod = "江西吉安"
+sites = [{lon = 114.98, lat = 27.12, note = "今吉安：唐永淳元年（682）以后吉州治"},
+         {lon = 114.83, lat = 26.94, note = "汉庐陵故城（泰和西北三十里，今吉安西南）"}]
+note = "两晋庐陵郡治所有石阳一说，待考"
+
+[[place]]
+id = "即墨"
+refs = ["qinhan:即墨", "zhanguo:i:即墨"]   # 原有秦汉卷由战国卷秦郡治所生成的「秦·即墨」，第二批改到即墨故城以后与本点同点，不再生成
+mod = "山东平度东南"
+sites = [{lon = 120.27, lat = 36.70, note = "即墨故城（平度古岘镇大朱毛村）"}]
+
+[[place]]
+id = "公安"
+anchor = "hanmosanguo:公安"
+mod = "湖北公安"
+sites = [{lon = 112.23, lat = 30.06, note = "油江口公安城（今公安县城斗湖堤）：刘备所筑，汉末公安；南朝至明末（CHGIS 557—1627）、1955 年以后公安县治"},
+         {lon = 112.09, lat = 29.91, note = "南平：同治十二年（1873）至 1955 年公安县治"}]
+
+[[place]]
+id = "莫州"
+anchor = "tangsong:莫州"
+add = ["zhanguo:i:鄚", "minguo-xinzhongguo:任丘"]   # 2026-12 谭图审核改正第二批：战国卷鄚改到鄚州镇，与莫州（鄚县）同城；民国卷任丘即宋以后的莫州、任丘县城，与清卷任丘同组
+mod = "河北任丘"
+sites = [{lon = 116.11, lat = 38.86, to = 1072, note = "鄚县（任丘北鄚州镇）：战国鄚，秦汉至唐鄚县；唐景云二年（711）置鄚州（725 年改莫州），至宋熙宁五年（1072）州治"},
+         {lon = 116.09, lat = 38.71, from = 1073, to = 1265, note = "任丘（今任丘市区）：熙宁六年（1073）省莫县入任丘，莫州移治任丘（CHGIS 1073—1264，1265 年缺载，归此段）"},
+         {lon = 116.11, lat = 38.86, from = 1266, to = 1373, note = "元复置莫亭县，莫州治莫亭（鄚州镇，CHGIS 1266—1373）；元明卷的点在任丘，1281 年起写「莫州任丘县」"},
+         {lon = 116.09, lat = 38.71, from = 1374, note = "任丘：明洪武七年（1374）莫州废入任丘县，清、民国任丘县"}]
+
+[[place]]
+id = "罗州"
+anchor = "suitang:罗州"
+mod = "广东廉江"
+sites = [{lon = 110.32, lat = 21.74, note = "石城（清石城县东北三十里龙湖，今鹤地水库）：唐武德六年（623）以后罗州治"},
+         {lon = 110.27, lat = 21.60, note = "廉江：元以后石城县（CHGIS 1328 年起）；两晋卷区域辅助点也在这里"}]
+
+[[place]]
+id = "棣州"
+anchor = "tangsong:棣州"
+mod = "山东惠民"
+sites = [{lon = 117.65, lat = 37.38, from = 596, to = 914, note = "先棣州（惠民东南）"},
+         {lon = 117.65, lat = 37.30, from = 915, to = 1014, note = "古城马村（惠民东南）"},
+         {lon = 117.55, lat = 37.50, from = 1015, note = "今惠民"},
+         {lon = 117.73, lat = 37.50, to = 595, note = "汉魏厌次故城（惠民东桑落墅）：两晋卷（2026-12 谭图审核改正第三批）"}]
+
+[[place]]
+id = "泽州"
+anchor = "suitang:泽州"
+mod = "山西晋城"
+sites = [{lon = 112.85, lat = 35.50, note = "晋城：唐贞观元年（627）以后泽州治"},
+         {lon = 112.95, lat = 35.59, note = "高都（泽州县高都镇）：北魏建州、隋泽州治（CHGIS 464 年以前高都县在今晋城）"}]
+
+[[place]]
+id = "姚州"
+anchor = "suitang:姚州"
+mod = "云南姚安"
+sites = [{lon = 101.25, lat = 25.50, note = "姚州（唐麟德元年置，今姚安）"},
+         {lon = 101.18, lat = 25.57, note = "弄栋故城（姚安西北十七里光禄镇旧城村）"}]
+
+[[place]]
+id = "博州"
+anchor = "suitang:博州"
+mod = "山东聊城"
+sites = [{lon = 115.95, lat = 36.51, to = 498, note = "聊古庙（聊城西北）：汉至北魏聊城县"},
+         {lon = 116.04, lat = 36.53, from = 499, to = 991, note = "王城（聊城东北约 10 km 杨家集一带）：北魏太和二十三年以后聊城县、博州治（945 年曾迁巢陵）"},
+         {lon = 115.98, lat = 36.45, from = 992, note = "今聊城古城"}]
+
+[[place]]
+id = "上庸"
+anchor = "qinhan:上庸"
+mod = "湖北竹山西南"
+sites = [{lon = 110.11, lat = 32.20, note = "谭图春秋庸、西汉上庸（竹山西约 11 km）"}]
+
+[[place]]
+id = "振州"
+anchor = "tangsong:振州"
+add = ["minguo-xinzhongguo:崖县"]   # 民国卷崖县改到崖城（1954 年以前县治）；清卷 1842 年起接着用振州一点（late.txt「崖县 = 振州」），民国卷的崖县人工并进来
+
+[[place]]
+id = "儋州"
+anchor = "tangsong:儋州"
+add = ["minguo-xinzhongguo:儋县"]   # 民国卷儋县改到中和（1920 年以前县治；1925—1958 年在西南约 5 km 的新州）；清卷同上（「儋县 = 儋州」）
+
+[[place]]
+id = "太和城"
+refs = ["suitang:太和城", "tangsong:太和城", "songyuan:太和城", "suitang:i:太和城", "tangsong:i:太和城"]
+mod = "云南大理太和村"
+sites = [{lon = 100.19, lat = 25.63, note = "太和城遗址（大理太和村）"}]
+note = "隋唐卷都城条目曾因 at 取到 2.4 km 外的洱海一点而并进「叶榆」（src/compile_data.py 的 near_seed 已改为取最近的点），仍人工定组"
+
+[[place]]
+id = "魏州"
+anchor = "suitang:魏州"
+mod = "河北大名东北"
+sites = [{lon = 115.21, lat = 36.30, note = "魏州城、大名府故城（大名东北大街乡）：北周至明初，1401 年水毁；元明、清两卷 1402 年起作大名府故城（今大名城另立「大名」）"},
+         {lon = 115.30, lat = 36.33, to = 580, note = "汉晋元城（大名东北北门口一带）：阳平郡治"}]
+
+[[place]]
+id = "资州"
+anchor = "suitang:资州"
+add = ["liangjin-nanbeichao:资州"]   # 两晋卷这一点 280—580 年叫资中，改到汉晋资中县（今资阳）以后不再自动并进来，人工并入，深链接 place:资州 照旧
+mod = "四川资中"
+sites = [{lon = 104.85, lat = 29.78, note = "盘石（今资中）：北周以后资州治"},
+         {lon = 104.65, lat = 30.12, note = "资中故城（今资阳）：汉晋资中县，两晋卷"}]
+
+[[place]]
+id = "同州"
+refs = ["liangjin-nanbeichao:同州", "suitang:同州", "tangsong:同州", "songyuan:同州", "minguo-xinzhongguo:大荔",
+        "hanmosanguo:临晋", "qinhan:临晋", "chunqiu:i:临晋", "zhanguo:i:临晋"]
+mod = "陕西大荔"
+sites = [{lon = 109.94, lat = 34.80, from = 280, note = "今大荔：北魏以后华州、同州治（分段年份取两卷之界，确切迁治年代待考）"},
+         {lon = 110.11, lat = 34.78, to = 279, note = "临晋故城（大荔朝邑镇西南）：春秋大荔戎、战国至汉临晋"}]
+
+[[place]]
+id = "韩城"
+refs = ["hanmosanguo:夏阳", "qinhan:夏阳", "qing:韩城", "minguo-xinzhongguo:韩城"]
+mod = "陕西韩城"
+sites = [{lon = 110.45, lat = 35.48, note = "韩城"},
+         {lon = 110.41, lat = 35.39, note = "夏阳故城（韩城芝川镇）：秦汉夏阳县"}]
+
+[[place]]
+id = "镇西城"
+anchor = "songyuan:镇西城"
+mod = "云南盈江"
+sites = [{lon = 98.08, lat = 24.74, note = "干崖（今盈江旧城镇）：元镇西路、明干崖宣抚司治"},
+         {lon = 97.95, lat = 24.70, note = "南诏镇西城，确址待考（今盈江县城一带）"}]
 
 # ================================================================ 政权
 
@@ -1295,6 +1552,7 @@ by_era = [
   "莎车|莎车",              # 各卷译名体例：古代 Yarkand，民国用今名拼音
   "焉耆|焉耆",              # 同上：Karasahr / Yanqi
   "高昌|高昌",              # 麴氏高昌 Gaochang，回鹘高昌 Qocho
+  "陆州|陆州",              # 唐陆州（治乌雷、罗浮，今广西）Luzhou；李朝陆州（今越南广宁）Lục Châu（2026-12 谭图审核改正第三批）
   "陕州|陕县",              # 各卷县名体例：Shan County / Shanxian
   "随州|随县",              # 同上
   "潼关|潼关",              # 关隘 Tong Pass，民国县城 Tongguan，是两个对象
@@ -1331,3 +1589,174 @@ by_era = [
 "井陉|井陉" = "Jingxing Pass"       # 是关隘
 "奚王牙帐|奚王牙帐" = "Xi royal camp"
 "于阗|于阗" = "Kingdom of Khotan"
+
+# ---- 2026-12 谭图审核改正第三批：治所迁城、各卷点位分在几处的，仍作一组（不写起止年的城址各卷都算，见 core/v1/FORMAT.md）
+[[place]]
+id = "高州"
+anchor = "songyuan:高州"
+add = ["liangjin-nanbeichao:高州", "suitang:高州", "tangsong:高州"]
+mod = "广东高州"
+sites = [{lon = 111.00, lat = 22.02, note = "电白旧城（高州东北旧城村）：大历十一年（776）至元大德七年（1303）高州治，唐宋、宋元卷；元明、清卷 1304 年起电白县、1467 年起电白故城"},
+         {lon = 111.02, lat = 22.15, note = "良德（高州东北，今高州水库）：贞观二十三年（649）至大历十年高州治，隋唐卷"},
+         {lon = 111.89, lat = 21.87, note = "白沙（阳江西，安宁县）：两晋南朝高凉郡治（《晋书·地理志》首列安宁；CHGIS 高凉郡 289—413、479—589 在此），两晋卷"}]
+note = "元大德八年（1304）以后的高州治茂名（今高州城）另为「茂名」一组。"
+
+[[place]]
+id = "茂名"
+refs = ["yuanming:茂名", "qing:茂名", "minguo-xinzhongguo:茂名"]
+mod = "广东高州"
+sites = [{lon = 110.85, lat = 21.92, note = "茂名（今高州城，CHGIS 茂名县）：元大德八年（1304）以后高州路、府治，民国茂名县"}]
+
+[[place]]
+id = "合浦郡"
+anchor = "qinhan:合浦郡"
+add = ["liangjin-nanbeichao:廉州", "suitang:廉州", "tangsong:廉州", "songyuan:廉州", "yuanming:廉州", "qing:廉州"]
+mod = "广西合浦"
+sites = [{lon = 109.19, lat = 21.65, note = "合浦郡城（廉州镇草鞋村遗址）：汉合浦郡治"},
+         {lon = 109.20, lat = 21.68, note = "今合浦县城（廉州镇）：宋太平兴国八年（983）废廉州置太平军（治海门镇），咸平元年（998）复为廉州，治此；宋元、元明、清卷"},
+         {lon = 109.47, lat = 21.91, note = "旧州（浦北泉水镇旧州村）：汉唐合浦县，两晋合浦郡、隋唐廉州治，开宝五年（972）移石康"}]
+
+[[place]]
+id = "陆州"
+refs = ["suitang:陆州", "suitang:陆州西南", "tangsong:陆州", "tangsong:陆州·宁海", "tangsong:陆州西南", "liangjin-nanbeichao:陆州", "songyuan:陆州", "yuanming:陆州", "qing:陆州"]
+mod = "广西钦州钦南区东南"
+sites = [{lon = 108.74, lat = 21.63, note = "乌雷（钦州钦南区东南乌雷村）：上元二年（675）置陆州治此（CHGIS 乌雷县 668—767），隋唐、唐宋卷"},
+         {lon = 108.05, lat = 21.55, note = "罗浮（广西东兴东）：唐安海、宁海县，大历三年（768）至开宝五年（972）陆州治，唐宋卷「陆州·宁海」"},
+         {lon = 107.50, lat = 21.30, note = "越南广宁：唐陆州辖境（隋唐、唐宋卷区域辅助点「陆州西南」、两晋卷区域点），李朝陆州（Lục Châu），宋元以后各卷"}]
+note = "唐陆州治所在今广西（英文 Luzhou）；宋开宝五年（972）废，其南境后为李朝陆州（今越南广宁，英文 Lục Châu）。"
+
+[[place]]
+id = "思州"
+anchor = "songyuan:思州"
+add = ["suitang:思州", "tangsong:思州"]
+sites = [{lon = 107.90, lat = 28.50, note = "务川都濡：宋以后思州、务川"},
+         {lon = 108.49, lat = 28.56, note = "沿河（乌江东岸）：唐务川县、思州治（599—906），隋唐、唐宋卷"}]
+
+[[place]]
+id = "廓州"
+anchor = "songyuan:廓州"
+add = ["suitang:廓州", "tangsong:廓州", "minguo-xinzhongguo:贵德"]
+sites = [{lon = 101.40, lat = 36.03, note = "贵德：隋浇河郡治河津，宋元以后廓州、明清贵德"},
+         {lon = 101.43, lat = 36.04, note = "贵德河阴镇：民国贵德县城"},
+         {lon = 101.98, lat = 36.04, note = "化隆群科镇：唐廓州治，隋唐、唐宋卷"}]
+
+[[place]]
+id = "黄州"
+anchor = "songyuan:黄州"
+add = ["suitang:黄州", "tangsong:黄州", "tangsong:黄州·黄冈"]
+sites = [{lon = 114.87, lat = 30.45, note = "今黄冈黄州区：中和五年（885）以后黄州治"},
+         {lon = 114.80, lat = 30.85, note = "今武汉新洲区：齐衡州、隋唐黄州治，885 年以后作黄州故城"}]
+
+[[place]]
+id = "牟平"
+refs = ["liangjin-nanbeichao:牟平", "suitang:牟平"]
+sites = [{lon = 121.60, lat = 37.39, note = "今牟平：麟德二年（665）以后"},
+         {lon = 121.11, lat = 37.58, note = "古岘（福山区西北）：东汉至北齐牟平县，两晋卷"}]
+
+[[place]]
+id = "复州"
+anchor = "songyuan:复州"
+add = ["liangjin-nanbeichao:复州"]
+sites = [{lon = 113.16, lat = 30.66, note = "今天门：西魏以后竟陵、复州"},
+         {lon = 112.87, lat = 30.41, note = "竟陵故城（潜江西南）：两晋竟陵郡（317—556）"}]
+
+[[place]]
+id = "雷州"
+anchor = "songyuan:雷州"
+add = ["liangjin-nanbeichao:雷州"]
+sites = [{lon = 110.08, lat = 20.90, note = "今雷州：隋开皇十年（590）以后海康"},
+         {lon = 110.16, lat = 20.26, note = "徐闻故城（徐闻南）：两晋徐闻、齐康郡"}]
+
+[[place]]
+id = "蕲州"
+anchor = "songyuan:蕲州"
+add = ["songyuan:蕲州·罗州城", "yuanming:蕲州·罗州城", "qing:蕲州·罗州城", "liangjin-nanbeichao:蕲州"]   # 两晋卷蕲州在汉晋蕲春故城（审查后改），仍在这一组
+sites = [{lon = 115.34, lat = 30.07, note = "蕲州镇（麒麟山）：景定四年（1263）王益移治（CHGIS、嘉靖《蕲州志》；《宋史·地理志》作景定元年），宋元至清"},
+         {lon = 115.44, lat = 30.26, note = "罗州城（蕲春西北、漕河镇西北蕲水左岸）：南朝（齐筑城，北齐置罗州）至宋蕲州治；1263 年以后作蕲州故城（宋元卷「蕲州·罗州城」）"},
+         {lon = 115.32, lat = 30.14, to = 549, note = "汉晋蕲春故城（蕲州镇西北、蕲水东岸，CHGIS 汉蕲春县，确址待考）：两晋卷"}]
+
+[[place]]
+id = "巨鹿"
+refs = ["qinhan:巨鹿", "zhanguo:i:巨鹿"]
+mod = "河北平乡西南"
+sites = [{lon = 114.91, lat = 36.98, note = "巨鹿故城（平乡西南平乡镇）：战国赵巨鹿、秦巨鹿郡、西汉巨鹿郡治（东汉治廮陶）"}]
+
+[[place]]
+id = "垣"
+anchor = "zhanguo:i:垣"
+add = ["qing:垣曲", "minguo-xinzhongguo:垣曲"]
+mod = "山西垣曲"
+sites = [{lon = 111.88, lat = 35.10, note = "古城镇：宋至民国垣曲县治（CHGIS 960—1911），1959 年迁今县城（新城）；清卷、民国卷（2026-12 谭图审核改正第二批）"},
+         {lon = 111.81, lat = 35.15, note = "王垣（垣曲东南下亳城村一带）：战国魏垣、汉垣县，战国卷（2026-12 谭图审核改正第二批）"}]
+
+[[place]]
+id = "艾"
+anchor = "chunqiu:i:艾"
+add = ["zhanguo:i:艾", "qing:修水", "minguo-xinzhongguo:修水"]
+mod = "江西修水"
+sites = [{lon = 114.55, lat = 29.03, note = "今修水县城：清义宁州、民国修水县，清卷、民国卷"},
+         {lon = 114.24, lat = 29.01, note = "艾邑（修水渣津镇龙坪村一带）：春秋吴艾邑、汉艾县，春秋、战国卷（2026-12 谭图审核改正第二批）"}]
+
+[[place]]
+id = "蔚州"
+anchor = "suitang:蔚州"
+add = ["liangjin-nanbeichao:代", "qinhan:代", "zhanguo:i:代"]   # 战国卷代、两晋卷代、秦汉卷代都在代王城（第二批、第三批审查后改），仍在这一组
+sites = [{lon = 114.57, lat = 39.84, note = "今蔚县"},
+         {lon = 114.67, lat = 39.89, note = "代王城（蔚县东北）：战国代、秦汉代郡治（东汉移高柳）"}]
+
+[[place]]
+id = "大名"
+refs = ["yuanming:大名府·明", "qing:大名府·明", "minguo-xinzhongguo:大名"]
+mod = "河北大名"
+sites = [{lon = 115.15, lat = 36.28, note = "今大名城（艾家口）：建文三年（1401）府城水毁，次年移治于此，明清大名府、民国大名县"}]
+
+[[place]]
+id = "濠州"
+anchor = "songyuan:濠州"
+mod = "安徽凤阳临淮关"
+sites = [{lon = 117.64, lat = 32.90, note = "濠州故城（钟离，临淮关）：南北朝至元濠州、临濠府治，明清临淮县（1754 年省入凤阳县）"}]
+
+[[place]]
+id = "凤阳"
+refs = ["yuanming:凤阳", "qing:凤阳"]
+mod = "安徽凤阳"
+sites = [{lon = 117.54, lat = 32.87, note = "明中都城（今凤阳县城）：洪武七年（1374）以后凤阳府治"}]
+
+[[place]]
+id = "泷州"
+anchor = "suitang:泷州"
+mod = "广东罗定罗镜镇"
+sites = [{lon = 111.44, lat = 22.55, note = "泷水故城（罗镜镇）：隋唐泷州、宋元泷水县治，元大德八年（1304）徙罗定"}]
+
+[[place]]
+id = "罗定"
+refs = ["yuanming:罗定", "qing:罗定"]
+mod = "广东罗定"
+sites = [{lon = 111.57, lat = 22.77, note = "罗定：1304 年以后泷水县，万历五年（1577）罗定州"}]
+
+[[place]]
+id = "道州"
+anchor = "tangsong:道州"
+add = ["suitang:道州"]
+sites = [{lon = 111.60, lat = 25.53, note = "今道县：隋永阳、天宝以后道州"},
+         {lon = 111.37, lat = 25.57, note = "营道故城（道县西营山下）：唐初至天宝初（621—741）营州、道州治，隋唐卷"}]
+
+[[place]]
+id = "东武阳"
+refs = ["qinhan:东武阳", "hanmosanguo:东武阳"]
+sites = [{lon = 115.65, lat = 36.17, to = 190, note = "莘县南十八里铺：秦汉东武阳（CHGIS -242—190、谭图东汉图）"},
+         {lon = 115.58, lat = 36.07, from = 191, note = "朝城一带：191 年以后（谭图三国、西晋图）"}]
+
+[[place]]
+id = "魏县"
+anchor = "suitang:魏县"
+add = ["suitang:i:魏县", "liangjin-nanbeichao:魏县"]
+sites = [{lon = 115.12, lat = 36.27, to = 743, note = "魏县故城（大名西南）：秦汉魏县、隋开皇六年（586）至唐天宝二年魏县治，隋唐卷（宇文化及称帝于此）"},
+         {lon = 114.93, lat = 36.35, note = "今魏县（明洪武三年以后县城）：两晋卷区域辅助点"}]
+
+[[place]]
+id = "光山"
+refs = ["suitang:光山", "qing:光山", "minguo-xinzhongguo:光山"]
+mod = "河南光山"
+sites = [{lon = 114.90, lat = 32.01, note = "光山：北齐至唐太极元年（553—711）光州治，此后光山县"}]
+

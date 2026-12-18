@@ -5,7 +5,7 @@
 ## 一、拼音
 
 - 汉语拼音，不标声调；音节界限有歧义时加撇号：Xi'an、Wu'an、Rao'an、Nan'an、Ming'e。
-- 多音字按地名旧读：栎阳 Yueyang、阿 E、叶 She、六 Lu、番 Po、阳夏 Yangjia、召陵 Shaoling、城父 Chengfu、番吾 Powu、阏与 Yuyu、鄚 Mao、句注 Gouzhu、句章 Gouzhang、令支 Lingzhi、会稽 Kuaiji、濡水（今滦河）Nan River。
+- 多音字按地名旧读：栎阳 Yueyang、阿 E、叶 She、六 Lu、番 Po、阳夏 Yangjia、召陵 Shaoling、城父 Chengfu、番吾 Powu、阏与 Yuyu、鄚 Mao、句注 Gouzhu、句章 Gouzhang、令支 Lingzhi、会稽 Kuaiji、濡水（今滦河）Nan River、解 Xie（解梁 Xieliang、解梁城 Xieliangcheng）。
 - 地名多音字另有：商於 Shang and Wu、黾塞 Mengsai。
 - 赵都中牟（在今鹤壁一带）作 Zhongmou，英文著作多这样写；按语里《汉志》比附的汉河南郡中牟县也写 Zhongmou，以见是按同名比附。今河南中牟县读 Zhongmu（汉末、民国卷的今地用），两者不要统一。
 - 人名多音字：庞煖 Pang Nuan（英文文献通行读法）、召滑 Shao Hua、樗里疾 Chuli Ji、韩釐王 King Xi of Han、范蜎 Fan Yuan、寺区 Si'ou。
@@ -30,7 +30,7 @@
 - **通名**：关 Pass（函谷关 Hangu Pass），陉 Pass（井陉 Jingxing Pass），塞 Pass（居庸塞 Juyong Pass），津 Ford（孟津 Mengjin Ford）；郡 Commandery（陇西郡 Longxi Commandery），内史照音作 Neishi；山 Mount（单峰：Mount Tai、Mount Hua）或 Mountains（山脉：Taihang Mountains）；水、江、河 River（汾水 Fen River）；泽 Marsh（云梦泽 Yunmeng Marsh），湖 Lake；渠、沟 Canal（郑国渠 Zhengguo Canal、鸿沟 Honggou Canal）。
 - **单称的江、河**：战国时“江”“河”是专名，古名一栏照音作 Jiang、He，今名一栏写 Yangtze River、Yellow River。
 - **长城**：诸国所筑译作 Long Wall（魏河西长城 Wei Hexi Long Wall），与后世“万里长城”的整体概念区分；唯秦始皇连接增筑的新段译作 Great Wall（First Emperor's Great Wall），按英文习惯视为万里长城的开端。这是全图唯一一处中文同词、英文分译的例外，经作者审定。
-- **今地**：由小到大，逗号分隔：Fengxiang District, Baoji, Shaanxi。单字县加 County（Xia County、Ju County），多字县与县级市、地级市只写名（Danfeng、Lantian）；区作 District，镇 Town，乡 Township，村 Village；旗照写 Banner；遗址写名称本身（Yecheng ruins）。省名不加 Province。
+- **今地**：由小到大，逗号分隔：Fengxiang District, Baoji, Shaanxi。单字县加 County（Xia County、Ju County），多字县与县级市、地级市只写名（Danfeng、Lantian）；区作 District，镇 Town，乡 Township，村 Village；旗照写 Banner；遗址写名称本身（Yecheng ruins）；「某故城」「某县故城」作 X city ruins（Jimo city ruins、Qin Xianyang city ruins），「某国故城」作 X state ruins，「旧县城」作 old county town，名称里的「城」连写（解梁城 Xieliangcheng、禹王城 Yuwangcheng）（2026-12 谭图审核改正第二批）。省名不加 Province。
 - **方位**：E / W / S / N / NE / NW / SE / SW of …（山西临汾西南 = SW of Linfen, Shanxi）；“一带”作 around …；“—”或“间”连接的两地写 between … and … 或 A – B；“至”写 to。
 - **存疑**：括注里的“一说 X”写 (one view: X)，句末的“（一说）”写 (one view)；地望有争议 location disputed；治所未详 seat unknown，治所有争议 seat disputed；示意 schematic；湮废 vanished，淤废 silted up。避免括号套括号，改用分号。
 - **同名今县**：只在今地一栏、确需区分时括注所属地级市：Qi County (Hebi), Henan 与 Qi County (Kaifeng), Henan。

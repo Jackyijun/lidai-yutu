@@ -409,6 +409,7 @@ NAMES.update({
     "辰韩": "Jinhan",
     "弁韩": "Byeonhan",
     "南郡西": "Nan Commandery (west)",
+    "秭归东": "Zigui (east)",   # 汉末卷的区域辅助点（2026-12 谭图审核改正第二批），秦汉卷也读
     "南郡北": "Nan Commandery (north)",
     "南海西": "Nanhai (west)",
     "永昌南": "Yongchang (south)",

@@ -900,16 +900,6 @@
    "嘉应州": "Jiaying Zhou"
   }
  },
- "儋县": {
-  "n": {
-   "儋州": "Danzhou"
-  }
- },
- "崖县": {
-  "n": {
-   "崖州": "Yazhou"
-  }
- },
  "台北": {
   "n": {
    "艋舺": "Mengjia"
@@ -1122,11 +1112,6 @@
    "托克托城厅": "Tuoketuo Subprefecture"
   }
  },
- "田州": {
-  "n": {
-   "百色厅": "Baise Subprefecture"
-  }
- },
  "独石": {
   "n": {
    "独石口": "Dushikou",
@@ -1242,6 +1227,31 @@
   "n": {
    "金积堡": "Jinji Fort",
    "宁灵厅": "Ningling Subprefecture"
+  }
+ },
+ "百色": {
+  "n": {
+   "百色厅": "Baise Subprefecture"
+  }
+ },
+ "泗州": {
+  "n": {
+   "泗州故城": "Old city of Sizhou"
+  }
+ },
+ "虹县": {
+  "n": {
+   "泗州": "Sizhou"
+  }
+ },
+ "濠州": {
+  "n": {
+   "临淮故城": "Old city of Linhuai"
+  }
+ },
+ "盱眙": {
+  "n": {
+   "盱眙县（泗州寄治）": "Xuyi County (temporary seat of Sizhou)"
   }
  }
 }

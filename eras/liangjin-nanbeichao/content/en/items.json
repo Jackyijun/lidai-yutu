@@ -231,7 +231,7 @@
  },
  "capital:滑台@南燕": {
   "old": "Huatai",
-  "mod": "east of Hua County, Henan",
+  "mod": "Chengguan, Hua County, Henan",
   "note": "In 398 Murong De moved south from Ye to Huatai and styled himself King of Yan; he lost it the following year."
  },
  "capital:广固@南燕": {
@@ -261,7 +261,7 @@
  },
  "capital:滑台@翟魏": {
   "old": "Huatai",
-  "mod": "east of Hua County, Henan",
+  "mod": "Chengguan, Hua County, Henan",
   "note": "Zhai Liao of the Dingling occupied Huatai in 388 and styled himself Heavenly King of Wei."
  },
  "capital:成都@谯蜀": {
@@ -484,7 +484,7 @@
  },
  "battle:竟陵之战": {
   "old": "Battle of Jingling",
-  "mod": "around Tianmen, Hubei",
+  "mod": "northwest of Qianjiang, Hubei",
   "note": "Liu Hong, Inspector of Jing Province, made Tao Kan Grand Protector-General; Tao Kan crushed Zhang Chang at Jingling, taking tens of thousands of heads, and Zhang Chang's remaining forces under Shi Bing fled east to Yang Province.",
   "yt": "8th month, 303",
   "sides": "Jin defeated Zhang Chang",
@@ -882,9 +882,9 @@
   "sides": "Northern Wei defeated Xia",
   "cmd": "Tuoba Tao vs. Helian Chang"
  },
- "battle:滑台之战@河南滑县东": {
+ "battle:滑台之战@河南滑县城关镇": {
   "old": "Battle of Huatai (431)",
-  "mod": "east of Hua County, Henan",
+  "mod": "Chengguan, Hua County, Henan",
   "note": "After Dao Yanzhi's northern expedition, Zhu Xiuzhi held Huatai alone for months until his grain ran out and the city fell; Tan Daoji, coming to the rescue, brought his whole army home by \"counting sand as if it were grain\".",
   "yt": "2nd month, 431",
   "sides": "Northern Wei defeated Song",
@@ -914,9 +914,9 @@
   "sides": "Song defeated Northern Wei",
   "cmd": "Chen Xian vs. Tuoba Tao"
  },
- "battle:滑台之战@河南滑县东#2": {
+ "battle:滑台之战@河南滑县城关镇#2": {
   "old": "Battle of Huatai (450)",
-  "mod": "east of Hua County, Henan",
+  "mod": "Chengguan, Hua County, Henan",
   "note": "Wang Xuanmo besieged Huatai without taking it; Emperor Taiwu crossed the river to relieve it with an army said to number a million, its drums shaking heaven and earth, and Wang Xuanmo was routed and fled south.",
   "yt": "10th month, 450",
   "sides": "Northern Wei defeated Song",

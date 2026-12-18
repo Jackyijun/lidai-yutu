@@ -226,7 +226,9 @@ def rounded_contains(g, P):
         h = rings[0]
         for q in rings[1:]:
             h = h.symmetric_difference(q)
-        if h.contains(Q) and h.boundary.distance(Q) > 1e-9:
+        if h.geom_type not in ("Polygon", "MultiPolygon"):   # 取整后各环的对称差可能多出线段、点（成 GeometryCollection，其 boundary 为 None）：只留面（2026-12 谭图审核改正第二批，战国卷鄢、随两点）
+            h = shapely.union_all([x for x in shapely.get_parts(h) if x.geom_type in ("Polygon", "MultiPolygon")])
+        if not h.is_empty and h.contains(Q) and h.boundary.distance(Q) > 1e-9:
             return True
     return False
 

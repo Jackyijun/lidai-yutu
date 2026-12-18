@@ -49,7 +49,7 @@
  },
  "battle:即墨之战": {
   "cmd": "Tian Dan vs. Qi Jie",
-  "mod": "SE of Pingdu, Shandong",
+  "mod": "Guxian Town, Pingdu, Shandong (Jimo city ruins)",
   "note": "King Hui of Yan fell for a ruse to sow discord and replaced Yue Yi with Qi Jie. Tian Dan raided the Yan camp at night with his \"fire-ox formation\", the Yan army collapsed, and Qi recovered all of its seventy-odd towns.",
   "old": "Battle of Jimo",
   "sides": "Qi defeated Yan",
@@ -105,7 +105,7 @@
  },
  "battle:宜阳之战": {
   "cmd": "Gan Mao",
-  "mod": "Yiyang, Henan",
+  "mod": "Hancheng Town, Yiyang, Henan",
   "note": "King Wu of Qin wanted \"a road for chariots through Sanchuan, to peer at the house of Zhou\"; Gan Mao besieged Yiyang for five months, took it and beheaded sixty thousand. This opened Qin's gateway east into the Central Plains.",
   "old": "Battle of Yiyang",
   "sides": "Qin defeated Han",
@@ -287,7 +287,7 @@
   "yt": "233 BC"
  },
  "battle:蓝田之战": {
-  "mod": "Lantian, Shaanxi",
+  "mod": "W of Lantian, Shaanxi (west bank of the Ba River)",
   "note": "King Huai of Chu threw the state's entire army deep into Qin as far as Lantian and was defeated again; Han and Wei seized the chance to raid Chu as far south as Deng, forcing Chu to withdraw, gravely weakened.",
   "old": "Battle of Lantian",
   "sides": "Qin defeated Chu",
@@ -367,7 +367,7 @@
  },
  "battle:雕阴之战": {
   "cmd": "Gongsun Yan vs. Long Jia",
-  "mod": "S of Ganquan, Shaanxi",
+  "mod": "Daozhen Town, Ganquan, Shaanxi",
   "note": "Qin killed eighty thousand Wei troops, and Wei was forced to hand over all of Hexi; in 328 BC it also ceded the fifteen counties of Shang Commandery, giving Qin complete control west of the Yellow River.",
   "old": "Battle of Diaoyin",
   "sides": "Qin defeated Wei",
@@ -403,7 +403,7 @@
   "old": "Xiacai"
  },
  "capital:中牟": {
-  "mod": "around Hebi, Henan",
+  "mod": "around Shancheng District, Hebi, Henan",
   "note": "Marquis Xian of Zhao moved the capital here; in 386 BC Marquis Jing of Zhao moved it to Handan. At the end of the Spring and Autumn period Bi Xi held Zhongmou in revolt against Viscount Jian of Zhao; c. 382 BC Wey, with Wei's backing, \"pulled down the outer wall of Zhongmou\". Lying between Wei's Ye and Zhaoge, it sat where the borders of Zhao and Wei interlocked; the boundary on the map is schematic. In 361 BC Wei moved its capital to Daliang, and the Shuijing zhu says \"Zhao exchanged Zhongmou with Wei\" (that same year Wei gave Yuci and Yangyi to Zhao); the Zhao section of the Zhanguo ce instead records that Lou Huan \"rose in revolt with Zhongmou and went over to Liang\" (c. 300 BC), which does not agree. The Hanshu treatise on geography takes it to be Zhongmou County in Henan Commandery, a view already refuted by Chen Zan and the Suoyin.",
   "old": "Zhongmou"
  },
@@ -438,7 +438,7 @@
   "old": "Wu"
  },
  "capital:咸阳": {
-  "mod": "E of Xianyang, Shaanxi",
+  "mod": "Yaodian, Weicheng District, Xianyang, Shaanxi (Qin Xianyang city ruins)",
   "note": "Built under Shang Yang's direction; Duke Xiao of Qin moved the capital here in 350 BC. The Wei River ran through the city, and after unification it was the capital of the whole realm.",
   "old": "Xianyang"
  },
@@ -453,7 +453,7 @@
   "old": "Daliang"
  },
  "capital:大荔王城": {
-  "mod": "E of Dali, Shaanxi",
+  "mod": "SW of Chaoyi Town, Dali, Shaanxi",
   "note": "The Wangcheng built by the Dali Rong. Taken by Duke Ligong of Qin in 461 BC; later renamed Linjin.",
   "old": "Dali Wangcheng"
  },
@@ -463,7 +463,7 @@
   "old": "Anyi"
  },
  "capital:宜阳": {
-  "mod": "W of Yiyang, Henan",
+  "mod": "Hancheng Town, Yiyang, Henan (Yiyang city ruins)",
   "note": "For a time the capital of Viscount Wu of Han; a key town on Han's western border, \"a county in name, a commandery in fact\". Taken by the Qin general Gan Mao in 307 BC.",
   "old": "Yiyang"
  },
@@ -538,7 +538,7 @@
   "old": "Jiangzhou"
  },
  "capital:淳于": {
-  "mod": "NE of Anqiu, Shandong",
+  "mod": "NE of Anqiu, Shandong (Qicheng)",
   "note": "Originally the capital of the state of Zhou, later held by Qi. In 544 BC Duke Ping of Jin led the lords to build walls for Qi, and Qi moved again, from Yuanling to here. Chu destroyed Qi in 445 BC.",
   "old": "Chunyu"
  },
@@ -658,7 +658,7 @@
   "old": "Nanzheng"
  },
  "city:即墨": {
-  "mod": "SE of Pingdu, Shandong",
+  "mod": "Guxian Town, Pingdu, Shandong (Jimo city ruins)",
   "note": "With Ju, one of the only two Qi towns that held out after Yue Yi crushed Qi; Tian Dan restored the state from here. One of Qi's \"Five Capitals\".",
   "old": "Jimo"
  },
@@ -673,7 +673,7 @@
   "old": "Wan"
  },
  "city:平原": {
-  "mod": "Pingyuan, Shandong",
+  "mod": "SW of Pingyuan, Shandong (Zhangguandian)",
   "note": "Key place in northwestern Qi. By one view (Shiji zhengyi), the title of Lord Pingyuan, Zhao Sheng of Zhao, comes from this place; his fief was at Dongwucheng.",
   "old": "Pingyuan"
  },
@@ -713,7 +713,7 @@
   "old": "Fushi"
  },
  "city:荥阳": {
-  "mod": "Xingyang, Henan",
+  "mod": "Guxing Town, Huiji District, Zhengzhou, Henan (Xingyang city ruins)",
   "note": "Where the He and the Ji meet, site of the Ao Granary and start of the Honggou Canal; the hub of water and land transport in the Central Plains.",
   "old": "Xingyang"
  },
@@ -723,7 +723,7 @@
   "old": "Ju"
  },
  "city:薛": {
-  "mod": "SE of Tengzhou, Shandong",
+  "mod": "Guanqiao Town, Tengzhou, Shandong (Xue state ruins)",
   "note": "Fief of Lord Mengchang, Tian Wen, who kept several thousand retainers, among them the men \"who crowed like cocks and stole like dogs\".",
   "old": "Xue"
  },
@@ -763,7 +763,7 @@
   "old": "Yongshi"
  },
  "city:高唐": {
-  "mod": "E of Gaotang, Shandong",
+  "mod": "Lunzhen Town, Yucheng, Shandong (Gaotang city ruins)",
   "note": "One of Qi's \"Five Capitals\", a key northwestern town on the ancient Yellow River guarding against Zhao. King Wei of Qi: \"I have a minister called Panzi; I have him guard Gaotang, and the men of Zhao dare not come east to fish in the He.\"",
   "old": "Gaotang"
  },
@@ -906,7 +906,7 @@
   "yt": "307 BC"
  },
  "culture:荀子·兰陵": {
-  "mod": "Lanling, Shandong",
+  "mod": "Lanling Town, Lanling, Shandong",
   "note": "In his later years Xunzi was made magistrate of Lanling by Lord Chunshen and spent the rest of his life there writing; Han Fei and Li Si were both his students.",
   "old": "Xunzi · Lanling",
   "yt": "c. 255–238 BC"
@@ -960,7 +960,7 @@
   "zhi": "Zhangzi"
  },
  "jun:上谷郡": {
-  "mod": "Seat: Juyang (SE of Huailai, Hebei)",
+  "mod": "Seat: Juyang (N of Dagucheng Village, Huailai, Hebei)",
   "note": "Taken over from Yan.",
   "old": "Shanggu Commandery",
   "zhi": "Juyang"
@@ -1056,7 +1056,7 @@
   "zhi": "Boyang"
  },
  "jun:即墨郡": {
-  "mod": "Seat: Jimo (SE of Pingdu, Shandong)",
+  "mod": "Seat: Jimo (Guxian Town, Pingdu, Shandong)",
   "note": "A Qin clay sealing reads \"governor of Jimo\": the Jiaodong region.",
   "old": "Jimo Commandery",
   "zhi": "Jimo"
@@ -1086,7 +1086,7 @@
   "zhi": "Jinyang"
  },
  "jun:巨鹿郡": {
-  "mod": "Seat: Julu (Pingxiang, Hebei)",
+  "mod": "Seat: Julu (SW of Pingxiang, Hebei)",
   "note": "Set up from eastern Zhao (date of establishment uncertain).",
   "old": "Julu Commandery",
   "zhi": "Julu"
@@ -1242,7 +1242,7 @@
   "zhi": "Didao"
  },
  "jun:雁门郡": {
-  "mod": "Seat: Shanwu (S of Youyu, Shanxi)",
+  "mod": "Seat: Shanwu (Youwei Town, Youyu, Shanxi)",
   "note": "Taken over from Zhao.",
   "old": "Yanmen Commandery",
   "zhi": "Shanwu"
@@ -2026,7 +2026,7 @@
   "old": "Zhongdu"
  },
  "town:临晋": {
-  "mod": "E of Dali, Shaanxi",
+  "mod": "SW of Chaoyi Town, Dali, Shaanxi",
   "note": "Key place in Hexi between Qin and Wei, at a Yellow River ford.",
   "old": "Linjin"
  },
@@ -2068,7 +2068,7 @@
   "old": "Ji"
  },
  "town:内黄": {
-  "mod": "NW of Neihuang, Henan",
+  "mod": "around Gucheng Village, Rengu Town, Tangyin, Henan",
   "old": "Neihuang"
  },
  "town:南安": {
@@ -2076,7 +2076,7 @@
   "old": "Nan'an"
  },
  "town:博昌": {
-  "mod": "S of Boxing, Shandong",
+  "mod": "SE of Boxing, Shandong",
   "old": "Bochang"
  },
  "town:卢氏": {
@@ -2094,22 +2094,22 @@
   "old": "Gouzhang"
  },
  "town:召陵": {
-  "mod": "E of Yancheng District, Luohe, Henan",
+  "mod": "Zhaoling Town, Zhaoling District, Luohe, Henan",
   "note": "Where Duke Huan of Qi made a covenant with Chu (656 BC).",
   "old": "Shaoling"
  },
  "town:叶": {
-  "mod": "S of Ye County, Henan",
+  "mod": "Yeyi Town, Ye County, Henan (Ye city ruins)",
   "note": "Fief of Shen Zhuliang, the Lord of She in the fable \"The Lord of She Loves Dragons\".",
   "old": "She"
  },
  "town:善无": {
-  "mod": "S of Youyu, Shanxi",
+  "mod": "Youwei Town, Youyu, Shanxi",
   "note": "Seat of Zhao's Yanmen Commandery.",
   "old": "Shanwu"
  },
  "town:垣": {
-  "mod": "SE of Yuanqu, Shanxi",
+  "mod": "SE of Yuanqu, Shanxi (Xiabocheng Village)",
   "old": "Yuan"
  },
  "town:城固": {
@@ -2160,13 +2160,13 @@
   "old": "Juchao"
  },
  "town:屯留": {
-  "mod": "S of Tunliu District, Changzhi, Shanxi",
+  "mod": "Gucheng Village, Tunliu District, Changzhi, Shanxi",
   "note": "Chengjiao, Lord Chang'an, rebelled against Qin at Tunliu (239 BC).",
   "old": "Tunliu"
  },
  "town:巨鹿": {
-  "mod": "Pingxiang, Hebei",
-  "note": "On the Dalu Marsh.",
+  "mod": "SW of Pingxiang, Hebei (Pingxiang Town)",
+  "note": "The Dalu Marsh lies to its north.",
   "old": "Julu"
  },
  "town:巫": {
@@ -2185,7 +2185,7 @@
   "old": "Pingcheng"
  },
  "town:平舆": {
-  "mod": "N of Pingyu, Henan",
+  "mod": "Gucheng Village, Sheqiao Town, Pingyu, Henan",
   "note": "The Qin general Wang Jian took the land from Chen south to Pingyu (224 BC).",
   "old": "Pingyu"
  },
@@ -2195,7 +2195,7 @@
   "old": "Yanling"
  },
  "town:当阳": {
-  "mod": "E of Dangyang, Hubei",
+  "mod": "S of Jingmen, Hubei",
   "old": "Dangyang"
  },
  "town:怀": {
@@ -2214,7 +2214,7 @@
   "old": "Fangling"
  },
  "town:扶柳": {
-  "mod": "NW of Jizhou, Hebei",
+  "mod": "Fuliucheng Village, Jizhou District, Hengshui, Hebei",
   "old": "Fuliu"
  },
  "town:新城": {
@@ -2250,7 +2250,7 @@
   "old": "Quyang"
  },
  "town:朐忍": {
-  "mod": "W of Yunyang, Chongqing",
+  "mod": "Jiuxianping, Yunyang, Chongqing",
   "old": "Quren"
  },
  "town:朝歌": {
@@ -2315,7 +2315,7 @@
   "old": "Yuanling"
  },
  "town:沮阳": {
-  "mod": "SE of Huailai, Hebei",
+  "mod": "N of Dagucheng Village, Huailai, Hebei",
   "note": "Seat of Yan's Shanggu Commandery.",
   "old": "Juyang"
  },
@@ -2392,11 +2392,11 @@
   "old": "Xiang"
  },
  "town:石邑": {
-  "mod": "Luquan District, Shijiazhuang, Hebei",
+  "mod": "Nanguyi Village, Luquan District, Shijiazhuang, Hebei (Shiyi city ruins)",
   "old": "Shiyi"
  },
  "town:砀": {
-  "mod": "S of Dangshan, Anhui",
+  "mod": "Mangshan Town, Yongcheng, Henan (Dang city ruins)",
   "old": "Dang"
  },
  "town:碣石": {
@@ -2410,7 +2410,7 @@
   "old": "Lishi"
  },
  "town:秭归": {
-  "mod": "Zigui, Hubei",
+  "mod": "Guizhou Town, Zigui, Hubei (old county town)",
   "note": "Home town of Qu Yuan.",
   "old": "Zigui"
  },
@@ -2447,11 +2447,11 @@
   "old": "Shu"
  },
  "town:舞阳": {
-  "mod": "W of Wuyang, Henan",
+  "mod": "E of Yeyi Town, Ye County, Henan (Wuyang city ruins)",
   "old": "Wuyang"
  },
  "town:艾": {
-  "mod": "W of Xiushui, Jiangxi",
+  "mod": "around Longping Village, Zhajin Town, Xiushui, Jiangxi",
   "old": "Ai"
  },
  "town:苦": {
@@ -2473,8 +2473,8 @@
   "old": "Xichui"
  },
  "town:解": {
-  "mod": "Xiezhou, Yuncheng, Shanxi",
-  "note": "On Lake Xie (the salt lake); home town of Guan Yu.",
+  "mod": "SW of Linyi, Shanxi (Xieliangcheng)",
+  "note": "Near Lake Xie (the salt lake); home town of Guan Yu.",
   "old": "Xie"
  },
  "town:许": {
@@ -2550,11 +2550,11 @@
   "old": "Juan"
  },
  "town:鄗": {
-  "mod": "SE of Gaoyi, Hebei",
+  "mod": "Guchengdian Town, Baixiang, Hebei (Haocheng ruins)",
   "old": "Hao"
  },
  "town:鄚": {
-  "mod": "N of Renqiu, Hebei",
+  "mod": "Maozhou Town, N of Renqiu, Hebei",
   "note": "Home town of the famous physician Bian Que (one view).",
   "old": "Mao"
  },
@@ -2569,7 +2569,7 @@
   "old": "Suanzao"
  },
  "town:重泉": {
-  "mod": "SE of Pucheng, Shaanxi",
+  "mod": "Chongquan Village, Longchi, Pucheng, Shaanxi",
   "old": "Chongquan"
  },
  "town:钟离": {
@@ -2615,7 +2615,7 @@
   "old": "Luo"
  },
  "town:项": {
-  "mod": "Shenqiu, Henan",
+  "mod": "Huaidian Town, Shenqiu, Henan",
   "note": "Where the family of Xiang Yan and Xiang Yu came from.",
   "old": "Xiang"
  },

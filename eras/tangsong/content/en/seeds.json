@@ -535,7 +535,7 @@
   }
  },
  "黎州": {
-  "mod": "Hanyuan, Sichuan",
+  "mod": "Qingxi, Hanyuan, Sichuan",
   "n": {
    "黎州": "Lizhou",
    "洪源郡": "Hongyuan Commandery"
@@ -620,7 +620,7 @@
   }
  },
  "思州": {
-  "mod": "Wuchuan, Guizhou",
+  "mod": "Yanhe (east bank of the Wu River), Guizhou",
   "n": {
    "思州": "Sizhou",
    "宁夷郡": "Ningyi Commandery"
@@ -808,14 +808,15 @@
   }
  },
  "黄州": {
-  "mod": "Huanggang, Hubei",
+  "mod": "Xinzhou District, Wuhan, Hubei",
   "n": {
    "黄州": "Huangzhou",
-   "齐安郡": "Qi'an Commandery"
+   "齐安郡": "Qi'an Commandery",
+   "黄州故城": "Old city of Huangzhou"
   }
  },
  "蕲州": {
-  "mod": "Qichun, Hubei",
+  "mod": "northwest of Qichun, Hubei (Luozhou City site)",
   "n": {
    "蕲州": "Qizhou",
    "蕲春郡": "Qichun Commandery"
@@ -936,7 +937,7 @@
   }
  },
  "滑州": {
-  "mod": "east of Hua County, Henan",
+  "mod": "Chengguan, Hua County, Henan",
   "n": {
    "滑州": "Huazhou",
    "灵昌郡": "Lingchang Commandery"
@@ -1051,14 +1052,14 @@
   }
  },
  "泗州": {
-  "mod": "opposite Xuyi, Jiangsu (now under Hongze Lake)",
+  "mod": "north bank of the Huai opposite Xuyi, Jiangsu (Sizhou city site)",
   "n": {
    "泗州": "Sizhou",
    "临淮郡": "Linhuai Commandery"
   }
  },
  "濠州": {
-  "mod": "Linhuai, Fengyang, Anhui",
+  "mod": "Linhuaiguan, Fengyang, Anhui (Haozhou city site)",
   "n": {
    "濠州": "Haozhou",
    "钟离郡": "Zhongli Commandery"
@@ -1090,7 +1091,7 @@
   }
  },
  "博州": {
-  "mod": "Liaocheng, Shandong",
+  "mod": "northeast of Liaocheng, Shandong",
   "n": {
    "博州": "Bozhou",
    "博平郡": "Boping Commandery"
@@ -1337,7 +1338,7 @@
   }
  },
  "岚州": {
-  "mod": "Lan County, Shanxi",
+  "mod": "Lancheng, north of Lan County, Shanxi",
   "n": {
    "岚州": "Lanzhou",
    "楼烦郡": "Loufan Commandery"
@@ -1487,7 +1488,7 @@
   }
  },
  "廓州": {
-  "mod": "around Guide, Qinghai",
+  "mod": "Qunke, Hualong, Qinghai",
   "n": {
    "廓州": "Kuozhou",
    "宁塞郡": "Ningsai Commandery"
@@ -1879,7 +1880,7 @@
   }
  },
  "高州": {
-  "mod": "Gaozhou, Guangdong",
+  "mod": "northeast of Gaozhou, Guangdong (Dianbai city site)",
   "n": {
    "高州": "Gaozhou",
    "高凉郡": "Gaoliang Commandery"
@@ -1893,7 +1894,7 @@
   }
  },
  "罗州": {
-  "mod": "Lianjiang, Guangdong",
+  "mod": "northeast of Lianjiang, Guangdong (Hedi Reservoir)",
   "n": {
    "罗州": "Luozhou",
    "招义郡": "Zhaoyi Commandery",
@@ -1901,7 +1902,7 @@
   }
  },
  "泷州": {
-  "mod": "Luoding, Guangdong",
+  "mod": "Luojing, Luoding, Guangdong",
   "n": {
    "泷州": "Shuangzhou",
    "开阳郡": "Kaiyang Commandery",
@@ -2065,7 +2066,7 @@
   }
  },
  "廉州": {
-  "mod": "Hepu, Guangxi",
+  "mod": "Jiuzhou, Pubei, Guangxi",
   "n": {
    "廉州": "Lianzhou",
    "合浦郡": "Hepu Commandery"
@@ -2117,7 +2118,7 @@
   }
  },
  "田州": {
-  "mod": "around Baise, Guangxi (loose-rein prefecture)",
+  "mod": "Jiuzhou, southeast of Tianyang, Guangxi (loose-rein prefecture)",
   "n": {
    "田州": "Tianzhou",
    "横山郡": "Hengshan Commandery"
@@ -2155,10 +2156,11 @@
   }
  },
  "陆州": {
-  "mod": "Quảng Ninh, Vietnam",
+  "mod": "southeast of Qinnan District, Qinzhou, Guangxi (Wulei)",
   "n": {
-   "陆州": "Lục Châu",
-   "玉山郡": "Yushan Commandery"
+   "陆州": "Luzhou",
+   "玉山郡": "Yushan Commandery",
+   "陆州故城": "Old city of Luzhou"
   }
  },
  "长州": {
@@ -2807,6 +2809,25 @@
   "n": {
    "米脂": "Mizhi",
    "静州": "Jingzhou"
+  }
+ },
+ "黄州·黄冈": {
+  "mod": "Huangzhou District, Huanggang, Hubei",
+  "n": {
+   "黄州": "Huangzhou"
+  }
+ },
+ "澶州·濮阳": {
+  "mod": "Puyang, Henan",
+  "n": {
+   "澶州": "Chanzhou"
+  }
+ },
+ "陆州·宁海": {
+  "mod": "east of Dongxing, Guangxi (Luofu)",
+  "n": {
+   "陆州": "Luzhou",
+   "陆州故城": "Old city of Luzhou"
   }
  }
 }

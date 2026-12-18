@@ -693,7 +693,7 @@
   }
  },
  "儋县": {
-  "mod": "Danzhou, Hainan",
+  "mod": "Zhonghe Town, Danzhou, Hainan",
   "n": {
    "儋县": "Danxian"
   }
@@ -792,7 +792,7 @@
   }
  },
  "公安": {
-  "mod": "Gong'an, Hubei",
+  "mod": "Nanping Town, Gong'an, Hubei",
   "n": {
    "公安": "Gong'an"
   }
@@ -1822,7 +1822,7 @@
   }
  },
  "垣曲": {
-  "mod": "Yuanqu, Shanxi",
+  "mod": "Gucheng Town, Yuanqu, Shanxi",
   "n": {
    "垣曲": "Yuanqu"
   }
@@ -2083,7 +2083,7 @@
   }
  },
  "大通": {
-  "mod": "Datong, Qinghai",
+  "mod": "Chengguan Town, Datong, Qinghai",
   "n": {
    "大通": "Datong"
   }
@@ -2567,7 +2567,7 @@
   }
  },
  "宝安": {
-  "mod": "Shenzhen, Guangdong",
+  "mod": "Nantou, Shenzhen, Guangdong",
   "n": {
    "宝安": "Bao'an"
   }
@@ -2771,7 +2771,7 @@
   }
  },
  "崖县": {
-  "mod": "Sanya, Hainan",
+  "mod": "Yacheng, Sanya, Hainan",
   "n": {
    "崖县": "Yaxian"
   }
@@ -3411,7 +3411,7 @@
   }
  },
  "怀来": {
-  "mod": "Huailai, Hebei",
+  "mod": "old town of Huailai, Hebei",
   "n": {
    "怀来": "Huailai"
   }
@@ -4592,7 +4592,7 @@
   }
  },
  "汉源": {
-  "mod": "Hanyuan, Sichuan",
+  "mod": "Qingxi Town, Hanyuan, Sichuan",
   "n": {
    "汉源": "Hanyuan"
   }
@@ -4782,7 +4782,7 @@
   }
  },
  "河池": {
-  "mod": "Hechi, Guangxi",
+  "mod": "Hechi Town, Jinchengjiang District, Hechi, Guangxi",
   "n": {
    "河池": "Hechi"
   }
@@ -5280,7 +5280,7 @@
   }
  },
  "灵宝": {
-  "mod": "Lingbao, Henan",
+  "mod": "old town northeast of Lingbao, Henan",
   "n": {
    "灵宝": "Lingbao"
   }
@@ -6352,7 +6352,7 @@
   }
  },
  "茂名": {
-  "mod": "Maoming, Guangdong",
+  "mod": "Gaozhou, Guangdong",
   "n": {
    "茂名": "Maoming"
   }
@@ -7016,7 +7016,7 @@
   }
  },
  "通道": {
-  "mod": "Tongdao, Hunan",
+  "mod": "Xianxi Town, Tongdao, Hunan",
   "n": {
    "通道": "Tongdao"
   }
@@ -7114,7 +7114,7 @@
   }
  },
  "邳县": {
-  "mod": "Pizhou, Jiangsu",
+  "mod": "Picheng Town, Pizhou, Jiangsu",
   "n": {
    "邳县": "Pixian"
   }
