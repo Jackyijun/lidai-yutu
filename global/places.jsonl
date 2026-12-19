@@ -977,6 +977,7 @@
 {"id":"掸邦东北","n":"掸邦东北","names":["掸邦东北"],"mod":"缅甸掸邦东北部（佤山）","lon":98.9,"lat":22.3,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:掸邦东北","qing:掸邦东北"]}
 {"id":"阿墩子","n":"阿墩子","names":["阿墩子"],"mod":"云南德钦","lon":98.9,"lat":28.47,"eras":["qing"],"refs":["qing:阿墩子"],"en":"Adunzi"}
 {"id":"惠通桥","n":"惠通桥","names":["惠通桥"],"mod":"云南龙陵、施甸交界怒江惠通桥","lon":98.94,"lat":24.62,"eras":["minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:i:883"],"en":"Huitong Bridge"}
+{"id":"金塔北","n":"金塔北","names":["金塔北"],"mod":"甘肃金塔县北部（金塔绿洲以北）","lon":98.95,"lat":40.35,"eras":["yuanming","qing"],"refs":["qing:金塔北","yuanming:金塔北"]}
 {"id":"清迈","n":"清迈","names":["南奔（哈里奔猜）","清迈"],"mod":"泰国清迈","lon":98.99,"lat":18.79,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:清迈","qing:清迈","yuanming:i:373","yuanming:清迈"],"en":"Chiang Mai"}
 {"id":"巴塔克","n":"巴塔克","names":["巴塔克"],"mod":"印尼北苏门答腊巴塔克山地","lon":99.0,"lat":2.3,"eras":["yuanming","qing"],"refs":["qing:巴塔克","yuanming:巴塔克"]}
 {"id":"杭爱","n":"杭爱","names":["杭爱"],"mod":"蒙古杭爱山区","lon":99.0,"lat":47.0,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:杭爱","qing:杭爱"]}
@@ -995,8 +996,10 @@
 {"id":"顿逊","n":"顿逊","names":["顿逊"],"mod":"泰国—缅甸克拉地峡以北","lon":99.3,"lat":12.0,"eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:顿逊"]}
 {"id":"万伦","n":"万伦","names":["万伦"],"mod":"泰国素叻他尼","lon":99.33,"lat":9.14,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:万伦","qing:万伦"],"en":"Ban Don"}
 {"id":"滇西南","n":"滇西南","names":["滇西南"],"mod":"云南西双版纳北","lon":99.5,"lat":22.5,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing"],"refs":["liangjin-nanbeichao:滇西南","qing:滇西南","songyuan:滇西南","suitang:滇西南","tangsong:滇西南","yuanming:滇西南"]}
+{"id":"鼎新","n":"鼎新","names":["鼎新"],"mod":"甘肃金塔鼎新（弱水下游）","lon":99.5,"lat":40.28,"eras":["yuanming","qing"],"refs":["qing:鼎新","yuanming:鼎新"]}
 {"id":"都播","n":"都播","names":["都播"],"mod":"蒙古库苏古尔一带","lon":99.5,"lat":50.8,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing"],"refs":["liangjin-nanbeichao:都播","qing:都播","songyuan:都播","suitang:都播","tangsong:都播","yuanming:都播"]}
 {"id":"北碧","n":"北碧","names":["北碧"],"mod":"泰国北碧","lon":99.53,"lat":14.02,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:北碧","qing:北碧"],"en":"Kanchanaburi"}
+{"id":"镇夷所","n":"镇夷所","names":["镇夷所"],"mod":"甘肃高台县北部（明镇夷守御千户所一带）","lon":99.55,"lat":39.62,"eras":["yuanming","qing"],"refs":["qing:镇夷所","yuanming:镇夷所"]}
 {"id":"铁桥城","n":"铁桥城","names":["铁桥","铁桥城"],"mod":"云南玉龙塔城","lon":99.56,"lat":27.49,"eras":["suitang","tangsong","songyuan","yuanming","qing"],"refs":["qing:铁桥城","songyuan:铁桥城","suitang:铁桥城","tangsong:铁桥城","yuanming:铁桥城"],"en":"Tieqiao City"}
 {"id":"曼达伊林","n":"曼达伊林","names":["曼达伊林"],"mod":"印尼北苏门答腊曼达伊林","lon":99.6,"lat":0.9,"eras":["yuanming","qing"],"refs":["qing:曼达伊林","yuanming:曼达伊林"]}
 {"id":"景栋","n":"孟艮","names":["孟艮","孟艮府","景栋"],"mod":"缅甸掸邦景栋（孟艮）","lon":99.6,"lat":21.29,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:景栋","qing:孟艮","yuanming:孟艮"],"en":"Kengtung"}
@@ -1005,6 +1008,7 @@
 {"id":"羌0","n":"羌0","names":["羌0"],"mod":"","lon":99.8,"lat":36.9,"eras":["qinhan"],"refs":["qinhan:羌0"],"en":"Qiang0"}
 {"id":"羌（99.80,36.90）","n":"羌","names":["羌"],"mod":"","lon":99.8,"lat":36.9,"eras":["hanmosanguo"],"refs":["hanmosanguo:羌0"]}
 {"id":"伏俟城","n":"伏俟城","names":["伏俟城","伏俟城（吐谷浑都）","西海郡"],"mod":"青海共和石乃亥","lon":99.8,"lat":36.95,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing"],"refs":["liangjin-nanbeichao:i:70","liangjin-nanbeichao:伏俟城","qing:伏俟城","songyuan:伏俟城","suitang:i:38","suitang:伏俟城","tangsong:伏俟城","yuanming:伏俟城"],"en":"Fuqi City"}
+{"id":"合黎山南","n":"合黎山南","names":["合黎山南"],"mod":"甘肃高台县城以北（明高台守御千户所一带）","lon":99.8,"lat":39.42,"eras":["yuanming","qing"],"refs":["qing:合黎山南","yuanming:合黎山南"]}
 {"id":"素可泰","n":"素可泰","names":["素可泰"],"mod":"泰国素可泰","lon":99.82,"lat":17.02,"eras":["songyuan","yuanming","qing"],"refs":["qing:素可泰","songyuan:素可泰","yuanming:i:370","yuanming:素可泰"],"en":"Sukhothai"}
 {"id":"高台","n":"高台","names":["高台"],"mod":"甘肃高台","lon":99.82,"lat":39.38,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:高台","qing:高台"],"en":"Gaotai"}
 {"id":"清莱","n":"清莱","names":["清莱"],"mod":"泰国清莱","lon":99.83,"lat":19.91,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:清莱","qing:清莱","yuanming:i:372","yuanming:清莱"],"en":"Chiang Rai"}
@@ -1017,6 +1021,7 @@
 {"id":"埃文基","n":"埃文基","names":["埃文基"],"mod":"俄罗斯埃文基（下通古斯卡河流域）","lon":100.0,"lat":64.0,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:埃文基","qing:埃文基"]}
 {"id":"堕罗钵底","n":"堕罗钵底","names":["堕罗钵底"],"mod":"泰国佛统","lon":100.06,"lat":13.82,"eras":["liangjin-nanbeichao","suitang","tangsong"],"refs":["liangjin-nanbeichao:堕罗钵底","suitang:堕罗钵底","tangsong:堕罗钵底"],"en":"Dvaravati"}
 {"id":"那空沙旺","n":"那空沙旺","names":["那空沙旺"],"mod":"泰国那空沙旺","lon":100.12,"lat":15.7,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:那空沙旺","qing:那空沙旺"],"en":"Nakhon Sawan"}
+{"id":"合黎山北","n":"合黎山北","names":["合黎山北"],"mod":"内蒙古阿拉善右旗南部（合黎山以北）","lon":100.15,"lat":39.75,"eras":["yuanming","qing"],"refs":["qing:合黎山北","yuanming:合黎山北"]}
 {"id":"阳苴咩城","n":"阳苴咩城","names":["大理","大理府","大理（杜文秀）","羊苴咩城","阳苴咩","阳苴咩城"],"mod":"云南大理古城","lon":100.16,"lat":25.7,"eras":["suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:大理","qing:i:371","qing:阳苴咩城","songyuan:i:327","songyuan:阳苴咩城","suitang:阳苴咩城","tangsong:i:210","tangsong:i:211","tangsong:i:212","tangsong:阳苴咩城","yuanming:阳苴咩城"],"en":"Yangjumie City","en_variants":["Dali","Dali (Du Wenxiu)","Yangjumie","Yangjumie City"]}
 {"id":"鹤庆","n":"鹤庆","names":["鹤庆","鹤庆军民府","鹤庆州","鹤庆府"],"mod":"云南鹤庆","lon":100.18,"lat":26.56,"eras":["yuanming","qing"],"refs":["qing:鹤庆","yuanming:鹤庆"],"en":"Heqing"}
 {"id":"太和城","n":"太和城","names":["太和城"],"mod":"云南大理太和村","lon":100.19,"lat":25.63,"eras":["suitang","tangsong","songyuan","yuanming","qing"],"refs":["qing:太和城","songyuan:太和城","suitang:i:56","suitang:太和城","tangsong:i:209","tangsong:太和城","yuanming:太和城"],"en":"Taihe City","sites":[{"lon":100.19,"lat":25.63,"note":"太和城遗址（大理太和村）"}],"note":"隋唐卷都城条目曾因 at 取到 2.4 km 外的洱海一点而并进「叶榆」（src/compile_data.py 的 near_seed 已改为取最近的点），仍人工定组"}
@@ -1042,6 +1047,7 @@
 {"id":"曼谷","n":"曼谷","names":["吞武里","曼谷"],"mod":"泰国曼谷","lon":100.5,"lat":13.75,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:i:305","minguo-xinzhongguo:曼谷","qing:i:311","qing:i:312","qing:吞武里"],"en":"Bangkok","en_variants":["Bangkok","Thonburi"],"sites":[{"lon":100.49,"lat":13.73,"eras":["qing"]},{"lon":100.5,"lat":13.75,"eras":["qing","minguo-xinzhongguo"]}]}
 {"id":"附国","n":"附国","names":["附国"],"mod":"四川甘孜一带","lon":100.5,"lat":31.6,"eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:附国","suitang:附国"]}
 {"id":"西伯利亚4","n":"西伯利亚4","names":["西伯利亚4"],"mod":"俄罗斯伊尔库茨克北","lon":100.5,"lat":54.2,"eras":["suitang","tangsong","songyuan","yuanming","qing"],"refs":["qing:西伯利亚4","songyuan:西伯利亚4","suitang:西伯利亚4","tangsong:西伯利亚4","yuanming:西伯利亚4"]}
+{"id":"青海湖东南","n":"青海湖东南","names":["青海湖东南"],"mod":"青海共和（青海湖东南，仰华寺一带）","lon":100.55,"lat":36.33,"eras":["yuanming","qing"],"refs":["qing:青海湖东南","yuanming:青海湖东南"]}
 {"id":"大城","n":"阿瑜陀耶","names":["大城","阿瑜陀耶"],"mod":"泰国大城","lon":100.57,"lat":14.35,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:大城","qing:i:310","qing:阿瑜陀耶","yuanming:i:371","yuanming:阿瑜陀耶"],"en":"Ayutthaya"}
 {"id":"宋卡","n":"宋卡","names":["宋卡"],"mod":"泰国宋卡","lon":100.6,"lat":7.2,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:宋卡","qing:宋卡"],"en":"Singora"}
 {"id":"永昌南","n":"永昌南","names":["永昌南"],"mod":"","lon":100.6,"lat":23.8,"eras":["qinhan","hanmosanguo"],"refs":["hanmosanguo:永昌南","qinhan:永昌南"],"en":"Yongchang (south)"}
@@ -1060,6 +1066,7 @@
 {"id":"马六甲海峡","n":"马六甲海峡","names":["马六甲海峡"],"mod":"马来半岛与苏门答腊之间","lon":100.8,"lat":3.0,"eras":["yuanming"],"refs":["yuanming:i:640"],"en":"Strait of Malacca"}
 {"id":"车里","n":"车里","names":["车里","车里军民府","车里宣慰司"],"mod":"云南景洪","lon":100.8,"lat":22.0,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:车里","qing:车里","yuanming:车里"],"en":"Cheli"}
 {"id":"银生城","n":"银生城","names":["开南州","景东州","景东府","银生城"],"mod":"云南景东","lon":100.85,"lat":24.4,"eras":["suitang","tangsong","songyuan","yuanming","qing"],"refs":["qing:银生城","songyuan:银生城","suitang:银生城","tangsong:银生城","yuanming:银生城"],"en":"Yinsheng City"}
+{"id":"山丹北","n":"山丹北","names":["山丹北"],"mod":"甘肃张掖、山丹以北","lon":100.85,"lat":39.4,"eras":["yuanming","qing"],"refs":["qing:山丹北","yuanming:山丹北"]}
 {"id":"邦金南","n":"邦金南","names":["邦金南"],"mod":"印尼廖内甘巴县邦金南","lon":100.95,"lat":0.35,"eras":["yuanming","qing"],"refs":["qing:邦金南","yuanming:邦金南"]}
 {"id":"思茅","n":"思茅","names":["思茅"],"mod":"云南普洱思茅区","lon":100.97,"lat":22.79,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:思茅","qing:思茅"],"en":"Simao"}
 {"id":"多麦","n":"多麦","names":["多麦"],"mod":"青海果洛","lon":101.0,"lat":34.5,"eras":["suitang","tangsong","songyuan","yuanming","qing"],"refs":["qing:多麦","songyuan:多麦","suitang:多麦","tangsong:多麦","yuanming:多麦"]}
@@ -1074,6 +1081,7 @@
 {"id":"居延属国","n":"居延属国","names":["居延属国"],"mod":"内蒙古额济纳旗东南","lon":101.1,"lat":41.85,"eras":["qinhan","hanmosanguo"],"refs":["hanmosanguo:居延属国","qinhan:居延属国"],"en":"Juyan Dependent State"}
 {"id":"居延","n":"居延","names":["亦集乃","居延","黑水城"],"mod":"内蒙古额济纳旗黑城","lon":101.1,"lat":41.9,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing"],"refs":["liangjin-nanbeichao:居延","qing:黑水城","songyuan:黑水城","suitang:居延","tangsong:居延","yuanming:黑水城"],"en":"Heishui City","en_variants":["Heishui City","Juyan"]}
 {"id":"道孚","n":"道孚","names":["道孚"],"mod":"四川道孚","lon":101.12,"lat":30.98,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:道孚","qing:道孚"],"en":"Dawu"}
+{"id":"山丹卫城","n":"山丹卫城","names":["山丹卫城"],"mod":"甘肃山丹（明山丹卫城一带）","lon":101.12,"lat":38.76,"eras":["yuanming","qing"],"refs":["qing:山丹卫城","yuanming:山丹卫城"]}
 {"id":"宜力","n":"宜力","names":["宜力"],"mod":"马来西亚霹雳宜力","lon":101.13,"lat":5.43,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:宜力","qing:宜力"],"en":"Grik"}
 {"id":"滇西","n":"滇西","names":["滇西"],"mod":"","lon":101.2,"lat":25.0,"eras":["qinhan"],"refs":["qinhan:滇西"],"en":"Western Dian"}
 {"id":"羌6","n":"羌6","names":["羌6"],"mod":"","lon":101.2,"lat":37.8,"eras":["qinhan"],"refs":["qinhan:羌6"],"en":"Qiang6"}
@@ -1081,12 +1089,15 @@
 {"id":"狼牙修","n":"狼牙修","names":["狼牙修"],"mod":"泰国北大年一带","lon":101.25,"lat":6.8,"eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:狼牙修"],"en":"Langkasuka"}
 {"id":"北大年","n":"北大年","names":["北大年"],"mod":"泰国北大年","lon":101.25,"lat":6.87,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:北大年","qing:北大年","yuanming:北大年"],"en":"Patani","en_variants":["Patani","Pattani"]}
 {"id":"姚州","n":"姚州","names":["云南郡","姚安","姚安军民府","姚安府","姚州","姚州（统矢）","弄栋","弄栋川"],"mod":"云南姚安","lon":101.25,"lat":25.5,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing"],"refs":["liangjin-nanbeichao:姚州","qing:姚州","songyuan:姚州","suitang:姚州","tangsong:姚州","yuanming:姚州"],"en":"Yaozhou","en_variants":["Nongdong","Yaozhou"],"sites":[{"lon":101.25,"lat":25.5,"note":"姚州（唐麟德元年置，今姚安）"},{"lon":101.18,"lat":25.57,"note":"弄栋故城（姚安西北十七里光禄镇旧城村）"}]}
+{"id":"日月山东","n":"日月山东","names":["日月山东"],"mod":"青海湟源南部（日月山以东）","lon":101.25,"lat":36.5,"eras":["yuanming","qing"],"refs":["qing:日月山东","yuanming:日月山东"]}
+{"id":"山丹东南","n":"山丹东南","names":["山丹东南"],"mod":"甘肃山丹县东南部（明山丹卫地）","lon":101.25,"lat":38.55,"eras":["yuanming","qing"],"refs":["qing:山丹东南","yuanming:山丹东南"]}
 {"id":"湟源","n":"湟源","names":["丹噶尔","湟源"],"mod":"青海湟源","lon":101.26,"lat":36.68,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:湟源","qing:湟源"],"en":"Dangar","en_variants":["Dangar","Huangyuan"]}
 {"id":"羌10","n":"羌10","names":["羌10"],"mod":"","lon":101.3,"lat":33.0,"eras":["qinhan"],"refs":["qinhan:羌10"],"en":"Qiang10"}
 {"id":"南塔","n":"南塔","names":["南塔"],"mod":"老挝琅南塔","lon":101.4,"lat":20.95,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:南塔","qing:南塔"],"en":"Namtha"}
 {"id":"廓州","n":"廓州","names":["宁塞城","宁塞郡","廓州","归德","归德守御千户所","浇河","浇河郡","贵德","贵德厅","贵德州"],"mod":"青海贵德一带","lon":101.4,"lat":36.03,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["liangjin-nanbeichao:廓州","minguo-xinzhongguo:贵德","qing:廓州","songyuan:廓州","suitang:廓州","tangsong:廓州","yuanming:廓州"],"en":"Kuozhou","en_variants":["Guide","Jiaohe","Kuozhou"],"sites":[{"lon":101.4,"lat":36.03,"note":"贵德：隋浇河郡治河津，宋元以后廓州、明清贵德"},{"lon":101.43,"lat":36.04,"note":"贵德河阴镇：民国贵德县城"},{"lon":101.98,"lat":36.04,"note":"化隆群科镇：唐廓州治，隋唐、唐宋卷"}],"alias":["贵德"]}
 {"id":"巴莱","n":"巴莱","names":["巴莱"],"mod":"老挝沙耶武里巴莱","lon":101.42,"lat":18.21,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:巴莱","qing:巴莱"],"en":"Paklay"}
 {"id":"北干巴鲁","n":"北干巴鲁","names":["北干巴鲁"],"mod":"印度尼西亚北干巴鲁","lon":101.45,"lat":0.51,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:北干巴鲁","qing:北干巴鲁"],"en":"Pekanbaru"}
+{"id":"山丹东北","n":"山丹东北","names":["山丹东北"],"mod":"甘肃山丹、永昌以北","lon":101.45,"lat":39.1,"eras":["yuanming","qing"],"refs":["qing:山丹东北","yuanming:山丹东北"]}
 {"id":"赛音诺颜","n":"赛音诺颜","names":["赛音诺颜"],"mod":"蒙古后杭爱省车车尔勒格","lon":101.45,"lat":47.47,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:赛音诺颜","qing:赛音诺颜"],"en":"Sain Noyon"}
 {"id":"定莋","n":"定莋","names":["定莋"],"mod":"","lon":101.5,"lat":28.4,"eras":["qinhan","hanmosanguo"],"refs":["hanmosanguo:定莋","qinhan:定莋"],"en":"Dingzuo"}
 {"id":"巴丹吉林","n":"巴丹吉林","names":["巴丹吉林"],"mod":"巴丹吉林沙漠","lon":101.5,"lat":40.0,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing"],"refs":["liangjin-nanbeichao:巴丹吉林","qing:巴丹吉林","songyuan:巴丹吉林","suitang:巴丹吉林","tangsong:巴丹吉林","yuanming:巴丹吉林"]}
@@ -1106,10 +1117,12 @@
 {"id":"沙耶武里","n":"沙耶武里","names":["沙耶武里"],"mod":"老挝沙耶武里","lon":101.75,"lat":19.25,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:沙耶武里","qing:沙耶武里"],"en":"Sayaboury"}
 {"id":"西平","n":"青唐城","names":["西宁","西宁卫","西宁州","西宁府","西平","西都（西平）","鄯州","青唐","青唐城"],"mod":"青海西宁","lon":101.78,"lat":36.62,"eras":["qinhan","hanmosanguo","liangjin-nanbeichao","songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["hanmosanguo:西平","liangjin-nanbeichao:西平","minguo-xinzhongguo:西宁","qing:青唐","qinhan:西平","songyuan:i:338","songyuan:青唐","yuanming:青唐"],"en":"Qingtang","en_variants":["Qingtang","Qingtang City","Xidu (Xiping)","Xining","Xiping"]}
 {"id":"苏门答腊中部（印度尼西亚占碑—巴东）","n":"苏门答腊中部","names":["苏门答腊中部"],"mod":"印度尼西亚占碑—巴东","lon":101.8,"lat":-0.8,"eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:苏门答腊中"]}
+{"id":"龙首山北","n":"龙首山北","names":["龙首山北"],"mod":"内蒙古阿拉善右旗东南部（龙首山以北）","lon":101.8,"lat":39.45,"eras":["yuanming","qing"],"refs":["qing:龙首山北","yuanming:龙首山北"]}
 {"id":"元谋","n":"元谋","names":["元谋"],"mod":"云南元谋上那蚌村","lon":101.87,"lat":25.67,"eras":["shiqian"],"refs":["shiqian:i:47"],"en":"Yuanmou"}
 {"id":"丹巴","n":"丹巴","names":["丹巴"],"mod":"四川丹巴","lon":101.89,"lat":30.88,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:丹巴","qing:丹巴"],"en":"Danba"}
 {"id":"番和","n":"番和","names":["番和"],"mod":"","lon":101.9,"lat":38.3,"eras":["qinhan","hanmosanguo"],"refs":["hanmosanguo:番和","qinhan:番和"],"en":"Panhe"}
 {"id":"芙蓉","n":"芙蓉","names":["芙蓉"],"mod":"马来西亚芙蓉","lon":101.94,"lat":2.73,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:芙蓉","qing:芙蓉"],"en":"Seremban"}
+{"id":"金昌西北","n":"金昌西北","names":["金昌西北"],"mod":"甘肃金昌市西北","lon":101.95,"lat":38.85,"eras":["yuanming","qing"],"refs":["qing:金昌西北","yuanming:金昌西北"]}
 {"id":"康定","n":"打箭炉","names":["康定","打箭炉"],"mod":"四川康定","lon":101.96,"lat":30.05,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:康定","qing:打箭炉"],"en":"Dajianlu","en_variants":["Dajianlu","Kangding"]}
 {"id":"话望生","n":"话望生","names":["话望生"],"mod":"马来西亚吉兰丹话望生","lon":101.97,"lat":4.88,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:话望生","qing:话望生"],"en":"Gua Musang"}
 {"id":"永昌（甘肃永昌）","n":"永昌","names":["永昌","永昌卫","永昌县"],"mod":"甘肃永昌","lon":101.97,"lat":38.25,"eras":["yuanming","qing"],"refs":["qing:永昌·河西","yuanming:永昌·河西"],"en":"Yongchang"}
@@ -1141,6 +1154,7 @@
 {"id":"乐都","n":"鄯州","names":["乐州","乐都","湟州","碾伯县","碾伯守御千户所","碾北卫","西宁卫地","西宁州地","西平郡","邈川","鄯州"],"mod":"青海海东乐都","lon":102.4,"lat":36.48,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["liangjin-nanbeichao:i:40","liangjin-nanbeichao:鄯州","minguo-xinzhongguo:乐都","qing:湟州","songyuan:湟州","suitang:鄯州","tangsong:鄯州","yuanming:湟州"],"en":"Ledu","en_variants":["Huangzhou","Ledu","Shanzhou"]}
 {"id":"柳湾","n":"柳湾","names":["柳湾"],"mod":"青海乐都","lon":102.4,"lat":36.5,"eras":["shiqian"],"refs":["shiqian:i:131"],"en":"Liuwan"}
 {"id":"特博","n":"特博","names":["特博"],"mod":"印尼占碑省特博（巴当哈里中游）","lon":102.43,"lat":-1.48,"eras":["yuanming","qing"],"refs":["qing:特博","yuanming:特博"]}
+{"id":"金昌东北","n":"金昌东北","names":["金昌东北"],"mod":"甘肃金昌市东北","lon":102.45,"lat":38.85,"eras":["yuanming","qing"],"refs":["qing:金昌东北","yuanming:金昌东北"]}
 {"id":"禄劝","n":"禄劝","names":["禄劝"],"mod":"云南禄劝","lon":102.47,"lat":25.55,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:禄劝","qing:禄劝"],"en":"Luquan"}
 {"id":"哈坦加","n":"哈坦加","names":["哈坦加"],"mod":"俄罗斯哈坦加","lon":102.47,"lat":71.98,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:哈坦加","qing:哈坦加","qing:哈坦加·清末"],"en":"Khatanga"}
 {"id":"达叻","n":"达叻","names":["达叻"],"mod":"泰国达叻","lon":102.5,"lat":12.24,"eras":["qing"],"refs":["qing:达叻"]}
@@ -1165,7 +1179,9 @@
 {"id":"夹金山","n":"夹金山","names":["夹金山"],"mod":"四川宝兴、小金交界夹金山","lon":102.7,"lat":30.86,"eras":["minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:i:871"],"en":"Jiajin Mountain"}
 {"id":"草地","n":"草地","names":["草地"],"mod":"四川若尔盖、红原草地","lon":102.7,"lat":33.1,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:草地","qing:草地"]}
 {"id":"通海","n":"通海","names":["临安","通海","通海县"],"mod":"云南通海","lon":102.75,"lat":24.1,"eras":["suitang","tangsong","songyuan","yuanming","qing"],"refs":["qing:通海","songyuan:通海","suitang:通海","tangsong:通海","yuanming:通海"],"en":"Tonghai"}
+{"id":"雅布赖","n":"雅布赖","names":["雅布赖"],"mod":"内蒙古阿拉善右旗雅布赖","lon":102.75,"lat":39.45,"eras":["yuanming","qing"],"refs":["qing:雅布赖","yuanming:雅布赖"]}
 {"id":"天全","n":"天全","names":["天全"],"mod":"四川天全","lon":102.76,"lat":30.06,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:天全","qing:天全"],"en":"Tianquan"}
+{"id":"湟水南","n":"湟水南","names":["湟水南"],"mod":"青海民和县中南部（湟水以南）","lon":102.78,"lat":36.1,"eras":["yuanming","qing"],"refs":["qing:湟水南","yuanming:湟水南"]}
 {"id":"乌隆","n":"乌隆","names":["乌隆"],"mod":"泰国乌隆","lon":102.79,"lat":17.41,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:乌隆","qing:乌隆"],"en":"Udon"}
 {"id":"马来半岛南","n":"马来半岛南","names":["马来半岛南"],"mod":"马来西亚彭亨—柔佛","lon":102.8,"lat":3.2,"eras":["yuanming","qing"],"refs":["qing:马来半岛南","yuanming:马来半岛南"]}
 {"id":"临安","n":"临安","names":["临安","临安府","建水州"],"mod":"云南建水","lon":102.82,"lat":23.62,"eras":["yuanming","qing"],"refs":["qing:临安·滇","yuanming:临安·滇"],"en":"Lin'an"}
@@ -1181,8 +1197,11 @@
 {"id":"诗梳风","n":"诗梳风","names":["诗梳风"],"mod":"柬埔寨班迭棉吉诗梳风","lon":102.97,"lat":13.59,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:诗梳风","qing:诗梳风"],"en":"Sisophon"}
 {"id":"雅州","n":"雅州","names":["临邛郡","卢山郡","汉嘉","蒙山郡","蒙山镇","雅安","雅州"],"mod":"四川雅安","lon":103.0,"lat":29.98,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:雅安","qing:雅州","songyuan:雅州","suitang:雅州","tangsong:雅州","yuanming:雅州"],"en":"Yazhou","en_variants":["Ya'an","Yazhou"],"sites":[{"lon":103.0,"lat":29.98,"note":"隋唐严道县、雅州治所，今雅安"}],"seats":[{"ref":"liangjin-nanbeichao:雅州","from":581,"to":581}]}
 {"id":"奠边府","n":"奠边府","names":["奠边府"],"mod":"越南奠边府","lon":103.02,"lat":21.39,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:奠边府","qing:奠边府"],"en":"Điện Biên Phủ"}
+{"id":"民勤北","n":"民勤北","names":["民勤北"],"mod":"甘肃民勤县北部","lon":103.05,"lat":39.0,"eras":["yuanming","qing"],"refs":["qing:民勤北","yuanming:民勤北"]}
 {"id":"镇番","n":"镇番","names":["临河卫","小河滩城","镇番","镇番卫","镇番县"],"mod":"甘肃民勤","lon":103.08,"lat":38.62,"eras":["yuanming","qing"],"refs":["qing:镇番","yuanming:镇番"],"en":"Zhenfan"}
 {"id":"瓜拉丁加奴","n":"瓜拉丁加奴","names":["瓜拉丁加奴"],"mod":"马来西亚瓜拉登嘉楼","lon":103.14,"lat":5.33,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:瓜拉丁加奴","qing:瓜拉丁加奴"],"en":"Kuala Trengganu"}
+{"id":"黄河南","n":"黄河南","names":["黄河南"],"mod":"甘肃永靖县西北部","lon":103.15,"lat":35.97,"eras":["yuanming","qing"],"refs":["qing:黄河南","yuanming:黄河南"]}
+{"id":"腾格里西","n":"腾格里西","names":["腾格里西"],"mod":"甘肃武威凉州区以东（腾格里沙漠西缘）","lon":103.15,"lat":38.1,"eras":["yuanming","qing"],"refs":["qing:腾格里西","yuanming:腾格里西"]}
 {"id":"莱州（越南奠边省孟莱（旧莱州））","n":"莱州","names":["莱州"],"mod":"越南奠边省孟莱（旧莱州）","lon":103.16,"lat":22.06,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:莱州·越","qing:莱州·越"],"en":"Lai Châu"}
 {"id":"理县","n":"理县","names":["理县"],"mod":"四川理县","lon":103.17,"lat":31.44,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:理县","qing:理县"],"en":"Lixian"}
 {"id":"东川南","n":"东川南","names":["东川南"],"mod":"云南昆明东川区","lon":103.18,"lat":26.08,"eras":["yuanming","qing"],"refs":["qing:东川南","yuanming:东川南"]}
@@ -1205,11 +1224,14 @@
 {"id":"羌4","n":"羌4","names":["羌4"],"mod":"","lon":103.4,"lat":33.9,"eras":["qinhan"],"refs":["qinhan:羌4"],"en":"Qiang4"}
 {"id":"羌（103.40,33.90）","n":"羌","names":["羌"],"mod":"","lon":103.4,"lat":33.9,"eras":["hanmosanguo"],"refs":["hanmosanguo:羌4"]}
 {"id":"林家","n":"林家","names":["林家"],"mod":"甘肃东乡","lon":103.4,"lat":35.6,"eras":["shiqian"],"refs":["shiqian:i:130"],"en":"Linjia"}
+{"id":"苦水","n":"苦水","names":["苦水"],"mod":"甘肃永登苦水（明庄浪卫苦水湾驿一带）","lon":103.4,"lat":36.33,"eras":["yuanming","qing"],"refs":["qing:苦水","yuanming:苦水"]}
 {"id":"庄浪东","n":"庄浪东","names":["庄浪东"],"mod":"甘肃永登东","lon":103.4,"lat":36.73,"eras":["yuanming","qing"],"refs":["qing:庄浪东","yuanming:庄浪东"]}
 {"id":"甘马挽","n":"甘马挽","names":["甘马挽"],"mod":"马来西亚登嘉楼甘马挽","lon":103.42,"lat":4.23,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:甘马挽","qing:甘马挽"],"en":"Kemaman"}
+{"id":"民勤东","n":"民勤东","names":["民勤东"],"mod":"甘肃民勤县东部（腾格里沙漠西北缘）","lon":103.45,"lat":38.58,"eras":["yuanming","qing"],"refs":["qing:民勤东","yuanming:民勤东"]}
 {"id":"通卡尔","n":"通卡尔","names":["通卡尔"],"mod":"印尼占碑瓜拉通卡尔","lon":103.46,"lat":-0.82,"eras":["yuanming","qing"],"refs":["qing:通卡尔","yuanming:通卡尔"]}
 {"id":"邛州","n":"邛州","names":["临邛","临邛郡","邛县","邛州"],"mod":"四川邛崃","lon":103.46,"lat":30.41,"eras":["zhanguo","liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing"],"refs":["liangjin-nanbeichao:邛州","qing:邛州","songyuan:邛州","suitang:邛州","tangsong:邛州","yuanming:邛州","zhanguo:i:317"],"en":"Qiongzhou","en_variants":["Linqiong","Qiongzhou"]}
 {"id":"高山古城","n":"高山古城","names":["高山古城"],"mod":"四川大邑","lon":103.5,"lat":30.55,"eras":["shiqian"],"refs":["shiqian:i:138"],"en":"Gaoshan Gucheng"}
+{"id":"青土湖","n":"青土湖","names":["青土湖"],"mod":"甘肃民勤县北部（青土湖一带）","lon":103.5,"lat":39.2,"eras":["yuanming","qing"],"refs":["qing:青土湖","yuanming:青土湖"]}
 {"id":"阿拉善（内蒙古阿拉善右旗一带）","n":"阿拉善","names":["阿拉善"],"mod":"内蒙古阿拉善右旗一带","lon":103.5,"lat":40.0,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:阿拉善","qing:阿拉善·清末"]}
 {"id":"三隆","n":"三隆","names":["三隆"],"mod":"柬埔寨奥多棉吉三隆","lon":103.52,"lat":14.18,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:三隆","qing:三隆"],"en":"Samraong"}
 {"id":"洮州（甘肃临潭）","n":"洮州（甘肃临潭）","names":["洮州","洮州卫","洮州厅"],"mod":"甘肃临潭新城","lon":103.55,"lat":34.67,"eras":["yuanming","qing"],"refs":["qing:洮州·明","yuanming:洮州·明"],"en":"Taozhou","sites":[{"lon":103.55,"lat":34.67,"note":"洪武十二年洮州卫移治于此"}]}
@@ -1219,6 +1241,8 @@
 {"id":"齐家坪","n":"齐家坪","names":["齐家坪"],"mod":"甘肃广河","lon":103.6,"lat":35.45,"eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:i:222"],"en":"Qijiaping"}
 {"id":"占碑","n":"占碑","names":["占碑"],"mod":"印尼占碑","lon":103.61,"lat":-1.61,"eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:占碑","qing:占碑","yuanming:占碑"],"en":"Jambi"}
 {"id":"灌县","n":"灌县","names":["灌县"],"mod":"四川都江堰","lon":103.62,"lat":31.0,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:灌县","qing:灌县"],"en":"Guanxian"}
+{"id":"秦王川","n":"秦王川","names":["秦王川"],"mod":"甘肃永登、皋兰之间（秦王川）","lon":103.65,"lat":36.55,"eras":["yuanming","qing"],"refs":["qing:秦王川","yuanming:秦王川"]}
+{"id":"大松山","n":"大松山","names":["大松山"],"mod":"甘肃古浪东部—景泰西部（大小松山之地）","lon":103.65,"lat":37.35,"eras":["yuanming","qing"],"refs":["qing:大松山","yuanming:大松山"]}
 {"id":"蜀州","n":"蜀州","names":["唐安郡","崇庆州","崇庆府","益州晋原县","蜀州"],"mod":"四川崇州","lon":103.67,"lat":30.63,"eras":["suitang","tangsong","songyuan","yuanming","qing"],"refs":["qing:蜀州","songyuan:蜀州","suitang:蜀州","tangsong:蜀州","yuanming:蜀州"],"en":"Shuzhou","en_variants":["Jinyuan County, Yizhou","Shuzhou"]}
 {"id":"伊利姆斯克","n":"伊利姆斯克","names":["伊利姆斯克"],"mod":"俄罗斯伊尔库茨克州伊利姆斯克旧址","lon":103.7,"lat":56.78,"eras":["yuanming","qing"],"refs":["qing:伊利姆斯克","yuanming:伊利姆斯克"],"en":"Ilimsk"}
 {"id":"朱提","n":"朱提","names":["乌蒙","乌蒙军民府","乌蒙府","昭通","昭通府","朱提"],"mod":"云南昭通","lon":103.72,"lat":27.34,"eras":["qinhan","hanmosanguo","yuanming","qing","minguo-xinzhongguo"],"refs":["hanmosanguo:朱提","minguo-xinzhongguo:昭通","qing:乌蒙","qinhan:朱提","yuanming:乌蒙"],"en":"Zhushi","en_variants":["Wumeng","Zhaotong","Zhushi"]}
@@ -1232,6 +1256,7 @@
 {"id":"新加坡","n":"新加坡","names":["新加坡","新加坡（英属）","昭南"],"mod":"新加坡","lon":103.85,"lat":1.29,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:i:320","minguo-xinzhongguo:新加坡","qing:i:378","qing:新加坡"],"en":"Singapore","en_variants":["Singapore","Singapore (British)"]}
 {"id":"汶江","n":"汶江","names":["汶江"],"mod":"","lon":103.85,"lat":31.68,"eras":["qinhan","hanmosanguo"],"refs":["hanmosanguo:汶江","qinhan:汶江"],"en":"Wenjiang"}
 {"id":"茂州","n":"茂州","names":["会州","南会州","汶山","汶山郡","汶州","茂县","茂州","通化郡"],"mod":"四川茂县","lon":103.85,"lat":31.68,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["liangjin-nanbeichao:茂州","minguo-xinzhongguo:茂县","qing:茂州","songyuan:茂州","suitang:茂州","tangsong:茂州","yuanming:茂州"],"en":"Maozhou","en_variants":["Maoxian","Maozhou","Wenshan"]}
+{"id":"皋兰北","n":"皋兰北","names":["皋兰北"],"mod":"甘肃皋兰县北部（兰州以北）","lon":103.85,"lat":36.55,"eras":["yuanming","qing"],"refs":["qing:皋兰北","yuanming:皋兰北"]}
 {"id":"暹粒","n":"暹粒","names":["暹粒"],"mod":"柬埔寨暹粒","lon":103.86,"lat":13.36,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:暹粒","qing:暹粒"],"en":"Siem Reap"}
 {"id":"腊子口","n":"腊子口","names":["腊子口"],"mod":"甘肃迭部腊子口","lon":103.86,"lat":34.12,"eras":["minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:i:870"],"en":"Lazikou"}
 {"id":"狄道","n":"临州","names":["临州","临洮","临洮府","兰州狄道县","武胜（蕃部）","熙州","狄道","狄道郡","金城郡狄道县","陇西郡"],"mod":"甘肃临洮","lon":103.86,"lat":35.38,"eras":["zhanguo","qinhan","hanmosanguo","suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["hanmosanguo:陇西郡","minguo-xinzhongguo:临洮","qing:熙州","qinhan:陇西郡","songyuan:熙州","suitang:临州","tangsong:临州","yuanming:熙州","zhanguo:i:160"],"en":"Didao","en_variants":["Didao","Didao County, Lanzhou","Lintao","Linzhou","Xizhou"]}
@@ -1264,6 +1289,8 @@
 {"id":"马湖","n":"马湖","names":["马湖","马湖府","马湖路"],"mod":"四川屏山老县城（锦屏）","lon":104.16,"lat":28.65,"eras":["yuanming","qing"],"refs":["qing:马湖","yuanming:马湖"],"en":"Mahu"}
 {"id":"贡布","n":"贡布","names":["贡布"],"mod":"柬埔寨贡布","lon":104.18,"lat":10.61,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:贡布","qing:贡布"],"en":"Kampot"}
 {"id":"三星堆","n":"三星堆","names":["三星堆"],"mod":"四川广汉","lon":104.2,"lat":30.99,"eras":["shiqian","xiashang-xizhou"],"refs":["shiqian:i:139","xiashang-xizhou:i:236"],"en":"Sanxingdui"}
+{"id":"小松山","n":"小松山","names":["小松山"],"mod":"甘肃景泰一带","lon":104.2,"lat":37.15,"eras":["yuanming","qing"],"refs":["qing:小松山","yuanming:小松山"]}
+{"id":"腾格里","n":"腾格里","names":["腾格里"],"mod":"内蒙古阿拉善左旗南部（腾格里沙漠）","lon":104.2,"lat":38.4,"eras":["yuanming","qing"],"refs":["qing:腾格里","yuanming:腾格里"]}
 {"id":"盐井渡","n":"盐井渡","names":["盐井渡"],"mod":"云南盐津","lon":104.23,"lat":28.1,"eras":["yuanming","qing"],"refs":["qing:盐井渡","yuanming:盐井渡"]}
 {"id":"文山","n":"文山","names":["开化","文山"],"mod":"云南文山","lon":104.24,"lat":23.37,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:文山","qing:文山"],"en":"Kaihua","en_variants":["Kaihua","Wenshan"]}
 {"id":"哈达铺","n":"哈达铺","names":["哈达铺"],"mod":"甘肃宕昌哈达铺","lon":104.25,"lat":34.23,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:哈达铺","qing:哈达铺"],"en":"Hadapu"}
@@ -1317,6 +1344,7 @@
 {"id":"广南府","n":"广南府","names":["广南府","广南西路宣抚司"],"mod":"云南广南","lon":105.05,"lat":24.05,"eras":["yuanming","qing"],"refs":["qing:广南府","yuanming:广南府"],"en":"Guangnan Fu"}
 {"id":"扎西","n":"扎西","names":["扎西"],"mod":"云南威信扎西","lon":105.05,"lat":27.84,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:扎西","qing:扎西"],"en":"Zhaxi"}
 {"id":"会宁","n":"会宁","names":["会宁"],"mod":"甘肃会宁","lon":105.05,"lat":35.69,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:会宁","qing:会宁"],"en":"Huining"}
+{"id":"通湖","n":"通湖","names":["通湖"],"mod":"内蒙古阿拉善左旗通湖（中卫以北）","lon":105.05,"lat":37.85,"eras":["yuanming","qing"],"refs":["qing:通湖","yuanming:通湖"]}
 {"id":"内江","n":"内江","names":["内江"],"mod":"四川内江","lon":105.06,"lat":29.58,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:内江","qing:内江"],"en":"Neijiang"}
 {"id":"迪石","n":"迪石","names":["迪石"],"mod":"越南迪石","lon":105.08,"lat":10.01,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:迪石","qing:迪石"],"en":"Rạch Giá"}
 {"id":"梓州","n":"梓州","names":["新城郡","新州","梓州","梓潼郡","潼川州","潼川府","郪县"],"mod":"四川三台","lon":105.08,"lat":31.1,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing"],"refs":["liangjin-nanbeichao:梓州","qing:梓州","songyuan:梓州","suitang:梓州","tangsong:梓州","yuanming:梓州"],"en":"Zizhou","en_variants":["Qi County","Zizhou"]}
@@ -1473,6 +1501,7 @@
 {"id":"禄平","n":"禄平","names":["禄平"],"mod":"越南谅山禄平","lon":106.93,"lat":21.76,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:禄平","qing:禄平"]}
 {"id":"多罗磨","n":"多罗磨","names":["多罗磨"],"mod":"印度尼西亚西爪哇（茂物—勿加泗）","lon":106.95,"lat":-6.3,"eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:多罗磨"],"en":"Tarumanagara"}
 {"id":"田州","n":"田州","names":["横山郡","田宁府","田州","田州府","田州（羁縻）","蛮洞"],"mod":"广西田阳","lon":106.95,"lat":23.65,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing"],"refs":["liangjin-nanbeichao:田州","qing:田州","songyuan:田州","suitang:田州","tangsong:田州","yuanming:田州"],"en":"Tianzhou","sites":[{"lon":106.95,"lat":23.65,"note":"旧州（田阳东南）：唐田州、元田州路、明田州府治（1526 年以前）；1529 年以后田州土州移今田阳（106.91,23.73），宋元、元明、清三卷共用这一点，取合计较长的旧州"},{"lon":106.6,"lat":23.9,"note":"两晋卷区域辅助点（百色一带，其时未置田州）"}]}
+{"id":"河东墙南","n":"河东墙南","names":["河东墙南"],"mod":"宁夏灵武东南、盐池西北（河东墙以南）","lon":106.95,"lat":37.95,"eras":["yuanming","qing"],"refs":["qing:河东墙南","yuanming:河东墙南"]}
 {"id":"宕渠","n":"宕渠","names":["宕渠","宕渠郡","渠县","渠州","潾山郡"],"mod":"四川渠县","lon":106.97,"lat":30.84,"eras":["chunqiu","zhanguo","qinhan","hanmosanguo","liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["chunqiu:i:360","hanmosanguo:宕渠","liangjin-nanbeichao:渠州","minguo-xinzhongguo:渠县","qing:渠州","qinhan:宕渠","songyuan:渠州","suitang:渠州","tangsong:渠州","yuanming:渠州","zhanguo:i:308"],"en":"Dangqu","en_variants":["Dangqu","Quxian","Quzhou"],"sites":[{"lon":106.98,"lat":30.97,"to":580,"note":"宕渠故城（城坝遗址，约）"},{"lon":106.97,"lat":30.84,"from":581,"note":"渠州（流江）、渠县"}]}
 {"id":"散关","n":"散关","names":["散关"],"mod":"陕西宝鸡南","lon":106.98,"lat":34.22,"eras":["zhanguo","qinhan","hanmosanguo"],"refs":["hanmosanguo:i:322","qinhan:i:187","zhanguo:i:131"],"en":"San Pass"}
 {"id":"大散关","n":"大散关","names":["大散关"],"mod":"陕西宝鸡南","lon":107.0,"lat":34.25,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","minguo-xinzhongguo"],"refs":["liangjin-nanbeichao:i:263","minguo-xinzhongguo:i:877","songyuan:i:539","suitang:i:167","tangsong:i:306","yuanming:i:607"],"en":"Dasan Pass","sites":[{"lon":106.99,"lat":34.23,"eras":["minguo-xinzhongguo"]},{"lon":107.0,"lat":34.25,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming"]}]}
@@ -1511,10 +1540,12 @@
 {"id":"涪州","n":"涪州","names":["巴郡涪陵县","枳","枳县（涪陵）","涪州","涪陵","涪陵县","涪陵郡","涪陵镇"],"mod":"重庆涪陵","lon":107.39,"lat":29.7,"eras":["chunqiu","zhanguo","liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["chunqiu:i:359","liangjin-nanbeichao:涪州","minguo-xinzhongguo:涪陵","qing:涪州","songyuan:涪州","suitang:涪州","tangsong:涪州","yuanming:涪州","zhanguo:i:309"],"en":"Fuzhou","en_variants":["Fuling","Fuzhou","Zhi","Zhi County (Fuling)"]}
 {"id":"岐州","n":"凤翔府","names":["凤翔","凤翔府","凤翔郡","凤翔（岐王府）","凤翔（西京）","岐州","扶风郡","雍","雍县"],"mod":"陕西宝鸡凤翔区","lon":107.39,"lat":34.52,"eras":["chunqiu","zhanguo","qinhan","hanmosanguo","liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["chunqiu:i:74","hanmosanguo:雍县","liangjin-nanbeichao:岐州","minguo-xinzhongguo:凤翔","qing:凤翔府","qinhan:雍县","songyuan:凤翔府","suitang:岐州","tangsong:i:174","tangsong:i:187","tangsong:凤翔府","yuanming:凤翔府","zhanguo:i:32"],"en":"Fengxiang Fu","en_variants":["Fengxiang","Fengxiang (Western Capital)","Fengxiang (seat of the Prince of Qi)","Fengxiang Fu","Qizhou","Yong","Yong County"]}
 {"id":"平辽","n":"平辽","names":["平辽"],"mod":"越南广宁平辽","lon":107.4,"lat":21.53,"eras":["songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:平辽","qing:平辽","songyuan:平辽","yuanming:平辽"]}
+{"id":"花马池","n":"花马池","names":["花马池"],"mod":"宁夏盐池（明花马池营一带）","lon":107.4,"lat":37.74,"eras":["yuanming","qing"],"refs":["qing:花马池","yuanming:花马池"]}
 {"id":"盐池","n":"盐池","names":["盐池"],"mod":"宁夏盐池","lon":107.4,"lat":37.78,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:盐池","qing:盐池"],"en":"Yanchi"}
 {"id":"那楠南","n":"那楠南","names":["那楠南"],"mod":"广西宁明、防城交界（那楠以南）","lon":107.42,"lat":21.7,"eras":["songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:那楠南","qing:那楠南","songyuan:那楠南","yuanming:那楠南"]}
 {"id":"那楠","n":"那楠","names":["那楠"],"mod":"广西宁明那楠","lon":107.43,"lat":21.91,"eras":["songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:那楠","qing:那楠","songyuan:那楠","yuanming:那楠"]}
 {"id":"平阳（陕西宝鸡陈仓区阳平镇）","n":"平阳","names":["平阳"],"mod":"陕西宝鸡陈仓区阳平镇","lon":107.45,"lat":34.38,"eras":["chunqiu"],"refs":["chunqiu:i:73"],"en":"Pingyang"}
+{"id":"鄂托克前旗","n":"鄂托克前旗","names":["鄂托克前旗"],"mod":"内蒙古鄂托克前旗","lon":107.48,"lat":38.18,"eras":["yuanming","qing"],"refs":["qing:鄂托克前旗","yuanming:鄂托克前旗"]}
 {"id":"牂州","n":"牂州","names":["牂州"],"mod":"贵州福泉一带（羁縻）","lon":107.5,"lat":26.65,"eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:牂州","suitang:牂州"]}
 {"id":"牂牁郡","n":"牂牁郡","names":["牂牁郡"],"mod":"贵州福泉一带（地望有争议）","lon":107.5,"lat":26.68,"eras":["qinhan","hanmosanguo"],"refs":["hanmosanguo:牂牁郡","qinhan:牂牁郡"],"en":"Zangke Commandery"}
 {"id":"通州","n":"达州","names":["达县","达州","通川郡","通州"],"mod":"四川达州","lon":107.5,"lat":31.21,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["liangjin-nanbeichao:通州","minguo-xinzhongguo:达县","qing:达州","songyuan:达州","suitang:通州","tangsong:通州","yuanming:达州"],"en":"Dazhou","en_variants":["Daxian","Dazhou","Tongzhou"]}
@@ -1622,6 +1653,7 @@
 {"id":"客省庄","n":"客省庄","names":["客省庄"],"mod":"陕西西安长安区","lon":108.8,"lat":34.18,"eras":["shiqian"],"refs":["shiqian:i:72"],"en":"Keshengzhuang"}
 {"id":"靖边","n":"靖边","names":["靖边"],"mod":"陕西靖边","lon":108.8,"lat":37.6,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:靖边","qing:靖边"],"en":"Jingbian"}
 {"id":"奖州","n":"奖州","names":["业州","奖州","奖州（蛮地）","巫州夜郎县","思州地","思州府","沅州夜郎县","舞州","都坪峨异溪蛮夷长官司","鹤州","龙溪郡"],"mod":"贵州岑巩","lon":108.82,"lat":27.17,"eras":["suitang","tangsong","songyuan","yuanming","qing"],"refs":["qing:奖州","songyuan:奖州","suitang:奖州","tangsong:奖州","yuanming:奖州"],"en":"Jiangzhou","en_variants":["Jiangzhou","Yelang County, Wuzhou"]}
+{"id":"乌审","n":"乌审","names":["乌审"],"mod":"内蒙古乌审旗","lon":108.84,"lat":38.6,"eras":["yuanming","qing"],"refs":["qing:乌审","yuanming:乌审"]}
 {"id":"夏州","n":"夏州","names":["夏州","夏州故城","夏州（统万）","朔方故地","朔方郡","朔方（统万城）","统万城","统万镇"],"mod":"陕西靖边白城子（统万城）","lon":108.85,"lat":37.99,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing"],"refs":["liangjin-nanbeichao:i:50","liangjin-nanbeichao:夏州","qing:夏州","songyuan:夏州","suitang:i:15","suitang:夏州","tangsong:i:230","tangsong:夏州","yuanming:夏州"],"en":"Xiazhou","en_variants":["Shuofang (Tongwan City)","Tongwan City","Xiazhou"]}
 {"id":"林邑","n":"林邑","names":["林邑"],"mod":"","lon":108.9,"lat":14.8,"eras":["hanmosanguo"],"refs":["hanmosanguo:林邑南"]}
 {"id":"照金","n":"照金","names":["照金"],"mod":"陕西铜川耀州区照金","lon":108.9,"lat":35.18,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:照金","qing:照金"],"en":"Zhaojin"}
@@ -1719,6 +1751,7 @@
 {"id":"同州","n":"同州","names":["临晋","冯翊","冯翊郡","冯翊郡（临晋）","同州","大荔"],"mod":"陕西大荔","lon":109.94,"lat":34.8,"eras":["chunqiu","zhanguo","qinhan","hanmosanguo","liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["chunqiu:i:272","hanmosanguo:临晋","liangjin-nanbeichao:同州","minguo-xinzhongguo:大荔","qing:同州","qinhan:临晋","songyuan:同州","suitang:同州","tangsong:同州","yuanming:同州","zhanguo:i:187"],"en":"Tongzhou","en_variants":["Dali","Linjin","Pingyi","Tongzhou"],"sites":[{"lon":109.94,"lat":34.8,"from":280,"note":"今大荔：北魏以后华州、同州治（分段年份取两卷之界，确切迁治年代待考）"},{"lon":110.11,"lat":34.78,"to":279,"note":"临晋故城（大荔朝邑镇西南）：春秋大荔戎、战国至汉临晋"}]}
 {"id":"溪州","n":"溪州","names":["永顺","永顺府","溪州","溪州（彭氏）","灵溪郡","辰州大乡县"],"mod":"湖南永顺东南","lon":109.95,"lat":28.95,"eras":["suitang","tangsong","songyuan","yuanming","qing"],"refs":["qing:溪州","songyuan:溪州","suitang:溪州","tangsong:溪州","yuanming:溪州"],"en":"Xizhou","en_variants":["Daxiang County, Chenzhou","Xizhou"]}
 {"id":"大荔","n":"大荔","names":["大荔"],"mod":"陕西大荔","lon":109.95,"lat":34.85,"eras":["shiqian"],"refs":["shiqian:i:51"],"en":"Dali"}
+{"id":"红碱淖","n":"红碱淖","names":["红碱淖"],"mod":"陕西神木西北（红碱淖）","lon":109.95,"lat":39.05,"eras":["yuanming","qing"],"refs":["qing:红碱淖","yuanming:红碱淖"]}
 {"id":"白州","n":"白州","names":["南昌郡","博白县","白州","郁林州博白县"],"mod":"广西博白","lon":109.97,"lat":22.27,"eras":["suitang","tangsong","songyuan","yuanming","qing"],"refs":["qing:白州","songyuan:白州","suitang:白州","tangsong:白州","yuanming:白州"],"en":"Baizhou"}
 {"id":"中受降城","n":"中受降城","names":["中受降城"],"mod":"内蒙古包头南","lon":109.97,"lat":40.55,"eras":["suitang","tangsong","songyuan","yuanming","qing"],"refs":["qing:中受降城","songyuan:中受降城","suitang:i:189","suitang:中受降城","tangsong:i:330","tangsong:中受降城","yuanming:中受降城"],"en":"Central Shouxiang City"}
 {"id":"东胜","n":"东胜","names":["东胜"],"mod":"内蒙古鄂尔多斯东胜区","lon":109.98,"lat":39.82,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:东胜","qing:东胜"],"en":"Dongsheng"}
@@ -1841,6 +1874,7 @@
 {"id":"零陵西汉","n":"零陵西汉","names":["零陵西汉"],"mod":"","lon":111.1,"lat":25.95,"eras":["qinhan"],"refs":["qinhan:零陵西汉"],"en":"Lingling (Western Han)"}
 {"id":"东胜州","n":"东胜州","names":["东胜卫","东胜州","东胜故城","托克托城厅"],"mod":"内蒙古托克托","lon":111.1,"lat":40.27,"eras":["songyuan","yuanming","qing"],"refs":["qing:东胜州","songyuan:东胜州","yuanming:东胜州"],"en":"Dongsheng Zhou"}
 {"id":"王官","n":"王官","names":["王官"],"mod":"山西闻喜西","lon":111.12,"lat":35.35,"eras":["chunqiu"],"refs":["chunqiu:i:273"],"en":"Wangguan"}
+{"id":"沙圪堵","n":"沙圪堵","names":["沙圪堵"],"mod":"内蒙古准格尔旗沙圪堵","lon":111.12,"lat":39.86,"eras":["yuanming","qing"],"refs":["qing:沙圪堵","yuanming:沙圪堵"]}
 {"id":"石州","n":"石州","names":["昌化郡","永宁州","石州","离石","离石郡","西河郡"],"mod":"山西吕梁离石区","lon":111.13,"lat":37.51,"eras":["zhanguo","qinhan","hanmosanguo","liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["hanmosanguo:西河郡","liangjin-nanbeichao:石州","minguo-xinzhongguo:离石","qing:石州","qinhan:西河郡","songyuan:石州","suitang:石州","tangsong:石州","yuanming:石州","zhanguo:i:240"],"en":"Shizhou","en_variants":["Lishi","Shizhou","Xihe Commandery"],"sites":[{"lon":111.13,"lat":37.51,"note":"离石"}]}
 {"id":"兴县","n":"兴县","names":["兴县"],"mod":"山西兴县","lon":111.13,"lat":38.46,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:兴县","qing:兴县"],"en":"Xingxian"}
 {"id":"河曲","n":"河曲","names":["河曲"],"mod":"山西河曲","lon":111.14,"lat":39.38,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:河曲","qing:河曲"],"en":"Hequ"}
@@ -1864,6 +1898,7 @@
 {"id":"左国城","n":"左国城","names":["左国城"],"mod":"山西吕梁方山县南村","lon":111.25,"lat":37.68,"eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:i:11"],"en":"Zuoguo City","sites":[{"lon":111.25,"lat":37.68,"note":"304 年刘渊于此称汉王"}]}
 {"id":"东下冯","n":"东下冯","names":["东下冯"],"mod":"山西夏县","lon":111.26,"lat":35.1,"eras":["shiqian","xiashang-xizhou"],"refs":["shiqian:i:77","xiashang-xizhou:i:212"],"en":"Dongxiafeng"}
 {"id":"茅津","n":"茅津","names":["茅津"],"mod":"山西平陆茅津渡","lon":111.27,"lat":34.84,"eras":["chunqiu"],"refs":["chunqiu:i:233"],"en":"Maojin Ford"}
+{"id":"河曲东","n":"河曲东","names":["河曲东"],"mod":"山西河曲县东部","lon":111.28,"lat":39.4,"eras":["yuanming","qing"],"refs":["qing:河曲东","yuanming:河曲东"]}
 {"id":"夷陵","n":"峡州","names":["夷陵","夷陵州","夷陵郡","宜昌","宜昌府","峡州","西陵"],"mod":"湖北宜昌","lon":111.29,"lat":30.7,"eras":["chunqiu","zhanguo","qinhan","hanmosanguo","liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["chunqiu:i:339","hanmosanguo:夷陵","liangjin-nanbeichao:峡州","minguo-xinzhongguo:宜昌","qing:峡州","qinhan:夷陵","songyuan:峡州","suitang:峡州","tangsong:峡州","yuanming:峡州","zhanguo:i:292"],"en":"Yiling","en_variants":["Xiazhou","Yichang","Yiling"]}
 {"id":"梧州","n":"梧州","names":["广信","广信（苍梧）","梧州","梧州府","苍梧县","苍梧郡"],"mod":"广西梧州","lon":111.3,"lat":23.48,"eras":["qinhan","hanmosanguo","liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["hanmosanguo:苍梧郡","liangjin-nanbeichao:梧州","minguo-xinzhongguo:梧州","qing:梧州","qinhan:苍梧郡","songyuan:梧州","suitang:梧州","tangsong:梧州","yuanming:梧州"],"en":"Wuzhou","en_variants":["Guangxin","Guangxin (Cangwu)","Wuzhou"],"sites":[{"lon":111.28,"lat":23.48,"eras":["qinhan","hanmosanguo","minguo-xinzhongguo"]},{"lon":111.3,"lat":23.48,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing"]}]}
 {"id":"寨子塔","n":"寨子塔","names":["寨子塔"],"mod":"内蒙古准格尔旗","lon":111.3,"lat":39.6,"eras":["shiqian"],"refs":["shiqian:i:120"],"en":"Zhaizita"}
@@ -1931,6 +1966,7 @@
 {"id":"丰州（内蒙古呼和浩特白塔）","n":"丰州","names":["丰州","丰州故城","天德府","归化城"],"mod":"内蒙古呼和浩特白塔","lon":111.8,"lat":40.85,"eras":["songyuan","yuanming","qing"],"refs":["qing:丰州·辽","songyuan:丰州·辽","yuanming:丰州·辽"],"en":"Fengzhou"}
 {"id":"诗巫","n":"诗巫","names":["诗巫"],"mod":"马来西亚诗巫","lon":111.82,"lat":2.29,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:诗巫","qing:诗巫"],"en":"Sibu"}
 {"id":"大河口","n":"大河口","names":["大河口"],"mod":"山西翼城","lon":111.82,"lat":35.75,"eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:i:246"],"en":"Dahekou"}
+{"id":"和林格尔","n":"和林格尔","names":["和林格尔"],"mod":"内蒙古和林格尔","lon":111.82,"lat":40.38,"eras":["yuanming","qing"],"refs":["qing:和林格尔","yuanming:和林格尔"]}
 {"id":"卢戎","n":"卢戎","names":["卢戎"],"mod":"湖北南漳东北","lon":111.85,"lat":31.78,"eras":["chunqiu"],"refs":["chunqiu:i:337"],"en":"Lu Rong"}
 {"id":"皋落","n":"皋落","names":["皋落"],"mod":"山西垣曲东北","lon":111.85,"lat":35.35,"eras":["chunqiu"],"refs":["chunqiu:i:277"],"en":"Gaoluo"}
 {"id":"垣","n":"垣","names":["垣","垣曲"],"mod":"山西垣曲","lon":111.88,"lat":35.1,"eras":["zhanguo","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:垣曲","qing:垣曲","zhanguo:i:197"],"en":"Yuanqu","en_variants":["Yuan","Yuanqu"],"sites":[{"lon":111.88,"lat":35.1,"note":"古城镇：宋至民国垣曲县治（CHGIS 960—1911），1959 年迁今县城（新城）；清卷、民国卷（2026-12 谭图审核改正第二批）"},{"lon":111.81,"lat":35.15,"note":"王垣（垣曲东南下亳城村一带）：战国魏垣、汉垣县，战国卷（2026-12 谭图审核改正第二批）"}]}
@@ -1976,6 +2012,7 @@
 {"id":"那处","n":"那处","names":["那处"],"mod":"湖北荆门东南","lon":112.33,"lat":30.95,"eras":["chunqiu"],"refs":["chunqiu:i:340"],"en":"Nachu"}
 {"id":"沁州","n":"沁州","names":["上党郡沁源县","义宁郡","沁州","沁源县","阳城郡"],"mod":"山西沁源","lon":112.33,"lat":36.5,"eras":["liangjin-nanbeichao","suitang","tangsong"],"refs":["liangjin-nanbeichao:沁州","suitang:沁州","tangsong:沁州"],"en":"Qinzhou"}
 {"id":"祁","n":"祁","names":["祁"],"mod":"山西祁县东南","lon":112.33,"lat":37.36,"eras":["chunqiu"],"refs":["chunqiu:i:280"],"en":"Qi"}
+{"id":"大同右卫","n":"大同右卫","names":["大同右卫"],"mod":"山西右玉右卫镇","lon":112.33,"lat":40.18,"eras":["yuanming","qing"],"refs":["qing:大同右卫","yuanming:大同右卫"]}
 {"id":"善无","n":"善无","names":["善无","定襄郡"],"mod":"山西右玉右卫镇","lon":112.34,"lat":40.16,"eras":["zhanguo","qinhan","hanmosanguo"],"refs":["hanmosanguo:定襄郡","qinhan:善无","qinhan:定襄郡","zhanguo:i:242"],"en":"Shanwu","en_variants":["Dingxiang Commandery","Shanwu"],"sites":[{"lon":112.34,"lat":40.16,"note":"善无故城（右玉右卫镇）：战国赵、秦、西汉雁门郡治，东汉定襄郡治（CHGIS 善无县 112.34,40.16）"}],"alias":["定襄郡"]}
 {"id":"梗阳","n":"梗阳","names":["梗阳"],"mod":"山西清徐","lon":112.35,"lat":37.6,"eras":["chunqiu"],"refs":["chunqiu:i:288"],"en":"Gengyang"}
 {"id":"新野","n":"新野","names":["新野"],"mod":"河南新野","lon":112.36,"lat":32.52,"eras":["zhanguo","qinhan","hanmosanguo","liangjin-nanbeichao"],"refs":["hanmosanguo:新野","liangjin-nanbeichao:新野","qinhan:新野","zhanguo:i:223"],"en":"Xinye"}
@@ -1992,6 +2029,7 @@
 {"id":"端州","n":"端州","names":["信安郡","端州","肇庆","肇庆府","肇庆（永历）","高要","高要郡"],"mod":"广东肇庆","lon":112.47,"lat":23.05,"eras":["qinhan","hanmosanguo","liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["hanmosanguo:高要","liangjin-nanbeichao:端州","minguo-xinzhongguo:i:259","minguo-xinzhongguo:肇庆","qing:i:277","qing:端州","qinhan:高要","songyuan:端州","suitang:端州","tangsong:端州","yuanming:端州"],"en":"Duanzhou","en_variants":["Duanzhou","Gaoyao","Zhaoqing","Zhaoqing (Yongli)"],"sites":[{"lon":112.45,"lat":23.05,"eras":["qinhan","hanmosanguo"]},{"lon":112.47,"lat":23.05,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo"]}]}
 {"id":"阙塞","n":"伊阙关","names":["伊阙","伊阙关","阙塞"],"mod":"河南洛阳龙门","lon":112.47,"lat":34.56,"eras":["chunqiu","zhanguo","qinhan","hanmosanguo"],"refs":["chunqiu:i:226","hanmosanguo:i:332","qinhan:i:194","zhanguo:i:143"],"en":"Yique Pass","en_variants":["Que Pass","Yique","Yique Pass"]}
 {"id":"南郡北","n":"南郡北","names":["南郡北"],"mod":"","lon":112.5,"lat":31.3,"eras":["qinhan","hanmosanguo"],"refs":["hanmosanguo:南郡北","qinhan:南郡北"],"en":"Nan Commandery (north)"}
+{"id":"岱海","n":"岱海","names":["岱海"],"mod":"内蒙古凉城（岱海）","lon":112.5,"lat":40.53,"eras":["yuanming","qing"],"refs":["qing:岱海","yuanming:岱海"]}
 {"id":"走马岭","n":"走马岭","names":["走马岭"],"mod":"湖北石首","lon":112.53,"lat":29.67,"eras":["shiqian"],"refs":["shiqian:i:114"],"en":"Zoumaling"}
 {"id":"宛","n":"宛","names":["南阳","南阳府","南阳郡","宛","宛（南阳）"],"mod":"河南南阳","lon":112.53,"lat":33.0,"eras":["zhanguo","qinhan","hanmosanguo","liangjin-nanbeichao","yuanming","qing","minguo-xinzhongguo"],"refs":["hanmosanguo:南阳郡","liangjin-nanbeichao:宛","minguo-xinzhongguo:南阳","qing:南阳","qinhan:南阳郡","yuanming:南阳","zhanguo:i:150"],"en":"Wan","en_variants":["Nanyang","Wan","Wan (Nanyang)"]}
 {"id":"原","n":"原","names":["原"],"mod":"河南济源西北","lon":112.53,"lat":35.13,"eras":["chunqiu"],"refs":["chunqiu:i:242"],"en":"Yuan"}
@@ -2011,6 +2049,7 @@
 {"id":"爪哇东部","n":"爪哇东部","names":["爪哇东部"],"mod":"印度尼西亚东爪哇","lon":112.7,"lat":-7.7,"eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:爪哇东"]}
 {"id":"四会","n":"四会","names":["四会"],"mod":"","lon":112.7,"lat":23.35,"eras":["qinhan","hanmosanguo"],"refs":["hanmosanguo:四会","qinhan:四会"],"en":"Sihui"}
 {"id":"沁州（山西沁县）","n":"沁州","names":["威胜军","沁县","沁州"],"mod":"山西沁县","lon":112.7,"lat":36.75,"eras":["songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:沁县","qing:沁州","songyuan:沁州","yuanming:沁州"],"en":"Qinzhou","en_variants":["Qinxian","Qinzhou"]}
+{"id":"大同左卫","n":"大同左卫","names":["大同左卫"],"mod":"山西左云","lon":112.7,"lat":40.01,"eras":["yuanming","qing"],"refs":["qing:大同左卫","yuanming:大同左卫"]}
 {"id":"铜鞮","n":"铜鞮","names":["铜鞮"],"mod":"山西沁县南","lon":112.72,"lat":36.72,"eras":["chunqiu"],"refs":["chunqiu:i:261"],"en":"Tongdi"}
 {"id":"忻州","n":"忻州","names":["九原（新兴）","定襄郡","忻县","忻州","新兴郡","楼烦郡秀容县","秀容县"],"mod":"山西忻州","lon":112.72,"lat":38.42,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["liangjin-nanbeichao:忻州","minguo-xinzhongguo:忻县","qing:忻州","songyuan:忻州","suitang:忻州","tangsong:忻州","yuanming:忻州"],"en":"Xinzhou","en_variants":["Jiuyuan (Xinxing)","Xinxian","Xinzhou"]}
 {"id":"广武","n":"广武","names":["广武"],"mod":"","lon":112.73,"lat":38.42,"eras":["qinhan","hanmosanguo"],"refs":["hanmosanguo:广武","qinhan:广武"],"en":"Guangwu"}
@@ -2080,6 +2119,7 @@
 {"id":"应州","n":"应州","names":["应州"],"mod":"山西应县","lon":113.18,"lat":39.55,"eras":["suitang","tangsong","songyuan","yuanming","qing"],"refs":["qing:应州","songyuan:应州","suitang:应州","tangsong:应州","yuanming:应州"],"en":"Yingzhou"}
 {"id":"郏","n":"郏","names":["郏"],"mod":"河南郏县","lon":113.2,"lat":33.97,"eras":["chunqiu","zhanguo"],"refs":["chunqiu:i:293","zhanguo:i:216"],"en":"Jia"}
 {"id":"壶关","n":"壶关","names":["壶关"],"mod":"山西长治东南","lon":113.2,"lat":36.17,"eras":["qinhan","hanmosanguo"],"refs":["hanmosanguo:i:335","qinhan:i:197"],"en":"Hu Pass"}
+{"id":"察右前旗","n":"察右前旗","names":["察右前旗"],"mod":"内蒙古察哈尔右翼前旗","lon":113.2,"lat":40.78,"eras":["yuanming","qing"],"refs":["qing:察右前旗","yuanming:察右前旗"]}
 {"id":"应","n":"应","names":["应"],"mod":"河南平顶山西","lon":113.22,"lat":33.75,"eras":["xiashang-xizhou","chunqiu"],"refs":["chunqiu:i:299","xiashang-xizhou:i:139"],"en":"Ying"}
 {"id":"虎牢关","n":"虎牢关","names":["成皋","荥州","虎牢","虎牢关"],"mod":"河南荥阳汜水镇","lon":113.22,"lat":34.85,"eras":["chunqiu","zhanguo","qinhan","hanmosanguo","liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming"],"refs":["chunqiu:i:224","hanmosanguo:i:331","liangjin-nanbeichao:i:268","qinhan:i:193","songyuan:i:543","suitang:i:172","tangsong:i:312","yuanming:i:610","zhanguo:i:142"],"en":"Hulao Pass","en_variants":["Chenggao","Hulao","Hulao Pass"],"sites":[{"lon":113.22,"lat":34.85,"note":"虎牢、成皋"}],"seats":[{"ref":"liangjin-nanbeichao:洛口仓","from":280,"to":581}]}
 {"id":"焦作","n":"焦作","names":["焦作"],"mod":"河南焦作","lon":113.24,"lat":35.22,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:焦作","qing:焦作"],"en":"Jiaozuo"}
@@ -2089,6 +2129,7 @@
 {"id":"叶","n":"叶","names":["叶"],"mod":"河南叶县叶邑镇（叶县故城）","lon":113.3,"lat":33.5,"eras":["chunqiu","zhanguo"],"refs":["chunqiu:i:130","zhanguo:i:220"],"en":"She"}
 {"id":"虑虒","n":"虑虒","names":["虑虒"],"mod":"","lon":113.3,"lat":38.8,"eras":["qinhan","hanmosanguo"],"refs":["hanmosanguo:虑虒","qinhan:虑虒"],"en":"Lüsi"}
 {"id":"平城","n":"平城","names":["云中郡","云州","云州故城","云州（大同军）","大同","大同府","平城","平城（魏都）","恒安镇","恒州（平城）","西京大同府"],"mod":"山西大同","lon":113.3,"lat":40.08,"eras":["zhanguo","qinhan","hanmosanguo","liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["hanmosanguo:平城","liangjin-nanbeichao:i:58","liangjin-nanbeichao:云州","minguo-xinzhongguo:大同","qing:云州","qinhan:平城","songyuan:i:303","songyuan:云州","suitang:云州","tangsong:云州","yuanming:云州","zhanguo:i:241"],"en":"Pingcheng","en_variants":["Datong","Datong Fu (Western Capital)","Pingcheng","Yunzhou"]}
+{"id":"大同北","n":"大同北","names":["大同北"],"mod":"山西大同新荣区（边墙以内）","lon":113.3,"lat":40.38,"eras":["yuanming","qing"],"refs":["qing:大同北","yuanming:大同北"]}
 {"id":"唐州","n":"唐州","names":["唐州","唐州比阳县","显州","比阳","泌州比阳县","淮安郡","淮州"],"mod":"河南泌阳","lon":113.32,"lat":32.72,"eras":["liangjin-nanbeichao","suitang","tangsong"],"refs":["liangjin-nanbeichao:唐州","suitang:唐州","tangsong:唐州"],"en":"Tangzhou","en_variants":["Biyang","Tangzhou"]}
 {"id":"怀","n":"怀","names":["怀","河内郡"],"mod":"河南武陟西南","lon":113.33,"lat":35.07,"eras":["zhanguo","qinhan","hanmosanguo"],"refs":["hanmosanguo:河内郡","qinhan:河内郡","zhanguo:i:200"],"en":"Huai","sites":[{"lon":113.33,"lat":35.07,"note":"怀城故址"}]}
 {"id":"攸县","n":"攸县","names":["攸县"],"mod":"","lon":113.35,"lat":27.0,"eras":["qinhan","hanmosanguo"],"refs":["hanmosanguo:攸县","qinhan:攸县"],"en":"You County"}
@@ -2148,6 +2189,7 @@
 {"id":"新郑","n":"新郑","names":["新郑"],"mod":"河南新郑","lon":113.74,"lat":34.39,"eras":["chunqiu","zhanguo"],"refs":["chunqiu:i:103","zhanguo:i:40","zhanguo:i:70"],"en":"Xinzheng"}
 {"id":"东莞","n":"东莞","names":["东莞"],"mod":"广东东莞","lon":113.75,"lat":23.05,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:东莞","qing:东莞"],"en":"Dongguan"}
 {"id":"代郡","n":"代郡","names":["代郡"],"mod":"山西阳高西南","lon":113.75,"lat":40.37,"eras":["qinhan","hanmosanguo"],"refs":["hanmosanguo:代郡","qinhan:代郡"],"en":"Dai Commandery"}
+{"id":"阳和卫","n":"阳和卫","names":["阳和卫"],"mod":"山西阳高（明阳和卫一带）","lon":113.75,"lat":40.4,"eras":["yuanming","qing"],"refs":["qing:阳和卫","yuanming:阳和卫"]}
 {"id":"黑山（113.76,37.12）","n":"黑山","names":["黑山（太行山中）"],"mod":"","lon":113.76,"lat":37.12,"eras":["hanmosanguo"],"refs":["hanmosanguo:黑山3"]}
 {"id":"婆罗洲内陆","n":"婆罗洲内陆","names":["婆罗洲内陆"],"mod":"印度尼西亚加里曼丹中部山林","lon":113.8,"lat":0.8,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:婆罗洲内陆","qing:婆罗洲内陆"]}
 {"id":"共","n":"共","names":["共"],"mod":"河南辉县","lon":113.8,"lat":35.46,"eras":["chunqiu","zhanguo"],"refs":["chunqiu:i:300","zhanguo:i:201"],"en":"Gong"}
@@ -2172,6 +2214,7 @@
 {"id":"大屿山","n":"大屿山","names":["大屿山"],"mod":"香港大屿山","lon":113.94,"lat":22.26,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:大屿山","qing:大屿山"]}
 {"id":"汲","n":"汲","names":["汲"],"mod":"河南卫辉西南","lon":113.95,"lat":35.35,"eras":["zhanguo"],"refs":["zhanguo:i:204"],"en":"Ji"}
 {"id":"西柏坡","n":"西柏坡","names":["西柏坡"],"mod":"河北平山西柏坡","lon":113.95,"lat":38.35,"eras":["minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:i:274"],"en":"Xibaipo"}
+{"id":"尚义","n":"尚义","names":["尚义"],"mod":"河北尚义","lon":113.95,"lat":41.0,"eras":["yuanming","qing"],"refs":["qing:尚义","yuanming:尚义"]}
 {"id":"宁冈","n":"宁冈","names":["宁冈"],"mod":"江西井冈山市（原宁冈）","lon":113.97,"lat":26.71,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:宁冈","qing:宁冈"],"en":"Ninggang"}
 {"id":"美里","n":"美里","names":["美里"],"mod":"马来西亚美里","lon":113.99,"lat":4.4,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:美里","qing:美里"],"en":"Miri"}
 {"id":"布兰巴安","n":"布兰巴安","names":["布兰巴安"],"mod":"印尼东爪哇外南梦一带","lon":114.0,"lat":-8.2,"eras":["yuanming","qing"],"refs":["qing:布兰巴安","yuanming:布兰巴安"]}
@@ -2239,6 +2282,7 @@
 {"id":"赞皇","n":"赞皇","names":["赞皇"],"mod":"河北赞皇","lon":114.38,"lat":37.66,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:赞皇","qing:赞皇"],"en":"Zanhuang"}
 {"id":"放鹰台","n":"放鹰台","names":["放鹰台"],"mod":"湖北武汉","lon":114.4,"lat":30.55,"eras":["shiqian"],"refs":["shiqian:i:116"],"en":"Fangyingtai"}
 {"id":"下七垣","n":"下七垣","names":["下七垣"],"mod":"河北磁县","lon":114.4,"lat":36.35,"eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:i:214"],"en":"Xiaqiyuan"}
+{"id":"怀安","n":"怀安","names":["怀安"],"mod":"河北怀安（柴沟堡一带）","lon":114.4,"lat":40.7,"eras":["yuanming","qing"],"refs":["qing:怀安","yuanming:怀安"]}
 {"id":"循州","n":"惠州","names":["循州","惠州","惠州府","梁化郡","海丰郡","祯州","龙川郡"],"mod":"广东惠州","lon":114.41,"lat":23.11,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["liangjin-nanbeichao:循州","minguo-xinzhongguo:惠州","qing:惠州","songyuan:惠州","suitang:循州","tangsong:循州","yuanming:惠州"],"en":"Huizhou","en_variants":["Huizhou","Xunzhou"]}
 {"id":"邺","n":"邺","names":["相州","邺","魏郡"],"mod":"河北临漳邺城遗址","lon":114.41,"lat":36.27,"eras":["chunqiu","zhanguo","qinhan","hanmosanguo","liangjin-nanbeichao"],"refs":["chunqiu:i:304","hanmosanguo:i:198","hanmosanguo:魏郡","liangjin-nanbeichao:i:17","liangjin-nanbeichao:i:19","liangjin-nanbeichao:i:27","liangjin-nanbeichao:i:60","liangjin-nanbeichao:i:61","qinhan:魏郡","zhanguo:i:148"],"en":"Ye","sites":[{"lon":114.41,"lat":36.27,"to":580,"note":"邺城遗址（邺北城、三台）一带，临漳县城西南，南距安阳约 19 km"}],"note":"春秋齐桓公始筑；曹魏、后赵、冉魏、前燕、东魏、北齐六朝都城。580 年杨坚平尉迟迥，焚邺，居民南迁安阳，相州移治安阳。","seats":[{"ref":"liangjin-nanbeichao:相州","from":280,"to":579}]}
 {"id":"大庾岭","n":"大庾岭","names":["大庾岭"],"mod":"江西大余—广东南雄","lon":114.42,"lat":25.36,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming"],"refs":["liangjin-nanbeichao:i:275","songyuan:i:558","suitang:i:180","tangsong:i:324","yuanming:i:620"],"en":"Dayu Pass"}
@@ -2262,6 +2306,7 @@
 {"id":"黎阳","n":"黎阳","names":["黎州","黎阳","黎阳县"],"mod":"河南浚县东北","lon":114.55,"lat":35.67,"eras":["qinhan","hanmosanguo","liangjin-nanbeichao","suitang"],"refs":["hanmosanguo:黎阳","liangjin-nanbeichao:黎阳","qinhan:黎阳","suitang:黎阳"],"en":"Liyang"}
 {"id":"辛村","n":"辛村","names":["辛村"],"mod":"河南浚县","lon":114.55,"lat":35.68,"eras":["xiashang-xizhou"],"refs":["xiashang-xizhou:i:242"],"en":"Xincun"}
 {"id":"代县","n":"代县","names":["代县"],"mod":"","lon":114.55,"lat":39.55,"eras":["qinhan","hanmosanguo"],"refs":["hanmosanguo:代县","qinhan:代县"],"en":"Dai County"}
+{"id":"安固里","n":"安固里","names":["安固里"],"mod":"河北张北县城西北（安固里淖东南）","lon":114.55,"lat":41.25,"eras":["yuanming","qing"],"refs":["qing:安固里","yuanming:安固里"]}
 {"id":"平舆","n":"平舆","names":["平舆","汝南郡"],"mod":"河南平舆北","lon":114.57,"lat":33.16,"eras":["zhanguo","qinhan","hanmosanguo"],"refs":["hanmosanguo:汝南郡","qinhan:汝南郡","zhanguo:i:226"],"en":"Pingyu","sites":[{"lon":114.57,"lat":33.16,"note":"沈国故城、汉平舆县（射桥镇古城村），汉汝南郡治"}]}
 {"id":"沈","n":"沈","names":["沈"],"mod":"河南平舆北（沈国故城）","lon":114.57,"lat":33.16,"eras":["xiashang-xizhou","chunqiu"],"refs":["chunqiu:i:141","xiashang-xizhou:i:183"],"en":"Shen"}
 {"id":"镇州","n":"真定","names":["常山郡","平山郡","恒山郡","恒州","正定","真定","真定府","真定（常山）","镇州","镇州（赵王府）"],"mod":"河北正定","lon":114.57,"lat":38.15,"eras":["qinhan","hanmosanguo","liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["hanmosanguo:真定","liangjin-nanbeichao:恒州","minguo-xinzhongguo:正定","qing:镇州","qinhan:真定","songyuan:镇州","suitang:恒州","tangsong:i:189","tangsong:镇州","yuanming:镇州"],"en":"Zhenzhou","en_variants":["Hengzhou","Zhending","Zhending (Changshan)","Zhengding","Zhenzhou","Zhenzhou (seat of the Prince of Zhao)"]}
@@ -2283,6 +2328,7 @@
 {"id":"涞源","n":"涞源","names":["涞源"],"mod":"河北涞源","lon":114.69,"lat":39.36,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:涞源","qing:涞源"],"en":"Laiyuan"}
 {"id":"柏人","n":"柏人","names":["柏人"],"mod":"河北隆尧西","lon":114.7,"lat":37.35,"eras":["chunqiu","zhanguo"],"refs":["chunqiu:i:305","zhanguo:i:233"],"en":"Bairen"}
 {"id":"曲阳","n":"曲阳","names":["曲阳"],"mod":"河北曲阳西","lon":114.7,"lat":38.62,"eras":["zhanguo"],"refs":["zhanguo:i:243"],"en":"Quyang"}
+{"id":"万全北","n":"万全北","names":["万全北"],"mod":"河北张家口万全区北部（边墙以内）","lon":114.7,"lat":40.92,"eras":["yuanming","qing"],"refs":["qing:万全北","yuanming:万全北"]}
 {"id":"野狐岭","n":"野狐岭","names":["野狐岭"],"mod":"河北张家口万全西北","lon":114.7,"lat":41.0,"eras":["songyuan","yuanming"],"refs":["songyuan:i:555","yuanming:i:618"],"en":"Yehuling"}
 {"id":"张北","n":"张北","names":["张北","怀荒镇"],"mod":"河北张北","lon":114.72,"lat":41.15,"eras":["liangjin-nanbeichao","qing","minguo-xinzhongguo"],"refs":["liangjin-nanbeichao:怀荒镇","minguo-xinzhongguo:张北","qing:张北"],"en":"Zhangbei","en_variants":["Huaihuang Garrison","Zhangbei"]}
 {"id":"息","n":"息","names":["息"],"mod":"河南息县西南","lon":114.73,"lat":32.34,"eras":["xiashang-xizhou","chunqiu","zhanguo"],"refs":["chunqiu:i:134","xiashang-xizhou:i:176","zhanguo:i:228"],"en":"Xi"}
@@ -2402,6 +2448,7 @@
 {"id":"独石","n":"独石","names":["开平卫","独石","独石口","独石口厅"],"mod":"河北赤城独石口","lon":115.71,"lat":41.31,"eras":["yuanming","qing"],"refs":["qing:独石","yuanming:i:634","yuanming:独石"],"en":"Dushi","en_variants":["Dushi","Dushi Pass"]}
 {"id":"巨阳","n":"巨阳","names":["巨阳"],"mod":"安徽太和东南（一说）","lon":115.72,"lat":33.24,"eras":["zhanguo"],"refs":["zhanguo:i:47"],"en":"Juyang"}
 {"id":"饶阳","n":"饶阳","names":["河间郡饶阳县","深州","深州饶阳县","瀛州饶阳县","饶阳县","饶阳郡饶阳县"],"mod":"河北饶阳","lon":115.73,"lat":38.24,"eras":["suitang"],"refs":["suitang:深州"],"en":"Shenzhou","sites":[{"lon":115.73,"lat":38.24,"note":"饶阳（今饶阳县城）：隋深州（《元和志》；《隋书》作安平）；唐武德四年深州自安平移此，至贞观十七年州废；与唐先天以后的陆泽相距约 31 km，另作一处（2026-11-24）"}]}
+{"id":"闪电河","n":"闪电河","names":["闪电河"],"mod":"河北沽源东北（闪电河）","lon":115.75,"lat":41.72,"eras":["yuanming","qing"],"refs":["qing:闪电河","yuanming:闪电河"]}
 {"id":"德安","n":"德安","names":["德安"],"mod":"江西德安","lon":115.76,"lat":29.33,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:德安","qing:德安"],"en":"De'an"}
 {"id":"亳州","n":"亳州","names":["亳县","亳州","亳州（宋）","谯","谯郡"],"mod":"安徽亳州","lon":115.78,"lat":33.85,"eras":["zhanguo","qinhan","hanmosanguo","liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["hanmosanguo:谯","liangjin-nanbeichao:亳州","minguo-xinzhongguo:亳县","qing:亳州","qinhan:谯","songyuan:亳州","suitang:亳州","tangsong:亳州","yuanming:i:291","yuanming:亳州","zhanguo:i:275"],"en":"Bozhou","en_variants":["Boxian","Bozhou","Bozhou (Song)","Qiao"]}
 {"id":"会昌","n":"会昌","names":["会昌"],"mod":"江西会昌","lon":115.79,"lat":25.6,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:会昌","qing:会昌"],"en":"Huichang"}
