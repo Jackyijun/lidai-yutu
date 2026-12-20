@@ -152,7 +152,7 @@ def _inside(L, g):
     return bool(g.contains(shapely.Point(x[0], y[0])))
 
 
-def trace_regions(REG, N, lab_at, win, warp, clip, pins, sp, C, keys):
+def trace_regions(REG, N, lab_at, win, pins_at, clip, sp, C, keys):
     """重要地域（燕云十六州）：按地域起始年那个节点的分区，成员点的格子之并描出范围线；各分区再与地域其余部分
     描一次，得分区注记，标了 line 的另出两者之间的分界线。注记取法同疆域（label_of）；分区注记离总名不足 AVOID 的，
     改取避开总名的那一点；分区注记落进它所包含的另一个分区的（宋元卷的山前七州与瀛莫），改在除去那块的部分里取。分区一律按地域起始年的分区描（分区自己的 y0 只管页面上从哪年起显示，如瀛莫 959 归周）。
@@ -164,6 +164,7 @@ def trace_regions(REG, N, lab_at, win, warp, clip, pins, sp, C, keys):
         if n0 is None:
             sys.exit(f"重要地域（{y0} 年起）之后没有节点")
         lab = lab_at(n0)
+        pins, warp = pins_at(n0)                  # 护点与位移场也取起始节点的（pins = "all" 的卷即全卷共用的一组）
         allm = np.isin(lab, mem)
         U = np.where(allm, 0, -1).astype(np.int32)
         g, _ = TR.polygons(win, U, warp, clip=clip, pins=pins, log=lambda *a: None, simplify=sp.get("simplify"))
@@ -484,10 +485,11 @@ def run(slug, log=None):
         if SUB is not None and len(s_fired) < len(s_fixed):
             log("sub.fixed 从未生效（归属点不属被细分的单位、不参与分区，或那一郡还没有治所）：", "、".join(S[p][2] for p, _ in s_fixed if p not in s_fired))
         REG = DA.regions(b)
-        if REG and pin_mode != "all":               # 重要地域用全卷共用的位移场与护点，和逐节点护点的疆域对不上：两者不能同用
-            sys.exit(f"{slug}：[engine] pins = \"{pin_mode}\" 暂不支持重要地域（regions）")
-        regions = trace_regions(REG, N, lambda n: labs[group(n[0], n[3])], win, warp, clip, pins, sp, C,
-                                [s[2] for s in S]) if REG else None
+        lab_at = lambda n: labs[group(n[0], n[3])]
+        regions = trace_regions(REG, N, lab_at, win, lambda n: pins_of(n[0], n[3]), clip, sp, C, [s[2] for s in S]) if REG else None
+        if regions and pin_mode != "all":            # 逐节点护点：地域按起始节点的护点描，须与按全卷护点描的一样，才与以后各节点的界线对得上
+            if regions != trace_regions(REG, N, lab_at, win, lambda n: (pins, warp), clip, sp, C, [s[2] for s in S]):
+                sys.exit(f"{slug}：[engine] pins = \"{pin_mode}\"：重要地域按起始节点与按全卷的护点描出来不一样（补的点离地域太近），不能同用")
         if regions:
             log("重要地域", len(regions), "处")
 

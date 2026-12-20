@@ -60,7 +60,7 @@ for line in open(C.CONTENT / "seeds.txt", encoding="utf8"):
     if not line or line.startswith("#"): continue
     t = line.split()
     sid, lo, la, mod = t[0], float(t[1]), float(t[2]), t[3]
-    typ, names, reach, vis = "z", None, 1.0, None
+    typ, names, reach, vis, a = "z", None, 1.0, None, [None, None]
     for x in t[4:]:
         if x in ("c", "r", "z"): typ = x
         elif x.startswith("N="):
@@ -71,6 +71,9 @@ for line in open(C.CONTENT / "seeds.txt", encoding="utf8"):
         elif x.startswith("V="):   # 从这一年起才显示（州未置、城未建以前的节点不画、不列沿革；仍照常参与分区）
             if vis is not None or not x[2:].isdigit(): raise SystemExit(f"seeds.txt V= 写错或重复：{line}")
             vis = int(x[2:])
+        elif x[0] in "^~" and x[1:].isdigit():  # 区域辅助点：^ 这一年的节点起才参与分区，~ 这一年年末的节点起不再参与（同元明卷；元明、清两卷读本卷的点时照此）
+            if a[x[0] == "~"] is not None: raise SystemExit(f"seeds.txt {x[0]} 重复：{line}")
+            a[x[0] == "~"] = int(x[1:])
         else: raise SystemExit(f"seeds.txt 无法识别的字段：{line}")
     assert LON0 < lo < LON1 and LAT0 < la < LAT1, ("归属点在全图范围外", sid)
     if names:
@@ -79,7 +82,10 @@ for line in open(C.CONTENT / "seeds.txt", encoding="utf8"):
     if vis is not None:
         assert typ != "r" and 979 < vis <= 1279, ("V= 只给显示的点用，年份在 980—1279 之间（元明、清两卷读本卷的点时不再管显示年）", sid, vis)
         assert all(y == 0 or y > vis for y, _ in names or []), ("沿革里的改名年份早于显示年", sid, vis)
-    SEEDS.append(dict(id=sid, n=sid.split("·")[0], lon=lo, lat=la, mod=mod, t=typ, names=names, R=reach, v=vis))
+    if a != [None, None]:
+        assert typ == "r" and all(y is None or 979 < y <= 1279 for y in a) and (None in a or a[0] < a[1]), \
+            ("^年份、~年份 只给区域辅助点用，年份在 980—1279 之间，^ 早于 ~", sid, a)
+    SEEDS.append(dict(id=sid, n=sid.split("·")[0], lon=lo, lat=la, mod=mod, t=typ, names=names, R=reach, v=vis, **({"a": a} if a != [None, None] else {})))
 SID = {s["id"]: i for i, s in enumerate(SEEDS)}
 assert len(SID) == len(SEEDS), "seeds.txt 中有重复的 ID：" + str([s["id"] for s in SEEDS if [x["id"] for x in SEEDS].count(s["id"]) > 1][:5])
 print("seeds", len(SEEDS))
@@ -155,9 +161,14 @@ for sn in SNAPS:   # 治所不许落在还没显示的点上（页面不画那�
     for uk, sid in sn["st"]["seat"].items():
         v = SEEDS[SID[sid]]["v"]
         assert v is None or sn["y"] >= v, ("治所落在还没显示的点上", sn["y"], uk, sid, v)
+def live(s, sn):                 # 这一节点参与分区的点：^ 加入年以后、~ 退出年以前（节点画年末，年份等于 ^ 年的节点已参与）
+    a = s.get("a", [None, None]); y = sn["y"]
+    return (a[0] is None or y >= a[0]) and (a[1] is None or y < a[1])
 for sn in SNAPS:
-    missing = [s["id"] for s in SEEDS if s["id"] not in sn["st"]["own"]]
+    missing = [s["id"] for s in SEEDS if live(s, sn) and s["id"] not in sn["st"]["own"]]
     if missing: print("  未分配 at", sn["y"], missing[:30], "…" if len(missing) > 30 else "")
+    early = [s["id"] for s in SEEDS if "a" in s and s["a"][0] is not None and sn["y"] < s["a"][0] and sn["st"]["own"].get(s["id"]) is not None]
+    if early: raise SystemExit(f"{sn['y']} 年节点给还没加入分区的点（^ 加入年以前）定了归属：" + "、".join(early[:20]))
 
 def pol_of(st, uk): return st["pol"].get(uk, UNITS[UK[uk]]["pol"])
 
@@ -168,8 +179,8 @@ OUTSN = []
 for sn in SNAPS:
     st = sn["st"]
     own_seed = [-1] * len(SEEDS)
-    for sid, uk in st["own"].items():
-        if uk is not None: own_seed[SID[sid]] = UK[uk]
+    for sid, uk in st["own"].items():       # ^ 加入年以前、~ 退出年以后的点没有归属（不参与分区）
+        if uk is not None and live(SEEDS[SID[sid]], sn): own_seed[SID[sid]] = UK[uk]
     present = sorted({u for u in own_seed if u >= 0})
     polmap = {u: UK[pol_of(st, UNITS[u]["k"])] for u in present}
     # 治所失守不画：2026-12 起由各卷共用的 core/v1/engine_geom.drop_lost_seats 统一处理（同一规则，本卷第 1 段不再先做）
@@ -401,7 +412,7 @@ GEO = dict(land=LAND_OUT, prov=PROV, border=BORDER, rivers=RIV_OUT, lakes=LAKES,
            snaps=OUTSN, regions=REG_OUT, routes=ROUTES, seas=SEAS, ext=[LON0, LON1, LAT0, LAT1], base=list(C.BASE_EXTENT), proj=list(C.PROJ))
 UOUT = [dict(k=u["k"], n=u["n"], kind=u["kind"], note=u["note"]) for i, u in enumerate(UNITS)]
 SOUT = [dict(id=s["id"], n=s["n"], mod=s["mod"], lon=s["lon"], lat=s["lat"], t=s["t"], **({"nm": s["names"]} if s["names"] else {}),
-             **({"v": s["v"]} if s["v"] is not None else {})) for s in SEEDS]
+             **({"v": s["v"]} if s["v"] is not None else {}), **({"a": s["a"]} if s.get("a") else {})) for s in SEEDS]
 DATA = dict(units=UOUT, seeds=SOUT, items=ITEMS)
 C.BUILD.mkdir(exist_ok=True)
 json.dump(GEO, open(C.BUILD / "geo.json", "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
