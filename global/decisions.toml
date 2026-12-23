@@ -39,6 +39,8 @@ split = [
   # 商的奄与鲁同在曲阜而不是一国：各自成组，奄的两条（商都、方国之都）并成一处（2026-12，上古第 2 批）
   "xiashang-xizhou:i:荆南寺", "xiashang-xizhou:i:耆", "xiashang-xizhou:i:辛村", "xiashang-xizhou:i:上村岭", "xiashang-xizhou:i:营丘",
   "xiashang-xizhou:i:奄", "xiashang-xizhou:i:奄国",
+  # 汉晋的定莋（治所一说在盐源县城东北的卫城）在三卷里只是不显示的辅助点，2026-12 谭图审核改正第十批把坐标改到盐源以后仍自成一组，不并进后世的盐源（并回一组见下 merge）
+  "hanmosanguo:定莋", "qinhan:定莋", "liangjin-nanbeichao:定莋",
   "minguo-xinzhongguo:宁夏",   # 元明卷兴庆府 1288 年起名宁夏、邕州 1324 年起名南宁、都城「重庆（夏）」在渝州，会把民国卷的宁夏、南宁、重庆
   "minguo-xinzhongguo:南宁",   # 与宋元卷以前的兴庆府、邕州、渝州连成一组，两个已发布的 ID 只能留一个；仍分两组（2026-11-28，元明清第 1 批）
   "yuanming:i:重庆（夏）",     # 拆出后并回渝州（见下 merge）
@@ -62,6 +64,7 @@ split = [
   "minguo-xinzhongguo:斗湖堤", "qing:斗湖堤",
 ]
 merge = [
+  ["hanmosanguo:定莋", "qinhan:定莋", "liangjin-nanbeichao:定莋"],
   ["qinhan:单于庭（漠南）", "qinhan:i:单于庭（漠南）"],   # 拆出后两者仍是一处
   ["xiashang-xizhou:i:奄", "xiashang-xizhou:i:奄国"],   # 夏商西周卷：南庚所迁的奄与其后的奄国是一处
   ["chunqiu:i:焦", "zhanguo:i:焦"],         # 春秋、战国两卷的焦

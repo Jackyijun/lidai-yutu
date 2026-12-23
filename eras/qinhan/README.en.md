@@ -62,7 +62,7 @@ Each point has an ownership history `TL`: `[(year, owner)]`, where the owner is 
 | --- | --- | --- |
 | Q Qin commanderies | 212–180 BC | frozen in `content/qinjun.py` (originally decided from the Qin commandery boundaries in the last snapshot of the Warring States volume's old build; `QO` can override) |
 | X Western Han units | 164 BC–AD 23 | converted from the Eastern Han unit by `jun.XH_OF_DH` (`XO` can override, also by period) |
-| D Eastern Han units | AD 25–184 | the unit recorded in the Late Han volume (`DO` can override) |
+| D Eastern Han units | AD 25–184 | the unit recorded in the Late Han volume (`DO` can override, also by period; a point with periods also needs its own `XO`) |
 
 A point with no unit in a given system takes the unit of the nearest point that has one in that system.
 

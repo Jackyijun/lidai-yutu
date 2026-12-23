@@ -83,8 +83,8 @@ for line in open(C.CONTENT / "seeds.txt", encoding="utf8"):
         assert typ != "r" and 979 < vis <= 1279, ("V= 只给显示的点用，年份在 980—1279 之间（元明、清两卷读本卷的点时不再管显示年）", sid, vis)
         assert all(y == 0 or y > vis for y, _ in names or []), ("沿革里的改名年份早于显示年", sid, vis)
     if a != [None, None]:
-        assert typ == "r" and all(y is None or 979 < y <= 1279 for y in a) and (None in a or a[0] < a[1]), \
-            ("^年份、~年份 只给区域辅助点用，年份在 980—1279 之间，^ 早于 ~", sid, a)
+        assert typ == "r" and all(y is None or 979 < y <= 1280 for y in a) and (None in a or a[0] < a[1]), \
+            ("^年份、~年份 只给区域辅助点用，年份在 980—1280 之间（~1280 即 1279 年节点仍参与、元明卷 1281 年起不用），^ 早于 ~", sid, a)
     SEEDS.append(dict(id=sid, n=sid.split("·")[0], lon=lo, lat=la, mod=mod, t=typ, names=names, R=reach, v=vis, **({"a": a} if a != [None, None] else {})))
 SID = {s["id"]: i for i, s in enumerate(SEEDS)}
 assert len(SID) == len(SEEDS), "seeds.txt 中有重复的 ID：" + str([s["id"] for s in SEEDS if [x["id"] for x in SEEDS].count(s["id"]) > 1][:5])

@@ -799,6 +799,7 @@
 {"id":"哈卡","kind":"place","zh":"哈卡","en":"Haka"}
 {"id":"提丁","kind":"place","zh":"提丁","en":"Tiddim"}
 {"id":"玉门关（甘肃敦煌西北（小方盘城））","kind":"place","zh":"玉门关","en":"Yumen Pass"}
+{"id":"阿尔金东","kind":"place","zh":"阿尔金东","en":"A'erjindong"}
 {"id":"英帕尔","kind":"place","zh":"英帕尔","en":"Imphal"}
 {"id":"英帕尔","kind":"place","zh":"曼尼普尔","en":"Manipur"}
 {"id":"羌7","kind":"place","zh":"羌7","en":"Qiang7"}
@@ -832,6 +833,7 @@
 {"id":"瑞波","kind":"place","zh":"瑞波（贡榜）","en":"Shwebo (Konbaung)"}
 {"id":"波密","kind":"place","zh":"波密","en":"Bomi"}
 {"id":"安西","kind":"place","zh":"安西","en":"Anxi"}
+{"id":"党河南山","kind":"place","zh":"党河南山","en":"Danghenanshan"}
 {"id":"冥安","kind":"place","zh":"冥安","en":"Ming'an"}
 {"id":"敏铁拉","kind":"place","zh":"敏铁拉","en":"Meiktila"}
 {"id":"阿瓦","kind":"place","zh":"阿瓦（东吁）","en":"Ava (Toungoo)"}
@@ -873,6 +875,7 @@
 {"id":"卡若","kind":"place","zh":"卡若","en":"Karuo"}
 {"id":"垒固","kind":"place","zh":"垒固","en":"Loikaw"}
 {"id":"八莫","kind":"place","zh":"八莫","en":"Bhamo"}
+{"id":"疏勒南山","kind":"place","zh":"疏勒南山","en":"Shulenanshan"}
 {"id":"直通","kind":"place","zh":"直通","en":"Thaton"}
 {"id":"丽水城","kind":"place","zh":"密支那","en":"Myitkyina"}
 {"id":"丽水城","kind":"place","zh":"丽水城","en":"Lishui City"}
@@ -913,6 +916,7 @@
 {"id":"片马","kind":"place","zh":"片马","en":"Pianma"}
 {"id":"棉兰","kind":"place","zh":"棉兰","en":"Medan"}
 {"id":"龙陵","kind":"place","zh":"龙陵","en":"Longling"}
+{"id":"托来山","kind":"place","zh":"托来山","en":"Tuolaishan"}
 {"id":"实武牙","kind":"place","zh":"实武牙","en":"Sibolga"}
 {"id":"阿墩子","kind":"place","zh":"阿墩子","en":"Adunzi"}
 {"id":"惠通桥","kind":"place","zh":"惠通桥","en":"Huitong Bridge"}
@@ -935,6 +939,7 @@
 {"id":"铁桥城","kind":"place","zh":"铁桥城","en":"Tieqiao City"}
 {"id":"景栋","kind":"place","zh":"景栋","en":"Kengtung"}
 {"id":"景栋","kind":"place","zh":"孟艮","en":"Kengtung"}
+{"id":"居延北","kind":"place","zh":"居延北","en":"Juyanbei"}
 {"id":"中甸","kind":"place","zh":"中甸","en":"Zhongdian"}
 {"id":"巴蜀","kind":"place","zh":"巴蜀","en":"Prachuap"}
 {"id":"羌0","kind":"place","zh":"羌0","en":"Qiang0"}
@@ -942,10 +947,12 @@
 {"id":"素可泰","kind":"place","zh":"素可泰","en":"Sukhothai"}
 {"id":"高台","kind":"place","zh":"高台","en":"Gaotai"}
 {"id":"清莱","kind":"place","zh":"清莱","en":"Chiang Rai"}
+{"id":"刚察北","kind":"place","zh":"刚察北","en":"Gangchabei"}
 {"id":"剑川","kind":"place","zh":"剑川","en":"Jianchuan"}
 {"id":"顺宁","kind":"place","zh":"顺宁","en":"Shunning"}
 {"id":"赤水城","kind":"place","zh":"赤水","en":"Chishui"}
 {"id":"赤水城","kind":"place","zh":"赤水城","en":"Chishui City"}
+{"id":"肩水","kind":"place","zh":"肩水","en":"Jianshui"}
 {"id":"洛坤","kind":"place","zh":"洛坤","en":"Nakhon Si Thammarat"}
 {"id":"洛坤","kind":"place","zh":"单马令","en":"Tambralinga"}
 {"id":"甘孜","kind":"place","zh":"甘孜","en":"Garze"}
@@ -968,6 +975,7 @@
 {"id":"理塘","kind":"place","zh":"理塘","en":"Litang"}
 {"id":"蒙化","kind":"place","zh":"蒙化","en":"Menghua"}
 {"id":"稻城","kind":"place","zh":"稻城","en":"Daocheng"}
+{"id":"稻城北","kind":"place","zh":"稻城北","en":"Daochengbei"}
 {"id":"槟城","kind":"place","zh":"槟城","en":"Penang"}
 {"id":"槟城","kind":"place","zh":"槟榔屿","en":"Penang"}
 {"id":"巴东","kind":"place","zh":"巴东","en":"Padang"}
@@ -990,10 +998,12 @@
 {"id":"共和","kind":"place","zh":"共和","en":"Gonghe"}
 {"id":"炉霍","kind":"place","zh":"炉霍","en":"Luhuo"}
 {"id":"云南","kind":"place","zh":"云南","en":"Yunnan"}
+{"id":"木里西","kind":"place","zh":"木里西","en":"Mulixi"}
 {"id":"难府","kind":"place","zh":"难府","en":"Nan"}
 {"id":"马六甲海峡","kind":"place","zh":"马六甲海峡","en":"Strait of Malacca"}
 {"id":"车里","kind":"place","zh":"车里","en":"Cheli"}
 {"id":"银生城","kind":"place","zh":"银生城","en":"Yinsheng City"}
+{"id":"雅江西","kind":"place","zh":"雅江西","en":"Yajiangxi"}
 {"id":"思茅","kind":"place","zh":"思茅","en":"Simao"}
 {"id":"居延塞","kind":"place","zh":"居延塞","en":"Juyan frontier"}
 {"id":"额济纳","kind":"place","zh":"额济纳","en":"Ejin"}
@@ -1023,17 +1033,19 @@
 {"id":"廓州","kind":"place","zh":"廓州","en":"Kuozhou"}
 {"id":"巴莱","kind":"place","zh":"巴莱","en":"Paklay"}
 {"id":"北干巴鲁","kind":"place","zh":"北干巴鲁","en":"Pekanbaru"}
+{"id":"折多山西","kind":"place","zh":"折多山西","en":"Zheduoshanxi"}
 {"id":"赛音诺颜","kind":"place","zh":"赛音诺颜","en":"Sain Noyon"}
-{"id":"定莋","kind":"place","zh":"定莋","en":"Dingzuo"}
 {"id":"于都斤山","kind":"place","zh":"于都斤山（突厥牙帐）","en":"Ötüken (Turkic royal camp)"}
 {"id":"于都斤山","kind":"place","zh":"于都斤山","en":"Ötüken"}
 {"id":"于都斤山","kind":"place","zh":"郁督军山（薛延陀牙帐）","en":"Ötüken (Xueyantuo royal camp)"}
 {"id":"于都斤山","kind":"place","zh":"于都斤山（后突厥牙帐）","en":"Ötüken (Second Turkic royal camp)"}
 {"id":"丁零","kind":"place","zh":"丁零","en":"Dingling"}
+{"id":"定莋","kind":"place","zh":"定莋","en":"Dingzuo"}
 {"id":"盐源","kind":"place","zh":"盐源","en":"Yanyuan"}
 {"id":"盐源","kind":"place","zh":"盐井","en":"Yanjing"}
 {"id":"楚雄","kind":"place","zh":"楚雄","en":"Chuxiong"}
 {"id":"大通","kind":"place","zh":"大通","en":"Datong"}
+{"id":"居延东北","kind":"place","zh":"居延东北","en":"Juyandongbei"}
 {"id":"达摩斯拉耶","kind":"place","zh":"达摩斯拉耶","en":"Dharmasraya"}
 {"id":"门源","kind":"place","zh":"门源","en":"Menyuan"}
 {"id":"吉隆坡","kind":"place","zh":"吉隆坡","en":"Kuala Lumpur"}
@@ -1044,6 +1056,8 @@
 {"id":"西平","kind":"place","zh":"西宁","en":"Xining"}
 {"id":"西平","kind":"place","zh":"青唐","en":"Qingtang"}
 {"id":"西平","kind":"place","zh":"青唐城","en":"Qingtang City"}
+{"id":"丹巴西","kind":"place","zh":"丹巴西","en":"Danbaxi"}
+{"id":"阿拉善右旗","kind":"place","zh":"阿拉善右旗","en":"Alashanyouqi"}
 {"id":"元谋","kind":"place","zh":"元谋","en":"Yuanmou"}
 {"id":"丹巴","kind":"place","zh":"丹巴","en":"Danba"}
 {"id":"番和","kind":"place","zh":"番和","en":"Panhe"}
@@ -1056,9 +1070,11 @@
 {"id":"元江","kind":"place","zh":"元江","en":"Yuanjiang"}
 {"id":"同仁","kind":"place","zh":"同仁","en":"Tongren"}
 {"id":"瓜拉立卑","kind":"place","zh":"瓜拉立卑","en":"Kuala Lipis"}
+{"id":"大金川","kind":"place","zh":"大金川","en":"Dajinchuan"}
 {"id":"尖竹汶","kind":"place","zh":"尖竹汶","en":"Chanthaburi"}
 {"id":"呵叻","kind":"place","zh":"呵叻","en":"Khorat"}
 {"id":"丰沙里","kind":"place","zh":"丰沙里","en":"Phongsaly"}
+{"id":"梭磨河","kind":"place","zh":"梭磨河","en":"Suomohe"}
 {"id":"琅勃拉邦","kind":"place","zh":"琅勃拉邦","en":"Luang Prabang"}
 {"id":"琅勃拉邦","kind":"place","zh":"孟斯瓦","en":"Muang Sua"}
 {"id":"冕宁","kind":"place","zh":"冕宁","en":"Mianning"}
@@ -1086,6 +1102,7 @@
 {"id":"乐都","kind":"place","zh":"湟州","en":"Huangzhou"}
 {"id":"乐都","kind":"place","zh":"鄯州","en":"Shanzhou"}
 {"id":"柳湾","kind":"place","zh":"柳湾","en":"Liuwan"}
+{"id":"巴丹吉林东","kind":"place","zh":"巴丹吉林东","en":"Badanjilindong"}
 {"id":"禄劝","kind":"place","zh":"禄劝","en":"Luquan"}
 {"id":"哈坦加","kind":"place","zh":"哈坦加","en":"Khatanga"}
 {"id":"柔然牙帐","kind":"place","zh":"柔然牙帐","en":"Rouran royal camp"}
@@ -1136,6 +1153,7 @@
 {"id":"雅州","kind":"place","zh":"雅安","en":"Ya'an"}
 {"id":"雅州","kind":"place","zh":"雅州","en":"Yazhou"}
 {"id":"雅州","kind":"place","zh":"汉嘉","en":"Hanjia"}
+{"id":"黑水北","kind":"place","zh":"黑水北","en":"Heishuibei"}
 {"id":"奠边府","kind":"place","zh":"奠边府","en":"Điện Biên Phủ"}
 {"id":"镇番","kind":"place","zh":"镇番","en":"Zhenfan"}
 {"id":"瓜拉丁加奴","kind":"place","zh":"瓜拉丁加奴","en":"Kuala Trengganu"}
@@ -1156,6 +1174,7 @@
 {"id":"东川","kind":"place","zh":"东川","en":"Dongchuan"}
 {"id":"金城郡","kind":"place","zh":"金城郡","en":"Jincheng Commandery"}
 {"id":"令居塞","kind":"place","zh":"令居塞","en":"Lingju frontier"}
+{"id":"南戈壁中","kind":"place","zh":"南戈壁中","en":"Nangebizhong"}
 {"id":"关丹","kind":"place","zh":"关丹","en":"Kuantan"}
 {"id":"维州","kind":"place","zh":"维州","en":"Weizhou"}
 {"id":"洮州","kind":"place","zh":"洮阳","en":"Taoyang"}
@@ -1168,16 +1187,19 @@
 {"id":"邛州","kind":"place","zh":"临邛","en":"Linqiong"}
 {"id":"邛州","kind":"place","zh":"邛州","en":"Qiongzhou"}
 {"id":"高山古城","kind":"place","zh":"高山古城","en":"Gaoshan Gucheng"}
+{"id":"休屠泽","kind":"place","zh":"休屠泽","en":"Xiutuze"}
 {"id":"三隆","kind":"place","zh":"三隆","en":"Samraong"}
 {"id":"洮州（甘肃临潭）","kind":"place","zh":"洮州","en":"Taozhou"}
 {"id":"芒城","kind":"place","zh":"芒城","en":"Mangcheng"}
 {"id":"松州","kind":"place","zh":"松潘","en":"Songpan"}
 {"id":"松州","kind":"place","zh":"松州","en":"Songzhou"}
+{"id":"湔氐道","kind":"place","zh":"湔氐道","en":"Jiandidao"}
 {"id":"齐家坪","kind":"place","zh":"齐家坪","en":"Qijiaping"}
 {"id":"占碑","kind":"place","zh":"占碑","en":"Jambi"}
 {"id":"灌县","kind":"place","zh":"灌县","en":"Guanxian"}
 {"id":"蜀州","kind":"place","zh":"蜀州","en":"Shuzhou"}
 {"id":"蜀州","kind":"place","zh":"益州晋原县","en":"Jinyuan County, Yizhou"}
+{"id":"蚕陵","kind":"place","zh":"蚕陵","en":"Canling"}
 {"id":"伊利姆斯克","kind":"place","zh":"伊利姆斯克","en":"Ilimsk"}
 {"id":"朱提","kind":"place","zh":"朱提","en":"Zhushi"}
 {"id":"朱提","kind":"place","zh":"昭通","en":"Zhaotong"}
@@ -1243,6 +1265,7 @@
 {"id":"成都","kind":"place","zh":"成都（后蜀）","en":"Chengdu (Later Shu)"}
 {"id":"景泰","kind":"place","zh":"景泰","en":"Jingtai"}
 {"id":"宣威","kind":"place","zh":"宣威","en":"Xuanwei"}
+{"id":"媪围","kind":"place","zh":"媪围","en":"Aowei"}
 {"id":"苑川","kind":"place","zh":"苑川","en":"Yuanchuan"}
 {"id":"陵州","kind":"place","zh":"陵州","en":"Lingzhou"}
 {"id":"色军","kind":"place","zh":"色军","en":"Sakon Nakhon"}
@@ -1267,6 +1290,7 @@
 {"id":"丹戎槟榔","kind":"place","zh":"丹戎槟榔","en":"Tanjung Pinang"}
 {"id":"盘县","kind":"place","zh":"盘县","en":"Panxian"}
 {"id":"河仙","kind":"place","zh":"河仙","en":"Hà Tiên"}
+{"id":"阿拉善左旗北","kind":"place","zh":"阿拉善左旗北","en":"Alashanzuoqibei"}
 {"id":"富贵城","kind":"place","zh":"富贵城","en":"Bay-Baliq"}
 {"id":"义路","kind":"place","zh":"义路","en":"Nghĩa Lộ"}
 {"id":"龙州","kind":"place","zh":"平武","en":"Pingwu"}
@@ -1303,11 +1327,13 @@
 {"id":"他曲","kind":"place","zh":"他曲","en":"Thakhek"}
 {"id":"资州","kind":"place","zh":"资中","en":"Zizhong"}
 {"id":"资州","kind":"place","zh":"资州","en":"Zizhou"}
+{"id":"南戈壁东","kind":"place","zh":"南戈壁东","en":"Nangebidong"}
 {"id":"乌汶","kind":"place","zh":"乌汶","en":"Ubon"}
 {"id":"芒部","kind":"place","zh":"镇雄","en":"Zhenxiong"}
 {"id":"芒部","kind":"place","zh":"芒部","en":"Mangbu"}
 {"id":"磅同","kind":"place","zh":"磅同","en":"Kampong Thom"}
 {"id":"兴义","kind":"place","zh":"兴义","en":"Xingyi"}
+{"id":"贺兰山西","kind":"place","zh":"贺兰山西","en":"Helanshanxi"}
 {"id":"金边","kind":"place","zh":"金边","en":"Phnom Penh"}
 {"id":"武州","kind":"place","zh":"武都","en":"Wudu"}
 {"id":"武州","kind":"place","zh":"阶州","en":"Jiezhou"}
@@ -1364,6 +1390,7 @@
 {"id":"西都","kind":"place","zh":"西都（胡朝）","en":"Tây Đô (Hồ dynasty)"}
 {"id":"夜郎","kind":"place","zh":"夜郎","en":"Yelang"}
 {"id":"水西","kind":"place","zh":"水西","en":"Shuixi"}
+{"id":"乌拉特北","kind":"place","zh":"乌拉特北","en":"Wulatebei"}
 {"id":"越北根据地","kind":"place","zh":"越北根据地","en":"Việt Bắc Base Area"}
 {"id":"海原","kind":"place","zh":"海原","en":"Haiyuan"}
 {"id":"海原","kind":"place","zh":"海城","en":"Haicheng"}
@@ -1556,6 +1583,7 @@
 {"id":"陕坝","kind":"place","zh":"陕坝","en":"Shanba"}
 {"id":"广治","kind":"place","zh":"广治","en":"Quảng Trị"}
 {"id":"黑山威福","kind":"place","zh":"黑山威福","en":"Heishan Weifu"}
+{"id":"狼山西北","kind":"place","zh":"狼山西北","en":"Langshanxibei"}
 {"id":"壁州","kind":"place","zh":"通江","en":"Tongjiang"}
 {"id":"壁州","kind":"place","zh":"壁州","en":"Bizhou"}
 {"id":"宝山","kind":"place","zh":"宝山","en":"Baoshan"}
@@ -1688,6 +1716,7 @@
 {"id":"崇","kind":"place","zh":"崇","en":"Chong"}
 {"id":"宜州","kind":"place","zh":"宜州","en":"Yizhou"}
 {"id":"宜山","kind":"place","zh":"宜山","en":"Yishan"}
+{"id":"乌拉特东北","kind":"place","zh":"乌拉特东北","en":"Wulatedongbei"}
 {"id":"咸阳","kind":"place","zh":"咸阳","en":"Xianyang"}
 {"id":"钦州","kind":"place","zh":"钦州","en":"Qinzhou"}
 {"id":"丰","kind":"place","zh":"丰","en":"Feng"}
@@ -1778,6 +1807,7 @@
 {"id":"夔州","kind":"place","zh":"鱼复（白帝城）","en":"Yufu (Baidi City)"}
 {"id":"夔州","kind":"place","zh":"夔州","en":"Kuizhou"}
 {"id":"恩施","kind":"place","zh":"恩施","en":"Enshi"}
+{"id":"沙渠","kind":"place","zh":"沙渠","en":"Shaqu"}
 {"id":"施州","kind":"place","zh":"施州","en":"Shizhou"}
 {"id":"上陈","kind":"place","zh":"上陈","en":"Shangchen"}
 {"id":"延州","kind":"place","zh":"延安","en":"Yan'an"}
@@ -1801,6 +1831,7 @@
 {"id":"曲雕阿兰","kind":"place","zh":"曲雕阿兰","en":"Khödöö Aral"}
 {"id":"大溪","kind":"place","zh":"大溪","en":"Daxi"}
 {"id":"通道","kind":"place","zh":"通道","en":"Tongdao"}
+{"id":"镡成","kind":"place","zh":"镡成","en":"Chancheng"}
 {"id":"保靖","kind":"place","zh":"保靖","en":"Baojing"}
 {"id":"北加浪岸","kind":"place","zh":"北加浪岸","en":"Pekalongan"}
 {"id":"瓦窑堡","kind":"place","zh":"瓦窑堡","en":"Wayaobu"}
@@ -2418,6 +2449,7 @@
 {"id":"新乡","kind":"place","zh":"新乡","en":"Xinxiang"}
 {"id":"娘子关","kind":"place","zh":"娘子关","en":"Niangzi Pass"}
 {"id":"许家窑","kind":"place","zh":"许家窑","en":"Xujiayao"}
+{"id":"且如","kind":"place","zh":"且如","en":"Qieru"}
 {"id":"宝安","kind":"place","zh":"宝安","en":"Bao'an"}
 {"id":"宝安","kind":"place","zh":"新安","en":"Xin'an"}
 {"id":"孝感","kind":"place","zh":"孝感","en":"Xiaogan"}
@@ -2736,6 +2768,7 @@
 {"id":"妫州","kind":"place","zh":"妫州","en":"Guizhou"}
 {"id":"妫州","kind":"place","zh":"怀戎","en":"Huairong"}
 {"id":"妫州","kind":"place","zh":"沮阳","en":"Juyang"}
+{"id":"造阳（115.68,41.28）","kind":"place","zh":"造阳","en":"Zaoyang"}
 {"id":"沽源","kind":"place","zh":"沽源","en":"Guyuan"}
 {"id":"蓼","kind":"place","zh":"蓼","en":"Liao"}
 {"id":"临清","kind":"place","zh":"临清","en":"Linqing"}
@@ -2755,6 +2788,7 @@
 {"id":"颍州","kind":"place","zh":"汝阴","en":"Ruyin"}
 {"id":"颍州","kind":"place","zh":"阜阳","en":"Fuyang"}
 {"id":"颍州","kind":"place","zh":"颍州","en":"Yingzhou"}
+{"id":"女祁","kind":"place","zh":"女祁","en":"Nüqi"}
 {"id":"柴桑","kind":"place","zh":"柴桑","en":"Chaisang"}
 {"id":"柴桑","kind":"place","zh":"寻阳（江州）","en":"Xunyang (Jiangzhou)"}
 {"id":"夷仪","kind":"place","zh":"夷仪","en":"Yiyi"}
@@ -2975,6 +3009,7 @@
 {"id":"城子崖","kind":"place","zh":"城子崖","en":"Chengziya"}
 {"id":"焦家","kind":"place","zh":"焦家","en":"Jiaojia"}
 {"id":"蚌埠","kind":"place","zh":"蚌埠","en":"Bengbu"}
+{"id":"白檀","kind":"place","zh":"白檀","en":"Baitan"}
 {"id":"禹会村","kind":"place","zh":"禹会村","en":"Yuhuicun"}
 {"id":"卞","kind":"place","zh":"卞","en":"Bian"}
 {"id":"济南国","kind":"place","zh":"济南国","en":"Jinan Kingdom"}
@@ -3363,6 +3398,7 @@
 {"id":"安东都护府","kind":"place","zh":"安东都护府","en":"Andong Protectorate"}
 {"id":"旅顺","kind":"place","zh":"旅顺","en":"Lüshun"}
 {"id":"腄","kind":"place","zh":"腄","en":"Chui"}
+{"id":"阜新北","kind":"place","zh":"阜新北","en":"Fuxinbei"}
 {"id":"开鲁","kind":"place","zh":"开鲁","en":"Kailu"}
 {"id":"河姆渡","kind":"place","zh":"河姆渡","en":"Hemudu"}
 {"id":"马桥","kind":"place","zh":"马桥","en":"Maqiao"}
@@ -3410,6 +3446,7 @@
 {"id":"小珠山","kind":"place","zh":"小珠山","en":"Xiaozhushan"}
 {"id":"平郭","kind":"place","zh":"平郭","en":"Pingguo"}
 {"id":"建安城","kind":"place","zh":"建安城","en":"Jian'an City","by_era":{"Geonan Fortress":["隋唐"],"Jian'an City":["唐宋","宋元","元明","清"]}}
+{"id":"彰武北","kind":"place","zh":"彰武北","en":"Zhangwubei"}
 {"id":"不夜","kind":"place","zh":"不夜","en":"Buye"}
 {"id":"金牛山","kind":"place","zh":"金牛山","en":"Jinniushan"}
 {"id":"肯达里","kind":"place","zh":"肯达里","en":"Kendari"}
@@ -3429,6 +3466,7 @@
 {"id":"鞍山","kind":"place","zh":"鞍山","en":"Anshan"}
 {"id":"哥伦打洛","kind":"place","zh":"哥伦打洛","en":"Gorontalo"}
 {"id":"泰州","kind":"place","zh":"泰州","en":"Taizhou"}
+{"id":"康平","kind":"place","zh":"康平","en":"Kangping"}
 {"id":"襄平","kind":"place","zh":"襄平","en":"Xiangping"}
 {"id":"襄平","kind":"place","zh":"襄平（辽东）","en":"Xiangping (Liaodong)"}
 {"id":"襄平","kind":"place","zh":"辽阳","en":"Liaoyang"}
@@ -3448,6 +3486,7 @@
 {"id":"铁岭","kind":"place","zh":"铁岭","en":"Tieling"}
 {"id":"宿务","kind":"place","zh":"宿务","en":"Cebu"}
 {"id":"玄菟郡","kind":"place","zh":"玄菟郡","en":"Xuantu Commandery"}
+{"id":"夫余西南","kind":"place","zh":"夫余西南","en":"Fuyuxinan"}
 {"id":"新城","kind":"place","zh":"新城","en":"Sinseong"}
 {"id":"新城","kind":"place","zh":"抚顺","en":"Fushun"}
 {"id":"长春州","kind":"place","zh":"长春州","en":"Changchun Zhou"}

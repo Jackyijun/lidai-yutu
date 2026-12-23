@@ -127,7 +127,7 @@ def load_seeds():
             s["dj"] = SD.DO[s["id"]]
         x = SD.XO.get(s["id"])
         if x is None and s["dj"]:
-            x = J.XH_OF_DH.get(s["dj"], s["dj"])
+            x = J.XH_OF_DH.get(s["dj"], s["dj"])          # 东汉郡国按年代写的点（DO 是列表）须另写 XO
         s["xj"] = x if isinstance(x, list) else ([(INF, x)] if x else None)
         if s["id"] in SD.QO:
             s["qj"] = SD.QO[s["id"]]
@@ -154,7 +154,7 @@ def jun_at(s, node):
         return s["qj"]
     if sys_ == "X":
         return tl_at(s["xj"], node["t"])
-    return s["dj"]
+    return tl_at(s["dj"], node["t"]) if isinstance(s["dj"], list) else s["dj"]      # 按年代写的东汉郡国（永昌郡治：69 年以前属益州郡）
 
 
 # ================================================================ 单位

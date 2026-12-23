@@ -7,11 +7,32 @@ from shapely.geometry import Polygon
 from seeds import SEEDS, SID
 from units import U
 from snaps import NODES, FIRST, expand
+from bianjie import FOLLOW
 import items as IT
 import config as C
 
 UK = {u['k']: i for i, u in enumerate(U)}
 BASE = json.load(open(C.BUILD / 'geo_base.json', encoding='utf-8'))
+
+# ---------------- 边地辅助点的归属（content/bianjie.py） ----------------
+YS = {n['y'] for n in NODES}
+FL = {}
+for ids, rules in FOLLOW.items():
+    assert [y for y, _ in rules] == sorted({y for y, _ in rules}), ids
+    for y, r in rules:
+        assert y in YS, f'content/bianjie.py：{ids} 的 {y} 不是节点年份'
+        assert r is None or (r[1:] in UK if r[0] == '=' else r in SID), f'content/bianjie.py：{ids} 的规则 {r}'
+    for sid in ids.split():
+        assert sid in SID and sid not in FL, f'content/bianjie.py：{sid} 没有这个归属点，或写了两次'
+        FL[sid] = rules
+
+
+def rule_at(sid, y):
+    r = None
+    for a, x in FL.get(sid, []):
+        if a <= y: r = x
+    return r
+
 
 # ---------------- 归属 ----------------
 own = [None] * len(SEEDS)
@@ -25,6 +46,15 @@ for n in NODES:
         for sid in expand(lst):
             own[SID[sid]] = uk
     for sid in expand(n['drop']): own[SID[sid]] = None
+    for sid in FL:                                        # 边地辅助点随锚点（锚点须是当时不随别的点的）
+        r = rule_at(sid, n['y'])
+        if r is None: continue
+        assert r[0] == '=' or rule_at(r, n['y']) is None or rule_at(r, n['y'])[0] == '=', f"content/bianjie.py：{sid} 的锚点 {r} 在 {n['y']} 年也随别的点"
+    for tier in (0, 1):
+        for sid in FL:
+            r = rule_at(sid, n['y'])
+            if r is not None and (r[0] == '=') == (tier == 0):
+                own[SID[sid]] = r[1:] if r[0] == '=' else own[SID[r]]
     pol.update(n['pol']); lab.update(n['lab'])
     if n['h'] is not None: h = n['h']
     present = sorted(set(x for x in own if x))
