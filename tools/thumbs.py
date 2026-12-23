@@ -3,6 +3,8 @@
 
 从某张形势图自己的 index.html 里读出内嵌的 GEO / DATA，按该图自己的投影和色板，
 把某一个时间节点的疆域重绘成一幅 360×270 的小图（SVG），供总览页的目录卡片使用。
+首页现有各幅的参数写在 hub/thumbs.toml，python run.py --hub 照它全部重出、贴进首页（hub_redraw），python run.py --check 查有没有过期；
+下面的命令行用来试一幅。
 各卷都由统一模板出页面，数据是分层写法（节点里有 z/p/pol）；疆域几何放在共享池 GEO.pool 里的也能处理，
 民国式（按月分节点，t 为月序号、标题存 ti，投影在 GEO.proj）也能处理。
 春秋、战国两图加 --flat：按国平涂，不画政权外框，同这两图原来的缩略图。
@@ -30,7 +32,8 @@ col（本节点覆盖单位的浅、深两色），按节点所记的画。
   --box 西 东 南 北     缩略图取景的经纬框；缺省取该图视野（WEB.fits）里的 cn 或 all
   --mode zhen|pol       着色：二级单位（缺省）或政权
   --flat                按国平涂，不画政权外框（春秋、战国）
-  --en "编号=英文名;…"   补或改英文注记，优先于图里的英文名；编号即单位编号（--flat 也可写国名）
+  --at "编号=x,y;…"     把注记挪到指定位置（缩略图上的像素），用于被说明框盖住的注记
+  --en "编号=英文名;…"   补或改英文注记，优先于图里的英文名；编号即单位编号，也可写单位名（单位的 k）
 """
 import argparse, json, math, os, re, sys
 
@@ -39,7 +42,32 @@ RAD = math.pi / 180
 EN = {}  # --en 补的英文注记：编号 → 英文名
 ZH = {}  # --zh 改的中文注记（如短名）：编号 → 中文名
 FS = {}  # --fs 指定的中文注记字号：编号 → 字号（英文随之按 0.82 倍）
-INFRAME = set()  # --inframe 注记点在取景框外时改标在框内那部分疆域里的单位（编号；--flat 也可写国名）
+AT = {}  # --at 注记挪到的位置：编号 → (x, y)，缩略图上的像素
+INFRAME = set()  # --inframe 注记点在取景框外时改标在框内那部分疆域里的单位
+# 以上五项的单位写编号，或写该图数据里的单位名（units 的 k，各卷内不重复）
+
+
+def names(units, u):
+    return str(u), units[u].get("k")
+
+
+def pick(opt, units, u):
+    """单位 u 在某项（EN、ZH、FS、AT）里的值，编号、单位名都认；没有写就是 None"""
+    return next((opt[k] for k in names(units, u) if k in opt), None)
+
+
+def set_options(en=None, zh=None, fs=None, at=None, inframe=None):
+    for opt, v in ((EN, en), (ZH, zh), (FS, fs), (AT, at)):
+        opt.clear(); opt.update(v or {})
+    INFRAME.clear(); INFRAME.update(inframe or ())
+
+
+def check_options(units):
+    known = {n for u in range(len(units)) for n in names(units, u)}
+    if lost := sorted({*EN, *ZH, *FS, *AT, *INFRAME} - known):
+        sys.exit(f"这张图没有单位：{'、'.join(lost)}")
+    if bad := [k for k, v in AT.items() if len(v) != 2]:
+        sys.exit(f"at 要写 x、y 两个数：{'、'.join(bad)}")
 
 
 # ---------------------------------------------------------------- 读源码
@@ -365,8 +393,6 @@ def flat_model(mid, src, data, sn, view):
     units = data["units"]
     lc, dc = css_colors(src, "u")
     terr, cands, light, dark = "", [], [], []
-    names = lambda u: (str(u), units[u].get("k"))          # 编号或国名（--fs、--en、--zh、--inframe 两样都认）
-    pick = lambda opt, u: next((opt[k] for k in names(u) if k in opt), None)
     for k, rings in sn["z"].items():
         u = int(k)
         var = f"--{mid}-{u}"
@@ -379,13 +405,14 @@ def flat_model(mid, src, data, sn, view):
         if anc:
             x, y = view.ll(anc[0], anc[1])
             r = anc[3] * view.ppd
-            if any(n in INFRAME for n in names(u)) and out_of_frame(x, y) and (fa := frame_anchor(view, rings)):
+            if INFRAME.intersection(names(units, u)) and out_of_frame(x, y) and (fa := frame_anchor(view, rings)):
                 x, y, r = fa
-            fs = pick(FS, u)
+            if to := pick(AT, units, u): x, y = to
+            fs = pick(FS, units, u)
             fs = fs if fs is not None else max(7.5, min(17, r * .62))
             # 中文用当年别名或国名（去括注），英文用当年别名或国名的英文
-            zh = pick(ZH, u) or sn.get("lab", {}).get(k) or re.sub(r"（.*?）", "", units[u]["n"])
-            en = pick(EN, u) or short_en(sn.get("labe", {}).get(k) or units[u].get("ne"))
+            zh = pick(ZH, units, u) or sn.get("lab", {}).get(k) or re.sub(r"（.*?）", "", units[u]["n"])
+            en = pick(EN, units, u) or short_en(sn.get("labe", {}).get(k) or units[u].get("ne"))
             if fs >= 8: cands.append((x, y, zh, fs, var, en, r))
     return terr, "", label_groups(cands), light, dark
 
@@ -423,11 +450,12 @@ def layered_model(mid, src, data, sn, view, mode):
             if d: outl += f'<path class="t-polb{" strong" if p in multi else ""}" d="{d}"/>'
         anc = sn["lp"].get(key) if p in multi else sn["lz"].get(key)
         if anc:
-            name = ZH.get(key) or re.sub(r"[（(].*?[）)]", "", sn.get("lab", {}).get(key) or units[p]["n"])
+            name = pick(ZH, units, p) or re.sub(r"[（(].*?[）)]", "", sn.get("lab", {}).get(key) or units[p]["n"])
             x, y = view.ll(anc[0], anc[1])
             rpx = anc[3] * view.ppd  # 注记点处的内切半径（像素）
-            if key in INFRAME and out_of_frame(x, y) and rings and (fa := frame_anchor(view, rings)):
+            if INFRAME.intersection(names(units, p)) and out_of_frame(x, y) and rings and (fa := frame_anchor(view, rings)):
                 x, y, rpx = fa
+            if to := pick(AT, units, p): x, y = to
             fs = max(7.5, min(18, rpx * .5))
             if len(name) <= 2: fs = max(fs, min(10, rpx * .8))  # 一两字的短名能放进更小的疆域
             if p in multi: fs = max(fs, 15)
@@ -435,9 +463,9 @@ def layered_model(mid, src, data, sn, view, mode):
             room = max(2.4 * rpx, 40)
             n = len(name)
             fs = min(fs, max(rpx * .5, room / (n + (n - 1) * (.32 if n <= 3 else .08))))
-            if key in FS: fs = FS[key]
+            if (v := pick(FS, units, p)) is not None: fs = v
             # 英文名：当年别名 labe → 地图短名 se → 全称 ne，去掉括注
-            en = EN.get(key) or short_en(sn.get("labe", {}).get(key) or units[p].get("se") or units[p].get("ne"))
+            en = pick(EN, units, p) or short_en(sn.get("labe", {}).get(key) or units[p].get("se") or units[p].get("ne"))
             if fs >= 8.5: cands.append((x, y, name, fs, f"--{mid}-{p}", en, rpx)); used.add(p)
     light = [f"--{mid}-{u}:{lc[str(u)]}" for u in sorted(used)]
     dark = [f"--{mid}-{u}:{dc[str(u)]}" for u in sorted(used)]
@@ -454,7 +482,14 @@ def tongjian(t):
 
 
 def build(path, mid, year=None, box=None, mode="zhen", blank=False, node=None, month=None, flat=False):
+    if mode not in ("zhen", "pol"):
+        sys.exit(f"mode 只能写 zhen 或 pol，现在是 {mode}")
+    if box is not None and len(box) != 4:
+        sys.exit("box 要写西、东、南、北四个数")
+    if month is not None and not (isinstance(month, str) and re.fullmatch(r"-?\d+\.\d+", month)):
+        sys.exit('month 要写 "年.月"（在 hub/thumbs.toml 里要带引号）')
     src, geo, data = extract(path)
+    check_options(data["units"])
     box = box or source_box(src)
     view = View(Albers(*source_center(src, geo)), box)
     land, grat, rivers = base(view, geo, box)
@@ -514,6 +549,51 @@ def build(path, mid, year=None, box=None, mode="zhen", blank=False, node=None, m
     return assemble(mid, land, grat, rivers, terr, extra, labels), "".join(f"{t};" for t in light), "".join(f"{t};" for t in dark), cap  # 每个 token 以分号结尾，整行粘进去不会吞掉下一行
 
 
+# ---------------------------------------------------------------- 首页
+def hub_redraw(text, root):
+    """照 hub/thumbs.toml 把首页源文件 text 里的缩略图（SVG 与三处颜色行）换成按 root/docs/ 里现在的页面重绘的，别的字节不动。
+    返回（新的文字，与原来不同的卷，说明文字与节点标题对不上的卷）；run.py 的 --hub 用它更新，--check 用它比对"""
+    try:
+        import tomllib
+    except ImportError:
+        import tomli as tomllib
+    try:
+        cfg = tomllib.loads((root / "hub" / "thumbs.toml").read_text(encoding="utf8"))["thumb"]
+        ids = [t["id"] for t in cfg]
+        [t["era"] for t in cfg]
+    except (OSError, ValueError) as e:   # TOML 语法错是 ValueError 的一种
+        sys.exit(f"hub/thumbs.toml 读不出来：{e}")
+    except KeyError as e:
+        sys.exit(f"hub/thumbs.toml 漏写了 {e.args[0]}（每段 [[thumb]] 都要有 id 与 era）")
+    if sorted(ids) != sorted(re.findall(r'<clipPath id="lc-([\w-]+)">', text)):
+        sys.exit("hub/thumbs.toml 的 id 与 hub/index.html 里的缩略图（clipPath 的 lc-〈id〉）不是一一对应")
+    stale, caps = [], []
+    for t in cfg:
+        t = dict(t)
+        mid, era = t.pop("id"), t.pop("era")
+        set_options(**{k: t.pop(k) for k in ("en", "zh", "fs", "at", "inframe") if k in t})
+        try:
+            svg, light, dark, cap = build(root / "docs" / era / "index.html", mid, **t)
+        except (SystemExit, OSError, TypeError, ValueError, KeyError, AttributeError) as e:
+            sys.exit(f"hub/thumbs.toml 的 {era}：{e}")
+        i = text.index(f'<clipPath id="lc-{mid}">')
+        a, b = text.rindex("<svg ", 0, i), text.index("</svg>", i) + len("</svg>")
+        new = text[:a] + svg + text[b:]
+        for line in cap.splitlines():   # 说明文字里要有节点的年份与中英标题
+            tag, year, title = re.match(r"(zh|en): (\S.*?)  (.*)", line).groups()
+            box = new[a + len(svg):new.index("</div>", a + len(svg))]
+            if era not in caps and (title and f">{_esc(title)}</b>" not in box or not re.search(rf"(?<!\d){re.escape(year)}(?!\d)", box)):
+                caps.append(era)
+        rows = iter((light, dark, dark))   # 依次是 :root 与两个深色块
+        new, n = re.subn(rf"(/\* 缩略图 {mid} \*/)[^\n]*", lambda m: f"{m[1]} {next(rows, '')}", new)
+        if n != 3:
+            sys.exit(f"hub/index.html 里「/* 缩略图 {mid} */」的颜色行应有三处（:root 与两个深色块），现在 {n} 处")
+        if new != text:
+            stale.append(era)
+        text = new
+    return text, stale, caps
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="为历代舆图总览页生成某张形势图的缩略图")
     ap.add_argument("html")
@@ -527,14 +607,15 @@ if __name__ == "__main__":
     ap.add_argument("--flat", action="store_true", help="按国平涂，不画政权外框（春秋、战国）")
     ap.add_argument("--en", default="", help='补或改英文注记，如 "0=Eastern Jin;73=Northern Wei"')
     ap.add_argument("--zh", default="", help='改中文注记（如用短名），如 "88=伪蒙疆;80=陕甘宁边区"')
-    ap.add_argument("--fs", default="", help='指定中文注记字号，如 "88=10;80=9"（--flat 也可写国名，如 "淮夷=8"）；0 为不标')
-    ap.add_argument("--inframe", default="", help='注记点在框外时改标在框内的单位，如 "4;12"（--flat 也可写国名）')
+    ap.add_argument("--fs", default="", help='指定中文注记字号，如 "88=10;80=9"，也可写单位名，如 "淮夷=8"；0 为不标')
+    ap.add_argument("--at", default="", help='把注记挪到指定位置（缩略图上的像素，左上角为 0,0），如 "173=80,204"，也可写单位名；用于被说明框盖住的注记')
+    ap.add_argument("--inframe", default="", help='注记点在框外时改标在框内的单位，如 "4;12"，也可写单位名')
     ap.add_argument("--out", default=".")
     a = ap.parse_args()
-    EN.update((k.strip(), v.strip()) for k, v in (kv.split("=", 1) for kv in a.en.split(";") if "=" in kv))
-    ZH.update((k.strip(), v.strip()) for k, v in (kv.split("=", 1) for kv in a.zh.split(";") if "=" in kv))
-    FS.update((k.strip(), float(v)) for k, v in (kv.split("=", 1) for kv in a.fs.split(";") if "=" in kv))
-    INFRAME.update(k.strip() for k in a.inframe.split(";") if k.strip())
+    pairs = lambda s, f: {k.strip(): f(v) for k, v in (kv.split("=", 1) for kv in s.split(";") if "=" in kv)}
+    xy = lambda v: tuple(map(float, v.split(",")))
+    set_options(pairs(a.en, str.strip), pairs(a.zh, str.strip), pairs(a.fs, float), pairs(a.at, xy),
+                [k.strip() for k in a.inframe.split(";") if k.strip()])
     svg, light, dark, cap = build(a.html, a.id, a.year, a.box, a.mode, a.blank, a.node, a.month, a.flat)
     os.makedirs(a.out, exist_ok=True)
     open(os.path.join(a.out, f"thumb-{a.id}.svg"), "w", encoding="utf8").write(svg)

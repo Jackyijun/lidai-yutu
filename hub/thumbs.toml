@@ -1,0 +1,116 @@
+# 首页十三幅缩略图的参数。python run.py --hub 照这里从 docs/<卷>/index.html 重出，贴进 hub/index.html（SVG 与三处颜色）；
+# python run.py --check 重出一遍比对，地图改了、首页没跟上就报「缩略图过期」。不要手改 hub/index.html 里的缩略图，改这里。
+#
+# 每幅一段：
+#   id       颜色 token 与 clipPath 的代号，各卷不重复，已有的不改
+#   era      卷的短名（docs/ 下的目录）
+#   year / month / node   取哪个节点：年份 / 按月的卷写 "年.月"（带引号）/ 序号；都不写取该图打开时的节点
+#   box      取景的经纬框 [西, 东, 南, 北]；不写取该图视野里的「中国」或「全图」
+#   mode     "zhen" 按二级单位着色（缺省），"pol" 按政权
+#   flat     true：按国平涂，不画政权外框（春秋、战国、史前、夏商西周）
+#   blank    true：只画底图（编修中的卷；还没有页面时 era 先写已有的一卷，并写 box）
+#   fs       中文注记的字号（英文按 0.82 倍），写 0 不标；at 把注记挪到缩略图上的 [x, y]（像素，左上角为 0, 0，全幅 360×270）；
+#   inframe  注记点在取景框外时，改标在框内那部分疆域里；zh / en 改注记的写法
+#   这五项的单位写该图源文件里的单位名（units 的 k），不写编号：补了单位以后编号会挪动。名字对不上就停下
+# 各项的用法见根 README「生成缩略图」。说明文字（thumb-cap）写在 hub/index.html 里，与节点标题不同时 --hub、--check 会提示。
+
+[[thumb]]
+id = "sq"
+era = "shiqian"                        # 打开时的节点：约前2300
+flat = true
+box = [101, 123.5, 25.5, 42.5]
+at = { "昙石山" = [258, 227] }
+
+[[thumb]]
+id = "xs"
+era = "xiashang-xizhou"                # 打开时的节点：约前1038
+flat = true
+box = [104, 124, 27.8, 41.5]
+fs = { "燕" = 9, "齐" = 9, "晋" = 8, "鲁" = 8, "卫" = 8, "宋" = 8, "周" = 11, "楚" = 8 }   # 小国多，保住这几家的注记
+at = { "蜀" = [30, 213] }
+
+[[thumb]]
+id = "cq"
+era = "chunqiu"
+year = -632
+flat = true
+box = [105.5, 122.5, 28.6, 41.0]
+fs = { "淮夷" = 8, "舒" = 8 }
+at = { "蜀" = [25, 208] }
+
+[[thumb]]
+id = "zg"
+era = "zhanguo"
+year = -300
+flat = true
+box = [102.6, 124.2, 25.6, 42.4]
+at = { "楚" = [178, 203] }
+
+[[thumb]]
+id = "qh"
+era = "qinhan"                         # 打开时的节点：前108
+mode = "pol"
+box = [78, 132, 16, 50]
+at = { "哀牢" = [136, 209] }
+
+[[thumb]]
+id = "hs"
+era = "hanmosanguo"
+year = 229
+mode = "zhen"
+box = [97.5, 125.5, 19, 43]
+
+[[thumb]]
+id = "lj"
+era = "liangjin-nanbeichao"            # 打开时的节点：401
+mode = "pol"
+at = { "骠国" = [41, 207] }
+
+[[thumb]]
+id = "st"
+era = "suitang"                        # 打开时的节点：619
+mode = "pol"
+fs = { "洱海" = 10 }
+at = { "洱海" = [69, 215], "骠国" = [40, 200] }
+
+[[thumb]]
+id = "ts"
+era = "tangsong"
+year = 820
+mode = "zhen"
+box = [95, 127.5, 19, 46.5]
+inframe = ["吐蕃"]
+fs = { "新罗" = 10 }
+at = { "骠国" = [42, 227] }
+
+[[thumb]]
+id = "sy"
+era = "songyuan"
+year = 1120
+mode = "pol"
+inframe = ["吐蕃诸部"]
+fs = { "大越" = 0, "蒲甘" = 0 }        # 疆域多在说明框下，放不下
+at = { "大理" = [78, 206] }
+
+[[thumb]]
+id = "ym"
+era = "yuanming"                       # 永乐末，取景收进奴儿干都司
+year = 1424
+mode = "pol"
+box = [84, 140, 14, 56]
+
+[[thumb]]
+id = "qg"
+era = "qing"                           # 打开时的节点，取景收进外兴安岭与阿富汗
+year = 1759
+mode = "pol"
+box = [66, 140, 14, 58]
+
+[[thumb]]
+id = "mg"
+era = "minguo-xinzhongguo"             # 七七事变，派系着色（地图打开时是 1937.12）
+month = "1937.07"
+box = [78, 146, 17, 55]
+zh = { "中共" = "陕甘苏区" }           # 地图上是总称，缩略图按注记所在之地写
+en = { "中共" = "Shaanxi-Gansu Soviet Area" }
+fs = { "中共" = 9.5, "美国" = 0, "暹罗" = 0 }

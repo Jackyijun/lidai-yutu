@@ -10,8 +10,8 @@
   python run.py --v1               只重建全局表（global/）与各卷 v1 数据包（build/v1/），不出页面
   python run.py --geo              重新生成地形晕渲与全球底图（geodata/relief/、geodata/world/），再出新页面；
                                    改了 core/geo/config.toml 里投影、分档、底图的参数后用。第一次运行会下载晕渲原图（约 42 MB）
-  python run.py --hub              只更新首页：hub/index.html → docs/index.html
-  python run.py --check            不构建，只核对 docs/、各卷 v1 数据（所依据的 source.json 等）、engine.json 与首页源文件是否最新
+  python run.py --hub              只更新首页：照 hub/thumbs.toml 由 docs/ 里的各卷页面重出缩略图、贴进 hub/index.html，再复制到 docs/index.html
+  python run.py --check            不构建，只核对 docs/、各卷 v1 数据（所依据的 source.json 等）、engine.json、首页与首页缩略图是否最新
   python run.py --list             列出各卷短名
 
 构建分三段（《规范-数据与构建》第一节）：
@@ -293,7 +293,22 @@ def dependents(slugs):
     return out
 
 
-def build_hub():
+def hub_thumbs():
+    """首页源文件与照 hub/thumbs.toml 重出缩略图以后的文字：（现在的，重出的，缩略图变了的卷，说明文字与节点标题对不上的卷）"""
+    sys.path.insert(0, str(ROOT / "tools"))
+    import thumbs
+    text = (ROOT / "hub" / "index.html").read_text(encoding="utf8")
+    return text, *thumbs.hub_redraw(text, ROOT)
+
+
+def build_hub(draft=False):
+    if not draft:   # 草稿页面只供预览，不拿来重出缩略图、改首页源文件
+        old, new, stale, caps = hub_thumbs()
+        if new != old:
+            (ROOT / "hub" / "index.html").write_text(new, encoding="utf8", newline="\n")
+            print(f"首页缩略图重出：{'、'.join(stale)}")
+        if caps:
+            print(f"注意：首页缩略图的说明文字与节点标题不同：{'、'.join(caps)}（改 hub/index.html 的 thumb-cap）")
     shutil.copyfile(ROOT / "hub" / "index.html", DOCS / "index.html")
     print("首页 → docs/index.html")
 
@@ -338,10 +353,19 @@ def check():
         if fst := falls.stale(slug):
             notes.append(f"灭国表 {len(fst)} 行英文没按当前中文登记（python core/web/falls.py lock {slug}）"); bad += 1
         print(f"  {slug:20s} {title}（{years}）  {'；'.join(notes) or '一致'}")
-    hub = "一致" if sha(DOCS / "index.html") == sha(ROOT / "hub" / "index.html") else "不一致"
-    if hub != "一致":
-        bad += 1
-    print(f"  {'hub':20s} 历代舆图首页  {hub}")
+    notes = []
+    if sha(DOCS / "index.html") != sha(ROOT / "hub" / "index.html"):
+        notes.append("docs/index.html 与 hub/index.html 不同（python run.py --hub）")
+    try:
+        _, _, stale, caps = hub_thumbs()
+        if stale:
+            notes.append(f"缩略图过期：{'、'.join(stale)}（python run.py --hub）")
+        if caps:
+            notes.append(f"缩略图的说明文字与节点标题不同：{'、'.join(caps)}（改 hub/index.html 的 thumb-cap）")
+    except SystemExit as e:
+        notes.append(str(e))
+    bad += len(notes)
+    print(f"  {'hub':20s} 历代舆图首页  {'；'.join(notes) or '一致'}")
     return bad
 
 
@@ -353,8 +377,8 @@ def main():
     ap.add_argument("--web", action="store_true", help="不重算各卷，只重建全局表、v1 数据和新页面")
     ap.add_argument("--v1", action="store_true", help="只重建全局表与 v1 数据包")
     ap.add_argument("--geo", action="store_true", help="重新生成地形晕渲与全球底图，再出新页面")
-    ap.add_argument("--hub", action="store_true", help="只更新首页")
-    ap.add_argument("--check", action="store_true", help="只核对 docs/、各卷 v1 数据与 engine.json 是否最新")
+    ap.add_argument("--hub", action="store_true", help="只更新首页（连缩略图）")
+    ap.add_argument("--check", action="store_true", help="只核对 docs/、各卷 v1 数据、engine.json 与首页（连缩略图）是否最新")
     ap.add_argument("--list", action="store_true", help="列出各卷短名")
     a = ap.parse_args()
     if a.list:
@@ -377,7 +401,7 @@ def main():
             build_era(slug, a.html, a.draft)
         engine_pages(todo, a.html)
         run_core(todo + [d for d in dependents(todo) if d not in todo] if a.eras else [], draft=a.draft)
-    build_hub()
+    build_hub(a.draft)
 
 
 if __name__ == "__main__":
