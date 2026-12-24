@@ -2,7 +2,7 @@
 
 [![中文](https://img.shields.io/badge/lang-%E4%B8%AD%E6%96%87-red.svg)](README.md) [![English](https://img.shields.io/badge/lang-English-blue.svg)](README.en.md)
 
-An interactive historical map from the An Lushan Rebellion to the early Song (755–979): the territories of fanzhen (military circuits) and states at 39 snapshots, historical and modern names for 385 prefectures and towns, a dedicated outline of the Sixteen Prefectures of Yan and Yun, the route of Huang Chao's campaigns, and 64 capitals, 63 battles, 26 passes, 34 events, 44 mountain ranges, more than a hundred rivers and lakes, and the peoples on the periphery. The interface is in Chinese and English, switched with "中 | EN" at the top right of the map.
+An interactive historical map from the An Lushan Rebellion to the early Song (755–979): the territories of fanzhen (military circuits) and states at 40 snapshots, historical and modern names for 390 prefectures and towns, a dedicated outline of the Sixteen Prefectures of Yan and Yun, the route of Huang Chao's campaigns, and 68 capitals, 64 battles, 29 passes, 36 events, 44 mountain ranges, more than a hundred rivers and lakes, and the peoples on the periphery. The interface is in Chinese and English, switched with "中 | EN" at the top right of the map.
 
 ---
 
@@ -62,8 +62,8 @@ eras/tangsong/
 ├── README.md              this guide in Chinese
 ├── README.en.md           this guide in English
 ├── content/               ★ historical content (hand-written; most edits happen here)
-│   ├── seeds.txt          516 points (316 prefectures, 73 towns, 127 helper points): historical names, coordinates, modern locations, name changes
-│   ├── snaps.txt          39 snapshots: which fanzhen and which state each prefecture belongs to in that year
+│   ├── seeds.txt          545 points (317 prefectures, 73 towns, 155 helper points): historical names, coordinates, modern locations, name changes
+│   ├── snaps.txt          40 snapshots (one by month, 947.3): which fanzhen and which state each prefecture belongs to in that year
 │   ├── units.py           names and descriptions of 143 states, fanzhen and tribes
 │   ├── items.py           capitals, battles, passes, events, peoples, mountains, rivers, canals, deserts, key regions (the Sixteen Prefectures), campaign routes
 │   └── en/                English translations (*.json), Chinese fingerprints zh.lock.json, naming conventions GLOSSARY.md
@@ -87,7 +87,7 @@ eras/tangsong/
 
 ## 5. How it works
 
-> From migration step 7 (18 November 2026) the territory on the new page in the monorepo (`docs/tangsong/`) is computed by the unified territory engine (`core/engine/`; the result is `engine.json` in this folder, recomputed automatically by `python run.py tangsong` at the monorepo root). Ownership, text and entries still come from this volume. The outer edge is set by travel cost, and the engine computes over the same map extent as the old engine (`[engine]` in `era.toml`); the 979 junction snapshot copies the Song–Yuan engine geometry within that extent, and the allegiances shown on the page at that snapshot are aligned with the copied territory (fourth batch of the architecture cleanup; `align_own` in `core/v1/engine_geom.py`: Weizhou goes to the Tibetan tribes and Nanhai Fu (the Southern Capital) to the Jurchens). Two helper seeds for the Ngari stretch, Purang and Zhongba, were added to `content/seeds.txt`, plus one for Ulleungdo, off the east coast of the Korean Peninsula (the engine gives small remote islands an owner only if they lie within about 85 km of owned land, and Ulleungdo lies about 130 km offshore).
+> From migration step 7 (18 November 2026) the territory on the new page in the monorepo (`docs/tangsong/`) is computed by the unified territory engine (`core/engine/`; the result is `engine.json` in this folder, recomputed automatically by `python run.py tangsong` at the monorepo root). Ownership, text and entries still come from this volume. The outer edge is set by travel cost, and the engine computes over the same map extent as the old engine (`[engine]` in `era.toml`); the 979 junction snapshot copies the Song–Yuan engine geometry within that extent, and the allegiances shown on the page at that snapshot are aligned with the copied territory (fourth batch of the architecture cleanup; `align_own` in `core/v1/engine_geom.py`: Nanhai Fu (the Southern Capital), for example, goes to the Jurchens). Two helper seeds for the Ngari stretch, Purang and Zhongba, were added to `content/seeds.txt`, plus one for Ulleungdo, off the east coast of the Korean Peninsula (the engine gives small remote islands an owner only if they lie within about 85 km of owned land, and Ulleungdo lies about 130 km offshore).
 
 ```
 content/*.txt, *.py ─┐
@@ -107,7 +107,7 @@ There is no ready-made boundary data for the Tang fanzhen or the Five Dynasties 
 
 ### 2. What the old `build.py` did
 
-1. **Read the points**: the 516 points in `seeds.txt`. Type `z` is a prefecture, `c` a town or a place outside China, `r` a helper point that only claims territory and is not shown on the map (such as "Changtang" or "Siberia 1").
+1. **Read the points**: the 545 points in `seeds.txt`. Type `z` is a prefecture, `c` a town or a place outside China, `r` a helper point that only claims territory and is not shown on the map (such as "Changtang" or "Siberia 1").
 2. **Parse the snapshots**: `snaps.txt` is a small declarative language (syntax below). Each `@year` block inherits all the allegiances of the previous snapshot and only states what changed.
 3. **Land–sea grid**: the 64° × 39.5° extent is cut into cells of 0.08° (about 8 km), 800 × 494 ≈ 400,000 cells in all. Large lakes count as water.
 4. **Cost grid**: each cell has a base cost of 1.
@@ -134,7 +134,7 @@ There is no ready-made boundary data for the Tang fanzhen or the Five Dynasties 
    - coasts, modern borders, lakes and deserts come from Natural Earth;
    - rivers are mapped to their Tang names through `items.NE_RIVERS`, e.g. Huang → 河 (the River), Hong → 富良江;
    - the Tang–Song course of the Yellow River, the ancient Ji River, the old lower Huai and the canals are hand-drawn polylines, and the modern lower Yellow River east of Zhengzhou is drawn dashed;
-   - coordinates are multiplied by 100, rounded and delta-encoded. The base map plus 39 snapshots of territory come to about 1 MB (from 31 MB of source data).
+   - coordinates are multiplied by 100, rounded and delta-encoded. The base map plus 40 snapshots of territory come to about 1 MB (from 31 MB of source data).
 
 ### 3. The old front end (`src/template.html`)
 
@@ -274,7 +274,7 @@ All that is left in this volume's `src/config.py` is paths, the base-map source 
 - **Limitations**:
   - Borders are indicative lines inferred from the allegiance of prefectures, not researched historical boundaries.
   - Points are sparse in the Western Regions, on the Tibetan plateau, north of the Gobi and in the northeast, so borders there are especially rough.
-  - There are 39 snapshots; years with no change in territory get no snapshot (822–844, for example), and year-by-year changes between snapshots are not drawn.
+  - There are 40 snapshots, all showing the end of the year except one for the 3rd month of 947 (syntax in `src/snapdsl.py`); years with no change in territory get no snapshot (822–844, for example), and year-by-year changes between snapshots are not drawn.
   - Old river courses are drawn by hand following written sources and are approximate.
   - Disputed matters are marked "one account says" in the item notes: the allegiance of the cities of the Western Regions in the late 8th and early 9th centuries, the prefectures of Yiwu and Henghai in 784, the area actually controlled by the Liao army in the Central Plains in 947, and others.
   - The English is translated from the Chinese; the naming conventions are in `content/en/GLOSSARY.md`. Months are Chinese lunar months and are not converted to the Western calendar.

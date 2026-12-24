@@ -342,6 +342,8 @@ merge = [
 "tangsong:骠国"                 = "骠国"                                    # 832 年起作室利差呾罗以后自动取名为「室利差呾罗」
 "tangsong:通州"                 = "通州"                                    # 965 年起作达州以后自动取名为「达州」，「通州」改指北京通州
 "minguo-xinzhongguo:通州"       = "通州（北京通州）"                        # 同上，免得占走四川通州的 ID
+"tangsong:威州"                 = "威州"                                    # 887 年起作威州故城以后自动取名会变（2026-12 谭图审核改正第十二批）
+"tangsong:程乡"                 = "梅县"                                    # 唐宋卷补的辅助点（今梅州），免得占走「梅县」的 ID
 # 2026-12 谭图审核改正第一批：点位改到城址以后与后世同城的点连成一组，钉回原 ID（并进来的一组的 ID 记进 [places.alias]；钦州、振州、儋州三组另写了 [[place]]）
 "yuanming:庄浪" = "庄浪"                                                # 与民国永登并成一组
 "yuanming:芒部" = "芒部"                                                # 与民国镇雄并成一组
@@ -351,6 +353,7 @@ merge = [
 [places.alias]
 # 两个已发布的组被新加的卷连成一处时只能留一个 ID，丢掉的 ID 记在这里（旧 ID = 现在那一组里任一条），
 # 写进 places.jsonl 的 alias，页面深链接照旧认得（core/web/assemble.py 的 place_alias）（2026-11-29，元明卷第 2 批）
+"邹" = "zhanguo:i:邹"                                                # 战国卷城邑「邹」与都城「绎」是同一座邾国故城，并成一条（战国卷作「邹」），归入「绎」（2026-12 谭图审核改正第十三批）
 "蓟" = "qinhan:广阳郡"                                              # 蓟与北京（民国卷）并为「北京」
 "开县" = "minguo-xinzhongguo:开县"                                  # 并入「开州」
 "开原" = "minguo-xinzhongguo:开原"                                  # 并入「咸州」
@@ -746,7 +749,7 @@ sites = [{lon = 113.12, lat = 36.20}]
 id = "濮阳"
 refs = ["chunqiu:i:濮阳", "zhanguo:i:濮阳", "zhanguo:i:东郡", "hanmosanguo:东郡", "qinhan:东郡", "songyuan:澶州", "minguo-xinzhongguo:濮阳", "tangsong:澶州·濮阳", "suitang:澶州·濮阳"]
 mod = "河南濮阳"
-sites = [{lon = 115.03, lat = 35.72, to = 937, note = "濮阳故城（卫都、秦汉东郡治）"},
+sites = [{lon = 114.99, lat = 35.62, to = 937, note = "濮阳故城（卫都帝丘、秦汉东郡治），今濮阳县南五星乡高城遗址；2026-12 谭图审核改正第十三批由 115.03, 35.72 改"},
          {lon = 115.03, lat = 35.76, from = 938, note = "德胜寨，后晋起澶州治所"}]
 
 [[place]]
@@ -763,7 +766,7 @@ by = [[-9999, "顿丘"], [938, "濮阳"]]
 id = "乐成（河间国治）"
 refs = ["zhanguo:i:河间"]
 mod = "河北献县东南（位置约）"
-sites = [{lon = 116.12, lat = 38.20}]
+sites = [{lon = 116.21, lat = 38.15}]
 
 [[place]]
 id = "乐寿"
@@ -997,7 +1000,7 @@ sites = [{lon = 118.40, lat = 40.42}]
 id = "句章"
 anchor = "hanmosanguo:句章"
 mod = "浙江宁波江北区慈城一带（约）"
-sites = [{lon = 121.47, lat = 29.93, note = "句章故城"}]
+sites = [{lon = 121.38, lat = 29.96, note = "句章故城，余姚江北岸城山渡、王家坝一带；2026-12 谭图审核改正第十三批由 121.47, 29.93 改"}]
 
 [[place]]
 id = "叶榆"
@@ -1021,7 +1024,8 @@ sites = [{lon = 112.62, lat = 34.84}]
 id = "商丘"
 anchor = "liangjin-nanbeichao:宋州"
 mod = "河南商丘"
-sites = [{lon = 115.65, lat = 34.43}]
+sites = [{lon = 115.61, lat = 34.37, to = 280, note = "宋国故城、汉睢阳城，今睢阳区老城一带（2026-12 谭图审核改正第十三批）"},
+         {lon = 115.65, lat = 34.43, from = 281, note = "两晋以后各卷的取点（今市区），与故城相差约 7 km，未动；分段依卷界，不是城址迁移"}]
 
 [[place]]
 id = "合肥"
@@ -1763,3 +1767,31 @@ refs = ["suitang:光山", "qing:光山", "minguo-xinzhongguo:光山"]
 mod = "河南光山"
 sites = [{lon = 114.90, lat = 32.01, note = "光山：北齐至唐太极元年（553—711）光州治，此后光山县"}]
 
+[[place]]
+id = "绎"
+refs = ["chunqiu:i:绎", "zhanguo:i:邹"]
+mod = "山东邹城东南（邾国故城）"
+sites = [{lon = 117.03, lat = 35.33, note = "邾国故城（纪王城）：春秋称绎，战国称邹"}]
+
+# 以下三处：先秦两卷的点改到故城以后，与后来的县城相距 5 km 以上，仍算一处（ID 不变），城址按年代分开
+[[place]]
+id = "滕"
+anchor = "chunqiu:i:滕"
+add = ["qing:滕县", "minguo-xinzhongguo:滕县"]
+sites = [{lon = 117.07, lat = 35.07, to = -222, note = "滕国故城（滕州西南姜屯镇）"},
+         {lon = 117.16, lat = 35.08, from = -221, note = "今滕州城：秦汉蕃县，隋开皇十六年（596）改滕县"}]
+
+[[place]]
+id = "鸠兹"
+anchor = "chunqiu:i:鸠兹"
+add = ["qing:芜湖", "minguo-xinzhongguo:芜湖"]
+sites = [{lon = 118.51, lat = 31.31, to = 222, note = "鸠兹故城、秦汉芜湖县（今芜湖市湾沚区花桥镇楚王城，约）"},
+         {lon = 118.38, lat = 31.33, from = 223, note = "今芜湖：孙吴黄武年间芜湖县移治"}]
+
+[[place]]
+id = "润州"
+anchor = "tangsong:润州"
+add = ["chunqiu:i:朱方", "zhanguo:i:朱方"]
+sites = [{lon = 119.51, lat = 32.19, to = -212, note = "朱方、丹徒故城（镇江丹徒镇一带）"},
+         {lon = 119.45, lat = 32.20, from = -211, to = 1909, note = "京口、润州、镇江府。分段依卷界：秦汉卷的点已取京口（丹徒县秦汉时仍在丹徒镇，孙权 208 年徙治京口）"},
+         {lon = 119.43, lat = 32.19, from = 1910, note = "民国镇江"}]

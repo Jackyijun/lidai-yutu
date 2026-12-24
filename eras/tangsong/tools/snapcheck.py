@@ -2,7 +2,7 @@
 """检查时间节点（content/snaps.txt）解析后的归属，不必跑完整构建（一秒钟）。
 
   python tools/snapcheck.py                     列出每个节点：单位 → 州府
-  python tools/snapcheck.py 820 851             只列这几个节点
+  python tools/snapcheck.py 820 947.3           只列这几个节点（按月的节点写「年份.月」）
   python tools/snapcheck.py --dump F.json       把各节点解析结果存成 JSON
   python tools/snapcheck.py --diff F.json       与存下的结果比对：两边都有的年份，归属、显示名、
                                                 所属政权、治所、斜线有任何不同都列出来
@@ -21,6 +21,11 @@ def seeds():
         if line and not line.startswith("#"): out.append(line.split()[0])
     return out
 
+def ym(k):
+    """节点键 → （年, 月）：「947.3」是三月，年末节点排在同年各月之后"""
+    y, _, m = k.partition(".")
+    return int(y), int(m) if m else 12
+
 def resolved():
     S = seeds(); SID = {s: i for i, s in enumerate(S)}
     UK = {u["k"]: i for i, u in enumerate(UM.U)}
@@ -29,7 +34,7 @@ def resolved():
     for sn in snaps:
         st = sn["st"]
         present = {u for u in st["own"].values() if u}
-        out[str(sn["y"])] = dict(
+        out[snapdsl.skey(sn)] = dict(
             own={s: st["own"].get(s) for s in S},
             lab={k: v for k, v in st["lab"].items() if k in present or k in {st["pol"].get(u) for u in present}},
             pol={u: st["pol"].get(u, UM.U[UK[u]]["pol"]) for u in sorted(present)},
@@ -44,7 +49,7 @@ def main():
         json.dump(R, open(a[1], "w", encoding="utf8"), ensure_ascii=False, indent=0); print("dumped", len(R)); return
     if a[:1] == ["--diff"]:
         B = json.load(open(a[1], encoding="utf8")); bad = 0
-        for y in sorted(set(B) & set(R), key=int):
+        for y in sorted(set(B) & set(R), key=ym):
             for f in ("own", "lab", "pol", "seat", "hatch"):
                 x, z = B[y][f], R[y][f]
                 if x == z: continue
@@ -53,7 +58,7 @@ def main():
                     ks = sorted(set(x) | set(z), key=str)
                     print(y, f, "; ".join(f"{k}: {x.get(k)} → {z.get(k)}" for k in ks if x.get(k) != z.get(k)))
                 else: print(y, f, x, "→", z)
-        print("原有节点与基准" + ("一致" if not bad else f"有 {bad} 处不同"), "；比对年份", len(set(B) & set(R)), "；新增", sorted(set(R) - set(B), key=int))
+        print("原有节点与基准" + ("一致" if not bad else f"有 {bad} 处不同"), "；比对年份", len(set(B) & set(R)), "；新增", sorted(set(R) - set(B), key=ym), "；基准里有、现在没有", sorted(set(B) - set(R), key=ym))
         return
     ys = a or list(R)
     for y in ys:

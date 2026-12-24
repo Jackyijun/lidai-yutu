@@ -746,7 +746,7 @@
   "old": "Lu"
  },
  "capital:濮阳": {
-  "mod": "SW of Puyang, Henan",
+  "mod": "S of Puyang, Henan (Gaocheng ruins)",
   "note": "Diqiu, capital of Wey. Duke Cheng of Wey moved the capital here in 629 BC to escape the Di, and Diqiu remained the Wey capital for nearly four hundred years.",
   "old": "Puyang"
  },
@@ -772,7 +772,7 @@
  },
  "capital:绎": {
   "mod": "SE of Zoucheng, Shandong (Zhu state ruins)",
-  "note": "In 614 BC Duke Wen of Zhu divined about moving to Yi: \"if it benefits the people, it benefits me\"; and so he moved. In the Warring States it was called Zou, and it was destroyed by Chu in c. the mid-3rd century BC (date uncertain).",
+  "note": "In 614 BC Duke Wen of Zhu divined about moving to Yi: \"if it benefits the people, it benefits me\"; and so he moved. In the Warring States it was called Zou, and it was destroyed by Chu around the middle of the 3rd century BC (date uncertain).",
   "old": "Yi"
  },
  "capital:绛": {
@@ -1006,7 +1006,7 @@
   "old": "Qu"
  },
  "city:平阴": {
-  "mod": "NE of Pingyin, Shandong",
+  "mod": "around Xiaoli, Changqing District, Jinan, Shandong (NE of Pingyin)",
   "note": "Qi's southwestern gateway; the men of Qi dug the trench at Fangmen to its south. In 555 BC Jin led the lords against Qi, and the Qi army slipped away by night.",
   "old": "Pingyin"
  },
@@ -1031,7 +1031,7 @@
   "old": "Qisi"
  },
  "city:朱方": {
-  "mod": "E of Zhenjiang, Jiangsu",
+  "mod": "Dantu Town, Zhenjiang, Jiangsu",
   "note": "A Wu town. In 545 BC Qing Feng of Qi fled to Wu and was enfeoffed at Zhufang; in 538 BC King Ling of Chu led the lords against Wu and seized Qing Feng here.",
   "old": "Zhufang"
  },
@@ -2346,7 +2346,7 @@
   "old": "Li"
  },
  "town:句章": {
-  "mod": "W of Ningbo, Zhejiang",
+  "mod": "SW of Cicheng, Jiangbei District, Ningbo, Zhejiang (Chengshandu)",
   "note": "A Yue town, by tradition built by Goujian.",
   "old": "Gouzhang"
  },

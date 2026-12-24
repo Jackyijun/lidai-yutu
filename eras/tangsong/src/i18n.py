@@ -8,7 +8,7 @@
   seeds.json    州府城邑                 {"汴州": {"mod": 今地, "n": {"汴州": …, "开封府": …}}}
   items.json    条目（键为 类别:古名）    {"battle:高梁河之战": {"old", "mod", "note", "yt", "sides", "cmd", "g": {分区名: …}, "p": {路线地名: …}}}
                 同名条目（如两次太原之战）在键后加 @年份 或 @今名 区分：battle:太原之战@757
-  snaps.json    时间节点（键为年份）      {"979": {"era": 年号, "t": 标题, "d": 说明}}
+  snaps.json    时间节点（键为年份；按月的节点为「年份.月」，如 947.3）  {"979": {"era": 年号, "t": 标题, "d": 说明}}
   misc.json     今省名                   {"prov": {"河南": …}}
 
 zh.lock.json 记着每条英文写成时对应中文的指纹。中文改了而英文没改，就是“过期”。
@@ -44,7 +44,7 @@ def load_lock():
 def _disc(it):
     """同名条目的区分标记：年份优先，其次今名。"""
     if it.get("y") is not None: return str(it["y"])
-    if it.get("yrs"): return str(it["yrs"][0][0])
+    if it.get("yrs"): return str(int(it["yrs"][0][0]))   # 为都年段写进 source.json 时换成了「年 + 0.999」（src/build.py）
     if it.get("y0") is not None: return str(it["y0"])
     return it.get("mod") or str(it["i"])
 
@@ -56,6 +56,10 @@ def item_keys(data):
     keys = [k + "@" + _disc(it) if k in dup else k for k, it in zip(base, data["items"])]
     assert len(set(keys)) == len(keys), "条目英文键重复：" + ", ".join(k for k, n in Counter(keys).items() if n > 1)
     return keys
+
+
+def snap_key(s):
+    return f"{s['y']}.{s['m']}" if s.get("m") else str(s["y"])
 
 
 def required(geo, data):
@@ -82,7 +86,7 @@ def required(geo, data):
         k = keys[R["it"]]
         for p in dict.fromkeys(p[3] for p in R["pts"]): req.append(("items", (k, "p", p), p))
     for s in geo["snaps"]:
-        y = str(s["y"])
+        y = snap_key(s)
         for f in ("era", "t", "d"):
             if s.get(f): req.append(("snaps", (y, f), s[f]))
     for p in geo.get("prov", []): req.append(("misc", ("prov", p["n"]), p["n"]))
@@ -137,7 +141,7 @@ def attach(geo, data, en=None):
         k = keys[R["it"]]
         R["pe"] = [g("items", k, "p", p[3]) or p[3] for p in R["pts"]]
     for s in geo["snaps"]:
-        y = str(s["y"])
+        y = snap_key(s)
         s["erae"] = g("snaps", y, "era") or s.get("era", "")
         s["te"] = g("snaps", y, "t") or s["t"]
         s["de"] = g("snaps", y, "d") or s.get("d", "")

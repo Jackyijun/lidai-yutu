@@ -717,9 +717,9 @@
   const K_OF = { jun: "var(--jun)", capital: "var(--c-capital)", battle: "var(--c-battle)", pass: "var(--c-pass)", event: "var(--c-culture)", pref: "var(--c-city)", range: "var(--range)", river: "var(--water)", canal: "var(--water)", desert: "var(--desert)", people: WEB.people_star ? "var(--c-legend)" : "var(--ink-3)", region: "var(--c-yanyun)", arch: "var(--c-arch)", route: "var(--c-route)", road: "var(--c-road)", conc: "var(--c-conc)", rail: "var(--c-rail)", air: "var(--c-air)" };
   /* ---------------- 时间 ----------------
      各卷时间单位不同（era.toml [web] time）：
-       year    节点 y 为年（宋元、唐宋、汉末）
-       ym      节点 y 年 + m 月，条目 y/m、y1/m1（隋唐、两晋、元明）：节点取所标月份之末，条目取所标月份之中（未标月份按年中）；
-               与节点时间（年末节点为 y + 1）直接比的整数年按年初算，要按年比的用 yr，或在第 1 段换成年中（元明卷的路线、诸族）
+       year    节点 y 为年（宋元、汉末）
+       ym      节点 y 年 + m 月，条目 y/m、y1/m1（隋唐、两晋、元明、清、唐宋）：节点取所标月份之末，条目取所标月份之中（未标月份按年中）；
+               与节点时间（年末节点为 y + 1）直接比的整数年按年初算，要按年比的用 yr，或在第 1 段换成年中（元明、唐宋卷的路线）
        t       一律月序号 t = 年 × 12 + 月 − 1（民国）：节点取所标月份之末
        qinhan  节点、条目的 y 即月序号（夏正年 × 12 + 月 − 1），显示从通鉴纪年：太初（前104）以前十月至十二月记在新一年 */
   const TIME = WEB.time || "year";
@@ -2565,6 +2565,8 @@
   function snapOfLabel(v) {
     const [a, b] = String(v).split("."), y = +a, m = b ? +b : 12;
     if (!isFinite(y) || !isFinite(m)) return si;
+    // 只写年份，那一年只有按月的节点（唐宋卷 947 年三月，原来是年末节点）：取那一年最后一个节点
+    if (!b && WEB.tick_m) { const k = SNAPS.map(s => s.y).lastIndexOf(y); if (k >= 0) return k; }
     const want = TIME === "qinhan" ? (b && y <= -104 && m >= 10 ? y - 1 : y) * 12 + (b ? m : (y < -104 ? 9 : 12)) - 1 : y * 12 + m - 1,
       j = TIME === "qinhan" ? SNAPS.findIndex(s => s.y >= want) : SNAPS.findIndex(s => s.y * 12 + (s.m || 12) - 1 >= want);
     return j < 0 ? SNAPS.length - 1 : j;

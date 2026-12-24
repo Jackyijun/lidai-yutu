@@ -104,7 +104,8 @@
   "mod": "Weizhou, Tongxin, Ningxia",
   "n": {
    "威州": "Weizhou",
-   "安乐州": "Anle Zhou"
+   "安乐州": "Anle Zhou",
+   "威州故城": "Old city of Weizhou"
   }
  },
  "鄜州": {
@@ -218,6 +219,12 @@
   "n": {
    "麟州": "Linzhou",
    "新秦郡": "Xinqin Commandery"
+  }
+ },
+ "府州": {
+  "mod": "Fugu, Shaanxi",
+  "n": {
+   "府州": "Fuzhou"
   }
  },
  "商州": {

@@ -252,7 +252,7 @@ def ref_years(B, ref):
                 ts.append(it["t1"])
             ts = [t for t in ts if t > legacy.BEGIN]
             if ts:
-                return max(y0, min(ts) // 12), min(y1, max(ts) // 12)
+                return max(y0, int(min(ts) // 12)), min(y1, int(max(ts) // 12))   # 都城年段可带小数（唐宋、两晋卷）
     return y0, y1
 
 
@@ -961,7 +961,7 @@ def build_junctions(B, polities):
         # 只比两卷都画到的范围：一卷图幅截掉的边角（如唐宋卷东到 136°E，宋元卷画到日本全境）不算画法不一致
         from shapely.ops import unary_union
         drawn = lambda d: unary_union([v for v in d.values() if v is not None and not v.is_empty])
-        both = drawn(sa).intersection(drawn(sz))
+        both = drawn(sa).intersection(drawn(sz)) if has_geom else None   # 有一卷没有疆域时下面都比不了；拿空的去求交，GEOS 有时报错
         ious = []
         for pid in common:
             A, Z = ia[pid], iz[pid]

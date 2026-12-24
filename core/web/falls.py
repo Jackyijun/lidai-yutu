@@ -99,7 +99,7 @@ def tval(yr, mo, time):
     if time == "qinhan":                 # 秦汉：月序；太初改历（前104）以前十月起算新年，故十至十二月属上一公历年
         cy = yr - 1 if mo and mo >= 10 and yr - 1 < -104 else yr
         return cy * 12 + ((mo or 6) - 1)
-    if time == "ym":                     # 两晋、隋唐：年 + 月/12（节点为该月之末）
+    if time == "ym":                     # 两晋、隋唐、元明、清、唐宋：年 + 月/12（节点为该月之末）
         return yr + ((mo - .5) / 12 if mo else .5)
     return yr                            # 其余按年
 

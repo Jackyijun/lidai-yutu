@@ -886,7 +886,7 @@
  "capital:开封（后汉）": {
   "old": "Kaifeng (Later Han)",
   "mod": "Kaifeng, Henan",
-  "note": "Capital of the Later Han."
+  "note": "Liu Zhiyuan entered Kaifeng in the 6th month of 947 and made it his capital."
  },
  "capital:开封（后周）": {
   "old": "Kaifeng (Later Zhou)",
@@ -1444,6 +1444,14 @@
   "sides": "Khitan defeated Later Jin",
   "cmd": "Yelü Deguang vs. Du Chongwei",
   "note": "Du Chongwei, leading the 100,000-strong main army of Later Jin, was surrounded at the Zhongdu Bridge over the Hutuo River and surrendered to the Khitans; Jin lost its best troops, and the same month the Khitan vanguard under Zhang Yanze broke into Kaifeng."
+ },
+ "battle:河中之围": {
+  "old": "Siege of Hezhong",
+  "mod": "Puzhou, Yongji, Shanxi",
+  "yt": "8th month, 948 – 7th month, 949",
+  "sides": "Later Han defeated Li Shouzhen (city fell)",
+  "cmd": "Guo Wei vs. Li Shouzhen",
+  "note": "Li Shouzhen, military governor of Huguo, rebelled at Hezhong in league with Zhao Siwan of Yongxing and Wang Jingchong of Fengxiang, who acknowledged him as their leader. Rather than storm the city, Guo Wei dug a long trench, built a ring of forts and blockaded it for nearly a year; it fell in the 7th month of 949 and Li Shouzhen burned himself to death. Zhao Siwan and Wang Jingchong also met their end before the year was out."
  },
  "battle:南唐灭楚": {
   "old": "Southern Tang conquers Chu",

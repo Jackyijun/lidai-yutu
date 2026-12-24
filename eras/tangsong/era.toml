@@ -9,9 +9,9 @@ short = "唐末五代"            # 总页与时间轴上的短名
 short_en = "Late Tang"
 
 years = [755, 979]          # 起止年（含），公元前记负数，与总页一致
-time = "year"             # 节点的时间精度：year 按年，month 按月
+time = "year"             # 节点的时间精度：按年；947 年三月一个节点按月（节点写 m，页面时间轴用年 + 月，见 [web] time）
 first = 820                 # 打开页面时停在哪一年的节点
-nodes = 39                 # 节点数（构建时核对）
+nodes = 40                 # 节点数（构建时核对）
 
 [coloring]                  # 着色切换：按钮文字与内部代号；没有切换的卷为空
 modes = [{ label = "藩镇", key = "zhen" }, { label = "政权", key = "pol" }]
@@ -20,7 +20,7 @@ default = "藩镇"
 [layers]                    # 本卷用到的条目类别及条数（核对用）
 river = 119
 capital = 68
-battle = 63
+battle = 64
 range = 44
 event = 36
 pass = 29
@@ -61,7 +61,7 @@ new_url = "https://jackyijun.github.io/lidai-yutu/tangsong/"
 
 [web]                       # 新页面（core/web/template.html）各卷不同的文字与开关，说明见 core/web/README.md
 # 时间单位：year 年；ym 年 + 月（隋唐、两晋）；t 月序号（民国）；qinhan 月序号、通鉴纪年（秦汉）
-time = "year"
+time = "ym"                   # 节点多数按年，947 年三月一个节点按月（同元明卷 1644 年三月）
 # 旧版页面记界面语言用的键（读一次，兼容旧访客）
 lang_key = "tangsong-map:lang"
 # 标签页标题 [中, 英]
@@ -115,7 +115,7 @@ key2 = ["割据藩镇", "Autonomous fanzhen"]
 # 图例是否列「行军路线」
 key_route = true
 # 图例脚注 [中, 英]
-foot = ["疆域据两《唐书》《资治通鉴》《新五代史》及谭其骧《中国历史地图集》第五册大意推定，以州为单位、沿山川划界，仅为示意。战役、事件与行军路线只显示当前节点所涵盖的年份（上一节点之后至本节点）。地宫、海塘、碑刻、军镇等留下来的东西，此后各期画空心三角。红色虚线为燕云十六州（938 年起）。点击疆域、城邑、战役、山川均可查看说明。", "Borders are reconstructed from the Old and New Tang Histories, the Zizhi tongjian and the New History of the Five Dynasties, following in outline vol. 5 of Tan Qixiang’s Historical Atlas of China. Territory is assigned prefecture by prefecture and bounded along mountains and rivers, so it is only indicative. Battles, events and campaign routes are shown only for the years covered by the current snapshot (after the previous snapshot, up to this one). Crypts, seawalls, steles, garrison towns and other lasting works are shown as hollow triangles in the periods that follow. The red dashed line marks the Sixteen Prefectures (from 938). Click any territory, city, battle, mountain or river for notes."]
+foot = ["疆域据两《唐书》《资治通鉴》《新五代史》及谭其骧《中国历史地图集》第五册大意推定，以州为单位、沿山川划界，仅为示意。节点画年末形势，只有 947 年三月一个节点按月。战役、事件与行军路线只显示当前节点所涵盖的年份（上一节点之后至本节点）。地宫、海塘、碑刻、军镇等留下来的东西，此后各期画空心三角。红色虚线为燕云十六州（938 年起）。点击疆域、城邑、战役、山川均可查看说明。", "Borders are reconstructed from the Old and New Tang Histories, the Zizhi tongjian and the New History of the Five Dynasties, following in outline vol. 5 of Tan Qixiang’s Historical Atlas of China. Territory is assigned prefecture by prefecture and bounded along mountains and rivers, so it is only indicative. Snapshots show the situation at the end of each year, except one for the 3rd month of 947. Battles, events and campaign routes are shown only for the years covered by the current snapshot (after the previous snapshot, up to this one). Crypts, seawalls, steles, garrison towns and other lasting works are shown as hollow triangles in the periods that follow. The red dashed line marks the Sixteen Prefectures (from 938). Click any territory, city, battle, mountain or river for notes."]
 # 索引图高度（宽 140）
 inset_h = 100
 # 索引图范围 [西, 东, 南, 北]
@@ -138,6 +138,9 @@ people = [false, false, 979, ["宋初", "early Song"], true]
 region_tag = ["{y0} 年割予契丹", "ceded to the Khitans in {y0}"]
 # 时间轴刻度的样式：[字段, 比较, 值, 样式名]，取第一条符合的
 era_cls = [["y", ">=", 907, "era5"]]
+people_open = true            # 到卷末的诸族（止年写 980）对照表写「起—」，说明里仍写「宋初」
+# 按月的节点（947 年三月）刻度写「947·3」
+tick_m = true
 # 播放每节点毫秒数（缺省 2400）
 play_ms = 2600
 # 索引里默认收起的组

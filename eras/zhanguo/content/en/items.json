@@ -548,7 +548,7 @@
   "old": "Teng"
  },
  "capital:濮阳": {
-  "mod": "SW of Puyang, Henan",
+  "mod": "S of Puyang, Henan (Gaocheng ruins)",
   "note": "Diqiu, capital of Wey. Taken by Qin in 241 BC and added to Dong Commandery.",
   "old": "Puyang"
  },
@@ -567,10 +567,10 @@
   "note": "After destroying Wu, Goujian moved north here to contend for hegemony in the Central Plains (according to the Bamboo Annals and other sources); Yue later moved back south to Wu.",
   "old": "Langya"
  },
- "capital:绎": {
+ "capital:邹": {
   "mod": "SE of Zoucheng, Shandong (Zhu state ruins)",
-  "note": "Duke Wen of Zhu divined about moving here: \"if it benefits the people, it benefits me\". In the Warring States it was called Zou, and Mencius was a man of Zou; it was annexed by Chu in c. the mid-3rd century BC.",
-  "old": "Yi"
+  "note": "Capital of Zhu, called Yi in the Spring and Autumn. In 614 BC Duke Wen of Zhu divined about moving here: \"if it benefits the people, it benefits me\". In the Warring States it was called Zou, and Mencius was a man of Zou; it was annexed by Chu around the middle of the 3rd century BC.",
+  "old": "Zou"
  },
  "capital:葭萌": {
   "mod": "Zhaohua old town, Guangyuan, Sichuan",
@@ -1955,7 +1955,7 @@
  },
  "state:邾": {
   "mod": "Cao surname",
-  "note": "Capital: Yi (south of Mount Yi, modern Zoucheng, Shandong). Called Zhu in the Spring and Autumn and Zou in the Warring States; Mencius was a man of Zou, and Duke Mu of Zou once discussed government with Mencius.\nA small state wedged between Lu, Qi and Chu. From 350 BC the original map draws Zou as part of Lu (a simplification for a dependency, not a conquest); in fact the state lasted until the 3rd century BC, when it was annexed by Chu.",
+  "note": "Capital: Zou (the earlier Yi; south of Mount Yi, modern Zoucheng, Shandong). Called Zhu in the Spring and Autumn and Zou in the Warring States; Mencius was a man of Zou, and Duke Mu of Zou once discussed government with Mencius.\nA small state wedged between Lu, Qi and Chu. From 350 BC the original map draws Zou as part of Lu (a simplification for a dependency, not a conquest); in fact the state lasted until the 3rd century BC, when it was annexed by Chu.",
   "old": "Zhu"
  },
  "state:郑": {
@@ -2089,7 +2089,7 @@
   "old": "Lixia"
  },
  "town:句章": {
-  "mod": "W of Ningbo, Zhejiang",
+  "mod": "SW of Cicheng, Jiangbei District, Ningbo, Zhejiang (Chengshandu)",
   "note": "A port in eastern Yue.",
   "old": "Gouzhang"
  },
@@ -2151,7 +2151,7 @@
   "old": "Dangqu"
  },
  "town:少梁": {
-  "mod": "S of Hancheng, Shaanxi",
+  "mod": "Zhichuan Town, Hancheng, Shaanxi",
   "note": "Fought over repeatedly by Qin and Wei in Hexi; Qin renamed it Xiayang.",
   "old": "Shaoliang"
  },
@@ -2259,7 +2259,7 @@
   "old": "Zhaoge"
  },
  "town:朱方": {
-  "mod": "E of Zhenjiang, Jiangsu",
+  "mod": "Dantu Town, Zhenjiang, Jiangsu",
   "note": "An old town of Wu.",
   "old": "Zhufang"
  },
@@ -2387,7 +2387,7 @@
   "old": "Xuyi"
  },
  "town:相": {
-  "mod": "NW of Huaibei, Anhui",
+  "mod": "Huaibei, Anhui",
   "note": "One of the old capitals of Song.",
   "old": "Xiang"
  },
@@ -2510,11 +2510,6 @@
   "note": "The ancient state of Deng.",
   "old": "Deng"
  },
- "town:邹": {
-  "mod": "SE of Zoucheng, Shandong",
-  "note": "Capital of Zhu and home town of Mencius.",
-  "old": "Zou"
- },
  "town:邽": {
   "mod": "Tianshui, Gansu",
   "note": "In 688 BC Duke Wu of Qin attacked the Gui Rong and Ji Rong and first made their lands counties, among the earliest counties on record in China.",
@@ -2620,13 +2615,13 @@
   "old": "Xiang"
  },
  "town:频阳": {
-  "mod": "NE of Fuping, Shaanxi",
+  "mod": "Meiyuan Town, Fuping, Shaanxi (NE of Fuping)",
   "note": "Home town of Wang Jian.",
   "old": "Pinyang"
  },
  "town:饶安": {
-  "mod": "SW of Yanshan, Hebei",
-  "note": "Northern frontier of Qi.",
+  "mod": "Qiantong Town (formerly Jiuxian Town), Yanshan, Hebei",
+  "note": "Northern frontier of Qi. Taken by Pang Nuan of Zhao in 241 BC.",
   "old": "Rao'an"
  },
  "town:高奴": {

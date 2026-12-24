@@ -92,11 +92,11 @@ assert len(UK) == len(UNITS), "units.py 中有重复的键"
 
 import snapdsl
 SNAPS = snapdsl.parse(C.CONTENT / "snaps.txt", SID, UK)
-print("snaps", [s["y"] for s in SNAPS])
+print("snaps", [snapdsl.skey(s) for s in SNAPS])
 
 for sn in SNAPS:
     missing = [s["id"] for s in SEEDS if s["id"] not in sn["st"]["own"]]
-    if missing: print("  unassigned at", sn["y"], missing)
+    if missing: print("  unassigned at", snapdsl.skey(sn), missing)
 
 def pol_of(st, uk): return st["pol"].get(uk, UNITS[UK[uk]]["pol"])
 
@@ -152,13 +152,13 @@ for sn in SNAPS:
         if uk is not None: own_seed[SID[sid]] = UK[uk]
     present = sorted({u for u in own_seed if u >= 0})
     polmap = {u: UK[pol_of(st, UNITS[u]["k"])] for u in present}
-    OUTSN.append(dict(y=sn["y"], era=sn["era"], t=sn["t"], d=sn["d"],
+    OUTSN.append(dict(y=sn["y"], **({"m": sn["m"]} if sn.get("m") else {}), era=sn["era"], t=sn["t"], d=sn["d"],
              own=own_seed,
              pol={str(u): p for u, p in polmap.items()},
              lab={str(UK[k]): v for k, v in st["lab"].items() if UK[k] in polmap or UK[k] in polmap.values()},
              seat={str(UK[k]): SID[v] for k, v in st["seat"].items() if UK[k] in polmap},
              h=sorted(UK[k] for k in st["hatch"] if UK[k] in polmap)))
-    print("snap", sn["y"], "units", len(present), "polities", len(set(polmap.values())))
+    print("snap", snapdsl.skey(sn), "units", len(present), "polities", len(set(polmap.values())))
 
 # ======================================================================
 # 5. 底图要素与条目
@@ -278,7 +278,13 @@ for nm, mod, lo, la, st, yrs, note, at in IM.CAPITALS:
     assert st in UK, ("都城所属政权不存在", st)
     v = SEEDS[SID[at]]["v"] if at in SID else None   # 都城所在的点要在为都之年已经显示
     assert v is None or all(a >= v for a, _ in yrs), ("都城为都之年早于所在点的显示年", nm, at, v)
+    # 页面按年 + 月计时（[web] time = "ym"，因 947 年三月一个节点按月）：年末节点的时间是「次年初」，年段 [起, 止) 的整数年
+    # 按年末节点的口径换成「年 + 0.999」（起年年末起为都、止年年末起不为都）；947 年前后写小数年的照原样
+    yrs = [[x + 0.999 if isinstance(x, int) else x for x in ab] for ab in yrs]
+    assert all(a < b for a, b in yrs), ("都城年段换算后起不早于止", nm, yrs)
     add_item(dict(c="capital", old=nm, mod=mod, lon=lo, lat=la, st=UK[st], yrs=yrs, note=note, at=SID.get(at) if at else None))
+_bad = [r[0] for r in IM.BATTLES + IM.EVENTS if r[4] == 947]
+assert not _bad, ("947 年有按月的节点，这一年的战役、事件要写月份：照元明卷 src/build.py 加 BATTLE_MONTH、EVENT_MONTH", _bad)
 for nm, mod, lo, la, y, yt, sides, cmd, note in IM.BATTLES:
     add_item(dict(c="battle", old=nm, mod=mod, lon=lo, lat=la, y=y, yt=yt, sides=sides, cmd=cmd, note=note))
 for nm, mod, lo, la, note in IM.PASSES:
@@ -292,17 +298,18 @@ assert not _bad, ("EVENT_END 的止年早于起年，或存续的东西止年不
 for nm, mod, lo, la, y, yt, note in IM.EVENTS:
     d = dict(c="event", old=nm, mod=mod, lon=lo, lat=la, y=y, yt=yt, note=note)
     if nm in EVENT_END: d["y1"] = EVENT_END[nm]
-    if nm in EVENT_LAST: d["last"] = 1
+    if nm in EVENT_LAST: d["last"] = 1; d["m1"] = 12   # 存续的东西止年整年都算
     add_item(d)
 for nm, lo, la, y0, y1, note in IM.PEOPLES:
     add_item(dict(c="people", old=nm, mod="", lon=lo, lat=la, y0=y0, y1=y1, note=note))
 
-# 行军路线：每条一组 [经, 纬, 到达年, 地名]，前端按节点年份画出已走过的一段
+# 行军路线：每条一组 [经, 纬, 到达年, 地名]，前端按节点年份画出已走过的一段；到达年写进 GEO 时换成年中（年 + 0.5，见上「按年 + 月计时」）
 ROUTES = []
 for R in getattr(IM, "ROUTES", []):
     pts = [list(p) for p in R["pts"]]
     it = add_item(dict(c="route", old=R["name"], mod=R["mod"], note=R["note"], y=pts[0][2], y1=pts[-1][2],
                        yt=R.get("yt", f"{pts[0][2]}—{pts[-1][2]}"), anc=pts[len(pts) // 2][:2]))
+    for p in pts: p[2] += 0.5
     ROUTES.append(dict(it=it, pts=pts))
 
 # 重要地域（如燕云十六州）：m 是成员点（含 extra），各分区的 m 与 line（画不画分界线）。范围线、分界线与注记由统一引擎
