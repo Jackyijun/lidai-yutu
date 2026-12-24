@@ -367,16 +367,17 @@ def run(slug, log=None):
                for ni, (_, own, _, _) in enumerate(N)]
         units = {u for own in cls for u in own if u is not None}
         if SUB is not None:
-            s_unit, s_hosts, s_near, seats, s_fixed = SUB
+            s_unit, s_hosts, s_near, seats, s_fixed, s_extra = SUB
             sidx = {s[2]: i for i, s in enumerate(S)}
-            s_fixed = [(sidx[p], k) for p, k in s_fixed]     # (归属点序号, 块键)：这个点的势力格整块归这一块
-            s_fired = set()
+            s_fixed = [(sidx[p], ks) for p, ks in s_fixed]   # (归属点序号, (块键, …))：这个点的势力格整块归其中已有治所的第一块
+            s_fired, x_fired = set(), set()
             units |= {s_unit + SEP + k for k, _, _, _ in seats}
             qx, qy = geo.proj(np.array([q[1] for q in seats]), np.array([q[2] for q in seats]))
             s_pts = list(zip(qx, qy))
             s_rc = [tuple(int(round(float(v))) for v in win.rc(x, y)) for x, y in s_pts]
             s_labs = {}
-            log("细分", s_unit, len(seats), "个治所")
+            x_labs, x_pts = {}, pts + list(zip(*geo.proj(*(np.array([e[k] for e in s_extra]) for k in (1, 2))))) if s_extra else []
+            log("细分", s_unit, len(seats), "个治所", len(s_extra), "个补的点")
         units = sorted(units, key=lambda u: (len(u), u))
         code = {u: i for i, u in enumerate(units)}
         ukeys = sorted({u for _, own, _, _ in N for u in own if u is not None}, key=lambda u: (len(u), u))
@@ -409,8 +410,9 @@ def run(slug, log=None):
                     own = [s_unit + SEP + seats[sl[where[i]]][0] if u == s_unit and i in where and sl[where[i]] >= 0 else u
                            for i, u in enumerate(own)]
                     live = {seats[q][0] for q in on}
-                    for pi, bk in s_fixed:                   # sub.fixed：这个点参与分区、属被细分的单位、那一块已有治所时，势力格整块归它
-                        if bk in live and own_u[pi] == s_unit and (act is None or act[pi]):
+                    for pi, bks in s_fixed:                  # sub.fixed：这个点参与分区、属被细分的单位、那一块已有治所时，势力格整块归它
+                        bk = next((k for k in bks if k in live), None)
+                        if bk is not None and own_u[pi] == s_unit and (act is None or act[pi]):
                             fm = m & (lab == pi)
                             if fm.any():
                                 U[fm] = code[s_unit + SEP + bk]
@@ -418,6 +420,18 @@ def run(slug, log=None):
                                        for i, o in enumerate(own)]
                                 own[pi] = s_unit + SEP + bk          # 点自己的格子总在 fm 里，不靠 where（各节点共用一张）
                                 s_fired.add(pi)
+                    if s_extra:                              # sub.extra：连同补的点再分一遍格子，补的点分到的那片归它的块
+                        gx = group(t, act)
+                        if gx not in x_labs:
+                            x_labs[gx] = PA.run(win, C, x_pts, inner, costs[gx], None,
+                                                [act is None or act[i] for i in range(len(pts))] + [True] * len(s_extra), lambda *a: None)[0]
+                        for j, (_, _, _, bks) in enumerate(s_extra):
+                            bk = next((k for k in bks if k in live), None)
+                            if bk is not None:
+                                xm = m & (x_labs[gx] == len(pts) + j)
+                                U[xm] = code[s_unit + SEP + bk]
+                                if xm.any():
+                                    x_fired.add(j)
             npins, nwarp = pins_of(t, act)
             h = hashlib.sha1(U.tobytes() + (b"" if pin_mode == "all" else repr(npins).encode())).hexdigest()
             if h not in cache:
@@ -484,6 +498,8 @@ def run(slug, log=None):
 
         if SUB is not None and len(s_fired) < len(s_fixed):
             log("sub.fixed 从未生效（归属点不属被细分的单位、不参与分区，或那一郡还没有治所）：", "、".join(S[p][2] for p, _ in s_fixed if p not in s_fired))
+        if SUB is not None and len(x_fired) < len(s_extra):
+            log("sub.extra 从未生效（没有分到被细分单位的格子，或那一郡还没有治所）：", "、".join(e[0] for j, e in enumerate(s_extra) if j not in x_fired))
         REG = DA.regions(b)
         lab_at = lambda n: labs[group(n[0], n[3])]
         regions = trace_regions(REG, N, lab_at, win, lambda n: pins_of(n[0], n[3]), clip, sp, C, [s[2] for s in S]) if REG else None

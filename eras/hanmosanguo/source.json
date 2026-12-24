@@ -971,7 +971,7 @@
 {"c":"river","sub":"river","old":"图们江","mod":"图们江","note":"","major":false,"anc":[129.731,42.486],"i":4,"e":{"old":"Tumen River","mod":"Tumen River"}},
 {"c":"river","sub":"river","old":"怒江","mod":"怒江","note":"","major":false,"anc":[98.877,25.318],"i":5,"e":{"old":"Nu River","mod":"Nu River (Salween)"}},
 {"c":"river","sub":"river","old":"犁牛河","mod":"通天河","note":"","major":false,"anc":[96.112,33.772],"i":6,"e":{"old":"Drichu","mod":"Tongtian River (upper Yangtze)"}},
-{"c":"river","sub":"river","old":"剑河","mod":"小叶尼塞河","note":"","major":false,"anc":[92.466,52.361],"i":7,"e":{"old":"Jian River","mod":"Little Yenisei"}},
+{"c":"river","sub":"river","old":"剑河","mod":"叶尼塞河上游","note":"","major":false,"anc":[92.466,52.361],"i":7,"e":{"old":"Jian River","mod":"upper Yenisei"}},
 {"c":"river","sub":"river","old":"牂牁江","mod":"红水河","note":"","major":false,"anc":[107.893,23.732],"i":8,"e":{"old":"Zangke River","mod":"Hongshui River"}},
 {"c":"river","sub":"river","old":"郁水","mod":"西江—浔江","note":"","major":false,"anc":[112.336,23.155],"i":9,"e":{"old":"Yu River","mod":"Xi and Xun rivers"}},
 {"c":"river","sub":"river","old":"泸水","mod":"金沙江","note":"225 年诸葛亮南征，“五月渡泸，深入不毛”。","major":false,"anc":[101.502,26.575],"i":10,"e":{"old":"Lu River","mod":"Jinsha River","note":"On his southern campaign in 225 Zhuge Liang \"crossed the Lu in the 5th month and went deep into the barren lands\"."}},

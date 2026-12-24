@@ -45,7 +45,7 @@ def engine_geometry(B, coords):
     import overlay
     for slug in ERAS:
         overlay.apply_coords(slug, B[slug], coords)
-        engine_geom.apply(slug, B[slug], strict=False, log=lambda *a: None)
+        engine_geom.apply(slug, B[slug], strict=False, log=(lambda *a: None) if "--lenient" in sys.argv[1:] else print)
 
 
 def coord_fixes(B, p_fix, dec):
@@ -802,7 +802,10 @@ def head(name):
 
 def build_physical(B, dec):
     pdec = dec.get("physical", {})
-    split = set(pdec.get("split", []))
+    # 人工拆出的：散写的几条同在一池，写成一组（数组套数组）的各自一池；只与同一池里的合并
+    split = {}
+    for k, x in enumerate(pdec.get("split", [])):
+        split.update({r: k + 1 for r in x} if isinstance(x, list) else {x: 0})
     cands = []
     for slug in ERAS:
         for it in B[slug]["items"]:
@@ -813,6 +816,15 @@ def build_physical(B, dec):
                               "en": it.get("en", {}).get("old"), "sub": it.get("sub"),
                               "t": it.get("t"), "t1": it.get("t1"),
                               "tok": tokens(it["old"]) | ({it["mod"]} if it.get("mod") else set())})
+    # split、merge、id 的引用须都存在，split 一条只写一处，merge 每组至少两条，否则停下（同 [polities] merge）
+    have, groups = {c["ref"] for c in cands}, pdec.get("merge", [])
+    flat = [r for x in pdec.get("split", []) for r in (x if isinstance(x, list) else [x])]
+    msgs = [f"{what}：{'、'.join(map(str, rs))}" for what, rs in (
+        ("这些引用不存在", sorted({r for r in flat + [r for g in groups if isinstance(g, list) for r in g] + list(pdec.get("id", {})) if r not in have})),
+        ("split 里写了两遍", sorted({r for r in flat if flat.count(r) > 1})),
+        ("merge 每组要写成 [引用, 引用, …]、至少两条", [g for g in groups if not isinstance(g, list) or len(set(g)) < 2])) if rs]
+    if msgs:
+        sys.exit("global/decisions.toml [physical]：" + "；".join(msgs))
     uf = UF(len(cands))
     by_geo = collections.defaultdict(list)
     for i, c in enumerate(cands):
@@ -821,12 +833,16 @@ def build_physical(B, dec):
     for idx in by_geo.values():
         for a in idx[1:]:
             uf.union(idx[0], a)
+    at = {c["ref"]: i for i, c in enumerate(cands)}
+    for g in pdec.get("merge", []):                          # 人工并在一起的
+        for r in g[1:]:
+            uf.union(at[g[0]], at[r])
     for i, c in enumerate(cands):
         for j in range(i + 1, len(cands)):
             d = cands[j]
             if c["c"] != d["c"] or c["era"] == d["era"]:
                 continue
-            if (c["ref"] in split) != (d["ref"] in split):   # 人工拆出的，只与同样拆出的、几何相同的合并
+            if split.get(c["ref"]) != split.get(d["ref"]):   # 人工拆出的，只与同一池里的合并
                 continue
             if not (c["tok"] & d["tok"]) and not (clean_mod(c["mod"]) and c["mod"].strip() == d["mod"].strip()):
                 continue

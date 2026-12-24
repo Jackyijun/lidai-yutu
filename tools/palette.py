@@ -183,7 +183,7 @@ def main():
     if unknown:
         sys.exit("这些全局 ID 不在任何一卷里：" + "、".join(unknown))
     for g in [g for g in targets if g in anchors]:
-        print(f"{g}：五德主色由 palette.toml 的 [wude] 定，不重选")
+        print(f"{g}：主朝色由 palette.toml 的 [wude] 定，不重选")
         targets.remove(g)
     if not targets:
         if not gids:

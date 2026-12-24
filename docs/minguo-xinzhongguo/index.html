@@ -1136,7 +1136,7 @@
     lZhou.replaceChildren();
     if (layerOn.zhou && sn.zb && sn.zb.length)
       lZhou.append(el("path", { d: sn.zb.map(l => P(decode(l), false)).join(" "), fill: "none", stroke: "color-mix(in srgb, var(--ink) 58%, transparent)", "stroke-width": 1.05, "stroke-dasharray": "1.4 3.2", "stroke-linecap": "round", "vector-effect": "non-scaling-stroke", "pointer-events": "none" }));
-    // 秦郡（战国）：郡界随节点，由郡治就近推算；选中的郡淡填
+    // 秦郡（战国）：郡界随节点，由统一引擎推算；选中的郡淡填
     lJun.replaceChildren();
     if (layerOn.jun && sn.j) for (const [jk, rings] of Object.entries(sn.j)) {
       const it = JUN.get(jk); if (!it) continue;
@@ -1490,12 +1490,14 @@
         items.push({ kind: "state", L, x, y, size, text: L.text, ls, zhen: L.zhen, w: textW(L.text, size) + ls * n, h: size, pri: (on ? -900 : 0) - Math.min(size, 40) });
       }
     }
-    // 州名
+    // 州名（秦汉卷是郡国名）；按郡国着色时已作疆域名标出的，不再写一遍
+    const named = new Set(items.filter(t => t.kind === "state" && t.zhen).map(t => t.text));
     if (layerOn.zhou && sn.zl && K >= 1.45) sn.zl.forEach((z, j) => {
       const x = sx(sn.zlxy[j]), y = sy(sn.zlxy[j]);
       if (x < 0 || x > W || y < 0 || y > H) return;
       const size = Math.max(11.5, Math.min(15.5, Math.sqrt(z[3]) * 17.45 * K * .045));
       const zt = zhouName(z[0]);
+      if (named.has(zt)) return;
       items.push({ kind: "zhou", x, y, size, text: zt, ls: isEN() ? 0 : size * .32, w: isEN() ? mw(zt, size, "d", 600) + 2 : textW(zt, size) + size * .32 * 2, h: size, pri: 18 });
     });
     // 线要素注记
@@ -1792,12 +1794,16 @@
       return { old: name, zh: nameZh, mod: [name !== full ? full : "", um].filter(Boolean).join(LZ(" · ", " · ")), meta, note, k: uVar(u), chain: list ? `<span class="mono">${pick(WEB.holds_label)}</span>${list}` : "" };
     }
     if (t === "s") {
-      const S = SEEDS[i], u = sn.own[i];
+      const S = SEEDS[i];
+      // 这个节点不画的点不写成「无属」：已退出的（[web] seed_end，清卷 1842 年起不用的旧点）写最后还画着它的那个节点；
+      // 还没有开始画、这时也没有归属的（清卷 1842 年、隋唐卷 670 年起补的点等）写头一个画它的节点，本卷始终不画的写头一个有归属的节点
+      const on = x => seedLive(i, YOF(x)), gone = WEB.seed_end && S.a && S.a[1] != null && YY >= S.a[1];
+      const at = (gone ? SNAPS.filter(on).pop() : !on(sn) && sn.own[i] < 0 ? SNAPS.find(on) || SNAPS.find(x => x.own[i] >= 0) : null) || sn, u = at.own[i];
       const [ow, owe] = WEB.own_word || ["属", "under"];   // 史前卷英文作 within（考古学文化不是政治隶属）
-      let meta = `<span class="mono">${LZ(`${nodeShort(sn)} ${ow}`, `${nodeShort(sn)} · ${owe}`)}</span>`;
-      if (u >= 0) { const p = sn.pol[u]; meta += `<span class="tag st" style="--k:${uVar(u)}">${esc(sn.labOf(u))}</span>` + (p !== u ? `<span class="tag">${esc(sn.labOf(p))}</span>` : ""); }
+      let meta = `<span class="mono">${LZ(`${nodeShort(at)} ${ow}`, `${nodeShort(at)} · ${owe}`)}</span>`;
+      if (u >= 0) { const p = at.pol[u]; meta += `<span class="tag st" style="--k:${uVar(u)}">${esc(at.labOf(u))}</span>` + (p !== u ? `<span class="tag">${esc(at.labOf(p))}</span>` : ""); }
       else meta += `<span class="tag">${pick(WEB.unowned || ["无属", "no state"])}</span>`;
-      const seatOf = Object.entries(sn.seat).filter(([uu, s]) => s === i).map(([uu]) => sn.labOf(+uu));
+      const seatOf = Object.entries(at.seat).filter(([uu, s]) => s === i).map(([uu]) => at.labOf(+uu));
       if (seatOf.length) meta += `<br>` + LZ(`${esc(seatOf.join("、"))}${SEAT_W[0]}`, `${SEAT_W[2]} ${esc(seatOf.join(", "))}`);
       if (S.jn) meta += `<br><span class="mono">${LZ("郡治", "Seat of")}</span>` + LZ(`${esc(S.jn)}治所`, esc(jnName(S))) + (S.jnm ? LZ(`（${jnNamesHTML(S)}）`, ` (${jnNamesHTML(S)})`) : "");
       const nm = namesHTML(S);

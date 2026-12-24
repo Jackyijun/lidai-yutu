@@ -135,7 +135,7 @@ people_group = ["传说地望", "Legendary places"]
 pass_group = ["旧石器遗址", "Palaeolithic sites"]
 # 旧石器遗址一组组名下的说明
 pass_cap = ["旧石器时代，约 200 万—1 万年前；遗址不随节点变化，各时期的年代见年表。", "Palaeolithic: about 2 million to 10,000 years ago. The sites do not change between snapshots; for the dates of each stage, see the Timeline."]
-# 传说地望画成星形记号（--c-legend），星画在文化名之上，注记排在当期都邑与大河的注记之后、一般遗址之前（Jack 2026-12-06 定，免得全图上河、济水、渭水放不下）；索引同色
+# 传说地望画成星形记号（--c-legend），星画在文化名之上，注记排在当期都邑与大河的注记之后、一般遗址之前（免得全图上河、济水、渭水放不下）；索引同色
 people_star = true
 # 运河开凿年份（本卷没有运河）
 canal = [-9999, false, false]

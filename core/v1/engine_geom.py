@@ -19,16 +19,19 @@ engine.json 记着引擎输入的指纹（core/engine/data.py 的 fingerprint）
     对方的 engine.json 缺了时（engine.json 入库，一般不会缺）：strict 停下，否则这一遍先用本卷自己的。
   - 照搬外廓、内部细分（split_block，元明清第 0 批；衔接写 split = true 才做）：对方的一块对上的是本卷一个在本节点有下属单位的政权
     （秦汉卷 184 年：汉末卷的汉是一块，本卷的汉是上百个郡国；前212 年战国卷的秦对本卷的秦郡），照搬这块的外廓，
-    里面按本卷的单位分：对方也细分过这一块的（战国卷按郡治细分的秦郡，engine.json 的 zp），各小块按块里本卷归属点
-    最多的对上本卷的单位，取对方的小块；其余取本卷引擎画的、裁进外廓；外廓里剩下的碎块并给共边最长的单位；取整到 0.01°。
+    里面按本卷的单位分：对方也细分过这一块的（战国卷的秦郡，engine.json 的 zp），各小块对上本卷的同名单位
+    （没有同名的，对上块里归属点最多的那个），取对方的小块，两边须一一对应，否则 strict 停下、不然这一遍先用本卷自己的；
+    对方没有细分的，取本卷引擎画的、裁进外廓；
+    外廓里剩下的碎块并给共边最长的单位；取整到 0.01°。
     下属单位里另有对方单位直接对上的（汉末卷的南匈奴），照搬对方那块，不参与细分。细分出来的单位及其政权的注记
     照引擎的取法重算（engine_label）；对方的注记写法与本卷不同的（战国卷），照搬来的单位也重算。为准一卷画到的范围以外
     照本卷画（同上）；衔接写 trim = true 的，范围外与照搬部分不相连的碎块不要。
 
 衔接节点的归属对齐（align_own，架构整理第四批）：对方为准的衔接节点上，疆域在对方的推算范围以内是照搬来的，
-  本卷各点自己记的归属可能与画出来的对不上。生成 v1 时，范围以内（含边上）的点一律改归画出来包含它的单位；不在任何
-  一块里、离某块不到 0.01° 的（压在界线上）取最近的一块，本卷原来的单位也是最近的就不改；落在两块重叠的碎片里也先取
-  原来的单位；离各块都超过 0.01° 的（落在空白处）不归任何单位。本卷原来的归属另存在节点的 own_src（对齐改了点才有），
+  本卷各点自己记的归属可能与画出来的对不上。生成 v1 时，范围以内（含边上）的点改归画出来包含它的单位；离本卷原来的
+  单位不到 0.025°（约 2.5 公里，界线简化与坐标取整的误差）的不改：城贴着界河，界线偏一点就把它划到对岸去了（清卷 1910 年的黑河、
+  东兴）；不在任何一块里、离某块不到 0.01° 的（压在界线上）取最近的一块；离各块都超过 0.01° 的（落在空白处）
+  不归任何单位。本卷原来的归属另存在节点的 own_src（对齐改了点才有），
   统一引擎读的是 own_src（core/engine/data.py 的 view），所以引擎的输入与指纹不变。
   衔接节点是本卷的首节点或末节点，年份须与 global/junctions.toml 记的一致，否则停下。
 
@@ -311,32 +314,46 @@ GAP = 1e-5            # 细分时外廓里没被下属单位盖住的碎块，�
 NEAR = 0.02           # 碎块并给与它共边最长的单位：按碎块外扩 0.02° 后与各单位相交的面积比
 
 
+class Mismatch(Exception):
+    """对方细分的各块与本卷的单位对不齐（split_block）"""
+
+
 def split_block(b, n, block, mem, B, sub=None):
     """照搬外廓、内部按本卷单位细分：block 是对方的一块（已裁到本卷范围），mem 是本卷对上的政权在本节点的下属单位。
-    对方也细分过这一块的（sub：战国卷按郡治细分秦的各块，即秦郡），各小块归块里本卷归属点最多的那个单位（几块归同一个单位
-    的并起来，并列第一的那块不用），取对方的小块；其余单位取本卷引擎画的、裁进外廓。外廓里剩下没盖住的碎块并给共边最长的单位。
+    对方也细分过这一块的（sub：战国卷的秦郡），各小块先对上本卷的同名单位（对方的块名可以不带「郡」字）；
+    没有同名的（战国卷写「四川」「临菑」，本卷作泗水郡、临淄郡），对上块里归属点最多的、还没有对上别块的那个单位，取对方的小块。
+    两边须一一对应：对方有一块对不上、两块对上同一个单位（会互相盖掉）、本卷有单位没有对应的一块（会漏画），都报 Mismatch。
+    对方没有细分的，各单位取本卷引擎画的、裁进外廓。外廓里剩下没盖住的碎块并给共边最长的单位。
     返回 本卷单位序号 → shapely（没有一个单位落在块里则为空）"""
     import shapely
     import numpy as np
     from collections import Counter
     out = {}
     if sub:
+        name = lambda m: b["polities"][int(m)]["key"]
+        key = {name(m): m for m in mem}
+        pair = {zk: key.get(zk) or key.get(zk + "郡") for zk in sorted(sub)}
         own = n.get("own_src", n["own"])
         lon = np.array([p["lon"] for p in b["places"]])
         lat = np.array([p["lat"] for p in b["places"]])
-        ms = set(mem)
-        pairs = []
-        for zk in sorted(sub):
+        for zk in [k for k, m in pair.items() if m is None]:
+            free = set(mem) - set(pair.values())
             hit = np.nonzero(shapely.contains_xy(sub[zk], lon, lat))[0]
-            c = Counter(str(own[i]) for i in hit if own[i] is not None and str(own[i]) in ms)
-            if c:
-                top = c.most_common()
-                if len(top) == 1 or top[0][1] > top[1][1]:
-                    pairs.append((zk, top[0][0]))
-        for zk, m in pairs:                              # 几块对上同一个单位的并起来
+            top = Counter(str(own[i]) for i in hit if own[i] is not None and str(own[i]) in free).most_common(2)
+            if not top or (len(top) == 2 and top[0][1] == top[1][1]):
+                at = "、".join(f"{b['places'][i]['key']}→{name(own[i]) if own[i] is not None and own[i] >= 0 else '无主'}" for i in hit)
+                raise Mismatch(f"对方的「{zk}」在本卷没有同名的单位，按块里的归属点也定不下"
+                               f"（块里的点：{at or '没有'}；本卷还没对上的单位：{'、'.join(sorted(map(name, free))) or '没有'}）")
+            pair[zk] = top[0][0]
+        cnt = Counter(pair.values())
+        twice, rest = [zk for zk, m in pair.items() if cnt[m] > 1], [name(m) for m in mem if m not in cnt]
+        if twice or rest:
+            raise Mismatch("；".join((["对方这几块对上了同一个单位：" + "、".join(twice)] if twice else [])
+                                    + (["本卷这几个单位对方没有对应的一块：" + "、".join(rest)] if rest else [])))
+        for zk, m in pair.items():
             g = polys(sub[zk].intersection(block))
             if not g.is_empty:
-                out[m] = polys(out[m].union(g)) if m in out else g
+                out[m] = g
     taken = shapely.union_all(list(out.values())) if out else shapely.Polygon()
     for m in mem:
         if m in out:
@@ -432,7 +449,8 @@ def unit_lines(slug, b, n, put, pool):
     ext["zb"], ext["zl"] = put(zb), zl
 
 
-SNAP = 0.01           # 归属对齐：不在任何单位里、离某块不到 0.01°（页面的坐标精度）的点归最近的一块（原来的单位也最近就不改）
+SNAP = 0.01           # 归属对齐：不在任何单位里、离某块不到 0.01°（页面的坐标精度）的点归最近的一块
+KEEP = 0.025          # 归属对齐：离本卷原来的单位不到 0.025° 的点不改：引擎简化界线的容差 0.25 格（约 1.75 公里，0.016°）加坐标取整到 0.01° 的误差（至多 0.007°）
 
 
 def align_own(slug, b):
@@ -446,23 +464,23 @@ def align_own(slug, b):
             continue
         R = region_of(owner)
         keys = sorted(n["u"], key=lambda k: (len(k), k))
+        pos = {k: j for j, k in enumerate(keys)}
         shapes = [shape_of(b["geom"][n["u"][k]]) for k in keys]
         tree = shapely.STRtree(shapes)
         src = n.get("own_src", n["own"])                 # 再对齐一遍（已有 own_src）时从本卷原来的归属算起
         src_n = [-1 if v is None else v for v in src]    # v1 的 own 不归任何单位记 -1
         new = list(src_n)
-        both = []
         for i, p in enumerate(b["places"]):
             pt = shapely.Point(p["lon"], p["lat"])
             if not R.covers(pt):                         # 压在推算范围边上的也算在内
                 continue
+            j0 = pos.get(str(src_n[i]))
+            if j0 is not None and shapes[j0].distance(pt) <= KEEP:   # 在原来的单位里，或贴着它
+                continue
             hit = sorted(tree.query(pt, predicate="within"))
-            if not hit:                                  # 压在界线上或贴着界线：本卷原来的单位在最近的几块里就不改，否则取最近的
+            if not hit:                                  # 压在界线上或贴着界线：取最近的
                 near = sorted((shapes[j].distance(pt), j) for j in tree.query(pt.buffer(SNAP)) if shapes[j].distance(pt) <= SNAP)
-                hit = [j for d, j in near if d <= near[0][0] + 1e-9] if near else []
-            elif len(hit) > 1:                           # 落在两块重叠的碎片里（环按 0.01° 取整后偶有）：同样先取原来的单位
-                both.append(p["key"])
-            hit = [j for j in hit if keys[j] == str(src_n[i])] or hit[:1]
+                hit = [j for _, j in near]
             new[i] = int(keys[hit[0]]) if hit else -1
         changed = sum(a != c for a, c in zip(src_n, new))
         miss = sorted({b["polities"][v]["key"] for v in new if v >= 0 and str(v) not in n["pol"]})
@@ -471,8 +489,7 @@ def align_own(slug, b):
         if changed:
             n["own_src"] = list(src)
             n["own"] = new
-            notes.append(f"{n['t'] // 12} 年衔接节点 {changed} 个点的归属按{era_toml(owner)['short']}卷照搬来的疆域对齐"
-                         + (f"（{'、'.join(both)} 落在两块重叠处）" if both else ""))
+            notes.append(f"{n['t'] // 12} 年衔接节点 {changed} 个点的归属按{era_toml(owner)['short']}卷照搬来的疆域对齐")
         elif "own_src" in n:
             n["own"] = n.pop("own_src")
     return "；".join(notes) or None
@@ -480,7 +497,7 @@ def align_own(slug, b):
 
 def align_retired(slug, b):
     """era.toml [engine] 写 align_retired = true 的卷（隋唐卷 670 年起改用唐宋卷的归属点）：已退出分区的点（v1 地点的 t1 已过）
-    不再决定疆域，它们在各节点的归属改成画出来包含它的单位（规则同 align_own）；对齐以后不再领有任何点、也没有疆域的单位
+    不再决定疆域，它们在各节点的归属改成画出来包含它的单位（同 align_own，只是没有 KEEP 的容差）；对齐以后不再领有任何点、也没有疆域的单位
     （670 年起的附国，745 年起的单于、安北、安东等）从节点的政权表里去掉，免得图例里有名无地。
     对方为准的衔接节点上的点已由 align_own 对齐，这里只去掉有名无地的单位。原归属存在 own_src，引擎的输入与指纹不变。
     返回记进 meta.overlay 的一句话，没改则 None"""
@@ -663,8 +680,18 @@ def apply(slug, b, strict=True, log=print):
         if "zb" in en:                                        # 区划界（汉末卷的州界）
             ext = n.setdefault("ext", {})
             ext["zb"], ext["zl"] = put(e["geom"][en["zb"]]), en["zl"]
+        got = None
         if owner:                                             # 对方为准：范围内照搬对方
-            geoms, on, oe, ogid, split = merge_node(slug, b, i, e, owner, theirs)
+            try:
+                got = merge_node(slug, b, i, e, owner, theirs)
+            except Mismatch as x:
+                msg = (f"{slug}：{n['t'] // 12} 年衔接节点，{owner}细分的各块与本卷的单位对不齐：{x}。多半是那一卷加减、改名了单位而本卷第 1 段"
+                       f"没有重跑：python run.py {owner} {slug}；仍对不齐就改 eras/{slug}/content/ 里这一节点的单位与归属")
+                if strict:
+                    sys.exit(msg)
+                log(f"    {msg}（这一遍先用本卷自己的）")      # 对方的 engine.json 可能还是改正以前算的：这一遍停了就没法重算
+        if got:
+            geoms, on, oe, ogid, split = got
             redo = {m for ms in split.values() for m in ms}       # 细分出来的单位：注记照引擎的取法重算
             # 对方的注记写法与本卷不同（战国卷按旧页面写：几处、面积按 0.05° 见方的格数）：照搬来的单位也按本卷的取法重算
             restyle = era_toml(owner).get("engine", {}).get("labels") != era_toml(slug).get("engine", {}).get("labels")
@@ -726,7 +753,7 @@ def apply(slug, b, strict=True, log=print):
         n["pu"] = {k: put(e["geom"][g]) for k, g in en["pu"].items()}
         n["pul"] = dict(en["pul"])
         ext = n.get("ext") or {}
-        if "j" in ext:                                        # 秦郡（战国卷）：引擎按郡治细分秦的各块（zp）；环直接写在节点里
+        if "j" in ext:                                        # 秦郡（战国卷）：引擎把秦细分成的各块（zp）；环直接写在节点里
             ext["j"] = {k: e["geom"][g] for k, g in en.get("zp", {}).items()}
         unit_lines(slug, b, n, put, pool)
     RB, RE = (b.get("base") or {}).get("regions", []), e.get("regions", [])

@@ -3,7 +3,7 @@
 
   python run.py                    各卷全部构建：各卷第 1 段 → 统一引擎推算疆域 → v1 数据 → 新页面，再更新首页；产物收进 docs/
   python run.py zhanguo songyuan   只构建这几卷（短名见 python run.py --list）；照搬它们衔接节点的卷也一并重出 v1 与页面，
-                                   第 1 段读它们整套归属的卷（宋元卷 → 元明卷 → 清卷）连第 1 段、疆域一起重算
+                                   第 1 段读它们整套归属的卷（战国卷、汉末卷 → 秦汉卷；宋元卷 → 元明卷 → 清卷）连第 1 段、疆域一起重算
   python run.py --html             各卷第 1 段只重新汇编、不重算疆域（须先完整构建过一次）
   python run.py --draft            英文有缺译或过期时也照常生成（缺译处显示中文），只供预览
   python run.py --web              不重算各卷，只由 eras/<短名>/source.json 与 engine.json 重建全局表、v1 数据和新页面
@@ -54,7 +54,7 @@ def sha(p):
     return hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else None
 
 
-# 第 1 段要读邻卷的卷写在各卷 era.toml 的 [reads]（秦汉卷读战国、汉末两卷的文字；元明卷读宋元卷的点与 1279 年节点；清卷读
+# 第 1 段要读邻卷的卷写在各卷 era.toml 的 [reads]（秦汉卷读战国、汉末两卷的文字、汉末卷的点与战国卷的秦郡表；元明卷读宋元卷的点与 1279 年节点；清卷读
 # 元明卷（连同它读的宋元卷）的点与 1644 年节点、民国卷 1842 年起的点与 1910 年 8 月节点），这里由它得出：
 #   READS       读者 → 所读的卷（放在所读的卷之后构建）
 #   RERUN_WITH  所读的卷重建时第 1 段跟着重跑的卷（rerun = true）

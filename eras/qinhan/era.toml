@@ -43,13 +43,14 @@ outer = "reach"              # 外缘按可达代价定
 box = [55, 145, 8, 58]       # 推算范围 [西, 东, 南, 北]
 seeds = "content/seeds.py"   # 各点可达倍数：S() 的 R=，引擎读其中的 RM（缺省 1）
 walls = false
+pins = "active"             # 每个节点只护本节点参与分区的点：借战国卷的点画秦郡界（content/seeds.py 的 ZGP），不改动它们不参与的节点
 unit_lines = true            # 郡界与郡名：多郡国政权（部族除外）内部各单位之间画界线、标单位名（core/v1/engine_geom.py）
 unit_label_min = 0.48        # 郡名只标注记面积不小于此值的郡国（面积同引擎注记，按投影换算；0.48 与原来按经纬度算的 0.6 标出的郡名几乎相同）
 
 [junction.prev]
 era = "zhanguo"
 at = "-212"
-note = "共用节点：前212 年的疆域、秦郡郡界、文字照搬战国卷末节点（秦照搬外廓，内部的秦郡取战国卷按郡治细分的各块）"
+note = "共用节点：前212 年的疆域、秦郡郡界、文字照搬战国卷末节点（秦照搬外廓，内部的秦郡取战国卷细分成的各郡）"
 
 [junction.next]
 era = "hanmosanguo"
@@ -61,8 +62,8 @@ new_url = "https://jackyijun.github.io/lidai-yutu/qinhan/"
 
 [reads]                       # 第 1 段读别的卷（《规范-数据与构建》第一节）：根 run.py 据此排构建顺序、连带重跑与 --check 核对，
                               # core/v1/registry.py 据此认几卷共用的点。读法本身在 src/（config.py 写所读各卷的路径）
-eras = ["zhanguo", "hanmosanguo"]   # 第 1 段读哪几卷的 source.json（照搬战国卷末节点、汉末卷首节点的文字）：这几卷排在前面构建
-rerun = false                 # 所读的卷重建时，本卷第 1 段不跟着重跑（衔接审定只查得出疆域）
+eras = ["zhanguo", "hanmosanguo"]   # 第 1 段读哪几卷（战国卷末节点、汉末卷首节点的文字，汉末卷的点，战国卷 era.toml 的秦郡表）：这几卷排在前面构建
+rerun = true                  # 所读的卷重建时，本卷第 1 段跟着重跑（归属点取自汉末卷，秦郡取自战国卷）
 
 [web]                       # 新页面（core/web/template.html）各卷不同的文字与开关，说明见 core/web/README.md
 # 条目改了名，已发布的旧深链接标识照旧认得（各卷事件审查 2026-12）

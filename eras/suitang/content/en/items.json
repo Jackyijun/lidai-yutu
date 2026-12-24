@@ -1403,7 +1403,8 @@
  },
  "river:剑河": {
   "old": "Kem",
-  "mod": "Little Yenisei"
+  "mod": "upper Yenisei",
+  "note": "The Kyrgyz (Jiankun) lived in its basin."
  },
  "river:红水河": {
   "old": "Hongshui River",
@@ -1411,7 +1412,8 @@
  },
  "river:郁水": {
   "old": "Yu River",
-  "mod": "Xun River"
+  "mod": "Xi River",
+  "note": "The main river of Lingnan, flowing past Wuzhou and Duanzhou to Guangzhou."
  },
  "river:泸水": {
   "old": "Lu River",

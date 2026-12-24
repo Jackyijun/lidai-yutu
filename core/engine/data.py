@@ -199,9 +199,15 @@ def spec(slug):
       sub.unit / sub.hosts / sub.near / sub.seats   一个单位的格子再按治所就近细分（战国卷的秦郡）：unit 是被细分的单位，
                            hosts 是治所须落在其疆域里的单位（near：离其疆域不到这么多格的也算），治所取 v1 里 seats 那一类条目
                            （键 k、经纬度、始置年）；另出各块的多边形 zp 与注记 zpl
-      sub.fixed            [[归属点, 块], …]：这些归属点的势力格整块归某块，不按治所远近分（战国卷的下辨归陇西郡）
+      sub.fixed            [[归属点, 块], …]：这些归属点的势力格整块归某块，不按治所远近分（战国卷的下辨归陇西郡）；第一项可以写
+                           空格隔开的几个点；块可以写几个，取那一年已有治所的第一个（战国卷的怀：河内郡未置时归三川郡）
+      sub.extra            [[名, 经, 纬, 块], …]：只为细分补的点，不参与本卷的分区：连同当年的归属点再分一遍格子，补的点分到的那片
+                           归那一块（战国卷的襄阳归南郡，同一格里的邓归南阳郡），可以跨几块势力格，也会从 sub.fixed 写定的格子里
+                           分走；块的写法同 sub.fixed
+      sub.seat_at          {块 = 归属点}：治所在不在 hosts 境内、离各处多远，按这个归属点算，不按治所自己的坐标（战国卷的上郡：
+                           郡治肤施城落在另一个归属点的势力格里）
       pins = "active"      每个节点只护本节点参与分区的点（缺省 "all"：全卷参与过分区的点都当护点）；卷中改换一批归属点时用，
-                           保此前节点的几何不变（隋唐卷 670 年起改用唐宋卷的点；宋元卷第七批的辅助点）。与重要地域同用时，
+                           保此前节点的几何不变（隋唐卷 670 年起改用唐宋卷的点；宋元卷的辅助点；秦汉卷只画秦郡界的点）。与重要地域同用时，
                            地域按起始节点的护点描，须与按全卷护点描的相同，否则停下
       align_retired = true 不归引擎：生成 v1 时，退出分区的点按画出来的疆域对齐归属，有名无地的单位从节点里去掉（core/v1/engine_geom）
       [[engine.pass]]      分段：from = "年.月" 起的节点另算一遍，本遍可改写 walls、prov_walls、far_islands、seeds、reach 几项，各遍的代价、
@@ -307,34 +313,65 @@ def reach_mult(slug, s, prev=None):
 
 
 def sub(slug, s, b=None):
-    """[engine] sub：(被细分的单位, 治所须落在其中的单位, 容差格数, [(块键, 经, 纬, 始置年)], [(归属点键, 块键)])；
+    """[engine] sub：(被细分的单位, 治所须落在其中的单位, 容差格数, [(块键, 经, 纬, 始置年)], [(归属点键, (块键, …))], [(名, 经, 纬, (块键, …))])；
     没写 sub 的卷返回 None。era.toml 里 sub.unit、sub.hosts 写单位键（如「秦」），这里换成节点里的单位序号；治所取 v1 里
-    sub.seats 那一类条目（战国卷的 jun：块键是条目的 k，始置年取条目的 t）。sub.fixed 写 [[归属点键, 块键], …]：
-    那个归属点的势力格整块归这一块，不按治所远近分（战国卷的下辨归陇西郡，单按郡治远近会分给汉中郡）；
-    归属点那年不参与分区、不属被细分的单位，或那一块的治所还没参与时，照常按治所分"""
+    sub.seats 那一类条目（战国卷的 jun：块键是条目的 k，始置年取条目的 t），sub.seat_at 里写了归属点的取那个点的坐标。
+    sub.fixed 写 [[归属点键, 块键], …]：那些归属点（第一项可写空格隔开的几个）的势力格整块归这一块，不按治所远近分；块键可以写
+    几个，取那一年治所已参与的第一个；归属点那年不参与分区、不属被细分的单位，或所写各块的治所都还没参与时，照常按治所分。
+    sub.extra 写 [[名, 经, 纬, 块键], …]：只为细分补的点，同当年的归属点一起再分一遍格子，分到的那片归它的块（写定的格子里也会
+    分走），块键的写法与取法同 sub.fixed"""
     if not s.get("sub"):
         return None
     c = s["sub"]
+    where = f"eras/{slug}/era.toml [engine] "
     miss = [k for k in ("unit", "hosts", "seats") if k not in c] if isinstance(c, dict) else ["unit", "hosts", "seats"]
     if miss:
-        sys.exit(f"eras/{slug}/era.toml [engine]：sub 要写 sub.unit、sub.hosts、sub.seats（缺 {'、'.join(miss)}；sub.near 可不写）")
+        sys.exit(f"{where}sub 要写 sub.unit、sub.hosts、sub.seats（缺 {'、'.join(miss)}；sub.near 可不写）")
+    odd = sorted(set(c) - {"unit", "hosts", "seats", "near", "fixed", "extra", "seat_at"})
+    if odd:
+        sys.exit(f"{where}sub 里有不认得的键：{'、'.join(odd)}")
     b = b or bundle(slug)
     ix = {p["key"]: str(i) for i, p in enumerate(b["polities"])}
     if c["unit"] not in ix:
-        sys.exit(f"eras/{slug}/era.toml [engine] sub.unit：被细分的单位「{c['unit']}」不在本卷的政权表里")
-    seats = [(str(it["k"]), float(it["lon"]), float(it["lat"]), it["t"] // 12) for it in b["items"] if it.get("c") == c["seats"]]
+        sys.exit(f"{where}sub.unit：被细分的单位「{c['unit']}」不在本卷的政权表里")
+    places = {p["key"]: (p["lon"], p["lat"]) for p in b["places"]}
+    at = c.get("seat_at", {})
+    if not isinstance(at, dict) or set(map(type, at.values())) - {str}:
+        sys.exit(f"{where}sub.seat_at：要写成 {{ 块 = 归属点 }}（{at}）")
+    seats = []
+    for it in b["items"]:
+        if it.get("c") == c["seats"]:
+            k = str(it["k"])
+            if k in at and at[k] not in places:
+                sys.exit(f"{where}sub.seat_at：「{k}」写的归属点「{at[k]}」不在本卷")
+            lon, lat = places[at[k]] if k in at else (float(it["lon"]), float(it["lat"]))
+            seats.append((k, lon, lat, it["t"] // 12))
     if not seats:
-        sys.exit(f"eras/{slug}/era.toml [engine] sub.seats：本卷没有「{c['seats']}」类条目")
+        sys.exit(f"{where}sub.seats：本卷没有「{c['seats']}」类条目")
     keys = {k for k, _, _, _ in seats}
-    places = {p["key"] for p in b["places"]}
+    if set(at) - keys:
+        sys.exit(f"{where}sub.seat_at：没有这些块：{'、'.join(sorted(set(at) - keys))}")
     fixed = []
     for e in c.get("fixed", []):
-        if not (isinstance(e, list) and len(e) == 2 and all(isinstance(v, str) for v in e) and e[0] in places and e[1] in keys):
-            sys.exit(f"eras/{slug}/era.toml [engine] sub.fixed：每项写 [归属点键, 块键]，归属点须在本卷、块键须是已有的治所（{e}）")
-        fixed.append((e[0], e[1]))
-    if len({p for p, _ in fixed}) != len(fixed):
-        sys.exit(f"eras/{slug}/era.toml [engine] sub.fixed：同一个归属点写了两遍")
-    return (ix[c["unit"]], tuple(ix[h] for h in c["hosts"] if h in ix), float(c.get("near", 0)), seats, fixed)
+        ok = isinstance(e, list) and len(e) >= 2 and all(isinstance(v, str) for v in e)
+        if not ok or not e[0].split() or set(e[0].split()) - set(places) or set(e[1:]) - keys:
+            sys.exit(f"{where}sub.fixed：每项写 [归属点键, 块键, …]，归属点（可写空格隔开的几个）须在本卷，块键须是已有的治所（{e}）")
+        fixed += [(p, tuple(e[1:])) for p in e[0].split()]
+    dup = sorted({p for p, _ in fixed if sum(q == p for q, _ in fixed) > 1})
+    if dup:
+        sys.exit(f"{where}sub.fixed：同一个归属点写了两遍：{'、'.join(dup)}")
+    extra = []
+    for e in c.get("extra", []):
+        ok = isinstance(e, list) and len(e) >= 4 and isinstance(e[0], str) and all(type(v) in (int, float) for v in e[1:3])
+        if not ok or set(map(str, e[3:])) - keys:
+            sys.exit(f"{where}sub.extra：每项写 [名, 经, 纬, 块键, …]，块键须是已有的治所（{e}）")
+        if "box" in s and not (s["box"][0] <= e[1] <= s["box"][1] and s["box"][2] <= e[2] <= s["box"][3]):
+            sys.exit(f"{where}sub.extra：「{e[0]}」（{e[1]}, {e[2]}）在推算范围 box 以外（经、纬写反了？）")
+        extra.append((e[0], float(e[1]), float(e[2]), tuple(e[3:])))
+    dup = sorted({x[0] for x in extra if x[0] in places or sum(y[0] == x[0] for y in extra) > 1})
+    if dup:
+        sys.exit(f"{where}sub.extra：名字与本卷的归属点相同，或写了两遍：{'、'.join(dup)}")
+    return (ix[c["unit"]], tuple(ix[h] for h in c["hosts"] if h in ix), float(c.get("near", 0)), seats, fixed, extra)
 
 
 def zones(slug, s, b, N):

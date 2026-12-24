@@ -2083,7 +2083,8 @@
  },
  "river:郁水": {
   "old": "Yu River",
-  "mod": "Xun River"
+  "mod": "Xi River",
+  "note": "The main river of Lingnan, flowing past Guangxin and Gaoyao to the sea at Panyu."
  },
  "river:泸水": {
   "old": "Lu River",

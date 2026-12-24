@@ -72,7 +72,7 @@ def build(base, SEEDS, UK, zg_items):
             o["geo"] = geo
         add(o)
     # 都城
-    near = lambda lon, lat: next((i for i, s in enumerate(SEEDS) if abs(s["lon"] - lon) < .15 and abs(s["lat"] - lat) < .15), None)
+    near = lambda lon, lat: next((i for i, s in enumerate(SEEDS) if "a" not in s and abs(s["lon"] - lon) < .15 and abs(s["lat"] - lat) < .15), None)
     for (old, en_old, unit, lon, lat, spans, mod, en_mod, note, en_note) in CAPITALS:
         o = dict(c="capital", old=old, mod=mod, note=note, lon=lon, lat=lat, st=UK[unit],
                  yrs=[span_t(sp) for sp in spans],

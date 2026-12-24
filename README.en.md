@@ -96,7 +96,7 @@ lidai-yutu/
 
 The build runs in three stages:
 
-1. Stage 1: each volume's own `eras/<slug>/run.py` writes `source.json` from the sources: who held each point at each snapshot, plus text, entries and base map, without territory or colours.
+1. Stage 1: each volume's own `eras/<slug>/run.py` writes `source.json` from the sources: who held each point at each snapshot, plus text, entries and base map, without territory or colours. The four pre-Qin volumes are the exception: their `source.json` leaves out who held each point, and stage 2 reads that straight from `content/seeds.txt`.
 2. `core/v1/` merges the volumes' places, polities, physical features and glossaries into the global tables, converts everything to one data format (v1), applies the corrections and colours, and adds the territory from `engine.json`.
 3. `core/web/` generates `docs/<slug>/index.html` from v1, with the pre-generated terrain relief and world base map merged in.
 

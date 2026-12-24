@@ -144,6 +144,7 @@ def build():
             if it['old'] in IT.DEL_RIVER or it.get('mod', '').startswith('微山湖') or it['old'] == '梁山泊': continue
             d = dict(it); d.pop('i')
             d['note'] = IT.RIVER_NOTE.get(it['old'], it.get('note', ''))
+            if it['old'] in IT.RIVER_FIX: d['old'], d['mod'] = IT.RIVER_FIX[it['old']]
             ts_map[it['i']] = add(d)
     key_item = {}
     anc_of = {}

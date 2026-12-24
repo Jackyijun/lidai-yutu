@@ -102,7 +102,7 @@
 - **元代路名**：中文照宋元卷不带“路”字（杭州路写杭州），英文同样只拼专名（龙兴 Longxing、天临 Tianlin、集庆 Jiqing），府照写 Fu（应天府 Yingtian Fu）。
 - **元的行省**：Province（陕西 Shaanxi Province、甘肃 Gansu Province）；当年别名照译（甘州行省 Ganzhou Province、和林行省 Karakorum Province、高丽（征东行省） Goryeo (Zhengdong Province)）；宣政院辖地 Tibet (Xuanzheng Yuan)；按语里宣政院首见写 the Xuanzheng Yuan (Bureau of Buddhist and Tibetan Affairs)，同宋元卷按语。
 - **元末群雄**：国号加括注人名，同中文（宋（韩林儿） Song (Han Lin'er)、吴（张士诚） Wu (Zhang Shicheng)、夏（明玉珍） Xia (Ming Yuzhen)、汉（陈理） Han (Chen Li)、大周（张士诚） Great Zhou (Zhang Shicheng)）；吴国公 Duke of Wu，吴王 King of Wu；红巾 Red Turbans。
-- **蒙古、元朝人名**：照第四节用通行英文写法（Kaidu、Duwa、Chapar、Khaishan、El Temür、Toqto'a、Chaghan Temür、Köke Temür）；汉文史籍里的蒙古、色目人名英文通行写法不定的，按拼音（王禅 Wangchan）。
+- **蒙古、元朝人名**：照第四节用通行英文写法（Kaidu、Duwa、Chapar、Khaishan、Melik Temür、El Temür、Toqto'a、Chaghan Temür、Köke Temür）；汉文史籍里的蒙古、色目人名英文通行写法不定的，按拼音（王禅 Wangchan）。
 - **南亚、东南亚**：用当地名称的通行英文写法（Majapahit、Singhasari、Samudera Pasai、Tambralinga、Kollam、Vijayanagara、Bahmani）。括注若只是同一当地名称的另一汉译，英文不重复（苏门答剌（须文答剌） Samudera Pasai）；括注是另一名称的，汉文旧名照拼音（素可泰（暹） Sukhothai (Xian)），当地名称用当地写法（俱蓝（威纳德） Kollam (Venad)、勃固（汉达瓦底） Hanthawaddy (Pegu)；英文按通行写法可调换主次）。锡兰山作 Ceylon，不用今名 Sri Lanka（今地一栏仍写 Sri Lanka）。
 - **伊儿汗国以后的伊朗**：王朝作复数（Jalayirids、Chobanids、Injuids、Muzaffarids、Kartids），萨尔巴达尔 Sarbadars。
 - **安纳托利亚的贝伊国**：Beylik of X（Beylik of Karaman），地图短名只写专名（Karaman）；奥斯曼 Ottomans。

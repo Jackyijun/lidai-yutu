@@ -585,6 +585,8 @@ def to_v1(slug, G, D, inline=None):
                     p["t0"] = s["a"][0] * 12
                 if s["a"][1] is not None:
                     p["t1"] = s["a"][1] * 12 - 1
+            if s.get("global") is False:         # 不进全局地点表（秦汉卷借战国卷的点画秦郡界）
+                p["global"] = False
             if "v" in s:                         # 从这一年起才在页面上显示（州未置、城未建以前不画；隋唐、唐宋、宋元、元明卷）
                 p["v0"] = s["v"] * 12
             if "nm" in s:
@@ -686,6 +688,8 @@ def from_v1(b):
                 s["jnm"] = [[clock.since_back(t), v] for t, v in p["jnm"]]
             if "t0" in p or "t1" in p:
                 s["a"] = [p["t0"] // 12 if "t0" in p else None, (p["t1"] + 1) // 12 if "t1" in p else None]
+            if p.get("global") is False:
+                s["global"] = False
             if "v0" in p:
                 s["v"] = p["v0"] // 12
             for k, k2 in (("ne", "n"), ("nme", "names"), ("mode", "mod"), ("notee", "note"), ("jne", "jn"), ("jnme", "jnm")):

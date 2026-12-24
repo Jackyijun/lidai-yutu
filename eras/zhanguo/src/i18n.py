@@ -10,7 +10,7 @@ EN = C.CONTENT / "en"
 LOCK = EN / "zh.lock.json"
 FILES = ("items", "snaps", "misc")
 
-# 条目里要翻译的字段；名称层先译、交用户审定，按语层后译
+# 条目里要翻译的字段；名称层先译，按语层后译
 ITEM_FIELDS = ("old", "mod", "zhi", "yt", "sides", "cmd", "note")
 NAME_FIELDS = {"old", "mod", "zhi", "yt", "sides", "cmd", "t", "s", "nm", "n"}
 

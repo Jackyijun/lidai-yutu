@@ -35,8 +35,8 @@ _P = [
      "Sai", "Sima Xin, a surrendered Qin general, was made king of Sai in 206 BC, ruling from Xianyang east to the Yellow River with his capital at Yueyang; he submitted to Han the same year."),
     ("翟", "翟", "state", "秦降将董翳，前206 年受封为翟王，王上郡，都高奴；同年降汉。",
      "Di", "Dong Yi, a surrendered Qin general, was made king of Di in 206 BC, ruling Shang Commandery from Gaonu; he submitted to Han the same year."),
-    ("西魏", "西魏", "state", "前206 年魏豹徙封西魏王，王河东，都平阳。前205 年从汉伐楚，彭城败后叛汉；同年九月韩信木罂渡河，虏魏豹，置河东、太原、上党郡。",
-     "Western Wei", "Wei Bao was moved to be king of Western Wei in 206 BC, ruling Hedong from Pingyang. In 205 BC he joined Han against Chu but turned against Han after Pengcheng; that 9th month Han Xin crossed the Yellow River on wooden jars and captured him, and Hedong, Taiyuan and Shangdang became commanderies."),
+    ("西魏", "西魏", "state", "前206 年魏豹徙封西魏王，领河东、上党，都平阳（一说兼有太原）。前205 年从汉伐楚，彭城败后叛汉；同年九月韩信木罂渡河，虏魏豹，以其地为河东、上党郡。",
+     "Western Wei", "Wei Bao was moved to be king of Western Wei in 206 BC, ruling Hedong and Shangdang (and, some scholars think, Taiyuan) from Pingyang. In 205 BC he joined Han against Chu but turned against Han after Pengcheng; that 9th month Han Xin crossed the Yellow River on wooden jars and captured him, and his land became Hedong and Shangdang commanderies."),
     ("河南", "河南", "state", "赵将申阳先下河南，前206 年受封为河南王，都洛阳；前205 年降汉，以其地为河南郡。",
      "Henan", "Shen Yang, a Zhao general who had first taken Henan, was made king of Henan in 206 BC with his capital at Luoyang; he submitted to Han in 205 BC and his land became Henan Commandery."),
     ("殷", "殷", "state", "赵将司马卬定河内，前206 年受封为殷王，都朝歌。前205 年汉虏司马卬，以其地为河内郡。",
@@ -194,13 +194,13 @@ _P = [
 KINGDOM_NOTE = {
     "楚国": ("汉初韩信为楚王，前201 年废，分淮西为楚国（刘交，都彭城）、淮东为荆国。前154 年被削东海郡，楚王遂参与七国之乱；乱后只领彭城一郡之地。",
              "Han Xin was king of Chu in early Han until deposed in 201 BC; west of the Huai became Chu under Liu Jiao (capital Pengcheng) and east of it Jing. Stripped of Donghai in 154 BC, its king joined the Rebellion of the Seven States; afterwards it held only the area of Pengcheng."),
-    "荆国": ("前201 年以淮东五十余城封刘贾为荆王，都吴；前196 年刘贾为英布所杀，国除，前195 年改封刘濞为吴王。", "Liu Jia was made king of Jing in 201 BC with over fifty towns east of the Huai, ruling from Wu; he was killed by Ying Bu in 196 BC and the kingdom was refounded as Wu under Liu Bi in 195 BC."),
+    "荆国": ("前201 年以淮东五十余城（故东阳、鄣、吴三郡）封刘贾为荆王，都吴；前196 年刘贾为英布所杀，国除，前195 年改封刘濞为吴王。", "Liu Jia was made king of Jing in 201 BC with over fifty towns east of the Huai (the former Dongyang, Zhang and Wu commanderies), ruling from Wu; he was killed by Ying Bu in 196 BC and the kingdom was refounded as Wu under Liu Bi in 195 BC."),
     "吴国": ("刘濞为吴王，都广陵，煮海为盐、即山铸钱，富甲诸侯；前154 年首倡七国之乱，兵败国除。", "Liu Bi, king of Wu, ruled from Guangling, boiling sea water for salt and minting coin from the copper of its hills, the richest of the kings; he led the Rebellion of the Seven States in 154 BC and his kingdom was abolished after his defeat."),
     "江都国": ("七国之乱后以故吴地封刘非为江都王，都广陵；前121 年刘建谋反国除，前117 年改置广陵国。", "After the Rebellion of the Seven States the old Wu lands were given to Liu Fei as king of Jiangdu at Guangling; his son Liu Jian plotted rebellion and the kingdom was abolished in 121 BC, and in 117 BC the Kingdom of Guangling was set up in its place."),
     "齐国": ("汉初齐国（刘肥）领七十余城，为诸侯王之最大者；后屡被分割，前164 年分为六国，前127 年齐王刘次昌自杀国除。", "The early Han kingdom of Qi under Liu Fei held more than seventy towns, the largest of all; it was repeatedly divided, into six kingdoms in 164 BC, and abolished when its king Liu Cichang killed himself in 127 BC."),
     "赵国": ("汉初赵国领邯郸、巨鹿、常山、清河诸郡，张耳、张敖后为刘如意、刘友等；七国之乱后国除，前152 年复置，地渐小。", "Early Han Zhao held Handan, Julu, Changshan and Qinghe under Zhang Er and Zhang Ao and then Liu Ruyi, Liu You and others; abolished after the Rebellion of the Seven States, it was restored in 152 BC on a smaller scale."),
     "燕国": ("汉初燕国领广阳、上谷至辽东诸郡；臧荼、卢绾后为刘建、刘泽等，前128 年国除，前117 年刘旦复封，前80 年谋反国除。", "Early Han Yan held the commanderies from Guangyang and Shanggu to Liaodong under Zang Tu and Lu Wan and then Liu Jian, Liu Ze and others; abolished in 128 BC, it was refounded for Liu Dan in 117 BC and abolished again after his plot of 80 BC."),
-    "代国": ("前196 年封刘恒为代王，都中都，后为文帝；领代、雁门、太原等郡，前114 年代王刘义徙清河，代国除。", "Liu Heng, later Emperor Wen, was made king of Dai in 196 BC with his capital at Zhongdu; Dai held Dai, Yanmen and Taiyuan commanderies until its king Liu Yi was moved to Qinghe in 114 BC and the kingdom was abolished."),
+    "代国": ("前201 年以云中、雁门、代郡封刘喜为代王，次年刘喜弃国，改封刘如意；前196 年封刘恒，都中都，后为文帝，领代、雁门、太原等郡；前114 年代王刘义徙清河，代国除。", "Liu Xi was made king of Dai in 201 BC with Yunzhong, Yanmen and Dai commanderies; he abandoned his kingdom the next year, and Liu Ruyi took his place. Liu Heng, later Emperor Wen, was made king in 196 BC and ruled Dai, Yanmen, Taiyuan and other commanderies from Zhongdu. In 114 BC King Liu Yi was moved to Qinghe and the kingdom was abolished."),
     "梁国": ("彭越为梁王，都定陶；前196 年被诛，改封刘恢。文帝子梁孝王刘武领四十余城，七国之乱中坚守睢阳；前144 年分梁为五国。", "Peng Yue was king of Liang at Dingtao until executed in 196 BC; Liu Hui replaced him. Liu Wu, Emperor Wen's son, held over forty towns as King Xiao of Liang and held Suiyang during the Rebellion of the Seven States; in 144 BC Liang was split into five."),
     "淮南国": ("英布为淮南王，前196 年反，次年兵败被杀，改封刘长；刘长前174 年谋反废死。前164 年三分淮南，刘安为淮南王，前122 年谋反国除。", "Ying Bu was king of Huainan until his revolt in 196 BC (he was killed the following year), then Liu Chang, who was deposed for plotting in 174 BC. In 164 BC Huainan was split in three, Liu An becoming king of Huainan; he was found plotting in 122 BC and the kingdom was abolished."),
     "长沙国": ("吴芮为长沙王，是汉初唯一存续的异姓王国，传五世至前157 年无后国除；前155 年景帝封子刘发为长沙王。", "Wu Rui's Changsha was the only kingdom under a king outside the imperial Liu clan to survive early Han, lasting five generations until it died out in 157 BC; in 155 BC Emperor Jing made his son Liu Fa king of Changsha."),
@@ -226,6 +226,12 @@ def units():
 
 # 郡的说明（得名、建郡年代）：接在「治某」之后。(中文, 英文)
 JUN_NOTE = {
+    "苍梧郡": ("汉苍梧郡是前111 年平南越以后所置。秦的苍梧郡在今湖南南部，见于里耶秦简、岳麓书院秦简，治所未详；一说就是史书里的长沙郡，治长沙。",
+            "The Han commandery was set up after the conquest of Nanyue in 111 BC. Qin's Cangwu Commandery, known from the Liye and Yuelu Academy "
+            "Qin slips, lay in what is now southern Hunan; its seat is unknown. One view identifies it with the Changsha Commandery of the histories, seated at Changsha."),
+    "九江郡": ("秦的九江郡在图上连今江西各地在内（从《通典》）；岳麓书院秦简见「庐江假守」，一说秦在江西一带另置庐江郡。",
+            "On the map Qin's Jiujiang Commandery takes in present-day Jiangxi, following the Tongdian; the Yuelu Academy Qin slips mention an "
+            "'acting governor of Lujiang', and one view holds that Qin had a separate Lujiang Commandery in the Jiangxi area."),
     # 2026-12 谭图审核改正第四批：北地郡单位从西汉用到 184 年，「治某」写的是西汉的马领，东汉的治所与内徙补在这里
     "北地郡": ("东汉治富平；永初五年（111）徙池阳，永建四年（129）复归，永和六年（141）徙冯翊，富平一带弃为羌地。",
             "Under the Eastern Han the seat was at Fuping; the commandery was moved to Chiyang in 111, returned in 129 and was moved into Pingyi "

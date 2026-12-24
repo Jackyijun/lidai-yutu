@@ -77,7 +77,7 @@ def fix_daxing(b):
                 o["mod"], o["en"]["mod"] = HAN_CHANGAN["mod"], HAN_CHANGAN["mode"]
                 out.append("两晋卷 581 年都城「大兴城（长安）」改回「长安」，坐标用汉长安城")
             elif b["era"] == "suitang":
-                # 隋及唐初卷：581—583 年在汉长安城，583 年三月迁入大兴城；拆成两段
+                # 隋至盛唐卷：581—583 年在汉长安城，583 年三月迁入大兴城；拆成两段
                 a, z = o["_yrs"][0]
                 n = dict(o)
                 n.update(old="长安", lon=HAN_CHANGAN["lon"], lat=HAN_CHANGAN["lat"], mod=HAN_CHANGAN["mod"], i=len(b["items"]),

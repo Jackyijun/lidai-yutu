@@ -3323,7 +3323,8 @@
  },
  "river:丽水": {
   "mod": "Irrawaddy",
-  "old": "Irrawaddy"
+  "old": "Irrawaddy",
+  "note": "The main river of Burma; the capitals Pagan and Ava both stood on it."
  },
  "river:乌布苏湖": {
   "mod": "Uvs Lake",
@@ -3340,7 +3341,8 @@
  },
  "river:也儿的石河": {
   "mod": "Irtysh",
-  "old": "Irtysh"
+  "old": "Irtysh",
+  "note": "In 1306 Khaishan, later Emperor Wuzong of Yuan, marched as far as this river and received the submission of Melik Temür and other princes."
  },
  "river:亦列河": {
   "mod": "Ili River",
@@ -3519,8 +3521,9 @@
   "old": "Phú Lương River"
  },
  "river:尼罗河": {
-  "mod": "Nile (Rosetta branch)",
-  "old": "Nile"
+  "mod": "Nile",
+  "old": "Nile",
+  "note": "The lifeline of Egypt. The Mamluks ruled from Cairo until the Ottoman Empire conquered them in 1517."
  },
  "river:居延海": {
   "mod": "Ejin, Inner Mongolia",
@@ -3551,6 +3554,7 @@
  },
  "river:幼发拉底河": {
   "mod": "Euphrates",
+  "note": "It rises in the Armenian Highlands and flows through Syria into Mesopotamia, serving as a route between those two lands; Raqqa stands on its north bank, and Edessa lies to its east.",
   "old": "Euphrates"
  },
  "river:库拉河": {
@@ -3568,7 +3572,8 @@
  },
  "river:底格里斯河": {
   "mod": "Tigris",
-  "old": "Tigris"
+  "old": "Tigris",
+  "note": "Baghdad and Mosul both stand on this river."
  },
  "river:弱水": {
   "mod": "Hei River (Ejin)",
@@ -4042,8 +4047,9 @@
   "old": "Western Dvina"
  },
  "river:谦河": {
-  "mod": "Little Yenisei",
-  "old": "Kem"
+  "mod": "upper Yenisei",
+  "old": "Kem",
+  "note": "The land of the Kyrgyz; the geography treatise of the History of Yuan says that the Kem \"runs through it, flowing northwest\"."
  },
  "river:资水": {
   "mod": "Zi River",
@@ -4072,8 +4078,9 @@
   "old": "Na River"
  },
  "river:郁水": {
-  "mod": "Xun River",
-  "old": "Yu River"
+  "mod": "Xi River",
+  "old": "Yu River",
+  "note": "The main river of Lingnan, flowing past Wuzhou and Zhaoqing to Guangzhou."
  },
  "river:鄂毕河": {
   "mod": "Ob River",
@@ -4124,8 +4131,9 @@
   "old": "Lake Alakol"
  },
  "river:阿母河": {
-  "mod": "Panj (upper Amu Darya)",
-  "old": "Amu Darya"
+  "mod": "Amu Darya",
+  "old": "Amu Darya",
+  "note": "Known in antiquity as the Oxus. In Yuan times it was the boundary between the Chagatai Khanate and the Ilkhanate."
  },
  "river:雅鲁藏布江": {
   "mod": "Yarlung Zangbo River",

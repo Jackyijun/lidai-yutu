@@ -133,8 +133,8 @@ def tokens(b):
     u = ["polity:" + p["gid"] for p in pols]
     s = []
     for k, p in enumerate(b["places"]):
-        g = p["gid"]
-        s.append("place:" + first(g))
+        g = p.get("gid")                      # 不进全局地点表的点（秦汉卷借来画秦郡界的）没有标识
+        s.append("place:" + first(g) if g else None)
         if isinstance(g, list):
             for _, g2 in g[1:]:
                 alias.setdefault("place:" + g2, f"s:{k}")

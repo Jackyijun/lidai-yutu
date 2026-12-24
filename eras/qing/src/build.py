@@ -524,6 +524,9 @@ for f in ne("ne_10m_rivers_lake_centerlines")["features"]:
 RIVERS = []
 LATER = []                                           # 今河道里某年以后才是本河的段（MODERN_SPLIT 写了年份的），接在手绘河道之后
 river_item = {}
+# 同一古名的河分几段时，条目的今名与说明取 NE_RIVERS 里写在最前的那一段（而不是底图里先遇到的那段，那常是上游或支流）
+RIVER_PRIMARY = {}
+for _k, _v in IM.NE_RIVERS.items(): RIVER_PRIMARY.setdefault(_v[0], _v)
 def river_key(n, xs, ys):
     return IM.river_alias(n, xs, ys) if hasattr(IM, "river_alias") else n
 for n, sr, ls in NE_RV_OUT:
@@ -567,6 +570,7 @@ for r in RIVERS:
     info = r["info"]; key = r.get("key") or r["nm"]
     if key not in river_item:
         assert info, ("今河道接手绘河道的段要排在那条手绘河道之后", key)
+        if "key" not in r: info = RIVER_PRIMARY.get(key, info)   # 手绘的河（有 key）照自己写的
         ov = IM.RIVER_ITEM_OVERRIDE.get(key, {})
         river_item[key] = add_item(dict(c="river", sub="river", old=ov.get("old", info[0]), mod=ov.get("mod", info[1]),
                                         note=ov.get("note", info[2]), major=bool(info[3])))

@@ -973,7 +973,7 @@
   "yt": "January–February 1258",
   "sides": "Mongols defeated the Abbasids (city fell)",
   "cmd": "Hulagu and Baiju vs. al-Musta'sim",
-  "note": "The Mongols bombarded the city with catapults for twelve days until the caliph came out to surrender; the city was massacred and plundered for weeks, and the books of the House of Wisdom were thrown into the Tigris."
+  "note": "The Mongols bombarded the city with catapults for twelve days until the caliph came out to surrender; the city was massacred and plundered for weeks, and the books of the House of Wisdom are said to have been thrown into the Tigris."
  },
  "battle:苦竹隘之战": {
   "old": "Battle of Kuzhu Pass",
@@ -1161,7 +1161,8 @@
  },
  "river:丽水": {
   "old": "Irrawaddy",
-  "mod": "Irrawaddy"
+  "mod": "Irrawaddy",
+  "note": "The lifeline of the kingdom of Pagan."
  },
  "river:伏尔塔瓦河": {
   "old": "Vltava",
@@ -1206,7 +1207,8 @@
  },
  "river:底格里斯河": {
   "old": "Tigris",
-  "mod": "Tigris"
+  "mod": "Tigris",
+  "note": "Baghdad and Mosul both stand on this river. When the Mongols sacked Baghdad in 1258, the books in the city's libraries are said to have been thrown into it."
  },
  "river:奥得河": {
   "old": "Oder",
@@ -1215,7 +1217,8 @@
  },
  "river:谦河": {
   "old": "Kem",
-  "mod": "Little Yenisei"
+  "mod": "upper Yenisei",
+  "note": "The homeland of the Yenisei Kyrgyz."
  },
  "river:怒江": {
   "old": "Nu River",
@@ -1232,7 +1235,8 @@
  },
  "river:郁水": {
   "old": "Yu River",
-  "mod": "Xun River"
+  "mod": "Xi River",
+  "note": "The main river of Lingnan, flowing past Wuzhou and Duanzhou (renamed Zhaoqing Fu in 1118) to Guangzhou."
  },
  "river:泸水": {
   "old": "Lu River",
@@ -1273,11 +1277,13 @@
  },
  "river:阿母河": {
   "old": "Amu Darya",
-  "mod": "Panj (upper Amu Darya)"
+  "mod": "Amu Darya",
+  "note": "Known in antiquity as the Oxus. It divided Transoxiana from Khorasan, and the Mongols' Amu Darya Branch Secretariat was named after it."
  },
  "river:尼罗河": {
   "old": "Nile",
-  "mod": "Nile (Rosetta branch)"
+  "mod": "Nile",
+  "note": "The lifeline of Egypt. The Zhufan zhi (Records of Foreign Peoples), in its entry on Wusili (Egypt), says that the river is \"very clear and sweet\" and that \"no one knows where it rises\"; it did not run low even in dry years, and the fields depended on it for irrigation."
  },
  "river:约旦河": {
   "old": "Jordan River",
@@ -1333,7 +1339,8 @@
  },
  "river:也儿的石河": {
   "old": "Irtysh",
-  "mod": "Irtysh"
+  "mod": "Irtysh",
+  "note": "The western edge of Naiman country; in 1208 Genghis Khan routed the remnants of the Naimans and Merkits here."
  },
  "river:德拉瓦河": {
   "old": "Drava",
@@ -1536,7 +1543,8 @@
  },
  "river:幼发拉底河": {
   "old": "Euphrates",
-  "mod": "Euphrates"
+  "mod": "Euphrates",
+  "note": "It rises in the Armenian Highlands and flows through Syria into Mesopotamia, serving as a route between those two lands; Raqqa stands on its north bank, and Edessa lies to its east."
  },
  "river:河": {
   "old": "Yellow River",

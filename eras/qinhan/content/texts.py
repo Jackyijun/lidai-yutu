@@ -112,12 +112,12 @@ TEXT = {
     "q205b": dict(era="汉二年九月", era_en="Han year 2, 9th month",
                   t="韩信破魏代", te="Han Xin conquers Wei and Dai", sh="破魏代", she="Wei & Dai",
                   d="汉王收散卒屯荥阳，萧何发关中兵补之，与楚相持于京、索之间。六月引水灌废丘，章邯自杀，关中尽为汉有，汉王都栎阳。八月韩信击西魏，"
-                    "陈船临晋，自夏阳以木罂缻渡军，袭安邑，九月虏魏豹，置河东、太原、上党郡；后九月破代兵，擒夏说于阏与。",
+                    "陈船临晋，自夏阳以木罂缻渡军，袭安邑，九月虏魏豹，得河东、上党；后九月破代兵，擒夏说于阏与。",
                   de="The king of Han gathered his scattered men at Xingyang, Xiao He sent reinforcements from Guanzhong, and the two sides faced each other "
                      "between Jing and Suo. In the 6th month the Han flooded Feiqiu and Zhang Han killed himself, leaving all Guanzhong to Han, whose king "
                      "ruled from Yueyang. In the 8th month Han Xin attacked Western Wei: he massed boats at Linjin but carried his army across at "
-                     "Xiayang on wooden jars, fell on Anyi and in the 9th month captured Wei Bao, making Hedong, Taiyuan and Shangdang commanderies; in the "
-                     "intercalary 9th month he broke the Dai army and captured Xia Yue at Yuyu."),
+                     "Xiayang on wooden jars, fell on Anyi and in the 9th month captured Wei Bao, gaining Hedong and Shangdang. In the intercalary 9th "
+                     "month he broke the Dai army and captured Xia Yue at Yuyu."),
     "q204": dict(era="汉三年", era_en="Han year 3",
                  t="井陉之战·荥阳之困", te="Jingxing · the plight of Xingyang", sh="井陉之战", she="Jingxing",
                  d="十月韩信、张耳以数万人东下井陉，背水为阵，拔赵帜立汉赤帜，破赵军二十万，斩陈余于泜水，擒赵歇；燕王臧荼闻风降汉。十二月九江王英布归汉，"

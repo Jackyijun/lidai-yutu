@@ -11,6 +11,7 @@
 """
 import json
 import sys
+import tomllib
 from collections import Counter
 from pathlib import Path
 
@@ -82,6 +83,15 @@ HM_184 = next(s for s in HM[0]["snaps"] if s["y"] == 184)
 
 
 # ================================================================ 归属点
+def zg_table():
+    """战国卷 era.toml 里按史书写定秦郡的点（sub.fixed、sub.extra）：{点名: (经, 纬, 秦郡)}；写几个郡的取第一个（前212 年都已设置）"""
+    c = tomllib.loads((C.REPO / "eras" / "zhanguo" / "era.toml").read_text(encoding="utf8"))["engine"]["sub"]
+    ll = {p["key"]: (p["lon"], p["lat"]) for p in legacy.bundle_of("zhanguo")["places"]}
+    out = {k: (*ll[k], J.qin_unit(e[1])) for e in c["fixed"] for k in e[0].split()}
+    out.update({e[0]: (e[1], e[2], J.qin_unit(e[3])) for e in c["extra"]})
+    return out
+
+
 def load_seeds():
     import importlib.util
     p = C.REPO / "eras" / "hanmosanguo" / "content" / "seeds.py"
@@ -115,6 +125,20 @@ def load_seeds():
         if any(abs(s["lon"] - lon) < .12 and abs(s["lat"] - lat) < .12 for s in out):
             continue
         out.append(dict(id=f"秦·{it['zhi']}", n=it["zhi"], t="r", lon=lon, lat=lat, mod="", note="", dj=None, qj=J.qin_unit(k)))
+    # 借战国卷的点画秦郡界（只参与分区，不显示、不进全局地点表）；两卷在同一处的点，秦郡须一致
+    zt = zg_table()
+    for k, (lon, lat, j) in zt.items():
+        for s in out:
+            q = SD.QO.get(s["id"]) or QJ.QJ.get(s["id"]) or s.get("qj")
+            if q and q != j and abs(s["lon"] - lon) < .05 and abs(s["lat"] - lat) < .05:
+                sys.exit(f"「{s['id']}」的秦郡（{q}）与战国卷 era.toml 里同一处的「{k}」（{j}）不一致，两卷要写成一样")
+    for k, end in SD.ZGP.items():
+        if k not in zt:
+            sys.exit(f"content/seeds.py 的 ZGP：战国卷 era.toml 的 sub.fixed、sub.extra 里没有「{k}」")
+        lon, lat, j = zt[k]
+        if any(s["id"] == f"秦·{k}" for s in out):
+            sys.exit(f"归属点重名：秦·{k}")
+        out.append(dict(id=f"秦·{k}", n=k, t="r", lon=lon, lat=lat, mod="", note="", dj=None, qj=j, a=[None, end]))
     unknown = [k for k in list(SD.TL) + list(SD.XO) + list(SD.DO) + list(SD.QO) + list(QJ.QJ) if k not in {s["id"] for s in out}]
     if unknown:
         sys.exit("沿革或 content/qinjun.py 里写了不存在的点：" + "、".join(unknown))
@@ -215,12 +239,17 @@ junction_text()
 def node_rows():
     rows = []
     for nd in ND.NODES:
+        bad = sorted((set(nd["ext"]) | set(nd["seat"].values())) - set(SI))
+        if bad:
+            sys.exit(f"content/nodes.py 的 {nd['label']} 节点：ext、seat 里写了不存在的点：{'、'.join(bad)}")
         own, pol, lab, labe, seat = [None] * len(SEEDS), {}, {}, {}, {}
         grp = {}                                   # 郡 → (单位, 政权)
         for u, p, members in nd["groups"]:
             for m in members:
                 grp[m] = (u, p)
         for i, s in enumerate(SEEDS):
+            if "a" in s and nd["t"] >= s["a"][1] * 12:      # 这个节点不参与分区的点
+                continue
             o = nd["ext"].get(s["id"], tl_at(s["tl"], nd["t"]))
             if o is None or o == "·":
                 continue
@@ -302,6 +331,8 @@ def main():
     for s in SEEDS:
         o = {k: s[k] for k in ("id", "n", "mod", "lon", "lat", "t")}
         if s.get("note"): o["note"] = s["note"]
+        if s.get("a"):                                 # 参与分区的年段；借来的点不进全局地点表
+            o.update(a=s["a"], **{"global": False})
         o["ne"] = s.get("ne") or EN.name(s["n"])
         o["mode"] = s.get("mode") or ""
         if s.get("notee"): o["notee"] = s["notee"]

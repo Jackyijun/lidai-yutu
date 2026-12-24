@@ -997,7 +997,7 @@
  },
  "jun:九江郡": {
   "mod": "Seat: Shouchun (Shou County, Anhui)",
-  "note": "Set up after the destruction of Chu.",
+  "note": "Set up after the destruction of Chu. On the map it takes in present-day Jiangxi, following the Tongdian; the Yuelu Academy Qin slips mention an \"acting governor of Lujiang\", and one view holds that Qin had a separate Lujiang Commandery in the Jiangxi area.",
   "old": "Jiujiang Commandery",
   "zhi": "Shouchun"
  },
@@ -1177,7 +1177,7 @@
  },
  "jun:苍梧郡": {
   "mod": "Seat: unknown; southern Hunan (seat unknown; placed near Chenzhou for now)",
-  "note": "A commandery name attested in the Liye and Yuelu Academy Qin slips, set up from \"new lands taken from Jing (Chu)\" and covering roughly southern Hunan; its seat is unknown, and both its position and its boundaries on the map are conjectural.",
+  "note": "A commandery name attested in the Liye and Yuelu Academy Qin slips, set up from \"new lands taken from Jing (Chu)\" and covering roughly southern Hunan; its seat is unknown, and both its position and its boundaries on the map are conjectural. One view identifies it with the Changsha Commandery of the histories, seated at Changsha.",
   "old": "Cangwu Commandery",
   "zhi": "unknown"
  },
@@ -1195,7 +1195,7 @@
  },
  "jun:衡山郡": {
   "mod": "Seat: Zhu (NW of Huanggang, Hubei)",
-  "note": "Attested in the Yuelu Academy Qin slips; generally thought to have been split off after unification.",
+  "note": "A Yuelu Academy Qin slip speaks of garrison service in \"Hengshan Commandery\"; from related slips Chen Songchang dates it to the 5th month of the 25th year of King Zheng of Qin (222 BC), so the commandery existed by then.",
   "old": "Hengshan Commandery",
   "zhi": "Zhu"
  },

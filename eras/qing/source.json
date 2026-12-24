@@ -3588,7 +3588,7 @@
 {"c":"river","sub":"river","old":"下通古斯卡河","mod":"下通古斯卡河","note":"","major":false,"i":20,"anc":[106.468,63.513],"e":{"old":"Lower Tunguska River","mod":"Lower Tunguska River"}},
 {"c":"river","sub":"river","old":"因迪吉尔卡河","mod":"因迪吉尔卡河","note":"","major":false,"i":21,"anc":[144.312,67.628],"e":{"old":"Indigirka River","mod":"Indigirka River"}},
 {"c":"river","sub":"river","old":"长江","mod":"长江","note":"","major":true,"i":22,"anc":[108.281,30.524],"e":{"old":"Yangtze River","mod":"Yangtze River"}},
-{"c":"river","sub":"river","old":"阿姆河","mod":"喷赤河（阿姆河上游）","note":"","major":false,"i":23,"anc":[62.547,39.862],"e":{"old":"Amu Darya","mod":"Panj (upper Amu Darya)"}},
+{"c":"river","sub":"river","old":"阿姆河","mod":"阿姆河","note":"","major":true,"i":23,"anc":[62.547,39.862],"e":{"old":"Amu Darya","mod":"Amu Darya"}},
 {"c":"river","sub":"river","old":"约旦河","mod":"约旦河","note":"","major":false,"i":24,"anc":[35.568,32.249],"e":{"old":"Jordan River","mod":"Jordan River"}},
 {"c":"river","sub":"river","old":"叶尔羌河","mod":"叶尔羌河","note":"","major":false,"i":25,"anc":[76.85,37.95],"e":{"old":"Yarkant River","mod":"Yarkant River"}},
 {"c":"river","sub":"river","old":"辽河","mod":"辽河","note":"","major":false,"i":26,"anc":[123.069,42.095],"e":{"old":"Liao River","mod":"Liao River"}},
