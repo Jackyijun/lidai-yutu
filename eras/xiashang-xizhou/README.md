@@ -33,10 +33,10 @@ https://jackyijun.github.io/lidai-yutu/xiashang-xizhou/
 
 ```bash
 python run.py xiashang-xizhou   # 本卷第 1 段 → 统一引擎重算疆域（engine.json）→ v1 数据 → docs/xiashang-xizhou/index.html
-python run.py --web             # 不重算，只由各卷的 source.json、engine.json 重建 v1 数据与新页面
+python run.py --web             # 不重算，只由各卷的 source.json、engine.json 重建 v1 数据与页面
 ```
 
-本目录的 `run.py` 是第 1 段：由 `content/` 的史料与 `geodata/` 的底图写出 **`source.json`**（节点归属、文字、条目与底图，不含疆域与配色，入库），单仓由它转成 v1 数据。疆域由统一疆域引擎（单仓 `core/engine/`）按各节点的归属推算，结果存在本目录的 `engine.json`（入库）；颜色由单仓 `global/palette.toml` 定；页面由单仓 `core/web/` 生成。
+本目录的 `run.py` 是第 1 段：由 `content/` 的史料与 `geodata/` 的底图写出 **`source.json`**（文字、条目与底图，不含归属点、疆域与配色，入库），单仓由它转成 v1 数据；归属点和各节点的归属，转 v1 时直接读 `content/seeds.txt`（连同史前、春秋两卷的）。疆域由统一疆域引擎（单仓 `core/engine/`）按各节点的归属推算，结果存在本目录的 `engine.json`（入库）；颜色由单仓 `global/palette.toml` 定；页面由单仓 `core/web/` 生成。
 
 本卷读两卷的东西：史前卷的归属点、文化与末节点（`eras/shiqian/content/seeds.txt`、`features.py`），春秋卷的归属点、列国、都城、山川与开篇节点（`eras/chunqiu/content/seeds.txt`、`features.py`）。单仓重建史前卷或春秋卷时，本卷第 1 段跟着重跑（`era.toml` 的 `[reads] rerun`）；改了这两卷的点或衔接节点，要连本卷一起重建（如 `python run.py chunqiu xiashang-xizhou`）。
 
@@ -59,7 +59,7 @@ python run.py --web             # 不重算，只由各卷的 source.json、engi
 eras/xiashang-xizhou/
 ├── run.py                 第 1 段构建入口：→ source.json
 ├── era.toml               卷的基本信息（卷次、首屏、统一引擎的设置与分段、衔接、所读的卷与点）与页面的文字、开关（[web]）
-├── source.json            ★ 第 1 段的产物（入库）：节点归属、文字、条目与底图，单仓的 v1 数据由它转出
+├── source.json            ★ 第 1 段的产物（入库）：文字、条目与底图，单仓的 v1 数据由它转出
 ├── engine.json            统一疆域引擎算出的各节点疆域（入库；单仓 python run.py xiashang-xizhou 时重算）
 ├── README.md · README.en.md   中文说明 · 英文说明
 ├── content/               ★ 史料内容（手写，主要改这里）
@@ -82,7 +82,7 @@ eras/xiashang-xizhou/
 └── build/                 中间产物（可随时删除）
 ```
 
-`src/` 由春秋卷、史前卷的同名文件改出，写法照春秋卷（点 → 单位 → 政权）；共主着色的政权一层是当时的共主（商或周）与自立的国。
+`src/` 的写法照春秋卷（点 → 单位 → 政权）；共主着色的政权一层是当时的共主（商或周）与自立的国。
 
 ---
 
@@ -91,7 +91,7 @@ eras/xiashang-xizhou/
 ```
 eras/shiqian/content/seeds.txt、features.py ──┐
 eras/chunqiu/content/seeds.txt、features.py ──┤
-content/seeds.txt、links.txt、features.py ───┼─► build.py ─► build/geo.json ─► assemble.py ─► source.json ─► 单仓 core/：统一引擎疆域、v1、新页面
+content/seeds.txt、links.txt、features.py ───┼─► build.py ─► build/geo.json ─► assemble.py ─► source.json ─► 单仓 core/：统一引擎疆域、v1、页面
 geodata/ (底图) ──────────────────────────────┘
 ```
 
@@ -103,7 +103,7 @@ geodata/ (底图) ────────────────────�
 4. **共主**：`features.py` 的 `OVERLORD`（夏无共主，约前1600 起商，约前1046 起周）进页面数据 `DATA.overlord`；`ALLEGIANCE` 记谁何年服属或自立及依据（没列的单位一律服属，部族、考古学文化与夏不算）。说明、顶栏计数（「N 国奉商」「N 国奉周」）与王畿注记都随共主换（`[web]` 的 `alleg_words`、`overlord_names`、`count_zhen` 的 `{o}`）。
 5. **推算范围**：`era.toml` 的 `[engine]` 写 `outer = "reach"`，分三段：夏（约前2070—前1600）可达代价 45（同史前卷），商（约前1600 起）38（王畿与方国画成都邑、据点周围的一片），西周（前1038 起，用春秋卷的点）130（同春秋卷的推算范围，外缘由不属任何一方的点定）；推算范围 97°—128.5°E、18°—44.5°N。
 6. **衔接**：约前2070 节点照史前卷末节点（归属、标题、概述），疆域照搬史前卷；前772 节点只用春秋卷的点，归属、标题、概述、别名、斜线、治所照春秋卷开篇节点，疆域以春秋卷为准（单仓 `global/junctions.toml`：两处都写 `exact`、逐单位比）。
-7. **条目**：都城有起止年（本卷 33 条，加春秋卷西周已有的都城，起年改约前1040，梁与淮水小国的都城到前772 才画）；战役、事件按年份归入节点，只显示本期；考古学文化圈（`ARCH`）是手绘的多边形，有起止年，只画虚线圈与名称。
+7. **条目**：都城有起止年（本卷 33 条，加春秋卷西周已有的都城，起年改约前1040，梁与淮水小国的都城到前772 才画）；战役、事件按年份归入节点，只显示本期（妇好墓、三星堆器物坑以后各期仍在，画空心三角）；考古学文化圈（`ARCH`）是手绘的多边形，有起止年，只画虚线圈与名称。
 8. **疆域、配色、页面**：统一引擎推算疆域；颜色在单仓 `global/palette.toml`（新单位的颜色由单仓 `tools/palette.py` 选）；页面模板在单仓 `core/web/`，本卷不同的文字与开关写在 `era.toml` 的 `[web]`（`approx_before`、`count_soft`、`alleg_words`、`overlord_names`、`arch_group` 等，见单仓 `core/web/README.md`）。
 
 ---
@@ -118,7 +118,7 @@ geodata/ (底图) ────────────────────�
 | 前772 节点 | 改春秋卷（本卷照它） | `python run.py chunqiu xiashang-xizhou` |
 | 加一个单位（方国、部族、文化） | `features.py` 的 `STATES` 加一条，必要时写 `STATE_KIND`、`ALLEGIANCE`；在 `seeds.txt` 里使用它的键；颜色用单仓 `python tools/palette.py --write` 选 | 单仓根目录 `python run.py xiashang-xizhou` |
 | 加一个时间节点 | `SNAPS` 加一行（年份、标题、概述），`SNAP_SHORT` 加短名，`SNAP_ERA` 加王名或年号 | 同上 |
-| 加都城、遗址、战役、事件、诸族、文化圈 | `features.py` 的 `CAPITALS`、`CITIES`、`BATTLES`、`CULTURE`、`PEOPLES`、`ARCH`；落点写进 `links.txt`；`era.toml` 的 `[layers]` 改条数 | 同上 |
+| 加都城、遗址、战役、事件、诸族、文化圈 | `features.py` 的 `CAPITALS`、`CITIES`、`BATTLES`、`CULTURE`、`PEOPLES`、`ARCH`；落点写进 `links.txt`；事件持续多年的在 `EVENT_END` 写止年，建成后一直在的再列进 `EVENT_LAST`；`era.toml` 的 `[layers]` 改条数 | 同上 |
 | 改颜色 | 单仓 `global/palette.toml`（按全局 ID，见 `global/polities.jsonl`） | 单仓根目录 `python run.py --web` |
 
 **新增或改动了任何中文**：同时补写或改写 `content/en/` 里的英文，否则严格构建会报缺译或过期，见第七节。照抄春秋卷、史前卷的单位与条目，中文相同的英文也照抄。
@@ -129,13 +129,13 @@ geodata/ (底图) ────────────────────�
 
 中文是源文本，英文按同样的键写在 `content/en/` 里：`items.json`（单位与条目：古名 `old`、今地 `mod`、按语 `note`、年代 `yt` 等）、`snaps.json`（时间节点的年号 `era`、标题 `t`、短名 `s`、概述 `d`）、`misc.json`（今省名、当年别名等）。`zh.lock.json` 记着每条英文写成时对应中文的指纹（sha1 前 10 位），中文改了而英文没改，构建就报“过期”。译名与写法的规矩见 `content/en/GLOSSARY.md`：姓作 surname，方国作「拼音 + fang」（Tufang、Guifang），商王名分写（Wu Ding），书名与篇名的写法；同音的人名、地名括注汉字以区别（Yu (盂) 与 Yu (邘)，King Yi (懿) 与 King Yi (夷)，Lu (卢)、Lu (六) 与鲁 Lu）。约前2070 节点的英文照史前卷，前772 节点照春秋卷。
 
-**改了中文之后**：`python tools/i18n.py status` 看缺译、过期；`python tools/i18n.py todo` 列出待译的中文；补好英文后 `python tools/i18n.py lock` 记下新的中文指纹；`python run.py --html` 重新汇编（严格模式）。`python tools/i18n.py table` 导出全部中英对照，便于审校。
+**改了中文之后**：`python tools/i18n.py status` 看缺译、过期；`python tools/i18n.py todo` 列出待译的中文；补好英文后 `python tools/i18n.py lock` 记下新的中文指纹；`python run.py --html` 重新汇编 `source.json`（严格模式），再在单仓根目录 `python run.py --web`。`python tools/i18n.py table` 导出全部中英对照，便于审校。
 
 ---
 
 ## 八、调参
 
-疆域的推算参数不在本卷：统一引擎的通用参数在单仓 `core/engine/config.toml`，本卷的外缘、可达代价与分段（`[[engine.pass]]`）、推算范围、简化容差写在 `era.toml` 的 `[engine]`；颜色在单仓 `global/palette.toml`。本卷 `src/config.py` 里有路径、底图来源与范围。汇编时有缺译或过期就报错停下（临时看图用 `python run.py --draft`）。
+疆域的推算参数不在本卷：统一引擎的通用参数在单仓 `core/engine/config.toml`，本卷的外缘、可达代价与分段（`[[engine.pass]]`）、推算范围、简化容差写在 `era.toml` 的 `[engine]`；颜色在单仓 `global/palette.toml`。本卷 `src/config.py` 里有路径、底图来源与范围。汇编时有缺译或过期就报错停下（临时看图，在单仓根目录 `python run.py xiashang-xizhou --draft`）。
 
 ---
 

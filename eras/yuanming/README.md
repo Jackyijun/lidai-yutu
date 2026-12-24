@@ -2,7 +2,7 @@
 
 [![中文](https://img.shields.io/badge/lang-%E4%B8%AD%E6%96%87-red.svg)](README.md) [![English](https://img.shields.io/badge/lang-English-blue.svg)](README.en.md)
 
-元一统至甲申之变（1279—1644）的交互历史地图，中英双语：35 个时间节点的政权与行省、布政司、都司、汗国疆域，866 处州府城邑的古今地名对照，西至东欧、埃及，东至日本，南至爪哇。另有 179 处都城、131 场战役、23 条行军路线、36 处关隘、105 项事件、8 段长城边墙、9 条运河、70 条山脉、近两百条河湖与周边诸族。
+元一统至甲申之变（1279—1644）的交互历史地图，中英双语：35 个时间节点的政权与行省、布政司、都司、汗国疆域，885 处州府城邑的古今地名对照，西至东欧、埃及，东至日本，南至爪哇。另有 179 处都城、131 场战役、23 条行军路线、36 处关隘、105 项事件、8 段长城边墙、9 条运河、70 条山脉、近两百条河湖与周边诸族。
 
 上接《宋辽夏金元形势图》（979—1279）：1279 年节点两卷共用，以宋元卷为准，本卷在宋元卷的推算范围内照搬它的疆域，归属点、各点的归属与标题、概述都照宋元卷（年号本卷写「至元十六年」，括注宋祥兴二年）。下接《清代形势图》（1644—1911）：1644 年节点两卷共用，以清卷为准，本卷在清卷的推算范围内照搬清卷的疆域；清卷各点 1644 年的归属与标题、概述照本卷。
 
@@ -33,7 +33,7 @@ https://jackyijun.github.io/lidai-yutu/yuanming/
 
 ```bash
 python run.py yuanming  # 本卷第 1 段 → 统一引擎重算疆域（engine.json）→ v1 数据 → docs/yuanming/index.html
-python run.py --web     # 不重算，只由各卷的 source.json、engine.json 重建 v1 数据与新页面
+python run.py --web     # 不重算，只由各卷的 source.json、engine.json 重建 v1 数据与页面
 ```
 
 本目录的 `run.py` 是第 1 段：由 `content/` 的史料与 `geodata/` 的底图写出 **`source.json`**（节点归属、文字、条目与底图，不含疆域与配色，入库），单仓由它转成 v1 数据。疆域由统一疆域引擎（单仓 `core/engine/`）按各节点的归属推算，结果存在本目录的 `engine.json`（入库）；颜色由单仓 `global/palette.toml` 定；页面由单仓 `core/web/` 生成。
@@ -69,7 +69,7 @@ eras/yuanming/
 │   │                      宋元卷的 949 个点直接读 eras/songyuan/content/seeds.txt，不另存（其中写 ~1004、~1227、~1236、~1279 的 131 个辅助点本卷不用）
 │   ├── names.txt          宋元卷的点 1280 年以后的改名（元代路名、明代府州卫名、朝鲜与越南的改名等）
 │   ├── snaps.txt          35 个时间节点：每个点在该年属哪个单位、哪个政权
-│   ├── units.py           222 个政权、行省、布政司、都司、汗国与部族的名称与介绍
+│   ├── units.py           228 个政权、行省、布政司、都司、汗国与部族的名称与介绍
 │   ├── items.py           都城、战役、关隘、事件、诸族
 │   ├── items_geo.py       山脉、水系、湖泽、运河、荒漠、海名、长城边墙、行军路线
 │   ├── falls.tsv          灭国表（年表与图例里划掉的政权）
@@ -95,7 +95,7 @@ eras/yuanming/
 ```
 eras/songyuan/content/seeds.txt ─┐
 eras/songyuan/source.json ───────┤
-content/ ────────────────────────┼─► build.py ─► build/geo.json + data.json ─► assemble.py ─► source.json ─► 单仓 core/：统一引擎疆域、v1、新页面
+content/ ────────────────────────┼─► build.py ─► build/geo.json + data.json ─► assemble.py ─► source.json ─► 单仓 core/：统一引擎疆域、v1、页面
 geodata/ ────────────────────────┘
 ```
 
@@ -123,13 +123,13 @@ geodata/ ───────────────────────�
 
 **新增时间节点**：在 `snaps.txt` 两个节点之间插入 `@年份 | 年号 | 标题 | 说明`（按月的写 `@年份.月`），写出这一年相对上一节点的变化，并在 `short.tsv` 加短标题。前端会自动多出一个刻度。
 
-**加战役、关隘、事件、都城**：在 `items.py` 照格式加一条元组。战役和事件会按年份自动归入对应节点；持续多年的事件在 `EVENT_END` 写上结束年份。
+**加战役、关隘、事件、都城**：在 `items.py` 照格式加一条元组。战役和事件会按年份自动归入对应节点；持续多年的事件在 `EVENT_END` 写上结束年份；建成后一直在的（如永宁寺碑、东林书院）除了在那里写止年，再列进 `EVENT_LAST`。
 
 **加行军路线**：在 `items_geo.ROUTES` 加一条，`pts` 每点写 `[经度, 纬度, 到达年, 地名]`。
 
 **加长城边墙**：在 `items_geo.WALLS` 加一条（名称、今地、线、说明、修筑年份）。
 
-**加政权、行省、都司、部族**：在 `units.py` 用 `S(...)`（政权）、`Z(...)` / `M(...)`（下属单位）、`T(...)`（部族）加一条，再在 `snaps.txt` 里使用它的键。
+**加政权、行省、都司、部族**：在 `units.py` 用 `S(...)`（政权）、`Z(...)` / `M(...)`（下属单位）、`T(...)`（部族）加一条，再在 `snaps.txt` 里使用它的键。新政权还没有颜色，构建会停下：在单仓根目录 `python tools/palette.py --write` 选色，再 `python run.py --web`。
 
 **改页面样式或交互**：页面模板在单仓 `core/web/`（各卷共用，各卷不同的文字与开关写在 `era.toml` 的 `[web]`），改后在单仓根目录 `python run.py --web`。
 
@@ -171,12 +171,12 @@ geodata/ ───────────────────────�
 
 `zh.lock.json` 记着每条英文写成时对应中文的指纹（sha1 前 10 位）。中文改了而英文没改，构建就报“过期”。译名与写法的规矩见 `content/en/GLOSSARY.md`（拼音、外国地名、农历月份、明代官制与关隘、战役胜负的写法等）。
 
-**改了中文之后**：
+**改了中文之后**，先在本目录跑一遍 `python run.py`，把新中文读进中间产物（英文还没补，它会停在最后的汇编，不要紧）。然后：
 
 1. `python tools/i18n.py status` 看有几条缺译、过期；
 2. `python tools/i18n.py todo` 列出这些条目的中文，到对应 JSON 里补写或改写英文；
 3. `python tools/i18n.py lock` 记下新的中文指纹；
-4. `python run.py --html` 重新拼装（严格模式，缺译会报错）。
+4. `python run.py --html` 重新汇编 `source.json`（严格模式，缺译会报错），再在单仓根目录 `python run.py --web`。
 
 `python tools/i18n.py table` 导出全部中英对照到 `build/i18n-review.tsv`，便于审校。
 
@@ -186,7 +186,7 @@ geodata/ ───────────────────────�
 
 疆域的推算参数不在本卷：统一引擎的通用参数在单仓 `core/engine/config.toml`，本卷的外缘、推算范围（宋元卷的范围南扩到 11°S）、简化容差写在 `era.toml` 的 `[engine]`，各点的可达倍数写在两卷 `seeds.txt` 里（`R=`）；颜色在单仓 `global/palette.toml`。
 
-本卷 `src/config.py` 里有路径、底图来源、底图范围 `BASE_EXTENT`、首屏节点 `FIRST`（默认 1424 年）。英文第 2 批已补齐，汇编时有缺译或过期就报错停下（临时看图用 `python run.py --draft`）。
+本卷 `src/config.py` 里有路径、底图来源、底图范围 `BASE_EXTENT`、首屏节点 `FIRST`（默认 1424 年）。英文有缺译或过期时，汇编会报错停下（临时看图，在单仓根目录 `python run.py yuanming --draft`）。
 
 ---
 

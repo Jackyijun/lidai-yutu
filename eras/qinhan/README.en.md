@@ -2,9 +2,7 @@
 
 [![中文](https://img.shields.io/badge/lang-%E4%B8%AD%E6%96%87-red.svg)](README.md) [![English](https://img.shields.io/badge/lang-English-blue.svg)](README.en.md)
 
-An interactive historical map from the Qin empire to the Yellow Turbans (212 BC–AD 184), in Chinese and English; Volume V of the Historical Atlas of China. It has 57 snapshots, 16 of them, covering the fall of Qin and the Chu–Han contention (209–202 BC), month by month. The first snapshot joins the last snapshot of the Warring States volume and the last joins the first snapshot of the Late Han and the Three Kingdoms volume, with identical territory and colors at both junctions. The allegiance of 163 commanderies and kingdoms (the Qin commanderies, the Western Han commanderies and kingdoms of AD 2, and those of the Eastern Han) is recorded at every snapshot, and the map can be colored by state or by commandery. There are also 77 states and tribal peoples, 22 capitals, 50 battles, 37 events, 30 passes and 16 peoples on the frontiers, and three layers: commandery boundaries, long walls and roads, and campaign routes (31, advancing snapshot by snapshot: the stretch covered by the current snapshot is drawn solid with arrows, earlier stretches dashed). In the commanderies view the Xiongnu are divided according to the *Shiji*, the *Han shu* and the *Hou Han shu* (the chanyu's own domain, the Wise Kings of the Left and Right, the Hunye and Xiutu kings and others). North of the Gobi the map marks Mount Langjuxu, Mount Guyan, the Hanhai (following the Lake Baikal view) and Mount Yanran (where the Yanran inscription was found in 2017), and places Zhao Xin's fort, whose site is disputed, approximately at the southern foot of the Khangai Mountains; the Honggou canal follows the same course as in the Warring States volume and is drawn above the imperial highway. The Mu Us sands are not drawn, since open drifting sand appeared there only in the later Tang. The view reaches west to eastern Parthia (55°E).
-
-This volume was compiled in the single repository in November 2026 (migration step 6), so it has no old repository or old address. It is also the first volume whose territory comes straight from the unified territory engine (`core/engine/`).
+An interactive historical map from the Qin empire to the Yellow Turbans (212 BC–AD 184), in Chinese and English; Volume V of the Historical Atlas of China. It has 57 snapshots, 16 of them, covering the fall of Qin and the Chu–Han contention (209–202 BC), month by month. The first snapshot joins the last snapshot of the Warring States volume and the last joins the first snapshot of the Late Han and the Three Kingdoms volume, with identical territory and colors at both junctions. The allegiance of 163 commanderies and kingdoms (the Qin commanderies, the Western Han commanderies and kingdoms of AD 2, and those of the Eastern Han) is recorded at every snapshot, and the map can be colored by state or by commandery. There are also 87 states and tribal peoples, 26 capitals, 50 battles, 37 events, 32 passes and 16 peoples on the frontiers, and three layers: commandery boundaries, long walls and roads, and campaign routes (31, advancing snapshot by snapshot: the stretch covered by the current snapshot is drawn solid with arrows, earlier stretches dashed). In the commanderies view the Xiongnu are divided according to the *Shiji*, the *Han shu* and the *Hou Han shu* (the chanyu's own domain, the Wise Kings of the Left and Right, the Hunye and Xiutu kings and others). North of the Gobi the map marks Mount Langjuxu, Mount Guyan, the Hanhai (following the Lake Baikal view) and Mount Yanran (where the Yanran inscription was found in 2017), and places Zhao Xin's fort, whose site is disputed, approximately at the southern foot of the Khangai Mountains; the Honggou canal follows the same course as in the Warring States volume and is drawn above the imperial highway. The Mu Us sands are not drawn, since open drifting sand appeared there only in the later Tang. The view reaches west to eastern Parthia (55°E).
 
 ---
 
@@ -20,14 +18,14 @@ From the repository root:
 
 ```bash
 python run.py qinhan        # full build (see below)
-python run.py --web         # no territory computation: rebuild the global tables, v1 data and new pages from each volume's source.json and engine.json
+python run.py --web         # no territory computation: rebuild the global tables, v1 data and pages from each volume's source.json and engine.json
 ```
 
-The territory comes from the unified engine and, since batch 0 of the Yuan–Ming and Qing work (November 2026), is handled as in the other eight volumes (before that, this volume was built in two passes and its source.json held the territory):
+The territory comes from the unified engine (`core/engine/`), as in the other volumes:
 
 1. `eras/qinhan/src/build.py` turns the source material into ownership data, text and entries, and `src/assemble.py` assembles them into `source.json` (no territory; tracked);
 2. this is converted to a v1 bundle, and `core/engine/build.py qinhan` computes the commanderies' territory at every snapshot; the result is copied to `eras/qinhan/engine.json` (tracked);
-3. when the repository generates the v1 data (`core/v1/engine_geom.py`), the territory is merged in: the junction snapshots at either end copy their territory from the neighboring volumes (see "Computation and junctions" below), and the commandery boundaries and names (`zb` and `zl` in the v1 snapshot's `ext`) are derived from the commanderies as finally drawn (`unit_lines` and `unit_label_min` under `[engine]` in `era.toml`); then the new page is made.
+3. when the repository generates the v1 data (`core/v1/engine_geom.py`), the territory is merged in: the junction snapshots at either end copy their territory from the neighboring volumes (see "Computation and junctions" below), and the commandery boundaries and names (`zb` and `zl` in the v1 snapshot's `ext`) are derived from the commanderies as finally drawn (`unit_lines` and `unit_label_min` under `[engine]` in `era.toml`); then the page is made.
 
 When working inside this folder only:
 
@@ -60,7 +58,7 @@ Each point has an ownership history `TL`: `[(year, owner)]`, where the owner is 
 
 | System | Snapshots | Commandery of a point |
 | --- | --- | --- |
-| Q Qin commanderies | 212–180 BC | frozen in `content/qinjun.py` (originally decided from the Qin commandery boundaries in the last snapshot of the Warring States volume's old build; `QO` can override) |
+| Q Qin commanderies | 212–180 BC | listed in `content/qinjun.py` (frozen, so it does not follow the Warring States volume; `QO` can override) |
 | X Western Han units | 164 BC–AD 23 | converted from the Eastern Han unit by `jun.XH_OF_DH` (`XO` can override, also by period) |
 | D Eastern Han units | AD 25–184 | the unit recorded in the Late Han volume (`DO` can override, also by period; a point with periods also needs its own `XO`) |
 
@@ -73,34 +71,35 @@ Each snapshot gives the commandery system `sys`, the central dynasty `cent`, the
 ### Computation and junctions
 
 - The unified engine computes each unit's territory from the ownership points on the world-wide grid (outer edge by reach cost, `[engine]` in `era.toml`; each point's reach multiplier `R=` is set in `content/seeds.py`, and the engine reads the resulting `RM` table there directly).
-- The 212 BC snapshot copies the last snapshot of the Warring States volume: the outlines of Qin and Wey and the boundaries of the 51 Qin commanderies, and the text as well. The outlines and commandery boundaries come from `eras/zhanguo/engine.json` (where the engine subdivides Qin by commandery seat), matching the new Warring States page. There Qin is a single unit and here it is split into commanderies, so when the v1 data is generated Qin's outline is copied and its interior takes the Warring States volume's subdivisions, each matched one-to-one to the Qin commandery that holds the majority of this volume's ownership points inside it (`split_block` in `core/v1/engine_geom.py`). The old build drew Qin's territory out over the sea, so Taiwan, Hainan and Jeju used to be cut out; the engine's outer edge follows the coast, so nothing is cut out anymore. Which Qin commandery each place belongs to (the Q system) used to be decided by the commandery boundaries drawn by the Warring States volume's old build. Since the third batch of the architecture cleanup (20 November 2026), the result has been frozen in `content/qinjun.py` (a place not listed there still takes the commandery of the nearest place that has one), and the colors of all commanderies and kingdoms are now set in `global/palette.toml`. Neither changes when the Warring States territory changes. When the Warring States territory is recomputed, this volume need not be rebuilt; `python run.py --web` at the repository root is enough.
-- The AD 184 snapshot copies the first snapshot of the Late Han volume: within that volume's computed area its states are copied from `eras/hanmosanguo/engine.json`, matching the new Late Han page. There Han is a single unit and here it has more than a hundred commanderies, so Han's outline is copied and the commanderies computed by this volume's engine are clipped to it, with any remaining gaps given to the commandery that shares the longest border with each (`split_block`). Outside the Late Han volume's computed area (72°–136°E, 14°–55°N) this volume's own territory is drawn, except for pieces that do not join the copied part (`trim = true` on this junction in `global/junctions.toml`: for example the stretches of Rinan beyond 14°N and of the Xianbei beyond 55°N). Both junctions set `split = true` (copy the outline, subdivide the interior).
+- The 212 BC snapshot copies the last snapshot of the Warring States volume: the outlines of Qin and Wey and the boundaries of the 51 Qin commanderies, and the text as well. The outlines and commandery boundaries come from `eras/zhanguo/engine.json` (where the engine subdivides Qin by commandery seat), matching the Warring States page. There Qin is a single unit and here it is split into commanderies, so when the v1 data is generated Qin's outline is copied and its interior takes the Warring States volume's subdivisions, each matched one-to-one to the Qin commandery that holds the majority of this volume's ownership points inside it (`split_block` in `core/v1/engine_geom.py`). Which Qin commandery each place belongs to (the Q system) is listed in `content/qinjun.py`; a place not listed there takes the commandery of the nearest place that has one. The colors of all commanderies and kingdoms are set in `global/palette.toml`. Neither the assignments nor the colors change when the Warring States territory does. When the Warring States territory is recomputed, this volume need not be rebuilt; `python run.py --web` at the repository root is enough.
+- The AD 184 snapshot copies the first snapshot of the Late Han volume: within that volume's computed area its states are copied from `eras/hanmosanguo/engine.json`, matching the Late Han page. There Han is a single unit and here it is divided into nearly a hundred commanderies and kingdoms, so Han's outline is copied and the commanderies computed by this volume's engine are clipped to it, with any remaining gaps given to the commandery that shares the longest border with each (`split_block`). Outside the Late Han volume's computed area (72°–136°E, 14°–55°N) this volume's own territory is drawn, except for pieces that do not join the copied part (`trim = true` on this junction in `global/junctions.toml`: for example the stretches of Rinan beyond 14°N and of the Xianbei beyond 55°N). Both junctions set `split = true` (copy the outline, subdivide the interior).
 - Both junctions are applied when the v1 data is generated, following `global/junctions.toml`, as in the other volumes, so after a neighboring volume's territory is recomputed, `python run.py --web` at the repository root is enough; this volume's own territory is recomputed only when its ownership data changes.
-- The allegiances shown on the page at the 212 BC and AD 184 snapshots are aligned with the copied territory when the monorepo generates the v1 data (fourth batch of the architecture cleanup; `align_own` in `core/v1/engine_geom.py`): each point belongs to the commandery, kingdom or state drawn around it. So in 212 BC more than twenty points shown on the page fall outside the Qin commanderies set in `content/qinjun.py`, and in AD 184 Guangping and Xiangguo belong to the Yellow Turbans. This volume's own allegiances are unchanged, and the engine still computes from them.
-- Colors: all colors are set in the repository's `global/palette.toml` (by global polity ID; states shared with the Warring States and Late Han volumes have the same colors there). Formerly, states shared with those volumes took their colors from them (written `zg:` / `hm:` in `units.py`) and the rest were taken from a palette by adjacency; that was retired with the old build in the third batch of the architecture cleanup (November 2026).
+- The allegiances shown on the page at the 212 BC and AD 184 snapshots are aligned with the copied territory when the repository generates the v1 data (`align_own` in `core/v1/engine_geom.py`): each point belongs to the commandery, kingdom or state drawn around it. So in 212 BC more than twenty points shown on the page belong to a different Qin commandery from the one set in `content/qinjun.py`, and in AD 184 Guangping, Julu and Xiangguo belong to the Yellow Turbans. This volume's own allegiances are unchanged, and the engine still computes from them.
+- Colors: all colors are set in the repository's `global/palette.toml` (by global polity ID; states shared with the Warring States and Late Han volumes have the same colors there).
 
 ## 5. Layout
 
 ```
 eras/qinhan/
-├── run.py                 stage-1 build entry point (one pass): → source.json
+├── run.py                 stage-1 build entry point: → source.json
 ├── era.toml               basic facts (volume number, opening snapshot, coloring, engine settings, junctions)
 ├── source.json            ★ the stage-1 output (tracked, no territory), from which the repository's v1 data is converted
 ├── engine.json            the territory computed by the unified engine (tracked; recomputed by python run.py qinhan)
 ├── content/
 │   ├── seeds.py           ownership points and their histories
 │   ├── jun.py             Qin commandery names, the 103 Western Han units, Eastern → Western Han conversion, English names of units
-│   ├── qinjun.py          which Qin commandery each place belongs to (frozen; originally decided from the commandery boundaries of the Warring States volume's old build)
+│   ├── qinjun.py          which Qin commandery each place belongs to (frozen)
 │   ├── nodes.py           snapshots of Qin, Chu–Han and early Han (Q system), and t_of
 │   ├── nodes_later.py     snapshots of Western Han, Xin and Eastern Han (X / D systems), and KINGDOMS
 │   ├── texts.py, texts2.py  snapshot titles, reign years and summaries (Chinese and English)
 │   ├── units.py           notes on states and peoples (Chinese and English)
 │   ├── items.py, items_data.py  capitals, battles, events, peoples, passes, long walls, roads, campaign routes
+│   ├── falls.tsv          falls of states: year, the fallen state (its name on the map), what happened, and English; the same format in every volume (see the section 灭国表 in core/web/README.md, in Chinese)
 │   └── en_names.py, en_names_data.py  English for place and commandery names (generated by tools/en_names.py, then edited by hand)
 ├── src/
 │   ├── config.py          paths and constants (extent, Taichu, opening snapshot)
 │   ├── basemap.py         base map: rivers, lakes and physical entries of the Late Han volume within its extent, Natural Earth outside it
-│   ├── build.py           source → GEO / DATA in the old format (build/geo.json, data.json)
+│   ├── build.py           source → GEO / DATA (build/geo.json, data.json)
 │   └── assemble.py        assembles source.json
 ├── geodata/base.json      base map (generated by src/basemap.py, tracked)
 └── tools/en_names.py      generates content/en_names_data.py
@@ -113,7 +112,7 @@ eras/qinhan/
 | who held a point in a given year | `TL` in `content/seeds.py` | `python run.py qinhan` at the root |
 | the kingdoms or warlords in a snapshot | `groups`, `ext`, `KINGDOMS` in `content/nodes*.py` | the same |
 | snapshot titles and summaries | `content/texts*.py` (Chinese and English together) | `python run.py` here, `python run.py --web` at the root |
-| capitals, battles, events and other entries | `content/items_data.py` (Chinese and English together) | the same |
+| capitals, battles, events and other entries | `content/items_data.py` (Chinese and English together); an event lasting several years gets its end year in `EVENT_END`, and anything that lasted once built is also listed in `EVENT_LAST` | the same |
 | notes on states | `content/units.py` | the same |
 | colors | the repository's `global/palette.toml` (by global polity ID) | `python run.py --web` at the root |
 | English place names | the hand-edited block at the end of `content/en_names_data.py` | the same |

@@ -15,7 +15,7 @@
 - 时间轴：点刻度跳转，左侧 ▶ 播放，下方 1× / 2× 切换倍速；键盘 ← → 逐节点。节点为约前3500、3300、3000、2700、2500、2300、2200、2070，年份一律加「约」，刻度用点线圆点表示约年。
 - 着色：只有一种（按考古学文化），不出切换按钮。文化画法照部族：淡填色、虚线边，不描粗边；顶栏写「约前2300 年 · 15 种文化 · 视野内 15 处」。
 - 视野：顶栏下拉框有全域、中原、海岱、江汉、太湖、北方、甘青、成都平原；打开时停在约前2300（陶寺石峁·双城并峙）的全域视野。
-- 图层：都邑性遗址（良渚、石峁、陶寺、石家河等，当都城画）、重要遗址、事件（城址始建、水利一类，只显示本期）、传说地望（涿鹿、有熊、姜水、帝丘、亳、平阳、蒲坂、涂山、三苗，紫色星形记号，只在约前2500 年起、即狭义龙山时代的节点出现，与遗址的对应都标「一说」）、旧石器遗址（元谋、周口店等，不随节点变化；索引里组名下注明旧石器时代的年代）、山脉、水系、今省界。
+- 图层：都邑性遗址（良渚、石峁、陶寺、石家河等，当都城画）、重要遗址、事件（城址始建、水利一类，只显示本期；良渚水坝、陶寺观象台建成后一直在，以后各期画空心三角）、传说地望（涿鹿、有熊、姜水、帝丘、亳、平阳、蒲坂、涂山、三苗，紫色星形记号，只在约前2500 年起、即狭义龙山时代的节点出现，与遗址的对应都标「一说」）、旧石器遗址（元谋、周口店等，不随节点变化；索引里组名下注明旧石器时代的年代）、山脉、水系、今省界。
 - 年表：旧石器至青铜时代各考古时代的大致年代（旧石器、新石器各分三期，中石器标「有争议」，铜石并用标「一说」）与「三皇五帝」一条，按年代排进事件与节点之间；早于地图的条目点了不跳，青铜时代一条链到夏商西周卷。
 - 语言：地图右上角「中 | EN」切换，选择会记在浏览器里；网址末尾加 `#en` 直接打开英文版。
 
@@ -33,10 +33,10 @@ https://jackyijun.github.io/lidai-yutu/shiqian/
 
 ```bash
 python run.py shiqian   # 本卷第 1 段 → 统一引擎重算疆域（engine.json）→ v1 数据 → docs/shiqian/index.html
-python run.py --web     # 不重算，只由各卷的 source.json、engine.json 重建 v1 数据与新页面
+python run.py --web     # 不重算，只由各卷的 source.json、engine.json 重建 v1 数据与页面
 ```
 
-本目录的 `run.py` 是第 1 段：由 `content/` 的史料与 `geodata/` 的底图写出 **`source.json`**（节点归属、文字、条目与底图，不含疆域与配色，入库），单仓由它转成 v1 数据。疆域由统一疆域引擎（单仓 `core/engine/`）按各节点的归属推算，结果存在本目录的 `engine.json`（入库）；颜色由单仓 `global/palette.toml` 定；页面由单仓 `core/web/` 生成。
+本目录的 `run.py` 是第 1 段：由 `content/` 的史料与 `geodata/` 的底图写出 **`source.json`**（文字、条目与底图，不含归属点、疆域与配色，入库），单仓由它转成 v1 数据；归属点和各节点的归属，转 v1 时直接读 `content/seeds.txt`。疆域由统一疆域引擎（单仓 `core/engine/`）按各节点的归属推算，结果存在本目录的 `engine.json`（入库）；颜色由单仓 `global/palette.toml` 定；页面由单仓 `core/web/` 生成。
 
 本卷读春秋卷的山脉、河流（`eras/chunqiu/content/features.py`），所以春秋卷改了山川要重建本卷；夏商西周卷读本卷的 `content/seeds.txt`，单仓重建本卷时它的第 1 段跟着重跑（夏商西周卷 `era.toml` 的 `[reads] rerun`），改了本卷约前2070 的归属，要连夏商西周卷一起重建（`python run.py shiqian xiashang-xizhou`）。
 
@@ -59,7 +59,7 @@ python run.py --web     # 不重算，只由各卷的 source.json、engine.json 
 eras/shiqian/
 ├── run.py                 第 1 段构建入口：→ source.json
 ├── era.toml               卷的基本信息（卷次、首屏、统一引擎的设置、衔接、所读的卷）与页面的文字、开关（[web]）
-├── source.json            ★ 第 1 段的产物（入库）：节点归属、文字、条目与底图，单仓的 v1 数据由它转出
+├── source.json            ★ 第 1 段的产物（入库）：文字、条目与底图，单仓的 v1 数据由它转出
 ├── engine.json            统一疆域引擎算出的各节点文化分布（入库；单仓 python run.py shiqian 时重算）
 ├── README.md · README.en.md   中文说明 · 英文说明
 ├── content/               ★ 史料内容（手写，主要改这里）
@@ -81,7 +81,7 @@ eras/shiqian/
 └── build/                 中间产物（可随时删除）
 ```
 
-`src/` 由春秋卷的同名文件改出，写法照春秋卷（点 → 单位 → 政权）：单位是考古学文化（单位种类 `culture`），政权一层就是文化本身。
+`src/` 的写法照春秋卷（点 → 单位 → 政权）：单位是考古学文化（单位种类 `culture`），政权一层就是文化本身。
 
 ---
 
@@ -90,7 +90,7 @@ eras/shiqian/
 ```
 content/seeds.txt ──┐
 content/links.txt ──┤
-content/features.py ┼─► build.py ─► build/geo.json ─► assemble.py ─► source.json ─► 单仓 core/：统一引擎疆域、v1、新页面
+content/features.py ┼─► build.py ─► build/geo.json ─► assemble.py ─► source.json ─► 单仓 core/：统一引擎疆域、v1、页面
 eras/chunqiu/content/features.py（山川）┤
 geodata/ (底图) ────┘
 ```
@@ -114,7 +114,7 @@ geodata/ (底图) ────┘
 | 加一个遗址或区域辅助点 | `seeds.txt` 加一行；要在图上标出的，在 `features.py` 的 `CITIES` 或 `CAPITALS` 加一条，并在 `links.txt` 写它落在哪个归属点 | 同上 |
 | 加一种文化 | `features.py` 的 `STATES` 加一条（键、名称、年代、简介），在 `seeds.txt` 里使用它的键；颜色用单仓 `python tools/palette.py --write` 选 | 同上 |
 | 加一个时间节点 | `SNAPS` 加一行（年份、标题、概述），`SNAP_SHORT` 加短名 | 单仓根目录 `python run.py shiqian` |
-| 加事件、传说地望、旧石器遗址 | `features.py` 的 `CULTURE`、`PEOPLES`、`PASSES` | 同上 |
+| 加事件、传说地望、旧石器遗址 | `features.py` 的 `CULTURE`、`PEOPLES`、`PASSES`；事件持续多年的在 `EVENT_END` 写止年，建成后一直在的再列进 `EVENT_LAST` | 同上 |
 | 改颜色 | 单仓 `global/palette.toml`（按全局 ID，见 `global/polities.jsonl`） | 单仓根目录 `python run.py --web` |
 
 **新增或改动了任何中文**：同时补写或改写 `content/en/` 里的英文，否则严格构建会报缺译或过期，见第七节。
@@ -125,13 +125,13 @@ geodata/ (底图) ────┘
 
 中文是源文本，英文按同样的键写在 `content/en/` 里：`items.json`（条目与文化：古名 `old`、今地 `mod`、按语 `note`、年代 `yt` 等）、`snaps.json`（时间节点的标题 `t`、短名 `s`、概述 `d`）、`misc.json`（今省名等）。`zh.lock.json` 记着每条英文写成时对应中文的指纹（sha1 前 10 位），中文改了而英文没改，构建就报“过期”。译名与写法的规矩见 `content/en/GLOSSARY.md`（文化作「拼音 + culture」，遗址名照拼音连写，古国时代 the age of early states 等）。与春秋卷共用的山川英文照全局统一的写法。
 
-**改了中文之后**：`python tools/i18n.py status` 看缺译、过期；`python tools/i18n.py todo` 列出待译的中文；补好英文后 `python tools/i18n.py lock` 记下新的中文指纹；`python run.py --html` 重新汇编（严格模式）。`python tools/i18n.py table` 导出全部中英对照，便于审校。
+**改了中文之后**：`python tools/i18n.py status` 看缺译、过期；`python tools/i18n.py todo` 列出待译的中文；补好英文后 `python tools/i18n.py lock` 记下新的中文指纹；`python run.py --html` 重新汇编 `source.json`（严格模式），再在单仓根目录 `python run.py --web`。`python tools/i18n.py table` 导出全部中英对照，便于审校。
 
 ---
 
 ## 八、调参
 
-疆域的推算参数不在本卷：统一引擎的通用参数在单仓 `core/engine/config.toml`，本卷的外缘、可达代价、推算范围、简化容差写在 `era.toml` 的 `[engine]`；颜色在单仓 `global/palette.toml`。本卷 `src/config.py` 里有路径、底图来源与范围。汇编时有缺译或过期就报错停下（临时看图用 `python run.py --draft`）。
+疆域的推算参数不在本卷：统一引擎的通用参数在单仓 `core/engine/config.toml`，本卷的外缘、可达代价、推算范围、简化容差写在 `era.toml` 的 `[engine]`；颜色在单仓 `global/palette.toml`。本卷 `src/config.py` 里有路径、底图来源与范围。汇编时有缺译或过期就报错停下（临时看图，在单仓根目录 `python run.py shiqian --draft`）。
 
 ---
 
