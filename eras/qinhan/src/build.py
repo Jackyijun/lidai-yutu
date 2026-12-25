@@ -133,11 +133,12 @@ def load_seeds():
         o = dict(id=s["id"], n=s["n"], t=s["t"], lon=s["lon"], lat=s["lat"], mod=s["mod"], note="", dj=None)
         if s.get("ne"): o["ne"] = s["ne"]
         if s.get("mode"): o["mode"] = s["mode"]
+        if s.get("loc"): o["loc"] = True
         out.append(o)
     # 秦郡治所（只参与分区）
     for k, it in ZG_JUN.items():
         lon, lat = QIN_SEAT_LL.get(it["zhi"], (float(it["lon"]), float(it["lat"])))
-        if any(abs(s["lon"] - lon) < .12 and abs(s["lat"] - lat) < .12 for s in out):
+        if any(abs(s["lon"] - lon) < .12 and abs(s["lat"] - lat) < .12 for s in out if not s["id"].startswith("汉·")):      # 两汉的县点前164 年起才参与
             continue
         out.append(dict(id=f"秦·{it['zhi']}", n=it["zhi"], t="r", lon=lon, lat=lat, mod="", note="", dj=None, qj=J.qin_unit(k)))
     # 借战国卷的点画秦郡界（只参与分区，不显示、不进全局地点表）；两卷在同一处的点，秦郡须一致
@@ -168,11 +169,11 @@ def load_seeds():
     if badq:
         sys.exit("content/qinjun.py 里写了不存在的秦郡：" + "、".join(badq))
     # 两汉郡国名写错，那个点会自成一个单位；年份次序写乱，会取错郡国
-    for tab, val, ok in (("XO", SD.XO, set(J.XIHAN) | set(J.XIHAN_EXTRA)), ("DO", SD.DO, {s["dj"] for s in out if s["dj"]})):
+    for tab, val, ok in (("XO", SD.XO, set(J.XIHAN) | set(J.XIHAN_EXTRA)), ("DO", SD.DO, {s["dj"] for s in out if s["dj"]} | set(J.DONGHAN_EXTRA))):
         for k, v in val.items():
             v = v if isinstance(v, list) else [(INF, v)]
             if any(j not in ok for _, j in v) or [y for y, _ in v] != sorted({y for y, _ in v}):
-                sys.exit(f"content/seeds.py 的 {tab}：「{k}」的郡国名写错，或年份没有由早到晚：{v}")
+                sys.exit(f"content/seeds.py 的 {tab}（「汉·」开头的写在 content/hanxian.tsv）：「{k}」的郡国名写错，或年份没有由早到晚：{v}")
     for s in out:
         s["tl"] = SD.TL.get(s["id"], [(INF, "@")])
         if s["id"] in SD.DO:
@@ -233,6 +234,9 @@ def jun_note(k):
     if k in {J.qin_unit(q) for q in ZG_JUN}:
         it = next(it for q, it in ZG_JUN.items() if J.qin_unit(q) == k)
         return it["note"] + ("" if it["note"].endswith("。") else "。") + f"治{it['zhi']}。", (it.get("enote") or "") + f" Seat at {it.get('ezhi', '')}."
+    if k in J.DONGHAN_EXTRA:
+        seat, se = J.DONGHAN_EXTRA[k]
+        return f"治{seat}。", f"Seat at {se}."
     if k in DH_SEAT:                      # 汉末卷的点名就是郡国名的，治所按《续汉书·郡国志》补
         seat, se = DH_SEAT[k]
         return (f"治{seat}。", f"Seat at {se}.") if seat else ("", "")
@@ -368,7 +372,7 @@ def main():
         if s.get("note"): o["note"] = s["note"]
         if s.get("a"):                                 # 参与分区的年段
             o["a"] = s["a"]
-        if s.get("loc"):                               # 只为分区补的点（借战国卷的、汉末卷写 loc 的）不进全局地点表
+        if s.get("loc"):                               # 只为分区补的点（借战国卷的、汉末卷写 loc 的、本卷的县点）不进全局地点表
             o["global"] = False
         o["ne"] = s.get("ne") or EN.name(s["n"])
         o["mode"] = s.get("mode") or ""

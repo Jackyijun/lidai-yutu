@@ -2359,7 +2359,7 @@
 {"id":"新乡","n":"新乡","names":["新乡"],"mod":"河南新乡","lon":113.88,"lat":35.3,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:新乡","qing:新乡"],"en":"Xinxiang"}
 {"id":"娘子关","n":"娘子关","names":["娘子关"],"mod":"山西平定娘子关","lon":113.88,"lat":37.95,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:i:861","qing:i:514"],"en":"Niangzi Pass","sites":[{"lon":113.86,"lat":37.97,"eras":["minguo-xinzhongguo"]},{"lon":113.88,"lat":37.95,"eras":["qing"]}]}
 {"id":"许家窑","n":"许家窑","names":["许家窑"],"mod":"山西阳高","lon":113.9,"lat":40.1,"eras":["shiqian"],"refs":["shiqian:i:49"],"en":"Xujiayao"}
-{"id":"且如","n":"且如","names":["且如"],"mod":"","lon":113.9,"lat":41.05,"eras":["qinhan"],"refs":["qinhan:且如"],"en":"Qieru"}
+{"id":"且如","n":"且如","names":["且如"],"mod":"","lon":113.9,"lat":41.05,"eras":["qinhan"],"refs":["qinhan:且如"],"en":"Juru"}
 {"id":"宝安","n":"新安","names":["宝安","新安"],"mod":"广东深圳南头","lon":113.92,"lat":22.55,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:宝安","qing:宝安"],"en":"Xin'an","en_variants":["Bao'an","Xin'an"]}
 {"id":"嘉鱼","n":"嘉鱼","names":["嘉鱼"],"mod":"湖北嘉鱼","lon":113.92,"lat":29.98,"eras":["suitang","tangsong"],"refs":["suitang:嘉鱼","tangsong:嘉鱼"]}
 {"id":"平型关","n":"平型关","names":["平型关"],"mod":"山西繁峙、灵丘交界平型关","lon":113.93,"lat":39.31,"eras":["minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:i:862"],"en":"Pingxing Pass"}

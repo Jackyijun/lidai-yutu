@@ -30,6 +30,8 @@ def py(s):
 def name(n):
     if n in NAMES:
         return NAMES[n]
+    if len(n) == 2 and n.endswith("县"):
+        return py(n[0]) + " County"
     if n.endswith(("郡", "国", "尹", "属国")) or n in ("左冯翊", "右扶风", "内史"):
         return en_unit(n, py)
     return py(n)

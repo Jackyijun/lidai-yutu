@@ -73,8 +73,8 @@ _P = [
      "Zhang Bu", "Zhang Bu of Langya held twelve commanderies of Qi and was made king of Qi by Liu Yong; Geng Yan broke him at Linzi in AD 29 and he surrendered."),
     ("董宪", "董宪", "state", "董宪据东海郯县，受刘永封为海西王；30 年败死。",
      "Dong Xian", "Dong Xian held Tan in Donghai and was made king of Haixi by Liu Yong; he was defeated and killed in AD 30."),
-    ("彭宠", "彭宠", "state", "渔阳太守彭宠 26 年反于渔阳，27 年自立为燕王；29 年为奴所杀。",
-     "Peng Chong", "Peng Chong, governor of Yuyang, rebelled in AD 26 and made himself king of Yan in 27; he was murdered by his slaves in 29."),
+    ("彭宠", "彭宠", "state", "渔阳太守彭宠 26 年反于渔阳，27 年攻下蓟城，自立为燕王，涿郡太守张丰也起兵同他联合，次年败死；29 年彭宠为奴所杀。",
+     "Peng Chong", "Peng Chong, Administrator of Yuyang, rebelled in AD 26, took the city of Ji in 27 and made himself king of Yan. Zhang Feng, Administrator of Zhuo Commandery, rose in alliance with him but was defeated and killed the next year; Peng Chong was murdered by his slaves in 29."),
     ("秦丰", "秦丰", "state", "秦丰据南郡黎丘，自号楚黎王；29 年降，被杀。",
      "Qin Feng", "Qin Feng held Liqiu in Nan Commandery as King of Chu-Li; he surrendered and was executed in AD 29."),
     ("李宪", "李宪", "state", "庐江李宪据舒称淮南王，后称帝；30 年败死。",
@@ -204,9 +204,11 @@ KINGDOM_NOTE = {
     "梁国": ("彭越为梁王，都定陶；前196 年被诛，改封刘恢。文帝子梁孝王刘武领四十余城，七国之乱中坚守睢阳；前144 年分梁为五国。", "Peng Yue was king of Liang at Dingtao until executed in 196 BC; Liu Hui replaced him. Liu Wu, Emperor Wen's son, held over forty towns as King Xiao of Liang and held Suiyang during the Rebellion of the Seven States; in 144 BC Liang was split into five."),
     "淮南国": ("英布为淮南王，前196 年反，次年兵败被杀，改封刘长；刘长前174 年谋反废死。前164 年三分淮南，刘安为淮南王，前122 年谋反国除。", "Ying Bu was king of Huainan until his revolt in 196 BC (he was killed the following year), then Liu Chang, who was deposed for plotting in 174 BC. In 164 BC Huainan was split in three, Liu An becoming king of Huainan; he was found plotting in 122 BC and the kingdom was abolished."),
     "长沙国": ("吴芮为长沙王，是汉初唯一存续的异姓王国，传五世至前157 年无后国除；前155 年景帝封子刘发为长沙王。", "Wu Rui's Changsha was the only kingdom under a king outside the imperial Liu clan to survive early Han, lasting five generations until it died out in 157 BC; in 155 BC Emperor Jing made his son Liu Fa king of Changsha."),
-    "韩国": ("韩王信（韩襄王孙）随汉定韩地，前205 年立为韩王，都阳翟；前201 年徙太原，都马邑，同年降匈奴。", "Han Xin, a grandson of King Xiang of Han (韓) and not the general of the same name, won back the Han (韓) lands for Liu Bang and was made king of Han (韓) at Yangdi in 205 BC; moved to Taiyuan with his capital at Mayi in 201 BC, he went over to the Xiongnu the same year."),
+    "韩国": ("韩王信（韩襄王孙）随汉定韩地，前205 年立为韩王，都阳翟；前201 年徙太原，都马邑，同年降匈奴。", "Han Xin, a grandson of King Xiang of Han (韓) and not the general of the same name, won back the Han (韓) lands for Liu Bang and was made king of Han (韓) at Yangzhai in 205 BC; moved to Taiyuan with his capital at Mayi in 201 BC, he went over to the Xiongnu the same year."),
     "淮阳国": ("汉初以颍川、淮阳封刘友，后屡废屡置；宣帝时以陈为淮阳国。", "First given to Liu You with Yingchuan and Huaiyang in early Han, the kingdom was repeatedly abolished and restored; under Emperor Xuan it was re-established around Chen."),
-    "琅邪国": ("吕后割齐之琅邪封刘泽为琅邪王；前179 年刘泽徙燕，地还齐。", "Empress Lü carved Langya out of Qi for Liu Ze; in 179 BC he was moved to Yan and the land went back to Qi."),
+    "琅邪国": ("吕后割齐之琅邪封刘泽为琅邪王；前179 年刘泽徙燕，地还齐。东汉 41 年封刘京为琅邪王，初都莒，80 年徙开阳（今临沂北）；图上「琅邪国」的点标在开阳。",
+             "Empress Lü carved Langya out of Qi for Liu Ze; in 179 BC he was moved to Yan and the land went back to Qi. In AD 41 Liu Jing was made king of Langya, "
+             "with his seat first at Ju and from 80 at Kaiyang (north of today's Linyi); the point labelled Langya Kingdom on the map marks Kaiyang."),
     "济北国": ("前164 年齐分出的王国之一，领泰山以北之地。", "One of the kingdoms carved out of Qi in 164 BC, holding the land north of Mount Tai."),
     "济南国": ("前164 年齐分出的王国之一，济南王刘辟光参与七国之乱，国除为郡。", "One of the kingdoms carved out of Qi in 164 BC; its king Liu Piguang joined the Rebellion of the Seven States and it became a commandery."),
     "胶西国": ("前164 年齐分出的王国，七国之乱中胶西王刘卬为首谋之一，兵败自杀；后封刘端，前108 年国除。", "Carved out of Qi in 164 BC; its king Liu Ang was among the leaders of the Rebellion of the Seven States and killed himself after defeat; Liu Duan then held it until it was abolished in 108 BC."),
@@ -215,8 +217,18 @@ KINGDOM_NOTE = {
             "One of the three parts of Huainan from 164 BC, ruled by Liu Ci. The kingdom lay south of the Yangzi and bordered the Yue; Liu Ci repeatedly exchanged envoys "
             "with them. In 153 BC he was moved to Hengshan, north of the river, and Lujiang became a commandery. The map draws the kingdom together with the area "
             "around the towns of Shu and Wan north of the river, the later Lujiang Commandery."),
+    "城阳国": ("前178 年以齐的城阳郡封朱虚侯刘章，都莒；子刘喜曾徙封淮南，前164 年复还，传至王莽时国除。东汉初复封过，37 年并入琅邪郡。",
+             "In 178 BC Qi's Chengyang Commandery was given to Liu Zhang, Marquis of Zhuxu, as the Kingdom of Chengyang, with its capital at Ju. His son Liu Xi was "
+             "moved to Huainan but returned in 164 BC, and the kingdom lasted until Wang Mang abolished it. It was restored for a time in the early Eastern Han and was merged into "
+             "Langya Commandery in AD 37."),
+    "六安国": ("前121 年以衡山国故地的东北部封胶东康王之子刘庆，都六，传至王莽时国除。东汉初是六安郡，37 年并入庐江郡。",
+             "In 121 BC the north-eastern part of the former Kingdom of Hengshan was given to Liu Qing, a son of King Kang of Jiaodong, as the Kingdom of Lu'an, with its "
+             "capital at Lu; it lasted until Wang Mang abolished it. In the early Eastern Han it was Lu'an Commandery, which was merged into Lujiang Commandery in AD 37."),
+    "真定国": ("常山国除以后，前113 年以真定封常山宪王之子刘平，传至王莽时国除；东汉初复封，37 年并入常山郡。",
+             "After the Kingdom of Changshan was abolished, Zhending was given in 113 BC to Liu Ping, a son of King Xian of Changshan, as the Kingdom of Zhending; it lasted "
+             "until Wang Mang abolished it. It was restored in the early Eastern Han and merged into Changshan Commandery in AD 37."),
     "济东国": ("前144 年梁分为五之一，以东平之地封刘彭离；前116 年国除。", "One of the five parts of Liang from 144 BC, the area of Dongping given to Liu Pengli; abolished in 116 BC."),
-    "常山国": ("前145 年封刘舜为常山王，前114 年国除，分其地为真定国与常山郡。", "Liu Shun was made king of Changshan in 145 BC; in 114 BC the kingdom was abolished and split into the Kingdom of Zhending and Changshan Commandery."),
+    "常山国": ("前145 年封刘舜为常山王，前114 年国除，其地为常山郡，前113 年起又分出真定国。", "Liu Shun was made king of Changshan in 145 BC; the kingdom was abolished in 114 BC and became Changshan Commandery, from which the Kingdom of Zhending was carved out in 113 BC."),
 }
 
 # 部族的分部：单位 → 所属部族（节点的 polmap 未另写时用这里）
@@ -240,6 +252,19 @@ JUN_NOTE = {
             "This refers to the Han commandery north of the Yangzi, shown on the map from 138 BC. In 212 and 209 BC the map shows the Qin commandery, "
             "which lay south of the river and covered most of present-day Jiangxi; it is known from the Yuelu Academy and Liye Qin slips and is thought "
             "to have been seated at Poyang. There are two views of when the name moved north of the river: under Emperor Jing, or in 121 BC under Emperor Wu; the map follows the former."),
+    "玄菟郡": ("前108 年灭朝鲜后置（〈地理志〉作前107 年），与乐浪、临屯、真番同时，初治沃沮一带；前75 年前后内徙高句骊，在今辽宁新宾；约 107 年再内徙到今抚顺、沈阳一带，"
+            "图上「玄菟郡」的点标在抚顺，是第三处治所。",
+            "Set up in 108 BC (107 BC according to the treatise on geography) after the conquest of Joseon, together with Lelang, Lintun and Zhenfan, at first with its seat in the "
+            "Okjeo lands; around 75 BC the seat was moved back to Gaogouli, in present-day Xinbin, Liaoning, and around AD 107 it was moved again, to the area of Fushun "
+            "and Shenyang. The point labelled Xuantu Commandery on the map marks this third seat, at Fushun."),
+    "广汉属国": ("永初二年（108）分广汉郡北部置，治所在今甘肃文县；蜀汉改为阴平郡。",
+             "Formed in 108 from the northern part of Guanghan Commandery; the seat was in present-day Wen County, Gansu. Under Shu Han it became Yinping Commandery."),
+    "蜀郡属国": ("延光元年（122）分蜀郡西部置，治所在今四川芦山，原名青衣，133 年改名汉嘉；蜀汉改为汉嘉郡。",
+             "Formed in 122 from the western part of Shu Commandery; the seat, in present-day Lushan, Sichuan, was called Qingyi until it was renamed Hanjia in 133. Under Shu Han it became Hanjia Commandery."),
+    "犍为属国": ("永初元年（107）分犍为郡南部置，治所在今云南昭通；蜀汉改为朱提郡。",
+             "Formed in 107 from the southern part of Qianwei Commandery; the seat was in present-day Zhaotong, Yunnan. Under Shu Han it became Zhushi Commandery."),
+    "辽东属国": ("安帝时分辽西、辽东两郡的六县置，图上它的地界从 107 年画起。",
+             "Set up under Emperor An from six counties of Liaoxi and Liaodong commanderies; the map shows its territory from 107."),
     # 2026-12 谭图审核改正第四批：北地郡单位从西汉用到 184 年，「治某」写的是西汉的马领，东汉的治所与内徙补在这里
     "北地郡": ("东汉治富平；永初五年（111）徙池阳，永建四年（129）复归，永和六年（141）徙冯翊，富平一带弃为羌地。",
             "Under the Eastern Han the seat was at Fuping; the commandery was moved to Chiyang in 111, returned in 129 and was moved into Pingyi "

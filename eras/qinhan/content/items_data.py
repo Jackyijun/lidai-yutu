@@ -668,7 +668,7 @@ ROUTES = [
       "In the 10th month of AD 23 Liu Xiu crossed the Yellow River as acting Grand Marshal with the Gengshi emperor's tally to win over the commanderies of Hebei, passing through Handan and Zhending and north to Ji. When Wang Lang proclaimed himself emperor at Handan and put a price on his head, Liu Xiu fled south from Ji through Raoyang and Xiaquyang, crossed the Hutuo River and reached Xindu, where he raised troops and struck back, taking Handan and killing Wang Lang in the 5th month of 24. He took the throne at Hao in the 6th month of 25 and entered Luoyang in the 10th.",
       [("洛阳", "Luoyang", 112.63, 34.72, 23, 10), ("邯郸", "Handan", 114.48, 36.6, 23, 11), ("真定", "Zhending", 114.57, 38.15, 23, 12),
        ("卢奴", "Lunu", 115.0, 38.85, 24, 1), ("蓟", "Ji", 116.35, 39.88, 24, 1), ("饶阳", "Raoyang", 115.73, 38.23, 24, 1),
-       ("下曲阳", "Xiaquyang", 114.98, 38.03, 24, 1), ("信都", "Xindu", 115.57, 37.56, 24, 2), ("柏人", "Boren", 114.65, 37.45, 24, 4),
+       ("下曲阳", "Xiaquyang", 114.98, 38.03, 24, 1), ("信都", "Xindu", 115.57, 37.56, 24, 2), ("柏人", "Bairen", 114.65, 37.45, 24, 4),
        ("邯郸", "Handan", 114.48, 36.6, 24, 5), ("鄗", "Hao", 114.75, 37.65, 25, 6), ("洛阳", "Luoyang", 112.63, 34.72, 25, 10)]),
     R("岑彭吴汉伐蜀", "Cen Peng and Wu Han against Shu",
       "建武十一年，岑彭率舟师攻破荆门、虎牙，溯江入江关，至江州，倍道兼行二千余里至武阳，为公孙述所遣刺客所杀；次年吴汉继进，破广都，围成都，十一月公孙述伤重而死，蜀平。",

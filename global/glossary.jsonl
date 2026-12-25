@@ -2449,7 +2449,7 @@
 {"id":"新乡","kind":"place","zh":"新乡","en":"Xinxiang"}
 {"id":"娘子关","kind":"place","zh":"娘子关","en":"Niangzi Pass"}
 {"id":"许家窑","kind":"place","zh":"许家窑","en":"Xujiayao"}
-{"id":"且如","kind":"place","zh":"且如","en":"Qieru"}
+{"id":"且如","kind":"place","zh":"且如","en":"Juru"}
 {"id":"宝安","kind":"place","zh":"宝安","en":"Bao'an"}
 {"id":"宝安","kind":"place","zh":"新安","en":"Xin'an"}
 {"id":"平型关","kind":"place","zh":"平型关","en":"Pingxing Pass"}
@@ -4040,6 +4040,7 @@
 {"id":"会稽郡","kind":"polity","zh":"会稽郡","en":"Kuaiji Commandery"}
 {"id":"信都国","kind":"polity","zh":"信都国","en":"Kingdom of Xindu"}
 {"id":"儋耳郡","kind":"polity","zh":"儋耳郡","en":"Dan'er Commandery"}
+{"id":"六安国","kind":"polity","zh":"六安国","en":"Kingdom of Lu'an"}
 {"id":"内史","kind":"polity","zh":"内史","en":"Neishi (Capital Region)"}
 {"id":"刘永","kind":"polity","zh":"刘永","en":"Liu Yong"}
 {"id":"勃海郡","kind":"polity","zh":"勃海郡","en":"Bohai Commandery"}
@@ -4070,6 +4071,7 @@
 {"id":"呼衍王","kind":"polity","zh":"呼衍王","en":"Huyan king"}
 {"id":"呼韩邪（南匈奴）","kind":"polity","zh":"呼韩邪（南匈奴）","en":"Huhanye (southern Xiongnu)"}
 {"id":"哀牢","kind":"polity","zh":"哀牢","en":"Ailao"}
+{"id":"城阳国","kind":"polity","zh":"城阳国","en":"Kingdom of Chengyang"}
 {"id":"城阳郡","kind":"polity","zh":"城阳郡","en":"Chengyang Commandery"}
 {"id":"塞","kind":"polity","zh":"塞","en":"Sai"}
 {"id":"塞种","kind":"polity","zh":"塞种","en":"Saka"}
@@ -4096,6 +4098,7 @@
 {"id":"常山郡","kind":"polity","zh":"常山郡","en":"Changshan Commandery"}
 {"id":"平原郡","kind":"polity","zh":"平原郡","en":"Pingyuan Commandery"}
 {"id":"广平国","kind":"polity","zh":"广平国","en":"Kingdom of Guangping"}
+{"id":"广汉属国","kind":"polity","zh":"广汉属国","en":"Guanghan Dependent State"}
 {"id":"广汉郡","kind":"polity","zh":"广汉郡","en":"Guanghan Commandery"}
 {"id":"广阳国","kind":"polity","zh":"广阳国","en":"Kingdom of Guangyang"}
 {"id":"广阳郡","kind":"polity","zh":"广阳郡","en":"Guangyang Commandery"}
@@ -4172,6 +4175,7 @@
 {"id":"燕国","kind":"polity","zh":"燕国","en":"Kingdom of Yan"}
 {"id":"牂柯郡","kind":"polity","zh":"牂柯郡","en":"Zangke Commandery"}
 {"id":"牂牁郡","kind":"polity","zh":"牂牁郡","en":"Zangke Commandery"}
+{"id":"犍为属国","kind":"polity","zh":"犍为属国","en":"Qianwei Dependent State"}
 {"id":"犍为郡","kind":"polity","zh":"犍为郡","en":"Qianwei Commandery"}
 {"id":"玄菟郡","kind":"polity","zh":"玄菟郡","en":"Xuantu Commandery"}
 {"id":"珠崖郡","kind":"polity","zh":"珠崖郡","en":"Zhuya Commandery"}
@@ -4180,6 +4184,7 @@
 {"id":"琅邪郡","kind":"polity","zh":"琅邪郡","en":"Langya Commandery"}
 {"id":"瓯雒","kind":"polity","zh":"瓯雒","en":"Âu Lạc"}
 {"id":"益州郡","kind":"polity","zh":"益州郡","en":"Yizhou Commandery"}
+{"id":"真定国","kind":"polity","zh":"真定国","en":"Kingdom of Zhending"}
 {"id":"真番郡","kind":"polity","zh":"真番郡","en":"Zhenfan Commandery"}
 {"id":"砀郡","kind":"polity","zh":"砀郡","en":"Dang Commandery"}
 {"id":"秦丰","kind":"polity","zh":"秦丰","en":"Qin Feng"}
@@ -4194,6 +4199,7 @@
 {"id":"董宪","kind":"polity","zh":"董宪","en":"Dong Xian"}
 {"id":"薛郡","kind":"polity","zh":"薛郡","en":"Xue Commandery"}
 {"id":"蜀郡","kind":"polity","zh":"蜀郡","en":"Shu Commandery"}
+{"id":"蜀郡属国","kind":"polity","zh":"蜀郡属国","en":"Shu Dependent State"}
 {"id":"衡山","kind":"polity","zh":"衡山","en":"Hengshan"}
 {"id":"衡山国","kind":"polity","zh":"衡山国","en":"Kingdom of Hengshan"}
 {"id":"衡山郡","kind":"polity","zh":"衡山郡","en":"Hengshan Commandery"}

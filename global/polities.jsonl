@@ -171,6 +171,7 @@
 {"id":"会稽郡","n":"会稽郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:会稽郡"],"colors":{"qinhan":["#5187AB","#579AC6"]},"en":"Kuaiji Commandery"}
 {"id":"信都国","n":"信都国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:信都国"],"colors":{"qinhan":["#898065","#9F926B"]},"en":"Kingdom of Xindu"}
 {"id":"儋耳郡","n":"儋耳郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:儋耳郡"],"colors":{"qinhan":["#C3B888","#DCCC92"]},"en":"Dan'er Commandery"}
+{"id":"六安国","n":"六安国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:六安国"],"colors":{"qinhan":["#429082","#43A594"]},"en":"Kingdom of Lu'an"}
 {"id":"内史","n":"内史","kind":"zhen","eras":["qinhan"],"refs":["qinhan:内史"],"colors":{"qinhan":["#C3B6DF","#D8C7FB"]},"en":"Neishi (Capital Region)"}
 {"id":"刘永","n":"刘永","kind":"state","eras":["qinhan"],"refs":["qinhan:刘永"],"colors":{"qinhan":["#D3B4C1","#EEC3D5"]},"en":"Liu Yong"}
 {"id":"勃海郡","n":"勃海郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:勃海郡"],"colors":{"qinhan":["#87C8E8","#96DCFF"]},"en":"Bohai Commandery"}
@@ -201,6 +202,7 @@
 {"id":"呼衍王","n":"呼衍王","kind":"tribe","eras":["qinhan"],"refs":["qinhan:呼衍王"],"colors":{"qinhan":["#B78163","#D2906B"]},"en":"Huyan king"}
 {"id":"呼韩邪（南匈奴）","n":"呼韩邪（南匈奴）","kind":"tribe","eras":["qinhan"],"refs":["qinhan:呼韩邪"],"colors":{"qinhan":["#997B46","#B08C4A"]},"en":"Huhanye (southern Xiongnu)"}
 {"id":"哀牢","n":"哀牢","kind":"state","eras":["qinhan"],"refs":["qinhan:哀牢"],"colors":{"qinhan":["#8BA885","#98BD90"]},"en":"Ailao"}
+{"id":"城阳国","n":"城阳国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:城阳国"],"colors":{"qinhan":["#96796E","#B08878"]},"en":"Kingdom of Chengyang"}
 {"id":"城阳郡","n":"城阳郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:城阳郡"],"colors":{"qinhan":["#C8BDA1","#DFD0A8"]},"en":"Chengyang Commandery"}
 {"id":"塞","n":"塞","kind":"state","eras":["qinhan"],"refs":["qinhan:塞"],"colors":{"qinhan":["#DEB39C","#FAC3A6"]},"en":"Sai"}
 {"id":"塞种","n":"塞种","kind":"tribe","eras":["qinhan"],"refs":["qinhan:塞种"],"colors":{"qinhan":["#A8A479","#BEB681"]},"en":"Saka"}
@@ -227,8 +229,9 @@
 {"id":"常山郡","n":"常山郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:常山郡"],"colors":{"qinhan":["#A8C6B5","#B2DDC5"]},"en":"Changshan Commandery"}
 {"id":"平原郡","n":"平原郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:平原郡"],"colors":{"qinhan":["#947784","#AD8597"]},"en":"Pingyuan Commandery"}
 {"id":"广平国","n":"广平国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:广平国"],"colors":{"qinhan":["#DEB39C","#FAC3A6"]},"en":"Kingdom of Guangping"}
+{"id":"广汉属国","n":"广汉属国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:广汉属国"],"colors":{"qinhan":["#8775A9","#9B84C4"]},"en":"Guanghan Dependent State"}
 {"id":"广汉郡","n":"广汉郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:广汉郡"],"colors":{"qinhan":["#8CC5B3","#9EDBC0"]},"en":"Guanghan Commandery"}
-{"id":"广阳国","n":"广阳国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:广阳国"],"colors":{"qinhan":["#87C2D3","#99D7E2"]},"en":"Kingdom of Guangyang"}
+{"id":"广阳国","n":"广阳国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:广阳国"],"colors":{"qinhan":["#A16D8F","#BA7BA4"]},"en":"Kingdom of Guangyang"}
 {"id":"广阳郡","n":"广阳郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:广阳郡"],"colors":{"qinhan":["#8E87BD","#A097D9"]},"en":"Guangyang Commandery"}
 {"id":"广陵国","n":"广陵国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:广陵国"],"colors":{"qinhan":["#D8BC8F","#F4D199"]},"en":"Kingdom of Guangling"}
 {"id":"广陵郡","n":"广陵郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:广陵郡"],"colors":{"qinhan":["#A1A368","#B4B76E"]},"en":"Guangling Commandery"}
@@ -303,6 +306,7 @@
 {"id":"燕国","n":"燕国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:燕国"],"colors":{"qinhan":["#B4845C","#CE9463"]},"en":"Kingdom of Yan"}
 {"id":"牂柯郡","n":"牂柯郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:牂柯郡"],"colors":{"qinhan":["#529F91","#54B5A4"]},"en":"Zangke Commandery"}
 {"id":"牂牁郡","n":"牂牁郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:牂牁郡"],"colors":{"qinhan":["#A4754E","#BD8454"]},"en":"Zangke Commandery"}
+{"id":"犍为属国","n":"犍为属国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:犍为属国"],"colors":{"qinhan":["#4989A7","#4D9DC1"]},"en":"Qianwei Dependent State"}
 {"id":"犍为郡","n":"犍为郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:犍为郡"],"colors":{"qinhan":["#7E9A6A","#8EAB71"]},"en":"Qianwei Commandery"}
 {"id":"玄菟郡","n":"玄菟郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:玄菟郡"],"colors":{"qinhan":["#CB8C81","#E79A8D"]},"en":"Xuantu Commandery"}
 {"id":"珠崖郡","n":"珠崖郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:珠崖郡"],"colors":{"qinhan":["#87C2D3","#99D7E2"]},"en":"Zhuya Commandery"}
@@ -311,6 +315,7 @@
 {"id":"琅邪郡","n":"琅邪郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:琅邪郡"],"colors":{"qinhan":["#6B8DAA","#799DB6"]},"en":"Langya Commandery"}
 {"id":"瓯雒","n":"瓯雒","kind":"state","eras":["qinhan"],"refs":["qinhan:瓯雒"],"colors":{"qinhan":["#C9BF83","#DFD289"]},"en":"Âu Lạc"}
 {"id":"益州郡","n":"益州郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:益州郡"],"colors":{"qinhan":["#C8BDA1","#DFD0A8"]},"en":"Yizhou Commandery"}
+{"id":"真定国","n":"真定国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:真定国"],"colors":{"qinhan":["#DC9B90","#F8AA9D"]},"en":"Kingdom of Zhending"}
 {"id":"真番郡","n":"真番郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:真番郡"],"colors":{"qinhan":["#6FA5CB","#77B9E7"]},"en":"Zhenfan Commandery"}
 {"id":"砀郡","n":"砀郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:砀郡"],"colors":{"qinhan":["#96796E","#B08878"]},"en":"Dang Commandery"}
 {"id":"秦丰","n":"秦丰","kind":"state","eras":["qinhan"],"refs":["qinhan:秦丰"],"colors":{"qinhan":["#A8C6B5","#B2DDC5"]},"en":"Qin Feng"}
@@ -325,6 +330,7 @@
 {"id":"董宪","n":"董宪","kind":"state","eras":["qinhan"],"refs":["qinhan:董宪"],"colors":{"qinhan":["#909FB8","#9DB2D5"]},"en":"Dong Xian"}
 {"id":"薛郡","n":"薛郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:薛郡"],"colors":{"qinhan":["#95C4A7","#A8DAB3"]},"en":"Xue Commandery"}
 {"id":"蜀郡","n":"蜀郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:蜀郡"],"colors":{"qinhan":["#D89F80","#F3AF89"]},"en":"Shu Commandery"}
+{"id":"蜀郡属国","n":"蜀郡属国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:蜀郡属国"],"colors":{"qinhan":["#6D7EB1","#7B8FCD"]},"en":"Shu Dependent State"}
 {"id":"衡山","n":"衡山","kind":"state","eras":["qinhan"],"refs":["qinhan:衡山"],"colors":{"qinhan":["#87C2D3","#99D7E2"]},"en":"Hengshan"}
 {"id":"衡山国","n":"衡山国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:衡山国"],"colors":{"qinhan":["#C79071","#E29F7A"]},"en":"Kingdom of Hengshan"}
 {"id":"衡山郡","n":"衡山郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:衡山郡"],"colors":{"qinhan":["#B4845C","#CE9463"]},"en":"Hengshan Commandery"}
