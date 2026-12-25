@@ -251,7 +251,7 @@
 {"id":"月氏","n":"月氏","kind":"tribe","eras":["qinhan"],"refs":["qinhan:月氏"],"colors":{"qinhan":["#9BA16E","#AFB376"]},"en":"Yuezhi"}
 {"id":"朔方郡","n":"朔方郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:朔方郡"],"colors":{"qinhan":["#B4845C","#CE9463"]},"en":"Shuofang Commandery"}
 {"id":"朝鲜","n":"朝鲜","kind":"state","eras":["qinhan"],"refs":["qinhan:朝鲜"],"colors":{"qinhan":["#C59ECE","#DDADE8"]},"en":"Joseon"}
-{"id":"李宪","n":"李宪","kind":"state","eras":["qinhan"],"refs":["qinhan:李宪"],"colors":{"qinhan":["#B0B48A","#C7C894"]},"en":"Li Xian"}
+{"id":"李宪","n":"李宪","kind":"state","eras":["qinhan"],"refs":["qinhan:李宪"],"colors":{"qinhan":["#4C9EA2","#4CB3B8"]},"en":"Li Xian"}
 {"id":"桂林郡","n":"桂林郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:桂林郡"],"colors":{"qinhan":["#83854A","#96984F"]},"en":"Guilin Commandery"}
 {"id":"桂阳郡","n":"桂阳郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:桂阳郡"],"colors":{"qinhan":["#E9AF90","#FDC2A3"]},"en":"Guiyang Commandery"}
 {"id":"梁国","n":"梁国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:梁国"],"colors":{"qinhan":["#778099","#8592B5"]},"en":"Kingdom of Liang"}

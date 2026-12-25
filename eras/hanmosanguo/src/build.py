@@ -29,6 +29,9 @@ HATCH = {"公孙氏", "士燮", "张鲁", "黑山"}       # 名义臣属、实�
 
 # ================================================================ 郡与州
 JUN = {s["id"]: s for s in SEEDS if s["t"] == "z"}
+_G = {op[1] for nd in NODES for op in nd["ops"] if op[0] == "G"}      # 部族点的组名
+_bad = [s["id"] for s in SEEDS if s["t"] != "z" and s["j"] not in JUN and s["j"] not in _G]
+assert not _bad, ("content/seeds.py：所属郡（部族组）写错", _bad)
 ZHOU_STATES = ("汉", "曹", "刘备", "孙", "晋")   # 州界只在这几个政权内部画；220 年前别的政权的郡国并入汉的州块
 
 
@@ -46,16 +49,16 @@ def zhou_han(s):
 def zhou_of(s, y, owner_k):
     """某年某地属哪个州：220 年前用东汉十三州；220—265 年蜀汉治下都算益州，吴治下按 wu，其余（魏）按 wei；
     265 年以后吴治下按 wu，其余（晋，太康十九州）按 jin。点自己写了就用点的，否则用所属郡国的，都没写用东汉的州
-    （各点的 wei、jin、wu 见 content/seeds.py）"""
+    （各点的 wei、jin、wu 见 content/seeds.py；郡国点的 here 只管郡治这一点）"""
     j = jun_of(s)
     if not j: return None
     J = JUN[j]; han = J["j"]
+    of = lambda k: (s.get("here") or {}).get(k) or s.get(k) or J.get(k)
     if y < 220: return han
     if y < 265 and owner_k == "刘备": return "益州"
     if owner_k == "孙":
-        return next((z for y0, z in sorted(s.get("wu") or J.get("wu") or [], reverse=True) if y >= y0), han)
-    k = "wei" if y < 265 else "jin"
-    return s.get(k) or J.get(k) or han
+        return next((z for y0, z in sorted(of("wu") or [], reverse=True) if y >= y0), han)
+    return of("wei" if y < 265 else "jin") or han
 
 
 def zone_of(s, y, unit, polity, kind):
@@ -274,6 +277,7 @@ def build_seeds():
             if s.get("nm"): d["jnm"] = s["nm"]
         elif s.get("nm"): d["nm"] = s["nm"]
         if s.get("note"): d["note"] = s["note"]
+        if s.get("loc"): d["global"] = False        # 只为分区补的点不进全局地点表
         out.append(d)
     return out
 

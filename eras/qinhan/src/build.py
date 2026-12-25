@@ -98,9 +98,18 @@ def load_seeds():
     spec = importlib.util.spec_from_file_location("hm_seeds", p)
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     hm_en = {s["id"]: s for s in HM[1]["seeds"]}
+    zt = zg_table()
+    # 和战国卷、汉末卷共用的点（ZGP 里一直用到 184 年的）：只取一份，坐标、秦郡从战国卷读，东汉郡从汉末卷读
+    both = {s["id"]: s for s in m.SEEDS if s["id"] in SD.ZGP and SD.ZGP[s["id"]] is None}
+    for k in (k for k, end in SD.ZGP.items() if end is None):
+        if k not in both or k not in zt or (both[k]["lon"], both[k]["lat"]) != zt[k][:2]:
+            sys.exit(f"content/seeds.py 的 ZGP：「{k}」一直用到 184 年，汉末卷 content/seeds.py 与战国卷（content/seeds.txt，era.toml 的 sub.fixed、sub.extra）里都要有，坐标要相同")
+    lone = [s["id"] for s in m.SEEDS if s.get("loc") and s["id"] in zt and s["id"] not in both and s["id"] not in SD.DROP]
+    if lone:
+        sys.exit("content/seeds.py 的 ZGP：汉末卷写了 loc、战国卷也有的点要写 None（不取的写进 DROP）：" + "、".join(lone))
     out = []
     for s in m.SEEDS:
-        if s["id"] in SD.DROP:
+        if s["id"] in SD.DROP or s["id"] in both:
             continue
         d = s["id"] if s["t"] == "z" else s["j"]
         e = hm_en.get(s["id"], {})
@@ -110,6 +119,8 @@ def load_seeds():
         for k in ("ne", "mode"):
             if e.get(k):
                 o[k] = e[k]
+        if s.get("loc"):
+            o["loc"] = True
         out.append(o)
     have = {s["id"] for s in out}
     for s in SD.NEW:
@@ -126,7 +137,6 @@ def load_seeds():
             continue
         out.append(dict(id=f"秦·{it['zhi']}", n=it["zhi"], t="r", lon=lon, lat=lat, mod="", note="", dj=None, qj=J.qin_unit(k)))
     # 借战国卷的点画秦郡界（只参与分区，不显示、不进全局地点表）；两卷在同一处的点，秦郡须一致
-    zt = zg_table()
     for k, (lon, lat, j) in zt.items():
         for s in out:
             q = SD.QO.get(s["id"]) or QJ.QJ.get(s["id"]) or s.get("qj")
@@ -138,8 +148,8 @@ def load_seeds():
         lon, lat, j = zt[k]
         if any(s["id"] == f"秦·{k}" for s in out):
             sys.exit(f"归属点重名：秦·{k}")
-        out.append(dict(id=f"秦·{k}", n=k, t="r", lon=lon, lat=lat, mod="", note="", dj=None, qj=j, loan=True,
-                        **({} if end is None else {"a": [None, end]})))
+        out.append(dict(id=f"秦·{k}", n=k, t="r", lon=lon, lat=lat, mod="", note="", dj=both[k]["j"] if k in both else None, qj=j,
+                        loc=True, **({} if end is None else {"a": [None, end]})))
     unknown = [k for k in list(SD.TL) + list(SD.XO) + list(SD.DO) + list(SD.QO) + list(QJ.QJ) if k not in {s["id"] for s in out}]
     if unknown:
         sys.exit("沿革或 content/qinjun.py 里写了不存在的点：" + "、".join(unknown))
@@ -346,7 +356,7 @@ def main():
         if s.get("note"): o["note"] = s["note"]
         if s.get("a"):                                 # 参与分区的年段
             o["a"] = s["a"]
-        if s.get("loan"):                              # 借战国卷的点不进全局地点表
+        if s.get("loc"):                               # 只为分区补的点（借战国卷的、汉末卷写 loc 的）不进全局地点表
             o["global"] = False
         o["ne"] = s.get("ne") or EN.name(s["n"])
         o["mode"] = s.get("mode") or ""

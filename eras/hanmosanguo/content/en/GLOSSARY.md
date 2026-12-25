@@ -19,7 +19,7 @@
 | 类别 | 写法 | 例 |
 |---|---|---|
 | 拼音 | 不标声调；音节界限有歧义时加撇号；ü 保留 | Chang'an、Jian'an、Lü Bu、Lüliang |
-| 多音字 | 按古地名、人名的传统读音 | 冯翊 Pingyi、会稽 Kuaiji、犍为 Qianwei、越巂 Yuexi、朱提 Zhushi、阳翟 Yangzhai、枹罕 Fuhan、令支 Lingzhi、六安 Lu'an、曲阿 Qu'e、褒斜道 Baoye Road、琅邪 Langya、沙羡 Shayi、不其 Fuji、允吾 Yanya、叶县 She County、千乘 Qiansheng、濡水 Nuan River、㶟水 Lei River；姓氏“区”读 Ōu（区连 Ou Lian、区景 Ou Jing）；英文著作已有通行写法的从通行写法（曳咥河 Yexi River） |
+| 多音字 | 按古地名、人名的传统读音 | 冯翊 Pingyi、会稽 Kuaiji、犍为 Qianwei、越巂 Yuexi、朱提 Zhushi、阳翟 Yangzhai、枹罕 Fuhan、令支 Lingzhi、六安 Lu'an、曲阿 Qu'e、褒斜道 Baoye Road、琅邪 Langya、沙羡 Shayi、下雉 Xiayi、不其 Fuji、允吾 Yanya、叶县 She County、千乘 Qiansheng、濡水 Nuan River、㶟水 Lei River；姓氏“区”读 Ōu（区连 Ou Lian、区景 Ou Jing）；英文著作已有通行写法的从通行写法（曳咥河 Yexi River） |
 | 州 | X Province | 冀州 Ji Province、荆州 Jing Province；司隶 Sili |
 | 郡 | X Commandery | 南阳郡 Nanyang Commandery |
 | 尹（京畿郡） | 照拼 Yin | 河南尹 Henan Yin、京兆尹 Jingzhao Yin |

@@ -428,4 +428,11 @@ NAMES.update({
     "涅县": "Nie County",
     "临沅（一说）": "Linyuan",
     "宁都": "Ningdu",
+    "平都": "Pingdu",
+    "新都": "Xindu",
+    "蕲春县": "Qichun",
+    "桂阳县": "Guiyang",
+    "期思县": "Qisi",
+    "叶": "She",
+    "下雉": "Xiayi",
 })

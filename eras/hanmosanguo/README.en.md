@@ -60,7 +60,7 @@ eras/hanmosanguo/
 ├── README.md              documentation (Chinese)
 ├── README.en.md           documentation (English)
 ├── content/               ★ historical content (hand-written; most edits go here)
-│   ├── seeds.py           360 assignment points: Eastern Han commandery and kingdom seats, towns, helper points used only for partitioning, tribal points; each point's reach multiplier and its province under the Three Kingdoms and Jin
+│   ├── seeds.py           399 assignment points: Eastern Han commandery and kingdom seats, towns, helper points used only for partitioning, tribal points; each point's reach multiplier and its province under the Three Kingdoms and Jin
 │   ├── units.py           53 states, warlords, tribes and abandoned lands: names, descriptions
 │   ├── nodes.py           35 snapshots: reign era, title, summary, and which commanderies changed hands that year
 │   ├── items.py           capitals, battles, passes, events, peoples, historical names of mountains and rivers, canals, ancient and plank roads
@@ -125,9 +125,9 @@ There is no ready-made boundary data for the late Han warlords. What the histori
 ("REPL", "孙", "晋")       # replace one unit with another everywhere
 ```
 
-**Add a town**: add a line `C("name", "commandery", lon, lat, "modern location", "note")` to `content/seeds.py`. It follows its commandery automatically; write it into `nodes.py` only if it changes hands separately.
+**Add a town**: add a line `C("name", "commandery", lon, lat, "modern location", "note")` to `content/seeds.py`. It follows its commandery automatically; write it into `nodes.py` only if it changes hands separately. A point added only to get a boundary right is written `R("name", "commandery", lon, lat, loc=True)`; it is not labelled and stays out of the global place table. The Qin and Han volume also uses the last group in the file (荆、扬、交三州交界的补点, added points along the borders of the provinces of Jing, Yang and Jiao), apart from 吉阳. If you move one of them, move the point of the same name in the Warring States volume as well: most are in `sub.extra` in `eras/zhanguo/era.toml`, but 艾, 赣南, 粤东北, 武夷 and 闽西 are in `eras/zhanguo/content/seeds.txt`, of which the Spring and Autumn volume has an identical copy (change both). Then run `python run.py zhanguo hanmosanguo`, adding `chunqiu` if you changed `seeds.txt`. If you change the commandery of one, check whether the Western Han commandery given for it at the end of `eras/qinhan/content/seeds.py` has to change too.
 
-**Change the province of a commandery under the Three Kingdoms or Jin** (the provincial boundaries are drawn from it): on that commandery's line in `content/seeds.py`, write `wei="…"` (Wei), `jin="…"` (Jin, the nineteen provinces of the Taikang era) or `wu=[(from year, "…")]` (Wu); towns and helper points without one of their own follow their commandery, and a commandery without one keeps its Eastern Han province (`j`); everything held by Shu Han counts as Yi Province.
+**Change the province of a commandery under the Three Kingdoms or Jin** (the provincial boundaries are drawn from it): on that commandery's line in `content/seeds.py`, write `wei="…"` (Wei), `jin="…"` (Jin, the nineteen provinces of the Taikang era) or `wu=[(from year, "…")]` (Wu); towns and helper points without one of their own follow their commandery, and a commandery without one keeps its Eastern Han province (`j`); where the seat later fell in a different province from the rest of its commandery (as in Jiangxia Commandery), the seat's province goes in `here=dict(…)`; everything held by Shu Han counts as Yi Province.
 
 **Change how far a point reaches**: write `R=multiplier` on its line in `content/seeds.py` (the defaults for each type are in `REACH` at the top of the file); the smaller the multiplier, the shorter the point's reach, and the land beyond it is left unclaimed.
 

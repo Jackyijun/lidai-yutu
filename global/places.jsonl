@@ -2912,7 +2912,7 @@
 {"id":"陵阳河","n":"陵阳河","names":["陵阳河"],"mod":"山东莒县","lon":118.9,"lat":35.6,"eras":["shiqian"],"refs":["shiqian:i:91"],"en":"Lingyanghe"}
 {"id":"缘陵","n":"缘陵","names":["缘陵"],"mod":"山东昌乐东南","lon":118.9,"lat":36.6,"eras":["chunqiu"],"refs":["chunqiu:i:112"],"en":"Yuanling"}
 {"id":"红山后","n":"红山后","names":["红山后"],"mod":"内蒙古赤峰红山区","lon":118.95,"lat":42.28,"eras":["shiqian"],"refs":["shiqian:i:124"],"en":"Hongshanhou"}
-{"id":"新都","n":"新都","names":["新都"],"mod":"浙江淳安西","lon":118.98,"lat":29.6,"eras":["qinhan","hanmosanguo"],"refs":["hanmosanguo:新都","qinhan:新都"],"en":"Xindou"}
+{"id":"新都","n":"新都","names":["新都"],"mod":"浙江淳安西","lon":118.98,"lat":29.6,"eras":["qinhan","hanmosanguo"],"refs":["hanmosanguo:新都","qinhan:新都"],"en":"Xindu"}
 {"id":"莆田","n":"兴化军","names":["兴化","兴化军","兴化军莆田县","兴化府","莆田"],"mod":"福建莆田","lon":119.0,"lat":25.43,"eras":["songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:莆田","qing:兴化军","songyuan:兴化军","yuanming:兴化军"],"en":"Xinghua Jun","en_variants":["Putian","Xinghua Jun"]}
 {"id":"乌桓山","n":"乌桓山","names":["乌桓山"],"mod":"","lon":119.0,"lat":44.2,"eras":["qinhan"],"refs":["qinhan:乌桓山"],"en":"Wuhuan Mountains"}
 {"id":"额尔古纳","n":"额尔古纳","names":["额尔古纳"],"mod":"额尔古纳河中游两岸","lon":119.0,"lat":50.6,"eras":["qing"],"refs":["qing:额尔古纳"]}
