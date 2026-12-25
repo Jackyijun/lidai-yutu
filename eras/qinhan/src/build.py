@@ -104,6 +104,10 @@ def load_seeds():
     for k in (k for k, end in SD.ZGP.items() if end is None):
         if k not in both or k not in zt or (both[k]["lon"], both[k]["lat"]) != zt[k][:2]:
             sys.exit(f"content/seeds.py 的 ZGP：「{k}」一直用到 184 年，汉末卷 content/seeds.py 与战国卷（content/seeds.txt，era.toml 的 sub.fixed、sub.extra）里都要有，坐标要相同")
+    zll = {p["key"]: (p["lon"], p["lat"]) for p in legacy.bundle_of("zhanguo")["places"]}
+    moved = [s["id"] for s in m.SEEDS if s.get("loc") and (s["lon"], s["lat"]) != zll.get(s["id"], (s["lon"], s["lat"]))]
+    if moved:
+        sys.exit("汉末卷 content/seeds.py 写了 loc 的点，坐标要和战国卷 content/seeds.txt 里同名的点相同：" + "、".join(moved))
     lone = [s["id"] for s in m.SEEDS if s.get("loc") and s["id"] in zt and s["id"] not in both and s["id"] not in SD.DROP]
     if lone:
         sys.exit("content/seeds.py 的 ZGP：汉末卷写了 loc、战国卷也有的点要写 None（不取的写进 DROP）：" + "、".join(lone))
@@ -150,7 +154,14 @@ def load_seeds():
             sys.exit(f"归属点重名：秦·{k}")
         out.append(dict(id=f"秦·{k}", n=k, t="r", lon=lon, lat=lat, mod="", note="", dj=both[k]["j"] if k in both else None, qj=j,
                         loc=True, **({} if end is None else {"a": [None, end]})))
-    unknown = [k for k in list(SD.TL) + list(SD.XO) + list(SD.DO) + list(SD.QO) + list(QJ.QJ) if k not in {s["id"] for s in out}]
+    for s in out:                                      # 参与分区的年段 [起, 止)，没写的一头为 None
+        if s["id"] in SD.SINCE:
+            if not s.get("loc"):                       # 页面按月序号读显示的点的年段，这里写的是年
+                sys.exit(f"content/seeds.py 的 SINCE：「{s['id']}」不是只参与分区的补点（loc=True），不能写")
+            s["a"] = [SD.SINCE[s["id"]], (s.get("a") or [None, None])[1]]
+            if s["a"][1] is not None and s["a"][0] >= s["a"][1]:
+                sys.exit(f"content/seeds.py 的 SINCE、ZGP：「{s['id']}」的起年不早于止年")
+    unknown = [k for k in list(SD.TL) + list(SD.XO) + list(SD.DO) + list(SD.QO) + list(SD.SINCE) + list(QJ.QJ) if k not in {s["id"] for s in out}]
     if unknown:
         sys.exit("沿革或 content/qinjun.py 里写了不存在的点：" + "、".join(unknown))
     badq = sorted(set(QJ.QJ.values()) - {J.qin_unit(k) for k in ZG_JUN})
@@ -268,7 +279,8 @@ def node_rows():
                 grp[m] = (u, p)
         lost = set()
         for i, s in enumerate(SEEDS):
-            if "a" in s and nd["t"] >= s["a"][1] * 12:      # 这个节点不参与分区的点
+            a, b = s.get("a") or (None, None)
+            if a is not None and nd["t"] < a * 12 or b is not None and nd["t"] >= b * 12:      # 这个节点不参与分区的点
                 continue
             o = nd["ext"].get(s["id"], tl_at(s["tl"], nd["t"]))
             if o is None or o == "·":

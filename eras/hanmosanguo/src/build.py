@@ -47,26 +47,33 @@ def zhou_han(s):
 
 
 def zhou_of(s, y, owner_k):
-    """某年某地属哪个州：220 年前用东汉十三州；220—265 年蜀汉治下都算益州，吴治下按 wu，其余（魏）按 wei；
-    265 年以后吴治下按 wu，其余（晋，太康十九州）按 jin。点自己写了就用点的，否则用所属郡国的，都没写用东汉的州
+    """某年某地属哪个州：220 年前用东汉十三州；220 年起蜀汉治下（到 263 年）都算益州，吴治下按 wu，其余（魏、晋）按 wei，
+    265 年以后先看 jin（晋，太康十九州），没写才看 wei。三项都可以写一个州名，或 [(起年, 州)]，起年以前算没写
+    （jin 没到起年的随 wei，如 269 年才置的秦州）。点自己写了就用点的，否则用所属郡国的，都没写用东汉的州
     （各点的 wei、jin、wu 见 content/seeds.py；郡国点的 here 只管郡治这一点）"""
     j = jun_of(s)
     if not j: return None
     J = JUN[j]; han = J["j"]
-    of = lambda k: (s.get("here") or {}).get(k) or s.get(k) or J.get(k)
+
+    def of(*ks):
+        for d in (s.get("here") or {}, s, J):
+            for k in ks:
+                v = d.get(k)
+                z = v if isinstance(v, str) else next((z for y0, z in sorted(v or [], reverse=True) if y >= y0), None)
+                if z: return z
     if y < 220: return han
     if y < 265 and owner_k == "刘备": return "益州"
-    if owner_k == "孙":
-        return next((z for y0, z in sorted(of("wu") or [], reverse=True) if y >= y0), han)
-    return of("wei" if y < 265 else "jin") or han
+    if owner_k == "孙": return of("wu") or han
+    return (of("wei") if y < 265 else of("jin", "wei")) or han
 
 
 def zone_of(s, y, unit, polity, kind):
     """统一引擎按「诸侯 × 州」分块描州界：某年某点所在的州块「州|政权」；部族、弃地、不属郡国的点为 None。
+    黑山军占的太行山脊，武安以北连成一条（黑山2—6），跨并、冀两州，整条算冀州，免得按州切成几截；南头不相连的两处照本郡。
     写进各节点的 zn（source.json → v1 节点的 zone），引擎照它分块"""
     if not unit or kind in ("tribe", "waste"):
         return None
-    zh = zhou_of(s, y, unit)
+    zh = "冀州" if unit == "黑山" and s["id"] not in ("黑山0", "黑山1") else zhou_of(s, y, unit)
     if not zh:
         return None
     return zh + "|" + (polity if polity in ZHOU_STATES else ("汉" if y < 220 else polity))

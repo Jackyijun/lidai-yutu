@@ -103,7 +103,7 @@ eras/liangjin-nanbeichao/
 ## 六、常见修改
 
 - **改某个节点的归属**：编辑 `content/snaps_*.py` 里该节点的 `own`（单位 → 归属点列表，`#关中` 之类是 `groups.py` 里的分组），然后在单仓根目录 `python run.py liangjin-nanbeichao`（疆域要重算）。同一节点里后写的单位优先。
-- **加一个郡县或辅助点**：在 `content/seeds.py` 加一行（`键|名|今地|经度|纬度|类型|区域|名称沿革`，类型 z 郡治、c 城邑、r 仅参与分区），再在节点里分配归属，然后在单仓根目录 `python run.py liangjin-nanbeichao`（疆域要重算）。边外的辅助点（区域 `BJ`）和莫贺延碛、居延、阿拉善、河套、漠南、武都、阴平、伊吾等点的归属写在 `content/bianjie.py`：`'点 点': [(起年, 规则), …]`，规则写锚点名就是随那个州镇走，`'=单位'` 就是归这个单位，`None` 就是从此照节点里的写法；它在 `own`、`move` 之后套用，节点里再写这些点不起作用。
+- **加一个郡县或辅助点**：在 `content/seeds.py` 加一行（`键|名|今地|经度|纬度|类型|区域|名称沿革`，类型 z 郡治、c 城邑、r 仅参与分区），再在节点里分配归属，然后在单仓根目录 `python run.py liangjin-nanbeichao`（疆域要重算）。边外的辅助点（区域 `BJ`）和莫贺延碛、居延、阿拉善、河套、漠南、武都、阴平、伊吾等点的归属写在 `content/bianjie.py`：`'点 点': [(起年, 规则), …]`，规则写锚点名就是随那个州镇走，`'=单位'` 就是归这个单位，`None` 就是从此照节点里的写法；它在 `own`、`move` 之后套用，节点里再写这些点不起作用。只用到某一年以前的辅助点，另在同一文件的 `UNTIL` 写从哪一年起不再参与分区。
 - **改按语、战役、事件、都城、路线**：编辑 `content/items_hist.py`、`items.py` 或 `units.py`，本目录 `python run.py --html`，再在单仓根目录 `python run.py --web`。路线的点写成（经度, 纬度, 年 + 月/12, 地名）；事件持续多年的写止年 `y1`，建成后一直在的（如云冈石窟）再写 `last=True`。
 - **改外缘**：编辑 `content/frontier.py`，然后在单仓根目录 `python run.py liangjin-nanbeichao`（统一引擎按它定推算范围）。
 - **改样式或交互**：页面模板在单仓 `core/web/`（各卷共用，各卷不同的文字与开关写在 `era.toml` 的 `[web]`），改后在单仓根目录 `python run.py --web`。

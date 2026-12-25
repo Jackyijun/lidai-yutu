@@ -10,7 +10,7 @@ from seeds import SEEDS, SID
 from units import U
 from snaps import NODES, FIRST, expand
 import junction as JN
-from bianjie import FOLLOW
+from bianjie import FOLLOW, UNTIL
 import config as C
 
 UK = {u['k']: i for i, u in enumerate(U)}
@@ -33,6 +33,8 @@ for ids, rules in FOLLOW.items():
     for sid in ids.split():
         assert sid in SID and sid not in FL, f'content/bianjie.py：{sid} 没有这个归属点，或写了两次'
         FL[sid] = rules
+for sid, y in UNTIL.items():
+    assert sid in SID and SEEDS[SID[sid]]['t'] == 'r' and y in YS, f'content/bianjie.py 的 UNTIL：{sid} {y} 写错（只能写仅参与分区的点、节点年份）'
 
 
 def rule_at(sid, y):
@@ -143,7 +145,8 @@ def build():
     KIND = {'state': 'state', 'zhen': 'zhen', 'tribe': 'tribe', 'waste': 'tribe', 'misc': 'misc'}
     DATA = {
         'units': [{'k': u['k'], 'n': u['n'], 'kind': KIND[u['kind']], 'note': u['note'], **({'waste': 1} if u['kind'] == 'waste' else {})} for u in U],
-        'seeds': [{k: v for k, v in dict(id=s['id'], n=s['n'], mod=s['mod'], lon=s['lon'], lat=s['lat'], t=s['t'], nm=s['nm']).items() if v is not None} for s in SEEDS],
+        'seeds': [{k: v for k, v in dict(id=s['id'], n=s['n'], mod=s['mod'], lon=s['lon'], lat=s['lat'], t=s['t'], nm=s['nm']).items() if v is not None}
+                  | ({'a': [None, UNTIL[s['id']]], 'global': False} if s['id'] in UNTIL else {}) for s in SEEDS],
         'items': ITEMS,
     }
     json.dump({'GEO': GEO, 'DATA': DATA}, open(C.BUILD / 'out_data.json', 'w', encoding='utf-8'),
