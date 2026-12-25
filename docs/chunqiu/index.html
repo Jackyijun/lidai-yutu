@@ -1730,7 +1730,11 @@
     return out.join("");
   }
   const yParen = TIME === "t" ? y => y > SNAPS[0].t ? LZ("（" + tShort(y) + "）", " (" + tShort(y) + ")") : "" : y => y > 0 ? LZ("（" + y + "）", " (" + y + ")") : "";
-  function namesHTML(S) { return S.nm ? S.nm.map(([y, n], j) => { const t = `${esc(isEN() ? (S.nme && S.nme[j]) || n : n)}${yParen(y)}`; return WEB.nm1 ? `<span class="nm1">${t}</span>` : t; }).join(" → ") : ""; }
+  function namesHTML(S) {   // 英文里前后两项写法相同的（多半只是中文换了译名、写法）只列一次；只剩一项、又跟点的本名相同的，整行不列
+    let L = (S.nm || []).map(([y, n], j) => [y, isEN() ? (S.nme && S.nme[j]) || n : n]);
+    if (isEN()) { L = L.filter((x, j) => !j || x[1] !== L[j - 1][1]); if (L.length === 1 && S.nm.length > 1 && L[0][1] === (S.ne || S.n)) return ""; }
+    return L.map(([y, n]) => { const t = `${esc(n)}${yParen(y)}`; return WEB.nm1 ? `<span class="nm1">${t}</span>` : t; }).join(" → ");
+  }
   const jnName = S => LZ(S.jn, S.jne || S.jn);
   function jnNamesHTML(S) { return S.jnm ? S.jnm.map(([y, n], j) => esc(isEN() ? (S.jnme && S.jnme[j]) || n : n) + (y > 0 ? " " + y : "")).join(" → ") : ""; }
   function info(k, mode) {

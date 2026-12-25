@@ -27,7 +27,7 @@
  },
  "日本": {
   "n": "Japan",
-  "note": "Japan in the period of the Edo (Tokugawa) shogunate, with its capital at Kyoto and the shogunate at Edo. From the 1630s the country was closed, with only Chinese and Dutch ships allowed to trade at Nagasaki; the Tsushima domain handled relations with Joseon, the Satsuma domain controlled Ryukyu, and the Matsumae domain administered Ezo. As Russian ships came south at the end of the 18th century, the shogunate took East Ezo under its direct rule in 1799 and West Ezo in 1807 (returned to the Matsumae domain in 1821), and in 1798 it set up a boundary marker on Etorofu. Perry's American squadron arrived in 1853, and the next year Japan opened the country. The Meiji Restoration came in 1868; the capital moved to Tokyo in 1869, and in 1871 the domains were abolished and prefectures set up. Japan sent troops to Taiwan in 1874; in 1875 it concluded a treaty with Russia, giving up Sakhalin in exchange for the Kuril Islands; and in 1879 it annexed Ryukyu. Victorious in the First Sino-Japanese War, it took Taiwan and Penghu in 1895; victorious in the Russo-Japanese War, it gained the Port Arthur and Dalny Leased Territory and southern Sakhalin in 1905; and in 1910 it annexed Korea."
+  "note": "Japan in the period of the Edo (Tokugawa) shogunate, with its capital at Kyoto and the shogunate at Edo. From the 1630s the country was closed, with only Chinese and Dutch ships allowed to trade at Nagasaki; the Tsushima domain handled relations with Joseon, the Satsuma domain (Kagoshima) controlled Ryukyu, and the Matsumae domain administered Ezo. As Russian ships came south at the end of the 18th century, the shogunate took East Ezo under its direct rule in 1799 and West Ezo in 1807 (returned to the Matsumae domain in 1821), and in 1798 it set up a boundary marker on Etorofu. Perry's American squadron arrived in 1853, and the next year Japan opened the country. The Meiji Restoration came in 1868; the capital moved to Tokyo in 1869, and in 1871 the domains were abolished and prefectures set up. Japan sent troops to Taiwan in 1874; in 1875 it concluded a treaty with Russia, giving up Sakhalin in exchange for the Kuril Islands; and in 1879 it annexed Ryukyu. Victorious in the First Sino-Japanese War, it took Taiwan and Penghu in 1895; victorious in the Russo-Japanese War, it gained the Port Arthur and Dalny Leased Territory and southern Sakhalin in 1905; and in 1910 it annexed Korea."
  },
  "大越": {
   "n": "Đại Việt (Jiaozhi)",
@@ -84,7 +84,7 @@
  "河南": {
   "n": "Henan Province",
   "s": "Henan",
-  "note": "After the Great Shun army was driven out in 1645 the whole province came under the Qing. The governor was based at Kaifeng; it governed the prefectures of Kaifeng, Guide, Zhangde, Weihui, Huaiqing, Henan, Nanyang and Runing and the departments of Chen, Xu, Ru, Guang and Shan."
+  "note": "After the Great Shun army was driven out in 1645 the whole province came under the Qing. Kaifeng had been destroyed by the Yellow River flood of 1642, so the governor and the provincial administration commission were first based in Qi County and moved back in 1663, once the city had been rebuilt. It governed the prefectures of Kaifeng, Guide, Zhangde, Weihui, Huaiqing, Henan, Nanyang and Runing and the departments of Chen, Xu, Ru, Guang and Shan."
  },
  "四川布政司": {
   "n": "Sichuan Province",
@@ -99,7 +99,7 @@
  "浙江": {
   "n": "Zhejiang Province",
   "s": "Zhejiang",
-  "note": "In the 6th month of 1645 the Qing army took Hangzhou, while the land east of the Qiantang River was held by the Lu regency; in the 6th month of 1646 the Qing army crossed the river, and the whole province came under the Qing. The governor was based at Hangzhou; it governed the eleven prefectures of Hangzhou, Jiaxing, Huzhou, Ningbo, Shaoxing, Taizhou, Jinhua, Quzhou, Yanzhou, Wenzhou and Chuzhou. Zhoushan came under the Qing in 1651, and Dinghai County was set up there in 1688. In 1841–1846 British forces occupied Zhoushan; in 1860 the Taipings entered Zhejiang several times, and in 1861–1864 they held most of the province."
+  "note": "In the 6th month of 1645 the Qing army took Hangzhou, while the land east of the Qiantang River was held by the Lu regency; in the 6th month of 1646 the Qing army crossed the river, and the whole province came under the Qing. The governor was based at Hangzhou; it governed the eleven prefectures of Hangzhou, Jiaxing, Huzhou, Ningbo, Shaoxing, Taizhou, Jinhua, Quzhou, Yanzhou, Wenzhou and Chuzhou. Zhoushan came under the Qing in 1651, and Dinghai County was set up there in 1687. In 1841–1846 British forces occupied Zhoushan; in 1860 the Taipings entered Zhejiang several times, and in 1861–1864 they held most of the province."
  },
  "江西布政司": {
   "n": "Jiangxi Province",
@@ -109,7 +109,7 @@
  "福建": {
   "n": "Fujian Province",
   "s": "Fujian",
-  "note": "In the intercalary 6th month of 1645 the Prince of Tang took the throne at Fuzhou (Longwu); in the 8th month of the following year the Qing army entered Fujian, and the Longwu Emperor died at Tingzhou. Thereafter Zheng Chenggong held Xiamen and Jinmen, and in 1674–1676 Geng Jingzhong held the whole province against the Qing. The governor-general of Fujian and Zhejiang was based at Fuzhou. In 1684 Taiwan Fu was set up under Fujian, governing the three counties of Taiwan, Fengshan and Zhuluo; later Zhanghua County, Danshui Subprefecture (1723) and Gamalan Subprefecture (1812) were added. In 1842 Fuzhou and Xiamen were opened as trading ports; in 1884 the Fujian Fleet was wiped out at the Battle of Fuzhou; in 1885 Taiwan was separated from Fujian and made a province."
+  "note": "In the intercalary 6th month of 1645 the Prince of Tang took the throne at Fuzhou (Longwu); in the 8th month of the following year the Qing army entered Fujian, and the Longwu Emperor died at Tingzhou. Thereafter Zheng Chenggong held Xiamen and Jinmen, and in 1674–1676 Geng Jingzhong held the whole province against the Qing. The governor-general of Fujian and Zhejiang was based at Fuzhou. In 1684 Taiwan Fu was set up under Fujian, governing the three counties of Taiwan, Fengshan and Zhuluo; later Zhanghua County, Danshui Subprefecture (1723) and Gamalan Subprefecture (1811) were added. In 1842 Fuzhou and Xiamen were opened as trading ports; in 1884 the Fujian Fleet was wiped out at the Battle of Fuzhou; in 1885 Taiwan was separated from Fujian and made a province."
  },
  "广东": {
   "n": "Guangdong Province",
@@ -336,7 +336,7 @@
  "湖南": {
   "n": "Hunan Province",
   "s": "Hunan",
-  "note": "The southern half split off from Huguang: in 1664 the Right Provincial Administration Commissioner of Huguang moved to Changsha, and in 1667 the name Hunan was fixed; the Pianyuan governor also moved to Changsha (renamed governor of Hunan in 1723). It governed the prefectures of Changsha, Hengzhou, Yongzhou, Baoqing, Yuezhou, Changde, Chenzhou and Yuanzhou and the departments of Chen, Jing, Li and Guiyang. In 1674–1679 it was held by Wu Sangui, and Hengzhou was for a time the capital of Zhou (Wu Sangui); the native chieftaincies of Yongshun, Baojing and others in western Hunan were replaced by regular officials in 1728. In 1852 the Taipings besieged Changsha without success; Zeng Guofan raised and trained the Hunan Army here."
+  "note": "The southern half split off from Huguang: in 1664 the Right Provincial Administration Commissioner of Huguang moved to Changsha, and in 1667 the name Hunan was fixed; the Pianyuan governor also moved to Changsha (renamed governor of Hunan in 1723). It governed the prefectures of Changsha, Hengzhou, Yongzhou, Baoqing, Yuezhou, Changde, Chenzhou and Yuanzhou and the departments of Chen, Jing, Li and Guiyang. In 1674–1679 it was held by Wu Sangui, and Hengzhou was for a time the capital of Zhou (Wu Sangui); the native chieftaincies of Baojing, Yongshun and others in western Hunan were replaced by regular officials in 1727–1728. In 1852 the Taipings besieged Changsha without success; Zeng Guofan raised and trained the Hunan Army here."
  },
  "盛京": {
   "n": "Shengjing (Mukden)",
@@ -349,7 +349,7 @@
  },
  "黑龙江": {
   "n": "Heilongjiang",
-  "note": "In 1683 the Heilongjiang general was appointed to resist Russia, based at Old Aigun on the left bank of the Heilong River; the seat moved to a new town on the right bank in 1685, to Mergen in 1690 and to Qiqihar in 1699. It governed the Nen River basin and the upper and middle Heilong River, reaching north to the Outer Hinggan Mountains, with Hulunbuir to the west (where Solon and Barga garrisons were set up in 1732), and had charge of the Solon, Daur, Oroqen and other tribes (Butha). The Treaty of Aigun of 1858 ceded the land north of the Heilong River to Russia; in 1900, after the massacres at Blagoveshchensk and the Sixty-Four Villages East of the River, Russian forces occupied the whole region, and in 1907 it became a province."
+  "note": "In 1683 the Heilongjiang general was appointed to resist Russia, based at Old Aigun on the left bank of the Heilong River; the seat moved to a new town on the right bank in 1684, to Mergen in 1690 and to Qiqihar in 1699. It governed the Nen River basin and the upper and middle Heilong River, reaching north to the Outer Hinggan Mountains, with Hulunbuir to the west (where Solon and Barga garrisons were set up in 1732), and had charge of the Solon, Daur, Oroqen and other tribes (Butha). The Treaty of Aigun of 1858 ceded the land north of the Heilong River to Russia; in 1900, after the massacres at Blagoveshchensk and the Sixty-Four Villages East of the River, Russian forces occupied the whole region, and in 1907 it became a province."
  },
  "西藏": {
   "n": "Tibet",
@@ -409,7 +409,7 @@
  "小玉兹": {
   "n": "Kazakh Junior Horde",
   "s": "Junior Horde",
-  "note": "One of the three Kazakh hordes, with pastures between the Ural River, the Emba River and the Aral Sea. In 1731 Abulkhair Khan swore allegiance to Russia, and thereafter the horde was under Russian protection (hatched); in 1735 Russia built Orenburg and Orsk on its northern edge. After the return of the Torghuts in 1771, much of the old Kalmyk pasture east of the Volga passed to the Junior Horde. In 1824 Russia abolished the khanship of the Junior Horde."
+  "note": "One of the three Kazakh hordes, with pastures between the Ural River, the Emba River and the Aral Sea. In 1731 Abulkhair Khan swore allegiance to Russia, and thereafter the horde was under Russian protection (hatched); in 1735 Russia built Orenburg on its northern edge (at what is now Orsk; present-day Orenburg was not founded until 1743). After the return of the Torghuts in 1771, much of the old Kalmyk pasture east of the Volga passed to the Junior Horde. In 1824 Russia abolished the khanship of the Junior Horde."
  },
  "布鲁特": {
   "n": "Burut (Kyrgyz)",
@@ -646,7 +646,7 @@
  "太平天国": {
   "n": "Taiping Heavenly Kingdom",
   "s": "Taiping",
-  "note": "In January 1851 Hong Xiuquan rose at Jintian in Guiping, Guangxi, and proclaimed the Taiping Heavenly Kingdom. In March 1853 the Taipings took Nanjing, renamed it Tianjing and made it their capital; they launched the Northern and Western Expeditions, and for a time swept the middle and lower Yangtze. After the Tianjing Incident of 1856 the kingdom went into decline; in 1860 it broke the Jiangnan Grand Camp and took Suzhou and Changzhou, but it lost Anqing in 1861, and in July 1864 Tianjing fell. The remnants fought on in Fujian and Guangdong until their defeat in 1866."
+  "note": "In January 1851 Hong Xiuquan rose at Jintian in Guiping, Guangxi, and proclaimed the Taiping Heavenly Kingdom. In March 1853 the Taipings took Nanjing, renamed it Tianjing and made it their capital; they launched the Northern and Western Expeditions, and for a time swept the middle and lower Yangtze. The prefectures they held were renamed commanderies (jun), each under a commissioner (zongzhi), with superintendents (jianjun) in the departments and counties. After the Tianjing Incident of 1856 the kingdom went into decline; in 1860 it broke the Jiangnan Grand Camp and took Suzhou and Changzhou, but it lost Anqing in 1861, and in July 1864 Tianjing fell. The remnants fought on in Fujian and Guangdong until their defeat in 1866."
  },
  "小刀会": {
   "n": "Small Swords Society (Shanghai)",

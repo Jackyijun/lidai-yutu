@@ -57,6 +57,15 @@ def ne(name): return json.load(open(C.NE_DIR / f"{name}.geojson", encoding="utf8
 # ======================================================================
 # 1. 归属点（州府、城邑、区域辅助点）
 # ======================================================================
+def check_names(path, sid, names, a):
+    """本卷补的点 N= 里的改名：年份递增，相邻两项不同名，除首项外不早于 ^ 加入年、早于 ~ 退出年"""
+    ys = [y for y, _ in names]
+    if any(p >= q for p, q in zip(ys, ys[1:])) or any(p[1] == q[1] for p, q in zip(names, names[1:])):
+        raise SystemExit(f"{path.name} {sid}：N= 的年份要递增，相邻两项不能同名")
+    if any((a[0] is not None and y < a[0]) or (a[1] is not None and y >= a[1]) for y in ys[1:]):
+        raise SystemExit(f"{path.name} {sid}：N= 的改名年份要不早于 ^ 加入年、早于 ~ 退出年")
+
+
 def read_seeds(path, songyuan=False):   # songyuan=True：读宋元卷的点，放过它的 V=
     """seeds.txt：ID 经度 纬度 今地 [类型] [N=年:名,…] [R=可达代价倍数] [V=年份] [^年份] [~年份]（写法同宋元卷；^ ~ 见本卷 seeds.txt「明代补的点」一节）。
     V=：本卷补的点从这一年起才在页面上显示（城未建、卫所未设以前的节点不画、不列沿革；仍照常参与分区），同宋元卷；
@@ -86,6 +95,7 @@ def read_seeds(path, songyuan=False):   # songyuan=True：读宋元卷的点，�
             raise SystemExit(f"{path.name} {sid}：V= 只给显示的点用，年份在 1280—1644 之间、晚于 ^ 加入年、早于 ~ 退出年")
         if a != [None, None] and not (a[0] is None or a[1] is None or a[0] < a[1]):
             raise SystemExit(f"{path.name} {sid}：^ 加入年须早于 ~ 退出年")
+        if names and not songyuan: check_names(path, sid, names, a)
         out.append(dict(id=sid, n=sid.split("·")[0], lon=lo, lat=la, mod=mod, t=typ, names=names, R=reach,
                         **({"a": a} if a != [None, None] else {}), **({"v": vis} if vis is not None else {})))
     return out

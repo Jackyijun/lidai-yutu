@@ -26,7 +26,8 @@
   "n": {
    "上京临潢府": "Linhuang Fu (Supreme Capital)",
    "临潢府": "Linhuang Fu",
-   "北京临潢府": "Linhuang Fu (Northern Capital)"
+   "北京临潢府": "Linhuang Fu (Northern Capital)",
+   "临潢故城": "Old city of Linhuang"
   }
  },
  "上京龙泉府": {
@@ -319,7 +320,8 @@
    "上京会宁府": "Huining Fu (Supreme Capital)",
    "会宁": "Huining",
    "会宁府": "Huining Fu",
-   "按出虎水": "Anchuhu River"
+   "按出虎水": "Anchuhu River",
+   "会宁故城": "Old city of Huining"
   }
  },
  "会川": {
@@ -378,7 +380,8 @@
  "保靖": {
   "mod": "Baojing, Hunan",
   "n": {
-   "保靖": "Baojing"
+   "保靖": "Baojing",
+   "保靖宣慰司": "Baojing Pacification Commission"
   }
  },
  "信州": {
@@ -568,7 +571,8 @@
  "净州": {
   "mod": "Chengbuzi, Siziwang Banner, Inner Mongolia",
   "n": {
-   "净州": "Jingzhou"
+   "净州": "Jingzhou",
+   "净州故城": "Old city of Jingzhou"
   }
  },
  "凉州": {
@@ -758,7 +762,8 @@
  "南山": {
   "mod": "Shimajiri, Okinawa, Japan (Nanzan)",
   "n": {
-   "南山": "Nanzan"
+   "南山": "Nanzan",
+   "南山故城": "Old city of Nanzan"
   }
  },
  "南州": {
@@ -868,7 +873,8 @@
  "叠州": {
   "mod": "Têwo (Diebu), Gansu",
   "n": {
-   "叠州": "Diezhou"
+   "叠州": "Diezhou",
+   "叠州故城": "Old city of Diezhou"
   }
  },
  "古吉拉特": {
@@ -902,7 +908,8 @@
   "mod": "Chin Tolgoi ruins, Bulgan, Mongolia",
   "n": {
    "可敦城": "Kedun City",
-   "镇州（可敦城）": "Zhenzhou (Kedun City)"
+   "镇州（可敦城）": "Zhenzhou (Kedun City)",
+   "可敦故城": "Old city of Kedun"
   }
  },
  "台州": {
@@ -934,7 +941,8 @@
  "叶赫": {
   "mod": "Yehe, Lishu, Jilin",
   "n": {
-   "叶赫": "Yehe"
+   "叶赫": "Yehe",
+   "叶赫故城": "Old city of Yehe"
   }
  },
  "合州": {
@@ -1037,13 +1045,15 @@
   "mod": "Halebidu, Karnataka, India",
   "n": {
    "哈勒比德": "Halebidu",
-   "多罗萨摩陀罗": "Dorasamudra"
+   "多罗萨摩陀罗": "Dorasamudra",
+   "多罗萨摩陀罗故城": "Old city of Dorasamudra"
   }
  },
  "哈达": {
   "mod": "around Xifeng, Liaoning (Hada city)",
   "n": {
-   "哈达": "Hada"
+   "哈达": "Hada",
+   "哈达故城": "Old city of Hada"
   }
  },
  "哈马": {
@@ -1096,7 +1106,8 @@
   "mod": "Đồng Dương, Đà Nẵng, Vietnam",
   "n": {
    "因陀罗补罗": "Indrapura",
-   "因陀罗补罗（故都）": "Indrapura (former capital)"
+   "因陀罗补罗（故都）": "Indrapura (former capital)",
+   "因陀罗补罗故城": "Old city of Indrapura"
   }
  },
  "图尔库": {
@@ -1402,7 +1413,8 @@
  "太和城": {
   "mod": "Taihe Village, Dali, Yunnan",
   "n": {
-   "太和城": "Taihe City"
+   "太和城": "Taihe City",
+   "太和故城": "Old city of Taihe"
   }
  },
  "太宰府": {
@@ -1442,7 +1454,8 @@
  "奄美": {
   "mod": "Amami Ōshima, Kagoshima, Japan",
   "n": {
-   "奄美": "Amami"
+   "奄美": "Amami",
+   "大岛（奄美）": "Ōshima (Amami)"
   }
  },
  "奇托尔": {
@@ -1590,7 +1603,8 @@
  "宁江州": {
   "mod": "Songyuan, Jilin",
   "n": {
-   "宁江州": "Ningjiang Zhou"
+   "宁江州": "Ningjiang Zhou",
+   "宁江州故城": "Old city of Ningjiang Zhou"
   }
  },
  "宁远": {
@@ -2121,7 +2135,8 @@
  "平安京": {
   "mod": "Kyoto, Japan",
   "n": {
-   "平安京": "Heian-kyō"
+   "平安京": "Heian-kyō",
+   "京都": "Kyoto"
   }
  },
  "平州": {
@@ -2233,7 +2248,8 @@
   "n": {
    "庆州": "Qingzhou",
    "黑河州": "Heihe Zhou",
-   "黑河州故城": "Old city of Heihe Zhou"
+   "黑河州故城": "Old city of Heihe Zhou",
+   "庆州故城": "Old city of Qingzhou"
   }
  },
  "庐州": {
@@ -2290,7 +2306,8 @@
   "mod": "southwest of Dali Nur, Hexigten Banner, Inner Mongolia",
   "n": {
    "应昌": "Yingchang",
-   "应昌府": "Yingchang Fu"
+   "应昌府": "Yingchang Fu",
+   "应昌故城": "Old city of Yingchang"
   }
  },
  "府州": {
@@ -2305,7 +2322,8 @@
   "mod": "Beiting ruins, Jimsar, Xinjiang",
   "n": {
    "北庭（别失八里）": "Beiting (Beshbaliq)",
-   "庭州": "Tingzhou"
+   "庭州": "Tingzhou",
+   "北庭故城": "Old city of Beiting"
   }
  },
  "康州": {
@@ -2671,7 +2689,8 @@
   "mod": "Zaranj (Sistan), Afghanistan",
   "n": {
    "扎兰季": "Zaranj",
-   "锡斯坦（扎兰季）": "Sistan (Zaranj)"
+   "锡斯坦（扎兰季）": "Sistan (Zaranj)",
+   "扎兰季故城": "Old city of Zaranj"
   }
  },
  "扎比德": {
@@ -2710,7 +2729,8 @@
    "黄龙府": "Huanglong Fu",
    "黄龙府故城": "Old city of Huanglong Fu",
    "济州": "Jizhou",
-   "隆安府": "Long'an Fu"
+   "隆安府": "Long'an Fu",
+   "龙安": "Long'an"
   }
  },
  "抚州": {
@@ -2855,7 +2875,8 @@
   "n": {
    "播州": "Bozhou",
    "播州（杨氏）": "Bozhou (Yang clan)",
-   "遵义府": "Zunyi Fu"
+   "遵义军民府": "Zunyi Military and Civil Fu",
+   "播州宣慰司": "Bozhou Pacification Commission"
   }
  },
  "文单": {
@@ -2932,7 +2953,8 @@
  "新柯沙里": {
   "mod": "Singosari, Malang, East Java, Indonesia",
   "n": {
-   "新柯沙里": "Singhasari"
+   "新柯沙里": "Singhasari",
+   "新柯沙里旧城": "Old Singhasari"
   }
  },
  "施州": {
@@ -3099,7 +3121,8 @@
   "mod": "north of Hyderabad, Sindh, Pakistan",
   "n": {
    "曼苏拉": "Mansura",
-   "曼苏拉（信德）": "Mansura (Sindh)"
+   "曼苏拉（信德）": "Mansura (Sindh)",
+   "曼苏拉故城": "Old city of Mansura"
   }
  },
  "朔州": {
@@ -3156,7 +3179,8 @@
    "宗州": "Zongzhou",
    "瑞州": "Ruizhou",
    "瑞州故城": "Old city of Ruizhou",
-   "广宁中后千户所": "Guangning Middle-Rear Battalion"
+   "广宁中后千户所": "Guangning Middle-Rear Battalion",
+   "中后所": "Zhonghousuo"
   }
  },
  "杭州": {
@@ -3418,7 +3442,8 @@
   "n": {
    "佛逝（毗阇耶）": "Foshi (Vijaya)",
    "毗阇耶": "Vijaya",
-   "佛逝（故都）": "Vijaya (former capital)"
+   "怀仁府": "Hoài Nhơn Phủ",
+   "归仁府": "Quy Nhơn Phủ"
   }
  },
  "毡的": {
@@ -3582,7 +3607,8 @@
   "mod": "Dunhuang, Gansu",
   "n": {
    "沙州": "Shazhou",
-   "沙州（废）": "Shazhou (abandoned)"
+   "沙州（废）": "Shazhou (abandoned)",
+   "沙州故城": "Old city of Shazhou"
   }
  },
  "沙马基": {
@@ -3928,7 +3954,9 @@
   "n": {
    "溪州": "Xizhou",
    "溪州（彭氏）": "Xizhou (Peng clan)",
-   "永顺": "Yongshun"
+   "永顺": "Yongshun",
+   "永顺安抚司": "Yongshun Pacification Office",
+   "永顺宣慰司": "Yongshun Pacification Commission"
   }
  },
  "滁州": {
@@ -3948,7 +3976,8 @@
  "满剌加": {
   "mod": "Malacca, Malaysia",
   "n": {
-   "满剌加": "Malacca"
+   "满剌加": "Malacca",
+   "马六甲": "Malacca"
   }
  },
  "滨州": {
@@ -3962,7 +3991,8 @@
   "n": {
    "演州": "Diễn Châu",
    "望江镇": "Vọng Giang Trấn",
-   "灵源府": "Linh Nguyên Phủ"
+   "灵源府": "Linh Nguyên Phủ",
+   "演州府": "Diễn Châu Phủ"
   }
  },
  "漳州": {
@@ -4046,7 +4076,8 @@
  "濮州": {
   "mod": "north of Juancheng, Shandong",
   "n": {
-   "濮州": "Puzhou"
+   "濮州": "Puzhou",
+   "濮州故城": "Old city of Puzhou"
   }
  },
  "瀛州": {
@@ -4071,7 +4102,8 @@
   "mod": "Lingbi, Anhui",
   "n": {
    "灵璧": "Lingbi",
-   "零壁": "Lingbi"
+   "零壁": "Lingbi",
+   "灵璧县": "Lingbi County"
   }
  },
  "焉耆": {
@@ -4147,7 +4179,8 @@
   "mod": "Ussuriysk, Russia",
   "n": {
    "恤品（速频）": "Xupin (Supin)",
-   "率宾府": "Shuaibin Fu"
+   "率宾府": "Shuaibin Fu",
+   "恤品故城": "Old city of Xupin"
   }
  },
  "玉龙杰赤": {
@@ -4175,7 +4208,9 @@
   "mod": "Suoyang City, Guazhou, Gansu",
   "n": {
    "瓜州": "Guazhou",
-   "瓜州（废）": "Guazhou (abandoned)"
+   "瓜州（废）": "Guazhou (abandoned)",
+   "苦峪城": "Kuyu City",
+   "苦峪故城": "Old city of Kuyu"
   }
  },
  "瓜廖尔": {
@@ -4197,7 +4232,7 @@
   }
  },
  "瓦西特": {
-  "mod": "northwest of Kut, Iraq",
+  "mod": "southeast of Kut, Iraq",
   "n": {
    "瓦西特": "Wasit"
   }
@@ -4282,7 +4317,8 @@
  "白马强镇": {
   "mod": "around Alxa Left Banner, Inner Mongolia",
   "n": {
-   "白马强镇": "Baima Qiangzhen"
+   "白马强镇": "Baima Qiangzhen",
+   "白马强镇故城": "Old city of Baima Qiangzhen"
   }
  },
  "的黎波里": {
@@ -4760,7 +4796,8 @@
  "苏门答剌": {
   "mod": "near Lhokseumawe, Aceh, Indonesia (Pasai)",
   "n": {
-   "苏门答剌": "Samudera"
+   "苏门答剌": "Samudera",
+   "苏门答剌旧城": "Old Samudera"
   }
  },
  "茂州": {
@@ -4822,7 +4859,8 @@
  "萨摩": {
   "mod": "Kagoshima, Japan",
   "n": {
-   "萨摩": "Satsuma"
+   "萨摩": "Satsuma",
+   "鹿儿岛": "Kagoshima"
   }
  },
  "萨格勒布": {
@@ -4875,7 +4913,8 @@
  "蒙城": {
   "mod": "Mengcheng, Anhui",
   "n": {
-   "蒙城": "Mengcheng"
+   "蒙城": "Mengcheng",
+   "蒙城县": "Mengcheng County"
   }
  },
  "蒙州": {
@@ -4894,7 +4933,8 @@
   "mod": "Kedong, Heilongjiang",
   "n": {
    "蒲与": "Puyu",
-   "蒲与路": "Puyu Circuit"
+   "蒲与路": "Puyu Circuit",
+   "蒲与故城": "Old city of Puyu"
   }
  },
  "蒲甘": {
@@ -5017,7 +5057,8 @@
    "西京鸭渌府": "Yalu Fu (Western Capital)",
    "鸭渌府（定安国）": "Yalu Fu (Jeongan)",
    "鸭渌府": "Yalu Fu",
-   "渌州": "Luzhou"
+   "渌州": "Luzhou",
+   "渌州故城": "Old city of Luzhou"
   }
  },
  "西州": {
@@ -5215,7 +5256,8 @@
  "辉发": {
   "mod": "Huifacheng, Huinan, Jilin",
   "n": {
-   "辉发": "Hoifa"
+   "辉发": "Hoifa",
+   "辉发故城": "Old city of Hoifa"
   }
  },
  "辩州": {
@@ -5261,7 +5303,8 @@
  "达摩斯拉耶": {
   "mod": "Dharmasraya, West Sumatra, Indonesia",
   "n": {
-   "达摩斯拉耶": "Dharmasraya"
+   "达摩斯拉耶": "Dharmasraya",
+   "达摩斯拉耶故城": "Old city of Dharmasraya"
   }
  },
  "达米埃塔": {
@@ -5352,7 +5395,7 @@
   }
  },
  "那色波": {
-  "mod": "Karshi, Uzbekistan",
+  "mod": "Qarshi, Uzbekistan",
   "n": {
    "那色波": "Nasaf",
    "卡尔希（那色波）": "Qarshi (Nasaf)"
@@ -5530,7 +5573,8 @@
   "mod": "Tacheng, Yulong, Yunnan",
   "n": {
    "铁桥": "Tieqiao",
-   "铁桥城": "Tieqiao City"
+   "铁桥城": "Tieqiao City",
+   "铁桥故城": "Old city of Tieqiao"
   }
  },
  "铜仁": {
@@ -5673,7 +5717,8 @@
    "肇州长春县": "Changchun County, Zhaozhou",
    "泰州": "Taizhou",
    "泰宁府": "Taining Fu",
-   "泰宁": "Taining"
+   "泰宁": "Taining",
+   "泰宁故城": "Old city of Taining"
   }
  },
  "阆州": {
@@ -5830,7 +5875,9 @@
  "陆州": {
   "mod": "Quảng Ninh, Vietnam",
   "n": {
-   "陆州": "Lục Châu"
+   "陆州": "Lục Châu",
+   "靖安州": "Tĩnh An Châu",
+   "新安州": "Tân An Châu"
   }
  },
  "陇州": {
@@ -6181,7 +6228,8 @@
   "n": {
    "麓川": "Luchuan",
    "麓川平缅宣慰司": "Luchuan–Pingmian Pacification Commission",
-   "平麓城": "Pinglu City"
+   "平麓城": "Pinglu City",
+   "猛卯": "Mengmao"
   }
  },
  "麟州": {
@@ -6231,7 +6279,8 @@
  "黑山威福": {
   "mod": "around Urad Rear Banner, Inner Mongolia",
   "n": {
-   "黑山威福": "Heishan Weifu"
+   "黑山威福": "Heishan Weifu",
+   "黑山威福故城": "Old city of Heishan Weifu"
   }
  },
  "黑林": {
@@ -6246,7 +6295,8 @@
   "n": {
    "亦集乃": "Ejina",
    "居延": "Juyan",
-   "黑水城": "Heishui City"
+   "黑水城": "Heishui City",
+   "亦集乃故城": "Old city of Ejina"
   }
  },
  "黔州": {
@@ -6409,7 +6459,8 @@
  "忽鲁谟斯·岛": {
   "mod": "Hormuz Island, Iran",
   "n": {
-   "忽鲁谟斯": "Hormuz"
+   "忽鲁谟斯": "Hormuz",
+   "忽鲁谟斯岛故城": "Old city of Hormuz Island"
   }
  },
  "马什哈德": {
@@ -6511,6 +6562,18 @@
   "n": {
    "蕲州": "Qizhou",
    "蕲州故城": "Old city of Qizhou"
+  }
+ },
+ "深州·明": {
+  "mod": "Shenzhou, Hebei",
+  "n": {
+   "深州": "Shenzhou"
+  }
+ },
+ "濮州·明": {
+  "mod": "Pucheng, Fan County, Henan",
+  "n": {
+   "濮州": "Puzhou"
   }
  }
 }

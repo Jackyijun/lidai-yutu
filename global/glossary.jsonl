@@ -2718,6 +2718,7 @@
 {"id":"广宗","kind":"place","zh":"广宗","en":"Guangzong"}
 {"id":"筠州","kind":"place","zh":"筠州","en":"Yunzhou"}
 {"id":"筠州","kind":"place","zh":"洪州高安县","en":"Gao'an County, Hongzhou"}
+{"id":"濮州（河南范县濮城）","kind":"place","zh":"濮州","en":"Puzhou"}
 {"id":"南宫","kind":"place","zh":"南宫","en":"Nangong"}
 {"id":"临江","kind":"place","zh":"临江","en":"Linjiang"}
 {"id":"吴城","kind":"place","zh":"吴城","en":"Wucheng"}
@@ -3705,6 +3706,7 @@
 {"id":"浦项","kind":"place","zh":"浦项","en":"Pohang"}
 {"id":"南京","kind":"place","zh":"南京（东夏）","en":"Nanjing (Eastern Xia)"}
 {"id":"宁古塔","kind":"place","zh":"宁古塔","en":"Ningguta"}
+{"id":"宁古塔（黑龙江宁安）","kind":"place","zh":"宁古塔","en":"Ningguta"}
 {"id":"奄美","kind":"place","zh":"奄美","en":"Amami"}
 {"id":"延吉","kind":"place","zh":"延吉","en":"Yanji"}
 {"id":"依兰","kind":"place","zh":"依兰","en":"Yilan"}
@@ -3759,6 +3761,7 @@
 {"id":"大坂","kind":"place","zh":"大阪","en":"Osaka"}
 {"id":"大坂","kind":"place","zh":"大坂","en":"Ōsaka"}
 {"id":"平安京","kind":"place","zh":"京都","en":"Kyoto"}
+{"id":"平安京","kind":"place","zh":"京都（平安京）","en":"Kyoto (Heian-kyō)"}
 {"id":"平安京","kind":"place","zh":"平安京","en":"Heian-kyō"}
 {"id":"平城京","kind":"place","zh":"平城京","en":"Heijō-kyō"}
 {"id":"藤原京","kind":"place","zh":"藤原京","en":"Fujiwara-kyō"}

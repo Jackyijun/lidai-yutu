@@ -623,7 +623,7 @@
   "yt": "2nd–6th month, 1600",
   "note": "Li Hualong directed a punitive campaign by eight armies of more than 200,000 men from Sichuan, Guizhou and Huguang. Liu Ting broke through Loushan Pass and other strongholds one after another, and in the 6th month he stormed Hailongtun, held by Yang Yinglong. Yang Yinglong burned himself to death, and the Yang family's rule over Bozhou, which had lasted more than seven hundred years, came to an end."
  },
- "battle:满剌加之围": {
+ "battle:马六甲之围": {
   "old": "Siege of Malacca",
   "mod": "Malacca, Malaysia",
   "sides": "Dutch and Johor defeated Portugal (city fell)",
@@ -1213,7 +1213,7 @@
   "note": "After the capital moved to Beijing, Nanjing remained as the auxiliary capital and kept its own Six Ministries. In the 5th month of 1644 Zhu Yousong, Prince of Fu, took the throne here; in the 5th month of the next year the Qing army crossed the Yangtze and Nanjing fell."
  },
  "capital:卡尔希": {
-  "mod": "Karshi, Uzbekistan",
+  "mod": "Qarshi, Uzbekistan",
   "old": "Qarshi",
   "note": "The palace city (Mongolian for \"palace\") that Kebek, khan of the Chagatai, built in Transoxiana; with it the khanate's center shifted west into Transoxiana."
  },
@@ -1285,7 +1285,7 @@
  "capital:多罗萨摩陀罗": {
   "mod": "Halebidu, Karnataka, India",
   "old": "Dorasamudra",
-  "note": "The capital of the Hoysalas, with exquisite star-shaped temples."
+  "note": "The capital of the Hoysalas, with exquisite star-shaped temples; it was destroyed by a Delhi army about 1327."
  },
  "capital:大不里士": {
   "mod": "Tabriz, Iran",
@@ -1397,9 +1397,9 @@
   "mod": "Khiva, Uzbekistan",
   "note": "The Khanate of Khiva moved its capital here around 1619."
  },
- "capital:平安京": {
+ "capital:京都（平安京）": {
   "mod": "Kyoto, Japan",
-  "old": "Heian-kyō",
+  "old": "Kyoto (Heian-kyō)",
   "note": "The residence of the emperor. In 1336 Ashikaga Takauji set up a rival Northern Court here, and from 1338 the Muromachi shogunate was also based here."
  },
  "capital:平江（吴）": {

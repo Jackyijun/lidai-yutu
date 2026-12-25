@@ -1019,8 +1019,8 @@
   "mod": "Shuri, Naha, Okinawa, Japan",
   "note": "The capital of the Ryukyu Kingdom, where Qing envoys came to confer investiture on its kings."
  },
- "capital:平安京": {
-  "old": "Heian-kyō",
+ "capital:京都（平安京）": {
+  "old": "Kyoto (Heian-kyō)",
   "mod": "Kyoto, Japan",
   "note": "The residence of the emperor."
  },
@@ -1117,7 +1117,7 @@
  "capital:果阿": {
   "old": "Goa",
   "mod": "Old Goa, Goa, India",
-  "note": "The capital of Portuguese India; from 1759 the viceroy resided at Nova Goa (Panjim)."
+  "note": "The capital of Portuguese India; from 1759 the viceroy resided at Panjim, which was named Nova Goa and made the capital in 1843."
  },
  "capital:拉合尔（锡克）": {
   "mod": "Lahore, Pakistan",
@@ -2834,7 +2834,7 @@
  },
  "people:楚科奇": {
   "old": "Chukchi",
-  "note": "Reindeer herders and sea hunters of the far northeast of Siberia. In the 18th century they repeatedly defeated Russian forces, and in 1764 Russia abandoned Anadyrsk."
+  "note": "Reindeer herders and sea hunters of the far northeast of Siberia. In the 18th century they repeatedly defeated Russian forces, and in 1764 Russia ordered Anadyrsk abandoned; the withdrawal was completed in 1771."
  },
  "people:科里亚克": {
   "old": "Koryaks",
