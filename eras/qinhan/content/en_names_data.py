@@ -427,4 +427,5 @@ NAMES.update({
     "代县": "Dai County",
     "涅县": "Nie County",
     "临沅（一说）": "Linyuan",
+    "宁都": "Ningdu",
 })

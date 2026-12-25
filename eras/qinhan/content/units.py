@@ -211,7 +211,10 @@ KINGDOM_NOTE = {
     "济南国": ("前164 年齐分出的王国之一，济南王刘辟光参与七国之乱，国除为郡。", "One of the kingdoms carved out of Qi in 164 BC; its king Liu Piguang joined the Rebellion of the Seven States and it became a commandery."),
     "胶西国": ("前164 年齐分出的王国，七国之乱中胶西王刘卬为首谋之一，兵败自杀；后封刘端，前108 年国除。", "Carved out of Qi in 164 BC; its king Liu Ang was among the leaders of the Rebellion of the Seven States and killed himself after defeat; Liu Duan then held it until it was abolished in 108 BC."),
     "衡山国": ("前164 年淮南三分之一，刘勃、刘赐先后为王；前122 年刘赐谋反国除。", "One of the three parts of Huainan from 164 BC, ruled by Liu Bo and then Liu Ci; abolished when Liu Ci was found plotting in 122 BC."),
-    "庐江国": ("前164 年淮南三分之一，刘赐为王，前153 年徙衡山，国除为郡。", "One of the three parts of Huainan from 164 BC under Liu Ci, who was moved to Hengshan in 153 BC, the kingdom becoming a commandery."),
+    "庐江国": ("前164 年淮南三分之一，刘赐为王。国在江南，与越接界；刘赐屡次遣使与越人往来，前153 年改封江北的衡山，国除为郡。图上连江北的舒、皖一带一起画，那里是后来的庐江郡。",
+            "One of the three parts of Huainan from 164 BC, ruled by Liu Ci. The kingdom lay south of the Yangzi and bordered the Yue; Liu Ci repeatedly exchanged envoys "
+            "with them. In 153 BC he was moved to Hengshan, north of the river, and Lujiang became a commandery. The map draws the kingdom together with the area "
+            "around the towns of Shu and Wan north of the river, the later Lujiang Commandery."),
     "济东国": ("前144 年梁分为五之一，以东平之地封刘彭离；前116 年国除。", "One of the five parts of Liang from 144 BC, the area of Dongping given to Liu Pengli; abolished in 116 BC."),
     "常山国": ("前145 年封刘舜为常山王，前114 年国除，分其地为真定国与常山郡。", "Liu Shun was made king of Changshan in 145 BC; in 114 BC the kingdom was abolished and split into the Kingdom of Zhending and Changshan Commandery."),
 }
@@ -229,9 +232,14 @@ JUN_NOTE = {
     "苍梧郡": ("汉苍梧郡是前111 年平南越以后所置。秦的苍梧郡在今湖南南部，见于里耶秦简、岳麓书院秦简，治所未详；一说就是史书里的长沙郡，治长沙。",
             "The Han commandery was set up after the conquest of Nanyue in 111 BC. Qin's Cangwu Commandery, known from the Liye and Yuelu Academy "
             "Qin slips, lay in what is now southern Hunan; its seat is unknown. One view identifies it with the Changsha Commandery of the histories, seated at Changsha."),
-    "九江郡": ("秦的九江郡在图上连今江西各地在内（从《通典》）；岳麓书院秦简见「庐江假守」，一说秦在江西一带另置庐江郡。",
-            "On the map Qin's Jiujiang Commandery takes in present-day Jiangxi, following the Tongdian; the Yuelu Academy Qin slips mention an "
-            "'acting governor of Lujiang', and one view holds that Qin had a separate Lujiang Commandery in the Jiangxi area."),
+    "九江郡": ("秦初置时兼有今江西一带（《水经注》「兼得庐江、豫章之地」），一般认为后来分出庐江郡。",
+            "When Qin first set it up, it also took in the area of present-day Jiangxi (the Shuijing zhu says it 'included the lands of Lujiang "
+            "and Yuzhang'); Lujiang Commandery is generally thought to have been split off later."),
+    "庐江郡": ("这是汉郡，在长江以北，图上从前138 年画起。前212、前209 年画的是秦郡，见于岳麓书院秦简、里耶秦简，在江南，辖今江西大部，治番阳（今鄱阳，推定）。"
+            "郡名什么时候移到江北有两说：景帝时，或武帝元狩二年（前121）；图上从前一说。",
+            "This refers to the Han commandery north of the Yangzi, shown on the map from 138 BC. In 212 and 209 BC the map shows the Qin commandery, "
+            "which lay south of the river and covered most of present-day Jiangxi; it is known from the Yuelu Academy and Liye Qin slips and is thought "
+            "to have been seated at Poyang. There are two views of when the name moved north of the river: under Emperor Jing, or in 121 BC under Emperor Wu; the map follows the former."),
     # 2026-12 谭图审核改正第四批：北地郡单位从西汉用到 184 年，「治某」写的是西汉的马领，东汉的治所与内徙补在这里
     "北地郡": ("东汉治富平；永初五年（111）徙池阳，永建四年（129）复归，永和六年（141）徙冯翊，富平一带弃为羌地。",
             "Under the Eastern Han the seat was at Fuping; the commandery was moved to Chiyang in 111, returned in 129 and was moved into Pingyi "

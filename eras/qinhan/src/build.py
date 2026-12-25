@@ -138,13 +138,20 @@ def load_seeds():
         lon, lat, j = zt[k]
         if any(s["id"] == f"秦·{k}" for s in out):
             sys.exit(f"归属点重名：秦·{k}")
-        out.append(dict(id=f"秦·{k}", n=k, t="r", lon=lon, lat=lat, mod="", note="", dj=None, qj=j, a=[None, end]))
+        out.append(dict(id=f"秦·{k}", n=k, t="r", lon=lon, lat=lat, mod="", note="", dj=None, qj=j, loan=True,
+                        **({} if end is None else {"a": [None, end]})))
     unknown = [k for k in list(SD.TL) + list(SD.XO) + list(SD.DO) + list(SD.QO) + list(QJ.QJ) if k not in {s["id"] for s in out}]
     if unknown:
         sys.exit("沿革或 content/qinjun.py 里写了不存在的点：" + "、".join(unknown))
     badq = sorted(set(QJ.QJ.values()) - {J.qin_unit(k) for k in ZG_JUN})
     if badq:
         sys.exit("content/qinjun.py 里写了不存在的秦郡：" + "、".join(badq))
+    # 两汉郡国名写错，那个点会自成一个单位；年份次序写乱，会取错郡国
+    for tab, val, ok in (("XO", SD.XO, set(J.XIHAN) | set(J.XIHAN_EXTRA)), ("DO", SD.DO, {s["dj"] for s in out if s["dj"]})):
+        for k, v in val.items():
+            v = v if isinstance(v, list) else [(INF, v)]
+            if any(j not in ok for _, j in v) or [y for y, _ in v] != sorted({y for y, _ in v}):
+                sys.exit(f"content/seeds.py 的 {tab}：「{k}」的郡国名写错，或年份没有由早到晚：{v}")
     for s in out:
         s["tl"] = SD.TL.get(s["id"], [(INF, "@")])
         if s["id"] in SD.DO:
@@ -169,6 +176,8 @@ def load_seeds():
 
 
 SEEDS = load_seeds()
+if sorted(ND.jun(ND.ALLQ)) != sorted(J.qin_unit(k) for k in ZG_JUN):
+    sys.exit("content/nodes.py 的 ALLQ 与战国卷的秦郡表不一致")
 SI = {s["id"]: i for i, s in enumerate(SEEDS)}
 
 
@@ -247,6 +256,7 @@ def node_rows():
         for u, p, members in nd["groups"]:
             for m in members:
                 grp[m] = (u, p)
+        lost = set()
         for i, s in enumerate(SEEDS):
             if "a" in s and nd["t"] >= s["a"][1] * 12:      # 这个节点不参与分区的点
                 continue
@@ -258,11 +268,14 @@ def node_rows():
                 pr = nd["pred"](s) if nd.get("pred") else None
                 u, p = pr if pr else grp.get(j, (j, nd["cent"]))
                 if p is None:
+                    lost.add(j)
                     continue
             else:
                 u, p = o, nd["polmap"].get(o, UN.SUB.get(o, o))
             own[i] = u
             pol[u] = p
+        if lost:                                   # 没有中原王朝的节点，漏分的郡会变成无主
+            sys.exit(f"content/nodes.py 的 {nd['label']} 节点：这些郡没有分给任何一方：" + "、".join(sorted(lost)))
         for u in dict.fromkeys(pol.values()):          # 保持先后次序（集合的次序随哈希种子变，成品就不可复现）
             pol.setdefault(u, u)
         if nd.get("junction") == "hanmosanguo":       # 照搬汉末卷的单位（如乌桓）本卷此时可能没有归属点：归属照汉末卷写
@@ -331,8 +344,10 @@ def main():
     for s in SEEDS:
         o = {k: s[k] for k in ("id", "n", "mod", "lon", "lat", "t")}
         if s.get("note"): o["note"] = s["note"]
-        if s.get("a"):                                 # 参与分区的年段；借来的点不进全局地点表
-            o.update(a=s["a"], **{"global": False})
+        if s.get("a"):                                 # 参与分区的年段
+            o["a"] = s["a"]
+        if s.get("loan"):                              # 借战国卷的点不进全局地点表
+            o["global"] = False
         o["ne"] = s.get("ne") or EN.name(s["n"])
         o["mode"] = s.get("mode") or ""
         if s.get("notee"): o["notee"] = s["notee"]

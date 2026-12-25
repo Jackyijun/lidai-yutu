@@ -145,7 +145,7 @@
 {"id":"东郡","n":"东郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:东郡"],"colors":{"qinhan":["#BA7B84","#D58994"]},"en":"Dong Commandery"}
 {"id":"中山国","n":"中山国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:中山国"],"colors":{"qinhan":["#8985B8","#9B94C5"]},"en":"Kingdom of Zhongshan"}
 {"id":"临屯郡","n":"临屯郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:临屯郡"],"colors":{"qinhan":["#D5ADDE","#EDBDF8"]},"en":"Lintun Commandery"}
-{"id":"临江","n":"临江","kind":"state","eras":["qinhan"],"refs":["qinhan:临江"],"colors":{"qinhan":["#A8A86A","#BEBA71"]},"en":"Linjiang"}
+{"id":"临江","n":"临江","kind":"state","eras":["qinhan"],"refs":["qinhan:临江"],"colors":{"qinhan":["#777BB0","#878CCC"]},"en":"Linjiang"}
 {"id":"临淄郡","n":"临淄郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:临淄郡"],"colors":{"qinhan":["#90AFE1","#9DC2FF"]},"en":"Linzi Commandery"}
 {"id":"临淮郡","n":"临淮郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:临淮郡"],"colors":{"qinhan":["#C8BDA1","#DFD0A8"]},"en":"Linhuai Commandery"}
 {"id":"丹扬郡","n":"丹扬郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:丹扬郡"],"colors":{"qinhan":["#8C7DB3","#9E8BC0"]},"en":"Danyang Commandery"}
@@ -189,7 +189,7 @@
 {"id":"南边八部（日逐王比）","n":"南边八部（日逐王比）","kind":"tribe","eras":["qinhan"],"refs":["qinhan:南边八部"],"colors":{"qinhan":["#97C2F0","#AFD5FE"]},"en":"Eight southern tribes (Bi, the Rizhu king)"}
 {"id":"南郡","n":"南郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:南郡"],"colors":{"qinhan":["#B091BF","#C7A1CC"]},"en":"Nan Commandery"}
 {"id":"南阳郡","n":"南阳郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:南阳郡"],"colors":{"qinhan":["#6B8DAA","#799DB6"]},"en":"Nanyang Commandery"}
-{"id":"博阳郡","n":"博阳郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:博阳郡"],"colors":{"qinhan":["#D8BC8F","#F4D199"]},"en":"Boyang Commandery"}
+{"id":"博阳郡","n":"博阳郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:博阳郡"],"colors":{"qinhan":["#6DBCCA","#70D2E3"]},"en":"Boyang Commandery"}
 {"id":"卢芳","n":"卢芳","kind":"state","eras":["qinhan"],"refs":["qinhan:卢芳"],"colors":{"qinhan":["#9A8E7C","#AE9E85"]},"en":"Lu Fang"}
 {"id":"即墨郡","n":"即墨郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:即墨郡"],"colors":{"qinhan":["#CCAAD0","#E7BDDF"]},"en":"Jimo Commandery"}
 {"id":"右北平郡","n":"右北平郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:右北平郡"],"colors":{"qinhan":["#4989A7","#4D9DC1"]},"en":"Youbeiping Commandery"}
@@ -233,12 +233,12 @@
 {"id":"广陵国","n":"广陵国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:广陵国"],"colors":{"qinhan":["#D8BC8F","#F4D199"]},"en":"Kingdom of Guangling"}
 {"id":"广陵郡","n":"广陵郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:广陵郡"],"colors":{"qinhan":["#A1A368","#B4B76E"]},"en":"Guangling Commandery"}
 {"id":"庐江国","n":"庐江国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:庐江国"],"colors":{"qinhan":["#A1A368","#B4B76E"]},"en":"Kingdom of Lujiang"}
-{"id":"庐江郡","n":"庐江郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:庐江郡"],"colors":{"qinhan":["#797DA4","#898EC0"]},"en":"Lujiang Commandery"}
+{"id":"庐江郡","n":"庐江郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:庐江郡"],"colors":{"qinhan":["#97C2F0","#AFD5FE"]},"en":"Lujiang Commandery"}
 {"id":"康居","n":"康居","kind":"tribe","eras":["qinhan","liangjin-nanbeichao"],"refs":["qinhan:康居","liangjin-nanbeichao:康居"],"colors":{"qinhan":["#CF969E","#E2A7AF"],"liangjin-nanbeichao":["#CF969E","#E2A7AF"]},"en":"Kangju"}
 {"id":"弘农郡","n":"弘农郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:弘农郡"],"colors":{"qinhan":["#C9BF83","#DFD289"]},"en":"Hongnong Commandery"}
 {"id":"张掖属国","n":"张掖属国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:张掖属国"],"colors":{"qinhan":["#8EC5EC","#A4D8FD"]},"en":"Zhangye Dependent State"}
 {"id":"张掖郡","n":"张掖郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:张掖郡"],"colors":{"qinhan":["#EDAB9F","#FFBFB4"]},"en":"Zhangye Commandery"}
-{"id":"张楚","n":"张楚","kind":"state","eras":["qinhan"],"refs":["qinhan:张楚"],"colors":{"qinhan":["#429082","#43A594"]},"en":"Zhang Chu"}
+{"id":"张楚","n":"张楚","kind":"state","eras":["qinhan"],"refs":["qinhan:张楚"],"colors":{"qinhan":["#3D8D9B","#3CA2B3"]},"en":"Zhang Chu"}
 {"id":"张步","n":"张步","kind":"state","eras":["qinhan"],"refs":["qinhan:张步"],"colors":{"qinhan":["#9E82B4","#B491CE"]},"en":"Zhang Bu"}
 {"id":"彭城国","n":"彭城国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:彭城国"],"colors":{"qinhan":["#ACB4E1","#C2C8F1"]},"en":"Kingdom of Pengcheng"}
 {"id":"彭宠","n":"彭宠","kind":"state","eras":["qinhan"],"refs":["qinhan:彭宠"],"colors":{"qinhan":["#9C9DBE","#B0AECB"]},"en":"Peng Chong"}
@@ -284,7 +284,7 @@
 {"id":"泰山郡","n":"泰山郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:泰山郡"],"colors":{"qinhan":["#5187AB","#579AC6"]},"en":"Taishan Commandery"}
 {"id":"洞庭郡","n":"洞庭郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:洞庭郡"],"colors":{"qinhan":["#9C8BC0","#B09ACD"]},"en":"Dongting Commandery"}
 {"id":"济东国","n":"济东国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:济东国"],"colors":{"qinhan":["#DEB39C","#FAC3A6"]},"en":"Kingdom of Jidong"}
-{"id":"济北","n":"济北","kind":"state","eras":["qinhan"],"refs":["qinhan:济北"],"colors":{"qinhan":["#8E87BD","#A097D9"]},"en":"Jibei"}
+{"id":"济北","n":"济北","kind":"state","eras":["qinhan"],"refs":["qinhan:济北"],"colors":{"qinhan":["#907C67","#A88C6E"]},"en":"Jibei"}
 {"id":"济北国","n":"济北国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:济北国"],"colors":{"qinhan":["#AEBDE5","#C0D0FC"]},"en":"Kingdom of Jibei"}
 {"id":"济北郡","n":"济北郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:济北郡"],"colors":{"qinhan":["#D6B4B8","#F2C3C9"]},"en":"Jibei Commandery"}
 {"id":"济南国","n":"济南国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:济南国"],"colors":{"qinhan":["#C6BF93","#DCD39A"]},"en":"Kingdom of Jinan"}
@@ -292,12 +292,12 @@
 {"id":"济阴郡","n":"济阴郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:济阴郡"],"colors":{"qinhan":["#A28D54","#B89F58"]},"en":"Jiyin Commandery"}
 {"id":"浑邪王","n":"浑邪王","kind":"tribe","eras":["qinhan"],"refs":["qinhan:浑邪王"],"colors":{"qinhan":["#83854A","#96984F"]},"en":"Hunye king"}
 {"id":"涿郡","n":"涿郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:涿郡"],"colors":{"qinhan":["#D8BC8F","#F4D199"]},"en":"Zhuo Commandery"}
-{"id":"淮南国","n":"淮南国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:淮南国"],"colors":{"qinhan":["#C3B888","#DCCC92"]},"en":"Kingdom of Huainan"}
+{"id":"淮南国","n":"淮南国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:淮南国"],"colors":{"qinhan":["#E2B0A7","#FFBFB4"]},"en":"Kingdom of Huainan"}
 {"id":"淮阳国","n":"淮阳国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:淮阳国"],"colors":{"qinhan":["#B4845C","#CE9463"]},"en":"Kingdom of Huaiyang"}
 {"id":"淮阳郡","n":"淮阳郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:淮阳郡"],"colors":{"qinhan":["#A5C7BA","#ADDDCB"]},"en":"Huaiyang Commandery"}
 {"id":"清河国","n":"清河国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:清河国"],"colors":{"qinhan":["#D5ADDE","#EDBDF8"]},"en":"Kingdom of Qinghe"}
 {"id":"清河郡","n":"清河郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:清河郡"],"colors":{"qinhan":["#CEB0E5","#E3C1FE"]},"en":"Qinghe Commandery"}
-{"id":"渔阳郡","n":"渔阳郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:渔阳郡"],"colors":{"qinhan":["#A16D8F","#BA7BA4"]},"en":"Yuyang Commandery"}
+{"id":"渔阳郡","n":"渔阳郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:渔阳郡"],"colors":{"qinhan":["#778099","#8592B5"]},"en":"Yuyang Commandery"}
 {"id":"滇","n":"滇","kind":"state","eras":["qinhan"],"refs":["qinhan:滇"],"colors":{"qinhan":["#DEB39C","#FAC3A6"]},"en":"Dian"}
 {"id":"濊貊","n":"濊貊","kind":"tribe","eras":["qinhan","liangjin-nanbeichao"],"refs":["qinhan:濊貊","liangjin-nanbeichao:濊貊"],"colors":{"qinhan":["#4989A7","#4D9DC1"],"liangjin-nanbeichao":["#4989A7","#4D9DC1"]},"en":"Yemaek"}
 {"id":"燕国","n":"燕国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:燕国"],"colors":{"qinhan":["#B4845C","#CE9463"]},"en":"Kingdom of Yan"}

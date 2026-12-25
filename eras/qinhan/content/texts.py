@@ -26,11 +26,12 @@ TEXT = {
     "q208a": dict(era="二世二年十二月", era_en="Second Emperor, year 2, 12th month",
                   t="陈胜败死", te="Chen Sheng killed", sh="陈胜死", she="Chen Sheng dies",
                   d="章邯破周文于曹阳、渑池，吴广为部将田臧所杀，荥阳之围解。十二月章邯攻陈，陈胜败走，至下城父为御者庄贾所杀，张楚瓦解。"
-                    "赵王武臣为部将李良所杀，张耳、陈余立赵歇为赵王；周巿立魏公子咎为魏王，都临济。张楚余部秦嘉立景驹为楚王。",
+                    "赵王武臣为部将李良所杀，张耳、陈余立赵歇为赵王；周巿立魏公子咎为魏王，都临济。张楚余部秦嘉立景驹为楚王。番阳令吴芮也已与英布一同叛秦，以女妻之。",
                   de="Zhang Han broke Zhou Wen at Caoyang and Mianchi, Wu Guang was killed by his officer Tian Zang and the siege of Xingyang was lifted. In "
                      "the 12th month Zhang Han attacked Chen; Chen Sheng fled and was killed at Xiachengfu by his charioteer Zhuang Jia, and Zhang Chu "
                      "collapsed. Wu Chen, king of Zhao, was killed by his general Li Liang, and Zhang Er and Chen Yu set up Zhao Xie as king of Zhao; Zhou "
-                     "Fu set up Prince Jiu of Wei as king of Wei at Linji. Qin Jia, of Zhang Chu's remnant forces, made Jing Ju king of Chu."),
+                     "Fu set up Prince Jiu of Wei as king of Wei at Linji. Qin Jia, of Zhang Chu's remnant forces, made Jing Ju king of Chu. Wu Rui, magistrate "
+                     "of Poyang, had by now also turned against Qin together with Ying Bu, to whom he gave his daughter in marriage."),
     "q208b": dict(era="二世二年六月", era_en="Second Emperor, year 2, 6th month",
                   t="立楚怀王", te="King Huai of Chu installed", sh="立怀王", she="King Huai",
                   d="项梁渡江北上，并陈婴、英布、蒲将军之众，击杀秦嘉，景驹走死梁地，刘邦来属。章邯破临济，魏王咎自焚，救魏的齐王田儋战死。六月项梁用范增之计，"
@@ -70,14 +71,14 @@ TEXT = {
                   t="子婴出降·秦亡", te="Ziying surrenders · fall of Qin", sh="秦亡", she="Qin falls",
                   d="子婴诛赵高。汉元年十月，刘邦军至霸上，子婴素车白马，系颈以组，封皇帝玺符节，降于轵道旁，秦亡（通鉴系此年，教科书多作前207）。"
                     "刘邦入咸阳，封府库，还军霸上，与关中父老约法三章。十二月项羽破函谷关，至戏，鸿门宴上刘邦脱身；项羽屠咸阳，杀子婴，焚秦宫室。"
-                    "南海尉赵佗绝道自守，闽越无诸亦据闽中自保。",
+                    "南海尉赵佗绝道自守。闽越的无诸、东瓯的摇先已率越人归附番阳令吴芮，随诸侯灭秦。",
                   de="Ziying had Zhao Gao put to death. In the 10th month of Han year 1, when Liu Bang's army reached Bashang, Ziying came out in a plain "
                      "white carriage drawn by white horses, a cord round his neck, bearing the sealed imperial seals and tallies, and surrendered beside "
                      "the Zhi road: Qin had fallen (the Tongjian dates this to this year; many textbooks give 207 BC). Liu Bang entered Xianyang, sealed "
                      "the treasuries, returned to Bashang and agreed a three-article code with the elders of Guanzhong. In the 12th month Xiang Yu broke "
                      "through the Hangu Pass to Xi, where Liu Bang slipped away from the Hongmen banquet; Xiang Yu then sacked Xianyang, killed Ziying "
-                     "and burned the Qin palaces. Zhao Tuo, commandant of Nanhai, cut the roads and held the south for himself, and Wuzhu of Minyue too "
-                     "went his own way."),
+                     "and burned the Qin palaces. Zhao Tuo, commandant of Nanhai, cut the roads and held the south for himself. Wuzhu of Minyue and "
+                     "Yao of Dong'ou had already brought their Yue followers over to Wu Rui, magistrate of Poyang, and joined the lords in destroying Qin."),
     "q206b": dict(era="汉元年二月", era_en="Han year 1, 2nd month",
                   t="分封十八王", te="The Eighteen Kings enfeoffed", sh="十八王", she="18 kings",
                   d="项羽尊怀王为义帝，自立为西楚霸王，王梁楚九郡，都彭城；分天下为十八国：刘邦为汉王，王巴蜀汉中；三分关中，以章邯、司马欣、董翳为雍、塞、翟王"

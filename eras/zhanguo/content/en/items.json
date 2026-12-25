@@ -997,7 +997,7 @@
  },
  "jun:九江郡": {
   "mod": "Seat: Shouchun (Shou County, Anhui)",
-  "note": "Set up after the destruction of Chu. On the map it takes in present-day Jiangxi, following the Tongdian; the Yuelu Academy Qin slips mention an \"acting governor of Lujiang\", and one view holds that Qin had a separate Lujiang Commandery in the Jiangxi area.",
+  "note": "Set up after the destruction of Chu. At first it also took in the area of present-day Jiangxi (the Shuijing zhu says it \"included the lands of Lujiang and Yuzhang\"); Lujiang Commandery is generally thought to have been split off later.",
   "old": "Jiujiang Commandery",
   "zhi": "Shouchun"
  },
@@ -1102,6 +1102,12 @@
   "note": "Set up after the Yan capital Ji was taken (one view: Qin had no Guangyang Commandery).",
   "old": "Guangyang Commandery",
   "zhi": "Ji"
+ },
+ "jun:庐江郡": {
+  "mod": "Seat: Poyang (Poyang, Jiangxi; seat inferred)",
+  "note": "It covered most of present-day Jiangxi and is generally thought to have been split off from Jiujiang Commandery, at an unknown date. A Yuelu Academy Qin slip reads \"the chancellor submitted a letter from the acting governor of Lujiang\"; Liye Qin slip 8-1873 records that in the 35th year of the First Emperor (212 BC) someone \"moved to Lujiang with the whole household\"; and the Shuijing zhu says of Nanchang that \"Qin made it the southern part of Lujiang\", which Tan Qixiang takes to mean the seat of the commandery's southern commandant. The seat at Poyang follows Tan Qixiang's Historical Atlas of China. In the time of Emperor Jing or Emperor Wu of Han the name moved north of the Yangtze, to a commandery seated at the town of Shu.",
+  "old": "Lujiang Commandery",
+  "zhi": "Poyang"
  },
  "jun:恒山郡": {
   "mod": "Seat: Dongyuan (NE of Shijiazhuang, Hebei)",
@@ -2366,7 +2372,7 @@
  },
  "town:番": {
   "mod": "Poyang, Jiangxi",
-  "note": "Southeastern frontier of Chu (Lord of Po).",
+  "note": "Southeastern frontier of Chu. Qin set up Poyang County here; its magistrate, Wu Rui, was known as the Lord of Po.",
   "old": "Po"
  },
  "town:皖": {
