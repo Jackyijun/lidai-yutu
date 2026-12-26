@@ -527,6 +527,7 @@ def to_v1(slug, G, D, inline=None):
     """inline 见 load()。source.json 不带疆域色，各政权的 color 先空着，由 core/v1/overlay.py 按 global/palette.toml 填"""
     fam = "A" if "states" in D else "B"
     clock = Clock(slug, fam)
+    mon = 1 if clock.monthly else 12                     # 点的参与年段 a、起显年 v：按月的卷直接记月序号
     sn0 = G["snaps"][0]
     if fam == "A":
         inline = True
@@ -580,15 +581,15 @@ def to_v1(slug, G, D, inline=None):
             polities.append(p)
         for s in D["seeds"]:
             p = {"key": s["id"], "n": s["n"], "mod": s["mod"], "lon": s["lon"], "lat": s["lat"], "kind": s["t"]}
-            if "a" in s:                         # 参与分区的年段 [加入年, 退出年]（隋唐卷 670 年起补的点）：同春秋、战国的 ^年份、~年份
+            if "a" in s:                         # 参与分区的年段 [加入年, 退出年]（隋唐卷 670 年起补的点；秦汉卷记月序号）：同春秋、战国的 ^年份、~年份
                 if s["a"][0] is not None:
-                    p["t0"] = s["a"][0] * 12
+                    p["t0"] = s["a"][0] * mon
                 if s["a"][1] is not None:
-                    p["t1"] = s["a"][1] * 12 - 1
+                    p["t1"] = s["a"][1] * mon - 1
             if s.get("global") is False:         # 不进全局地点表（秦汉卷借战国卷的点画秦郡界）
                 p["global"] = False
-            if "v" in s:                         # 从这一年起才在页面上显示（州未置、城未建以前不画；隋唐、唐宋、宋元、元明、清卷）
-                p["v0"] = s["v"] * 12
+            if "v" in s:                         # 从这一年起才在页面上显示（州未置、城未建以前不画；隋唐、唐宋、宋元、元明、清卷；秦汉卷记月序号）
+                p["v0"] = s["v"] * mon
             if "nm" in s:
                 p["names"] = [[clock.since(t), nm] for t, nm in s["nm"]]
             for k in ("jn", "jnm", "note"):
@@ -632,6 +633,7 @@ def from_v1(b):
     lg, slug = b["_legacy"], b["era"]
     fam, form, inline = lg["fam"], lg["form"], lg["inline"]
     clock = Clock(slug, fam)
+    mon = 1 if clock.monthly else 12                     # 点的参与年段 a、起显年 v：按月的卷直接记月序号
     pool = b["geom"]
     G, D = {}, {}
     for k, v in b["base"].items():
@@ -687,11 +689,11 @@ def from_v1(b):
             if "jnm" in p:
                 s["jnm"] = [[clock.since_back(t), v] for t, v in p["jnm"]]
             if "t0" in p or "t1" in p:
-                s["a"] = [p["t0"] // 12 if "t0" in p else None, (p["t1"] + 1) // 12 if "t1" in p else None]
+                s["a"] = [p["t0"] // mon if "t0" in p else None, (p["t1"] + 1) // mon if "t1" in p else None]
             if p.get("global") is False:
                 s["global"] = False
             if "v0" in p:
-                s["v"] = p["v0"] // 12
+                s["v"] = p["v0"] // mon
             for k, k2 in (("ne", "n"), ("nme", "names"), ("mode", "mod"), ("notee", "note"), ("jne", "jn"), ("jnme", "jnm")):
                 if k2 in p.get("en", {}):
                     s[k] = p["en"][k2]

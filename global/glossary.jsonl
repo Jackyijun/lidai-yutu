@@ -3512,6 +3512,7 @@
 {"id":"鸭绿江口","kind":"place","zh":"鸭绿江口","en":"Yalu estuary"}
 {"id":"卡加延德奥罗","kind":"place","zh":"卡加延德奥罗","en":"Cagayan de Oro"}
 {"id":"哈达","kind":"place","zh":"哈达","en":"Hada"}
+{"id":"高句骊","kind":"place","zh":"高句骊","en":"Gaogouli"}
 {"id":"公主岭","kind":"place","zh":"公主岭","en":"Gongzhuling"}
 {"id":"赫图阿拉","kind":"place","zh":"赫图阿拉","en":"Hetu Ala"}
 {"id":"扶余","kind":"place","zh":"扶余","en":"Fuyu"}
@@ -4051,7 +4052,7 @@
 {"id":"北海国","kind":"polity","zh":"北海国","en":"Kingdom of Beihai"}
 {"id":"北海郡","kind":"polity","zh":"北海郡","en":"Beihai Commandery"}
 {"id":"北道诸国（龟兹·焉耆）","kind":"polity","zh":"北道诸国（龟兹·焉耆）","en":"Northern-route states (Kucha and Karasahr)"}
-{"id":"千乘郡","kind":"polity","zh":"千乘郡","en":"Qiancheng Commandery"}
+{"id":"千乘郡","kind":"polity","zh":"千乘郡","en":"Qiansheng Commandery"}
 {"id":"单于本部","kind":"polity","zh":"单于本部","en":"Chanyu's own domain"}
 {"id":"南匈奴","kind":"polity","zh":"南匈奴","en":"Southern Xiongnu"}
 {"id":"南海郡","kind":"polity","zh":"南海郡","en":"Nanhai Commandery"}
@@ -4060,6 +4061,7 @@
 {"id":"南郡","kind":"polity","zh":"南郡","en":"Nan Commandery"}
 {"id":"南阳郡","kind":"polity","zh":"南阳郡","en":"Nanyang Commandery"}
 {"id":"博阳郡","kind":"polity","zh":"博阳郡","en":"Boyang Commandery"}
+{"id":"博陵郡","kind":"polity","zh":"博陵郡","en":"Boling Commandery"}
 {"id":"卢芳","kind":"polity","zh":"卢芳","en":"Lu Fang"}
 {"id":"即墨郡","kind":"polity","zh":"即墨郡","en":"Jimo Commandery"}
 {"id":"右北平郡","kind":"polity","zh":"右北平郡","en":"Youbeiping Commandery"}
@@ -4207,6 +4209,7 @@
 {"id":"西域诸国","kind":"polity","zh":"西域诸国","en":"States of the Western Regions"}
 {"id":"西楚","kind":"polity","zh":"西楚","en":"Western Chu"}
 {"id":"西河郡","kind":"polity","zh":"西河郡","en":"Xihe Commandery"}
+{"id":"西海郡","kind":"polity","zh":"西海郡","en":"Xihai Commandery"}
 {"id":"西魏·秦汉","kind":"polity","zh":"西魏","en":"Western Wei"}
 {"id":"诸羌","kind":"polity","zh":"羌","en":"Qiang tribes"}
 {"id":"诸羌","kind":"polity","zh":"诸羌","en":"Qiang tribes"}

@@ -155,21 +155,24 @@ def load_seeds():
             sys.exit(f"归属点重名：秦·{k}")
         out.append(dict(id=f"秦·{k}", n=k, t="r", lon=lon, lat=lat, mod="", note="", dj=both[k]["j"] if k in both else None, qj=j,
                         loc=True, **({} if end is None else {"a": [None, end]})))
-    for s in out:                                      # 参与分区的年段 [起, 止)，没写的一头为 None
+    for s in out:                                      # 参与分区的年段 [起, 止)，没写的一头为 None；这里写年，出 source.json 时换成月序号
         if s["id"] in SD.SINCE:
-            if not s.get("loc"):                       # 页面按月序号读显示的点的年段，这里写的是年
-                sys.exit(f"content/seeds.py 的 SINCE：「{s['id']}」不是只参与分区的补点（loc=True），不能写")
             s["a"] = [SD.SINCE[s["id"]], (s.get("a") or [None, None])[1]]
-            if s["a"][1] is not None and s["a"][0] >= s["a"][1]:
-                sys.exit(f"content/seeds.py 的 SINCE、ZGP：「{s['id']}」的起年不早于止年")
-    unknown = [k for k in list(SD.TL) + list(SD.XO) + list(SD.DO) + list(SD.QO) + list(SD.SINCE) + list(QJ.QJ) if k not in {s["id"] for s in out}]
+        if s["id"] in SD.UNTIL:
+            s["a"] = [(s.get("a") or [None])[0], SD.UNTIL[s["id"]]]
+        if s.get("a") and None not in s["a"] and s["a"][0] >= s["a"][1]:
+            sys.exit(f"content/seeds.py 的 SINCE、UNTIL、ZGP：「{s['id']}」的起年不早于止年")
+    unknown = [k for k in list(SD.TL) + list(SD.XO) + list(SD.DO) + list(SD.QO) + list(SD.SINCE) + list(SD.UNTIL) + list(SD.SHOW) + list(QJ.QJ) if k not in {s["id"] for s in out}]
     if unknown:
         sys.exit("沿革或 content/qinjun.py 里写了不存在的点：" + "、".join(unknown))
+    late = [s["id"] for s in out if s["id"] in SD.SHOW and (s["t"] == "r" or s.get("loc") or not -212 < SD.SHOW[s["id"]] <= 184)]
+    if late:
+        sys.exit("content/seeds.py 的 SHOW：只给页面上显示的点写，年份要在本卷以内：" + "、".join(late))
     badq = sorted(set(QJ.QJ.values()) - {J.qin_unit(k) for k in ZG_JUN})
     if badq:
         sys.exit("content/qinjun.py 里写了不存在的秦郡：" + "、".join(badq))
     # 两汉郡国名写错，那个点会自成一个单位；年份次序写乱，会取错郡国
-    for tab, val, ok in (("XO", SD.XO, set(J.XIHAN) | set(J.XIHAN_EXTRA)), ("DO", SD.DO, {s["dj"] for s in out if s["dj"]} | set(J.DONGHAN_EXTRA))):
+    for tab, val, ok in (("XO", SD.XO, set(J.XIHAN) | set(J.XIHAN_EXTRA) | {"济北国"}), ("DO", SD.DO, {s["dj"] for s in out if s["dj"]} | set(J.DONGHAN_EXTRA) | set(J.SHENG))):
         for k, v in val.items():
             v = v if isinstance(v, list) else [(INF, v)]
             if any(j not in ok for _, j in v) or [y for y, _ in v] != sorted({y for y, _ in v}):
@@ -209,7 +212,107 @@ def jun_at(s, node):
         return s["qj"]
     if sys_ == "X":
         return tl_at(s["xj"], node["t"])
+    x = tl_at(s["xj"], 2 * 12)                         # 元始二年属哪一郡国：东汉初还没有省并的十国照这个归
+    if any(a * 12 <= node["t"] < b * 12 for a, b in J.SHENG.get(x, ())):
+        return x
     return tl_at(s["dj"], node["t"]) if isinstance(s["dj"], list) else s["dj"]      # 按年代写的东汉郡国（永昌郡治：69 年以前属益州郡）
+
+
+# ================================================================ 郡国沿革（content/yange.tsv）
+DN = {j for s in SEEDS for j in ([x for _, x in s["dj"]] if isinstance(s["dj"], list) else [s["dj"]])} - (set(J.SHENG) - {"河间国"})      # 东汉郡国（省并的十国里只有河间国后来复置）
+QIN = {J.qin_unit(k) for k in ZG_JUN}
+KNOWN = set(J.XIHAN) | set(J.XIHAN_EXTRA) | DN | set(J.SHENG) | set(UN.KINGDOM_NOTE) | QIN      # 图上可以有的单位
+NAMES = KNOWN | {n for h in J.YANGE.values() for _, _, n, _ in h["row"] if n}      # 加上只作当年名字的
+for (_s, _k), _h in J.YANGE.items():
+    _bad = [_k] if _k not in (set(J.XIHAN) | {"济北国"} if _s == "X" else DN | set(J.SHENG)) else []
+    _bad += [u for _, u, _, _ in _h["row"] if u not in KNOWN]
+    _bad += [n for _, _, n, _ in _h["row"] if n in KNOWN and n != "泗水郡"]      # 有同名单位的直接写那个单位；秦的泗水郡在别处，东汉初的泗水郡只能写成当年的名字
+    _bad += [x for x in _h["src"] if x not in NAMES]
+    if _bad:
+        sys.exit(f"content/yange.tsv：{'西汉' if _s == 'X' else '东汉'}「{_k}」一行里，图上没有这个单位，或已有同名单位、不该写成「=」：{'、'.join(_bad)}")
+for _t, _ks in (("content/jun.py 的 DH_ZHI、QIN_ZHI", {*J.DH_ZHI, *J.QIN_ZHI}), ("content/units.py 的 JUN_NOTE、QIN_NOTE", {*UN.JUN_NOTE, *UN.QIN_NOTE})):
+    if _bad := sorted(_ks - KNOWN):
+        sys.exit(f"{_t}：图上没有这些郡国：{'、'.join(_bad)}")
+
+
+EARLY = QIN | {u for nd in ND.NODES if nd["sys"] == "Q" for u, _, _ in nd["groups"]}      # 秦、楚汉、汉初的节点也画的单位
+
+
+def unit_of(j, node, grp, hit=None):
+    """郡国 j 在这个节点画成哪个单位 → (单位, 政权, 当年的名字或 None)：分给群雄（groups）的归他们，其余照 content/yange.tsv 换成当年的。
+    hit：收下 groups 里用到了的郡国名"""
+    seen = []
+    while j not in grp:
+        h = J.YANGE.get((node["sys"], j))
+        u, lab = next((u, lab) for y, u, lab, _ in reversed(h["row"]) if y is None or node["t"] >= y * 12) if h else (j, None)
+        if u == j or lab and u not in grp:
+            return u, node["cent"], lab
+        seen.append(j)
+        if u in seen:
+            sys.exit(f"content/yange.tsv：{'、'.join(seen)} 互相指来指去")
+        j = u
+    if hit is not None:
+        hit.add(j)
+    return (*grp[j], None)
+
+
+def lineage(k):
+    """郡国 k 前164 年以来的沿革，西汉、东汉接成一条 → (chain, inside)
+    chain   [[起年或 None, 当年的名字, 是不是属别的郡国, 东汉用字不同的写法]]，东汉起头的一项年份写 25
+    inside  [(起年或 None, 止年, 王国)]：作大王国支郡的年段"""
+    if k != "内史" and k in QIN - set(J.XIHAN) - DN:      # 两汉又用过的秦郡名（淮阳郡、邯郸郡、城阳郡）：看用它的那个郡国
+        k = next((b for (_, b), h in J.YANGE.items() if any(u == k and not under for _, u, _, under in h["row"])), k)
+    x = k if k in J.XIHAN or ("X", k) in J.YANGE else J.XH_OF_DH.get(k)
+    if x != k and x in DN:                             # 由仍在的郡国分出来的（任城国、吴郡、属国），不算它的前身
+        x = None
+    d = k if k in DN else next((b for b, a in J.XH_OF_DH.items() if a == k), k if ("D", k) in J.YANGE else None)
+    chain, inside = [], []
+    for sys_, b in (("X", x), ("D", d)):
+        if b is None:
+            continue
+        row = J.YANGE[sys_, b]["row"] if (sys_, b) in J.YANGE else [(None, b, None, "")]
+        for i, (y, u, lab, under) in enumerate(row):
+            if under:                                  # 属哪个郡国，写它当时的名字：起头的一项看设郡前夕，其余看并进去那年
+                u, _, lab = unit_of(u, dict(sys=sys_, t=row[i + 1][0] * 12 - 1 if y is None else y * 12, cent=None), {})
+            n = lab or u
+            if under == "在":
+                inside.append((y, row[i + 1][0], n))
+                continue
+            if chain and chain[-1][1:3] == [n, bool(under)]:
+                continue
+            if chain and EN.name(chain[-1][1]) == EN.name(n) and chain[-1][2] == bool(under):      # 两志用字不同的（丹扬、丹阳）不算改名，只注一句
+                chain[-1][3] = n
+                continue
+            chain.append([None if not chain else 25 if y is None else y, n, bool(under), ""])
+    src = (J.YANGE.get(("X", x)) or J.YANGE.get(("D", d)) or {}).get("src")
+    if chain and chain[0][2] and src:
+        chain[0][1] = "、".join(src)
+    return chain, inside
+
+
+def lineage_note(k):
+    """说明里「沿革」一行（中, 英）；从头到尾没有变过的没有。秦、汉初也有这个单位的，写明从前164 年起"""
+    chain, inside = lineage(k)
+    if len(chain) < 2 and not inside:
+        return "", ""
+    T0, early = -164, k in EARLY and len(chain) > 1
+
+    def en_list(n):
+        e = ["the " * x.startswith("Kingdom") + x for x in map(EN.name, n.split("、"))]
+        return ", ".join(e[:-1]) + (" and " if len(e) > 1 else "") + e[-1]
+    zh, en = [], []
+    for y, n, under, alt in chain if len(chain) > 1 else []:
+        when = [] if y is None else ["东汉初"] if y == 25 else [ytxt(y)]
+        whene = "" if y is None else " (early Eastern Han)" if y == 25 else f" ({ytxt(y, True)})"
+        when += [f"东汉写作{alt}"] * bool(alt)
+        zh.append(("原属" if y is None else "属") * under + n + f"（{'，'.join(when)}）" * bool(when))
+        en.append(("originally " * (y is None) + f"part of {en_list(n)}" if under else EN.name(n)) + whene)
+    zh, en = [" → ".join(zh)] * bool(zh), [" → ".join(en)] * bool(en)
+    for a, b, n in inside:                             # 大王国的支郡，都在公元前
+        a = T0 if a is None else a
+        zh.append(f"{ytxt(a)}—{ytxt(b)} 年在{n}境内")
+        en.append(f"within {en_list(n)} from {-a} to {ytxt(b, True)}")
+    return "沿革" + f"（{ytxt(T0)} 年起）" * early + "：" + "；".join(zh) + "。", "History" + f" from {ytxt(T0, True)}" * early + ": " + "; ".join(en) + "."
 
 
 # ================================================================ 单位
@@ -227,13 +330,24 @@ def add_unit(k, kind="zhen", **kw):
 
 
 def jun_note(k):
-    """郡国的说明：治所"""
+    """郡国的说明：治所（秦、西汉、东汉不同的都写上）"""
     if k in J.XIHAN or k in J.XIHAN_EXTRA:
         seat, _, _, se = (J.XIHAN.get(k) or J.XIHAN_EXTRA[k])
+        d, de, y = (*J.DH_ZHI.get(k, ("", "")), None)[:3]
+        q, qe = J.QIN_ZHI.get(k, ("", ""))
+        if q:                                          # 秦、汉初的节点也画这个郡，治所和西汉的不同
+            if d:
+                return (f"秦治{q}，西汉治{seat}，东汉{'又' * (d == q)}治{d}。",
+                        f"Seat at {qe} under Qin, at {se} under the Western Han and at {de}{' again' * (d == q)} under the Eastern Han.")
+            two = not UN.JUN_NOTE.get(k, ("",))[0].startswith("东汉治")      # 东汉没有搬（北地郡的写在 units.py）
+            return f"秦治{q}，{'两汉' if two else '西汉'}治{seat}。", f"Seat at {qe} under Qin and at {se} under {'Han' if two else 'the Western Han'}."
+        if d:
+            return f"治{seat}，{f'{y} 年' if y else '东汉'}移治{d}。", f"Seat at {se}; moved to {de} {f'in {y}' if y else 'under the Eastern Han'}."
         return f"治{seat}。", f"Seat at {se}."
-    if k in {J.qin_unit(q) for q in ZG_JUN}:
+    if k in QIN:
         it = next(it for q, it in ZG_JUN.items() if J.qin_unit(q) == k)
-        return it["note"] + ("" if it["note"].endswith("。") else "。") + f"治{it['zhi']}。", (it.get("enote") or "") + f" Seat at {it.get('ezhi', '')}."
+        zh, en = UN.QIN_NOTE.get(k) or (it["note"], it.get("enote") or "")
+        return zh + ("" if zh.endswith("。") else "。") + f"治{it['zhi']}。", en + f" Seat at {it.get('ezhi', '')}."
     if k in J.DONGHAN_EXTRA:
         seat, se = J.DONGHAN_EXTRA[k]
         return f"治{seat}。", f"Seat at {se}."
@@ -246,7 +360,7 @@ def jun_note(k):
     return "", ""
 
 
-DH_SEAT = {"清河国": ("甘陵", "Ganling"), "任城国": ("任城", "Rencheng"), "牂牁郡": ("故且兰", "Guqielan"),
+DH_SEAT = {"清河国": ("清阳，东汉移治甘陵", "Qingyang; moved to Ganling under the Eastern Han"), "任城国": ("任城", "Rencheng"), "牂牁郡": ("故且兰", "Guqielan"),
            "越巂郡": ("邛都", "Qiongdu"), "辽东属国": ("昌辽", "Changliao"), "沛国": ("相", "Xiang"),
            "乐安国": ("临济", "Linji"), "北海国": ("剧", "Ju"), "居延属国": ("居延", "Juyan"),
            "永昌郡": ("不韦", "Buwei"), "张掖属国": ("", "")}
@@ -276,10 +390,12 @@ def node_rows():
         bad = sorted((set(nd["ext"]) | set(nd["seat"].values())) - set(SI))
         if bad:
             sys.exit(f"content/nodes.py 的 {nd['label']} 节点：ext、seat 里写了不存在的点：{'、'.join(bad)}")
-        own, pol, lab, labe, seat = [None] * len(SEEDS), {}, {}, {}, {}
-        grp = {}                                   # 郡 → (单位, 政权)
+        own, pol, lab = [None] * len(SEEDS), {}, {}      # lab：单位 → 当年的名字（None 为单位本名）
+        grp, hit = {}, set()                       # 郡 → (单位, 政权)；用到了的郡
         for u, p, members in nd["groups"]:
             for m in members:
+                if m in grp and nd["sys"] != "Q":
+                    sys.exit(f"content/nodes*.py 的 {nd['label']} 节点：groups 里「{m}」写给了两家")
                 grp[m] = (u, p)
         lost = set()
         for i, s in enumerate(SEEDS):
@@ -292,14 +408,18 @@ def node_rows():
             if o == "@":
                 j = jun_at(s, nd)
                 pr = nd["pred"](s) if nd.get("pred") else None
-                u, p = pr if pr else grp.get(j, (j, nd["cent"]))
+                u, p, n = (*pr, None) if pr else unit_of(j, nd, grp, hit)
                 if p is None:
                     lost.add(j)
                     continue
+                if lab.setdefault(u, n) != n:
+                    sys.exit(f"content/yange.tsv：{nd['label']} 节点的单位「{u}」有两个名字：{lab[u] or u}、{n or u}")
             else:
                 u, p = o, nd["polmap"].get(o, UN.SUB.get(o, o))
             own[i] = u
             pol[u] = p
+        if nd["sys"] != "Q" and set(grp) - hit:   # 群雄名下写错了郡国名，那里会悄悄归了别人
+            sys.exit(f"content/nodes*.py 的 {nd['label']} 节点：groups 里的这些郡国没有一个点：" + "、".join(sorted(set(grp) - hit)))
         if lost:                                   # 没有中原王朝的节点，漏分的郡会变成无主
             sys.exit(f"content/nodes.py 的 {nd['label']} 节点：这些郡没有分给任何一方：" + "、".join(sorted(lost)))
         for u in dict.fromkeys(pol.values()):          # 保持先后次序（集合的次序随哈希种子变，成品就不可复现）
@@ -311,7 +431,11 @@ def node_rows():
                 if uk != "汉" and mine in UK:
                     pk = HM[1]["units"][int(pk)]["k"]
                     pol.setdefault(mine, ND.HM_UNIT.get(pk, pk))
-        rows.append(dict(nd=nd, own=own, pol=pol))
+        lab = {**{u: n for u, n in lab.items() if n}, **nd["lab"]}
+        same = [n for n, c in Counter(lab.get(u, UNITS[UK[u]]["n"] if u in UK else u) for u in dict.fromkeys(own) if u).items() if c > 1]
+        if same:
+            sys.exit(f"{nd['label']} 节点有两个单位写成同一个名字：" + "、".join(same))
+        rows.append(dict(nd=nd, own=own, pol=pol, lab=lab))
     return rows
 
 
@@ -324,6 +448,7 @@ def main():
                 zh, en = UN.KINGDOM_NOTE.get(u) or jun_note(u)
                 if u in UN.JUN_NOTE:                   # 郡的得名、建郡年代
                     zh, en = zh + UN.JUN_NOTE[u][0], (en + " " if en else "") + UN.JUN_NOTE[u][1]
+                zh, en = ("\n".join(x for x in (a, b) if x) for a, b in zip((zh, en), lineage_note(u)))      # 悬停只显示第一行，沿革点开才看见
                 add_unit(u, "zhen", note=zh, notee=en)
         for u, p in r["pol"].items():
             if u not in UK or p not in UK:
@@ -335,11 +460,11 @@ def main():
         sn = dict(y=nd["t"], tp=nd["tp"], era=nd["era"], era2=nd.get("era2", ""), t=nd["title"], d=nd["desc"],
                   own=[UK[x] if x else -1 for x in r["own"]],
                   pol={UK[k]: UK[v] for k, v in r["pol"].items()},
-                  lab={UK[k]: v for k, v in nd["lab"].items() if k in UK},
+                  lab={UK[k]: v for k, v in r["lab"].items() if k in UK},
                   seat={UK[k]: SI[v] for k, v in nd["seat"].items() if k in UK and v in SI},
                   h=[UK[k] for k in nd["h"] if k in UK],
                   erae=nd["era_en"], te=nd["title_en"], de=nd["desc_en"],
-                  labe={UK[k]: v for k, v in nd["lab_en"].items() if k in UK},
+                  labe={UK[k]: nd["lab_en"][k] if k in nd["lab_en"] else EN.name(v) for k, v in r["lab"].items() if k in UK},
                   sh=nd["short"], she=nd["short_en"])
         if nd.get("era2_en"):
             sn["era2e"] = nd["era2_en"]
@@ -370,8 +495,10 @@ def main():
     for s in SEEDS:
         o = {k: s[k] for k in ("id", "n", "mod", "lon", "lat", "t")}
         if s.get("note"): o["note"] = s["note"]
-        if s.get("a"):                                 # 参与分区的年段
-            o["a"] = s["a"]
+        if s.get("a"):                                 # 参与分区的年段（月序号，同节点的 y）
+            o["a"] = [None if x is None else x * 12 for x in s["a"]]
+        if s["id"] in SD.SHOW:                         # 从哪年起在页面上显示（月序号）
+            o["v"] = SD.SHOW[s["id"]] * 12
         if s.get("loc"):                               # 只为分区补的点（借战国卷的、汉末卷写 loc 的、本卷的县点）不进全局地点表
             o["global"] = False
         o["ne"] = s.get("ne") or EN.name(s["n"])

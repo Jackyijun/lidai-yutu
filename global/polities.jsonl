@@ -182,7 +182,7 @@
 {"id":"北海国","n":"北海国","kind":"zhen","eras":["qinhan"],"refs":["qinhan:北海国"],"colors":{"qinhan":["#4A9079","#4EA589"]},"en":"Kingdom of Beihai"}
 {"id":"北海郡","n":"北海郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:北海郡"],"colors":{"qinhan":["#9499D0","#A5AAED"]},"en":"Beihai Commandery"}
 {"id":"北道诸国（龟兹·焉耆）","n":"北道诸国（龟兹·焉耆）","kind":"tribe","eras":["qinhan"],"refs":["qinhan:北道诸国"],"colors":{"qinhan":["#D4B08B","#F0C395"]},"en":"Northern-route states (Kucha and Karasahr)"}
-{"id":"千乘郡","n":"千乘郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:千乘郡"],"colors":{"qinhan":["#C1946F","#DAA477"]},"en":"Qiancheng Commandery"}
+{"id":"千乘郡","n":"千乘郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:千乘郡"],"colors":{"qinhan":["#C1946F","#DAA477"]},"en":"Qiansheng Commandery"}
 {"id":"单于本部","n":"单于本部","kind":"tribe","eras":["qinhan"],"refs":["qinhan:单于本部"],"colors":{"qinhan":["#D8BC8F","#F4D199"]},"en":"Chanyu's own domain"}
 {"id":"南匈奴","n":"南匈奴","kind":"tribe","eras":["qinhan","hanmosanguo"],"refs":["qinhan:南匈奴","hanmosanguo:南匈奴"],"colors":{"qinhan":["#A3A9E0","#B4BBFD"],"hanmosanguo":["#A3A9E0","#B4BBFD"]},"en":"Southern Xiongnu"}
 {"id":"南海郡","n":"南海郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:南海郡"],"colors":{"qinhan":["#8CC5B3","#9EDBC0"]},"en":"Nanhai Commandery"}
@@ -191,6 +191,7 @@
 {"id":"南郡","n":"南郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:南郡"],"colors":{"qinhan":["#B091BF","#C7A1CC"]},"en":"Nan Commandery"}
 {"id":"南阳郡","n":"南阳郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:南阳郡"],"colors":{"qinhan":["#6B8DAA","#799DB6"]},"en":"Nanyang Commandery"}
 {"id":"博阳郡","n":"博阳郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:博阳郡"],"colors":{"qinhan":["#6DBCCA","#70D2E3"]},"en":"Boyang Commandery"}
+{"id":"博陵郡","n":"博陵郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:博陵郡"],"colors":{"qinhan":["#7DA4C0","#86B8DC"]},"en":"Boling Commandery"}
 {"id":"卢芳","n":"卢芳","kind":"state","eras":["qinhan"],"refs":["qinhan:卢芳"],"colors":{"qinhan":["#9A8E7C","#AE9E85"]},"en":"Lu Fang"}
 {"id":"即墨郡","n":"即墨郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:即墨郡"],"colors":{"qinhan":["#CCAAD0","#E7BDDF"]},"en":"Jimo Commandery"}
 {"id":"右北平郡","n":"右北平郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:右北平郡"],"colors":{"qinhan":["#4989A7","#4D9DC1"]},"en":"Youbeiping Commandery"}
@@ -338,6 +339,7 @@
 {"id":"西域诸国","n":"西域诸国","kind":"tribe","eras":["qinhan","hanmosanguo","liangjin-nanbeichao"],"refs":["qinhan:西域诸国","hanmosanguo:西域诸国","liangjin-nanbeichao:西域诸国"],"colors":{"qinhan":["#B5A3DA","#CAB3F6"],"hanmosanguo":["#B5A3DA","#CAB3F6"],"liangjin-nanbeichao":["#B5A3DA","#CAB3F6"]},"en":"States of the Western Regions"}
 {"id":"西楚","n":"西楚","kind":"state","eras":["qinhan"],"refs":["qinhan:西楚"],"colors":{"qinhan":["#7E9A6A","#8FAE7B"]},"en":"Western Chu"}
 {"id":"西河郡","n":"西河郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:西河郡"],"colors":{"qinhan":["#CCAAD0","#E7BDDF"]},"en":"Xihe Commandery"}
+{"id":"西海郡","n":"西海郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:西海郡"],"colors":{"qinhan":["#708A56","#7E9E5E"]},"en":"Xihai Commandery"}
 {"id":"西魏·秦汉","n":"西魏","kind":"state","eras":["qinhan"],"refs":["qinhan:西魏"],"colors":{"qinhan":["#9A889F","#B197B8"]},"en":"Western Wei"}
 {"id":"诸羌","n":"诸羌","kind":"tribe","eras":["qinhan","hanmosanguo","liangjin-nanbeichao"],"refs":["qinhan:羌","hanmosanguo:羌","liangjin-nanbeichao:羌"],"colors":{"qinhan":["#7CCED2","#7FE4E9"],"hanmosanguo":["#7CCED2","#7FE4E9"],"liangjin-nanbeichao":["#7CCED2","#7FE4E9"]},"en":"Qiang tribes","names":["羌","诸羌"]}
 {"id":"象郡","n":"象郡","kind":"zhen","eras":["qinhan"],"refs":["qinhan:象郡"],"colors":{"qinhan":["#D89F80","#F3AF89"]},"en":"Xiang Commandery"}

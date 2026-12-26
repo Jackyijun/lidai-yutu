@@ -3174,6 +3174,7 @@
 {"id":"卡加延德奥罗","n":"卡加延德奥罗","names":["卡加延德奥罗"],"mod":"菲律宾卡加延德奥罗","lon":124.65,"lat":8.48,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:卡加延德奥罗","qing:卡加延德奥罗"],"en":"Cagayan de Oro"}
 {"id":"哈达","n":"哈达","names":["哈达","哈达故城"],"mod":"辽宁西丰一带（哈达城）","lon":124.7,"lat":42.6,"eras":["yuanming","qing"],"refs":["qing:哈达","yuanming:哈达"],"en":"Hada"}
 {"id":"棉兰老内陆","n":"棉兰老内陆","names":["棉兰老内陆"],"mod":"菲律宾棉兰老岛中部","lon":124.8,"lat":7.8,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:棉兰老内陆","qing:棉兰老内陆"]}
+{"id":"高句骊","n":"高句骊","names":["高句骊"],"mod":"辽宁新宾西（永陵南城址）","lon":124.81,"lat":41.71,"eras":["qinhan"],"refs":["qinhan:高句骊"],"en":"Gaogouli"}
 {"id":"公主岭","n":"公主岭","names":["公主岭"],"mod":"吉林公主岭","lon":124.82,"lat":43.5,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:公主岭","qing:公主岭"],"en":"Gongzhuling"}
 {"id":"赫图阿拉","n":"赫图阿拉","names":["兴京","兴京厅","赫图阿拉"],"mod":"辽宁新宾永陵","lon":124.83,"lat":41.7,"eras":["yuanming","qing"],"refs":["qing:赫图阿拉","yuanming:i:383","yuanming:赫图阿拉"],"en":"Hetu Ala"}
 {"id":"扶余","n":"宁江州","names":["伯都讷","伯都讷厅","宁江州","宁江州故城","扶余","新城府","长宁县"],"mod":"吉林松原","lon":124.83,"lat":45.18,"eras":["songyuan","yuanming","qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:扶余","qing:宁江州","songyuan:宁江州","yuanming:宁江州"],"en":"Ningjiang Zhou","en_variants":["Fuyu","Ningjiang Zhou"]}

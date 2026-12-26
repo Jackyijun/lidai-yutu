@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "content"))
 from jun import en_unit  # noqa: E402
 
-FIX = {"会稽": "Kuaiji", "觻得": "Lude", "且虑": "Julü", "菑川": "Zichuan", "千乘": "Qiancheng", "车师": "Jushi", "犍为": "Qianwei",
+FIX = {"会稽": "Kuaiji", "觻得": "Lude", "且虑": "Julü", "菑川": "Zichuan", "千乘": "Qiansheng", "车师": "Jushi", "犍为": "Qianwei",
        "牂柯": "Zangke", "牂牁": "Zangke", "越嶲": "Yuexi", "越巂": "Yuexi", "枹罕": "Fuhan", "番和": "Panhe", "句町": "Gouding",
        "句章": "Gouzhang", "沓氏": "Tashi", "栎阳": "Yueyang", "下邳": "Xiapi", "僰道": "Bodao", "琅邪": "Langye", "乐浪": "Lelang",
        "乐安": "Le'an", "朱提": "Zhuti", "允吾": "Yunwu", "番禺": "Panyu", "单于庭": "The chanyu's court", "龟兹": "Kucha",

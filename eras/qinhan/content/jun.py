@@ -3,8 +3,11 @@
 
 秦郡（前221—前202 及汉初承秦）取战国卷的秦郡（eras/zhanguo 的 jun 条目），各归属点属哪个秦郡写在 qinjun.py。
 西汉郡国以《汉书·地理志》元始二年（2）的 103 个为准，前164 年以后各节点都用这一套；边郡另记设置年份（见 seeds.py）。
-东汉郡国取汉末卷的 105 个（《续汉书·郡国志》大体），25 年以后各节点用这一套。
+东汉郡国取汉末卷的 105 个（《续汉书·郡国志》大体），25 年以后各节点用这一套，37 年以前另加还没有省并的十国（SHENG）。
+每个郡国哪年设、哪年改名、哪年封给诸侯王，写在 yange.tsv，这里读进来（YANGE）。
 """
+import csv
+from pathlib import Path
 
 # 秦郡键（战国卷 jun 条目的 k）→ 本卷单位名
 QIN_NAME = {"内史": "内史", "四川": "泗水郡", "临菑": "临淄郡"}   # 其余不带「郡」的加「郡」
@@ -17,7 +20,7 @@ def qin_unit(k):
 # 西汉元始二年郡国：名 → (治所, 经, 纬, 英文治所)；国 20 个
 XIHAN = {
     # 司隶
-    "京兆尹": ("长安", 108.88, 34.31, "Chang'an"), "左冯翊": ("高陵", 109.08, 34.53, "Gaoling"), "右扶风": ("槐里", 108.50, 34.28, "Huaili"),
+    "京兆尹": ("长安", 108.88, 34.31, "Chang'an"), "左冯翊": ("长安城中", 109.08, 34.53, "Chang'an"), "右扶风": ("长安城中", 108.50, 34.28, "Chang'an"),   # 三辅「共治长安城中」（《汉书·景帝纪》应劭注）
     "弘农郡": ("弘农", 110.90, 34.63, "Hongnong"), "河内郡": ("怀", 113.30, 35.05, "Huai"), "河南郡": ("雒阳", 112.63, 34.72, "Luoyang"),
     "河东郡": ("安邑", 111.16, 35.18, "Anyi"),   # 2026-12 谭图审核改正第二批：禹王城（CHGIS 安邑县），原 111.18,35.12 偏南约 7 km
     # 豫州
@@ -31,7 +34,7 @@ XIHAN = {
     "琅邪郡": ("东武", 119.42, 36.0, "Dongwu"), "东海郡": ("郯", 118.33, 34.6, "Tan"), "临淮郡": ("徐", 118.4, 33.3, "Xu"),
     "泗水国": ("凌", 118.65, 33.78, "Ling"), "广陵国": ("广陵", 119.43, 32.4, "Guangling"), "楚国": ("彭城", 117.18, 34.27, "Pengcheng"),
     # 青州
-    "平原郡": ("平原", 116.35, 37.07, "Pingyuan"), "千乘郡": ("千乘", 118.1, 37.15, "Qiancheng"), "济南郡": ("东平陵", 117.22, 36.7, "Dongpingling"),
+    "平原郡": ("平原", 116.35, 37.07, "Pingyuan"), "千乘郡": ("千乘", 118.1, 37.15, "Qiansheng"), "济南郡": ("东平陵", 117.22, 36.7, "Dongpingling"),
     "北海郡": ("营陵", 119.08, 36.52, "Yingling"), "东莱郡": ("掖", 119.94, 37.18, "Ye"), "齐郡": ("临淄", 118.3, 36.87, "Linzi"),
     "菑川国": ("剧", 118.75, 36.75, "Ju"), "胶东国": ("即墨", 120.27, 36.7, "Jimo"), "高密国": ("高密", 119.53, 36.33, "Gaomi"),
     # 冀州
@@ -69,7 +72,7 @@ XIHAN = {
     # 交州
     "南海郡": ("番禺", 113.27, 23.13, "Panyu"), "郁林郡": ("布山", 109.6, 23.1, "Bushan"), "苍梧郡": ("广信", 111.28, 23.48, "Guangxin"),
     "交趾郡": ("羸𨻻", 105.95, 21.05, "Leilou"), "合浦郡": ("徐闻", 110.17, 20.33, "Xuwen"), "九真郡": ("胥浦", 105.75, 19.85, "Xupu"),
-    "日南郡": ("朱吾", 106.6, 17.4, "Zhuwu"),
+    "日南郡": ("西卷", 107.1, 16.82, "Xijuan"),   # 《汉志》首县是朱吾；《水经注》引应劭《地理风俗记》：元鼎六年开日南郡，「治西卷县」
 }
 assert len(XIHAN) == 103, len(XIHAN)
 
@@ -78,10 +81,27 @@ XIHAN_EXTRA = {
     "珠崖郡": ("瞫都", 110.35, 19.95, "Tandu"), "儋耳郡": ("儋耳", 109.55, 19.55, "Dan'er"),
     "临屯郡": ("东暆", 128.9, 37.75, "Dongyi"), "真番郡": ("霅", 126.4, 37.95, "Zha"),
     "沈黎郡": ("笮都", 102.65, 29.95, "Zuodu"), "汶山郡": ("汶江", 103.8, 31.7, "Wenjiang"),
+    "西海郡": ("龙夷", 100.98, 36.9, "Longyi"),      # 王莽元始四年（4）置，败亡以后废；龙夷见《水经注》河水，在今青海海晏
 }
 
-# 汉末卷没有单画的东汉属国（《续汉书·郡国志》）：名 → (治所, 英文治所)；从哪年起写在 seeds.py
-DONGHAN_EXTRA = {"广汉属国": ("阴平道", "Yinpingdao"), "蜀郡属国": ("汉嘉", "Hanjia"), "犍为属国": ("朱提", "Zhushi")}
+# 东汉治所和西汉不同的：名 → (治所, 英文[, 哪年移的])，说明写成「治某，东汉移治某」。
+# 《续汉书·郡国志》「凡县名先书者，郡所治也」，各郡国取写在最前的一个县（梁国写在最前的是下邑，王都仍在睢阳，不算移治）；三辅见注引《关中记》，会稽郡「本治吴，立郡吴，乃移山阴」（129 年），西河郡永和五年（140）徙治离石（《顺帝纪》）。
+# 北地郡的写在 units.py
+DH_ZHI = {
+    "左冯翊": ("高陵", "Gaoling"), "右扶风": ("槐里", "Huaili"),
+    "巨鹿郡": ("廮陶", "Yingtao"), "清河郡": ("甘陵", "Ganling"), "勃海郡": ("南皮", "Nanpi"), "千乘郡": ("临济", "Linji"), "东莱郡": ("黄县", "Huang County"),
+    "九江郡": ("阴陵", "Yinling"), "会稽郡": ("山阴", "Shanyin", 129), "武陵郡": ("临沅", "Linyuan"), "零陵郡": ("泉陵", "Quanling"),
+    "汉中郡": ("南郑", "Nanzheng"), "广汉郡": ("雒", "Luo"), "犍为郡": ("武阳", "Wuyang"),
+    "天水郡": ("冀", "Ji"), "武都郡": ("下辨", "Xiabian"), "安定郡": ("临泾", "Linjing"),
+    "西河郡": ("离石", "Lishi", 140), "朔方郡": ("临戎", "Linrong"), "定襄郡": ("善无", "Shanwu"), "雁门郡": ("阴馆", "Yinguan"), "代郡": ("高柳", "Gaoliu"),
+    "右北平郡": ("土垠", "Tuyin"), "辽西郡": ("阳乐", "Yangle"), "合浦郡": ("合浦", "Hepu"), "交趾郡": ("龙编", "Longbian"),
+}
+
+# 秦的治所和西汉不同的（秦、汉初的节点也画这几个郡，点开是同一条说明）：名 → (治所, 英文)，据战国卷的秦郡（eras/zhanguo 的 jun 条目）。庐江郡另写在 units.py，那是江南的另一个郡
+QIN_ZHI = {"北地郡": ("义渠", "Yiqu"), "汉中郡": ("南郑", "Nanzheng"), "河内郡": ("野王", "Yewang"), "右北平郡": ("无终", "Wuzhong"), "辽西郡": ("阳乐", "Yangle")}
+
+# 汉末卷没有单画的三个属国（《续汉书·郡国志》）和博陵郡（158 年置）：名 → (治所, 英文治所)；从哪年起写在 seeds.py、hanxian.tsv
+DONGHAN_EXTRA = {"广汉属国": ("阴平道", "Yinpingdao"), "蜀郡属国": ("汉嘉", "Hanjia"), "犍为属国": ("朱提", "Zhushi"), "博陵郡": ("博陵", "Boling")}
 
 # 东汉郡国（汉末卷的郡国治所 id）→ 西汉郡国
 XH_OF_DH = {
@@ -91,6 +111,61 @@ XH_OF_DH = {
     "齐国": "齐郡", "丹阳郡": "丹扬郡", "张掖属国": "张掖郡", "居延属国": "张掖郡", "辽东属国": "辽西郡", "永昌郡": "益州郡",
     "阴平": "广汉郡", "汉嘉": "蜀郡", "朱提": "犍为郡", "广陵郡": "广陵国", "牂牁郡": "牂柯郡", "越巂郡": "越嶲郡",
 }
+
+# 东汉初还在、后来省并的西汉十国，和它们单画的年段 [起, 止)：37 年省并（《光武帝纪》建武十三年），广平国 60—82 年又封过（《陈敬王羡传》）。
+# 这些年份里，元始二年属这几国的点仍归它们，不照《续汉书·郡国志》；年份要和 yange.tsv 里那一行相同
+SHENG = {k: [(25, 37)] for k in "真定国 河间国 城阳国 泗水国 菑川国 胶东国 高密国 六安国 广阳国".split()}
+SHENG["广平国"] = [(25, 37), (60, 82)]
+
+
+def _yange():
+    """content/yange.tsv → {(郡制 X / D, 郡国): dict(row=[(起年或 None, 单位, 当年的名字或 None, 「属」「在」或空)], src=[「原属」的几郡])}；写法见表头"""
+    def bad(r, why):
+        raise SystemExit(f"content/yange.tsv：{'　'.join(r[:3])}：{why}")
+    out = {}
+    with open(Path(__file__).with_name("yange.tsv"), encoding="utf8", newline="") as f:
+        rows = [[c.strip() for c in r] for r in csv.reader((l for l in f if not l.startswith("#") and l.strip()), delimiter="\t", quoting=csv.QUOTE_NONE)]
+    if rows[0] != ["郡制", "郡国", "沿革", "原属", "依据"]:
+        raise SystemExit("content/yange.tsv：列名应是 郡制、郡国、沿革、原属、依据")
+    for r in rows[1:]:
+        if len(r) != 5 or r[0] not in ("西汉", "东汉") or not r[1] or not r[4]:
+            bad(r, "要有五列（制表符分隔），第一列写西汉或东汉，依据不能空")
+        sys_, k, part = {"西汉": "X", "东汉": "D"}[r[0]], r[1], [x.strip() for x in r[2].split(">")]
+        if (sys_, k) in out:
+            bad(r, "写了两遍")
+        if len(part) % 2 == 0 or not all(part) or any(not a.lstrip("-").isdigit() for a in part[1::2]):
+            bad(r, "沿革要写成「甲>年>乙」")
+        years, row = [None] + [int(a) for a in part[1::2]], []
+        if years[1:] != sorted(set(years[1:])) or any(a == 0 or (a < 25) != (sys_ == "X") for a in years[1:]):
+            bad(r, "年份要由早到晚，西汉的在 25 年以前，东汉的在 25 年以后")
+        for y, v in zip(years, part[::2]):
+            under = v[0] if v[:1] in ("属", "在") else ""
+            u, eq, lab = v[len(under):].partition("=")
+            if eq and not lab or under and (eq or u in ("", k)):
+                bad(r, f"「{v}」写错：「=」后面要有名字，「属」「在」后面写另一个郡国")
+            row.append((y, u or k, lab or None, under))
+        if row[-1][3] == "在":
+            bad(r, "「在某国」后面要写到收归汉廷以后")
+        src = [x for x in r[3].split("、") if x]
+        if src and row[0][3] != "属" or any(not x.endswith(("郡", "国", "内史")) for x in src):
+            bad(r, "「原属」只给以「属」开头的行写，几郡之间用顿号")
+        out[sys_, k] = dict(row=row, src=src)
+    for k, spans in SHENG.items():                     # 图（SHENG）和说明（yange.tsv）的年份要相同
+        got, on = [], None
+        for y, _, _, under in out["D", k]["row"]:
+            if under and on is not None:
+                got.append((on, y))
+                on = None
+            elif not under and on is None:
+                on = y or 25
+        if on is not None and k != "河间国":           # 河间国 90 年复置，以后一直在
+            got.append((on, None))
+        if got != spans:
+            raise SystemExit(f"content/yange.tsv：东汉「{k}」单画的年段 {got}，和 jun.py 的 SHENG 不同：{spans}")
+    return out
+
+
+YANGE = _yange()
 
 # 东汉郡国的英文名（汉末卷 seeds 的 jne 之外，本卷改用的写法）
 EN_KIND = {"郡": "Commandery", "国": "Kingdom", "尹": "", "翊": "", "风": ""}

@@ -327,7 +327,7 @@ TEXT2 = {
                     "Duan Xi. In Yongchu 1 an edict abolished the Protectorate and recalled the farming garrisons of Yiwu and Liuzhong; the Northern Xiongnu took the "
                     "states back under their control and raided the frontier with them for more than ten years: the third break. That year Qiang "
                     "horsemen conscripted for the Western Regions deserted; Dianlian of the Xianlian Qiang proclaimed himself Son of Heaven in Beidi, raided "
-                    "the capital region and cut the road to Long, the Han armies were beaten again and again, and Liang Province fell into chaos; in 111 the "
+                    "the Three Adjuncts and cut the road to Long, the Han armies were beaten again and again, and Liang Province fell into chaos; in 111 the "
                     "commanderies of Longxi, Anding, Beidi and Shang were moved inland."),
     "d127": dict(era="永建二年", era_en="Yongjian 2", t="班勇复通西域", te="Ban Yong reopens the west", sh="复通西域", she="West reopened",
                  d="118 年先零羌平，凉州稍安。123 年以班超之子班勇为西域长史，屯柳中，124—126 年破车师前后部，逐北匈奴呼衍王，鄯善、龟兹、姑墨、温宿诸国皆服。"
@@ -344,7 +344,7 @@ TEXT2 = {
     "d156": dict(era="永寿二年", era_en="Yongshou 2", t="檀石槐统一鲜卑", te="Tanshihuai unites the Xianbei", sh="檀石槐", she="Tanshihuai",
                  d="140—145 年羌乱再起，三辅、陇右残破。鲜卑檀石槐勇健有谋略，立庭于弹汗山歠仇水上，东西部大人皆归焉，南抄缘边，北拒丁零，东却夫余，西击乌孙，"
                    "「尽据匈奴故地，东西万四千余里」。永寿二年寇云中，此后连年入塞。166 年起党锢之祸，宦官专权。",
-                 de="The Qiang rose again in 140–145, ravaging the capital region and Longyou. Tanshihuai of the Xianbei, brave and shrewd, set up his court on "
+                 de="The Qiang rose again in 140–145, ravaging the Three Adjuncts and Longyou. Tanshihuai of the Xianbei, brave and shrewd, set up his court on "
                     "the Chuochou River below Mount Danhan; the chiefs of east and west all came over to him, and he raided the frontier to the south, held off "
                     "the Dingling to the north, pushed back Buyeo to the east and struck at Wusun to the west, 'taking all the old Xiongnu lands, more than "
                     "fourteen thousand li from east to west'. In Yongshou 2 he raided Yunzhong and thereafter crossed the frontier year after year. From 166 "
