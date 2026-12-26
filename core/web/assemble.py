@@ -132,8 +132,12 @@ def tokens(b):
         out.append(t if seen[t] == 1 else f"{t}.{seen[t]}")
     u = ["polity:" + p["gid"] for p in pols]
     s = []
+    shown = {first(p["gid"]) for p in b["places"] if p.get("gid") and p["kind"] != "r"}
+    seats = {k for n in b["nodes"] for k in (n.get("seat") or {}).values()}
     for k, p in enumerate(b["places"]):
         g = p.get("gid")                      # 不进全局地点表的点（秦汉卷借来画秦郡界的）没有标识
+        if g and p["kind"] == "r" and first(g) in shown and k not in seats:
+            g = None                          # 不显示的区域点与同卷显示的点同在一处：标识只给显示的那一点，不然链接打开以后选不中；当过治所的（清卷乌里雅苏台、霹雳）图上点得到，照旧留着
         s.append("place:" + first(g) if g else None)
         if isinstance(g, list):
             for _, g2 in g[1:]:

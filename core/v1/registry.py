@@ -577,11 +577,18 @@ def build_places(B, dec):
             for c in cs:
                 by_site[c["ll"]].add(c["era"])
             sites = [{"lon": s[0], "lat": s[1], "eras": sorted(e, key=ERAS.index)} for s, e in sorted(by_site.items())]
+        vis = [c for c in cs if c.get("kind") != "r"]
+        if vis and not pl and re.sub(r"[（#].*", "", pid) != name and not any(name in c["tok"] for c in vis):
+            # 钉回原 ID 的组，最常用的名字只见于不显示的区域点（武乡的潞州北、毕节的毕节卫、奠边府的猛天）：改取显示的点里最常用的
+            tv = collections.Counter(t for c in vis for t in c["tok"] if not re.search(r"[（(]", t))
+            cv = collections.Counter(c["main"] for c in vis)
+            name = max(tv, key=lambda t: (tv[t], cv.get(t, 0), -len(t), t)) if tv else name
         rec = {"id": pid, "n": name, "names": sorted({t for c in cs for t in c["names"]}),
                "mod": mod, "lon": ll[0], "lat": ll[1], "eras": sorted({c["era"] for c in cs}, key=ERAS.index),
                "refs": sorted(c["ref"] for c in cs)}
-        if ens:
-            rec["en"] = ens.most_common(1)[0][0]
+        if ens:                               # 与 n 同名的条目的英文优先（甘尼 1910 年叫葛礼瓦：n、en 不要各说各的）
+            same = collections.Counter(c["en"] for c in cs if c["en"] and c["main"] == name)
+            rec["en"] = (same or ens).most_common(1)[0][0]
         if len(ens) > 1:
             rec["en_variants"] = sorted(ens)
         if sites:

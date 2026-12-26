@@ -2,7 +2,8 @@
  "万丹": {
   "mod": "Serang, Banten, Indonesia",
   "n": {
-   "万丹": "Banten"
+   "万丹": "Banten",
+   "西冷": "Serang"
   }
  },
  "万伦": {
@@ -500,7 +501,8 @@
  "亚齐": {
   "mod": "Banda Aceh, Indonesia",
   "n": {
-   "亚齐": "Aceh"
+   "亚齐": "Aceh",
+   "哥打拉惹": "Kutaradja"
   }
  },
  "京都": {
@@ -597,8 +599,7 @@
  "伊斯坦布尔": {
   "mod": "Istanbul, Türkiye",
   "n": {
-   "伊斯坦布尔": "Istanbul",
-   "君士坦丁堡": "Constantinople"
+   "伊斯坦布尔": "Istanbul"
   }
  },
  "伊斯法罕": {
@@ -982,7 +983,8 @@
  "加里波利": {
   "mod": "Gelibolu, Türkiye",
   "n": {
-   "加里波利": "Gallipoli"
+   "加里波利": "Gallipoli",
+   "盖利博卢": "Gelibolu"
   }
  },
  "勃固": {
@@ -1230,7 +1232,8 @@
  "卡加延德奥罗": {
   "mod": "Cagayan de Oro, Philippines",
   "n": {
-   "卡加延德奥罗": "Cagayan de Oro"
+   "卡加延德奥罗": "Cagayan de Oro",
+   "卡加延德米萨米斯": "Cagayan de Misamis"
   }
  },
  "卡吉尔": {
@@ -1758,7 +1761,8 @@
  "图尔特库尔": {
   "mod": "Turtkul, Karakalpakstan, Uzbekistan",
   "n": {
-   "图尔特库尔": "Turtkul"
+   "图尔特库尔": "Turtkul",
+   "彼得罗亚历山德罗夫斯克": "Petroaleksandrovsk"
   }
  },
  "图尔盖": {
@@ -1800,7 +1804,8 @@
  "坎塔拉东": {
   "mod": "East Qantara, Egypt (east bank of the Suez Canal)",
   "n": {
-   "坎塔拉东": "East Qantara"
+   "坎塔拉东": "East Qantara",
+   "坎塔拉": "Qantara"
   }
  },
  "坎大哈": {
@@ -3511,7 +3516,8 @@
  "戈尔甘": {
   "mod": "Gorgan, Iran (formerly Astarabad)",
   "n": {
-   "戈尔甘": "Gorgan"
+   "戈尔甘": "Gorgan",
+   "阿斯特拉巴德": "Astarabad"
   }
  },
  "戈尔诺阿尔泰斯克": {
@@ -3566,9 +3572,9 @@
   }
  },
  "打横": {
-  "mod": "Tegal, Indonesia",
+  "mod": "Tasikmalaya, Indonesia",
   "n": {
-   "打横": "Tegal"
+   "打横": "Tasikmalaya"
   }
  },
  "托博尔斯克": {
@@ -4445,7 +4451,8 @@
  "武吉丁宜": {
   "mod": "Bukittinggi, Indonesia",
   "n": {
-   "武吉丁宜": "Bukittinggi"
+   "武吉丁宜": "Bukittinggi",
+   "德科克堡": "Fort de Kock"
   }
  },
  "武威": {
@@ -5523,7 +5530,8 @@
  "甘尼": {
   "mod": "Kalewa, Myanmar",
   "n": {
-   "甘尼": "Kalewa"
+   "甘尼": "Kalewa",
+   "葛礼瓦": "Kalewa"
   }
  },
  "甘托克": {
@@ -7866,7 +7874,8 @@
  "马哈巴德": {
   "mod": "Mahabad, Iran",
   "n": {
-   "马哈巴德": "Mahabad"
+   "马哈巴德": "Mahabad",
+   "萨沃季博拉格": "Savojbolagh"
   }
  },
  "马塔兰": {
@@ -7902,7 +7911,8 @@
  "马当": {
   "mod": "Madang, Papua New Guinea",
   "n": {
-   "马当": "Madang"
+   "马当": "Madang",
+   "腓特烈威廉港": "Friedrich-Wilhelmshafen"
   }
  },
  "马德拉斯": {
@@ -8174,6 +8184,32 @@
   "mod": "Longling, Yunnan",
   "n": {
    "龙陵": "Longling"
+  }
+ },
+ "化县": {
+  "mod": "Huazhou, Guangdong",
+  "n": {
+   "化县": "Huaxian",
+   "化州": "Huazhou"
+  }
+ },
+ "廉江": {
+  "mod": "Lianjiang, Guangdong",
+  "n": {
+   "廉江": "Lianjiang",
+   "石城": "Shicheng"
+  }
+ },
+ "长白": {
+  "mod": "Changbai, Jilin",
+  "n": {
+   "长白": "Changbai"
+  }
+ },
+ "瑷珲": {
+  "mod": "Aihui District, Heihe, Heilongjiang",
+  "n": {
+   "瑷珲": "Aigun"
   }
  }
 }

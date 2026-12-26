@@ -183,8 +183,8 @@ def stale_reader(slug):
 
 def stale_late(slug):
     """清卷第 1 段读民国卷：1842 年起的点与 1910 年 8 月节点。民国卷改了而清卷第 1 段没重跑的，返回说明，否则 None。
-    比的是：清卷末节点参与分区的点数与民国卷相同，民国卷每个点 5 km 以内有清卷同一政权的点（清卷接着用本卷原有点的，坐标取本卷的；
-    两卷键不同的同一政权照 global/decisions.toml 的 [polities] merge，见 core/v1/same.py），新加入的点（build/late_ids.json）坐标、今地、类型与民国卷逐项相同，末节点的标题、概述与
+    比的是：清卷末节点参与分区的点，除去民国卷没有对应的（content/late.txt 的「+ 点 ~年」），点数与民国卷相同；民国卷每个点在清卷都有同一政权的点：
+    late.txt 写「甲 = 乙」的看乙，其余的在 5 km 以内找（清卷接着用本卷原有点的，坐标取本卷的；两卷键不同的同一政权照 global/decisions.toml 的 [polities] merge，见 core/v1/same.py），新加入的点（build/late_ids.json）坐标、今地、类型与民国卷逐项相同，末节点的标题、概述与
     民国卷首节点相同。民国卷的点名、英文与照搬的租界、铁路不在此比（改了要手动重跑清卷）"""
     LATE = reads()[3]
     if slug not in LATE:
@@ -215,13 +215,22 @@ def stale_late(slug):
                 return msg
     live = [(x, pol(b, kb, u)) for x, u in zip(q["data"]["seeds"], b["own"])
             if not x.get("a") or ((x["a"][0] is None or b["y"] >= x["a"][0]) and (x["a"][1] is None or b["y"] < x["a"][1]))]
-    if len(live) != len(mg["data"]["seeds"]):
+    late = [l.split() for l in (ROOT / "eras" / slug / "content" / "late.txt").read_text(encoding="utf8").splitlines()
+            if l.strip() and not l.lstrip().startswith("#")]
+    eq = {t[0]: t[2] for t in late if len(t) > 2 and t[1] == "="}   # 民国卷的点 → 接着用的本卷原有的点
+    own = {t[1] for t in late if t[0] == "+"}                       # 民国卷没有对应的点，本卷照旧用的
+    if sum(x["id"] not in own for x, _ in live) != len(mg["data"]["seeds"]):
         return msg
+    at = {x["id"]: (p,) for x, p in live}
     grid = {}
     for x, p in live:
         grid.setdefault((round(x["lon"]), round(x["lat"])), []).append((x, p))
     km = lambda x, y: math.hypot((x["lon"] - y["lon"]) * math.cos(math.radians((x["lat"] + y["lat"]) / 2)), x["lat"] - y["lat"]) * 111.2
     for m, u in zip(mg["data"]["seeds"], a["own"]):
+        if m["id"] in eq:
+            if at.get(eq[m["id"]]) != (pol(a, ka, u),):
+                return msg
+            continue
         near = [c for dx in (-1, 0, 1) for dy in (-1, 0, 1) for c in grid.get((round(m["lon"]) + dx, round(m["lat"]) + dy), [])]
         if not any(km(m, x) <= 5 and p == pol(a, ka, u) for x, p in near):
             return msg

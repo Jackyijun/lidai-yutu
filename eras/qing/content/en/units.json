@@ -49,7 +49,7 @@
  },
  "兰纳": {
   "n": "Lan Na",
-  "note": "The kingdom of Lan Na in northern Thailand, with its capital at Chiang Mai. From 1558 it was held by the Toungoo dynasty of Burma (hatched); Chiang Mai broke away for a time in 1727, but the Burmese retook it in 1763. In 1774–1775 Kawila joined forces with Taksin of Siam to drive out the Burmese, and thereafter Lan Na was a vassal of Siam (hatched). In 1899 Siam set up Phayap Province, and the kings of Lan Na lost their real power."
+  "note": "The kingdom of Lan Na in northern Thailand, with its capital at Chiang Mai. From 1558 it was held by the Toungoo dynasty of Burma (hatched); Chiang Mai broke away for a time in 1727, but the Burmese retook it in 1763. In 1774–1775 Kawila joined forces with Taksin of Siam to drive out the Burmese, and thereafter Lan Na was a vassal of Siam (hatched). In 1899 Siam set up the monthon (province) of Phayap, and the kings of Lan Na lost their real power."
  },
  "澜沧": {
   "n": "Lan Xang",
@@ -57,7 +57,7 @@
  },
  "单马令": {
   "n": "Tambralinga",
-  "note": "The ports of Nakhon Si Thammarat and Patani in the northern Malay Peninsula, which acknowledged Siam as overlord (hatched). After the fall of Ayutthaya in 1767 Nakhon Si Thammarat broke away for a time, but it was subdued by Taksin in 1769; Patani was crushed by the Chakri dynasty in 1786. In 1896 Siam set up Nakhon Si Thammarat Province, ending the hereditary rule of Nakhon Si Thammarat."
+  "note": "The ports of Nakhon Si Thammarat and Patani in the northern Malay Peninsula, which acknowledged Siam as overlord (hatched). After the fall of Ayutthaya in 1767 Nakhon Si Thammarat broke away for a time, but it was subdued by Taksin in 1769; Patani was crushed by the Chakri dynasty in 1786. In 1896 Siam set up the monthon (province) of Nakhon Si Thammarat, ending the hereditary rule of Nakhon Si Thammarat."
  },
  "渤泥": {
   "n": "Brunei",
@@ -227,7 +227,7 @@
  "荷兰": {
   "n": "Dutch Republic",
   "s": "Dutch",
-  "note": "The Dutch East India Company made Batavia (Jakarta) its Asian headquarters in 1619, took Malacca in 1641, seized the coast of Portuguese Ceylon in 1656–1658, took Cochin in 1663, subdued Makassar in 1667, controlled Mataram from 1677 and Banten from 1682, took the north coast of Java in 1743 and in 1755 divided Mataram into the two states of Solo and Yogyakarta. In 1799 the Company was dissolved and its possessions passed to the Dutch government; Java was occupied by Britain from 1811 to 1816, and the Anglo-Dutch Treaty of 1824 exchanged Malacca for Bencoolen. From 1624 to 1662 the Dutch held southern Taiwan (Tayouan). In the mid- and late 19th century they expanded into the Outer Islands: they took Siak in 1858, fought the Aceh War from 1873 to 1903, destroyed the Lanfang Kongsi in 1884, and took Lombok in 1894 and Bali in 1906–1908, so that by about 1910 they controlled most of today's Indonesia."
+  "note": "The Dutch East India Company made Batavia (Jakarta) its Asian headquarters in 1619, took Malacca in 1641, seized the coast of Portuguese Ceylon in 1656–1658, took Cochin in 1663, subdued Makassar in 1667, controlled Mataram from 1677 and Banten from 1682, took the north coast of Java in 1743 and in 1755 divided Mataram into the two states of Solo and Yogyakarta. In 1799 the Company was dissolved and its possessions passed to the Dutch government; Java was occupied by Britain from 1811 to 1816, and the Anglo-Dutch Treaty of 1824 exchanged Malacca for Bencoolen (Bengkulu). From 1624 to 1662 the Dutch held southern Taiwan (Tayouan). In the mid- and late 19th century they expanded into the Outer Islands: they took Siak in 1858, fought the Aceh War from 1873 to 1903, destroyed the Lanfang Kongsi in 1884, and took Lombok in 1894 and Bali in 1906–1908, so that by about 1910 they controlled most of today's Indonesia."
  },
  "莫卧儿": {
   "n": "Mughal Empire",
@@ -349,7 +349,7 @@
  },
  "黑龙江": {
   "n": "Heilongjiang",
-  "note": "In 1683 the Heilongjiang general was appointed to resist Russia, based at Old Aigun on the left bank of the Heilong River; the seat moved to a new town on the right bank in 1684, to Mergen in 1690 and to Qiqihar in 1699. It governed the Nen River basin and the upper and middle Heilong River, reaching north to the Outer Hinggan Mountains, with Hulunbuir to the west (where Solon and Barga garrisons were set up in 1732), and had charge of the Solon, Daur, Oroqen and other tribes (Butha). The Treaty of Aigun of 1858 ceded the land north of the Heilong River to Russia; in 1900, after the massacres at Blagoveshchensk and the Sixty-Four Villages East of the River, Russian forces occupied the whole region, and in 1907 it became a province."
+  "note": "In 1683 the Heilongjiang general was appointed to resist Russia, based at Old Aigun on the left bank of the Heilong River; the seat moved to a new town on the right bank in 1684, to Mergen in 1690 and to Qiqihar in 1699. It governed the Nen River basin and the upper and middle Heilong River, reaching north to the Outer Hinggan Mountains, with Hulunbuir to the west (where Solon and Barga garrisons were set up in 1732), and had charge of the Solon, Daur, Oroqen and other tribes (Butha). The Treaty of Aigun of 1858 ceded the land north of the Heilong River to Russia, leaving only the original residents of the Sixty-Four Villages East of the River under Qing officials; in 1900, after the massacres at Blagoveshchensk and the Sixty-Four Villages, Russian forces occupied the whole region, and in 1907 it became a province."
  },
  "西藏": {
   "n": "Tibet",
@@ -596,7 +596,7 @@
  },
  "占巴塞": {
   "n": "Champasak",
-  "note": "The southern kingdom that broke away from Vientiane in 1713, with its capital at Champasak. It was a vassal of Siam from 1778 (hatched). The Franco-Siamese Treaty of 1893 ceded the area of Pakse and Stung Treng on the left bank of the Mekong to France, and in 1904 Champasak on the right bank was also ceded to France and joined to French Laos."
+  "note": "The southern kingdom that broke away from Vientiane in 1713, with its capital at Champasak. It was a vassal of Siam from 1778 (hatched). The Franco-Siamese Treaty of 1893 ceded the lands around Saravane, Attapeu and Stung Treng on the left bank of the Mekong to France, and in 1904 Champasak on the right bank was also ceded to France and joined to French Laos."
  },
  "贡榜": {
   "n": "Konbaung",
@@ -670,7 +670,7 @@
  "苗民军": {
   "n": "Miao rebels of eastern Guizhou",
   "s": "Miao rebels",
-  "note": "In 1855 Zhang Xiumei rose at Taigong in southeastern Guizhou, and rebel forces of various peoples held the area of Taigong, Qingjiang, Kaili (Lushan) and Zhenyuan. Zhang Xiumei was captured in 1872, and the rising failed."
+  "note": "In 1855 Zhang Xiumei rose at Taigong in southeastern Guizhou, and rebel forces of various peoples held the area of Taigong, Qingjiang, Kaili, Qingping and Zhenyuan. Zhang Xiumei was captured in 1872, and the rising failed."
  },
  "陕甘回民军": {
   "n": "Shaanxi–Gansu Muslim rebels",
@@ -710,7 +710,7 @@
  },
  "关东州": {
   "n": "Kwantung Leased Territory",
-  "note": "Port Arthur (Lüshun) and Dalny (Dalian), at the southern tip of the Liaodong Peninsula. Russia leased them in 1898 for twenty-five years and built the southern branch of the Chinese Eastern Railway; after the Russo-Japanese War they passed to Japan under the Treaty of Portsmouth of 1905, becoming the Kwantung Leased Territory, and the Government-General of Kwantung was set up. As a leased territory it remained under Chinese sovereignty (hatched)."
+  "note": "Port Arthur (Lüshun) and Dalny (Dalian), at the southern tip of the Liaodong Peninsula. Russia leased them in 1898 for twenty-five years and built the southern branch of the Chinese Eastern Railway; the walled city of Jinzhou, inside the leased area, stayed under Chinese officials until Russian troops occupied it in 1900. After the Russo-Japanese War they passed to Japan under the Treaty of Portsmouth of 1905, becoming the Kwantung Leased Territory, and the Government-General of Kwantung was set up. As a leased territory it remained under Chinese sovereignty (hatched)."
  },
  "广州湾": {
   "n": "Guangzhouwan",
@@ -808,7 +808,7 @@
  },
  "马来联邦": {
   "n": "Federated Malay States",
-  "note": "After the Pangkor Treaty of 1874 Britain placed a Resident in Perak, soon extending the system to Selangor and Sungai Ujong, and in 1888 to Pahang. In 1895 the four states of Perak, Selangor, Negeri Sembilan and Pahang were combined as the Federated Malay States, with their capital at Kuala Lumpur, under the overall control of British Residents (hatched)."
+  "note": "After the Pangkor Treaty of 1874 Britain placed a Resident in Perak, soon extending the system to Selangor and Sungai Ujong, and in 1888 to Pahang. In 1895 the four states of Perak, Selangor, Negeri Sembilan and Pahang were combined as the Federated Malay States, with their capital at Kuala Lumpur, under a British Resident-General (hatched)."
  },
  "马来属邦": {
   "n": "Unfederated Malay States",
@@ -861,7 +861,7 @@
  "巴厘": {
   "n": "Balinese kingdoms",
   "s": "Bali",
-  "note": "The Hindu kingdoms of Bali, such as Klungkung and Badung, together with Lombok, which they ruled. The Dutch sent three expeditions in 1846–1849 that conquered northern Bali, and took Lombok in 1894; in 1906–1908 the royal houses of Badung and Klungkung died together in the \"puputan\" (ritual self-sacrifice), and the whole of Bali passed to the Dutch."
+  "note": "The Hindu kingdoms of Bali, such as Klungkung and Badung (Denpasar), together with Lombok, which they ruled. The Dutch sent three expeditions in 1846–1849 that conquered northern Bali, and took Lombok in 1894; in 1906–1908 the royal houses of Badung and Klungkung died together in the \"puputan\" (ritual self-sacrifice), and the whole of Bali passed to the Dutch."
  },
  "亚丁": {
   "n": "Aden",
@@ -950,7 +950,7 @@
  "俄占江东": {
   "n": "Sixty-Four Villages East of the River (seized by Russia)",
   "s": "Sixty-Four Villages",
-  "note": "The Sixty-Four Villages East of the River, on the left bank of the Heilong River south of the mouth of the Jingqili River; the Treaty of Aigun provided that their Manchu and Han residents would remain under Qing jurisdiction. In July 1900 Russian troops carried out the massacres at Blagoveshchensk and the Sixty-Four Villages East of the River, killing and driving out the residents and seizing the land; neither the Qing government nor the government of the Republic of China ever recognized this."
+  "note": "The Sixty-Four Villages East of the River, on the left bank of the Heilong River south of the mouth of the Jingqili River. The Treaty of Aigun assigned the left bank to Russia but provided that the Manchus and others already living in the villages would remain under the administration of Qing officials. It did not say who owned the village land, and the two countries disagreed: China held that it remained under Qing jurisdiction, while Russia held that the land was Russian and that the Qing had authority only over the inhabitants. In July 1900 Russian troops carried out the massacres at Blagoveshchensk and the Sixty-Four Villages East of the River, killing and driving out the residents and seizing the land; neither the Qing government nor the government of the Republic of China ever recognized this."
  },
  "吉兰丹": {
   "n": "Kelantan and Terengganu",

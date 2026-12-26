@@ -487,6 +487,11 @@ def align_own(slug, b):
         if miss:
             sys.exit(f"{slug}：{n['t'] // 12} 年衔接节点对齐后有点归到节点政权表里没有的单位：" + "、".join(miss))
         if changed:
+            pol = lambda u: n["pol"].get(str(u), u) if u >= 0 else -1
+            live = lambda p: (p.get("t0") is None or n["t"] >= p["t0"]) and (p.get("t1") is None or n["t"] <= p["t1"])
+            diff = [p["key"] for p, x, y in zip(b["places"], src_n, new) if x != y and live(p) and pol(x) != pol(y)]
+            if diff:                                     # 参与分区的点换了政权：看一眼是照搬来的疆域不同，还是本卷的归属写错了
+                print(f"      提示：{slug} {n['t'] // 12} 年衔接节点照{era_toml(owner)['short']}卷的疆域对齐，{len(diff)} 个点换了政权：" + "、".join(diff[:12]) + ("……" if len(diff) > 12 else ""))
             n["own_src"] = list(src)
             n["own"] = new
             notes.append(f"{n['t'] // 12} 年衔接节点 {changed} 个点的归属按{era_toml(owner)['short']}卷照搬来的疆域对齐")

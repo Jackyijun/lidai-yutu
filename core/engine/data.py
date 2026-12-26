@@ -280,7 +280,8 @@ def reach_mult(slug, s, prev=None):
     「点 经 纬 归属 …」后面的 R=倍数（唐宋、宋元、民国），或 Python 文件里的 RM 字典（汉末、秦汉）；也可以写成几个文件的列表
     （元明卷读宋元卷的 seeds.txt 加本卷的），路径相对本卷目录。不写 seeds、也没有 content/seeds.txt 的卷一律取 1。
     列表里文本文件的「甲 = 乙」「甲 > 乙」两种行（清卷 content/late.txt：1842 年起改用民国卷的点，同一处的接着用本卷的键，
-    重名的改键）：此前各文件读到的甲的倍数（没有则 1）改记在乙名下（不读本文件前面各行改写过的）；prev 是此前各文件读到的"""
+    重名的改键）：此前各文件读到的甲的倍数（没有则 1）改记在乙名下（不读本文件前面各行改写过的）；同一文件的「+ 乙 ~年」行
+    （本卷原有的点照旧用到那一年）要另写倍数的加 R=，不写的取 1；prev 是此前各文件读到的"""
     out = dict(prev or {})
     if isinstance(s.get("seeds"), list):           # 几个文件（元明卷：宋元卷的点 + 本卷补的点；清卷：宋元卷、元明卷的点 + 本卷补的点；各份不许重名，两卷第 1 段查过）
         for one in s["seeds"]:
@@ -306,9 +307,12 @@ def reach_mult(slug, s, prev=None):
             if len(t) >= 3 and t[1] in ("=", ">"):
                 out[t[2]] = base.get(t[0], 1.0)
                 continue
-            for x in t[4:]:
+            k, rest = (t[1], t[3:]) if t[0] == "+" else (t[0], t[4:])
+            if t[0] == "+":
+                out.pop(k, None)
+            for x in rest:
                 if x.startswith("R="):
-                    out[t[0]] = float(x[2:])
+                    out[k] = float(x[2:])
     return out
 
 

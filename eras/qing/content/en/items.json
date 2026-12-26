@@ -493,9 +493,6 @@
   "old": "Lake Tai",
   "mod": "Lake Tai"
  },
- "river:里海": {
-  "mod": "Namtso"
- },
  "river:鄱阳湖": {
   "old": "Poyang Lake",
   "mod": "Poyang Lake"
@@ -2796,7 +2793,7 @@
   "old": "Anglo-Dutch Treaty",
   "mod": "Singapore",
   "yt": "1824",
-  "note": "The Anglo-Dutch Treaty of London divided the two countries' spheres of influence along the Strait of Malacca; the Dutch gave up Malacca in exchange for British Bencoolen."
+  "note": "The Anglo-Dutch Treaty of London divided the two countries' spheres of influence along the Strait of Malacca; the Dutch gave up Malacca in exchange for British Bencoolen (Bengkulu)."
  },
  "event:杨达波条约": {
   "old": "Treaty of Yandabo",
@@ -3366,7 +3363,7 @@
  },
  "battle:镇南关之战": {
   "old": "Battle of Zhennan Pass",
-  "mod": "Youyi Pass, Pingxiang, Guangxi",
+  "mod": "Friendship Pass, Pingxiang, Guangxi",
   "yt": "March 1885",
   "sides": "Qing defeated France",
   "cmd": "Feng Zicai vs. Négrier",
@@ -4350,7 +4347,7 @@
  },
  "event:镇南关起义": {
   "old": "Zhennan Pass Uprising",
-  "mod": "Youyi Pass, Pingxiang, Guangxi",
+  "mod": "Friendship Pass, Pingxiang, Guangxi",
   "yt": "December 1907",
   "note": "Directed by Sun Yat-sen and Huang Xing, revolutionaries allied with secret societies seized the forts on Youfu Hill at Zhennan Pass. Sun Yat-sen came to the front line in person and fired a cannon; after holding out for seven days and nights they withdrew into Việt Nam."
  },
@@ -4508,5 +4505,22 @@
   "old": "British Trade Agency, Yadong",
   "mod": "Yadong, Tibet",
   "note": "Yadong was opened to trade on 1 May 1894 under the Sikkim–Tibet trade regulations and was run by the Chinese customs service; after British forces invaded Tibet in 1904 and imposed the Treaty of Lhasa, Britain set up a trade agency here with a guard. India took it over in August 1947."
+ },
+ "event:总理衙门": {
+  "old": "Zongli Yamen",
+  "mod": "Dongtangzi Hutong, Dongcheng, Beijing",
+  "yt": "set up January 1861; became the Ministry of Foreign Affairs July 1901",
+  "note": "At the request of Prince Gong (Yixin) and others, the Qing court set up the Office for Foreign Affairs (Zongli Yamen), which handled diplomacy and trade and also oversaw the Maritime Customs, the Tongwen Guan language school, coastal defense and other Western-style ventures. It was China's first central office devoted to foreign relations. In 1901 it was turned into the Ministry of Foreign Affairs, ranked above the Six Ministries."
+ },
+ "event:江南制造总局": {
+  "old": "Jiangnan Arsenal",
+  "mod": "Gaochangmiao, Huangpu, Shanghai",
+  "yt": "founded 1865",
+  "note": "Li Hongzhang founded it by buying the American firm Thos. Hunt & Co.'s ironworks in Hongkou and merging in the two gun works already in Shanghai; in 1867 it moved to Gaochangmiao. It made guns, ammunition and steamships and was the largest arms works of the Self-Strengthening Movement; its translation department translated and published Western works on science and technology."
+ },
+ "rail:中东铁路南支线（长春—旅顺）": {
+  "old": "Chinese Eastern Railway, southern branch (Changchun–Port Arthur)",
+  "mod": "now the Changchun–Shenyang section of the Beijing–Harbin Railway and the Shenyang–Dalian Railway",
+  "note": "The branch of the Chinese Eastern Railway that Russia obtained with the lease of Port Arthur and Dalny in 1898. The whole line opened in July 1903, running south to Port Arthur and Dalny. After the Russo-Japanese War the part south of Changchun went to Japan; the South Manchuria Railway Company was founded in November 1906, and the line was renamed the South Manchuria Railway."
  }
 }

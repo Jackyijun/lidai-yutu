@@ -41,8 +41,8 @@ split = [
   "xiashang-xizhou:i:奄", "xiashang-xizhou:i:奄国",
   # 汉晋的定莋（治所一说在盐源县城东北的卫城）在三卷里只是不显示的辅助点，2026-12 谭图审核改正第十批把坐标改到盐源以后仍自成一组，不并进后世的盐源（并回一组见下 merge）
   "hanmosanguo:定莋", "qinhan:定莋", "liangjin-nanbeichao:定莋",
-  "minguo-xinzhongguo:宁夏",   # 元明卷兴庆府 1288 年起名宁夏、邕州 1324 年起名南宁、都城「重庆（夏）」在渝州，会把民国卷的宁夏、南宁、重庆
-  "minguo-xinzhongguo:南宁",   # 与宋元卷以前的兴庆府、邕州、渝州连成一组，两个已发布的 ID 只能留一个；仍分两组（2026-11-28，元明清第 1 批）
+  "minguo-xinzhongguo:宁夏",   # 元明卷兴庆府 1288 年起名宁夏、都城「重庆（夏）」在渝州，会把民国卷的宁夏、重庆与宋元卷以前的兴庆府、渝州连成一组，
+                               # 两个已发布的 ID 只能留一个；仍分两组（2026-11-28，元明清第 1 批）
   "yuanming:i:重庆（夏）",     # 拆出后并回渝州（见下 merge）
   "qinhan:广平",          # 西汉广平县在鸡泽东南，与北朝以后的广平郡、洺州（永年广府）不是一城
   "qinhan:单于庭（漠南）",  # 秦汉卷漠南单于庭（2026-11-18 加），与隋唐以后各卷的「漠南」分区点不是一地
@@ -56,12 +56,16 @@ split = [
   "minguo-xinzhongguo:铁原",     # 元明卷铁圆 1369 年起名铁原、溪州明代名永顺、伊斯克尔 1587 年起名托博尔斯克，会把民国卷的铁原（旧邑）、
   "minguo-xinzhongguo:永顺",     # 永顺（今县城）、托博尔斯克并进前代的一组，城址各相距 7—17 km，三个已发布的 ID 也会丢；仍分两组
   "minguo-xinzhongguo:托博尔斯克", # （2026-11-29，元明清第 2 批）
-  "qing:永顺", "qing:托博尔斯克", "qing:铁原", "qing:南宁",   # 清卷 1842 年起用的民国卷四点，按名称并进前代的一组；同上，随民国卷另成一组（2026-12-01，元明清第 4 批）
+  "qing:永顺", "qing:托博尔斯克", "qing:铁原",   # 清卷 1842 年起用的民国卷三点，按名称并进前代的一组；同上，随民国卷另成一组（2026-12-01，元明清第 4 批）
   "qing:新义州", "minguo-xinzhongguo:新义州",   # 新义州是 20 世纪初新起的城，与义州（保州）相距 7 km，另成一组
-  "minguo-xinzhongguo:东京", "minguo-xinzhongguo:i:东京", "qing:东京",   # 民国卷东京的点取在新宿一带，与江户城相距 6 km；照第 1 批南宁的办法仍分两组，民国卷一批再议
+  "minguo-xinzhongguo:东京", "minguo-xinzhongguo:i:东京", "qing:东京",   # 民国卷东京的点取在新宿一带，与江户城相距 6 km；仍分两组，民国卷一批再议
   "yuanming:马打蓝", "yuanming:i:马打蓝（哥打格德）", "qing:马打蓝",   # 马打蓝（哥打格德）与 1755 年新建的日惹相距 6 km，是两城
   # 2026-12 谭图审核改正第一批：民国卷公安改到民国县城南平，原坐标留作区域辅助点「斗湖堤」（县境仍归公安），与汉末公安城同处，不并进「公安」
   "minguo-xinzhongguo:斗湖堤", "qing:斗湖堤",
+  # 清卷 1842 年以后补成当时的名称（2026-12）：麟州故城（杨家城）与神木县城、丰州故城（白塔）与归化城各是两处，名称相同会并成一组；
+  # 南州与綦江县城取点相差 9 km，照旧分记两处；维多利亚城 1842 年写「香港」，与尖沙咀的「香港」点是两处
+  "minguo-xinzhongguo:神木", "qing:神木", "songyuan:丰州·辽", "yuanming:丰州·辽", "qing:丰州·辽",
+  "minguo-xinzhongguo:綦江", "qing:綦江", "minguo-xinzhongguo:维多利亚城", "qing:维多利亚城",
 ]
 merge = [
   ["hanmosanguo:定莋", "qinhan:定莋", "liangjin-nanbeichao:定莋"],
@@ -73,12 +77,15 @@ merge = [
   ["minguo-xinzhongguo:永顺", "qing:永顺"],   # 拆出后与民国卷同一点合为一组（2026-12-01，元明清第 4 批）
   ["minguo-xinzhongguo:托博尔斯克", "qing:托博尔斯克"],
   ["minguo-xinzhongguo:铁原", "qing:铁原"],
-  ["minguo-xinzhongguo:南宁", "qing:南宁"],
   ["minguo-xinzhongguo:新义州", "qing:新义州"],
   ["minguo-xinzhongguo:东京", "minguo-xinzhongguo:i:东京", "qing:东京"],
   ["qing:首里", "minguo-xinzhongguo:那霸"],   # 首里今在那霸市内，相距约 4 km，清卷 1842 年起接着用首里的点（late.txt）；清卷去掉 1879 年起的「那霸」以后仍在一组（2026-12 清卷名称审查）
   ["yuanming:马打蓝", "yuanming:i:马打蓝（哥打格德）", "qing:马打蓝"],
   ["minguo-xinzhongguo:斗湖堤", "qing:斗湖堤"],   # 2026-12 谭图审核改正第一批，见上
+  ["minguo-xinzhongguo:神木", "qing:神木"],
+  ["minguo-xinzhongguo:綦江", "qing:綦江"],
+  ["minguo-xinzhongguo:维多利亚城", "qing:维多利亚城"],
+  ["songyuan:丰州·辽", "yuanming:丰州·辽", "qing:丰州·辽"],
 ]
 
 [places.keep]
@@ -87,6 +94,7 @@ merge = [
 "suitang:澶州·濮阳" = "唐宋卷 938 年起的澶州治所（德胜寨），本卷只参与分区，照唐宋卷坐标（670 年起两卷用同一组点）"   # 2026-12 谭图审核改正第三批审查后补
 "qinhan:秦·咸阳" = "秦内史（咸阳）这一只参与分区的点照原坐标：挪到窑店会并进汉长安（京兆尹，相距约 10 km），三秦、三辅之间的界线大块变动；本卷的咸阳都城条目在窑店（eras/qinhan/src/build.py 的 QIN_SEAT_LL）"   # 2026-12 谭图审核改正第二批
 "qinhan:善无" = "区域辅助点（不显示，随雁门郡），只参与分区；善无城由同城的定襄郡点（东汉治善无）表示"   # 2026-12 谭图审核改正第二批
+"minguo-xinzhongguo:南宁" = "与邕州（108.32, 22.82）同城，取点在市区东部，本卷南宁各场战役都标在这一处"   # 清卷 1842 年起接着用邕州一点
 
 [places.id]
 # 已发布的全局 ID 不改（深链接 sel=place:… 跨卷通用）。秦汉卷并入后自动取名会变的，在这里钉住原 ID（2026-11-16）
@@ -330,6 +338,23 @@ merge = [
 "hanmosanguo:黑山0"             = "黑山"
 # 同上，本卷后期的点按年代起名（late.txt 的 N=，如南通 1842 年叫通州）以后自动取名又变的，一并钉回
 "liangjin-nanbeichao:文单"      = "文单"                                    # 自动取名为「万象」
+# 清卷 1842 年以后补成当时的名称以后自动取名会变的，钉回原 ID（2026-12）
+"minguo-xinzhongguo:坎塔拉东" = "坎塔拉东"
+"minguo-xinzhongguo:察隅" = "察隅"
+"minguo-xinzhongguo:炉霍" = "炉霍"
+"minguo-xinzhongguo:泸定" = "泸定"
+"minguo-xinzhongguo:毕节" = "毕节"
+"minguo-xinzhongguo:武乡" = "武乡"
+"suitang:安远" = "安远"
+"minguo-xinzhongguo:滦县" = "滦县"
+"qing:淮阴" = "清河"
+"minguo-xinzhongguo:葫芦岛" = "葫芦岛"
+"minguo-xinzhongguo:图尔特库尔" = "图尔特库尔"
+"minguo-xinzhongguo:甘尼" = "甘尼"
+"minguo-xinzhongguo:卡加延德奥罗" = "卡加延德奥罗"
+"minguo-xinzhongguo:马当" = "马当"
+"minguo-xinzhongguo:莱州·越" = "莱州（越南奠边省孟莱（旧莱州））"
+"minguo-xinzhongguo:奠边府" = "奠边府"
 "minguo-xinzhongguo:钦县"       = "钦县"                                    # 自动取名为「钦州（广西钦州）」
 # （民国卷崖县、儋县原也钉在这里；2026-12 谭图审核改正第一批分别并进「振州」「儋州」，旧 ID 记进 [places.alias]）
 "minguo-xinzhongguo:宝安"       = "宝安"                                    # 自动取名为「新安」
@@ -355,6 +380,7 @@ merge = [
 # 两个已发布的组被新加的卷连成一处时只能留一个 ID，丢掉的 ID 记在这里（旧 ID = 现在那一组里任一条），
 # 写进 places.jsonl 的 alias，页面深链接照旧认得（core/web/assemble.py 的 place_alias）（2026-11-29，元明卷第 2 批）
 "邹" = "zhanguo:i:邹"                                                # 战国卷城邑「邹」与都城「绎」是同一座邾国故城，并成一条（战国卷作「邹」），归入「绎」（2026-12 谭图审核改正第十三批）
+"盐池" = "minguo-xinzhongguo:盐池"                                  # 并入「花马池」
 "蓟" = "qinhan:广阳郡"                                              # 蓟与北京（民国卷）并为「北京」
 "开县" = "minguo-xinzhongguo:开县"                                  # 并入「开州」
 "开原" = "minguo-xinzhongguo:开原"                                  # 并入「咸州」
@@ -363,6 +389,7 @@ merge = [
 "贵德" = "minguo-xinzhongguo:贵德"                                  # 元明卷廓州一点明代作归德守御千户所，清卷接写贵德、贵德厅，与民国卷的贵德并成一处（元明卷名称审查，2026-12）
 "重庆" = "minguo-xinzhongguo:重庆"                                  # 宋元卷渝州补元代「重庆」后并入「渝州」
 "镇江" = "minguo-xinzhongguo:镇江"                                  # 宋元卷润州补元代「镇江」后并入「润州」
+"南宁" = "minguo-xinzhongguo:南宁"                                  # 与邕州是同一座城，清卷 1842 年起接着用邕州一点（late.txt），并入「邕州」
 "南巫里" = "yuanming:南巫里"                                        # 元明卷第 1 批的南巫里与民国卷的亚齐并为「亚齐」
 "霹雳" = "minguo-xinzhongguo:怡保"                                  # 清卷前期霹雳苏丹国的区域点与民国卷的怡保同在一处，清卷第 4 批两点并见于本卷，并为「怡保」
 # 清卷第 4 批：本卷前期的点与民国卷的点在 1842 年起合为一点（late.txt），两组连成一处
@@ -587,6 +614,12 @@ id = "宁古塔（黑龙江宁安）"
 refs = ["qing:宁古塔·新"]
 mod = "黑龙江宁安"
 sites = [{lon = 129.48, lat = 44.35, note = "康熙五年（1666）宁古塔将军自旧街移驻的新城，今宁安"}]
+
+[[place]]
+id = "新宾"
+refs = ["qing:新宾"]   # 与赫图阿拉都叫过兴京厅，会按名字并进「赫图阿拉」（相距约 17 km）
+mod = "辽宁新宾"
+sites = [{lon = 125.03, lat = 41.72, note = "新宾堡，光绪三年（1877）兴京厅自兴京城（赫图阿拉）移治于此"}]
 
 [[place]]
 id = "芷江"
@@ -1392,6 +1425,13 @@ anchor = "tangsong:振州"
 add = ["minguo-xinzhongguo:崖县"]   # 民国卷崖县改到崖城（1954 年以前县治）；清卷 1842 年起接着用振州一点（late.txt「崖县 = 振州」），民国卷的崖县人工并进来
 
 [[place]]
+id = "邕州"
+anchor = "songyuan:邕州"
+add = ["minguo-xinzhongguo:南宁", "qing:i:南宁（永历）"]   # 清卷 1842 年起接着用邕州一点（late.txt「南宁 = 邕州」），民国卷的南宁人工并进来；清卷的都城条目原来就在这一组
+mod = "广西南宁"
+sites = [{lon = 108.32, lat = 22.82, note = "宋以后的邕州城、明清南宁府城，今南宁老城区"}]
+
+[[place]]
 id = "儋州"
 anchor = "tangsong:儋州"
 add = ["minguo-xinzhongguo:儋县"]   # 民国卷儋县改到中和（1920 年以前县治；1925—1958 年在西南约 5 km 的新州）；清卷同上（「儋县 = 儋州」）
@@ -1591,6 +1631,16 @@ by_era = [
   "陆州|陆州",              # 唐陆州（治乌雷、罗浮，今广西）Luzhou；李朝陆州（今越南广宁）Lục Châu（2026-12 谭图审核改正第三批）
   "陕州|陕县",              # 各卷县名体例：Shan County / Shanxian
   "随州|随县",              # 同上
+  "灌县|灌县",                  # 同上
+  "环县|环县",                  # 同上
+  "兴县|兴县",                  # 同上
+  "涉县|涉县",                  # 同上
+  "滕|滕县",                   # 同上
+  "泾县|泾县",                  # 同上
+  "黄|黄县",                   # 同上
+  "同心城|同心城",              # 清 Tongxin City（通名分写），民国 Tongxincheng
+  "吴起镇|吴起镇",              # 清 Wuqi Town（同上），民国 Wuqizhen
+  "金门|金门",                  # 清照拼音 Jinmen，民国 Kinmen
   "潼关|潼关",              # 关隘 Tong Pass，民国县城 Tongguan，是两个对象
   "山海关|山海关",          # 关隘 Shanhai Pass，城镇 Shanhaiguan
   "建安城|建安城",          # 隋唐时为高句丽城，用朝鲜语读音 Geonan；此后用汉语读音

@@ -101,8 +101,8 @@ def read_seeds(path, own=True):   # own=False：读宋元卷、元明卷的点�
         if a != [None, None] and not (a[0] is None or a[1] is None or a[0] < a[1]):
             raise SystemExit(f"{path.name} {sid}：^ 加入年须早于 ~ 退出年")
         if vis is not None:
-            if not (typ != "r" and 1645 < vis < 1842 and (a[0] is None or vis > a[0]) and (a[1] is None or vis < a[1])):
-                raise SystemExit(f"{path.name} {sid}：V= 只给显示的点用，年份在 1646—1841 之间、晚于 ^ 加入年、早于 ~ 退出年")
+            if not (typ != "r" and 1645 < vis <= 1910 and (a[0] is None or vis > a[0]) and (a[1] is None or vis < a[1])):
+                raise SystemExit(f"{path.name} {sid}：V= 只给显示的点用，年份在 1646—1910 之间、晚于 ^ 加入年、早于 ~ 退出年")
             if names and any(0 < y < vis for y, _ in names):
                 raise SystemExit(f"{path.name} {sid}：改名年份早于 V= 显示年")
         if own and names: check_names(path, sid, names, a)
@@ -145,10 +145,11 @@ EARLY = SHARED + OWN
 OWN_IDS = {s["id"] for s in OWN}
 
 # 1842 年起改用民国卷的点（content/late.txt 写规则与例外）：同一处的接着用本卷原有的点，其余民国卷的点 1842 年起加入，
-# 本卷原有的点没有接上的 1842 年起退出分区
+# 本卷原有的点没有接上的 1842 年起退出分区（late.txt 写「+ 点 ~年」的照旧用到那一年）
 J1 = 1842
 MERGE_KM = 5          # 同 ID 自动接上的距离上限
 EQ_KM = 12            # 「甲 = 乙」显式写的放宽到这么远（打印提示）
+EQ_FAR = {"零陵"}     # 例外：永州在宋元卷里的原始坐标偏北 23 km，全局表改正以后与零陵在同一处
 _P = [p for p in C._ENGINE.get("pass", [])]
 if [p.get("from") for p in _P] != [f"{J1}.01"]:   # era.toml [[engine.pass]] 的起点要与这里的 1842 年一致（两遍的点不能混用）
     raise SystemExit(f"era.toml 的 [[engine.pass]] 应只有一遍、from = \"{J1}.01\"，现为 {[p.get('from') for p in _P]}")
@@ -179,15 +180,15 @@ def read_mg():
 
 def read_late(path, mg_ids):
     """content/late.txt：甲 = 乙（同一处）、甲 > 乙（改键）、甲 v年（此前不显示）、甲 N=年:名,…（本卷的名称沿革）；
-    + 乙 ~年（本卷原有的点乙民国卷没有对应的点，照旧参与分区到这一年以前）"""
+    + 乙 ~年 [R=倍数]（本卷原有的点乙民国卷没有对应的点，照旧参与分区到这一年以前；可达倍数由 core/engine/data.py 的 reach_mult 读）"""
     eq, ren, vis, names, keep = {}, {}, {}, {}, {}
     for ln, line in enumerate(open(path, encoding="utf8"), 1):
         t = line.split()
         if not t or t[0].startswith("#"): continue
         where = f"content/late.txt 第 {ln} 行"
         if t[0] == "+":
-            if len(t) != 3 or not (t[2][0] == "~" and t[2][1:].isdigit()) or t[1] in keep:
-                raise SystemExit(f"{where}：写成「+ 本卷原有的点 ~退出年」，每点一行")
+            if len(t) not in (3, 4) or not (t[2][0] == "~" and t[2][1:].isdigit()) or t[1] in keep or not all(x.startswith("R=") for x in t[3:]):
+                raise SystemExit(f"{where}：写成「+ 本卷原有的点 ~退出年 [R=可达倍数]」，每点一行")
             keep[t[1]] = int(t[2][1:]); continue
         mi, rest = t[0], t[1:]
         if mi not in mg_ids: raise SystemExit(f"{where}：{mi} 不是民国卷的点")
@@ -225,7 +226,7 @@ for m in MG:
         if e is not None and km((m["lon"], m["lat"]), (e["lon"], e["lat"])) <= MERGE_KM and rcls(m["t"]) == rcls(e["t"]):
             raise SystemExit(f"content/late.txt：{m['id']} 与本卷同名的点按规则已是同一处，不能再「=」别的点")
         d = km((m["lon"], m["lat"]), (q["lon"], q["lat"]))
-        if d > EQ_KM or rcls(m["t"]) != rcls(q["t"]):
+        if (d > EQ_KM and m["id"] not in EQ_FAR) or rcls(m["t"]) != rcls(q["t"]):
             raise SystemExit(f"content/late.txt：{m['id']} = {q['id']}，两点相距 {d:.1f} km（显式写的以 {EQ_KM} km 为限）或一为区域辅助点，不能算同一处")
         if d > MERGE_KM: print(f"  提示：late.txt {m['id']} = {q['id']} 相距 {d:.1f} km")
         CONT[m["id"]] = q["id"]
@@ -241,6 +242,9 @@ for mi, new in L_REN.items():
 _need = sorted(m["id"] for m in MG if m["id"] not in CONT and m["id"] in ALL_OLD and m["id"] not in L_REN)
 if _need:
     raise SystemExit("民国卷的点与宋元卷、元明卷或本卷的点重名、又不是同一处，要在 content/late.txt 改键（甲 > 乙）：" + "、".join(_need[:20]))
+_idle = sorted((set(L_NAMES) | set(L_VIS)) & set(CONT))
+if _idle:
+    raise SystemExit("content/late.txt：这几个点接着用本卷原有的点，显示年与名称照本卷（写在 names.txt 或 seeds.txt），这里不写 v、N=：" + "、".join(_idle))
 LATE = []
 for m in MG:
     if m["id"] in CONT: continue
@@ -251,14 +255,14 @@ for m in MG:
         if any(a[1] == b[1] for a, b in zip(nm, nm[1:])):
             raise SystemExit(f"content/late.txt：{m['id']} 的 N= 相邻两项名称相同")
     if m["id"] in L_VIS and not J1 < L_VIS[m["id"]] <= 1911:
-        raise SystemExit(f"content/late.txt：{m['id']} 的显示年 v{L_VIS[m['id']]} 应在 {J1} 年以后（1911 年以后才设的写 v1911，本卷不显示）")
+        raise SystemExit(f"content/late.txt：{m['id']} 的显示年 v{L_VIS[m['id']]} 应在 {J1} 年以后（当时没有城镇、或 1911 年以后才设的写 v1911，本卷不显示）")
     LATE.append(dict(id=L_REN.get(m["id"], m["id"]), n=nm[0][1] if nm else m["n1910"], lon=m["lon"], lat=m["lat"], mod=m["mod"], t=m["t"],
                      names=nm if nm and len(nm) > 1 else None, R=1.0, a=[J1, None], mg=m["id"],
                      **({"v": L_VIS[m["id"]]} if m["id"] in L_VIS else {})))
 KEEP = set(CONT.values())
 for k, y in L_KEEP.items():                                      # 民国卷没有对应的点、本卷照旧用到某年的（兰芳的东万律）
-    if k not in EBY or k in KEEP or not J1 < y <= 1910:
-        raise SystemExit(f"content/late.txt：+ {k} ~{y}，要是本卷推算范围以内原有、没有接上民国卷的点，退出年在 {J1} 年以后")
+    if k not in EBY or k in KEEP or not J1 < y <= 1911:
+        raise SystemExit(f"content/late.txt：+ {k} ~{y}，要是本卷推算范围以内原有、没有接上民国卷的点，退出年写 {J1 + 1}—1911（1911 = 一直用到末节点）")
 for s in EARLY:                                                  # 没有接上的本卷原有点：1842 年起（照旧用的到其退出年）退出分区；
     a = s.get("a", [None, None])                                 # 1842 年以前就废弃的写 ~年（曼加泽亚 1672），此后不参与分区、页面也不画（seed_end）
     if s["id"] in KEEP:
@@ -273,6 +277,10 @@ for s in EARLY:                                                  # 没有接上�
     if a[1] is not None and a[1] <= 1644 and s["id"] in OWN_IDS:     # 元明卷的点 1644 年以前就退出的，本卷各节点都不参与、也不画
         raise SystemExit(f"{s['id']}：本卷补的点 ~{a[1]} 要在 1644 年以后")
     s["a"] = [a[0], a[1] if a[1] is not None else L_KEEP.get(s["id"], J1)]
+_never = [s["id"] for s in EARLY if (s.get("a") or [None, None])[1] is not None and s["a"][1] > 1645
+          and ((s["id"] in OWN_IDS and max(s.get("v", 0), s["a"][0] or 0) >= s["a"][1]) or any(y >= s["a"][1] for y, _ in s.get("names") or []))]
+if _never:
+    raise SystemExit("这几个点的加入年（^）、显示年（V=）或改名年份不早于退出年，图上画不出来（要接着用的，在 content/late.txt 写「+ 点 ~年」）：" + "、".join(_never))
 SEEDS = EARLY + LATE
 C.BUILD.mkdir(parents=True, exist_ok=True)                       # 1842 年起新加入的点：本卷 ID → 民国卷 ID（src/i18n.py 据此取民国卷的英文）
 (C.BUILD / "late_ids.json").write_text(json.dumps({s["id"]: s["mg"] for s in LATE}, ensure_ascii=False, indent=0), encoding="utf8")
@@ -329,7 +337,8 @@ YM_STATE = dict(own=ym_own,
                 hatch={YMU[i] for i in YM_LAST["h"] if YMU[i] in present})
 
 # 1910 年 8 月衔接节点：与民国卷首节点共用、以民国卷为准（global/junctions.toml）。标题、概述照民国卷（@ 行两栏写“=”）；
-# 1842 年起的点都是民国卷的点（content/late.txt），各点所属政权须与民国卷首节点相同（清的省与藩部由本卷细分；
+# 1842 年起的点多数是民国卷的（content/late.txt），这些点所属政权须与民国卷首节点相同（清的省与藩部由本卷细分；本卷自己接着用的
+# 「+」行的点民国卷没有，生成 v1 时照搬来的疆域改了它们的政权会打印提示，见 core/v1/engine_geom.py 的 align_own；
 # 两卷键不同的同一政权按 global/decisions.toml [polities] merge 算作相同，如恺加 = 伊朗、廓尔喀 = 尼泊尔，元明清第 6 批）。疆域由 core/v1 生成 v1 时在民国卷的推算范围内照搬民国卷的
 J2 = (1910, 8)
 sys.path.insert(0, str(C.REPO / "core" / "v1"))

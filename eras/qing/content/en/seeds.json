@@ -58,7 +58,9 @@
  },
  "焉耆": {
   "n": {
-   "喀喇沙尔": "Karashahr"
+   "喀喇沙尔": "Karasahr",
+   "喀喇沙尔厅": "Karasahr Subprefecture",
+   "焉耆府": "Yanqi Fu"
   }
  },
  "龟兹": {
@@ -209,7 +211,8 @@
    "赤斤卫": "Chijin Guard",
    "赤金所": "Chijin Battalion",
    "赤金卫": "Chijin Guard",
-   "赤金（玉门县）": "Chijin (Yumen County)"
+   "赤金（玉门县）": "Chijin (Yumen County)",
+   "赤金堡": "Chijin Fort"
   }
  },
  "乌蒙": {
@@ -357,7 +360,8 @@
   "mod": "Ulan-Ude, Russia",
   "n": {
    "上乌丁斯克": "Verkhneudinsk",
-   "乌丁斯克": "Udinsk"
+   "乌金斯克": "Udinsk",
+   "上乌金斯克": "Verkhneudinsk"
   }
  },
  "恰克图": {
@@ -389,7 +393,8 @@
   "mod": "Aihui, Heihe, Heilongjiang",
   "n": {
    "瑷珲": "Aigun",
-   "黑龙江城（瑷珲）": "Heilongjiang City (Aigun)"
+   "黑龙江城（瑷珲）": "Heilongjiang City (Aigun)",
+   "瑷珲厅": "Aigun Subprefecture"
   }
  },
  "墨尔根": {
@@ -471,7 +476,8 @@
   "n": {
    "巴里坤": "Barkol",
    "巴里坤厅": "Barkol Subprefecture",
-   "镇西府": "Zhenxi Fu"
+   "镇西府": "Zhenxi Fu",
+   "镇西厅": "Zhenxi Subprefecture"
   }
  },
  "塔尔巴哈台": {
@@ -484,7 +490,8 @@
  "乌什": {
   "mod": "Uqturpan (Wushi), Xinjiang",
   "n": {
-   "乌什": "Ush"
+   "乌什": "Ush",
+   "乌什厅": "Ush Subprefecture"
   }
  },
  "安龙": {
@@ -582,7 +589,8 @@
  "淡水": {
   "mod": "Tamsui, New Taipei, Taiwan",
   "n": {
-   "淡水": "Danshui"
+   "淡水": "Danshui",
+   "沪尾": "Huwei"
   }
  },
  "噶玛兰": {
@@ -879,20 +887,10 @@
    "卡利卡特": "Calicut"
   }
  },
- "海原": {
-  "n": {
-   "海城": "Haicheng"
-  }
- },
- "湟源": {
-  "n": {
-   "丹噶尔": "Dangar"
-  }
- },
  "于田": {
   "n": {
    "克里雅": "Keriya",
-   "于阗": "Yutian"
+   "于阗县": "Yutian County"
   }
  },
  "昌都": {
@@ -906,34 +904,17 @@
    "自流井": "Ziliujing"
   }
  },
- "宣汉": {
-  "n": {
-   "东乡": "Dongxiang"
-  }
- },
- "赤水": {
-  "n": {
-   "仁怀": "Renhuai"
-  }
- },
  "文山": {
   "n": {
-   "开化": "Kaihua"
-  }
+   "文山": "Wenshan",
+   "教化三部司": "Jiaohua Sanbu Chieftaincy",
+   "开化府": "Kaihua Fu"
+  },
+  "mod": "Wenshan, Yunnan"
  },
  "玉林": {
   "n": {
    "郁林州": "Yulin Zhou"
-  }
- },
- "钦县": {
-  "n": {
-   "钦州": "Qinzhou"
-  }
- },
- "宝安": {
-  "n": {
-   "新安": "Xin'an"
   }
  },
  "梅县": {
@@ -943,42 +924,15 @@
  },
  "台北": {
   "n": {
-   "艋舺": "Mengjia"
-  }
- },
- "新竹": {
-  "n": {
-   "竹堑": "Zhuqian"
+   "艋舺": "Mengjia",
+   "台北府": "Taipei Fu"
   }
  },
  "台东": {
   "n": {
-   "卑南": "Beinan"
-  }
- },
- "修水": {
-  "n": {
-   "义宁": "Yining"
-  }
- },
- "黎川": {
-  "n": {
-   "新城": "Xincheng"
-  }
- },
- "寻乌": {
-  "n": {
-   "长宁": "Changning"
-  }
- },
- "汝城": {
-  "n": {
-   "桂阳": "Guiyang"
-  }
- },
- "阳新": {
-  "n": {
-   "兴国": "Xingguo"
+   "卑南": "Beinan",
+   "卑南厅": "Beinan Subprefecture",
+   "台东州": "Taitung Zhou"
   }
  },
  "禹县": {
@@ -986,24 +940,15 @@
    "禹州": "Yuzhou"
   }
  },
- "广饶": {
-  "n": {
-   "乐安": "Le'an"
-  }
- },
  "莒县": {
   "n": {
    "莒州": "Juzhou"
-  }
+  },
+  "mod": "Ju County, Shandong"
  },
  "南通": {
   "n": {
    "通州": "Tongzhou"
-  }
- },
- "淮阴": {
-  "n": {
-   "清河": "Qinghe"
   }
  },
  "邳县": {
@@ -1055,13 +1000,15 @@
  "维多利亚城": {
   "mod": "Central and Western, Hong Kong",
   "n": {
-   "维多利亚城": "Victoria"
+   "维多利亚城": "Victoria",
+   "香港": "Hong Kong"
   }
  },
  "科布多": {
   "n": {
    "科布多": "Khovd"
-  }
+  },
+  "mod": "Khovd, Mongolia"
  },
  "乌里雅苏台·清末": {
   "n": {
@@ -1081,22 +1028,40 @@
   }
  },
  "亚东": {
-  "mod": "Yadong, Tibet"
+  "mod": "Yadong, Tibet",
+  "n": {
+   "春丕": "Chumbi"
+  }
  },
  "定日·清末": {
-  "mod": "Tingri, Tibet"
+  "mod": "Tingri, Tibet",
+  "n": {
+   "协噶尔": "Shelkar"
+  }
  },
  "林芝": {
-  "mod": "Nyingchi (Kongpo), Tibet"
+  "mod": "Nyingchi (Kongpo), Tibet",
+  "n": {
+   "工布": "Kongpo"
+  }
  },
  "波密": {
-  "mod": "Bomi, Tibet"
+  "mod": "Bomi, Tibet",
+  "n": {
+   "博窝": "Powo"
+  }
  },
  "察隅": {
-  "mod": "Zayu, Tibet"
+  "mod": "Zayu, Tibet",
+  "n": {
+   "杂瑜": "Zayul"
+  }
  },
  "噶大克": {
-  "mod": "Gar, Tibet"
+  "mod": "Gar, Tibet",
+  "n": {
+   "堆噶尔本": "Gartok"
+  }
  },
  "复州": {
   "n": {
@@ -1407,7 +1372,8 @@
  },
  "普安": {
   "n": {
-   "普安厅": "Pu'an Subprefecture"
+   "普安厅": "Pu'an Subprefecture",
+   "盘州厅": "Panzhou Subprefecture"
   }
  },
  "广西府": {
@@ -1564,7 +1530,8 @@
  },
  "苏州·辽": {
   "n": {
-   "宁海县": "Ninghai County"
+   "宁海县": "Ninghai County",
+   "金州厅": "Jinzhou Subprefecture"
   }
  },
  "西京鸭渌府": {
@@ -1590,7 +1557,8 @@
  },
  "赫图阿拉": {
   "n": {
-   "兴京厅": "Xingjing Subprefecture"
+   "兴京厅": "Xingjing Subprefecture",
+   "兴京城": "Xingjing City"
   }
  },
  "宁古塔": {
@@ -1912,6 +1880,1730 @@
  "播州": {
   "n": {
    "遵义府": "Zunyi Fu"
+  }
+ },
+ "曹州": {
+  "n": {
+   "定陶县": "Dingtao County"
+  }
+ },
+ "来州": {
+  "n": {
+   "绥中县": "Suizhong County"
+  }
+ },
+ "浔州": {
+  "n": {
+   "秀京": "Xiujing"
+  }
+ },
+ "安庆": {
+  "mod": "Anqing, Anhui",
+  "n": {
+   "安庆": "Anqing",
+   "安庆府": "Anqing Fu"
+  }
+ },
+ "泰安": {
+  "mod": "Tai'an, Shandong",
+  "n": {
+   "泰安": "Tai'an",
+   "泰安州": "Tai'an Zhou",
+   "泰安府": "Tai'an Fu"
+  }
+ },
+ "承德": {
+  "mod": "Chengde, Hebei",
+  "n": {
+   "承德": "Chengde",
+   "热河厅": "Rehe Subprefecture",
+   "承德州": "Chengde Zhou",
+   "承德府": "Chengde Fu"
+  }
+ },
+ "南雄": {
+  "mod": "Nanxiong, Guangdong",
+  "n": {
+   "南雄": "Nanxiong",
+   "南雄府": "Nanxiong Fu",
+   "南雄州": "Nanxiong Zhou"
+  }
+ },
+ "普洱": {
+  "mod": "Ning'er, Yunnan",
+  "n": {
+   "普洱": "Pu'er",
+   "普洱府": "Pu'er Fu"
+  }
+ },
+ "右玉": {
+  "mod": "Youwei Town, Youyu, Shanxi",
+  "n": {
+   "右玉": "Youyu",
+   "右玉卫": "Youyu Guard",
+   "朔平府": "Shuoping Fu"
+  }
+ },
+ "昌图": {
+  "mod": "Laocheng Town, Changtu, Liaoning",
+  "n": {
+   "昌图": "Changtu",
+   "昌图厅": "Changtu Subprefecture",
+   "昌图府": "Changtu Fu"
+  }
+ },
+ "海龙": {
+  "mod": "Hailong Town, Meihekou, Jilin",
+  "n": {
+   "海龙": "Hailong",
+   "海龙厅": "Hailong Subprefecture",
+   "海龙府": "Hailong Fu"
+  }
+ },
+ "新宾": {
+  "mod": "Xinbin, Liaoning",
+  "n": {
+   "新宾": "Xinbin",
+   "兴京厅": "Xingjing Subprefecture",
+   "兴京府": "Xingjing Fu"
+  }
+ },
+ "呼兰": {
+  "mod": "Hulan District, Harbin, Heilongjiang",
+  "n": {
+   "呼兰": "Hulan",
+   "呼兰城": "Hulan City",
+   "呼兰府": "Hulan Fu"
+  }
+ },
+ "双城": {
+  "mod": "Shuangcheng District, Harbin, Heilongjiang",
+  "n": {
+   "双城": "Shuangcheng",
+   "双城堡": "Shuangchengpu",
+   "双城厅": "Shuangcheng Subprefecture",
+   "双城府": "Shuangcheng Fu"
+  }
+ },
+ "宾州·清": {
+  "mod": "Bin County, Heilongjiang",
+  "n": {
+   "宾州": "Binzhou",
+   "宾州厅": "Binzhou Subprefecture",
+   "宾州府": "Binzhou Fu"
+  }
+ },
+ "五常": {
+  "mod": "Wuchang, Heilongjiang",
+  "n": {
+   "五常": "Wuchang",
+   "五常厅": "Wuchang Subprefecture",
+   "五常府": "Wuchang Fu"
+  }
+ },
+ "海伦": {
+  "mod": "Hailun, Heilongjiang",
+  "n": {
+   "海伦": "Hailun",
+   "海伦厅": "Hailun Subprefecture",
+   "海伦府": "Hailun Fu"
+  }
+ },
+ "长崎": {
+  "mod": "Nagasaki, Japan",
+  "n": {
+   "长崎": "Nagasaki"
+  }
+ },
+ "科伦坡": {
+  "mod": "Colombo, Sri Lanka",
+  "n": {
+   "科伦坡": "Colombo"
+  }
+ },
+ "阿巴斯港": {
+  "mod": "Bandar Abbas, Iran",
+  "n": {
+   "阿巴斯港": "Bandar Abbas"
+  }
+ },
+ "安西": {
+  "mod": "Guazhou, Gansu",
+  "n": {
+   "安西": "Anxi",
+   "安西厅": "Anxi Subprefecture",
+   "安西府": "Anxi Fu",
+   "渊泉县": "Yuanquan County",
+   "安西州": "Anxi Zhou"
+  }
+ },
+ "恢武城": {
+  "mod": "Shule, Xinjiang",
+  "n": {
+   "恢武城": "Huiwu City",
+   "疏勒州": "Shule Zhou",
+   "疏勒府": "Shule Fu"
+  }
+ },
+ "英吉沙尔": {
+  "mod": "Yengisar, Xinjiang",
+  "n": {
+   "英吉沙尔": "Yengisar",
+   "英吉沙尔厅": "Yengisar Subprefecture"
+  }
+ },
+ "上海": {
+  "mod": "Shanghai",
+  "n": {
+   "上海": "Shanghai",
+   "上海县": "Shanghai County"
+  }
+ },
+ "张家口": {
+  "mod": "Zhangjiakou, Hebei",
+  "n": {
+   "张家口": "Zhangjiakou",
+   "张家口厅": "Zhangjiakou Subprefecture"
+  }
+ },
+ "多伦": {
+  "mod": "Duolun, Inner Mongolia",
+  "n": {
+   "多伦": "Duolun",
+   "多伦诺尔": "Dolon Nor",
+   "多伦诺尔厅": "Dolon Nor Subprefecture"
+  }
+ },
+ "邯郸": {
+  "n": {
+   "邯郸县": "Handan County"
+  }
+ },
+ "宛平": {
+  "n": {
+   "卢沟桥": "Lugou Bridge"
+  }
+ },
+ "衡水": {
+  "n": {
+   "衡水县": "Hengshui County"
+  }
+ },
+ "南宫": {
+  "n": {
+   "南宫县": "Nangong County"
+  }
+ },
+ "滦县": {
+  "n": {
+   "滦州": "Luanzhou"
+  }
+ },
+ "昌黎": {
+  "n": {
+   "昌黎县": "Changli County"
+  }
+ },
+ "阜平": {
+  "n": {
+   "阜平县": "Fuping County"
+  }
+ },
+ "平山": {
+  "n": {
+   "平山县": "Pingshan County"
+  }
+ },
+ "涞源": {
+  "n": {
+   "广昌县": "Guangchang County"
+  }
+ },
+ "赞皇": {
+  "n": {
+   "赞皇县": "Zanhuang County"
+  }
+ },
+ "武安": {
+  "n": {
+   "武安县": "Wu'an County"
+  }
+ },
+ "赤峰": {
+  "n": {
+   "赤峰县": "Chifeng County",
+   "赤峰州": "Chifeng Zhou"
+  }
+ },
+ "平泉·清末": {
+  "n": {
+   "平泉州": "Pingquan Zhou"
+  }
+ },
+ "凌源": {
+  "n": {
+   "建昌县": "Jianchang County"
+  }
+ },
+ "围场": {
+  "n": {
+   "围场厅": "Weichang Subprefecture"
+  }
+ },
+ "丰宁": {
+  "n": {
+   "大阁儿": "Dage'er"
+  }
+ },
+ "林西": {
+  "n": {
+   "林西县": "Linxi County"
+  }
+ },
+ "开鲁": {
+  "n": {
+   "开鲁县": "Kailu County"
+  }
+ },
+ "张北": {
+  "n": {
+   "兴和城": "Xinghe City"
+  }
+ },
+ "归绥": {
+  "n": {
+   "归化城厅": "Guihua Subprefecture"
+  }
+ },
+ "包头": {
+  "n": {
+   "包头镇": "Baotou Town"
+  }
+ },
+ "丰镇": {
+  "n": {
+   "丰镇厅": "Fengzhen Subprefecture"
+  }
+ },
+ "五原": {
+  "n": {
+   "五原厅": "Wuyuan Subprefecture"
+  }
+ },
+ "东胜": {
+  "n": {
+   "东胜厅": "Dongsheng Subprefecture"
+  }
+ },
+ "榆次": {
+  "n": {
+   "榆次县": "Yuci County"
+  }
+ },
+ "五台": {
+  "n": {
+   "五台县": "Wutai County"
+  }
+ },
+ "武乡": {
+  "n": {
+   "武乡县": "Wuxiang County"
+  }
+ },
+ "黎城": {
+  "n": {
+   "黎城县": "Licheng County"
+  }
+ },
+ "阳城": {
+  "n": {
+   "阳城县": "Yangcheng County"
+  }
+ },
+ "垣曲": {
+  "n": {
+   "垣曲县": "Yuanqu County"
+  }
+ },
+ "平陆": {
+  "n": {
+   "平陆县": "Pinglu County"
+  }
+ },
+ "河曲": {
+  "n": {
+   "河曲县": "Hequ County"
+  }
+ },
+ "岢岚": {
+  "n": {
+   "岢岚州": "Kelan Zhou"
+  }
+ },
+ "介休": {
+  "n": {
+   "介休县": "Jiexiu County"
+  }
+ },
+ "曲沃": {
+  "n": {
+   "曲沃县": "Quwo County"
+  }
+ },
+ "咸阳": {
+  "n": {
+   "咸阳县": "Xianyang County"
+  }
+ },
+ "宝鸡": {
+  "n": {
+   "宝鸡县": "Baoji County"
+  }
+ },
+ "保安": {
+  "n": {
+   "保安县": "Bao'an County"
+  }
+ },
+ "洛川": {
+  "n": {
+   "洛川县": "Luochuan County"
+  }
+ },
+ "甘泉": {
+  "n": {
+   "甘泉县": "Ganquan County"
+  }
+ },
+ "三原": {
+  "n": {
+   "三原县": "Sanyuan County"
+  }
+ },
+ "渭南": {
+  "n": {
+   "渭南县": "Weinan County"
+  }
+ },
+ "潼关": {
+  "n": {
+   "潼关厅": "Tongguan Subprefecture"
+  }
+ },
+ "韩城": {
+  "n": {
+   "韩城县": "Hancheng County"
+  }
+ },
+ "清涧": {
+  "n": {
+   "清涧县": "Qingjian County"
+  }
+ },
+ "神木": {
+  "n": {
+   "神木县": "Shenmu County"
+  }
+ },
+ "靖边": {
+  "n": {
+   "靖边县": "Jingbian County"
+  }
+ },
+ "照金": {
+  "n": {
+   "照金镇": "Zhaojin Town"
+  }
+ },
+ "宁羌": {
+  "n": {
+   "宁羌州": "Ningqiang Zhou"
+  }
+ },
+ "西峰": {
+  "n": {
+   "西峰镇": "Xifeng Town"
+  }
+ },
+ "会宁": {
+  "n": {
+   "会宁县": "Huining County"
+  }
+ },
+ "夏河": {
+  "n": {
+   "拉卜楞寺": "Labrang Monastery"
+  }
+ },
+ "古浪": {
+  "n": {
+   "古浪县": "Gulang County"
+  }
+ },
+ "山丹": {
+  "n": {
+   "山丹县": "Shandan County"
+  }
+ },
+ "高台": {
+  "n": {
+   "高台县": "Gaotai County"
+  }
+ },
+ "盐池": {
+  "n": {
+   "花马池": "Huamachi"
+  }
+ },
+ "海原": {
+  "n": {
+   "盐茶厅": "Yancha Subprefecture",
+   "海城县": "Haicheng County"
+  }
+ },
+ "湟源": {
+  "n": {
+   "丹噶尔厅": "Dangar Subprefecture"
+  }
+ },
+ "大通": {
+  "n": {
+   "大通县": "Datong County"
+  }
+ },
+ "门源": {
+  "n": {
+   "大通营": "Datongying"
+  }
+ },
+ "同仁": {
+  "n": {
+   "隆务寺": "Rongwo Monastery"
+  }
+ },
+ "迪化": {
+  "n": {
+   "迪化州": "Dihua Zhou",
+   "迪化府": "Dihua Fu"
+  },
+  "mod": "Ürümqi, Xinjiang"
+ },
+ "伊宁": {
+  "n": {
+   "宁远城": "Ningyuan City",
+   "宁远县": "Ningyuan County"
+  }
+ },
+ "惠远": {
+  "n": {
+   "惠远城": "Huiyuan City",
+   "绥定城": "Suiding City",
+   "伊犁府": "Ili Fu"
+  }
+ },
+ "奇台": {
+  "n": {
+   "古城": "Gucheng",
+   "奇台县": "Qitai County"
+  }
+ },
+ "巴楚": {
+  "n": {
+   "巴尔楚克": "Barchuk",
+   "玛喇巴什厅": "Maralbashi Subprefecture",
+   "巴楚州": "Bachu Zhou"
+  }
+ },
+ "精河": {
+  "n": {
+   "精河厅": "Jinghe Subprefecture"
+  }
+ },
+ "乌苏": {
+  "n": {
+   "库尔喀喇乌苏": "Kur Kara Usu",
+   "库尔喀喇乌苏厅": "Kur Kara Usu Subprefecture"
+  }
+ },
+ "绥来": {
+  "n": {
+   "绥来县": "Suilai County"
+  }
+ },
+ "泸定": {
+  "n": {
+   "泸定桥": "Luding Bridge"
+  }
+ },
+ "天全": {
+  "n": {
+   "天全州": "Tianquan Zhou"
+  }
+ },
+ "丹巴": {
+  "n": {
+   "章谷屯": "Zhanggutun"
+  }
+ },
+ "道孚": {
+  "n": {
+   "道坞": "Dawu"
+  }
+ },
+ "炉霍": {
+  "n": {
+   "章谷": "Drango",
+   "炉霍屯": "Luhuotun"
+  }
+ },
+ "石渠": {
+  "n": {
+   "杂渠卡": "Dzachuka"
+  }
+ },
+ "稻城": {
+  "n": {
+   "稻坝": "Dabba"
+  }
+ },
+ "冕宁": {
+  "n": {
+   "冕宁县": "Mianning County"
+  }
+ },
+ "内江": {
+  "n": {
+   "内江县": "Neijiang County"
+  }
+ },
+ "江油": {
+  "n": {
+   "中坝": "Zhongba"
+  }
+ },
+ "苍溪": {
+  "n": {
+   "苍溪县": "Cangxi County"
+  }
+ },
+ "营山": {
+  "n": {
+   "营山县": "Yingshan County"
+  }
+ },
+ "宣汉": {
+  "n": {
+   "东乡县": "Dongxiang County"
+  }
+ },
+ "綦江": {
+  "n": {
+   "綦江县": "Qijiang County"
+  }
+ },
+ "黔江": {
+  "n": {
+   "黔江县": "Qianjiang County"
+  }
+ },
+ "秀山": {
+  "n": {
+   "秀山县": "Xiushan County"
+  }
+ },
+ "古蔺": {
+  "n": {
+   "永宁县": "Yongning County",
+   "古蔺县": "Gulin County"
+  }
+ },
+ "理县": {
+  "n": {
+   "杂谷脑": "Zagunao"
+  },
+  "mod": "Li County, Sichuan"
+ },
+ "懋功": {
+  "n": {
+   "懋功厅": "Maogong Subprefecture"
+  }
+ },
+ "桐梓": {
+  "n": {
+   "桐梓县": "Tongzi County"
+  }
+ },
+ "赤水": {
+  "n": {
+   "仁怀厅": "Renhuai Subprefecture",
+   "赤水厅": "Chishui Subprefecture"
+  }
+ },
+ "毕节": {
+  "n": {
+   "毕节县": "Bijie County"
+  }
+ },
+ "黔西": {
+  "n": {
+   "黔西州": "Qianxi Zhou"
+  }
+ },
+ "兴义": {
+  "n": {
+   "兴义县": "Xingyi County"
+  }
+ },
+ "独山": {
+  "n": {
+   "独山州": "Dushan Zhou"
+  }
+ },
+ "炉山": {
+  "n": {
+   "清平县": "Qingping County"
+  }
+ },
+ "印江": {
+  "n": {
+   "印江县": "Yinjiang County"
+  }
+ },
+ "宣威": {
+  "n": {
+   "宣威州": "Xuanwei Zhou"
+  }
+ },
+ "禄劝": {
+  "n": {
+   "禄劝县": "Luquan County"
+  }
+ },
+ "龙陵": {
+  "n": {
+   "龙陵厅": "Longling Subprefecture"
+  }
+ },
+ "芒市": {
+  "n": {
+   "芒市安抚司": "Mangshi Pacification Office"
+  }
+ },
+ "畹町": {
+  "n": {
+   "宛顶": "Wanding"
+  }
+ },
+ "蒙自": {
+  "n": {
+   "蒙自县": "Mengzi County"
+  }
+ },
+ "思茅": {
+  "n": {
+   "思茅厅": "Simao Subprefecture"
+  }
+ },
+ "龙州·清末": {
+  "n": {
+   "龙州厅": "Longzhou Subprefecture"
+  }
+ },
+ "东兰": {
+  "n": {
+   "东兰州": "Donglan Zhou"
+  }
+ },
+ "河池": {
+  "n": {
+   "河池州": "Hechi Zhou"
+  }
+ },
+ "兴安": {
+  "n": {
+   "兴安县": "Xing'an County"
+  }
+ },
+ "灌阳": {
+  "n": {
+   "灌阳县": "Guanyang County"
+  }
+ },
+ "清远": {
+  "n": {
+   "清远县": "Qingyuan County"
+  }
+ },
+ "东莞": {
+  "n": {
+   "东莞县": "Dongguan County"
+  }
+ },
+ "宝安": {
+  "n": {
+   "新安县": "Xin'an County"
+  }
+ },
+ "海丰": {
+  "n": {
+   "海丰县": "Haifeng County"
+  }
+ },
+ "陆丰": {
+  "n": {
+   "陆丰县": "Lufeng County"
+  }
+ },
+ "揭阳": {
+  "n": {
+   "揭阳县": "Jieyang County"
+  }
+ },
+ "广州湾": {
+  "n": {
+   "赤坎": "Chikan"
+  }
+ },
+ "马祖": {
+  "n": {
+   "南竿塘": "Nangantang"
+  }
+ },
+ "龙岩": {
+  "n": {
+   "龙岩州": "Longyan Zhou"
+  }
+ },
+ "上杭": {
+  "n": {
+   "上杭县": "Shanghang County"
+  }
+ },
+ "连城": {
+  "n": {
+   "连城县": "Liancheng County"
+  }
+ },
+ "宁化": {
+  "n": {
+   "宁化县": "Ninghua County"
+  }
+ },
+ "建宁": {
+  "n": {
+   "建宁县": "Jianning County"
+  }
+ },
+ "永安": {
+  "n": {
+   "永安县": "Yong'an County"
+  }
+ },
+ "宁德": {
+  "n": {
+   "宁德县": "Ningde County"
+  }
+ },
+ "福鼎": {
+  "n": {
+   "福鼎县": "Fuding County"
+  }
+ },
+ "新竹": {
+  "n": {
+   "淡水厅": "Danshui Subprefecture",
+   "新竹县": "Hsinchu County"
+  }
+ },
+ "台中": {
+  "n": {
+   "台湾府": "Taiwan Fu"
+  }
+ },
+ "花莲": {
+  "n": {
+   "奇莱": "Qilai",
+   "花莲港": "Hualien Harbor"
+  }
+ },
+ "澎湖·清末": {
+  "n": {
+   "澎湖厅": "Penghu Subprefecture"
+  }
+ },
+ "湖口": {
+  "n": {
+   "湖口县": "Hukou County"
+  }
+ },
+ "德安": {
+  "n": {
+   "德安县": "De'an County"
+  }
+ },
+ "修水": {
+  "n": {
+   "义宁州": "Yining Zhou"
+  }
+ },
+ "铜鼓": {
+  "n": {
+   "铜鼓营": "Tongguying",
+   "铜鼓厅": "Tonggu Subprefecture"
+  }
+ },
+ "萍乡": {
+  "n": {
+   "萍乡县": "Pingxiang County"
+  }
+ },
+ "新余": {
+  "n": {
+   "新喻县": "Xinyu County"
+  }
+ },
+ "永新": {
+  "n": {
+   "永新县": "Yongxin County"
+  }
+ },
+ "宁冈": {
+  "n": {
+   "永宁县": "Yongning County"
+  }
+ },
+ "万安": {
+  "n": {
+   "万安县": "Wan'an County"
+  }
+ },
+ "兴国": {
+  "n": {
+   "兴国县": "Xingguo County"
+  }
+ },
+ "宁都": {
+  "n": {
+   "宁都州": "Ningdu Zhou"
+  }
+ },
+ "石城": {
+  "n": {
+   "石城县": "Shicheng County"
+  }
+ },
+ "广昌": {
+  "n": {
+   "广昌县": "Guangchang County"
+  }
+ },
+ "南丰": {
+  "n": {
+   "南丰县": "Nanfeng County"
+  }
+ },
+ "黎川": {
+  "n": {
+   "新城县": "Xincheng County"
+  }
+ },
+ "瑞金": {
+  "n": {
+   "瑞金县": "Ruijin County"
+  }
+ },
+ "雩都": {
+  "n": {
+   "雩都县": "Yudu County"
+  }
+ },
+ "会昌": {
+  "n": {
+   "会昌县": "Huichang County"
+  }
+ },
+ "寻乌": {
+  "n": {
+   "长宁县": "Changning County"
+  }
+ },
+ "信丰": {
+  "n": {
+   "信丰县": "Xinfeng County"
+  }
+ },
+ "弋阳": {
+  "n": {
+   "弋阳县": "Yiyang County"
+  }
+ },
+ "贵溪": {
+  "n": {
+   "贵溪县": "Guixi County"
+  }
+ },
+ "平江": {
+  "n": {
+   "平江县": "Pingjiang County"
+  }
+ },
+ "浏阳": {
+  "n": {
+   "浏阳县": "Liuyang County"
+  }
+ },
+ "醴陵": {
+  "n": {
+   "醴陵县": "Liling County"
+  }
+ },
+ "湘潭": {
+  "n": {
+   "湘潭县": "Xiangtan County"
+  }
+ },
+ "益阳": {
+  "n": {
+   "益阳县": "Yiyang County"
+  }
+ },
+ "桑植": {
+  "n": {
+   "桑植县": "Sangzhi County"
+  }
+ },
+ "大庸": {
+  "n": {
+   "永定县": "Yongding County"
+  }
+ },
+ "乾城": {
+  "n": {
+   "乾州厅": "Qianzhou Subprefecture"
+  }
+ },
+ "通道": {
+  "n": {
+   "通道县": "Tongdao County"
+  }
+ },
+ "茶陵": {
+  "n": {
+   "茶陵州": "Chaling Zhou"
+  }
+ },
+ "宜章": {
+  "n": {
+   "宜章县": "Yizhang County"
+  }
+ },
+ "汝城": {
+  "n": {
+   "桂阳县": "Guiyang County"
+  }
+ },
+ "汉口": {
+  "n": {
+   "汉口镇": "Hankou Town",
+   "夏口厅": "Xiakou Subprefecture"
+  }
+ },
+ "咸宁": {
+  "n": {
+   "咸宁县": "Xianning County"
+  }
+ },
+ "蒲圻": {
+  "n": {
+   "蒲圻县": "Puqi County"
+  }
+ },
+ "通城": {
+  "n": {
+   "通城县": "Tongcheng County"
+  }
+ },
+ "大冶": {
+  "n": {
+   "大冶县": "Daye County"
+  }
+ },
+ "阳新": {
+  "n": {
+   "兴国州": "Xingguo Zhou"
+  }
+ },
+ "麻城": {
+  "n": {
+   "麻城县": "Macheng County"
+  }
+ },
+ "黄安": {
+  "n": {
+   "黄安县": "Huang'an County"
+  }
+ },
+ "孝感": {
+  "n": {
+   "孝感县": "Xiaogan County"
+  }
+ },
+ "监利": {
+  "n": {
+   "监利县": "Jianli County"
+  }
+ },
+ "公安": {
+  "n": {
+   "公安县": "Gong'an County"
+  }
+ },
+ "巴东": {
+  "n": {
+   "巴东县": "Badong County"
+  }
+ },
+ "鹤峰": {
+  "n": {
+   "鹤峰州": "Hefeng Zhou",
+   "鹤峰厅": "Hefeng Subprefecture"
+  }
+ },
+ "来凤": {
+  "n": {
+   "来凤县": "Laifeng County"
+  }
+ },
+ "宜城": {
+  "n": {
+   "宜城县": "Yicheng County"
+  }
+ },
+ "枣阳": {
+  "n": {
+   "枣阳县": "Zaoyang County"
+  }
+ },
+ "卢氏": {
+  "n": {
+   "卢氏县": "Lushi County"
+  }
+ },
+ "鲁山": {
+  "n": {
+   "鲁山县": "Lushan County"
+  }
+ },
+ "漯河": {
+  "n": {
+   "郾城县": "Yancheng County"
+  }
+ },
+ "确山": {
+  "n": {
+   "确山县": "Queshan County"
+  }
+ },
+ "光山": {
+  "n": {
+   "光山县": "Guangshan County"
+  }
+ },
+ "商城": {
+  "n": {
+   "商城县": "Shangcheng County"
+  }
+ },
+ "固始": {
+  "n": {
+   "固始县": "Gushi County"
+  }
+ },
+ "周口": {
+  "n": {
+   "周家口": "Zhoujiakou"
+  }
+ },
+ "永城": {
+  "n": {
+   "永城县": "Yongcheng County"
+  }
+ },
+ "兰封": {
+  "n": {
+   "兰仪县": "Lanyi County",
+   "兰封县": "Lanfeng County"
+  }
+ },
+ "新乡": {
+  "n": {
+   "新乡县": "Xinxiang County"
+  }
+ },
+ "临清": {
+  "n": {
+   "临清州": "Linqing Zhou"
+  }
+ },
+ "广饶": {
+  "n": {
+   "乐安县": "Le'an County"
+  }
+ },
+ "博山": {
+  "n": {
+   "博山县": "Boshan County"
+  }
+ },
+ "莱阳": {
+  "n": {
+   "莱阳县": "Laiyang County"
+  }
+ },
+ "莱芜": {
+  "n": {
+   "莱芜县": "Laiwu County"
+  }
+ },
+ "蒙阴": {
+  "n": {
+   "蒙阴县": "Mengyin County"
+  }
+ },
+ "沂水": {
+  "n": {
+   "沂水县": "Yishui County"
+  }
+ },
+ "日照": {
+  "n": {
+   "日照县": "Rizhao County"
+  }
+ },
+ "济宁": {
+  "n": {
+   "济宁州": "Jining Zhou"
+  }
+ },
+ "句容": {
+  "n": {
+   "句容县": "Jurong County"
+  }
+ },
+ "溧阳": {
+  "n": {
+   "溧阳县": "Liyang County"
+  }
+ },
+ "无锡": {
+  "n": {
+   "无锡县": "Wuxi County"
+  }
+ },
+ "江阴": {
+  "n": {
+   "江阴县": "Jiangyin County"
+  }
+ },
+ "如皋": {
+  "n": {
+   "如皋县": "Rugao County"
+  }
+ },
+ "海安": {
+  "n": {
+   "海安镇": "Hai'an Town"
+  }
+ },
+ "东台": {
+  "n": {
+   "东台县": "Dongtai County"
+  }
+ },
+ "盐城": {
+  "n": {
+   "盐城县": "Yancheng County"
+  }
+ },
+ "阜宁": {
+  "n": {
+   "阜宁县": "Funing County"
+  }
+ },
+ "淮阴": {
+  "n": {
+   "清河县": "Qinghe County"
+  }
+ },
+ "沭阳": {
+  "n": {
+   "沭阳县": "Shuyang County"
+  }
+ },
+ "宿迁": {
+  "n": {
+   "宿迁县": "Suqian County"
+  }
+ },
+ "奉化": {
+  "n": {
+   "奉化县": "Fenghua County"
+  }
+ },
+ "龙泉": {
+  "n": {
+   "龙泉县": "Longquan County"
+  }
+ },
+ "芜湖": {
+  "n": {
+   "芜湖县": "Wuhu County"
+  }
+ },
+ "屯溪": {
+  "n": {
+   "屯溪镇": "Tunxi Town"
+  }
+ },
+ "婺源": {
+  "n": {
+   "婺源县": "Wuyuan County"
+  }
+ },
+ "无为": {
+  "n": {
+   "无为州": "Wuwei Zhou"
+  }
+ },
+ "六安": {
+  "n": {
+   "六安州": "Lu'an Zhou"
+  }
+ },
+ "霍山": {
+  "n": {
+   "霍山县": "Huoshan County"
+  }
+ },
+ "定远": {
+  "n": {
+   "定远县": "Dingyuan County"
+  }
+ },
+ "蚌埠": {
+  "n": {
+   "蚌埠集": "Bengbuji"
+  }
+ },
+ "新民": {
+  "n": {
+   "新民厅": "Xinmin Subprefecture",
+   "新民府": "Xinmin Fu"
+  }
+ },
+ "本溪": {
+  "n": {
+   "本溪湖": "Benxihu",
+   "本溪县": "Benxi County"
+  }
+ },
+ "营口": {
+  "n": {
+   "没沟营": "Mogouying",
+   "营口厅": "Yingkou Subprefecture"
+  }
+ },
+ "安东": {
+  "n": {
+   "安东县": "Andong County"
+  }
+ },
+ "庄河": {
+  "n": {
+   "大庄河": "Dazhuanghe",
+   "庄河厅": "Zhuanghe Subprefecture"
+  }
+ },
+ "大连": {
+  "n": {
+   "达里尼": "Dalny"
+  }
+ },
+ "旅顺": {
+  "n": {
+   "旅顺口": "Lüshunkou"
+  },
+  "mod": "Lüshunkou District, Dalian, Liaoning (Port Arthur)"
+ },
+ "黑山": {
+  "n": {
+   "小黑山": "Xiaoheishan",
+   "镇安县": "Zhen'an County"
+  }
+ },
+ "阜新": {
+  "n": {
+   "阜新县": "Fuxin County"
+  }
+ },
+ "葫芦岛": {
+  "n": {
+   "连山": "Lianshan"
+  }
+ },
+ "通化": {
+  "n": {
+   "通化县": "Tonghua County"
+  }
+ },
+ "长白": {
+  "n": {
+   "长白府": "Changbai Fu"
+  }
+ },
+ "四平": {
+  "n": {
+   "四平街": "Sipingjie"
+  }
+ },
+ "郑家屯": {
+  "n": {
+   "辽源州": "Liaoyuan Zhou"
+  }
+ },
+ "洮南": {
+  "n": {
+   "洮南府": "Taonan Fu"
+  }
+ },
+ "长春": {
+  "n": {
+   "长春厅": "Changchun Subprefecture",
+   "长春府": "Changchun Fu"
+  }
+ },
+ "白城": {
+  "n": {
+   "靖安县": "Jing'an County"
+  }
+ },
+ "磐石": {
+  "n": {
+   "磨盘山": "Mopanshan",
+   "磐石县": "Panshi County"
+  }
+ },
+ "桦甸": {
+  "n": {
+   "官街": "Guanjie"
+  }
+ },
+ "抚松": {
+  "n": {
+   "抚松县": "Fusong County"
+  }
+ },
+ "敦化": {
+  "n": {
+   "敦化县": "Dunhua County"
+  }
+ },
+ "延吉": {
+  "n": {
+   "局子街": "Juzijie",
+   "延吉厅": "Yanji Subprefecture",
+   "延吉府": "Yanji Fu"
+  }
+ },
+ "珲春": {
+  "n": {
+   "珲春厅": "Hunchun Subprefecture"
+  }
+ },
+ "绥化": {
+  "n": {
+   "北团林子": "Beituanlinzi",
+   "绥化厅": "Suihua Subprefecture",
+   "绥化府": "Suihua Fu"
+  }
+ },
+ "黑河": {
+  "n": {
+   "大黑河屯": "Daheihetun",
+   "黑河府": "Heihe Fu"
+  }
+ },
+ "呼玛": {
+  "n": {
+   "呼玛尔": "Humar",
+   "呼玛厅": "Huma Subprefecture"
+  }
+ },
+ "海拉尔": {
+  "n": {
+   "呼伦贝尔城": "Hulunbuir City",
+   "呼伦厅": "Hulun Subprefecture"
+  }
+ },
+ "满洲里": {
+  "n": {
+   "胪滨府": "Lubin Fu"
+  }
+ },
+ "富锦": {
+  "n": {
+   "富克锦": "Fukjin",
+   "富锦县": "Fujin County"
+  }
+ },
+ "同江": {
+  "n": {
+   "拉哈苏苏": "Lahasusu",
+   "临江州": "Linjiang Zhou",
+   "临江府": "Linjiang Fu"
+  }
+ },
+ "抚远": {
+  "n": {
+   "绥远州": "Suiyuan Zhou"
+  }
+ },
+ "绥芬河": {
+  "n": {
+   "五站": "Wuzhan"
+  }
+ },
+ "密山": {
+  "n": {
+   "密山府": "Mishan Fu"
+  }
+ },
+ "布拉戈维申斯克": {
+  "n": {
+   "海兰泡": "Hailanpao"
+  }
+ },
+ "真冈": {
+  "n": {
+   "马乌卡": "Mauka"
+  }
+ },
+ "敷香": {
+  "n": {
+   "季赫梅涅夫斯克": "Tikhmenevsk"
+  }
+ },
+ "华川": {
+  "n": {
+   "狼川": "Nangcheon"
+  }
+ },
+ "钏路": {
+  "n": {
+   "久寿里": "Kusuri"
+  }
+ },
+ "河江": {
+  "n": {
+   "河阳": "Hà Dương"
+  }
+ },
+ "老街": {
+  "n": {
+   "保胜": "Bảo Thắng"
+  }
+ },
+ "莱州·越": {
+  "n": {
+   "猛赖": "Mường Lay"
+  }
+ },
+ "柔佛巴鲁": {
+  "n": {
+   "丹绒布蒂里": "Tanjung Puteri",
+   "依斯干达布蒂里": "Iskandar Puteri"
+  }
+ },
+ "马诺夸里": {
+  "n": {
+   "多雷": "Dorey"
+  }
+ },
+ "黎牙实比": {
+  "n": {
+   "阿尔拜": "Albay"
+  }
+ },
+ "达沃": {
+  "n": {
+   "新贝尔加拉": "Nueva Vergara"
+  }
+ },
+ "腊包尔": {
+  "n": {
+   "辛普森港": "Simpsonhafen"
+  }
+ },
+ "瑙鲁": {
+  "n": {
+   "快乐岛": "Pleasant Island"
+  }
+ },
+ "库斯塔奈": {
+  "n": {
+   "尼古拉耶夫斯克（库斯塔奈）": "Nikolayevsk (Kustanay)"
+  }
+ },
+ "阿克纠宾斯克": {
+  "n": {
+   "阿克秋别": "Ak-Tyube"
+  }
+ },
+ "图尔盖·清末": {
+  "n": {
+   "奥伦堡要塞（图尔盖）": "Orenburg Fort (Turgay)"
+  }
+ },
+ "灌县": {
+  "n": {
+   "灌县": "Guan County"
+  }
+ },
+ "泾县": {
+  "n": {
+   "泾县": "Jing County"
+  },
+  "mod": "Jing County, Anhui (Yunling lies to its north)"
+ },
+ "滕县": {
+  "n": {
+   "滕县": "Teng County"
+  }
+ },
+ "黄县": {
+  "n": {
+   "黄县": "Huang County"
+  }
+ },
+ "兴县": {
+  "n": {
+   "兴县": "Xing County"
+  },
+  "mod": "Xing County, Shanxi"
+ },
+ "涉县": {
+  "n": {
+   "涉县": "She County"
+  },
+  "mod": "She County, Hebei"
+ },
+ "献县": {
+  "n": {
+   "献县": "Xian County"
+  },
+  "mod": "Xian County, Hebei"
+ },
+ "环县": {
+  "n": {
+   "环县": "Huan County"
+  },
+  "mod": "Huan County, Gansu"
+ },
+ "新集": {
+  "mod": "Xin County, Henan"
+ },
+ "金门": {
+  "n": {
+   "金门": "Jinmen"
+  }
+ },
+ "吴起镇": {
+  "n": {
+   "吴起镇": "Wuqi Town"
+  }
+ },
+ "同心城": {
+  "n": {
+   "同心城": "Tongxin City"
+  }
+ },
+ "阿尔特温": {
+  "mod": "Artvin, Turkey"
+ },
+ "阿尔达汉": {
+  "mod": "Ardahan, Turkey"
+ },
+ "赛迪尔巴希尔": {
+  "mod": "Seddülbahir, Çanakkale, Turkey (Cape Helles)"
+ },
+ "恰纳卡莱": {
+  "mod": "Çanakkale, Turkey"
+ },
+ "艾登·清末": {
+  "mod": "Aydın, Turkey"
+ },
+ "穆拉": {
+  "mod": "Muğla, Turkey"
+ },
+ "乌沙克": {
+  "mod": "Uşak, Turkey"
+ },
+ "埃斯基谢希尔": {
+  "mod": "Eskişehir, Turkey"
+ },
+ "阿菲永": {
+  "mod": "Afyonkarahisar, Turkey"
+ },
+ "萨姆松": {
+  "mod": "Samsun, Turkey"
+ },
+ "阿达纳": {
+  "mod": "Adana, Turkey"
+ },
+ "梅尔辛": {
+  "mod": "Mersin, Turkey"
+ },
+ "马拉什": {
+  "mod": "Kahramanmaraş, Turkey"
+ },
+ "安泰普": {
+  "mod": "Gaziantep, Turkey"
+ },
+ "哈尔普特": {
+  "mod": "Harput, Elazığ, Turkey"
+ },
+ "穆什": {
+  "mod": "Muş, Turkey"
+ },
+ "比特利斯": {
+  "mod": "Bitlis, Turkey"
+ },
+ "凡城": {
+  "mod": "Van, Turkey"
+ },
+ "巴亚泽特": {
+  "mod": "Doğubayazıt, Turkey"
+ },
+ "哈卡里": {
+  "mod": "Hakkâri, Turkey"
+ },
+ "亚历山大勒塔": {
+  "mod": "İskenderun, Turkey"
+ },
+ "佳木斯": {
+  "n": {
+   "桦川县": "Huachuan County"
+  }
+ },
+ "河口": {
+  "mod": "Hekou, Yunnan",
+  "n": {
+   "河口": "Hekou"
+  }
+ },
+ "南巫里": {
+  "n": {
+   "哥打拉惹": "Kutaraja"
   }
  }
 }
