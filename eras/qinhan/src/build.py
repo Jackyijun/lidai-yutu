@@ -113,7 +113,7 @@ def load_seeds():
         sys.exit("content/seeds.py 的 ZGP：汉末卷写了 loc、战国卷也有的点要写 None（不取的写进 DROP）：" + "、".join(lone))
     out = []
     for s in m.SEEDS:
-        if s["id"] in SD.DROP or s["id"] in both:
+        if s["id"] in SD.DROP or s["id"] in both or s["id"].startswith("汉·"):      # 两汉的县点在 SD.NEW 里，连西汉的属郡、起年一起读
             continue
         d = s["id"] if s["t"] == "z" else s["j"]
         e = hm_en.get(s["id"], {})
@@ -123,6 +123,11 @@ def load_seeds():
         for k in ("ne", "mode"):
             if e.get(k):
                 o[k] = e[k]
+        if e.get("nm"):                                    # 184 年以后才改的名字（许昌、公安、武昌、建业），用改名以前的
+            o["n"], o["ne"] = e["nm"][0][1], e["nme"][0]
+        if s["id"] in SD.NM:                               # 点名按年份写：基本名仍是点的 ID，各年的名字等沿革表读完再填
+            o["n"], o["_en"] = s["id"], dict(zip((n for _, n in e["nm"]), e["nme"]))
+            o["ne"] = o["_en"][s["id"]]
         if s.get("loc"):
             o["loc"] = True
         out.append(o)
@@ -162,7 +167,7 @@ def load_seeds():
             s["a"] = [(s.get("a") or [None])[0], SD.UNTIL[s["id"]]]
         if s.get("a") and None not in s["a"] and s["a"][0] >= s["a"][1]:
             sys.exit(f"content/seeds.py 的 SINCE、UNTIL、ZGP：「{s['id']}」的起年不早于止年")
-    unknown = [k for k in list(SD.TL) + list(SD.XO) + list(SD.DO) + list(SD.QO) + list(SD.SINCE) + list(SD.UNTIL) + list(SD.SHOW) + list(QJ.QJ) if k not in {s["id"] for s in out}]
+    unknown = [k for k in list(SD.TL) + list(SD.XO) + list(SD.DO) + list(SD.QO) + list(SD.SINCE) + list(SD.UNTIL) + list(SD.SHOW) + list(SD.NM) + list(QJ.QJ) if k not in {s["id"] for s in out}]
     if unknown:
         sys.exit("沿革或 content/qinjun.py 里写了不存在的点：" + "、".join(unknown))
     late = [s["id"] for s in out if s["id"] in SD.SHOW and (s["t"] == "r" or s.get("loc") or not -212 < SD.SHOW[s["id"]] <= 184)]
@@ -176,7 +181,7 @@ def load_seeds():
         for k, v in val.items():
             v = v if isinstance(v, list) else [(INF, v)]
             if any(j not in ok for _, j in v) or [y for y, _ in v] != sorted({y for y, _ in v}):
-                sys.exit(f"content/seeds.py 的 {tab}（「汉·」开头的写在 content/hanxian.tsv）：「{k}」的郡国名写错，或年份没有由早到晚：{v}")
+                sys.exit(f"content/seeds.py 的 {tab}（「汉·」开头的写在汉末卷 content/hanxian.tsv）：「{k}」的郡国名写错，或年份没有由早到晚：{v}")
     for s in out:
         s["tl"] = SD.TL.get(s["id"], [(INF, "@")])
         if s["id"] in SD.DO:
@@ -189,6 +194,10 @@ def load_seeds():
             s["qj"] = SD.QO[s["id"]]
         elif "qj" not in s:
             s["qj"] = QJ.QJ.get(s["id"])
+    ll = {s["id"]: (s["lon"], s["lat"]) for s in out}
+    moved = [a for a, b in SD.SAME.items() if ll.get(b) != next(((s["lon"], s["lat"]) for s in m.SEEDS if s["id"] == a), None)]
+    if moved:
+        sys.exit("content/seeds.py 的 SAME：汉末卷的这几点，坐标要和本卷同一处的点相同：" + "、".join(moved))
     # 某套郡制下没有归属的点，取最近的有归属的点
     for key in ("qj", "xj", "dj"):
         have = [s for s in out if s[key]]
@@ -313,6 +322,12 @@ def lineage_note(k):
         zh.append(f"{ytxt(a)}—{ytxt(b)} 年在{n}境内")
         en.append(f"within {en_list(n)} from {-a} to {ytxt(b, True)}")
     return "沿革" + f"（{ytxt(T0)} 年起）" * early + "：" + "；".join(zh) + "。", "History" + f" from {ytxt(T0, True)}" * early + ": " + "; ".join(en) + "."
+
+
+def point_names(k):
+    """拿郡国名当点名、按年份写名字的点（content/seeds.py 的 NM）→ [[起（月序号，0 是起初）, 名], …]：同这个郡国的沿革，从显示那年（SHOW）起"""
+    y0, L = SD.SHOW[k], [(y, n) for y, n, under, _ in lineage(k)[0] if not under]
+    return [[0, [n for y, n in L if y is None or y <= y0][-1]]] + [[y * 12, n] for y, n in L if y is not None and y > y0]
 
 
 # ================================================================ 单位
@@ -502,6 +517,9 @@ def main():
         if s.get("loc"):                               # 只为分区补的点（借战国卷的、汉末卷写 loc 的、本卷的县点）不进全局地点表
             o["global"] = False
         o["ne"] = s.get("ne") or EN.name(s["n"])
+        if s["id"] in SD.NM:
+            o["nm"] = point_names(s["id"])
+            o["nme"] = [s["_en"][n] for _, n in o["nm"]]
         o["mode"] = s.get("mode") or ""
         if s.get("notee"): o["notee"] = s["notee"]
         seeds_out.append(o)

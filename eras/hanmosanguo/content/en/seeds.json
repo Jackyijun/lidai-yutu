@@ -295,9 +295,11 @@
  },
  "中山国": {
   "n": {
+   "中山郡": "Zhongshan Commandery",
    "中山国": "Zhongshan Kingdom"
   },
-  "mod": "Dingzhou, Hebei"
+  "mod": "Dingzhou, Hebei",
+  "note": "Seat at Lunu."
  },
  "安平国": {
   "n": {
@@ -318,10 +320,22 @@
  },
  "清河国": {
   "n": {
-   "清河国": "Qinghe Kingdom"
+   "甘陵国": "Ganling Kingdom",
+   "甘陵郡": "Ganling Commandery",
+   "清河国": "Qinghe Kingdom",
+   "清河郡": "Qinghe Commandery"
   },
   "mod": "northeast of Linqing, Shandong",
-  "note": "Seat at Ganling; it was once renamed Ganling Kingdom."
+  "note": "Seat at Ganling. Originally Qinghe Kingdom; renamed Ganling in 148, and called Qinghe again under Wei."
+ },
+ "博陵郡": {
+  "n": {
+   "博陵郡": "Boling Commandery",
+   "博陵国": "Boling Kingdom",
+   "博陵": "Boling"
+  },
+  "mod": "southwest of Li County, Hebei",
+  "note": "Seat at Boling. Split off from Zhongshan Kingdom in 158, merged into Anping (seat at Xindu) at the end of Han, and re-established early in Jin with its seat at Anping County."
  },
  "赵国": {
   "n": {
@@ -482,6 +496,7 @@
    "郯": "Tan"
   },
   "jn": {
+   "东海国": "Donghai Kingdom",
    "东海郡": "Donghai Commandery"
   },
   "mod": "north of Tancheng, Shandong",
@@ -556,6 +571,7 @@
    "平原": "Pingyuan"
   },
   "jn": {
+   "平原国": "Pingyuan Kingdom",
    "平原郡": "Pingyuan Commandery"
   },
   "mod": "southwest of Pingyuan, Shandong",
@@ -563,6 +579,7 @@
  },
  "乐安国": {
   "n": {
+   "乐安郡": "Le'an Commandery",
    "乐安国": "Le'an Kingdom"
   },
   "mod": "southeast of Gaoqing, Shandong",

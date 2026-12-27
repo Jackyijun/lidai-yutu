@@ -144,7 +144,7 @@ def place_candidates(B):
                 continue
             names = {p["n"]} | {nm for _, nm in p.get("names", [])}
             if "jn" in p:
-                names.add(p["jn"])
+                names |= {p["jn"]} | {nm for _, nm in p.get("jnm", [])}
             en = p.get("en", {}).get("n")
             cands.append({"ref": f"{slug}:{p['key']}", "era": slug, "names": names, "mod": p.get("mod", ""),
                           "ll": (p["lon"], p["lat"]), "kind": p["kind"], "en": en, "main": p["n"]})

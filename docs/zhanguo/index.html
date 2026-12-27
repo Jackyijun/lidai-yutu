@@ -741,11 +741,11 @@
     for (const u in sn.lz) if (Array.isArray(sn.lz[u][0])) { sn.lzs[u] = sn.lz[u]; sn.lz[u] = sn.lz[u][0]; }
   }
   const seedLive = (s, Y) => { const S = SEEDS[s], a = S.a; return (!a || a[0] == null || Y >= a[0]) && (S.v == null || Y >= S.v) && !(WEB.seed_end && a && a[1] != null && Y >= a[1]); };   // 隋唐卷：670 年起补的点、州未置以前的点，此前的节点不画、不列沿革（Y 为节点的年份；按 t 计时的卷 YOF 给的是月序，将来那些卷要用 a、v 时须先换算）；[web] seed_end 的卷（清卷 1842 年起改用民国卷的点）退出分区以后也不画
-  const seedZh = (s, Y) => { const S = SEEDS[s]; if (!S.nm) return S.n; let n = S.n; for (const [y, nm] of S.nm) if (Y >= y) n = nm; return n; };
+  const seedZh = (s, Y) => { const S = SEEDS[s]; if (!S.nm) return S.n; let n = S.n; for (const [y, nm] of S.nm) if (!y || Y >= y) n = nm; return n; };   // 头一项的 0 是「起初」，公元前的节点也算
   const seedName = (s, Y) => {
     if (LANG !== "en") return seedZh(s, Y);
     const S = SEEDS[s]; let n = S.ne || S.n;
-    if (S.nm) S.nm.forEach(([y, nm], j) => { if (Y >= y) n = (S.nme && S.nme[j]) || nm; });
+    if (S.nm) S.nm.forEach(([y, nm], j) => { if (!y || Y >= y) n = (S.nme && S.nme[j]) || nm; });
     return n;
   };
   // 秦郡（战国）：键 → 条目；live 为郡治在秦（或卫）境内、已置郡的节点序号（core/web/simple.py 算好）
@@ -1727,13 +1727,14 @@
     }
     return out.join("");
   }
-  const yParen = TIME === "t" ? y => y > SNAPS[0].t ? LZ("（" + tShort(y) + "）", " (" + tShort(y) + ")") : "" : y => y > 0 ? LZ("（" + y + "）", " (" + y + ")") : "";
+  const yParen = TIME === "t" ? y => y > SNAPS[0].t ? LZ("（" + tShort(y) + "）", " (" + tShort(y) + ")") : "" : TIME === "qinhan" ? y => y ? LZ("（" + yLab(y) + "）", " (" + yLab(y) + ")") : "" : y => y > 0 ? LZ("（" + y + "）", " (" + y + ")") : "";
   function namesHTML(S) {   // 英文里前后两项写法相同的（多半只是中文换了译名、写法）只列一次；只剩一项、又跟点的本名相同的，整行不列
     let L = (S.nm || []).map(([y, n], j) => [y, isEN() ? (S.nme && S.nme[j]) || n : n]);
     if (isEN()) { L = L.filter((x, j) => !j || x[1] !== L[j - 1][1]); if (L.length === 1 && S.nm.length > 1 && L[0][1] === (S.ne || S.n)) return ""; }
     return L.map(([y, n]) => { const t = `${esc(n)}${yParen(y)}`; return WEB.nm1 ? `<span class="nm1">${t}</span>` : t; }).join(" → ");
   }
   const jnName = S => LZ(S.jn, S.jne || S.jn);
+  const jnAt = (S, y) => { const j = (S.jnm || []).filter(([y0]) => y0 <= y).length - 1; return j < 0 ? jnName(S) : LZ(S.jnm[j][1], (S.jnme && S.jnme[j]) || S.jnm[j][1]); };   // 那一年的郡名
   function jnNamesHTML(S) { return S.jnm ? S.jnm.map(([y, n], j) => esc(isEN() ? (S.jnme && S.jnme[j]) || n : n) + (y > 0 ? " " + y : "")).join(" → ") : ""; }
   function info(k, mode) {
     // mode: "tip" | "row"
@@ -1786,7 +1787,7 @@
       else meta += `<span class="tag">${pick(WEB.unowned || ["无属", "no state"])}</span>`;
       const seatOf = Object.entries(at.seat).filter(([uu, s]) => s === i).map(([uu]) => at.labOf(+uu));
       if (seatOf.length) meta += `<br>` + LZ(`${esc(seatOf.join("、"))}${SEAT_W[0]}`, `${SEAT_W[2]} ${esc(seatOf.join(", "))}`);
-      if (S.jn) meta += `<br><span class="mono">${LZ("郡治", "Seat of")}</span>` + LZ(`${esc(S.jn)}治所`, esc(jnName(S))) + (S.jnm ? LZ(`（${jnNamesHTML(S)}）`, ` (${jnNamesHTML(S)})`) : "");
+      if (S.jn) meta += `<br><span class="mono">${LZ("郡治", "Seat of")}</span>` + LZ(`${esc(jnAt(S, YY))}治所`, esc(jnAt(S, YY))) + (S.jnm ? LZ(`（${jnNamesHTML(S)}）`, ` (${jnNamesHTML(S)})`) : "");
       const nm = namesHTML(S);
       if (nm) meta += `<br><span class="mono">${LZ("沿革", "Names")}</span>${nm}`;
       const caps = CAPS_AT.get(i);

@@ -32,6 +32,9 @@ JUN = {s["id"]: s for s in SEEDS if s["t"] == "z"}
 _G = {op[1] for nd in NODES for op in nd["ops"] if op[0] == "G"}      # 部族点的组名
 _bad = [s["id"] for s in SEEDS if s["t"] != "z" and s["j"] not in JUN and s["j"] not in _G]
 assert not _bad, ("content/seeds.py：所属郡（部族组）写错", _bad)
+FOLLOW = {i: sorted(s["sui"], reverse=True) for i, s in enumerate(SEEDS) if s.get("sui")}      # 跟着别的点归谁的点
+_bad = [(SEEDS[i]["id"], k) for i, v in FOLLOW.items() for _, k in v if k not in SI or SEEDS[SI[k]].get("sui")]
+assert not _bad, ("content/seeds.py、hanxian.tsv：跟着走的那个点不存在，或它自己也跟着别的点", _bad)
 ZHOU_STATES = ("汉", "曹", "刘备", "孙", "晋")   # 州界只在这几个政权内部画；220 年前别的政权的郡国并入汉的州块
 
 
@@ -69,7 +72,7 @@ def zhou_of(s, y, owner_k):
 
 def zone_of(s, y, unit, polity, kind):
     """统一引擎按「诸侯 × 州」分块描州界：某年某点所在的州块「州|政权」；部族、弃地、不属郡国的点为 None。
-    黑山军占的太行山脊，武安以北连成一条（黑山2—6），跨并、冀两州，整条算冀州，免得按州切成几截；南头不相连的两处照本郡。
+    黑山军占的太行山脊，武安以北连成一条（黑山2—6 和跟着它们走的上艾、沾县、井陉等县点），跨并、冀两州，整条算冀州，免得按州切成几截；南头不相连的两处照本郡。
     写进各节点的 zn（source.json → v1 节点的 zone），引擎照它分块"""
     if not unit or kind in ("tribe", "waste"):
         return None
@@ -107,14 +110,21 @@ def ownership():
                 if op[1] in seat: seat[op[2]] = seat.get(op[2], seat[op[1]])
             else:
                 kind, key, u = op
-                for i in seeds_in(kind, key): state[i] = u
+                for i in seeds_in(kind, key):
+                    if kind == "C" and (k := next((k for y0, k in FOLLOW.get(i, ()) if y >= y0), None)):
+                        raise SystemExit(f"nodes.py {y} 年：「{key}」这时跟着「{k}」走（hanxian.tsv「汉末」一栏、seeds.py 的 sui），单写的归属不起作用")
+                    state[i] = u
         if y >= 192:        # 林邑自 192 年立国
             state[SI["象林"]] = "林邑"; state[SI["林邑南"]] = "林邑"
+        for i, v in FOLLOW.items():   # 跟着别的点走的，等这个节点都改完再照抄
+            k = next((k for y0, k in v if y >= y0), None)
+            if k: state[i] = state[SI[k]]
         pol.update(nd["pol"]); lab.update(nd["lab"]); seat.update(nd["seat"])
-        present = sorted(set(x for x in state if x), key=lambda k: UK[k])
+        own = [None if s.get("a") and not s["a"][0] <= y < s["a"][1] else k for s, k in zip(SEEDS, state)]      # 这一年不参与分区的点不算
+        present = sorted(set(x for x in own if x), key=lambda k: UK[k])
         P = {k: pol.get(k) or UNITS[UK[k]].get("pol") or k for k in present}
         keys = sorted(set(present) | set(P.values()), key=lambda k: UK[k])
-        out.append(dict(nd=nd, own=list(state), pol=P, lab={k: lab[k] for k in keys if k in lab},
+        out.append(dict(nd=nd, own=own, pol=P, lab={k: lab[k] for k in keys if k in lab},
                         seat={k: seat[k] for k in present if k in seat}))
     return out
 
@@ -153,7 +163,7 @@ def node_rows():
     """各节点的归属、所属政权、别名、治所、斜线（疆域由统一引擎按这些推算）"""
     snaps = []
     for r in ownership():
-        nd = r["nd"]; y = nd["y"]; own = r["own"]
+        nd, own = r["nd"], r["own"]; y = nd["y"]
         snaps.append(dict(y=y, era=nd["era"], era2=nd["era2"], t=nd["t"], d=nd["d"],
                           own=[UK[x] if x else -1 for x in own],
                           pol={UK[k]: UK[p] for k, p in r["pol"].items()},
@@ -285,6 +295,7 @@ def build_seeds():
         elif s.get("nm"): d["nm"] = s["nm"]
         if s.get("note"): d["note"] = s["note"]
         if s.get("loc"): d["global"] = False        # 只为分区补的点不进全局地点表
+        if s.get("a"): d["a"] = list(s["a"])        # 参与分区的年段 [起, 止)
         out.append(d)
     return out
 

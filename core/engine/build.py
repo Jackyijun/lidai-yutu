@@ -79,6 +79,23 @@ def label_of(g, land):
     return [round(float(lon), 2), round(float(lat), 2), round(sum(p.area for p in ps) / GR.DEG ** 2, 2), round(r / GR.DEG, 2)]
 
 
+LABEL_NEAR = 0.8        # label_at 写的地方到边界的距离不小于最宽处的八成，名字就标在那里
+LABEL_USED = set()      # 用上过的位置（run 开始时清空，算完核对）
+
+
+def label_near(g, land, at):
+    """单位、政权、区划的注记：缺省取最宽处（label_of）；era.toml [engine] label_at 写了 at（[经, 纬]）、那里也差不多宽的，标在 at。
+    有两处差不多宽时（幽州的北京一带与辽东，蜀汉的四川与云南），免得名字随界线的小变动在两处之间跳，也免得标到偏处去"""
+    L = label_of(g, land)
+    if L and at:                   # at 是列表（era.toml 读来的），用上了的记在 LABEL_USED
+        p = shapely.Point(*geo.proj(*at))
+        r = max((q.boundary.distance(p) for q in shapely.get_parts(g.intersection(land)) if q.geom_type == "Polygon" and q.contains(p)), default=0) / GR.DEG
+        if r >= LABEL_NEAR * L[3]:
+            LABEL_USED.add(tuple(at))
+            return [*at, L[2], round(r, 2)]
+    return L
+
+
 OLD_CELL = 0.05 ** 2    # 战国式页面的注记面积单位：0.05° 见方的格
 
 
@@ -383,6 +400,13 @@ def run(slug, log=None):
         ukeys = sorted({u for _, own, _, _ in N for u in own if u is not None}, key=lambda u: (len(u), u))
         zg_labels = sp.get("labels") == "zhanguo"        # 战国式页面的单位注记（春秋、战国）
         land_u = shapely.union_all(C["land_xy"]) if zg_labels else None
+        lat = sp.get("label_at", {})                      # 名字优先标的位置：单位键（政权层同用）或区划名 → [经, 纬]
+        LABEL_USED.clear()
+        ukey = lambda u: b["polities"][int(u)]["key"]
+        if bad := set(lat) - {p["key"] for p in b["polities"]} - {z.split("|")[0] for row in Z or [] for z in row if z}:
+            sys.exit(f"{slug}：era.toml [engine] label_at 里没有这些单位或区划：" + "、".join(sorted(bad)))
+        if bad := [k for k, at in lat.items() if not shapely.contains(C["land_xy"], shapely.Point(*geo.proj(*at))).any()]:
+            sys.exit(f"{slug}：era.toml [engine] label_at 写的位置不在陆地上（[经, 纬]）：" + "、".join(bad))
 
         cache = {}
         out_nodes = []
@@ -457,7 +481,7 @@ def run(slug, log=None):
                     continue
                 g_u[key] = merged[key]
                 u[key] = put(rr)
-                L = labels_zhanguo(merged[key], land_u) if zg_labels else label_of(merged[key], C["land_xy"])
+                L = labels_zhanguo(merged[key], land_u) if zg_labels else label_near(merged[key], C["land_xy"], lat.get(ukey(key)))
                 if L:
                     ul[key] = L
             # 政权层：有两个以上单位，或唯一的单位不是政权自己（宋元先例）
@@ -473,7 +497,7 @@ def run(slug, log=None):
                 rr = rings_of(g)
                 if rr:
                     pu[p] = put(rr)
-                    L = label_of(g, C["land_xy"])
+                    L = label_near(g, C["land_xy"], lat.get(ukey(p)))
                     if L:
                         pul[p] = L
             nd = {"t": t, "u": u, "ul": ul, "pu": pu, "pul": pul}
@@ -492,10 +516,12 @@ def run(slug, log=None):
                 nd["zb"] = put(zone_lines(list(zg.values())))
                 zmin = sp.get("zone_label_min", 0) * GR.DEG ** 2
                 nd["zl"] = [[zk.split("|")[0]] + L for zk, g in zg.items()
-                            if g.area >= zmin and (L := label_of(g, C["land_xy"]))]
+                            if g.area >= zmin and (L := label_near(g, C["land_xy"], lat.get(zk.split("|")[0])))]
             out_nodes.append(nd)
             log(f"节点 {t // 12}.{t % 12 + 1:02d}", len(u), "单位", len(pu), "政权层")
 
+        if idle := [k for k, at in lat.items() if tuple(at) not in LABEL_USED]:
+            log("label_at 从未用上（哪一年都不在它的疆域里，或那里太窄）：", "、".join(idle))
         if SUB is not None and len(s_fired) < len(s_fixed):
             log("sub.fixed 从未生效（归属点不属被细分的单位、不参与分区，或那一郡还没有治所）：", "、".join(S[p][2] for p, _ in s_fixed if p not in s_fired))
         if SUB is not None and len(x_fired) < len(s_extra):

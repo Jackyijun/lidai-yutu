@@ -453,7 +453,7 @@ NAMES.update({
     "眴卷": "Xunjun",
     "褒谷": "Bao Valley",
     "乐陵": "Laoling",
-    # 两汉的县点（content/hanxian.tsv）里的多音字、方位词
+    # 两汉的县点（汉末卷的 content/hanxian.tsv）里的多音字、方位词
     "安国": "Anguo",
     "昌国": "Changguo",
     "军都": "Jundu",
@@ -497,6 +497,12 @@ NAMES.update({
     "雩娄北": "Yulou (north)",
     "中丘东": "Zhongqiu (east)",
     "柏人南": "Bairen (south)",
+    "平山西": "Pingshan (west)",
+    "镇原北": "Zhenyuan (north)",
+    "佛坪": "Foping",
+    "泉州东": "Quanzhou (east)",
+    "安阳东": "Anyang (east)",
+    "左权东": "Zuoquan (east)",
     "扶沟南": "Fugou (south)",
     "即裴": "Jifei",
     "承阳": "Zhengyang",
