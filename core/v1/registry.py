@@ -144,7 +144,7 @@ def place_candidates(B):
                 continue
             names = {p["n"]} | {nm for _, nm in p.get("names", [])}
             if "jn" in p:
-                names |= {p["jn"]} | {nm for _, nm in p.get("jnm", [])}
+                names |= {p["jn"]} | {nm for _, nm in p.get("jnm", []) if nm}      # 空的是那时不是郡治
             en = p.get("en", {}).get("n")
             cands.append({"ref": f"{slug}:{p['key']}", "era": slug, "names": names, "mod": p.get("mod", ""),
                           "ll": (p["lon"], p["lat"]), "kind": p["kind"], "en": en, "main": p["n"]})

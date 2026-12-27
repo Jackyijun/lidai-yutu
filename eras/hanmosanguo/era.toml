@@ -161,7 +161,10 @@ closed = ["pref", "people", "other", "range", "road"]
 # 索引里州府一组的名称
 pref_group = ["郡国 · 城邑", "Commanderies & towns"]
 # 对照表里州府的类别名
-pref_kind = ["郡国", "Commandery"]
+pref_kind = ["郡国治所", "Commandery seat"]
+# 郡治的城名后面括注郡名（点的 jn），这几处都城不注
+jun_tag_skip = ["河南尹", "京兆尹", "蜀郡", "建业"]
+short_name = true
 # 索引里其他时期一组的名称
 other_group = ["其他时期的政权与诸侯", "States and warlords of other periods"]
 # 索引里二级单位一组的名称

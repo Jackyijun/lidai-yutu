@@ -12,7 +12,7 @@ try:
 except ImportError:
     pass
 
-MISSING = set()
+AUTO = set()          # 表里没有、由 name() 临时拼出的，构建时列出其中在图上显示的点名
 
 
 def py(s):
@@ -23,7 +23,6 @@ def py(s):
         sy = lazy_pinyin(s, v_to_u=True)       # 隔音符：a、o、e 开头的音节前加 '
         return "".join(("'" + x) if i and x[:1] in "aoe" else x for i, x in enumerate(sy)).capitalize()
     except ImportError:
-        MISSING.add(s)
         return s
 
 
@@ -31,7 +30,9 @@ def name(n):
     if n in NAMES:
         return NAMES[n]
     if len(n) == 2 and n.endswith("县"):
+        AUTO.add(n)
         return py(n[0]) + " County"
     if n.endswith(("郡", "国", "尹", "属国")) or n in ("左冯翊", "右扶风", "内史"):
         return en_unit(n, py)
+    AUTO.add(n)
     return py(n)

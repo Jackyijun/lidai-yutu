@@ -24,7 +24,7 @@ CAPITALS = [
     ("东冶", "Dongye", "闽越", 119.3, 26.08, [(-202, 2, -111, 9)], "福建福州", "Fuzhou, Fujian", "闽越王无诸都城。", "Capital of Wuzhu, king of Minyue."),
     ("东瓯", "Dong'ou", "东瓯", 120.65, 28.0, [(-192, -138)], "浙江温州", "Wenzhou, Zhejiang", "东海王摇都城，俗称东瓯。", "Capital of Yao, king of Donghai, commonly called Dong'ou."),
     ("王险城", "Wangxian", "朝鲜", 125.75, 39.02, [(-194, -108)], "朝鲜平壤一带", "Pyongyang area, North Korea",
-     "卫氏朝鲜都城；汉置乐浪郡朝鲜县。", "Capital of Wiman Joseon; under Han, Chaoxian County of Lelang Commandery."),
+     "卫氏朝鲜都城。前108 年汉灭朝鲜，在它南边设朝鲜县，为乐浪郡治。", "Capital of Wiman Joseon. After Han conquered Joseon in 108 BC, Chaoxian County was set up just to the south as the seat of Lelang Commandery."),
     ("单于庭（漠南）", "The chanyu's court (south of the Gobi)", "匈奴", 111.6, 42.4, [(-212, -124)], "内蒙古乌兰察布北部（大致）",
      "northern Ulanqab, Inner Mongolia (approx.)",
      "单于的王庭，随水草迁徙，并无固定城郭。《史记》叙冒顿时诸王分地：左方王将居东方，右方王将居西方，「而单于之庭直代、云中」，"

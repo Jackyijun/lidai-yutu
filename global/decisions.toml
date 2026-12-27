@@ -66,6 +66,14 @@ split = [
   # 南州与綦江县城取点相差 9 km，照旧分记两处；维多利亚城 1842 年写「香港」，与尖沙咀的「香港」点是两处
   "minguo-xinzhongguo:神木", "qing:神木", "songyuan:丰州·辽", "yuanming:丰州·辽", "qing:丰州·辽",
   "minguo-xinzhongguo:綦江", "qing:綦江", "minguo-xinzhongguo:维多利亚城", "qing:维多利亚城",
+  # 秦汉、汉末两卷的郡治点改写当年的城名、补齐郡名沿革以后（2026-12），会按名字并进别的一组，照原来分组（并回见下 merge）：
+  #   郡名碰巧相同、城不是一处的：盱眙（临淮郡）与泗州，章安（临海郡）与台州，曲阜（鲁郡）与兖州，无盐（东平郡）与郓州
+  #   城名相同、那一组的点却在别处的：葭萌（晋寿）与利州、武阳与眉州（两晋卷把晋寿点在广元、武阳点在眉山），渔阳与檀州（战国卷的渔阳归在檀州一组，和这里相距 7 公里）
+  #   同一座城、各卷取点相差 3—21 公里，分开记的：居延，肤施，九原，开阳（沂州），阳乐，巴丘（岳州），典冲（象林），槐里（废丘、右扶风），剧县（剧、北海国）
+  "hanmosanguo:居延属国", "qinhan:居延属国", "hanmosanguo:犍为郡", "qinhan:犍为郡", "hanmosanguo:上郡", "qinhan:上郡", "hanmosanguo:五原郡", "qinhan:五原郡",
+  "hanmosanguo:琅邪国", "qinhan:琅邪国", "hanmosanguo:渔阳郡", "qinhan:渔阳郡", "hanmosanguo:东平国", "hanmosanguo:辽西郡", "qinhan:辽西郡",
+  "hanmosanguo:象林", "hanmosanguo:巴丘",
+  "hanmosanguo:葭萌", "hanmosanguo:盱眙", "hanmosanguo:章安", "hanmosanguo:鲁国", "qinhan:废丘", "qinhan:剧",
 ]
 merge = [
   ["hanmosanguo:定莋", "qinhan:定莋", "liangjin-nanbeichao:定莋"],
@@ -86,6 +94,22 @@ merge = [
   ["minguo-xinzhongguo:綦江", "qing:綦江"],
   ["minguo-xinzhongguo:维多利亚城", "qing:维多利亚城"],
   ["songyuan:丰州·辽", "yuanming:丰州·辽", "qing:丰州·辽"],
+  # 秦汉、汉末两卷改写城名以后照原来分组的（2026-12，见上 split）
+  ["hanmosanguo:居延属国", "qinhan:居延属国"],
+  ["hanmosanguo:犍为郡", "qinhan:犍为郡"],
+  ["hanmosanguo:上郡", "qinhan:上郡"],
+  ["hanmosanguo:五原郡", "qinhan:五原郡"],
+  ["hanmosanguo:琅邪国", "qinhan:琅邪国"],
+  ["hanmosanguo:渔阳郡", "qinhan:渔阳郡"],
+  ["hanmosanguo:东平国", "qinhan:东平国"],
+  ["hanmosanguo:辽西郡", "qinhan:辽西郡"],
+  ["hanmosanguo:象林", "qinhan:象林"],
+  ["hanmosanguo:巴丘", "qinhan:巴丘"],
+  ["hanmosanguo:葭萌", "qinhan:葭萌"],
+  ["hanmosanguo:盱眙", "qinhan:盱眙"],
+  ["hanmosanguo:章安", "qinhan:章安"],
+  ["hanmosanguo:鲁国", "qinhan:鲁国"],
+  ["zhanguo:i:雒", "hanmosanguo:广汉郡"],   # 汉末卷写「雒县」以后不再按名字并进来
 ]
 
 [places.keep]
@@ -378,6 +402,46 @@ merge = [
 # 秦汉、汉末两卷的郡治点按年份写郡国名（2026-12）以后自动取名会变的，钉回原 ID
 "hanmosanguo:清河国" = "清河国"
 "hanmosanguo:乐安国" = "乐安国"
+# 秦汉、汉末两卷的郡治点改写当年的城名以后自动取名会变的，钉回原 ID（2026-12）
+"hanmosanguo:居延属国" = "居延属国"   # 自动取名为「居延（内蒙古额济纳旗东南）」
+"hanmosanguo:益州郡" = "益州郡"   # 自动取名为「滇池」
+"hanmosanguo:金城郡" = "金城郡"   # 自动取名为「允吾」
+"hanmosanguo:犍为郡" = "犍为郡"   # 自动取名为「武阳」
+"hanmosanguo:北地郡" = "北地郡"   # 自动取名为「富平故城」
+"hanmosanguo:朔方郡" = "朔方郡"   # 自动取名为「临戎」
+"hanmosanguo:日南郡" = "日南郡"   # 自动取名为「西卷」
+"hanmosanguo:牂牁郡" = "牂牁郡"   # 自动取名为「故且兰」
+"hanmosanguo:右扶风" = "右扶风"   # 自动取名为「槐里」
+"hanmosanguo:左冯翊" = "左冯翊"   # 自动取名为「高陵」
+"hanmosanguo:五原郡" = "五原郡"   # 自动取名为「九原」
+"zhanguo:i:九原" = "九原"   # 自动取名为「九原（内蒙古包头西）」
+"hanmosanguo:上郡" = "上郡"   # 自动取名为「肤施」
+"zhanguo:i:肤施" = "肤施"   # 自动取名为「肤施（陕西榆林东南）」
+"hanmosanguo:云中郡" = "云中郡"   # 自动取名为「云中（内蒙古托克托东北）」
+"hanmosanguo:代郡" = "代郡"   # 自动取名为「高柳」
+"hanmosanguo:常山国" = "常山国"   # 自动取名为「元氏」
+"hanmosanguo:江夏郡" = "江夏郡"   # 自动取名为「西陵」
+"hanmosanguo:巨鹿郡" = "巨鹿郡"   # 自动取名为「廮陶」
+"zhanguo:i:武阳" = "武阳"   # 自动取名为「武阳（河北易县（燕下都））」
+"hanmosanguo:博陵郡" = "博陵郡"   # 自动取名为「博陵」
+"hanmosanguo:易京" = "易京"   # 自动取名为「易县」
+"hanmosanguo:河间国" = "河间国"   # 自动取名为「乐成陵」
+"hanmosanguo:东平国" = "东平国"   # 自动取名为「无盐」
+"hanmosanguo:济北国" = "济北国"   # 自动取名为「卢县」
+"hanmosanguo:沛国" = "沛国"   # 自动取名为「相县」
+"hanmosanguo:渔阳郡" = "渔阳郡"   # 自动取名为「渔阳」
+"hanmosanguo:小沛" = "小沛"   # 自动取名为「沛县」
+"hanmosanguo:泰山郡" = "泰山郡"   # 自动取名为「奉高」
+"hanmosanguo:济南国" = "济南国"   # 自动取名为「东平陵」
+"hanmosanguo:右北平郡" = "右北平郡"   # 自动取名为「土垠」
+"hanmosanguo:琅邪国" = "琅邪国"   # 自动取名为「开阳」
+"qinhan:剧" = "剧"   # 自动取名为「剧县（山东寿光南）」
+"hanmosanguo:北海国" = "北海国"   # 自动取名为「剧县」
+"hanmosanguo:辽西郡" = "辽西郡"   # 自动取名为「阳乐」
+"zhanguo:i:阳乐" = "阳乐"   # 自动取名为「阳乐（辽宁义县西）」
+"hanmosanguo:辽东属国" = "辽东属国"   # 自动取名为「无虑」
+"hanmosanguo:玄菟郡" = "玄菟郡"   # 自动取名为「高句骊县」
+"qinhan:高句骊" = "高句骊"   # 自动取名为「高句骊县（辽宁新宾西（永陵南城址））」
 
 [places.alias]
 # 两个已发布的组被新加的卷连成一处时只能留一个 ID，丢掉的 ID 记在这里（旧 ID = 现在那一组里任一条），

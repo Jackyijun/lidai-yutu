@@ -19,6 +19,7 @@ X= 可以是按年代的列表 [(年, 郡国)]，如临屯郡前82 年并入玄�
 yange.tsv 只写得下大的那一头，其余的点在这里（和汉末卷的 hanxian.tsv）按年代写。
 """
 import csv
+import re
 from pathlib import Path
 
 NEW = []      # 新增的点
@@ -31,9 +32,9 @@ DROP = set()  # 汉末卷里不取的点
 ZGP = {}      # 借用的战国卷归属点 → 参与到哪一年以前，None 为一直参与（见文末）
 SINCE = {}    # 点 → 从哪一年起参与分区，没写的一开始就参与（见文末）
 UNTIL = {}    # 点 → 到哪一年退出分区，页面上也不再画（era.toml 的 [web] seed_end）
-SHOW = {}     # 点 → 从哪一年起在页面上显示，没写的一开始就显示（见文末）
-# 拿郡国名当点名的郡治点里，这三处 184 年不叫这个名字（中山郡、甘陵国、乐安郡），按年份写（年份取 yange.tsv，同郡国单位的沿革），184 年和汉末卷同名；别处有些年份只差郡、国一字的不写
-NM = ("中山国", "清河国", "乐安国")
+SHOW = {}     # 点 → 从哪一年起在页面上显示，没写的一开始就显示（content/names.tsv 的「起显」）
+HIDE = set()  # 汉末才有的地方，本卷不画，只参与分区（同上，写「不画」的）
+NAMES = {}    # 点 → [(起年, 名), …]：点名沿革（content/names.tsv 的「点名」），没写的照汉末卷 184 年的城名
 
 
 def S(id, lon, lat, t="r", n=None, mod="", tl=None, x=None, d=None, q=None, R=None, ne=None, mode="", loc=False):
@@ -533,29 +534,46 @@ RM.update({"汉·" + k: v for k, v in [("渊泉", .62), ("玉门", .6), ("会水
 if _bad := [k for k in RM if k.startswith("汉·") and k not in SINCE]:
     raise SystemExit("content/seeds.py 的 RM：hanxian.tsv 里没有这些点：" + "、".join(_bad))
 
-# ---------------- 点名写的是郡国名的，从哪年起显示 ----------------
-# 汉末卷有五十来个郡治点直接用郡国名作点名（任城国、敦煌郡……），指的是东汉末年那个郡国的治所。这个郡国还没有设、还不叫这个名字，
-# 或治所还没有搬来的年份，标出来就错了，所以到那一年才显示；点一直参与分区。郡、国一字之差的不论（沛郡、沛国）。东汉才搬来、哪年搬的没有记载的，取 25 年。
-# 秦时就有、那时治所就在这里的不写：上党郡、上郡、云中郡、上谷郡、渔阳郡、辽西郡（秦治阳乐，西汉治且虑，东汉又治阳乐）
-for _y, _ids in [
-    (-164, "河间国 济南国"),                                   # 前178 年分赵置河间国，前164 年分齐置济南国
-    (-157, "桂阳郡"), (-155, "常山国"),                          # 长沙国除；景帝削赵常山郡，以前都在王国境内
-    (-154, "沛国 中山国"),                                     # 七国之乱以后单为一郡、一国
-    (-127, "五原郡"), (-121, "江夏郡 酒泉郡"),
-    (-111, "牂牁郡 越巂郡 张掖郡 敦煌郡 郁林郡 九真郡 日南郡"),
-    (-110, "泰山郡"),                                          # 奉高县「汉武帝元封元年立，以奉泰山之祀」（《水经注》）
-    (-109, "益州郡"), (-108, "乐浪郡"), (-81, "金城郡"),
-    (-52, "东平国"),                                           # 以前是济东国、大河郡
-    (25, "左冯翊 右扶风 朔方郡 巨鹿郡 清河国 东莱郡 零陵郡 犍为郡 安定郡 北地郡 代郡 定襄郡 雁门郡 右北平郡 合浦郡"),      # 东汉的治所，西汉治别处（三辅都治长安城中）
-    (47, "武陵郡"),                                            # 起治临沅
-    (52, "北海国"),                                            # 都剧
-    (69, "永昌郡"), (80, "琅邪国"),                              # 徙都开阳
-    (84, "任城国"), (90, "济北国"), (95, "乐安国"),                # 济北国前164—前87 年也有过，都在这里；中间一百七十多年属泰山郡，取后一次
-    (107, "玄菟郡 辽东属国 张掖属国 居延属国"),
-    (140, "西河郡"),                                           # 徙治离石（《顺帝纪》永和五年），以前治平定
-    (158, "博陵郡"),
-]:
-    for _k in _ids.split():
-        if _k in SHOW:
-            raise SystemExit(f"content/seeds.py 的 SHOW：「{_k}」写了两遍")
-        SHOW[_k] = _y
+# ---------------- 一处有两个点的，前后接着画 ----------------
+# 本卷原有的点和汉末卷的郡治点相距八九公里：废丘和右扶风、剧和北海国各是同一座城，王险城和乐浪郡（朝鲜县）是一南一北先后两座城。
+# 郡国移来以前画本卷的点，移来以后换成汉末卷的点，不叠在一起（汉末卷的点哪年起画，见 names.tsv）。
+# 换下来的点原地留一个只参与分区的，郡界不动
+SWAP = (("废丘", 25, "右扶风"), ("剧", 52, "北海国"), ("王险城", -108, "乐浪郡"))
+for _k, _y, _j in SWAP:
+    UNTIL[_k] = _y
+    _s = next(s for s in NEW if s["id"] == _k)
+    S(_k + "·后", _s["lon"], _s["lat"], x=_j if _y < 0 else None, d=_j, loc=True)
+    SINCE[_k + "·后"] = _y
+
+# ---------------- 点名沿革（content/names.tsv） ----------------
+with open(Path(__file__).with_name("names.tsv"), encoding="utf8") as _f:
+    for _r in csv.DictReader((l for l in _f if not l.startswith("#")), delimiter="\t", quoting=csv.QUOTE_NONE):
+        if None in _r or None in _r.values():
+            raise SystemExit(f"content/names.tsv：「{_r['点']}」一行的列数不对（制表符分隔，四列）")
+        _k, _v, _y = _r["点"].strip(), _r["点名"].strip(), _r["起显"].strip()
+        if _k in NAMES or _k in SHOW or _k in HIDE:
+            raise SystemExit(f"content/names.tsv：「{_k}」写了两遍")
+        if _y == "不画":
+            if any(s["id"] == _k for s in NEW):
+                raise SystemExit(f"content/names.tsv：「{_k}」是本卷自己的点，不画就不要写 S()；「不画」只给从汉末卷读来的点写")
+            HIDE.add(_k)
+            continue
+        if _y:
+            if not _y.lstrip("-").isdigit():
+                raise SystemExit(f"content/names.tsv：「{_k}」的起显写年份（公元前写负数）或「不画」：{_y!r}")
+            SHOW[_k] = int(_y)
+        if not _v:
+            raise SystemExit(f"content/names.tsv：「{_k}」没有写点名")
+        _p = _v.split(">")
+        if len(_p) % 2 == 0 or not all(_p) or not all(a.lstrip("-").isdigit() for a in _p[1::2]):
+            raise SystemExit(f"content/names.tsv：「{_k}」的点名要写成「甲>年>乙」：{_v!r}")
+        if _bad := [n for n in _p[::2] if not re.fullmatch(r"[^\W\d_A-Za-z]+(（[^\W\d_A-Za-z]+）)?", n)]:
+            raise SystemExit(f"content/names.tsv：「{_k}」的点名只能是汉字，另可带一对全角括号（年份前后用半角的 >）：{'、'.join(_bad)}")
+        NAMES[_k] = [(INF, _p[0])] + [(int(a), b) for a, b in zip(_p[1::2], _p[2::2])]
+        _ys = [y for y, _ in NAMES[_k]]
+        if _ys != sorted(set(_ys)) or any(not -212 < y <= 184 for y in _ys[1:]) or any(a[1] == b[1] for a, b in zip(NAMES[_k], NAMES[_k][1:])):
+            raise SystemExit(f"content/names.tsv：「{_k}」的年份要由早到晚、在本卷以内，前后两个名字不能相同：{_v!r}")
+# 前后接着画的几对（玄菟郡接高句骊也是）：后一点的起显就是前一点退出的那年
+for _k, _y, _j in (*SWAP, ("高句骊", UNTIL["高句骊"], "玄菟郡")):
+    if SHOW.get(_j) != _y:
+        raise SystemExit(f"content/names.tsv：「{_j}」的起显要和「{_k}」退出的那年（{_y}）相同，前后才接得上：{SHOW.get(_j)}")

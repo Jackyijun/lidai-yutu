@@ -68,7 +68,7 @@ rerun = true                  # 所读的卷重建时，本卷第 1 段跟着重
 [web]                       # 新页面（core/web/template.html）各卷不同的文字与开关，说明见 core/web/README.md
 # 条目改了名，已发布的旧深链接标识照旧认得（各卷事件审查 2026-12）
 item_alias = { "event:勒石燕然" = "event:燕然山铭" }
-# 点写了退出年份的（content/seeds.py 的 UNTIL：高句骊），此后不再画
+# 点写了退出年份的（content/seeds.py 的 UNTIL：高句骊、废丘、剧、王险城），此后不再画
 seed_end = true
 # 时间单位：year 年；ym 年 + 月（隋唐、两晋）；t 月序号（民国）；qinhan 月序号、通鉴纪年（秦汉）
 time = "qinhan"
@@ -169,7 +169,8 @@ closed = ["pref", "people", "other", "range", "road"]
 # 索引里州府一组的名称
 pref_group = ["郡国 · 城邑", "Commanderies & towns"]
 # 对照表里州府的类别名
-pref_kind = ["郡国", "Commandery"]
+pref_kind = ["郡国治所", "Commandery seat"]
+short_name = true
 # 索引里其他时期一组的名称
 other_group = ["其他时期的政权与郡国", "States, commanderies and kingdoms of other periods"]
 # 索引里二级单位一组的名称

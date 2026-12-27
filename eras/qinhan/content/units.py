@@ -209,9 +209,9 @@ KINGDOM_NOTE = {
     "长沙国": ("吴芮为长沙王，是汉初唯一存续的异姓王国，传五世至前157 年无后国除；前155 年景帝封子刘发为长沙王。", "Wu Rui's Changsha was the only kingdom under a king outside the imperial Liu clan to survive early Han, lasting five generations until it died out in 157 BC; in 155 BC Emperor Jing made his son Liu Fa king of Changsha."),
     "韩国": ("韩王信（韩襄王孙）随汉定韩地，前205 年立为韩王，都阳翟；前201 年徙太原，都马邑，同年降匈奴。", "Han Xin, a grandson of King Xiang of Han (韓) and not the general of the same name, won back the Han (韓) lands for Liu Bang and was made king of Han (韓) at Yangzhai in 205 BC; moved to Taiyuan with his capital at Mayi in 201 BC, he went over to the Xiongnu the same year."),
     "淮阳国": ("汉初以颍川、淮阳封刘友，后屡废屡置；宣帝时以陈为淮阳国。东汉 41 年起又封过两次，88 年改叫陈国。", "First given to Liu You with Yingchuan and Huaiyang in early Han, the kingdom was repeatedly abolished and restored; under Emperor Xuan it was re-established around Chen. Under the Eastern Han it was twice made a kingdom again from AD 41, and in 88 it became the Kingdom of Chen."),
-    "琅邪国": ("吕后割齐之琅邪封刘泽为琅邪王；前179 年刘泽徙燕，地还齐。东汉 41 年封刘京为琅邪王，初都莒，80 年徙开阳（今临沂北），图上「琅邪国」的点从这一年起标在那里。",
+    "琅邪国": ("吕后割齐之琅邪封刘泽为琅邪王；前179 年刘泽徙燕，地还齐。东汉 41 年封刘京为琅邪王，初都莒，80 年徙开阳（今临沂北）。",
              "Empress Lü carved Langya out of Qi for Liu Ze; in 179 BC he was moved to Yan and the land went back to Qi. In AD 41 Liu Jing was made king of Langya, "
-             "with his seat first at Ju and from 80 at Kaiyang (north of today's Linyi); from that year the map shows the point labelled Langya Kingdom there."),
+             "with his seat first at Ju and from 80 at Kaiyang (north of today's Linyi)."),
     "济北国": ("前164 年齐分出的王国之一，都卢县（今济南长清区西南部），领泰山、平原一带（平原到前154 年为止）；前122 年济北王把泰山和附近几县献给汉武帝，图上此后只留卢县一带，前87 年国除。东汉 90 年分泰山郡复置，仍治卢县。",
              "One of the kingdoms carved out of Qi in 164 BC, with its capital at Lu County (in the south-west of today's Changqing District, Jinan), holding the land around Mount Tai and, until 154 BC, Pingyuan. In 122 BC its king "
              "presented Mount Tai and several nearby counties to Emperor Wu; after that the map leaves it only the area around Lu County, until it was abolished in 87 BC. It was set up "
@@ -303,25 +303,27 @@ JUN_NOTE = {
             "which lay south of the river and covered most of present-day Jiangxi; it is known from the Yuelu Academy and Liye Qin slips and is thought "
             "to have been seated at Poyang. There are two views of when the name moved north of the river: under Emperor Jing, or in 121 BC under Emperor Wu; the map follows the former."),
     "玄菟郡": ("前108 年灭朝鲜后置（〈地理志〉作前107 年），与乐浪、临屯、真番同时，初治沃沮一带；前75 年前后内徙高句骊，在今辽宁新宾；约 107 年再内徙到今抚顺、沈阳一带，"
-            "图上从那时起标「玄菟郡」一点，在抚顺，是第三处治所。",
+            "图上抚顺的「高句骊县」一点从那时画起，是第三处治所。",
             "Set up in 108 BC (107 BC according to the treatise on geography) after the conquest of Joseon, together with Lelang, Lintun and Zhenfan, at first with its seat in the "
             "Okjeo lands; around 75 BC the seat was moved back to Gaogouli, in present-day Xinbin, Liaoning, and around AD 107 it was moved again, to the area of Fushun "
-            "and Shenyang. The point labelled Xuantu Commandery, shown from then on, marks this third seat, at Fushun."),
+            "and Shenyang. The point labelled Gaogouli County at Fushun, shown from then on, marks this third seat."),
     "广汉属国": ("永初二年（108）分广汉郡北部置，治所在今甘肃文县；蜀汉改为阴平郡。",
              "Formed in 108 from the northern part of Guanghan Commandery; the seat was in present-day Wen County, Gansu. Under Shu Han it became Yinping Commandery."),
-    "蜀郡属国": ("延光元年（122）分蜀郡西部置，治所在今四川芦山，原名青衣，133 年改名汉嘉；灵帝时改为汉嘉郡（一说到蜀汉才改）。",
-             "Formed in 122 from the western part of Shu Commandery; the seat, in present-day Lushan, Sichuan, was called Qingyi until it was renamed Hanjia in 133. It became Hanjia Commandery under Emperor Ling (or, in another account, only under Shu Han)."),
-    "犍为属国": ("永初元年（107）分犍为郡南部置，治所在今云南昭通；蜀汉改为朱提郡。",
-             "Formed in 107 from the southern part of Qianwei Commandery; the seat was in present-day Zhaotong, Yunnan. Under Shu Han it became Zhushi Commandery."),
+    "蜀郡属国": ("延光元年（122）分蜀郡西部置，治所在今四川芦山，原名青衣，133 年改名汉嘉；221 年刘备改为汉嘉郡（一说灵帝时已改）。",
+             "Formed in 122 from the western part of Shu Commandery; the seat, in present-day Lushan, Sichuan, was called Qingyi until it was renamed Hanjia in 133. Liu Bei made it Hanjia Commandery in 221 (in another account it had already been changed under Emperor Ling)."),
+    "犍为属国": ("永初元年（107）分犍为郡南部置，治所在今云南昭通；刘备改为朱提郡。",
+             "Formed in 107 from the southern part of Qianwei Commandery; the seat was in present-day Zhaotong, Yunnan. Liu Bei made it Zhushi Commandery."),
     "辽东属国": ("安帝时分辽西、辽东两郡的六县置，图上它的地界从 107 年画起。",
              "Set up under Emperor An from six counties of Liaoxi and Liaodong commanderies; the map shows its territory from 107."),
     # 2026-12 谭图审核改正第四批：北地郡单位从西汉用到 184 年，「治某」写的是西汉的马领，东汉的治所与内徙补在这里
     "北地郡": ("东汉治富平；永初五年（111）徙池阳，永建四年（129）复归，永和六年（141）徙冯翊，富平一带弃为羌地。",
             "Under the Eastern Han the seat was at Fuping; the commandery was moved to Chiyang in 111, returned in 129 and was moved into Pingyi "
             "in 141, leaving the Fuping area to the Qiang."),
-    "朔方郡": ("前127 年卫青收河南地后，用主父偃之议置，募民十万口徙之，筑朔方城。郡名取《诗·小雅·出车》「天子命我，城彼朔方」。",
+    "上郡": ("永初五年（111）徙衙县，永建四年（129）复归，永和五年（140）徙夏阳。",
+           "The commandery was moved to Ya County in 111, returned in 129 and was moved to Xiayang in 140."),
+    "朔方郡": ("前127 年卫青收河南地后，用主父偃之议置，募民十万口徙之，筑朔方城。郡名取《诗·小雅·出车》「天子命我，城彼朔方」。永和五年（140）徙五原。",
             "Set up on Zhufu Yan's advice after Wei Qing recovered the Ordos in 127 BC; a hundred thousand settlers were recruited for it and the city "
-            "of Shuofang was built. The name comes from 'Chu che' in the Odes: 'The Son of Heaven bade me wall the north (shuofang).'"),
+            "of Shuofang was built. The name comes from 'Chu che' in the Odes: 'The Son of Heaven bade me wall the north (shuofang).' In 140 the commandery was moved to Wuyuan."),
     "五原郡": ("前127 年卫青收河南地后，以秦九原郡故地置，与朔方郡同时。",
             "Set up on the old ground of Qin's Jiuyuan Commandery after Wei Qing recovered the Ordos in 127 BC, at the same time as Shuofang."),
     "酒泉郡": ("郡名得于「其水若酒」（应劭注《汉书·地理志》），后世又有霍去病倾御酒入泉、与将士共饮的传说。故匈奴浑邪王地。建郡年份《汉书》"

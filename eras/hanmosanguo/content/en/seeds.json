@@ -4,7 +4,8 @@
    "洛阳": "Luoyang"
   },
   "jn": {
-   "河南尹": "Henan Yin"
+   "河南尹": "Henan Yin",
+   "河南郡": "Henan Commandery"
   },
   "mod": "east of Luoyang, Henan (Han–Wei Luoyang city site)",
   "note": "Capital of the Eastern Han, Cao Wei and Western Jin. In 190 Dong Zhuo burned the palaces and drove the people west, so that \"within two hundred li not a soul was left\"; Cao Pi made it his capital again in 220."
@@ -17,17 +18,18 @@
    "河内郡": "Henei Commandery"
   },
   "mod": "southwest of Wuzhi, Henan",
-  "note": "Seat at Huai. With the Taihang Mountains to the north and the Yellow River to the south, it was the gateway between Hebei and Luoyang, and the ancestral home of the Sima family."
+  "note": "With the Taihang Mountains to the north and the Yellow River to the south, Henei Commandery was the gateway between Hebei and Luoyang, and the ancestral home of the Sima family."
  },
  "河东郡": {
   "n": {
    "安邑": "Anyi"
   },
   "jn": {
-   "河东郡": "Hedong Commandery"
+   "河东郡": "Hedong Commandery",
+   "河东国": "Hedong Kingdom"
   },
   "mod": "northwest of Xia County, Shanxi (Yuwang City)",
-  "note": "Seat at Anyi. Site of the salt lake; Emperor Xian stayed at Anyi on his journey east in 195."
+  "note": "Site of the salt lake; Emperor Xian stayed at Anyi on his journey east in 195."
  },
  "弘农郡": {
   "n": {
@@ -37,7 +39,7 @@
    "弘农郡": "Hongnong Commandery"
   },
   "mod": "northeast of Lingbao, Henan",
-  "note": "Seat at Hongnong, the old city of the Qin Hangu Pass. The route between Guanzhong and Luoyang."
+  "note": "The county town of Hongnong was the old city of the Qin Hangu Pass, on the route between Guanzhong and Luoyang."
  },
  "京兆尹": {
   "n": {
@@ -45,25 +47,37 @@
   },
   "jn": {
    "京兆尹": "Jingzhao Yin",
-   "京兆郡": "Jingzhao Commandery"
+   "京兆郡": "Jingzhao Commandery",
+   "秦国": "Qin Kingdom",
+   "京兆国": "Jingzhao Kingdom"
   },
   "mod": "northwest of Xi'an, Shaanxi (Han Chang'an city site)",
   "note": "The old capital of the Western Han. From 190 to 195 Emperor Xian lived here as the captive of Dong Zhuo and then Li Jue."
  },
  "左冯翊": {
   "n": {
+   "高陵": "Gaoling",
+   "高陆": "Gaolu"
+  },
+  "jn": {
    "左冯翊": "Zuo Pingyi",
-   "冯翊郡": "Pingyi Commandery"
+   "左内史郡": "Zuo Neishi Commandery"
   },
   "mod": "Gaoling District, Xi'an, Shaanxi"
  },
  "右扶风": {
   "n": {
+   "槐里": "Huaili"
+  },
+  "jn": {
    "右扶风": "You Fufeng",
-   "扶风郡": "Fufeng Commandery"
+   "扶风郡": "Fufeng Commandery",
+   "扶风国": "Fufeng Kingdom",
+   "始平郡": "Shiping Commandery",
+   "始平国": "Shiping Kingdom"
   },
   "mod": "southeast of Xingping, Shaanxi",
-  "note": "Seat at Huaili. Ma Teng was once based at Huaili."
+  "note": "Ma Teng was once based at Huaili."
  },
  "陕县": {
   "n": {
@@ -82,6 +96,9 @@
  "郿县": {
   "n": {
    "郿县": "Mei County"
+  },
+  "jn": {
+   "扶风国": "Fufeng Kingdom"
   },
   "mod": "east of Mei County, Shaanxi",
   "note": "Dong Zhuo built Mei Fort, called the \"Fort of Ten Thousand Years\", with grain enough for thirty years; it was confiscated after his death in 192."
@@ -103,12 +120,19 @@
   "n": {
    "临晋": "Linjin"
   },
+  "jn": {
+   "左冯翊": "Zuo Pingyi",
+   "冯翊郡": "Pingyi Commandery"
+  },
   "mod": "southwest of Chaoyi, Dali, Shaanxi",
   "note": "West bank of Pujin Ford. In 211 Cao Cao's army crossed the Yellow River westward at Puban Ford to get behind Ma Chao and Han Sui."
  },
  "夏阳": {
   "n": {
    "夏阳": "Xiayang"
+  },
+  "jn": {
+   "上郡": "Shang Commandery"
   },
   "mod": "Zhichuan, Hancheng, Shaanxi"
  },
@@ -123,12 +147,18 @@
   "n": {
    "平阳": "Pingyang"
   },
+  "jn": {
+   "平阳郡": "Pingyang Commandery"
+  },
   "mod": "southwest of Linfen, Shanxi",
   "note": "Yufuluo's band of Southern Xiongnu was once based here; Wei split Pingyang Commandery off from Hedong."
  },
  "野王": {
   "n": {
    "野王": "Yewang"
+  },
+  "jn": {
+   "河内郡": "Henei Commandery"
   },
   "mod": "Qinyang, Henan"
  },
@@ -143,11 +173,17 @@
   "n": {
    "朝歌": "Zhaoge"
   },
+  "jn": {
+   "朝歌郡": "Zhaoge Commandery"
+  },
   "mod": "Qi County, Henan"
  },
  "荥阳": {
   "n": {
    "荥阳": "Xingyang"
+  },
+  "jn": {
+   "荥阳郡": "Xingyang Commandery"
   },
   "mod": "northeast of Xingyang, Henan (Guxing Town)",
   "note": "Site of the Ao Granary and the Honggou Canal. In 190 Cao Cao, pursuing Dong Zhuo, was defeated on the Bian River at Xingyang."
@@ -166,41 +202,47 @@
    "颍川郡": "Yingchuan Commandery"
   },
   "mod": "Yuzhou, Henan",
-  "note": "Seat at Yangzhai. A gathering place of famous scholars in the late Han: Xun Yu, Xun You, Guo Jia, Zhong Yao and Chen Qun were all from Yingchuan."
+  "note": "Yingchuan was a gathering place of famous scholars in the late Han: Xun Yu, Xun You, Guo Jia, Zhong Yao and Chen Qun were all from there."
  },
  "汝南郡": {
   "n": {
    "平舆": "Pingyu"
   },
   "jn": {
-   "汝南郡": "Runan Commandery"
+   "汝南郡": "Runan Commandery",
+   "汝南国": "Runan Kingdom"
   },
   "mod": "north of Pingyu, Henan (Gucheng Village, Sheqiao Town)",
-  "note": "A large commandery, second only to Nanyang in population; ancestral home of the Yuan family (Yuan Shao and Yuan Shu were from Ruyang in Runan)."
+  "note": "Runan was a large commandery, second only to Nanyang in population, and the ancestral home of the Yuan family (Yuan Shao and Yuan Shu were from Ruyang in Runan)."
  },
  "梁国": {
   "n": {
    "睢阳": "Suiyang"
   },
   "jn": {
-   "梁国": "Liang Kingdom"
+   "梁国": "Liang Kingdom",
+   "梁郡": "Liang Commandery"
   },
-  "mod": "south of Suiyang District, Shangqiu, Henan",
-  "note": "Seat at Suiyang."
+  "mod": "south of Suiyang District, Shangqiu, Henan"
  },
  "沛国": {
   "n": {
-   "沛国": "Pei Kingdom"
+   "相县": "Xiang County"
+  },
+  "jn": {
+   "沛国": "Pei Kingdom",
+   "沛郡": "Pei Commandery"
   },
   "mod": "northwest of Huaibei, Anhui",
-  "note": "Seat at Xiang County. Cao Cao and Hua Tuo were from Qiao in Pei Kingdom."
+  "note": "Cao Cao and Hua Tuo were from Qiao in Pei Kingdom."
  },
  "陈国": {
   "n": {
-   "陈": "Chen"
+   "陈县": "Chen County"
   },
   "jn": {
-   "陈国": "Chen Kingdom"
+   "陈国": "Chen Kingdom",
+   "陈郡": "Chen Commandery"
   },
   "mod": "Huaiyang District, Zhoukou, Henan",
   "note": "Liu Chong, King of Chen, protected his kingdom with strong crossbows, until Yuan Shu had him killed in 197."
@@ -210,7 +252,8 @@
    "鲁": "Lu"
   },
   "jn": {
-   "鲁国": "Lu Kingdom"
+   "鲁国": "Lu Kingdom",
+   "鲁郡": "Lu Commandery"
   },
   "mod": "Qufu, Shandong",
   "note": "Home of Confucius; Kong Rong was his twentieth-generation descendant."
@@ -220,6 +263,9 @@
    "许": "Xu",
    "许县": "Xu County",
    "许昌": "Xuchang"
+  },
+  "jn": {
+   "颍川郡": "Yingchuan Commandery"
   },
   "mod": "Zhangpan Town, Jian'an District, Xuchang, Henan (site of the Han–Wei capital at Xu)",
   "note": "In 196 Cao Cao brought Emperor Xian here to make Xu his capital, \"serving the Son of Heaven to command those who do not submit\", and set up military farms around Xu. Cao Pi renamed it Xuchang, one of the Five Capitals of Wei."
@@ -234,17 +280,27 @@
   "n": {
    "襄城": "Xiangcheng"
   },
+  "jn": {
+   "襄城郡": "Xiangcheng Commandery"
+  },
   "mod": "Xiangcheng, Henan"
  },
  "汝阴": {
   "n": {
    "汝阴": "Ruyin"
   },
+  "jn": {
+   "汝阴国": "Ruyin Kingdom",
+   "汝阴郡": "Ruyin Commandery"
+  },
   "mod": "Fuyang, Anhui"
  },
  "弋阳": {
   "n": {
    "弋阳": "Yiyang"
+  },
+  "jn": {
+   "弋阳郡": "Yiyang Commandery"
   },
   "mod": "west of Huangchuan, Henan",
   "note": "Wei set up Yiyang Commandery here, facing Wu's Qichun across the Dabie Mountains."
@@ -260,12 +316,21 @@
   "n": {
    "谯": "Qiao"
   },
+  "jn": {
+   "谯郡": "Qiao Commandery",
+   "谯国": "Qiao Kingdom"
+  },
   "mod": "Bozhou, Anhui",
   "note": "Home town of Cao Cao and one of the Five Capitals of Wei. On his southern campaigns after taking the throne Cao Pi often stayed here."
  },
  "小沛": {
   "n": {
-   "小沛": "Xiaopei"
+   "小沛": "Xiaopei",
+   "沛县（小沛）": "Pei County (Xiaopei)",
+   "沛县": "Pei County"
+  },
+  "jn": {
+   "沛国": "Pei Kingdom"
   },
   "mod": "Pei County, Jiangsu",
   "note": "That is, Pei County. Liu Bei was based here twice; in 196 Lü Bu mediated between Liu Bei and Yuan Shu here by \"shooting an arrow at the halberd by the camp gate\"."
@@ -278,64 +343,84 @@
    "魏郡": "Wei Commandery"
   },
   "mod": "southwest of Linzhang, Hebei (Ye city site)",
-  "note": "Seat at Ye. Base of Yuan Shao and then Cao Cao; Cao Cao built the three terraces of the Bronze Sparrow, the Golden Tiger and the Ice Well. It became the capital of the state of Wei in 213 and later one of the Five Capitals of Wei."
+  "note": "Base of Yuan Shao and then Cao Cao; Cao Cao built the three terraces of the Bronze Sparrow, the Golden Tiger and the Ice Well. It became the capital of the state of Wei in 213 and later one of the Five Capitals of Wei."
  },
  "巨鹿郡": {
   "n": {
-   "巨鹿郡": "Julu Commandery"
+   "廮陶": "Yingtao"
+  },
+  "jn": {
+   "巨鹿郡": "Julu Commandery",
+   "巨鹿国": "Julu Kingdom"
   },
   "mod": "southwest of Ningjin, Hebei",
-  "note": "Seat at Yingtao. Zhang Jue and his brothers rose in Julu, where the Way of Great Peace began."
+  "note": "Zhang Jue and his brothers rose in Julu, where the Way of Great Peace began."
  },
  "常山国": {
   "n": {
-   "常山国": "Changshan Kingdom"
+   "元氏": "Yuanshi"
+  },
+  "jn": {
+   "常山国": "Changshan Kingdom",
+   "常山郡": "Changshan Commandery"
   },
   "mod": "northwest of Yuanshi, Hebei"
  },
  "中山国": {
   "n": {
+   "卢奴": "Lunu"
+  },
+  "jn": {
    "中山郡": "Zhongshan Commandery",
    "中山国": "Zhongshan Kingdom"
   },
-  "mod": "Dingzhou, Hebei",
-  "note": "Seat at Lunu."
+  "mod": "Dingzhou, Hebei"
  },
  "安平国": {
   "n": {
    "信都": "Xindu"
   },
   "jn": {
+   "安平郡": "Anping Commandery",
    "安平国": "Anping Kingdom"
   },
-  "mod": "Jizhou District, Hengshui, Hebei",
-  "note": "Seat at Xindu."
+  "mod": "Jizhou District, Hengshui, Hebei"
  },
  "河间国": {
   "n": {
-   "河间国": "Hejian Kingdom"
+   "乐成陵": "Lechengling",
+   "乐成": "Lecheng"
   },
-  "mod": "southeast of Xian County, Hebei",
-  "note": "Seat at Lecheng."
+  "jn": {
+   "河间国": "Hejian Kingdom",
+   "河间郡": "Hejian Commandery"
+  },
+  "mod": "southeast of Xian County, Hebei"
  },
  "清河国": {
   "n": {
+   "甘陵": "Ganling",
+   "清河": "Qinghe"
+  },
+  "jn": {
    "甘陵国": "Ganling Kingdom",
    "甘陵郡": "Ganling Commandery",
    "清河国": "Qinghe Kingdom",
    "清河郡": "Qinghe Commandery"
   },
   "mod": "northeast of Linqing, Shandong",
-  "note": "Seat at Ganling. Originally Qinghe Kingdom; renamed Ganling in 148, and called Qinghe again under Wei."
+  "note": "Qinghe Kingdom was renamed Ganling Kingdom in 148, and called Qinghe again under Wei."
  },
  "博陵郡": {
   "n": {
-   "博陵郡": "Boling Commandery",
-   "博陵国": "Boling Kingdom",
    "博陵": "Boling"
   },
+  "jn": {
+   "博陵郡": "Boling Commandery",
+   "博陵国": "Boling Kingdom"
+  },
   "mod": "southwest of Li County, Hebei",
-  "note": "Seat at Boling. Split off from Zhongshan Kingdom in 158, merged into Anping (seat at Xindu) at the end of Han, and re-established early in Jin with its seat at Anping County."
+  "note": "Boling Commandery was split off from Zhongshan Kingdom in 158, merged into Anping (seat at Xindu) at the end of Han, and re-established early in Jin with its seat at Anping County."
  },
  "赵国": {
   "n": {
@@ -351,10 +436,11 @@
    "南皮": "Nanpi"
   },
   "jn": {
-   "勃海郡": "Bohai Commandery"
+   "勃海郡": "Bohai Commandery",
+   "勃海国": "Bohai Kingdom"
   },
   "mod": "northeast of Nanpi, Hebei",
-  "note": "Seat at Nanpi. Yuan Shao began his rise as Administrator of Bohai; in 205 Cao Cao beheaded Yuan Tan at Nanpi."
+  "note": "Yuan Shao began his rise as Administrator of Bohai; in 205 Cao Cao beheaded Yuan Tan at Nanpi."
  },
  "黎阳": {
   "n": {
@@ -380,12 +466,16 @@
   "n": {
    "真定": "Zhending"
   },
+  "jn": {
+   "常山郡": "Changshan Commandery"
+  },
   "mod": "south of Zhengding, Hebei",
   "note": "Home town of Zhao Yun."
  },
  "易京": {
   "n": {
-   "易京": "Yijing"
+   "易京": "Yijing",
+   "易县": "Yi County"
   },
   "mod": "northwest of Xiong County, Hebei",
   "note": "Gongsun Zan built this stronghold on the Yi River to defend himself, with towers ten zhang high and three million hu of stored grain; in 199 Yuan Shao tunnelled in and took it."
@@ -395,7 +485,8 @@
    "陈留": "Chenliu"
   },
   "jn": {
-   "陈留郡": "Chenliu Commandery"
+   "陈留郡": "Chenliu Commandery",
+   "陈留国": "Chenliu Kingdom"
   },
   "mod": "Chenliu Town, Xiangfu District, Kaifeng, Henan",
   "note": "Zhang Miao was Administrator of Chenliu; in 189 Cao Cao spent his family fortune to raise troops at Jiwu in Chenliu."
@@ -405,61 +496,80 @@
    "濮阳": "Puyang"
   },
   "jn": {
-   "东郡": "Dong Commandery"
+   "东郡": "Dong Commandery",
+   "濮阳国": "Puyang Kingdom"
   },
   "mod": "south of Puyang, Henan",
-  "note": "Seat at Puyang. Cao Cao became Administrator of Dong Commandery in 191, governing from Dongwuyang; Lü Bu held Puyang in 194."
+  "note": "Cao Cao became Administrator of Dong Commandery in 191, governing from Dongwuyang; Lü Bu held Puyang in 194."
  },
  "东平国": {
   "n": {
-   "东平国": "Dongping Kingdom"
+   "无盐": "Wuyan"
   },
-  "mod": "southeast of Dongping, Shandong",
-  "note": "Seat at Wuyan."
+  "jn": {
+   "东平国": "Dongping Kingdom",
+   "东平郡": "Dongping Commandery"
+  },
+  "mod": "southeast of Dongping, Shandong"
  },
  "任城国": {
   "n": {
-   "任城国": "Rencheng Kingdom"
+   "任城": "Rencheng"
+  },
+  "jn": {
+   "任城国": "Rencheng Kingdom",
+   "任城郡": "Rencheng Commandery"
   },
   "mod": "Luqiao Town, Weishan, Shandong (Rencheng city site)"
  },
  "泰山郡": {
   "n": {
+   "奉高": "Fenggao"
+  },
+  "jn": {
    "泰山郡": "Taishan Commandery"
   },
-  "mod": "east of Tai'an, Shandong",
-  "note": "Seat at Fenggao."
+  "mod": "east of Tai'an, Shandong"
  },
  "济北国": {
   "n": {
-   "济北国": "Jibei Kingdom"
+   "卢县": "Lu County"
+  },
+  "jn": {
+   "济北国": "Jibei Kingdom",
+   "济北郡": "Jibei Commandery"
   },
   "mod": "southwest of Changqing District, Jinan, Shandong",
-  "note": "Seat at Lu County. Bao Xin, Chancellor of Jibei, was the first to back Cao Cao."
+  "note": "Bao Xin, Chancellor of Jibei, was the first to back Cao Cao."
  },
  "山阳郡": {
   "n": {
    "昌邑": "Changyi"
   },
   "jn": {
-   "山阳郡": "Shanyang Commandery"
+   "山阳郡": "Shanyang Commandery",
+   "山阳国": "Shanyang Kingdom",
+   "高平国": "Gaoping Kingdom"
   },
   "mod": "southeast of Juye, Shandong",
-  "note": "Seat at Changyi, also the seat of the Inspector of Yan Province."
+  "note": "Seat of the Inspector of Yan Province."
  },
  "济阴郡": {
   "n": {
    "定陶": "Dingtao"
   },
   "jn": {
-   "济阴郡": "Jiyin Commandery"
+   "济阴郡": "Jiyin Commandery",
+   "济阴国": "Jiyin Kingdom"
   },
-  "mod": "northwest of Dingtao District, Heze, Shandong",
-  "note": "Seat at Dingtao."
+  "mod": "northwest of Dingtao District, Heze, Shandong"
  },
  "东武阳": {
   "n": {
    "东武阳": "Dongwuyang"
+  },
+  "jn": {
+   "东郡": "Dong Commandery"
   },
   "mod": "Chaocheng area, Shen County, Shandong",
   "note": "Cao Cao governed from here as Administrator of Dong Commandery in 191."
@@ -500,28 +610,34 @@
    "东海郡": "Donghai Commandery"
   },
   "mod": "north of Tancheng, Shandong",
-  "note": "Seat at Tan, the seat of Xu Province under Tao Qian."
+  "note": "The seat of Xu Province under Tao Qian."
  },
  "琅邪国": {
   "n": {
-   "琅邪国": "Langya Kingdom"
+   "开阳": "Kaiyang"
+  },
+  "jn": {
+   "琅邪国": "Langya Kingdom",
+   "琅邪郡": "Langya Commandery"
   },
   "mod": "north of Linyi, Shandong",
-  "note": "Seat at Kaiyang. Zhuge Liang was from Yangdu in Langya; Zang Ba held the Langya and Donghai area."
+  "note": "Zhuge Liang was from Yangdu in Langya; Zang Ba held the Langya and Donghai area."
  },
  "彭城国": {
   "n": {
    "彭城": "Pengcheng"
   },
   "jn": {
-   "彭城国": "Pengcheng Kingdom"
+   "彭城国": "Pengcheng Kingdom",
+   "彭城郡": "Pengcheng Commandery"
   },
   "mod": "Xuzhou, Jiangsu",
   "note": "In 193 Cao Cao attacked Tao Qian and took Pengcheng, and \"the Si River ceased to flow\"."
  },
  "广陵郡": {
   "n": {
-   "广陵": "Guangling"
+   "广陵": "Guangling",
+   "广陵故城": "Old city of Guangling"
   },
   "jn": {
    "广陵郡": "Guangling Commandery"
@@ -534,7 +650,8 @@
    "下邳": "Xiapi"
   },
   "jn": {
-   "下邳国": "Xiapi Kingdom"
+   "下邳国": "Xiapi Kingdom",
+   "下邳郡": "Xiapi Commandery"
   },
   "mod": "northwest of Suining, Jiangsu (Gupi Town)",
   "note": "Seat of Xu Province in the late Han. Lü Bu seized it in 196; in 198 Cao Cao flooded the city with the Yi and Si rivers and captured Lü Bu at the White Gate Tower."
@@ -549,6 +666,9 @@
   "n": {
    "盱眙": "Xuyi"
   },
+  "jn": {
+   "临淮郡": "Linhuai Commandery"
+  },
   "mod": "northeast of Xuyi, Jiangsu",
   "note": "In 196 Liu Bei faced Yuan Shu at Xuyi and Huaiyin."
  },
@@ -556,15 +676,23 @@
   "n": {
    "莒": "Ju"
   },
+  "jn": {
+   "城阳郡": "Chengyang Commandery",
+   "城阳国": "Chengyang Kingdom"
+  },
   "mod": "Ju County, Shandong",
-  "note": "Wei set up Chengyang Commandery here."
+  "note": "In 198 Cao Cao divided Langya, Donghai and Beihai to create three commanderies; one of them, Chengyang, had its seat at Ju."
  },
  "济南国": {
   "n": {
-   "济南国": "Jinan Kingdom"
+   "东平陵": "Dongpingling"
+  },
+  "jn": {
+   "济南国": "Jinan Kingdom",
+   "济南郡": "Jinan Commandery"
   },
   "mod": "west of Zhangqiu District, Jinan, Shandong",
-  "note": "Seat at Dongpingling. Cao Cao was once Chancellor of Jinan, where he banned improper cults."
+  "note": "Cao Cao was once Chancellor of Jinan, where he banned improper cults."
  },
  "平原郡": {
   "n": {
@@ -579,39 +707,53 @@
  },
  "乐安国": {
   "n": {
+   "临济": "Linji"
+  },
+  "jn": {
    "乐安郡": "Le'an Commandery",
    "乐安国": "Le'an Kingdom"
   },
   "mod": "southeast of Gaoqing, Shandong",
-  "note": "Seat at Linji; Wei moved it to Gaoyuan (Yuancheng, northeast of Zouping, Shandong)."
+  "note": "Early in Jin the seat of Le'an moved to Gaoyuan (Yuancheng, northeast of Zouping, Shandong)."
  },
  "北海国": {
   "n": {
-   "北海国": "Beihai Kingdom"
+   "剧县": "Ju County"
+  },
+  "jn": {
+   "北海国": "Beihai Kingdom",
+   "北海郡": "Beihai Commandery"
   },
   "mod": "southeast of Shouguang, Shandong",
-  "note": "Seat at Ju County. Kong Rong was Chancellor of Beihai for six years until Yuan Tan defeated him in 196."
+  "note": "Kong Rong was Chancellor of Beihai for six years until Yuan Tan defeated him in 196."
  },
  "东莱郡": {
   "n": {
+   "黄县": "Huang County"
+  },
+  "jn": {
    "东莱郡": "Donglai Commandery"
   },
   "mod": "east of Longkou, Shandong",
-  "note": "Seat at Huang County; Wei moved it to Ye County (Laizhou, Shandong). Taishi Ci was from Huang in Donglai."
+  "note": "In 283, under Jin, the seat of Donglai Commandery moved to Ye County (Laizhou, Shandong). Taishi Ci was from Huang in Donglai."
  },
  "齐国": {
   "n": {
    "临淄": "Linzi"
   },
   "jn": {
-   "齐国": "Qi Kingdom"
+   "齐国": "Qi Kingdom",
+   "齐郡": "Qi Commandery"
   },
   "mod": "Linzi District, Zibo, Shandong",
-  "note": "Seat at Linzi, also the seat of the Inspector of Qing Province."
+  "note": "Seat of the Inspector of Qing Province."
  },
  "不其": {
   "n": {
    "不其": "Fuji"
+  },
+  "jn": {
+   "长广郡": "Changguang Commandery"
   },
   "mod": "Chengyang District, Qingdao, Shandong",
   "note": "Zheng Xuan once took refuge here from the turmoil and taught on the mountain at Fuji."
@@ -621,10 +763,11 @@
    "宛": "Wan"
   },
   "jn": {
-   "南阳郡": "Nanyang Commandery"
+   "南阳郡": "Nanyang Commandery",
+   "南阳国": "Nanyang Kingdom"
   },
   "mod": "Nanyang, Henan",
-  "note": "Seat at Wan. The most populous commandery of the Eastern Han and home of Emperor Guangwu, known as the \"Southern Capital\". Yuan Shu held it from 190 to 193, and Zhang Xiu held Wan and Rang from 196 to 199."
+  "note": "Nanyang was the most populous commandery of the Eastern Han and the home of Emperor Guangwu, known as the \"Southern Capital\". Yuan Shu held it from 190 to 193, and Zhang Xiu held Wan and Rang from 196 to 199."
  },
  "南郡": {
   "n": {
@@ -634,35 +777,45 @@
    "南郡": "Nan Commandery"
   },
   "mod": "Jingzhou District, Jingzhou, Hubei",
-  "note": "Seat at Jiangling. The key stronghold of the middle Yangtze: Zhou Yu took it after Red Cliffs, it was later lent to Liu Bei and held by Guan Yu, and in 219 Lü Meng seized it by crossing the river \"in white\"."
+  "note": "The key stronghold of the middle Yangtze: Zhou Yu took it after Red Cliffs, it was later lent to Liu Bei and held by Guan Yu, and in 219 Lü Meng seized it by crossing the river \"in white\"."
  },
  "江夏郡": {
   "n": {
+   "西陵": "Xiling"
+  },
+  "jn": {
    "江夏郡": "Jiangxia Commandery"
   },
   "mod": "west of Xinzhou District, Wuhan, Hubei",
-  "note": "Seat at Xiling. Huang Zu held Jiangxia, and Sun Quan only broke him on his third campaign (208); after Red Cliffs Wei and Wu held its northern and southern parts."
+  "note": "Huang Zu held Jiangxia, and Sun Quan only broke him on his third campaign (208); after Red Cliffs Wei and Wu held its northern and southern parts."
  },
  "零陵郡": {
   "n": {
+   "泉陵": "Quanling"
+  },
+  "jn": {
    "零陵郡": "Lingling Commandery"
   },
-  "mod": "Yongzhou, Hunan",
-  "note": "Seat at Quanling."
+  "mod": "Yongzhou, Hunan"
  },
  "桂阳郡": {
   "n": {
+   "郴县": "Chen County"
+  },
+  "jn": {
    "桂阳郡": "Guiyang Commandery"
   },
-  "mod": "Chenzhou, Hunan",
-  "note": "Seat at Chen."
+  "mod": "Chenzhou, Hunan"
  },
  "武陵郡": {
   "n": {
+   "临沅": "Linyuan"
+  },
+  "jn": {
    "武陵郡": "Wuling Commandery"
   },
   "mod": "Changde, Hunan",
-  "note": "Seat at Linyuan. Home of the Wuxi tribes."
+  "note": "Wuling Commandery was the home of the Wuxi tribes."
  },
  "长沙郡": {
   "n": {
@@ -672,11 +825,14 @@
    "长沙郡": "Changsha Commandery"
   },
   "mod": "Changsha, Hunan",
-  "note": "Seat at Linxiang. Sun Jian raised his troops as Administrator of Changsha; Zhang Zhongjing is said to have been Administrator of Changsha too."
+  "note": "Sun Jian raised his troops as Administrator of Changsha; Zhang Zhongjing is said to have been Administrator of Changsha too."
  },
  "襄阳": {
   "n": {
    "襄阳": "Xiangyang"
+  },
+  "jn": {
+   "襄阳郡": "Xiangyang Commandery"
   },
   "mod": "Xiangcheng District, Xiangyang, Hubei",
   "note": "Liu Biao moved the seat of Jing Province here; he treated scholars with courtesy, and many from the north came to join him. It faces Fancheng across the Han River, and after 208 was Cao Wei's key southern stronghold."
@@ -685,12 +841,15 @@
   "n": {
    "新野": "Xinye"
   },
+  "jn": {
+   "义阳国": "Yiyang Kingdom"
+  },
   "mod": "Xinye, Henan",
   "note": "Liu Bei was based at Xinye while serving Liu Biao (201–208)."
  },
  "穰": {
   "n": {
-   "穰": "Rang"
+   "穰县": "Rang County"
   },
   "mod": "Dengzhou, Henan",
   "note": "Zhang Xiu was based at Rang; Cao Cao besieged it in 198."
@@ -706,12 +865,19 @@
   "n": {
    "南乡": "Nanxiang"
   },
+  "jn": {
+   "南乡郡": "Nanxiang Commandery"
+  },
   "mod": "southwest of Xichuan, Henan",
-  "note": "Wei set up Nanxiang Commandery here."
+  "note": "In 208 Cao Cao made the western part of Nanyang Commandery into Nanxiang Commandery."
  },
  "上庸": {
   "n": {
    "上庸": "Shangyong"
+  },
+  "jn": {
+   "上庸郡": "Shangyong Commandery",
+   "新城郡": "Xincheng Commandery"
   },
   "mod": "southwest of Zhushan, Hubei",
   "note": "The brothers Shen Dan and Shen Yi held Shangyong and Xicheng, which together with Fangling were called the \"Three Eastern Commanderies\"."
@@ -720,12 +886,20 @@
   "n": {
    "房陵": "Fangling"
   },
+  "jn": {
+   "房陵郡": "Fangling Commandery",
+   "新城郡": "Xincheng Commandery"
+  },
   "mod": "Fang County, Hubei",
   "note": "Wei combined the Three Eastern Commanderies into Xincheng Commandery with Meng Da as Administrator; when Meng Da plotted rebellion in 227, Sima Yi reached Shangyong in eight days and beheaded him."
  },
  "西城": {
   "n": {
    "西城": "Xicheng"
+  },
+  "jn": {
+   "西城郡": "Xicheng Commandery",
+   "魏兴郡": "Weixing Commandery"
   },
   "mod": "Ankang, Shaanxi",
   "note": "Wei turned Xicheng into Weixing Commandery."
@@ -734,6 +908,10 @@
   "n": {
    "夷陵": "Yiling",
    "西陵": "Xiling"
+  },
+  "jn": {
+   "临江郡": "Linjiang Commandery",
+   "宜都郡": "Yidu Commandery"
   },
   "mod": "Yichang, Hubei",
   "note": "The eastern mouth of the Three Gorges. Wu renamed it Xiling, and Lu Xun and then Lu Kang held it; in 272 Bu Chan surrendered the city to Jin."
@@ -747,7 +925,10 @@
  "公安": {
   "n": {
    "公安": "Gong'an",
-   "油江口": "Youjiangkou"
+   "江安": "Jiang'an"
+  },
+  "jn": {
+   "南郡": "Nan Commandery"
   },
   "mod": "northwest of Gong'an, Hubei",
   "note": "Originally called Youjiangkou; in 209 Liu Bei, as Governor of Jing Province, set up his camp here and renamed it Gong'an. In 219 Sun Quan moved in and made it his base."
@@ -764,12 +945,19 @@
    "武昌": "Wuchang",
    "鄂县": "E County"
   },
+  "jn": {
+   "武昌郡": "Wuchang Commandery"
+  },
   "mod": "Ezhou, Hubei",
   "note": "Originally E County. In 221 Sun Quan moved here from Gong'an and renamed it Wuchang; it was the Wu capital until 229, and Sun Hao briefly moved the capital here again in 265."
  },
  "石阳": {
   "n": {
-   "石阳": "Shiyang"
+   "石阳": "Shiyang",
+   "曲陵": "Quling"
+  },
+  "jn": {
+   "江夏郡": "Jiangxia Commandery"
   },
   "mod": "west of Huangpi District, Wuhan, Hubei",
   "note": "Seat of the Wei commandery of Jiangxia, held for decades by Wen Pin."
@@ -778,11 +966,15 @@
   "n": {
    "安陆": "Anlu"
   },
+  "jn": {
+   "江夏郡": "Jiangxia Commandery"
+  },
   "mod": "Yunmeng, Hubei (Chuwang City site)"
  },
  "巴丘": {
   "n": {
-   "巴丘": "Baqiu"
+   "巴丘": "Baqiu",
+   "巴陵": "Baling"
   },
   "mod": "Yueyang, Hunan",
   "note": "Zhou Yu died at Baqiu in 210; Lu Su was once based here."
@@ -790,6 +982,9 @@
  "陆口": {
   "n": {
    "陆口": "Lukou"
+  },
+  "jn": {
+   "汉昌郡": "Hanchang Commandery"
   },
   "mod": "southwest of Jiayu, Hubei",
   "note": "Where the Lu River enters the Yangtze. Lu Su and then Lü Meng were based at Lukou, facing Guan Yu."
@@ -806,11 +1001,10 @@
    "阴陵": "Yinling"
   },
   "jn": {
-   "九江郡": "Jiujiang Commandery",
-   "淮南郡": "Huainan Commandery"
+   "九江郡": "Jiujiang Commandery"
   },
   "mod": "northwest of Dingyuan, Anhui",
-  "note": "Under the Eastern Han its seat was at Yinling; in the late Han the seats of the Inspector of Yang Province and of the commandery moved to Shouchun. Wei renamed it Huainan Commandery."
+  "note": "Seat of Jiujiang Commandery under the Eastern Han. In the late Han the Inspector of Yang Province was based at Shouchun; Wei renamed the commandery Huainan and moved its seat there as well."
  },
  "丹阳郡": {
   "n": {
@@ -820,7 +1014,7 @@
    "丹阳郡": "Danyang Commandery"
   },
   "mod": "Xuancheng, Anhui",
-  "note": "Seat at Wanling. Danyang troops were famed for their toughness; many Shanyue lived within it."
+  "note": "Danyang troops were famed for their toughness; many Shanyue lived in the commandery."
  },
  "庐江郡": {
   "n": {
@@ -830,7 +1024,7 @@
    "庐江郡": "Lujiang Commandery"
   },
   "mod": "southwest of Lujiang, Anhui",
-  "note": "Seat at Shu. Zhou Yu was from Shu in Lujiang. After Cao Cao moved the people in 213, \"the land west of the river was emptied, and south of Hefei only Wancheng remained\"; from then on Wu's Lujiang Commandery was governed from Wan and Wei's from around Lu'an, and Shu became abandoned land between the two states."
+  "note": "Zhou Yu was from Shu in Lujiang. After Cao Cao moved the people in 213, \"the land west of the river was emptied, and south of Hefei only Wancheng remained\"; from then on Wu's Lujiang Commandery was governed from Wan, and Wei's, later, from Lu'an, while Shu became abandoned land between the two states."
  },
  "会稽郡": {
   "n": {
@@ -840,17 +1034,17 @@
    "会稽郡": "Kuaiji Commandery"
   },
   "mod": "Shaoxing, Zhejiang",
-  "note": "Seat at Shanyin. Wang Lang was Administrator of Kuaiji until Sun Ce defeated him in 196."
+  "note": "Wang Lang was Administrator of Kuaiji until Sun Ce defeated him in 196."
  },
  "吴郡": {
   "n": {
-   "吴": "Wu"
+   "吴县": "Wu County"
   },
   "jn": {
    "吴郡": "Wu Commandery"
   },
   "mod": "Suzhou, Jiangsu",
-  "note": "Seat at Wu. Where the Sun family began; when Sun Quan succeeded in 200 he governed from Wu."
+  "note": "Where the Sun family began; when Sun Quan succeeded in 200 he governed from here."
  },
  "豫章郡": {
   "n": {
@@ -860,11 +1054,16 @@
    "豫章郡": "Yuzhang Commandery"
   },
   "mod": "Nanchang, Jiangxi",
-  "note": "Seat at Nanchang. Liu Yao fled to Yuzhang after his defeat; in 199 the Administrator Hua Xin surrendered the commandery to Sun Ce."
+  "note": "Liu Yao fled to Yuzhang after his defeat; in 199 the Administrator Hua Xin surrendered the commandery to Sun Ce."
  },
  "寿春": {
   "n": {
    "寿春": "Shouchun"
+  },
+  "jn": {
+   "淮南国": "Huainan Kingdom",
+   "淮南郡": "Huainan Commandery",
+   "楚国": "Chu Kingdom"
   },
   "mod": "Shou County, Anhui",
   "note": "Seat of the Inspector of Yang Province in the late Han. Yuan Shu proclaimed himself emperor here in 197; it was Cao Wei's key stronghold in Huainan, and the \"Three Rebellions in Huainan\" of Wang Ling, Guanqiu Jian and Zhuge Dan all began here."
@@ -894,6 +1093,9 @@
   "n": {
    "皖": "Wan"
   },
+  "jn": {
+   "庐江郡": "Lujiang Commandery"
+  },
   "mod": "Qianshan, Anhui",
   "note": "In 199 Sun Ce defeated Liu Xun and took Wan, and with it the two Qiao sisters; in 214 Lü Meng took it back from Cao Wei."
  },
@@ -901,27 +1103,36 @@
   "n": {
    "六安": "Lu'an"
   },
+  "jn": {
+   "庐江郡": "Lujiang Commandery"
+  },
   "mod": "Lu'an, Anhui",
-  "note": "It passed to Cao Cao after Liu Fu took Hefei in 200; after Wancheng fell to Wu in 214, the seat of Wei's Lujiang Commandery moved north to around here."
+  "note": "It passed to Cao Cao after Liu Fu took Hefei in 200. After Wancheng fell to Wu in 214, Wei's Lujiang Commandery in time had its seat here, and Wen Qin was stationed here as its Administrator."
  },
  "建业": {
   "n": {
    "建业": "Jianye",
    "秣陵": "Moling"
   },
+  "jn": {
+   "丹阳郡": "Danyang Commandery"
+  },
   "mod": "Nanjing, Jiangsu",
   "note": "Originally called Moling. In 211 Sun Quan moved his seat here from Jingkou, and the next year built Stone City and renamed the place Jianye; it was the Wu capital from 229."
  },
  "京口": {
   "n": {
-   "京口": "Jingkou"
+   "京口": "Jingkou",
+   "丹徒": "Dantu",
+   "京城（京口）": "Jingcheng (Jingkou)"
   },
   "mod": "Zhenjiang, Jiangsu",
-  "note": "Sun Quan's seat from 208 to 211, also called Jingcheng; Liu Bei came here to see Sun Quan and \"ask to be given command of Jing Province\"."
+  "note": "Sun Quan's seat from 209 to 211, also called Jingcheng; Liu Bei came here to see Sun Quan and \"ask to be given command of Jing Province\"."
  },
  "曲阿": {
   "n": {
-   "曲阿": "Qu'e"
+   "曲阿": "Qu'e",
+   "云阳": "Yunyang"
   },
   "mod": "Danyang, Jiangsu",
   "note": "Seat of Liu Yao, Inspector of Yang Province (194–195)."
@@ -936,6 +1147,9 @@
   "n": {
    "富春": "Fuchun"
   },
+  "jn": {
+   "东安郡": "Dong'an Commandery"
+  },
   "mod": "Fuyang District, Hangzhou, Zhejiang",
   "note": "Home town of Sun Jian, Sun Ce and Sun Quan."
  },
@@ -943,12 +1157,17 @@
   "n": {
    "章安": "Zhang'an"
   },
+  "jn": {
+   "临海郡": "Linhai Commandery"
+  },
   "mod": "Zhang'an Subdistrict, Jiaojiang District, Taizhou, Zhejiang",
   "note": "Wu split off the eastern part of Kuaiji as Linhai Commandery with its seat at Zhang'an (257). In 230 Sun Quan sent Wei Wen and Zhuge Zhi across the sea in search of Yizhou; they are said to have sailed from around here."
  },
  "东冶": {
   "n": {
-   "东冶": "Dongye"
+   "东冶": "Dongye",
+   "东侯官（东冶）": "Donghouguan (Dongye)",
+   "侯官（东冶）": "Houguan (Dongye)"
   },
   "mod": "Fuzhou, Fujian",
   "note": "Seat of the Chief Commandant of Southern Kuaiji; Wang Lang fled here after his defeat in 196."
@@ -956,6 +1175,9 @@
  "建安": {
   "n": {
    "建安": "Jian'an"
+  },
+  "jn": {
+   "建安郡": "Jian'an Commandery"
   },
   "mod": "Jian'ou, Fujian",
   "note": "Wu split off the southern part of Kuaiji as Jian'an Commandery (260)."
@@ -969,7 +1191,11 @@
  },
  "庐陵": {
   "n": {
-   "庐陵": "Luling"
+   "庐陵": "Luling",
+   "西昌": "Xichang"
+  },
+  "jn": {
+   "庐陵郡": "Luling Commandery"
   },
   "mod": "southwest of Ji'an, Jiangxi",
   "note": "Sun Ce split Luling Commandery off from Yuzhang."
@@ -979,30 +1205,33 @@
    "南郑": "Nanzheng"
   },
   "jn": {
-   "汉中郡": "Hanzhong Commandery"
+   "汉中郡": "Hanzhong Commandery",
+   "汉宁郡": "Hanning Commandery"
   },
   "mod": "Hanzhong, Shaanxi",
-  "note": "Seat at Nanzheng. Zhang Lu held it for thirty years through the Way of the Five Pecks of Rice; he surrendered to Cao Cao in 215, Liu Bei took it in 219, and from then on it was the base for Shu Han's northern campaigns."
+  "note": "Zhang Lu held Hanzhong for thirty years through the Way of the Five Pecks of Rice; he surrendered to Cao Cao in 215, Liu Bei took it in 219, and from then on it was the base for Shu Han's northern campaigns."
  },
  "巴郡": {
   "n": {
    "江州": "Jiangzhou"
   },
   "jn": {
-   "巴郡": "Ba Commandery"
+   "巴郡": "Ba Commandery",
+   "永宁郡": "Yongning Commandery"
   },
-  "mod": "Yuzhong District, Chongqing",
-  "note": "Seat at Jiangzhou."
+  "mod": "Yuzhong District, Chongqing"
  },
  "广汉郡": {
   "n": {
-   "雒": "Luo"
+   "雒县": "Luo County"
   },
   "jn": {
-   "广汉郡": "Guanghan Commandery"
+   "广汉郡": "Guanghan Commandery",
+   "新都郡": "Xindu Commandery",
+   "新都国": "Xindu Kingdom"
   },
   "mod": "north of Guanghan, Sichuan",
-  "note": "Seat at Luo. Liu Zhang's son Liu Xun held Luocheng for a year, and Pang Tong was killed by a stray arrow beneath its walls."
+  "note": "Liu Zhang's son Liu Xun held Luocheng for a year, and Pang Tong was killed by a stray arrow beneath its walls."
  },
  "蜀郡": {
   "n": {
@@ -1012,47 +1241,65 @@
    "蜀郡": "Shu Commandery"
   },
   "mod": "Chengdu, Sichuan",
-  "note": "Seat at Chengdu. Liu Yan and his son Liu Zhang held Shu for more than twenty years; it was the Shu Han capital from 221 to 263."
+  "note": "Liu Yan and his son Liu Zhang held Shu for more than twenty years; Chengdu was the Shu Han capital from 221 to 263."
  },
  "犍为郡": {
   "n": {
+   "武阳": "Wuyang"
+  },
+  "jn": {
    "犍为郡": "Qianwei Commandery"
   },
-  "mod": "east of Pengshan District, Meishan, Sichuan",
-  "note": "Seat at Wuyang."
+  "mod": "east of Pengshan District, Meishan, Sichuan"
  },
  "牂牁郡": {
   "n": {
+   "故且兰": "Gujulan",
+   "且兰": "Julan"
+  },
+  "jn": {
    "牂牁郡": "Zangke Commandery"
   },
   "mod": "Fuquan area, Guizhou (location disputed)",
-  "note": "Seat at Gujulan. In 223 the commandery's Assistant Zhu Bao joined Yong Kai's revolt."
+  "note": "In 223 Zhu Bao, Assistant of Zangke Commandery, joined Yong Kai's revolt."
  },
  "越巂郡": {
   "n": {
+   "邛都": "Qiongdu"
+  },
+  "jn": {
    "越巂郡": "Yuexi Commandery"
   },
   "mod": "southeast of Xichang, Sichuan",
-  "note": "Seat at Qiongdu. Gao Ding, king of the Yi, rebelled in 223; Zhuge Liang marched against him in person and beheaded him in 225."
+  "note": "Gao Ding, king of the Yi in Yuexi, rebelled in 223; Zhuge Liang marched against him in person and beheaded him in 225."
  },
  "益州郡": {
   "n": {
-   "益州郡": "Yizhou Commandery",
-   "建宁郡": "Jianning Commandery"
+   "滇池": "Dianchi"
+  },
+  "jn": {
+   "益州郡": "Yizhou Commandery"
   },
   "mod": "east of Jinning District, Kunming, Yunnan (Hebosuo site)",
-  "note": "Seat at Dianchi. In 223 Yong Kai, of a powerful local clan, killed the Administrator and went over to Wu; after pacifying it Zhuge Liang renamed it Jianning Commandery and moved the seat to Wei County."
+  "note": "In 223 Yong Kai, of a powerful local clan, killed the Administrator of Yizhou Commandery and went over to Wu; after putting down the revolt Zhuge Liang renamed the commandery Jianning and moved its seat to Wei County."
  },
  "永昌郡": {
   "n": {
+   "不韦": "Buwei"
+  },
+  "jn": {
    "永昌郡": "Yongchang Commandery"
   },
   "mod": "northeast of Baoshan, Yunnan",
-  "note": "Seat at Buwei. The Eastern Han created it from the lands of the Ailao kingdom, which had submitted; during Yong Kai's revolt the commandery officers Lü Kai and Wang Kang closed its borders and held out."
+  "note": "The Eastern Han created Yongchang Commandery from the lands of the Ailao kingdom, which had submitted; during Yong Kai's revolt the commandery officers Lü Kai and Wang Kang closed its borders and held out."
  },
  "阴平": {
   "n": {
    "阴平": "Yinping"
+  },
+  "jn": {
+   "广汉属国": "Guanghan Dependent State",
+   "阴平郡": "Yinping Commandery"
   },
   "mod": "northwest of Wen County, Gansu",
   "note": "Seat of the Chief Commandant of the Guanghan Dependent State at Yinping Dao under the Eastern Han; Yinping Commandery in the Three Kingdoms. In 263 Deng Ai crossed more than 700 li of uninhabited country from here to slip into Shu."
@@ -1061,6 +1308,10 @@
   "n": {
    "汉嘉": "Hanjia"
   },
+  "jn": {
+   "蜀郡属国": "Shu Dependent State",
+   "汉嘉郡": "Hanjia Commandery"
+  },
   "mod": "Lushan, Sichuan",
   "note": "Seat of the Chief Commandant of the Shu Dependent State under the Eastern Han; Shu Han made it Hanjia Commandery."
  },
@@ -1068,8 +1319,12 @@
   "n": {
    "朱提": "Zhushi"
   },
+  "jn": {
+   "犍为属国": "Qianwei Dependent State",
+   "朱提郡": "Zhushi Commandery"
+  },
   "mod": "Zhaotong, Yunnan",
-  "note": "Seat of the Chief Commandant of the Qianwei Dependent State under the Eastern Han; Shu Han made it Zhushi Commandery."
+  "note": "Seat of the Chief Commandant of the Qianwei Dependent State under the Eastern Han; Liu Bei made it Zhushi Commandery."
  },
  "涪": {
   "n": {
@@ -1089,19 +1344,26 @@
   "n": {
    "梓潼": "Zitong"
   },
+  "jn": {
+   "梓潼郡": "Zitong Commandery"
+  },
   "mod": "Zitong, Sichuan"
  },
  "葭萌": {
   "n": {
    "葭萌": "Jiameng",
-   "汉寿": "Hanshou"
+   "汉寿": "Hanshou",
+   "晋寿": "Jinshou"
   },
   "mod": "Zhaohua District, Guangyuan, Sichuan",
-  "note": "After entering Shu Liu Bei was based at Jiameng to hold off Zhang Lu to the north, and in 212 turned south from here to attack Liu Zhang; Shu Han renamed it Hanshou."
+  "note": "After entering Shu Liu Bei was based at Jiameng to hold off Zhang Lu to the north, and in 212 turned south from here to attack Liu Zhang; he renamed it Hanshou in 217."
  },
  "阆中": {
   "n": {
    "阆中": "Langzhong"
+  },
+  "jn": {
+   "巴西郡": "Baxi Commandery"
   },
   "mod": "Langzhong, Sichuan",
   "note": "Zhang Fei held Langzhong as Administrator of Baxi, and was killed here by his own officers in 221."
@@ -1118,6 +1380,10 @@
    "鱼复": "Yufu",
    "永安": "Yong'an"
   },
+  "jn": {
+   "固陵郡": "Guling Commandery",
+   "巴东郡": "Badong Commandery"
+  },
   "mod": "east of Fengjie, Chongqing (Baidi City)",
   "note": "Liu Bei fell back here after his defeat at Yiling and renamed it Yong'an; in 223, in the Yong'an Palace, he entrusted his heir to Zhuge Liang."
  },
@@ -1125,12 +1391,18 @@
   "n": {
    "味县": "Wei County"
   },
+  "jn": {
+   "建宁郡": "Jianning Commandery"
+  },
   "mod": "Qujing, Yunnan",
   "note": "Seat of Shu Han's Area Commander of Laixiang and of Jianning Commandery, with authority over the seven commanderies of Nanzhong."
  },
  "云南": {
   "n": {
    "云南": "Yunnan"
+  },
+  "jn": {
+   "云南郡": "Yunnan Commandery"
   },
   "mod": "southeast of Xiangyun, Yunnan",
   "note": "After his southern campaign Zhuge Liang split Yunnan Commandery off from Jianning and Yongchang."
@@ -1142,8 +1414,7 @@
   "jn": {
    "陇西郡": "Longxi Commandery"
   },
-  "mod": "Lintao, Gansu",
-  "note": "Seat at Didao."
+  "mod": "Lintao, Gansu"
  },
  "汉阳郡": {
   "n": {
@@ -1154,7 +1425,7 @@
    "天水郡": "Tianshui Commandery"
   },
   "mod": "east of Gangu, Gansu",
-  "note": "Seat at Ji, also the seat of the Inspector of Liang Province. In 213 Ma Chao besieged Ji for eight months and killed the Inspector Wei Kang; Jiang Wei was from Ji in Tianshui."
+  "note": "Seat of the Inspector of Liang Province at the end of Han. In 213 Ma Chao besieged Ji for eight months and killed the Inspector Wei Kang; Jiang Wei was from Ji in Tianshui."
  },
  "武都郡": {
   "n": {
@@ -1164,28 +1435,33 @@
    "武都郡": "Wudu Commandery"
   },
   "mod": "west of Cheng County, Gansu",
-  "note": "Seat at Xiabian. Home of the Di; in 229 Zhuge Liang sent Chen Shi to take Wudu and Yinping."
+  "note": "Wudu was the home of the Di; in 229 Zhuge Liang sent Chen Shi to take Wudu and Yinping."
  },
  "金城郡": {
   "n": {
+   "允吾": "Yanya"
+  },
+  "jn": {
    "金城郡": "Jincheng Commandery"
   },
   "mod": "northwest of Yongjing, Gansu",
-  "note": "Seat at Yanya. Han Sui was from Jincheng and held Liang Province for more than thirty years."
+  "note": "Han Sui was from Jincheng and held Liang Province for more than thirty years."
  },
  "安定郡": {
   "n": {
+   "临泾": "Linjing"
+  },
+  "jn": {
    "安定郡": "Anding Commandery"
   },
-  "mod": "southeast of Zhenyuan, Gansu",
-  "note": "Seat at Linjing."
+  "mod": "southeast of Zhenyuan, Gansu"
  },
  "北地郡": {
   "n": {
-   "北地郡": "Beidi Commandery"
+   "富平故城": "Old city of Fuping"
   },
   "mod": "southwest of Wuzhong, Ningxia",
-  "note": "Under the Eastern Han its seat was at Fuping; after the Qiang risings its commandery and counties were moved inland, and in the late Han and early Wei it was governed from within Pingyi, its original lands left to the Qiang and Hu."
+  "note": "Seat of Beidi Commandery under the Eastern Han. After the Qiang risings the commandery and its counties were moved inland; in the late Han and early Wei it was governed from within Pingyi, and its original lands were left to the Qiang and Hu."
  },
  "武威郡": {
   "n": {
@@ -1195,24 +1471,33 @@
    "武威郡": "Wuwei Commandery"
   },
   "mod": "Wuwei, Gansu",
-  "note": "Seat at Guzang, also the seat of the Wei Inspector of Liang Province."
+  "note": "Seat of the Wei Inspector of Liang Province."
  },
  "张掖郡": {
   "n": {
+   "觻得": "Lude",
+   "永平": "Yongping"
+  },
+  "jn": {
    "张掖郡": "Zhangye Commandery"
   },
-  "mod": "northwest of Zhangye, Gansu",
-  "note": "Seat at Lude."
+  "mod": "northwest of Zhangye, Gansu"
  },
  "酒泉郡": {
   "n": {
+   "禄福": "Lufu",
+   "福禄": "Fulu"
+  },
+  "jn": {
    "酒泉郡": "Jiuquan Commandery"
   },
-  "mod": "Jiuquan, Gansu",
-  "note": "Seat at Lufu."
+  "mod": "Jiuquan, Gansu"
  },
  "敦煌郡": {
   "n": {
+   "敦煌": "Dunhuang"
+  },
+  "jn": {
    "敦煌郡": "Dunhuang Commandery"
   },
   "mod": "west of Dunhuang, Gansu",
@@ -1220,20 +1505,30 @@
  },
  "张掖属国": {
   "n": {
-   "张掖属国": "Zhangye Dependent State"
+   "张掖属国": "Zhangye Dependent State",
+   "张掖属国故地": "former Zhangye Dependent State lands"
   },
   "mod": "area southeast of Zhangye, Gansu (location disputed)"
  },
  "居延属国": {
   "n": {
-   "居延属国": "Juyan Dependent State"
+   "居延": "Juyan"
+  },
+  "jn": {
+   "居延属国": "Juyan Dependent State",
+   "西海郡": "Xihai Commandery"
   },
   "mod": "southeast of Ejin Banner, Inner Mongolia",
-  "note": "Seat of the Chief Commandant of the Eastern Han Zhangye Juyan Dependent State, at Juyan."
+  "note": "Seat of the Chief Commandant of the Zhangye Juyan Dependent State under the Eastern Han."
  },
  "西平": {
   "n": {
-   "西平": "Xiping"
+   "西平": "Xiping",
+   "西平亭": "Xiping Post",
+   "西都": "Xidu"
+  },
+  "jn": {
+   "西平郡": "Xiping Commandery"
   },
   "mod": "Xining, Qinghai",
   "note": "Xiping Commandery was split off from Jincheng in the late Han."
@@ -1249,6 +1544,10 @@
   "n": {
    "襄武": "Xiangwu"
   },
+  "jn": {
+   "陇西郡": "Longxi Commandery",
+   "陇西国": "Longxi Kingdom"
+  },
   "mod": "Longxi, Gansu",
   "note": "Seat of the Wei commandery of Longxi."
  },
@@ -1256,84 +1555,113 @@
   "n": {
    "上邽": "Shanggui"
   },
+  "jn": {
+   "天水郡": "Tianshui Commandery"
+  },
   "mod": "Tianshui, Gansu",
   "note": "In 231 Zhuge Liang came out by Mount Qi and harvested the wheat at Shanggui."
  },
  "上党郡": {
   "n": {
+   "长子": "Zhangzi"
+  },
+  "jn": {
    "上党郡": "Shangdang Commandery"
   },
   "mod": "west of Zhangzi, Shanxi",
-  "note": "Seat at Zhangzi; in the late Han and under Wei it was at Huguan, and under Jin at Lu County (northeast of Lucheng, Shanxi)."
+  "note": "The seat of Shangdang Commandery was at Huguan in the late Han and under Wei, and at Lu County (northeast of Lucheng, Shanxi) under Jin."
  },
  "太原郡": {
   "n": {
    "晋阳": "Jinyang"
   },
   "jn": {
-   "太原郡": "Taiyuan Commandery"
+   "太原郡": "Taiyuan Commandery",
+   "太原国": "Taiyuan Kingdom"
   },
   "mod": "Jinyuan District, Taiyuan, Shanxi",
-  "note": "Seat at Jinyang, also the seat of the Inspector of Bing Province."
+  "note": "Seat of the Inspector of Bing Province."
  },
  "上郡": {
   "n": {
-   "上郡": "Shang Commandery"
+   "肤施": "Fushi",
+   "肤施故城": "Old city of Fushi"
   },
   "mod": "southeast of Yulin, Shaanxi",
-  "note": "Seat at Fushi."
+  "note": "The seat of Shang Commandery until 140, when it moved to Xiayang; from the last years of Emperor Ling the town stood empty."
  },
  "西河郡": {
   "n": {
+   "离石": "Lishi"
+  },
+  "jn": {
    "西河郡": "Xihe Commandery"
   },
   "mod": "Lishi District, Lüliang, Shanxi",
-  "note": "The Eastern Han moved its seat to Lishi in 140. The court of the Southern Xiongnu lay here."
+  "note": "In 140 the seat of Xihe Commandery moved to Lishi. The court of the Southern Xiongnu was first at Meiji in the same commandery, and later at Zuoguo City near Lishi."
  },
  "五原郡": {
   "n": {
+   "九原": "Jiuyuan",
+   "九原故城": "Old city of Jiuyuan"
+  },
+  "jn": {
    "五原郡": "Wuyuan Commandery"
   },
   "mod": "west of Baotou, Inner Mongolia",
-  "note": "Seat at Jiuyuan. Lü Bu was from Jiuyuan in Wuyuan."
+  "note": "Lü Bu was from Jiuyuan in Wuyuan."
  },
  "云中郡": {
   "n": {
+   "云中": "Yunzhong",
+   "云中故城": "Old city of Yunzhong"
+  },
+  "jn": {
    "云中郡": "Yunzhong Commandery"
   },
   "mod": "northeast of Togtoh, Inner Mongolia"
  },
  "定襄郡": {
   "n": {
+   "善无": "Shanwu",
+   "善无故城": "Old city of Shanwu"
+  },
+  "jn": {
    "定襄郡": "Dingxiang Commandery"
   },
-  "mod": "Youwei, Youyu, Shanxi",
-  "note": "Seat at Shanwu."
+  "mod": "Youwei, Youyu, Shanxi"
  },
  "雁门郡": {
   "n": {
+   "阴馆": "Yinguan",
+   "阴馆故城": "Old city of Yinguan"
+  },
+  "jn": {
    "雁门郡": "Yanmen Commandery"
   },
   "mod": "southeast of Shuocheng District, Shuozhou, Shanxi",
-  "note": "Seat at Yinguan; Wei moved it to Guangwu (southwest of Dai County, Shanxi). Zhang Liao was from Mayi in Yanmen."
+  "note": "Wei moved the seat of Yanmen Commandery to Guangwu (southwest of Dai County, Shanxi). Zhang Liao was from Mayi in Yanmen."
  },
  "朔方郡": {
   "n": {
-   "朔方郡": "Shuofang Commandery"
+   "临戎": "Linrong",
+   "临戎故城": "Old city of Linrong"
   },
   "mod": "north of Dengkou, Inner Mongolia",
-  "note": "Seat at Linrong."
+  "note": "The seat of Shuofang Commandery until 140, when it moved to Wuyuan; from the last years of Emperor Ling the town stood empty."
  },
  "美稷": {
   "n": {
-   "美稷": "Meiji"
+   "美稷": "Meiji",
+   "美稷故城": "Old city of Meiji"
   },
   "mod": "northwest of Jungar Banner, Inner Mongolia",
   "note": "Court of the Southern Xiongnu Chanyu. In 216 Cao Cao divided the Southern Xiongnu into five divisions settled across the commanderies of Bing Province."
  },
  "平城": {
   "n": {
-   "平城": "Pingcheng"
+   "平城": "Pingcheng",
+   "平城故城": "Old city of Pingcheng"
   },
   "mod": "Datong, Shanxi"
  },
@@ -1342,7 +1670,9 @@
    "涿": "Zhuo"
   },
   "jn": {
-   "涿郡": "Zhuo Commandery"
+   "涿郡": "Zhuo Commandery",
+   "范阳郡": "Fanyang Commandery",
+   "范阳国": "Fanyang Kingdom"
   },
   "mod": "Zhuozhou, Hebei",
   "note": "Home of Liu Bei and Zhang Fei."
@@ -1352,74 +1682,95 @@
    "蓟": "Ji"
   },
   "jn": {
-   "广阳郡": "Guangyang Commandery"
+   "广阳郡": "Guangyang Commandery",
+   "燕国": "Yan Kingdom"
   },
   "mod": "southwest Beijing",
-  "note": "Seat at Ji, also the seat of the Inspector (Governor) of You Province."
+  "note": "Seat of the Inspector (Governor) of You Province."
  },
  "代郡": {
   "n": {
+   "高柳": "Gaoliu",
+   "高柳故城": "Old city of Gaoliu"
+  },
+  "jn": {
    "代郡": "Dai Commandery"
   },
   "mod": "southwest of Yanggao, Shanxi",
-  "note": "Seat at Gaoliu; Wei moved it back to Dai (Daiwangcheng, northeast of Yu County, Hebei)."
+  "note": "Under Jin the seat of Dai Commandery was at Dai County (Daiwangcheng, northeast of Yu County, Hebei)."
  },
  "上谷郡": {
   "n": {
+   "沮阳": "Juyang"
+  },
+  "jn": {
    "上谷郡": "Shanggu Commandery"
   },
-  "mod": "southeast of Huailai, Hebei",
-  "note": "Seat at Juyang."
+  "mod": "southeast of Huailai, Hebei"
  },
  "渔阳郡": {
   "n": {
+   "渔阳": "Yuyang",
+   "渔阳故城": "Old city of Yuyang"
+  },
+  "jn": {
    "渔阳郡": "Yuyang Commandery"
   },
   "mod": "southwest of Miyun, Beijing"
  },
  "右北平郡": {
   "n": {
+   "土垠": "Tuyin"
+  },
+  "jn": {
    "右北平郡": "Youbeiping Commandery"
   },
-  "mod": "east of Fengrun District, Tangshan, Hebei",
-  "note": "Seat at Tuyin."
+  "mod": "east of Fengrun District, Tangshan, Hebei"
  },
  "辽西郡": {
   "n": {
+   "阳乐": "Yangle"
+  },
+  "jn": {
    "辽西郡": "Liaoxi Commandery"
   },
-  "mod": "west of Yi County, Liaoning (or in northeastern Hebei)",
-  "note": "Seat at Yangle."
+  "mod": "west of Yi County, Liaoning (or in northeastern Hebei)"
  },
  "辽东郡": {
   "n": {
    "襄平": "Xiangping"
   },
   "jn": {
-   "辽东郡": "Liaodong Commandery"
+   "辽东郡": "Liaodong Commandery",
+   "辽东国": "Liaodong Kingdom"
   },
   "mod": "Liaoyang, Liaoning",
-  "note": "Seat at Xiangping. Four rulers in three generations of the Gongsun family, Du, Kang, Gong and Yuan, held it for nearly fifty years; in 238 Sima Yi took the city and massacred its people."
+  "note": "Four rulers in three generations of the Gongsun family, Du, Kang, Gong and Yuan, held Liaodong for nearly fifty years; in 238 Sima Yi took the city and massacred its people."
  },
  "玄菟郡": {
   "n": {
+   "高句骊县": "Gaogouli County"
+  },
+  "jn": {
    "玄菟郡": "Xuantu Commandery"
   },
   "mod": "Fushun area, Liaoning"
  },
  "乐浪郡": {
   "n": {
+   "朝鲜县": "Chaoxian County"
+  },
+  "jn": {
    "乐浪郡": "Lelang Commandery"
   },
-  "mod": "south of Pyongyang, North Korea (Lelang earthen fortress)",
-  "note": "Seat at Chaoxian County."
+  "mod": "south of Pyongyang, North Korea (Lelang earthen fortress)"
  },
  "辽东属国": {
   "n": {
-   "辽东属国": "Liaodong Dependent State"
+   "无虑": "Wulü"
   },
-  "mod": "Beizhen area, Liaoning (location disputed)",
-  "note": "Seat at Changliao."
+  "mod": "Beizhen area, Liaoning",
+  "note": "The county town of Wulü, in the Liaodong Dependent State. The Chief Commandant was seated at Changliao (Yi County, Liaoning), which is not marked on the map."
  },
  "无终": {
   "n": {
@@ -1446,6 +1797,9 @@
   "n": {
    "带方": "Daifang"
   },
+  "jn": {
+   "带方郡": "Daifang Commandery"
+  },
   "mod": "Sariwon area, North Hwanghae, North Korea",
   "note": "Around 204 Gongsun Kang split off the southern part of Lelang as Daifang Commandery; in 239 Himiko, queen of Wa, sent envoys through here to Wei."
  },
@@ -1457,7 +1811,7 @@
    "南海郡": "Nanhai Commandery"
   },
   "mod": "Guangzhou, Guangdong",
-  "note": "Seat at Panyu. In 226 Wu split Guang Province off from Jiao Province, with its seat at Panyu."
+  "note": "In 226 Wu split Guang Province off from Jiao Province, with its seat at Panyu."
  },
  "苍梧郡": {
   "n": {
@@ -1467,18 +1821,25 @@
    "苍梧郡": "Cangwu Commandery"
   },
   "mod": "Wuzhou, Guangxi",
-  "note": "Seat at Guangxin. After the Jiaozhi Circuit became Jiao Province in 203 it was the provincial seat, until Bu Zhi moved the seat to Panyu in 217. When the Administrator Shi Huang died, Liu Biao sent Wu Ju to replace him; Wu Ju was beheaded by Bu Zhi around 210."
+  "note": "After the Jiaozhi Circuit became Jiao Province in 203 its seat was here, until Bu Zhi moved it to Panyu in 217. When Shi Huang, Administrator of Cangwu, died, Liu Biao sent Wu Ju to replace him; Wu Ju was beheaded by Bu Zhi around 210."
  },
  "郁林郡": {
   "n": {
+   "布山": "Bushan"
+  },
+  "jn": {
    "郁林郡": "Yulin Commandery"
   },
   "mod": "Guigang, Guangxi",
-  "note": "Seat at Bushan. The histories do not say who held it before 210; the map assigns it to the Inspector of Jiao Province for 190–204 and to Shi Xie (overseer of the seven commanderies) for 207–208."
+  "note": "The histories do not say who held Yulin Commandery before 210; the map assigns it to the Inspector of Jiao Province for 190–204 and to Shi Xie (overseer of the seven commanderies) for 207–208."
  },
  "合浦郡": {
   "n": {
-   "合浦郡": "Hepu Commandery"
+   "合浦": "Hepu"
+  },
+  "jn": {
+   "合浦郡": "Hepu Commandery",
+   "珠官郡": "Zhuguan Commandery"
   },
   "mod": "northeast of Hepu, Guangxi"
  },
@@ -1490,25 +1851,32 @@
    "交趾郡": "Jiaozhi Commandery"
   },
   "mod": "Bắc Ninh, Vietnam",
-  "note": "Seat at Longbian. Shi Xie was Administrator of Jiaozhi for forty years while his brothers held several other commanderies of Jiao Province; in 263 the commandery officer Lü Xing rebelled against Wu and went over to Wei."
+  "note": "Shi Xie was Administrator of Jiaozhi for forty years while his brothers held several other commanderies of Jiao Province; in 263 the commandery officer Lü Xing rebelled against Wu and went over to Wei."
  },
  "九真郡": {
   "n": {
+   "胥浦": "Xupu"
+  },
+  "jn": {
    "九真郡": "Jiuzhen Commandery"
   },
-  "mod": "Thanh Hóa, Vietnam",
-  "note": "Seat at Xupu."
+  "mod": "Thanh Hóa, Vietnam"
  },
  "日南郡": {
   "n": {
+   "西卷": "Xijuan"
+  },
+  "jn": {
    "日南郡": "Rinan Commandery"
   },
   "mod": "Quảng Trị area, Vietnam",
-  "note": "Seat at Xijuan. The southernmost commandery of the Eastern Han."
+  "note": "Rinan was the southernmost commandery of the Eastern Han."
  },
  "象林": {
   "n": {
-   "象林": "Xianglin"
+   "象林": "Xianglin",
+   "林邑（象林）": "Linyi (Xianglin)",
+   "典冲（林邑都）": "Simhapura (Linyi capital)"
   },
   "mod": "Hội An area, Đà Nẵng, Vietnam",
   "note": "The southernmost county of Rinan Commandery. In 192 Ou Lian, a local man, killed the county magistrate and made himself king: the beginning of the kingdom of Linyi (Champa)."
@@ -1522,7 +1890,7 @@
  },
  "龟兹": {
   "n": {
-   "龟兹": "Kucha"
+   "延城（龟兹）": "Yancheng (Kucha)"
   },
   "mod": "Kuqa, Xinjiang"
  },
@@ -1535,7 +1903,7 @@
  },
  "于阗": {
   "n": {
-   "于阗": "Khotan"
+   "西城（于阗）": "Xicheng (Khotan)"
   },
   "mod": "Hotan, Xinjiang"
  },
@@ -1547,10 +1915,10 @@
  },
  "鄯善": {
   "n": {
-   "鄯善": "Shanshan"
+   "扜泥（鄯善）": "Yuni (Shanshan)"
   },
   "mod": "Ruoqiang (Charkhlik), Xinjiang",
-  "note": "That is, the kingdom of Loulan, with its capital at Wuni City."
+  "note": "Shanshan, formerly the kingdom of Loulan, had its capital at Yuni."
  },
  "楼兰": {
   "n": {
@@ -1561,14 +1929,14 @@
  },
  "焉耆": {
   "n": {
-   "焉耆": "Karasahr"
+   "员渠（焉耆）": "Yuanqu (Karasahr)"
   },
   "mod": "Yanqi, Xinjiang",
   "note": "In 94 Ban Chao raised troops from the states of the Western Regions and subdued Karasahr, and the fifty-odd states of the Western Regions all sent hostages and submitted."
  },
  "交河": {
   "n": {
-   "交河": "Jiaohe"
+   "交河（车师前部）": "Jiaohe (Nearer Jushi)"
   },
   "mod": "west of Turpan, Xinjiang",
   "note": "Seat of the king of Nearer Jushi."
@@ -1589,8 +1957,13 @@
  },
  "车师后部": {
   "n": {
-   "车师后部": "Further Jushi"
+   "务涂谷（车师后部）": "Wutugu (Further Jushi)"
   },
   "mod": "south of Jimsar, Xinjiang"
+ },
+ "黑山3": {
+  "n": {
+   "黑山（太行山中）": "Black Mountain (in the Taihang)"
+  }
  }
 }

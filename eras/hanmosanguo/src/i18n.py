@@ -55,8 +55,14 @@ def seed_names(s):
 
 
 def seed_jnames(s):
+    """所治的郡名，空的是那时不是郡治"""
     if not s.get("jn"): return []
-    return list(dict.fromkeys([s["jn"]] + [n for _, n in (s.get("jnm") or [])]))
+    return list(dict.fromkeys([s["jn"]] + [n for _, n in (s.get("jnm") or []) if n]))
+
+
+def seat_points(geo, data):
+    """诸侯治所落在只参与分区的点上（黑山军的山寨）：图上按治所标出来，也要英文"""
+    return {data["seeds"][i]["id"] for sn in geo["snaps"] for i in sn["seat"].values()}
 
 
 def zhou_names(geo):
@@ -72,8 +78,9 @@ def required(geo, data):
         if u.get("note"): req.append(("units", (u["k"], "note"), u["note"]))
     labs = sorted({v for s in geo["snaps"] for v in s["lab"].values()})
     for v in labs: req.append(("labels", (v,), v))
+    seats = seat_points(geo, data)
     for s in data["seeds"]:
-        if s["t"] == "r": continue
+        if s["t"] == "r" and s["id"] not in seats: continue
         if s.get("mod"): req.append(("seeds", (s["id"], "mod"), s["mod"]))
         if s.get("note"): req.append(("seeds", (s["id"], "note"), s["note"]))
         for n in seed_names(s): req.append(("seeds", (s["id"], "n", n), n))
@@ -123,13 +130,14 @@ def attach(geo, data, en=None):
         s = g("units", u["k"], "s")
         if s: u["se"] = s
         u["notee"] = g("units", u["k"], "note") or u.get("note", "")
+    seats = seat_points(geo, data)
     for s in data["seeds"]:
-        if s["t"] == "r": continue
+        if s["t"] == "r" and s["id"] not in seats: continue
         s["ne"] = g("seeds", s["id"], "n", s["n"]) or s["n"]
         if s.get("nm"): s["nme"] = [g("seeds", s["id"], "n", n) or n for _, n in s["nm"]]
         if s.get("jn"):
             s["jne"] = g("seeds", s["id"], "jn", s["jn"]) or s["jn"]
-            if s.get("jnm"): s["jnme"] = [g("seeds", s["id"], "jn", n) or n for _, n in s["jnm"]]
+            if s.get("jnm"): s["jnme"] = [n and (g("seeds", s["id"], "jn", n) or n) for _, n in s["jnm"]]
         s["mode"] = g("seeds", s["id"], "mod") or s.get("mod", "")
         if s.get("note"): s["notee"] = g("seeds", s["id"], "note") or s["note"]
     for it, k in zip(data["items"], item_keys(data)):

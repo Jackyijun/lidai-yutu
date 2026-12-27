@@ -219,6 +219,7 @@ node("q202b", -202, 2, sys_="Q", cent="汉", ext={**JIUYUAN, **XIAJUAN}, polmap=
 
 # ================================================================ 汉初（秦郡）
 HSEAT = {"汉": "京兆尹", "南越": "南海郡", "匈奴": "单于庭", "朝鲜": "王险城", "闽越": "东冶"}
+HSEAT0 = {k: v for k, v in HSEAT.items() if k != "朝鲜"}   # 卫满都王险在前194 年前后，以前箕氏朝鲜的都城没有记载
 def dongyang(u):
     """荆国、吴国兼有淮河以南的故东阳郡：「以故东阳郡、鄣郡、吴郡五十三县立刘贾为荆王」（《汉书·高帝纪》），吴王濞「王故荆地」"""
     return {k: u for k in ("广陵郡", "江都", "海陵", "盱眙", "淮阴", "淮阴东")}
@@ -232,7 +233,7 @@ node("h200", -200, sys_="Q", cent="汉", ext={**dongyang("荆国"), **XIAJUAN}, 
           "齐国": "齐（刘肥）", "赵国": "赵（张敖）", "代国": "代（刘如意）", "燕国": "燕（卢绾）"},
      lab_en={"楚国": "Chu (Liu Jiao)", "荆国": "Jing (Liu Jia)", "梁国": "Liang (Peng Yue)", "淮南国": "Huainan (Ying Bu)",
              "长沙国": "Changsha (Wu Chen)", "齐国": "Qi (Liu Fei)", "赵国": "Zhao (Zhang Ao)", "代国": "Dai (Liu Ruyi)", "燕国": "Yan (Lu Wan)"},
-     seat=HSEAT)
+     seat=HSEAT0)
 # 云中郡归汉廷直辖：前196 年「代之云中以西为云中郡」（《汉书·高帝纪》）；成乐一带（汉定襄郡）仍属代
 WU_DAI = dict(ext={**dongyang("吴国"), "成乐": "代国", **JIUYUAN, **XIAJUAN}, polmap={"吴国": "汉", "代国": "汉", "云中郡": "汉", "南郡": "汉"})
 node("h195", -195, sys_="Q", cent="汉", **WU_DAI,
@@ -244,7 +245,7 @@ node("h195", -195, sys_="Q", cent="汉", **WU_DAI,
      lab_en={"楚国": "Chu (Liu Jiao)", "吴国": "Wu (Liu Bi)", "梁国": "Liang (Liu Hui)", "淮阳国": "Huaiyang (Liu You)",
              "淮南国": "Huainan (Liu Chang)", "长沙国": "Changsha (Wu family)", "齐国": "Qi (Liu Fei)", "赵国": "Zhao (Liu Ruyi)",
              "代国": "Dai (Liu Heng)", "燕国": "Yan (Liu Jian)"},
-     seat=HSEAT)
+     seat=HSEAT0)
 # 刘泽只有琅邪一郡；城阳郡前193 年由齐献给鲁元公主作汤沐邑，前179 年才还齐（《齐悼惠王世家》）。济南八月已由起兵的齐王收回（同上）
 # 薛郡：高后元年分出为鲁国（《汉志》），八月废鲁王偃，文帝元年「诸吕所夺齐楚故地，皆复与之」，九月在汉。梁、淮阳、常山三王，文帝入宫当夜都被诛（《吕太后本纪》）
 node("h180", -180, sys_="Q", cent="汉", **WU_DAI,

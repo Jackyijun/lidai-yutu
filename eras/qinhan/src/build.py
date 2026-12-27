@@ -117,20 +117,18 @@ def load_seeds():
             continue
         d = s["id"] if s["t"] == "z" else s["j"]
         e = hm_en.get(s["id"], {})
-        # 名字照汉末卷成品：郡治点写治所城名（东郡 → 濮阳），与英文 ne 一致
+        # 名字照汉末卷成品，取 184 年的城名（郡治点写治所城名：东郡 → 濮阳），英文一起取；和它不同的、中途改名的写在 content/names.tsv
         # 按语不照搬：汉末卷的按语多写 184 年以后的事、东汉的治所，放在本卷会错位
-        o = dict(id=s["id"], n=e.get("n") or s["n"], t=s["t"], lon=s["lon"], lat=s["lat"], mod=s["mod"], note="", dj=d)
-        for k in ("ne", "mode"):
-            if e.get(k):
-                o[k] = e[k]
-        if e.get("nm"):                                    # 184 年以后才改的名字（许昌、公安、武昌、建业），用改名以前的
-            o["n"], o["ne"] = e["nm"][0][1], e["nme"][0]
-        if s["id"] in SD.NM:                               # 点名按年份写：基本名仍是点的 ID，各年的名字等沿革表读完再填
-            o["n"], o["_en"] = s["id"], dict(zip((n for _, n in e["nm"]), e["nme"]))
-            o["ne"] = o["_en"][s["id"]]
+        nm = e.get("nm") or [[0, e.get("n") or s["n"]]]
+        o = dict(id=s["id"], n=nm[0][1], t="r" if s["id"] in SD.HIDE else s["t"], lon=s["lon"], lat=s["lat"], mod=s["mod"], note="", dj=d,
+                 _en=dict(zip((n for _, n in nm), e.get("nme") or [e.get("ne")])), _hm=1)
+        o.update({k: v for k, v in (("ne", o["_en"][o["n"]]), ("mode", e.get("mode"))) if v})
         if s.get("loc"):
             o["loc"] = True
         out.append(o)
+    late_hm = {s["id"] for s in out if hm_en.get(s["id"], {}).get("v") is not None}      # 汉末卷写了起显的（185 年以后才有），本卷都不画
+    if late_hm != SD.HIDE:
+        sys.exit("content/names.tsv 的「不画」要和汉末卷 content/names.tsv 写了起显的点一致，不一致的：" + "、".join(sorted(late_hm ^ SD.HIDE)))
     have = {s["id"] for s in out}
     for s in SD.NEW:
         if s["id"] in have:
@@ -160,19 +158,37 @@ def load_seeds():
             sys.exit(f"归属点重名：秦·{k}")
         out.append(dict(id=f"秦·{k}", n=k, t="r", lon=lon, lat=lat, mod="", note="", dj=both[k]["j"] if k in both else None, qj=j,
                         loc=True, **({} if end is None else {"a": [None, end]})))
+    for s in out:                                      # 点名沿革（content/names.tsv）
+        L = SD.NAMES.get(s["id"])
+        if not L:
+            continue
+        last, en = L[-1][1], s.get("_en", {})
+        if s.get("_hm") and last.split("（")[0] != s["n"].split("（")[0]:
+            sys.exit(f"content/names.tsv：「{s['id']}」184 年叫{last}，汉末卷 content/names.tsv 写的是{s['n']}，两卷要相同")
+        if s.get("_hm") or len(L) == 1:                 # 本名：两卷都画的取 184 年的，本卷自己的点有几个名字的照 S() 里写的
+            s["n"], s["ne"] = last, en.get(last) or EN.name(last)
+        if len(L) > 1:
+            s["nm"] = [[0 if i == 0 else y * 12, n] for i, (y, n) in enumerate(L)]      # 月序号，0 是起初
+            s["nme"] = [en.get(n) or EN.name(n) for _, n in L]
     for s in out:                                      # 参与分区的年段 [起, 止)，没写的一头为 None；这里写年，出 source.json 时换成月序号
         if s["id"] in SD.SINCE:
             s["a"] = [SD.SINCE[s["id"]], (s.get("a") or [None, None])[1]]
         if s["id"] in SD.UNTIL:
             s["a"] = [(s.get("a") or [None])[0], SD.UNTIL[s["id"]]]
+        if s["id"] in SD.SHOW and SD.SHOW[s["id"]] >= min([y for y, _ in SD.NAMES[s["id"]][1:]] + [SD.UNTIL.get(s["id"], 185)]):
+            sys.exit(f"content/names.tsv：「{s['id']}」的起显不早于第一次改名或退出的那年，前面的名字永远画不出来")
         if s.get("a") and None not in s["a"] and s["a"][0] >= s["a"][1]:
             sys.exit(f"content/seeds.py 的 SINCE、UNTIL、ZGP：「{s['id']}」的起年不早于止年")
-    unknown = [k for k in list(SD.TL) + list(SD.XO) + list(SD.DO) + list(SD.QO) + list(SD.SINCE) + list(SD.UNTIL) + list(SD.SHOW) + list(SD.NM) + list(QJ.QJ) if k not in {s["id"] for s in out}]
-    if unknown:
-        sys.exit("沿革或 content/qinjun.py 里写了不存在的点：" + "、".join(unknown))
+    ids = {s["id"] for s in out}
+    for f, tabs in (("content/names.tsv", (SD.SHOW, SD.HIDE, SD.NAMES)), ("content/seeds.py 的沿革", (SD.TL, SD.XO, SD.DO, SD.QO, SD.SINCE, SD.UNTIL)), ("content/qinjun.py", (QJ.QJ,))):
+        if unknown := [k for k in dict.fromkeys(k for t in tabs for k in t) if k not in ids]:
+            sys.exit(f"{f} 里写了不存在的点：" + "、".join(unknown))
     late = [s["id"] for s in out if s["id"] in SD.SHOW and (s["t"] == "r" or s.get("loc") or not -212 < SD.SHOW[s["id"]] <= 184)]
     if late:
-        sys.exit("content/seeds.py 的 SHOW：只给页面上显示的点写，年份要在本卷以内：" + "、".join(late))
+        sys.exit("content/names.tsv 的起显：只给页面上显示的点写，年份要在本卷以内：" + "、".join(late))
+    unseen = [s["id"] for s in out if s["id"] in SD.NAMES and (s["t"] == "r" or s.get("loc"))]
+    if unseen:
+        sys.exit("content/names.tsv：这些点只参与分区，不显示：" + "、".join(unseen))
     badq = sorted(set(QJ.QJ.values()) - {J.qin_unit(k) for k in ZG_JUN})
     if badq:
         sys.exit("content/qinjun.py 里写了不存在的秦郡：" + "、".join(badq))
@@ -324,12 +340,6 @@ def lineage_note(k):
     return "沿革" + f"（{ytxt(T0)} 年起）" * early + "：" + "；".join(zh) + "。", "History" + f" from {ytxt(T0, True)}" * early + ": " + "; ".join(en) + "."
 
 
-def point_names(k):
-    """拿郡国名当点名、按年份写名字的点（content/seeds.py 的 NM）→ [[起（月序号，0 是起初）, 名], …]：同这个郡国的沿革，从显示那年（SHOW）起"""
-    y0, L = SD.SHOW[k], [(y, n) for y, n, under, _ in lineage(k)[0] if not under]
-    return [[0, [n for y, n in L if y is None or y <= y0][-1]]] + [[y * 12, n] for y, n in L if y is not None and y > y0]
-
-
 # ================================================================ 单位
 UNITS = UN.units()                       # 政权、部族
 UK = {u["k"]: i for i, u in enumerate(UNITS)}
@@ -366,19 +376,17 @@ def jun_note(k):
     if k in J.DONGHAN_EXTRA:
         seat, se = J.DONGHAN_EXTRA[k]
         return f"治{seat}。", f"Seat at {se}."
-    if k in DH_SEAT:                      # 汉末卷的点名就是郡国名的，治所按《续汉书·郡国志》补
+    if k in DH_SEAT:                      # 不能照郡治点的城名写的
         seat, se = DH_SEAT[k]
         return (f"治{seat}。", f"Seat at {se}.") if seat else ("", "")
     hm = next((s for s in SEEDS if s["id"] == k and s["t"] == "z"), None)
     if hm:
-        return f"治{hm['n']}。", f"Seat at {hm.get('ne', EN.name(hm['n']))}."
+        return f"治{hm['n']}。", f"Seat at {hm.get('ne') or EN.name(hm['n'])}."
     return "", ""
 
 
-DH_SEAT = {"清河国": ("清阳，东汉移治甘陵", "Qingyang; moved to Ganling under the Eastern Han"), "任城国": ("任城", "Rencheng"), "牂牁郡": ("故且兰", "Guqielan"),
-           "越巂郡": ("邛都", "Qiongdu"), "辽东属国": ("昌辽", "Changliao"), "沛国": ("相", "Xiang"),
-           "乐安国": ("临济", "Linji"), "北海国": ("剧", "Ju"), "居延属国": ("居延", "Juyan"),
-           "永昌郡": ("不韦", "Buwei"), "张掖属国": ("", "")}
+DH_SEAT = {"清河国": ("清阳，东汉移治甘陵", "Qingyang; moved to Ganling under the Eastern Han"),      # 治所搬过的；点不在治所的；治所不详的
+           "辽东属国": ("昌辽", "Changliao"), "张掖属国": ("", "")}
 
 
 # ================================================================ 节点
@@ -517,9 +525,8 @@ def main():
         if s.get("loc"):                               # 只为分区补的点（借战国卷的、汉末卷写 loc 的、本卷的县点）不进全局地点表
             o["global"] = False
         o["ne"] = s.get("ne") or EN.name(s["n"])
-        if s["id"] in SD.NM:
-            o["nm"] = point_names(s["id"])
-            o["nme"] = [s["_en"][n] for _, n in o["nm"]]
+        if s.get("nm"):
+            o["nm"], o["nme"] = s["nm"], s["nme"]
         o["mode"] = s.get("mode") or ""
         if s.get("notee"): o["notee"] = s["notee"]
         seeds_out.append(o)
@@ -531,6 +538,9 @@ def main():
     dump(GEO, C.BUILD / "geo.json"); dump(DATA, C.BUILD / "data.json")
     print(f"   {len(snaps)} 个节点 · {len(items)} 条目 · {len(SEEDS)} 个归属点 · {len(UNITS)} 个单位")
     print("   " + " ".join(f"{k} {v}" for k, v in Counter(i['c'] for i in items).most_common()))
+    shown = {n for s in SEEDS if s["t"] != "r" for n in (s["n"], *(x for _, x in s.get("nm") or []))}
+    if auto := sorted(EN.AUTO & shown):
+        print("   点名的英文按拼音自动拼出，看看有没有多音字，再写进 content/en_names_data.py：" + "、".join(f"{n} {EN.name(n)}" for n in auto))
 
 
 if __name__ == "__main__":

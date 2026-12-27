@@ -19,7 +19,7 @@
 | 类别 | 写法 | 例 |
 |---|---|---|
 | 拼音 | 不标声调；音节界限有歧义时加撇号；ü 保留 | Chang'an、Jian'an、Lü Bu、Lüliang |
-| 多音字 | 按古地名、人名的传统读音 | 冯翊 Pingyi、会稽 Kuaiji、犍为 Qianwei、越巂 Yuexi、朱提 Zhushi、阳翟 Yangzhai、枹罕 Fuhan、令支 Lingzhi、六安 Lu'an、曲阿 Qu'e、褒斜道 Baoye Road、琅邪 Langya、沙羡 Shayi、下雉 Xiayi、不其 Fuji、允吾 Yanya、叶县 She County、千乘 Qiansheng、濡水 Nuan River、㶟水 Lei River；姓氏“区”读 Ōu（区连 Ou Lian、区景 Ou Jing）；英文著作已有通行写法的从通行写法（曳咥河 Yexi River） |
+| 多音字 | 按古地名、人名的传统读音 | 冯翊 Pingyi、会稽 Kuaiji、犍为 Qianwei、越巂 Yuexi、朱提 Zhushi、阳翟 Yangzhai、枹罕 Fuhan、令支 Lingzhi、六安 Lu'an、曲阿 Qu'e、褒斜道 Baoye Road、琅邪 Langya、沙羡 Shayi、下雉 Xiayi、不其 Fuji、允吾 Yanya、叶县 She County、千乘 Qiansheng、且兰 Julan、无虑 Wulü、廮陶 Yingtao、觻得 Lude、厝县 Qi County、濡水 Nuan River、㶟水 Lei River；姓氏“区”读 Ōu（区连 Ou Lian、区景 Ou Jing）；英文著作已有通行写法的从通行写法（曳咥河 Yexi River，沮阳 Juyang、西卷 Xijuan、扜泥 Yuni，这三处古注另有读音，不从） |
 | 州 | X Province | 冀州 Ji Province、荆州 Jing Province；司隶 Sili |
 | 郡 | X Commandery | 南阳郡 Nanyang Commandery |
 | 尹（京畿郡） | 照拼 Yin | 河南尹 Henan Yin、京兆尹 Jingzhao Yin |
@@ -27,6 +27,10 @@
 | 王国 / 国 | X Kingdom（与“王”译 King 一致） | 梁国 Liang Kingdom、琅邪国 Langya Kingdom |
 | 属国 | X Dependent State | 辽东属国 Liaodong Dependent State |
 | 县 | 两字县名直接拼；单字县名加 County | 陈仓 Chencang、郿县 Mei County、陕县 Shan County |
+| 故城（废了、空了的城） | Old city of X，与各卷一致；某某故地作 former X lands | 广陵故城 Old city of Guangling |
+| 亭 | Post | 西平亭 Xiping Post |
+| 城名后面括注的郡国名 | 去掉 Commandery、Kingdom；中文两个字的（吴郡、梁国）和属国照写 | 奉高（泰山）Fenggao (Taishan)、睢阳（梁国）Suiyang (Liang Kingdom)、阴平（广汉属国）Yinping (Guanghan Dependent State) |
+| 哪些年是郡治 | 是的年份 Seat of X；不是的年份列沿革，用 Commandery seat，中间断开的写 none | Commandery seat Jiujiang Commandery → none (221) |
 | 城（城名的一部分） | City | 它乾城 Tuoqian City、白帝城 Baidi City |
 | 关 / 塞 / 坞 / 陉 / 津 | Pass / Fort / Fort / Defile / Ford；已成专名者照拼 | 潼关 Tong Pass、卢龙塞 Lulong Fort、濡须坞 Ruxu Fort、郿坞 Mei Fort、太行八陉 Eight Defiles of the Taihang、蒲阪津 Puban Ford、剑阁 Jiange、井陉 Jingxing |
 | 道（栈道、驿道） | X Road | 子午道 Ziwu Road、金牛道 Jinniu Road |

@@ -642,9 +642,9 @@
 {"id":"科特","kind":"place","zh":"科特","en":"Kotte"}
 {"id":"坎瑙季","kind":"place","zh":"坎瑙季","en":"Kannauj"}
 {"id":"曲女城","kind":"place","zh":"曲女城","en":"Kanyakubja"}
-{"id":"于阗","kind":"place","zh":"于阗","en":"Khotan"}
 {"id":"于阗","kind":"place","zh":"西城（于阗）","en":"Xicheng (Khotan)"}
 {"id":"于阗","kind":"place","zh":"和田","en":"Hotan"}
+{"id":"于阗","kind":"place","zh":"于阗","en":"Khotan"}
 {"id":"贾巴尔普尔","kind":"place","zh":"贾巴尔普尔","en":"Jubbulpore"}
 {"id":"贾夫纳","kind":"place","zh":"贾夫纳","en":"Jaffna"}
 {"id":"穹窿银城","kind":"place","zh":"穹窿银城","en":"Khyunglung Ngulkhar"}
@@ -688,9 +688,9 @@
 {"id":"精河","kind":"place","zh":"精河","en":"Jinghe"}
 {"id":"新西伯利亚","kind":"place","zh":"新西伯利亚","en":"Novosibirsk"}
 {"id":"新西伯利亚","kind":"place","zh":"新尼古拉耶夫斯克","en":"Novonikolayevsk"}
-{"id":"龟兹","kind":"place","zh":"龟兹","en":"Kucha"}
 {"id":"龟兹","kind":"place","zh":"延城（龟兹）","en":"Yancheng (Kucha)"}
 {"id":"龟兹","kind":"place","zh":"库车","en":"Kuqa"}
+{"id":"龟兹","kind":"place","zh":"龟兹","en":"Kucha"}
 {"id":"塔城","kind":"place","zh":"塔城","en":"Tacheng"}
 {"id":"塔城","kind":"place","zh":"塔尔巴哈台","en":"Tarbagatai"}
 {"id":"维沙卡帕特南","kind":"place","zh":"维沙卡帕特南","en":"Vizagapatam"}
@@ -725,8 +725,8 @@
 {"id":"库尔勒","kind":"place","zh":"库尔勒","en":"Korla"}
 {"id":"杜金卡","kind":"place","zh":"杜金卡","en":"Dudinka"}
 {"id":"尉犁","kind":"place","zh":"尉犁","en":"Yuli"}
-{"id":"焉耆","kind":"place","zh":"焉耆","en":"Yanqi","by_era":{"Karasahr":["秦汉","汉末","隋唐","唐宋","宋元","元明","清"],"Yanqi":["民国"]}}
 {"id":"焉耆","kind":"place","zh":"员渠（焉耆）","en":"Yuanqu (Karasahr)"}
+{"id":"焉耆","kind":"place","zh":"焉耆","en":"Yanqi","by_era":{"Karasahr":["隋唐","唐宋","宋元","元明","清"],"Yanqi":["民国"]}}
 {"id":"准噶尔（86.50,45.20）","kind":"place","zh":"准噶尔","en":"Dzungaria"}
 {"id":"定日","kind":"place","zh":"定日","en":"Tingri"}
 {"id":"定日","kind":"place","zh":"协噶尔","en":"Shelkar"}
@@ -742,10 +742,10 @@
 {"id":"承化","kind":"place","zh":"承化","en":"Chenghua"}
 {"id":"承化","kind":"place","zh":"承化寺","en":"Chenghuasi"}
 {"id":"潘杜阿","kind":"place","zh":"潘杜阿","en":"Pandua"}
-{"id":"鄯善","kind":"place","zh":"鄯善","en":"Shanshan"}
 {"id":"鄯善","kind":"place","zh":"扜泥（鄯善）","en":"Yuni (Shanshan)"}
 {"id":"鄯善","kind":"place","zh":"若羌","en":"Ruoqiang"}
 {"id":"鄯善","kind":"place","zh":"石城镇","en":"Shicheng Garrison"}
+{"id":"鄯善","kind":"place","zh":"鄯善","en":"Shanshan"}
 {"id":"大吉岭","kind":"place","zh":"大吉岭","en":"Darjeeling"}
 {"id":"穆尔希达巴德","kind":"place","zh":"穆尔希达巴德","en":"Murshidabad"}
 {"id":"加尔各答","kind":"place","zh":"加尔各答","en":"Calcutta"}
@@ -757,12 +757,11 @@
 {"id":"年楚河","kind":"place","zh":"日喀则（桑珠孜）","en":"Shigatse (Samdrubtse)"}
 {"id":"亚东","kind":"place","zh":"亚东","en":"Yadong"}
 {"id":"亚东","kind":"place","zh":"春丕","en":"Chumbi"}
-{"id":"交河","kind":"place","zh":"交河","en":"Jiaohe"}
 {"id":"交河","kind":"place","zh":"交河（车师前部）","en":"Jiaohe (Nearer Jushi)"}
+{"id":"交河","kind":"place","zh":"交河","en":"Jiaohe"}
 {"id":"北庭","kind":"place","zh":"庭州","en":"Tingzhou"}
 {"id":"北庭","kind":"place","zh":"务涂谷（车师后部）","en":"Wutugu (Further Jushi)"}
 {"id":"吐鲁番","kind":"place","zh":"吐鲁番","en":"Turpan"}
-{"id":"务涂谷","kind":"place","zh":"车师后部","en":"Further Jushi"}
 {"id":"务涂谷","kind":"place","zh":"务涂谷（车师后部）","en":"Wutugu (Further Jushi)"}
 {"id":"杰索尔","kind":"place","zh":"杰索尔","en":"Jessore"}
 {"id":"阿尔泰（89.50,47.50）","kind":"place","zh":"阿尔泰","en":"Altai"}
@@ -833,7 +832,6 @@
 {"id":"克孜勒","kind":"place","zh":"乌梁海","en":"Uriankhai"}
 {"id":"阿萨姆","kind":"place","zh":"加尔冈","en":"Garhgaon"}
 {"id":"阿萨姆","kind":"place","zh":"阿萨姆","en":"Assam"}
-{"id":"沙州","kind":"place","zh":"敦煌郡","en":"Dunhuang Commandery"}
 {"id":"沙州","kind":"place","zh":"敦煌","en":"Dunhuang"}
 {"id":"沙州","kind":"place","zh":"沙州","en":"Shazhou"}
 {"id":"勃生","kind":"place","zh":"勃生","en":"Bassein"}
@@ -927,7 +925,7 @@
 {"id":"哀牢（98.40,25.00）","kind":"place","zh":"哀牢","en":"Ailao"}
 {"id":"腾冲","kind":"place","zh":"腾冲","en":"Tengchong"}
 {"id":"羌5","kind":"place","zh":"羌5","en":"Qiang5"}
-{"id":"肃州","kind":"place","zh":"酒泉郡","en":"Jiuquan Commandery"}
+{"id":"肃州","kind":"place","zh":"禄福","en":"Lufu"}
 {"id":"肃州","kind":"place","zh":"酒泉","en":"Jiuquan"}
 {"id":"肃州","kind":"place","zh":"肃州","en":"Suzhou"}
 {"id":"维多利亚角","kind":"place","zh":"维多利亚角","en":"Victoria Point"}
@@ -951,7 +949,7 @@
 {"id":"孟定","kind":"place","zh":"孟定","en":"Mengding"}
 {"id":"巴塘","kind":"place","zh":"巴塘","en":"Batang"}
 {"id":"达府","kind":"place","zh":"达府","en":"Tak"}
-{"id":"永昌","kind":"place","zh":"永昌郡","en":"Yongchang Commandery"}
+{"id":"永昌","kind":"place","zh":"不韦","en":"Buwei"}
 {"id":"永昌","kind":"place","zh":"不韦（永昌）","en":"Buwei (Yongchang)"}
 {"id":"永昌","kind":"place","zh":"保山","en":"Baoshan"}
 {"id":"永昌","kind":"place","zh":"永昌","en":"Yongchang"}
@@ -1011,7 +1009,7 @@
 {"id":"亚罗士打","kind":"place","zh":"亚罗士打","en":"Alor Star"}
 {"id":"吉打","kind":"place","zh":"吉打","en":"Kedah"}
 {"id":"会晒","kind":"place","zh":"会晒","en":"Houei Sai"}
-{"id":"甘州","kind":"place","zh":"张掖郡","en":"Zhangye Commandery"}
+{"id":"甘州","kind":"place","zh":"觻得","en":"Lude"}
 {"id":"甘州","kind":"place","zh":"张掖","en":"Zhangye"}
 {"id":"甘州","kind":"place","zh":"甘州","en":"Ganzhou"}
 {"id":"曼谷","kind":"place","zh":"曼谷","en":"Bangkok"}
@@ -1045,7 +1043,7 @@
 {"id":"石堡城","kind":"place","zh":"石堡城","en":"Shibao Fortress"}
 {"id":"张掖属国","kind":"place","zh":"张掖属国","en":"Zhangye Dependent State"}
 {"id":"四坝滩","kind":"place","zh":"四坝滩","en":"Sibatan"}
-{"id":"居延属国","kind":"place","zh":"居延属国","en":"Juyan Dependent State"}
+{"id":"居延属国","kind":"place","zh":"居延","en":"Juyan"}
 {"id":"居延","kind":"place","zh":"黑水城","en":"Heishui City"}
 {"id":"居延","kind":"place","zh":"居延","en":"Juyan"}
 {"id":"道孚","kind":"place","zh":"道孚","en":"Dawu"}
@@ -1090,6 +1088,7 @@
 {"id":"西平","kind":"place","zh":"西都（西平）","en":"Xidu (Xiping)"}
 {"id":"西平","kind":"place","zh":"西宁","en":"Xining"}
 {"id":"西平","kind":"place","zh":"青唐","en":"Qingtang"}
+{"id":"西平","kind":"place","zh":"西平亭","en":"Xiping Post"}
 {"id":"西平","kind":"place","zh":"青唐城","en":"Qingtang City"}
 {"id":"丹巴西","kind":"place","zh":"丹巴西","en":"Danbaxi"}
 {"id":"阿拉善右旗","kind":"place","zh":"阿拉善右旗","en":"Alashanyouqi"}
@@ -1129,7 +1128,7 @@
 {"id":"会川","kind":"place","zh":"会川","en":"Huichuan"}
 {"id":"会川","kind":"place","zh":"会无故城","en":"Old city of Huiwu"}
 {"id":"明古鲁","kind":"place","zh":"明古鲁","en":"Bengkulu"}
-{"id":"嶲州","kind":"place","zh":"越巂郡","en":"Yuexi Commandery"}
+{"id":"嶲州","kind":"place","zh":"邛都","en":"Qiongdu"}
 {"id":"嶲州","kind":"place","zh":"邛都（越巂）","en":"Qiongdu (Yuexi)"}
 {"id":"嶲州","kind":"place","zh":"西昌","en":"Xichang"}
 {"id":"嶲州","kind":"place","zh":"嶲州","en":"Xizhou"}
@@ -1167,7 +1166,7 @@
 {"id":"回纥牙帐","kind":"place","zh":"回纥牙帐","en":"Uyghur royal camp"}
 {"id":"回纥牙帐","kind":"place","zh":"斡耳朵八里","en":"Ordu-Baliq"}
 {"id":"回纥牙帐","kind":"place","zh":"回鹘牙帐","en":"Uyghur royal camp"}
-{"id":"益州郡","kind":"place","zh":"益州郡","en":"Yizhou Commandery"}
+{"id":"益州郡","kind":"place","zh":"滇池","en":"Dianchi"}
 {"id":"滇池","kind":"place","zh":"昆明","en":"Kunming"}
 {"id":"滇池","kind":"place","zh":"昆明（永历）","en":"Kunming (Yongli)"}
 {"id":"滇池","kind":"place","zh":"昆明（吴周）","en":"Kunming (Wu's Zhou)"}
@@ -1216,7 +1215,7 @@
 {"id":"庄浪","kind":"place","zh":"永登","en":"Yongdeng"}
 {"id":"庄浪","kind":"place","zh":"庄浪","en":"Zhuanglang"}
 {"id":"东川","kind":"place","zh":"东川","en":"Dongchuan"}
-{"id":"金城郡","kind":"place","zh":"金城郡","en":"Jincheng Commandery"}
+{"id":"金城郡","kind":"place","zh":"允吾","en":"Yanya"}
 {"id":"令居塞","kind":"place","zh":"令居塞","en":"Lingju frontier"}
 {"id":"南戈壁中","kind":"place","zh":"南戈壁中","en":"Nangebizhong"}
 {"id":"关丹","kind":"place","zh":"关丹","en":"Kuantan"}
@@ -1282,7 +1281,7 @@
 {"id":"吴哥","kind":"place","zh":"吴哥","en":"Angkor"}
 {"id":"吴哥","kind":"place","zh":"耶输陀罗补罗（吴哥）","en":"Yasodharapura (Angkor)"}
 {"id":"马家窑","kind":"place","zh":"马家窑","en":"Majiayao"}
-{"id":"犍为郡","kind":"place","zh":"犍为郡","en":"Qianwei Commandery"}
+{"id":"犍为郡","kind":"place","zh":"武阳","en":"Wuyang"}
 {"id":"柔佛","kind":"place","zh":"柔佛","en":"Johor"}
 {"id":"郫","kind":"place","zh":"郫","en":"Pi"}
 {"id":"可敦城","kind":"place","zh":"可敦城","en":"Kedun City"}
@@ -1324,9 +1323,10 @@
 {"id":"哈达铺","kind":"place","zh":"哈达铺","en":"Hadapu"}
 {"id":"威宁","kind":"place","zh":"威宁","en":"Weining"}
 {"id":"威宁","kind":"place","zh":"乌撒","en":"Wusa"}
-{"id":"汉州","kind":"place","zh":"雒","en":"Luo"}
+{"id":"汉州","kind":"place","zh":"雒县","en":"Luo County"}
 {"id":"汉州","kind":"place","zh":"雒县（广汉）","en":"Luo County (Guanghan)"}
 {"id":"汉州","kind":"place","zh":"汉州","en":"Hanzhou"}
+{"id":"汉州","kind":"place","zh":"雒","en":"Luo"}
 {"id":"伊尔库茨克","kind":"place","zh":"伊尔库茨克","en":"Irkutsk"}
 {"id":"兴古","kind":"place","zh":"兴古","en":"Xinggu"}
 {"id":"宕州","kind":"place","zh":"宕昌","en":"Dangchang"}
@@ -1467,11 +1467,10 @@
 {"id":"静宁","kind":"place","zh":"静宁","en":"Jingning"}
 {"id":"静宁","kind":"place","zh":"德顺军","en":"Deshun Jun"}
 {"id":"师赵村","kind":"place","zh":"师赵村","en":"Shizhaocun"}
-{"id":"爱州","kind":"place","zh":"九真郡","en":"Jiuzhen Commandery"}
+{"id":"爱州","kind":"place","zh":"胥浦","en":"Xupu"}
 {"id":"爱州","kind":"place","zh":"胥浦（九真）","en":"Xupu (Jiuzhen)"}
 {"id":"爱州","kind":"place","zh":"清化","en":"Thanh Hóa"}
 {"id":"爱州","kind":"place","zh":"爱州","en":"Ái Châu","variants":{"Aizhou":["隋唐"],"Ái Châu":["唐宋","宋元","元明","清"]}}
-{"id":"爱州","kind":"place","zh":"胥浦","en":"Xupu"}
 {"id":"爱州","kind":"place","zh":"清化（后黎）","en":"Thanh Hóa (Later Lê)"}
 {"id":"芹苴","kind":"place","zh":"芹苴","en":"Cần Thơ"}
 {"id":"巴色","kind":"place","zh":"巴色","en":"Pakse"}
@@ -1506,7 +1505,7 @@
 {"id":"桔井","kind":"place","zh":"桔井","en":"Kratie"}
 {"id":"黔西","kind":"place","zh":"黔西","en":"Qianxi"}
 {"id":"黔西","kind":"place","zh":"黔西州","en":"Qianxi Zhou"}
-{"id":"北地郡","kind":"place","zh":"北地郡","en":"Beidi Commandery"}
+{"id":"北地郡","kind":"place","zh":"富平故城","en":"Old city of Fuping"}
 {"id":"果州","kind":"place","zh":"安汉","en":"Anhan"}
 {"id":"果州","kind":"place","zh":"南充","en":"Nanchong"}
 {"id":"果州","kind":"place","zh":"果州","en":"Guozhou"}
@@ -1625,7 +1624,7 @@
 {"id":"宕渠","kind":"place","zh":"渠州","en":"Quzhou"}
 {"id":"散关","kind":"place","zh":"散关","en":"San Pass"}
 {"id":"大散关","kind":"place","zh":"大散关","en":"Dasan Pass"}
-{"id":"朔方郡","kind":"place","zh":"朔方郡","en":"Shuofang Commandery"}
+{"id":"朔方郡","kind":"place","zh":"临戎","en":"Linrong"}
 {"id":"南郑","kind":"place","zh":"南郑","en":"Nanzheng"}
 {"id":"南郑","kind":"place","zh":"南郑（汉中）","en":"Nanzheng (Hanzhong)"}
 {"id":"南郑","kind":"place","zh":"汉中","en":"Hanzhong"}
@@ -1633,7 +1632,7 @@
 {"id":"南郑","kind":"place","zh":"梁州","en":"Liangzhou"}
 {"id":"南郑","kind":"place","zh":"兴元（梁州）","en":"Xingyuan (Liangzhou)"}
 {"id":"头顿","kind":"place","zh":"头顿","en":"Vũng Tàu"}
-{"id":"日南郡","kind":"place","zh":"日南郡","en":"Rinan Commandery"}
+{"id":"日南郡","kind":"place","zh":"西卷","en":"Xijuan"}
 {"id":"东河","kind":"place","zh":"东河","en":"Đông Hà"}
 {"id":"茹家庄","kind":"place","zh":"茹家庄","en":"Rujiazhuang"}
 {"id":"思明","kind":"place","zh":"思明","en":"Siming"}
@@ -1655,7 +1654,7 @@
 {"id":"成固","kind":"place","zh":"成固","en":"Chenggu"}
 {"id":"泾州","kind":"place","zh":"安定","en":"Anding"}
 {"id":"泾州","kind":"place","zh":"泾州","en":"Jingzhou"}
-{"id":"安定郡","kind":"place","zh":"安定郡","en":"Anding Commandery"}
+{"id":"安定郡","kind":"place","zh":"临泾","en":"Linjing"}
 {"id":"高阙","kind":"place","zh":"高阙","en":"Gaoque"}
 {"id":"太平","kind":"place","zh":"太平","en":"Taiping"}
 {"id":"临尘","kind":"place","zh":"临尘","en":"Linchen"}
@@ -1675,7 +1674,7 @@
 {"id":"岐州","kind":"place","zh":"凤翔（岐王府）","en":"Fengxiang (seat of the Prince of Qi)"}
 {"id":"花马池","kind":"place","zh":"盐池","en":"Yanchi"}
 {"id":"花马池","kind":"place","zh":"花马池","en":"Huamachi"}
-{"id":"牂牁郡","kind":"place","zh":"牂牁郡","en":"Zangke Commandery"}
+{"id":"牂牁郡","kind":"place","zh":"故且兰","en":"Gujulan"}
 {"id":"通州","kind":"place","zh":"达县","en":"Daxian"}
 {"id":"通州","kind":"place","zh":"达州","en":"Dazhou"}
 {"id":"通州","kind":"place","zh":"通州","en":"Tongzhou"}
@@ -1773,11 +1772,11 @@
 {"id":"废丘","kind":"place","zh":"废丘","en":"Feiqiu"}
 {"id":"大叻","kind":"place","zh":"大叻","en":"Đà Lạt"}
 {"id":"云阳","kind":"place","zh":"云阳","en":"Yunyang"}
-{"id":"右扶风","kind":"place","zh":"右扶风","en":"You Fufeng"}
+{"id":"右扶风","kind":"place","zh":"槐里","en":"Huaili"}
 {"id":"犬丘","kind":"place","zh":"犬丘","en":"Quanqiu"}
 {"id":"井里汶","kind":"place","zh":"井里汶","en":"Cirebon"}
 {"id":"澄州","kind":"place","zh":"澄州","en":"Chengzhou"}
-{"id":"且兰东","kind":"place","zh":"且兰东","en":"Qielan (east)"}
+{"id":"且兰东","kind":"place","zh":"且兰东","en":"Julan (east)"}
 {"id":"鄂尔多斯","kind":"place","zh":"鄂尔多斯","en":"E'erduosi"}
 {"id":"钦县","kind":"place","zh":"钦县","en":"Qinxian"}
 {"id":"钦县","kind":"place","zh":"安远","en":"Qinzhou"}
@@ -1838,7 +1837,7 @@
 {"id":"金州","kind":"place","zh":"金州","en":"Jinzhou"}
 {"id":"金州","kind":"place","zh":"西城汉中","en":"Xicheng"}
 {"id":"半坡","kind":"place","zh":"半坡","en":"Banpo"}
-{"id":"左冯翊","kind":"place","zh":"左冯翊","en":"Zuo Pingyi"}
+{"id":"左冯翊","kind":"place","zh":"高陵","en":"Gaoling"}
 {"id":"北海","kind":"place","zh":"北海","en":"Beihai"}
 {"id":"黎平","kind":"place","zh":"黎平","en":"Liping"}
 {"id":"老牛坡","kind":"place","zh":"老牛坡","en":"Laoniupo"}
@@ -1847,7 +1846,6 @@
 {"id":"芽庄","kind":"place","zh":"芽庄","en":"Nha Trang"}
 {"id":"古笪罗","kind":"place","zh":"庆和","en":"Khánh Hòa"}
 {"id":"古笪罗","kind":"place","zh":"古笪罗","en":"Kauthara"}
-{"id":"合浦郡","kind":"place","zh":"合浦郡","en":"Hepu Commandery"}
 {"id":"合浦郡","kind":"place","zh":"合浦","en":"Hepu"}
 {"id":"合浦郡","kind":"place","zh":"廉州","en":"Lianzhou"}
 {"id":"铜仁","kind":"place","zh":"铜仁","en":"Tongren"}
@@ -1901,7 +1899,7 @@
 {"id":"儋耳","kind":"place","zh":"儋耳","en":"Dan'er"}
 {"id":"扞关","kind":"place","zh":"扞关","en":"Han Pass"}
 {"id":"瞿塘关","kind":"place","zh":"瞿塘关","en":"Qutang Pass"}
-{"id":"贵州","kind":"place","zh":"郁林郡","en":"Yulin Commandery"}
+{"id":"贵州","kind":"place","zh":"布山","en":"Bushan"}
 {"id":"贵州","kind":"place","zh":"布山（郁林）","en":"Bushan (Yulin)"}
 {"id":"贵州","kind":"place","zh":"贵县","en":"Guixian"}
 {"id":"贵州","kind":"place","zh":"贵州","en":"Guizhou"}
@@ -1920,7 +1918,7 @@
 {"id":"芷江","kind":"place","zh":"芷江","en":"Zhijiang"}
 {"id":"靖州","kind":"place","zh":"靖州","en":"Jingzhou"}
 {"id":"鄂尔多斯东","kind":"place","zh":"鄂尔多斯东","en":"Eastern Ordos"}
-{"id":"五原郡","kind":"place","zh":"五原郡","en":"Wuyuan Commandery"}
+{"id":"五原郡","kind":"place","zh":"九原","en":"Jiuyuan"}
 {"id":"重泉","kind":"place","zh":"重泉","en":"Chongquan"}
 {"id":"乾城","kind":"place","zh":"乾城","en":"Qiancheng"}
 {"id":"乾城","kind":"place","zh":"乾州厅","en":"Qianzhou Subprefecture"}
@@ -1934,7 +1932,7 @@
 {"id":"银州","kind":"place","zh":"银州","en":"Yinzhou"}
 {"id":"九原","kind":"place","zh":"九原","en":"Jiuyuan"}
 {"id":"永顺","kind":"place","zh":"永顺","en":"Yongshun"}
-{"id":"上郡","kind":"place","zh":"上郡","en":"Shang Commandery"}
+{"id":"上郡","kind":"place","zh":"肤施","en":"Fushi"}
 {"id":"巫","kind":"place","zh":"巫","en":"Wu"}
 {"id":"肤施","kind":"place","zh":"肤施","en":"Fushi"}
 {"id":"商州","kind":"place","zh":"上洛","en":"Shangluo"}
@@ -2104,7 +2102,6 @@
 {"id":"零陵西汉","kind":"place","zh":"零陵西汉","en":"Lingling (Western Han)"}
 {"id":"东胜州","kind":"place","zh":"东胜州","en":"Dongsheng Zhou"}
 {"id":"王官","kind":"place","zh":"王官","en":"Wangguan"}
-{"id":"石州","kind":"place","zh":"西河郡","en":"Xihe Commandery"}
 {"id":"石州","kind":"place","zh":"离石","en":"Lishi"}
 {"id":"石州","kind":"place","zh":"石州","en":"Shizhou"}
 {"id":"兴县","kind":"place","zh":"兴县","en":"Xingxian","by_era":{"Xing County":["清"],"Xingxian":["民国"]}}
@@ -2146,7 +2143,7 @@
 {"id":"梧州","kind":"place","zh":"梧州","en":"Wuzhou"}
 {"id":"寨子塔","kind":"place","zh":"寨子塔","en":"Zhaizita"}
 {"id":"武川镇","kind":"place","zh":"武川镇","en":"Wuchuan Garrison"}
-{"id":"云中郡","kind":"place","zh":"云中郡","en":"Yunzhong Commandery"}
+{"id":"云中郡","kind":"place","zh":"云中","en":"Yunzhong"}
 {"id":"南旺","kind":"place","zh":"南旺","en":"Rembang"}
 {"id":"虞","kind":"place","zh":"虞","en":"Yu"}
 {"id":"新田","kind":"place","zh":"新田","en":"Xintian"}
@@ -2187,7 +2184,7 @@
 {"id":"道州","kind":"place","zh":"道县","en":"Daoxian"}
 {"id":"道州","kind":"place","zh":"道州","en":"Daozhou"}
 {"id":"单于庭（漠南）","kind":"place","zh":"单于庭（漠南）","en":"The chanyu's court (south of the Gobi)"}
-{"id":"永州","kind":"place","zh":"零陵郡","en":"Lingling Commandery"}
+{"id":"永州","kind":"place","zh":"泉陵","en":"Quanling"}
 {"id":"永州","kind":"place","zh":"泉陵（零陵）","en":"Quanling (Lingling)"}
 {"id":"永州","kind":"place","zh":"零陵","en":"Lingling"}
 {"id":"永州","kind":"place","zh":"永州","en":"Yongzhou"}
@@ -2201,11 +2198,10 @@
 {"id":"厚和","kind":"place","zh":"归绥","en":"Guisui"}
 {"id":"厚和","kind":"place","zh":"归化城厅","en":"Guihua Subprefecture"}
 {"id":"厚和","kind":"place","zh":"库库和屯（归化）","en":"Kökeqota (Guihua)"}
-{"id":"武陵郡","kind":"place","zh":"武陵郡","en":"Wuling Commandery"}
+{"id":"武陵郡","kind":"place","zh":"临沅","en":"Linyuan"}
 {"id":"武陵郡","kind":"place","zh":"临沅（武陵）","en":"Linyuan (Wuling)"}
 {"id":"武陵郡","kind":"place","zh":"常德","en":"Changde"}
 {"id":"武陵郡","kind":"place","zh":"朗州","en":"Langzhou"}
-{"id":"武陵郡","kind":"place","zh":"临沅","en":"Linyuan"}
 {"id":"霍","kind":"place","zh":"霍","en":"Huo"}
 {"id":"岚州","kind":"place","zh":"岚州","en":"Lanzhou"}
 {"id":"渑池","kind":"place","zh":"渑池","en":"Mianchi"}
@@ -2252,9 +2248,9 @@
 {"id":"卢戎","kind":"place","zh":"卢戎","en":"Lu Rong"}
 {"id":"杜板","kind":"place","zh":"杜板","en":"Tuban"}
 {"id":"邬","kind":"place","zh":"邬","en":"Wu"}
-{"id":"邓州","kind":"place","zh":"穰","en":"Rang"}
 {"id":"邓州","kind":"place","zh":"穰县","en":"Rang County"}
 {"id":"邓州","kind":"place","zh":"邓州","en":"Dengzhou"}
+{"id":"邓州","kind":"place","zh":"穰","en":"Rang"}
 {"id":"阴湘城","kind":"place","zh":"阴湘城","en":"Yinxiangcheng"}
 {"id":"邓","kind":"place","zh":"邓","en":"Deng"}
 {"id":"八里岗","kind":"place","zh":"八里岗","en":"Baligang"}
@@ -2274,7 +2270,6 @@
 {"id":"陆浑","kind":"place","zh":"陆浑","en":"Luhun"}
 {"id":"公安","kind":"place","zh":"公安","en":"Gong'an"}
 {"id":"公安","kind":"place","zh":"公安县","en":"Gong'an County"}
-{"id":"公安","kind":"place","zh":"油江口","en":"Youjiangkou"}
 {"id":"炭河里","kind":"place","zh":"炭河里","en":"Tanheli"}
 {"id":"沙市","kind":"place","zh":"沙市","en":"Shashi"}
 {"id":"杀虎口","kind":"place","zh":"杀虎口","en":"Shahu Pass"}
@@ -2291,7 +2286,6 @@
 {"id":"沁州","kind":"place","zh":"沁州","en":"Qinzhou"}
 {"id":"祁","kind":"place","zh":"祁","en":"Qi"}
 {"id":"大同右卫","kind":"place","zh":"右玉","en":"Youyu"}
-{"id":"善无","kind":"place","zh":"定襄郡","en":"Dingxiang Commandery"}
 {"id":"善无","kind":"place","zh":"善无","en":"Shanwu"}
 {"id":"梗阳","kind":"place","zh":"梗阳","en":"Gengyang"}
 {"id":"新野","kind":"place","zh":"新野","en":"Xinye"}
@@ -2369,7 +2363,7 @@
 {"id":"榆次","kind":"place","zh":"涂水","en":"Tushui"}
 {"id":"榆次","kind":"place","zh":"榆次","en":"Yuci"}
 {"id":"榆次","kind":"place","zh":"榆次县","en":"Yuci County"}
-{"id":"阴馆","kind":"place","zh":"雁门郡","en":"Yanmen Commandery"}
+{"id":"阴馆","kind":"place","zh":"阴馆","en":"Yinguan"}
 {"id":"西亳","kind":"place","zh":"西亳","en":"Western Bo"}
 {"id":"枣阳","kind":"place","zh":"枣阳","en":"Zaoyang"}
 {"id":"枣阳","kind":"place","zh":"枣阳县","en":"Zaoyang County"}
@@ -2391,7 +2385,6 @@
 {"id":"句注","kind":"place","zh":"句注","en":"Gouzhu"}
 {"id":"武乡","kind":"place","zh":"武乡","en":"Wuxiang"}
 {"id":"武乡","kind":"place","zh":"武乡县","en":"Wuxiang County"}
-{"id":"长子","kind":"place","zh":"上党郡","en":"Shangdang Commandery"}
 {"id":"长子","kind":"place","zh":"长子","en":"Zhangzi"}
 {"id":"长子","kind":"place","zh":"上党","en":"Shangdang"}
 {"id":"屈家岭","kind":"place","zh":"屈家岭","en":"Qujialing"}
@@ -2430,7 +2423,7 @@
 {"id":"长沙","kind":"place","zh":"潭州","en":"Tanzhou"}
 {"id":"南海西","kind":"place","zh":"南海西","en":"Nanhai (west)"}
 {"id":"郴","kind":"place","zh":"郴","en":"Chen"}
-{"id":"桂阳郡","kind":"place","zh":"桂阳郡","en":"Guiyang Commandery"}
+{"id":"桂阳郡","kind":"place","zh":"郴县","en":"Chen County"}
 {"id":"桂阳郡","kind":"place","zh":"郴县（桂阳）","en":"Chen County (Guiyang)"}
 {"id":"桂阳郡","kind":"place","zh":"郴州","en":"Chenzhou"}
 {"id":"清远","kind":"place","zh":"清远","en":"Qingyuan"}
@@ -2559,7 +2552,8 @@
 {"id":"新郑","kind":"place","zh":"新郑","en":"Xinzheng"}
 {"id":"东莞","kind":"place","zh":"东莞","en":"Dongguan"}
 {"id":"东莞","kind":"place","zh":"东莞县","en":"Dongguan County"}
-{"id":"代郡","kind":"place","zh":"代郡","en":"Dai Commandery"}
+{"id":"代郡","kind":"place","zh":"高柳","en":"Gaoliu"}
+{"id":"黑山（113.76,37.12）","kind":"place","zh":"黑山（太行山中）","en":"Black Mountain (in the Taihang)"}
 {"id":"共","kind":"place","zh":"共","en":"Gong"}
 {"id":"茏城","kind":"place","zh":"茏城（龙城）","en":"Longcheng"}
 {"id":"通城","kind":"place","zh":"通城","en":"Tongcheng"}
@@ -2699,7 +2693,7 @@
 {"id":"涧沟","kind":"place","zh":"涧沟","en":"Jiangou"}
 {"id":"邯郸","kind":"place","zh":"邯郸","en":"Handan"}
 {"id":"邯郸","kind":"place","zh":"邯郸县","en":"Handan County"}
-{"id":"常山国","kind":"place","zh":"常山国","en":"Changshan Kingdom"}
+{"id":"常山国","kind":"place","zh":"元氏","en":"Yuanshi"}
 {"id":"庇","kind":"place","zh":"庇","en":"Bi"}
 {"id":"邢州","kind":"place","zh":"邢","en":"Xing"}
 {"id":"邢州","kind":"place","zh":"襄国","en":"Xiangguo"}
@@ -2768,7 +2762,7 @@
 {"id":"瓦岗","kind":"place","zh":"瓦岗","en":"Wagang"}
 {"id":"赵州","kind":"place","zh":"平棘（赵郡）","en":"Pingji (Zhao Commandery)"}
 {"id":"赵州","kind":"place","zh":"赵州","en":"Zhaozhou"}
-{"id":"江夏郡","kind":"place","zh":"江夏郡","en":"Jiangxia Commandery"}
+{"id":"江夏郡","kind":"place","zh":"西陵","en":"Xiling"}
 {"id":"雍丘","kind":"place","zh":"雍丘","en":"Yongqiu"}
 {"id":"肥","kind":"place","zh":"肥","en":"Fei"}
 {"id":"万安","kind":"place","zh":"万安","en":"Wan'an"}
@@ -2778,16 +2772,17 @@
 {"id":"兰封","kind":"place","zh":"兰仪县","en":"Lanyi County"}
 {"id":"鄂","kind":"place","zh":"鄂","en":"E"}
 {"id":"阳夏","kind":"place","zh":"阳夏","en":"Yangjia"}
-{"id":"巨鹿郡","kind":"place","zh":"巨鹿郡","en":"Julu Commandery"}
+{"id":"巨鹿郡","kind":"place","zh":"廮陶","en":"Yingtao"}
 {"id":"台西","kind":"place","zh":"台西","en":"Taixi"}
 {"id":"黄州","kind":"place","zh":"西阳","en":"Xiyang"}
 {"id":"黄州","kind":"place","zh":"黄州","en":"Huangzhou"}
 {"id":"邾（湖北黄冈西北）","kind":"place","zh":"邾","en":"Zhu"}
 {"id":"新集","kind":"place","zh":"新集","en":"Xinji"}
 {"id":"陈州","kind":"place","zh":"宛丘","en":"Wanqiu"}
-{"id":"陈州","kind":"place","zh":"陈","en":"Chen"}
+{"id":"陈州","kind":"place","zh":"陈县","en":"Chen County"}
 {"id":"陈州","kind":"place","zh":"陈县（陈郡）","en":"Chen County (Chen Commandery)"}
 {"id":"陈州","kind":"place","zh":"陈州","en":"Chenzhou"}
+{"id":"陈州","kind":"place","zh":"陈","en":"Chen"}
 {"id":"张家口","kind":"place","zh":"张家口","en":"Zhangjiakou"}
 {"id":"武昌","kind":"place","zh":"武昌","en":"Wuchang"}
 {"id":"武昌","kind":"place","zh":"武昌（鄂县）","en":"Wuchang (E County)"}
@@ -2823,11 +2818,10 @@
 {"id":"鼓","kind":"place","zh":"下曲阳","en":"Xiaquyang"}
 {"id":"黄（河南潢川西北（黄国故城））","kind":"place","zh":"黄","en":"Huang"}
 {"id":"外黄","kind":"place","zh":"外黄","en":"Waihuang"}
-{"id":"定州","kind":"place","zh":"中山郡","en":"Zhongshan Commandery"}
+{"id":"定州","kind":"place","zh":"卢奴","en":"Lunu"}
 {"id":"定州","kind":"place","zh":"中山","en":"Zhongshan"}
 {"id":"定州","kind":"place","zh":"中山（卢奴）","en":"Zhongshan (Lunu)"}
 {"id":"定州","kind":"place","zh":"定州","en":"Dingzhou"}
-{"id":"定州","kind":"place","zh":"中山国","en":"Zhongshan Kingdom"}
 {"id":"定州","kind":"place","zh":"顾","en":"Gu"}
 {"id":"麻城","kind":"place","zh":"麻城","en":"Macheng"}
 {"id":"麻城","kind":"place","zh":"麻城县","en":"Macheng County"}
@@ -2899,7 +2893,7 @@
 {"id":"濮州","kind":"place","zh":"鄄","en":"Juan"}
 {"id":"安平","kind":"place","zh":"博陵（安平）","en":"Boling (Anping)"}
 {"id":"深州（河北深州）","kind":"place","zh":"深州","en":"Shenzhou"}
-{"id":"博陵郡","kind":"place","zh":"博陵郡","en":"Boling Commandery"}
+{"id":"博陵郡","kind":"place","zh":"博陵","en":"Boling"}
 {"id":"定陶","kind":"place","zh":"陶丘","en":"Taoqiu"}
 {"id":"定陶","kind":"place","zh":"定陶","en":"Dingtao"}
 {"id":"定陶","kind":"place","zh":"定陶（济阴）","en":"Dingtao (Jiyin)"}
@@ -2928,12 +2922,11 @@
 {"id":"商丘","kind":"place","zh":"南京应天府","en":"Yingtian Fu (Southern Capital)"}
 {"id":"衡水","kind":"place","zh":"衡水","en":"Hengshui"}
 {"id":"衡水","kind":"place","zh":"衡水县","en":"Hengshui County"}
-{"id":"妫州","kind":"place","zh":"上谷郡","en":"Shanggu Commandery"}
+{"id":"妫州","kind":"place","zh":"沮阳","en":"Juyang"}
 {"id":"妫州","kind":"place","zh":"沮阳（上谷）","en":"Juyang (Shanggu)"}
 {"id":"妫州","kind":"place","zh":"怀来","en":"Huailai"}
 {"id":"妫州","kind":"place","zh":"妫州","en":"Guizhou"}
 {"id":"妫州","kind":"place","zh":"怀戎","en":"Huairong"}
-{"id":"妫州","kind":"place","zh":"沮阳","en":"Juyang"}
 {"id":"造阳（115.68,41.28）","kind":"place","zh":"造阳","en":"Zaoyang"}
 {"id":"沽源","kind":"place","zh":"沽源","en":"Guyuan"}
 {"id":"蓼","kind":"place","zh":"蓼","en":"Liao"}
@@ -2952,8 +2945,7 @@
 {"id":"会昌","kind":"place","zh":"会昌","en":"Huichang"}
 {"id":"会昌","kind":"place","zh":"会昌县","en":"Huichang County"}
 {"id":"海昏","kind":"place","zh":"海昏","en":"Haihun"}
-{"id":"清河国","kind":"place","zh":"甘陵国","en":"Ganling Kingdom"}
-{"id":"清河国","kind":"place","zh":"清河国","en":"Qinghe Kingdom"}
+{"id":"清河国","kind":"place","zh":"甘陵","en":"Ganling"}
 {"id":"颍州","kind":"place","zh":"胡","en":"Hu"}
 {"id":"颍州","kind":"place","zh":"汝阴","en":"Ruyin"}
 {"id":"颍州","kind":"place","zh":"阜阳","en":"Fuyang"}
@@ -3003,6 +2995,7 @@
 {"id":"居庸关","kind":"place","zh":"居庸塞","en":"Juyong Pass"}
 {"id":"贝子庙","kind":"place","zh":"贝子庙","en":"Beizimiao"}
 {"id":"易京","kind":"place","zh":"易京","en":"Yijing"}
+{"id":"易京","kind":"place","zh":"易县","en":"Yi County"}
 {"id":"莫州","kind":"place","zh":"任丘","en":"Renqiu"}
 {"id":"莫州","kind":"place","zh":"莫州","en":"Mozhou"}
 {"id":"莫州","kind":"place","zh":"瀛州鄚县","en":"Mo County, Yingzhou"}
@@ -3027,7 +3020,7 @@
 {"id":"上都","kind":"place","zh":"开平（上都）","en":"Kaiping (Shangdu)"}
 {"id":"上都","kind":"place","zh":"上都","en":"Shangdu"}
 {"id":"教场铺","kind":"place","zh":"教场铺","en":"Jiaochangpu"}
-{"id":"河间国","kind":"place","zh":"河间国","en":"Hejian Kingdom"}
+{"id":"河间国","kind":"place","zh":"乐成陵","en":"Lechengling"}
 {"id":"滦河上","kind":"place","zh":"滦河上","en":"Upper Luan River"}
 {"id":"乐成（河间国治）","kind":"place","zh":"河间","en":"Hejian"}
 {"id":"乐成（河间国治）","kind":"place","zh":"乐成（河间）","en":"Lecheng (Hejian)"}
@@ -3075,7 +3068,7 @@
 {"id":"尉迟寺","kind":"place","zh":"尉迟寺","en":"Yuchisi"}
 {"id":"永城","kind":"place","zh":"永城","en":"Yongcheng"}
 {"id":"永城","kind":"place","zh":"永城县","en":"Yongcheng County"}
-{"id":"东平国","kind":"place","zh":"东平国","en":"Dongping Kingdom"}
+{"id":"东平国","kind":"place","zh":"无盐","en":"Wuyan"}
 {"id":"砀","kind":"place","zh":"砀","en":"Dang"}
 {"id":"多伦","kind":"place","zh":"多伦","en":"Duolun"}
 {"id":"平陆（山东汶上北）","kind":"place","zh":"平陆","en":"Pinglu"}
@@ -3098,7 +3091,7 @@
 {"id":"平阴","kind":"place","zh":"平阴","en":"Pingyin"}
 {"id":"德州（陵城）","kind":"place","zh":"德州","en":"Dezhou"}
 {"id":"任","kind":"place","zh":"任","en":"Ren"}
-{"id":"任","kind":"place","zh":"任城国","en":"Rencheng Kingdom"}
+{"id":"任","kind":"place","zh":"任城","en":"Rencheng"}
 {"id":"任","kind":"place","zh":"济宁","en":"Jining"}
 {"id":"任","kind":"place","zh":"济宁州","en":"Jining Zhou"}
 {"id":"临川","kind":"place","zh":"临川","en":"Linchuan"}
@@ -3114,7 +3107,7 @@
 {"id":"丰宁","kind":"place","zh":"丰宁","en":"Fengning"}
 {"id":"丰宁","kind":"place","zh":"大阁儿","en":"Dage'er"}
 {"id":"通州（北京通州）","kind":"place","zh":"通州","en":"Tongzhou"}
-{"id":"济北国","kind":"place","zh":"济北国","en":"Jibei Kingdom"}
+{"id":"济北国","kind":"place","zh":"卢县","en":"Lu County"}
 {"id":"汕头","kind":"place","zh":"汕头","en":"Shantou"}
 {"id":"饶州","kind":"place","zh":"番","en":"Po"}
 {"id":"饶州","kind":"place","zh":"鄱阳","en":"Poyang"}
@@ -3123,7 +3116,7 @@
 {"id":"卢","kind":"place","zh":"卢","en":"Lu"}
 {"id":"南皮","kind":"place","zh":"南皮","en":"Nanpi"}
 {"id":"南皮","kind":"place","zh":"南皮（渤海）","en":"Nanpi (Bohai)"}
-{"id":"沛国","kind":"place","zh":"沛国","en":"Pei Kingdom"}
+{"id":"沛国","kind":"place","zh":"相县","en":"Xiang County"}
 {"id":"连城","kind":"place","zh":"连城","en":"Liancheng"}
 {"id":"连城","kind":"place","zh":"连城县","en":"Liancheng County"}
 {"id":"遂","kind":"place","zh":"遂","en":"Sui"}
@@ -3132,7 +3125,7 @@
 {"id":"寿春","kind":"place","zh":"寿州","en":"Shouzhou"}
 {"id":"寿春","kind":"place","zh":"安丰（宋）","en":"Anfeng (Song)"}
 {"id":"相","kind":"place","zh":"相","en":"Xiang"}
-{"id":"渔阳郡","kind":"place","zh":"渔阳郡","en":"Yuyang Commandery"}
+{"id":"渔阳郡","kind":"place","zh":"渔阳","en":"Yuyang"}
 {"id":"巴厘巴板","kind":"place","zh":"巴厘巴板","en":"Balikpapan"}
 {"id":"兖州","kind":"place","zh":"瑕丘","en":"Xiaqiu"}
 {"id":"兖州","kind":"place","zh":"兖州","en":"Yanzhou"}
@@ -3148,6 +3141,7 @@
 {"id":"黎川","kind":"place","zh":"新城县","en":"Xincheng County"}
 {"id":"萧","kind":"place","zh":"萧","en":"Xiao"}
 {"id":"小沛","kind":"place","zh":"小沛","en":"Xiaopei"}
+{"id":"小沛","kind":"place","zh":"沛县","en":"Pei County"}
 {"id":"桐","kind":"place","zh":"桐","en":"Tong"}
 {"id":"沧州（旧州）","kind":"place","zh":"沧州","en":"Cangzhou"}
 {"id":"沧州（旧州）","kind":"place","zh":"南皮（渤海）","en":"Nanpi (Bohai)"}
@@ -3192,7 +3186,7 @@
 {"id":"合肥","kind":"place","zh":"庐州","en":"Luzhou"}
 {"id":"合肥新城","kind":"place","zh":"合肥新城","en":"Hefei New City"}
 {"id":"阳关（山东泰安东南）","kind":"place","zh":"阳关","en":"Yang Pass"}
-{"id":"泰山郡","kind":"place","zh":"泰山郡","en":"Taishan Commandery"}
+{"id":"泰山郡","kind":"place","zh":"奉高","en":"Fenggao"}
 {"id":"泰山郡","kind":"place","zh":"奉高（泰山）","en":"Fenggao (Taishan)"}
 {"id":"永安","kind":"place","zh":"永安","en":"Yong'an"}
 {"id":"永安","kind":"place","zh":"永安县","en":"Yong'an County"}
@@ -3203,7 +3197,7 @@
 {"id":"白檀","kind":"place","zh":"白檀","en":"Baitan"}
 {"id":"禹会村","kind":"place","zh":"禹会村","en":"Yuhuicun"}
 {"id":"卞","kind":"place","zh":"卞","en":"Bian"}
-{"id":"济南国","kind":"place","zh":"济南国","en":"Jinan Kingdom"}
+{"id":"济南国","kind":"place","zh":"东平陵","en":"Dongpingling"}
 {"id":"渔阳","kind":"place","zh":"无终","en":"Wuzhong"}
 {"id":"渔阳","kind":"place","zh":"渔阳","en":"Yuyang"}
 {"id":"渔阳","kind":"place","zh":"蓟县","en":"Jixian"}
@@ -3262,8 +3256,7 @@
 {"id":"濡须","kind":"place","zh":"濡须","en":"Ruxu"}
 {"id":"濡须坞","kind":"place","zh":"濡须坞","en":"Ruxu Fort"}
 {"id":"费","kind":"place","zh":"费","en":"Bi"}
-{"id":"乐安国","kind":"place","zh":"乐安郡","en":"Le'an Commandery"}
-{"id":"乐安国","kind":"place","zh":"乐安国","en":"Le'an Kingdom"}
+{"id":"乐安国","kind":"place","zh":"临济","en":"Linji"}
 {"id":"遵化","kind":"place","zh":"遵化","en":"Zunhua"}
 {"id":"遵化","kind":"place","zh":"景州","en":"Jingzhou"}
 {"id":"邳县","kind":"place","zh":"邳县","en":"Pixian"}
@@ -3284,7 +3277,7 @@
 {"id":"薄姑","kind":"place","zh":"薄姑","en":"Bogu"}
 {"id":"薄姑","kind":"place","zh":"薄姑（齐）","en":"Bogu (Qi)"}
 {"id":"唐山","kind":"place","zh":"唐山","en":"Tangshan"}
-{"id":"右北平郡","kind":"place","zh":"右北平郡","en":"Youbeiping Commandery"}
+{"id":"右北平郡","kind":"place","zh":"土垠","en":"Tuyin"}
 {"id":"庆州（内蒙古巴林右旗索博日嘎）","kind":"place","zh":"庆州","en":"Qingzhou"}
 {"id":"博昌","kind":"place","zh":"博昌","en":"Bochang"}
 {"id":"徐","kind":"place","zh":"徐","en":"Xu"}
@@ -3312,7 +3305,7 @@
 {"id":"沂州","kind":"place","zh":"开阳（琅邪）","en":"Kaiyang (Langya)"}
 {"id":"沂州","kind":"place","zh":"临沂","en":"Linyi"}
 {"id":"沂州","kind":"place","zh":"沂州","en":"Yizhou"}
-{"id":"琅邪国","kind":"place","zh":"琅邪国","en":"Langya Kingdom"}
+{"id":"琅邪国","kind":"place","zh":"开阳","en":"Kaiyang"}
 {"id":"鄅","kind":"place","zh":"鄅","en":"Yu"}
 {"id":"临淄","kind":"place","zh":"临淄","en":"Linzi"}
 {"id":"鸠兹","kind":"place","zh":"鸠兹","en":"Jiuzi"}
@@ -3358,7 +3351,7 @@
 {"id":"宣州","kind":"place","zh":"宛陵（宣城）","en":"Wanling (Xuancheng)"}
 {"id":"宣州","kind":"place","zh":"宣城","en":"Xuancheng"}
 {"id":"宣州","kind":"place","zh":"宣州","en":"Xuanzhou"}
-{"id":"剧","kind":"place","zh":"剧","en":"Ju"}
+{"id":"剧","kind":"place","zh":"剧县","en":"Ju County"}
 {"id":"沭阳","kind":"place","zh":"沭阳","en":"Shuyang"}
 {"id":"沭阳","kind":"place","zh":"沭阳县","en":"Shuyang County"}
 {"id":"北阴阳营","kind":"place","zh":"北阴阳营","en":"Beiyinyangying"}
@@ -3381,7 +3374,7 @@
 {"id":"莒","kind":"place","zh":"莒","en":"Ju"}
 {"id":"莒","kind":"place","zh":"莒县","en":"Juxian"}
 {"id":"莒","kind":"place","zh":"莒州","en":"Juzhou"}
-{"id":"北海国","kind":"place","zh":"北海国","en":"Beihai Kingdom"}
+{"id":"北海国","kind":"place","zh":"剧县","en":"Ju County"}
 {"id":"衢州","kind":"place","zh":"衢州","en":"Quzhou"}
 {"id":"平州","kind":"place","zh":"平州","en":"Pingzhou"}
 {"id":"平州","kind":"place","zh":"令支","en":"Lingzhi"}
@@ -3423,6 +3416,7 @@
 {"id":"福州","kind":"place","zh":"侯官（晋安）","en":"Houguan (Jin'an)"}
 {"id":"福州","kind":"place","zh":"福州","en":"Fuzhou"}
 {"id":"福州","kind":"place","zh":"福州（隆武）","en":"Fuzhou (Longwu)"}
+{"id":"福州","kind":"place","zh":"东侯官（东冶）","en":"Donghouguan (Dongye)"}
 {"id":"福州","kind":"place","zh":"福州（行朝）","en":"Fuzhou (court in flight)"}
 {"id":"福州","kind":"place","zh":"泉州","en":"Quanzhou"}
 {"id":"福州","kind":"place","zh":"福州（长乐府）","en":"Fuzhou (Changle Fu)"}
@@ -3445,6 +3439,7 @@
 {"id":"润州","kind":"place","zh":"京口","en":"Jingkou"}
 {"id":"润州","kind":"place","zh":"镇江","en":"Zhenjiang"}
 {"id":"润州","kind":"place","zh":"润州","en":"Runzhou"}
+{"id":"润州","kind":"place","zh":"丹徒","en":"Dantu"}
 {"id":"扬州","kind":"place","zh":"邗","en":"Han"}
 {"id":"扬州","kind":"place","zh":"广陵","en":"Guangling"}
 {"id":"扬州","kind":"place","zh":"扬州","en":"Yangzhou"}
@@ -3560,8 +3555,7 @@
 {"id":"海安","kind":"place","zh":"海安镇","en":"Hai'an Town"}
 {"id":"即墨南","kind":"place","zh":"即墨南","en":"Jimonan"}
 {"id":"马利韦莱斯","kind":"place","zh":"马利韦莱斯","en":"Mariveles"}
-{"id":"黄","kind":"place","zh":"东莱郡","en":"Donglai Commandery"}
-{"id":"黄","kind":"place","zh":"黄县","en":"Huangxian","by_era":{"Huang County":["清"],"Huangxian":["民国"]}}
+{"id":"黄","kind":"place","zh":"黄县","en":"Huangxian","by_era":{"Huang County":["秦汉","汉末","清"],"Huangxian":["民国"]}}
 {"id":"黄","kind":"place","zh":"黄","en":"Huang"}
 {"id":"西辽河","kind":"place","zh":"西辽河","en":"Xiliao River"}
 {"id":"彰化","kind":"place","zh":"彰化","en":"Zhanghua"}
@@ -3579,6 +3573,7 @@
 {"id":"碧瑶","kind":"place","zh":"碧瑶","en":"Baguio"}
 {"id":"且虑","kind":"place","zh":"且虑","en":"Julü"}
 {"id":"吴","kind":"place","zh":"吴","en":"Wu"}
+{"id":"吴","kind":"place","zh":"吴县","en":"Wu County"}
 {"id":"吴","kind":"place","zh":"吴县（吴郡）","en":"Wu County (Wu Commandery)"}
 {"id":"吴","kind":"place","zh":"苏州","en":"Suzhou"}
 {"id":"吴","kind":"place","zh":"平江（吴）","en":"Pingjiang (Wu)"}
@@ -3601,7 +3596,7 @@
 {"id":"葫芦岛","kind":"place","zh":"连山","en":"Lianshan"}
 {"id":"南通","kind":"place","zh":"南通","en":"Nantong"}
 {"id":"南通","kind":"place","zh":"通州","en":"Tongzhou"}
-{"id":"辽西郡","kind":"place","zh":"辽西郡","en":"Liaoxi Commandery"}
+{"id":"辽西郡","kind":"place","zh":"阳乐","en":"Yangle"}
 {"id":"甲万那端","kind":"place","zh":"甲万那端","en":"Cabanatuan"}
 {"id":"新竹","kind":"place","zh":"新竹","en":"Hsinchu"}
 {"id":"新竹","kind":"place","zh":"淡水厅","en":"Danshui Subprefecture"}
@@ -3669,7 +3664,7 @@
 {"id":"宜兰","kind":"place","zh":"噶玛兰","en":"Gamalan"}
 {"id":"显州","kind":"place","zh":"显州","en":"Xianzhou"}
 {"id":"柳城（辽宁北镇一带）","kind":"place","zh":"柳城（怀远镇）","en":"Liucheng (Huaiyuan Garrison)"}
-{"id":"辽东属国","kind":"place","zh":"辽东属国","en":"Liaodong Dependent State"}
+{"id":"辽东属国","kind":"place","zh":"无虑","en":"Wulü"}
 {"id":"卑沙城","kind":"place","zh":"卑沙城","en":"Bisa Fortress"}
 {"id":"王爷庙","kind":"place","zh":"王爷庙","en":"Wangyemiao"}
 {"id":"三宝颜","kind":"place","zh":"三宝颜","en":"Zamboanga"}
@@ -3730,7 +3725,7 @@
 {"id":"本溪","kind":"place","zh":"本溪湖","en":"Benxihu"}
 {"id":"铁岭","kind":"place","zh":"铁岭","en":"Tieling"}
 {"id":"宿务","kind":"place","zh":"宿务","en":"Cebu"}
-{"id":"玄菟郡","kind":"place","zh":"玄菟郡","en":"Xuantu Commandery"}
+{"id":"玄菟郡","kind":"place","zh":"高句骊县","en":"Gaogouli County"}
 {"id":"夫余西南","kind":"place","zh":"夫余西南","en":"Fuyuxinan"}
 {"id":"新城","kind":"place","zh":"新城","en":"Sinseong"}
 {"id":"新城","kind":"place","zh":"抚顺","en":"Fushun"}
@@ -3760,7 +3755,7 @@
 {"id":"卡加延德奥罗","kind":"place","zh":"卡加延德奥罗","en":"Cagayan de Oro"}
 {"id":"卡加延德奥罗","kind":"place","zh":"卡加延德米萨米斯","en":"Cagayan de Misamis"}
 {"id":"哈达","kind":"place","zh":"哈达","en":"Hada"}
-{"id":"高句骊","kind":"place","zh":"高句骊","en":"Gaogouli"}
+{"id":"高句骊","kind":"place","zh":"高句骊县","en":"Gaogouli County"}
 {"id":"公主岭","kind":"place","zh":"公主岭","en":"Gongzhuling"}
 {"id":"赫图阿拉","kind":"place","zh":"赫图阿拉","en":"Hetu Ala"}
 {"id":"扶余","kind":"place","zh":"扶余","en":"Fuyu"}
@@ -3791,7 +3786,7 @@
 {"id":"安州（朝鲜安州（清川江口））","kind":"place","zh":"安州","en":"Anju"}
 {"id":"海州（朝鲜海州）","kind":"place","zh":"海州","en":"Haeju"}
 {"id":"带方","kind":"place","zh":"带方","en":"Daifang"}
-{"id":"平壤","kind":"place","zh":"乐浪郡","en":"Lelang Commandery"}
+{"id":"平壤","kind":"place","zh":"朝鲜县","en":"Chaoxian County"}
 {"id":"平壤","kind":"place","zh":"平壤","en":"Pyongyang"}
 {"id":"平壤","kind":"place","zh":"平壤（长安城）","en":"Pyongyang (Jangan Fortress)"}
 {"id":"平壤","kind":"place","zh":"平壤（北朝鲜临时人民委员会）","en":"Pyongyang (Provisional People's Committee for North Korea)"}

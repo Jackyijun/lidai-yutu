@@ -122,7 +122,7 @@ TEXT2 = {
                    "武帝为起冢茂陵旁，象祁连山。",
                  de="Lü Jia, chancellor of Nanyue, killed his king and the Han envoys; in Yuanding 5 Lu Bode and Yang Pu advanced by five routes and in the winter "
                     "of year 6 took Panyu, making the land into the nine commanderies of Nanhai, Cangwu, Yulin, Hepu, Jiaozhi, Jiuzhen, Rinan, Zhuya and Dan'er. "
-                    "On the way back the army destroyed Qielan; the king of Yelang came to court and his land became Zangke Commandery, while Yuexi, Shenli, "
+                    "On the way back the army destroyed Julan; the king of Yelang came to court and his land became Zangke Commandery, while Yuexi, Shenli, "
                     "Wenshan and Wudu commanderies were also set up. That year Li Xi attacked the Western Qiang and a Protector of the Qiang was appointed; "
                     "Zhang Qian had returned from his second mission to the west in 115 BC. Huo Qubing had died in 117 BC, aged twenty-four; the emperor "
                     "built him a tomb in the shape of the Qilian Mountains beside his own mausoleum at Maoling."),
