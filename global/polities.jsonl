@@ -1109,6 +1109,7 @@
 {"id":"兰芳公司","n":"兰芳公司","kind":"state","eras":["qing"],"refs":["qing:兰芳"],"colors":{"qing":["#3B8F93","#39A4A9"]},"en":"Lanfang Kongsi"}
 {"id":"关东州","n":"关东州","kind":"zhen","eras":["qing","minguo-xinzhongguo"],"refs":["qing:关东州","minguo-xinzhongguo:关东州"],"colors":{"qing":["#89668F","#A074A6"],"minguo-xinzhongguo":["#89668F","#A074A6"]},"en":"Kwantung Leased Territory"}
 {"id":"关岛","n":"关岛","kind":"zhen","eras":["qing","minguo-xinzhongguo"],"refs":["qing:关岛","minguo-xinzhongguo:关岛"],"colors":{"qing":["#8BB2BE","#92C8D8"],"minguo-xinzhongguo":["#8BB2BE","#92C8D8"]},"en":"Guam"}
+{"id":"兴义回民军","n":"兴义回民军","kind":"state","eras":["qing"],"refs":["qing:兴义回民军"],"colors":{"qing":["#96796E","#B08878"]},"en":"Muslim rebels of Xingyi"}
 {"id":"占巴塞","n":"占巴塞","kind":"state","eras":["qing"],"refs":["qing:占巴塞"],"colors":{"qing":["#8B8147","#9F934B"]},"en":"Champasak"}
 {"id":"卡塔尔","n":"卡塔尔","kind":"state","eras":["qing","minguo-xinzhongguo"],"refs":["qing:卡塔尔","minguo-xinzhongguo:卡塔尔"],"colors":{"qing":["#D2BA91","#EACD97"],"minguo-xinzhongguo":["#D2BA91","#EACD97"]},"en":"Qatar"}
 {"id":"卡拉特汗国","n":"卡拉特汗国","kind":"state","eras":["qing","minguo-xinzhongguo"],"refs":["qing:卡拉特","minguo-xinzhongguo:卡拉特"],"colors":{"qing":["#90CBC4","#95E2D8"],"minguo-xinzhongguo":["#90CBC4","#95E2D8"]},"en":"Khanate of Kalat"}
@@ -1156,6 +1157,7 @@
 {"id":"帕米尔（俄国强占）","n":"帕米尔（俄国强占）","kind":"zhen","eras":["qing","minguo-xinzhongguo"],"refs":["qing:俄占帕米尔","minguo-xinzhongguo:俄占帕米尔"],"colors":{"qing":["#95777F","#AF8590"],"minguo-xinzhongguo":["#95777F","#AF8590"]},"en":"Pamirs (seized by Russia)"}
 {"id":"广州湾","n":"广州湾","kind":"zhen","eras":["qing","minguo-xinzhongguo"],"refs":["qing:广州湾","minguo-xinzhongguo:广州湾"],"colors":{"qing":["#8ECACF","#93E1E7"],"minguo-xinzhongguo":["#8ECACF","#93E1E7"]},"en":"Guangzhouwan"}
 {"id":"庙街（俄国强占）","n":"庙街（俄国强占）","kind":"zhen","eras":["qing"],"refs":["qing:俄占庙街"],"colors":{"qing":["#3B8F93","#39A4A9"]},"en":"Nikolayevsk (seized by Russia)"}
+{"id":"延陵国（吴凌云）","n":"延陵国（吴凌云）","kind":"state","eras":["qing"],"refs":["qing:吴凌云"],"colors":{"qing":["#CA8E79","#E59D83"]},"en":"Yanling Kingdom (Wu Lingyun)"}
 {"id":"德国","n":"德国","kind":"state","eras":["qing","minguo-xinzhongguo"],"refs":["qing:德国","minguo-xinzhongguo:德国"],"colors":{"qing":["#7CB6C0","#80CCD9"],"minguo-xinzhongguo":["#7CB6C0","#80CCD9"]},"en":"Germany"}
 {"id":"德属新几内亚","n":"德属新几内亚","kind":"zhen","eras":["qing","minguo-xinzhongguo"],"refs":["qing:德属新几内亚","minguo-xinzhongguo:德属新几内亚"],"colors":{"qing":["#A37D61","#BD8D68"],"minguo-xinzhongguo":["#A37D61","#BD8D68"]},"en":"German New Guinea"}
 {"id":"意大利","n":"意大利","kind":"state","eras":["qing","minguo-xinzhongguo"],"refs":["qing:意大利","minguo-xinzhongguo:意大利"],"colors":{"qing":["#CCA088","#E7B091"],"minguo-xinzhongguo":["#CCA088","#E7B091"]},"en":"Italy"}
@@ -1184,6 +1186,7 @@
 {"id":"海峡殖民地","n":"海峡殖民地","kind":"zhen","eras":["qing","minguo-xinzhongguo"],"refs":["qing:海峡殖民地","minguo-xinzhongguo:海峡殖民地"],"colors":{"qing":["#DDB597","#F8C59F"],"minguo-xinzhongguo":["#DDB597","#F8C59F"]},"en":"Straits Settlements"}
 {"id":"海得拉巴（尼扎姆）","n":"海得拉巴（尼扎姆）","kind":"state","eras":["qing","minguo-xinzhongguo"],"refs":["qing:海得拉巴","minguo-xinzhongguo:海得拉巴"],"colors":{"qing":["#69A4A9","#6CBAC0"],"minguo-xinzhongguo":["#69A4A9","#6CBAC0"]},"en":"Hyderabad (Nizam)"}
 {"id":"湖南（清）","n":"湖南","kind":"zhen","eras":["qing"],"refs":["qing:湖南"],"colors":{"qing":["#C6A59F","#E2B4AC"]},"en":"Hunan Province"}
+{"id":"滇南回民军","n":"滇南回民军","kind":"state","eras":["qing"],"refs":["qing:滇南回民军"],"colors":{"qing":["#917788","#AA859D"]},"en":"Muslim rebels of southern Yunnan"}
 {"id":"澳大利亚","n":"澳大利亚","kind":"state","eras":["qing","minguo-xinzhongguo"],"refs":["qing:澳大利亚","minguo-xinzhongguo:澳大利亚"],"colors":{"qing":["#8B895D","#9E9C63"],"minguo-xinzhongguo":["#8B895D","#9E9C63"]},"en":"Australia"}
 {"id":"特鲁西尔诸国","n":"特鲁西尔诸国","kind":"zhen","eras":["qing","minguo-xinzhongguo"],"refs":["qing:特鲁西尔","minguo-xinzhongguo:特鲁西尔"],"colors":{"qing":["#8BB2BE","#92C8D8"],"minguo-xinzhongguo":["#8BB2BE","#92C8D8"]},"en":"Trucial States"}
 {"id":"猛卯三角地（英国永租）","n":"猛卯三角地（英国永租）","kind":"zhen","eras":["qing","minguo-xinzhongguo"],"refs":["qing:南坎","minguo-xinzhongguo:南坎"],"colors":{"qing":["#5B84AE","#6497CA"],"minguo-xinzhongguo":["#5B84AE","#6497CA"]},"en":"Namwan Assigned Tract (perpetual British lease)","alias":["南坎（英国永租）"]}
@@ -1207,6 +1210,7 @@
 {"id":"西山朝","n":"西山朝","kind":"state","eras":["qing"],"refs":["qing:西山"],"colors":{"qing":["#A56C87","#BF799A"]},"en":"Tây Sơn dynasty"}
 {"id":"西藏地方政府（噶厦）","n":"西藏地方政府（噶厦）","kind":"state","eras":["qing","minguo-xinzhongguo"],"refs":["qing:西藏","minguo-xinzhongguo:西藏"],"colors":{"qing":["#6E9170","#79A67C"],"minguo-xinzhongguo":["#6E9170","#79A67C"]},"en":"Tibet","names":["西藏","西藏地方政府（噶厦）"],"kinds":{"qing":"zhen","minguo-xinzhongguo":"state"}}
 {"id":"贡榜","n":"贡榜","kind":"state","eras":["qing"],"refs":["qing:贡榜"],"colors":{"qing":["#8775A9","#9B84C4"]},"en":"Konbaung"}
+{"id":"贵州号军","n":"贵州号军","kind":"state","eras":["qing"],"refs":["qing:号军"],"colors":{"qing":["#93BB8B","#A0D196"]},"en":"Haojun rebels of Guizhou"}
 {"id":"赞德王朝","n":"赞德王朝","kind":"state","eras":["qing"],"refs":["qing:赞德"],"colors":{"qing":["#6D7EB1","#7B8FCD"]},"en":"Zand dynasty"}
 {"id":"赫拉特（萨多宰）","n":"赫拉特（萨多宰）","kind":"state","eras":["qing"],"refs":["qing:赫拉特"],"colors":{"qing":["#3D8D9B","#3CA2B3"]},"en":"Herat (Sadozais)"}
 {"id":"越南（阮朝）","n":"越南（阮朝）","kind":"state","eras":["qing"],"refs":["qing:越南"],"colors":{"qing":["#7F7D97","#918DB2"]},"en":"Việt Nam (Nguyễn dynasty)"}

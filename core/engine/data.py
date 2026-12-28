@@ -191,6 +191,8 @@ def spec(slug):
                            reach = 本卷的默认可达代价（不写取 config.toml [outer] reach 的 130；史前卷的文化分布是遗址周围的一片，写得小）
       outer = "box"        box 以内的陆地全部分给代价最近的点，不按可达代价截断；外缘由不属任何一方的点（·）定（春秋、战国）
       walls = true / prov_walls = true   烧国界墙（全局表 global/walls.toml）/ 今中国省界弱墙（民国）
+      walls = "dated"      只烧注了起年、本遍有节点在起止之内的几段（条约早已划定的：额尔古纳河 1689 年、恰克图界 1727 年等），
+                           其余今国界一概不用（清卷 1842 年以前的一遍）
       simplify = 0.25      覆盖简化容差（格），不写取 config.toml 的 [trace] simplify（0.06）；视野大、节点多的卷放宽，免得页面过大
       far_islands = true   远洋小岛也并入最近的一方（民国卷：殖民地、委任统治地的群岛多没有归属点）；缺省只认离有主地闭运算半径以内的
       zones = true         二级区划（汉末卷的州）：各点所在的区划块取 v1 节点的 zone（本卷第 1 段逐节点写出），
@@ -446,8 +448,9 @@ def wall_table():
     return t
 
 
-def wall_view(times, T=None):
+def wall_view(times, T=None, dated=False):
     """一卷用到的国界墙表：global/walls.toml 去掉对这一卷没有意义的时效。times 是本卷各节点的月序号。
+    dated（[engine] walls = "dated"）：只留注了起年、有节点在起止之内的 ne_var 与 manual，都按时效烧，不当常设墙。
     ne_var 的起止涵盖本卷每一个节点的（如清卷以后的卷之于 1858 年起的黑龙江界），那段今国界在这一卷就是常设墙：
     它的框从 ne_skip 里去掉，这段 ne_var 也不再另作有时效的墙；manual 涵盖每一个节点的改作常设（去掉 from、to）；
     一个节点也不在起止之内的 ne_var、manual 去掉。
@@ -458,6 +461,11 @@ def wall_view(times, T=None):
     span = lambda w: (_month(w["from"]) if "from" in w else -10 ** 9, _month(w["to"]) if "to" in w else 10 ** 9)
     always = lambda w: span(w)[0] <= t0 and t1 < span(w)[1]
     never = lambda w: not any(span(w)[0] <= t < span(w)[1] for t in times)
+    if dated:
+        for k in ("ne_var", "manual"):
+            T[k] = [w for w in T.get(k, []) if "from" in w and not never(w)]
+        T["ne_skip"] = [w for w in T.get("ne_skip", []) if w["name"] in {v["skip"] for v in T["ne_var"]}]
+        return T
     fixed_boxes = {w["skip"] for w in T.get("ne_var", []) if always(w)}
     # 本卷没有一个节点在起止之内的不要：引擎把各段有时效的墙都并进位移场的避让范围（core/engine/build.py 的 wallm），
     # 留着会让不相干的卷界线微变、指纹也变。它的框照旧从常设墙里扣去
@@ -476,7 +484,12 @@ def walls(slug, s, times):
     prov = 今中国省界（弱墙）、var = [(名称, 折线, 起月, 止月)]；折线都是经纬度点列。没有墙的卷返回 None"""
     if not s.get("walls"):
         return None
-    T = wall_view(times)
+    dated = s["walls"] == "dated"
+    if not dated and s["walls"] is not True:
+        sys.exit(f"eras/{slug}/era.toml [engine] walls 只能是 true、false 或 \"dated\"")
+    if dated and s.get("prov_walls"):
+        sys.exit(f"eras/{slug}/era.toml [engine] walls = \"dated\" 时不能写 prov_walls")
+    T = wall_view(times, dated=dated)
     skips = {w["name"]: w["poly"] for w in T.get("ne_skip", [])}
     W, E, S, N = s["box"]
     BB = box(W - 1, S - 1, E + 1, N + 1)
@@ -501,7 +514,7 @@ def walls(slug, s, times):
 
     timed = lambda w: "from" in w or "to" in w
     span = lambda w: (_month(w["from"]) if "from" in w else -10 ** 9, _month(w["to"]) if "to" in w else 10 ** 9)
-    fixed = lines(fixed_g) + [seg(w["line"]) for w in T.get("manual", []) if not timed(w)]
+    fixed = [] if dated else lines(fixed_g) + [seg(w["line"]) for w in T.get("manual", []) if not timed(w)]
     var = [(w["name"], [seg(w["line"])], *span(w)) for w in T.get("manual", []) if timed(w)]
     var += [(w["name"], lines(bl.intersection(shapely.Polygon(skips[w["skip"]]))), *span(w)) for w in T.get("ne_var", [])]
     prov = []
@@ -542,7 +555,7 @@ def fingerprint(slug, b=None):
         if ps.get("outer") == "reach" and (i == 0 or ps.get("seeds") != P[0][0].get("seeds")):   # 各点可达倍数
             h.update(js(sorted(reach_mult(slug, ps).items())))
         if ps.get("walls"):                           # 国界墙表（按本遍节点的年代取舍时效以后的；不算说明文字）
-            T = wall_view([N[j][0] for j in idx])
+            T = wall_view([N[j][0] for j in idx], dated=ps["walls"] == "dated")
             h.update(js({k: [{f: v for f, v in w.items() if f != "note"} for w in T.get(k, [])] for k in ("ne_skip", "ne_var", "manual")}))
     if sp.get("zones"):                               # 区划块
         h.update(js(zones(slug, sp, b, N)))

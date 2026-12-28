@@ -76,7 +76,7 @@ eras/minguo-xinzhongguo/
 │   ├── AGENTS.md          content format and style rules (shared conventions when several people write)
 │   ├── nodes.txt          115 snapshots: year.month | era | title
 │   ├── desc/              snapshot descriptions, one file per period
-│   ├── seeds/             1,556 places: cn China (incl. Outer Mongolia, Xizang, Taiwan), ne Northeast Asia, se Southeast Asia and the Pacific, sw South, Central and West Asia
+│   ├── seeds/             1,569 places: cn China (incl. Outer Mongolia, Xizang, Taiwan), ne Northeast Asia, se Southeast Asia and the Pacific, sw South, Central and West Asia
 │   ├── snaps/             allegiance at each snapshot: cn1–cn7 seven periods of China, ne, se, sw three regions
 │   ├── units/             states, factions, base areas, colonial divisions: core.py the shared core, the rest by period and region
 │   ├── notes/             notes for the shared units in core.py
@@ -208,7 +208,7 @@ After changing Chinese, first run `python run.py` here so that the new Chinese i
 
 The territory parameters are not in this volume: the unified engine's general parameters are in the monorepo's `core/engine/config.toml`, and this volume's outer edge, computation extent, simplification tolerance and so on are under `[engine]` in `era.toml`; colors are in the monorepo's `global/palette.toml`.
 
-The border walls are in the monorepo's global table `global/walls.toml`: modern border stretches not used as permanent walls (Kashmir, the McMahon Line, the area around the Korean Military Demarcation Line), time-limited modern borders (the Korean Military Demarcation Line from 1953.07), and hand-drawn historical lines (the 38th parallel, the 17th parallel in Vietnam, the 50th parallel on Sakhalin, the northern limit of the Kwantung Leased Territory and the old border between North and South Yemen, optionally with start and end months); the strength of the walls (peak, half-width, the weak modern provincial walls, and the distance around places where no wall is burned) is in `[walls]` in `core/engine/config.toml`. The computation extent is under `[engine]` in `era.toml`: the outer box `box` (26°E–180°E, 11°S–72°N) and `exclude`, which cuts out Europe and Africa; both are read by the unified engine and by this volume's stage 1 (which veils the area outside it on the page). The parameters in this volume's `src/config.py`:
+The border walls are in the monorepo's global table `global/walls.toml`: modern border stretches not used as permanent walls (Kashmir, the McMahon Line, the area around the Korean Military Demarcation Line), time-limited modern borders (the Korean Military Demarcation Line from 1953.07), and hand-drawn historical lines (the 38th parallel, the 17th parallel in Vietnam, the 50th parallel on Sakhalin, the northern limit of the Kwantung Leased Territory, the limits of the Weihaiwei and Jiaozhou Bay leases and the old border between North and South Yemen, optionally with start and end months); the strength of the walls (peak, half-width, the weak modern provincial walls, and the distance around places where no wall is burned) is in `[walls]` in `core/engine/config.toml`. The computation extent is under `[engine]` in `era.toml`: the outer box `box` (26°E–180°E, 11°S–72°N) and `exclude`, which cuts out Europe and Africa; both are read by the unified engine and by this volume's stage 1 (which veils the area outside it on the page). The parameters in this volume's `src/config.py`:
 
 | Parameter | Default | Effect |
 |---|---|---|

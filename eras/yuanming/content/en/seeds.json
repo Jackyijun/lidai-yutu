@@ -85,7 +85,6 @@
   "mod": "Baita, Hohhot, Inner Mongolia",
   "n": {
    "丰州": "Fengzhou",
-   "归化城": "Guihua City",
    "天德府": "Tiande Fu",
    "丰州故城": "Old city of Fengzhou"
   }
@@ -939,7 +938,7 @@
   }
  },
  "叶赫": {
-  "mod": "Yehe, Lishu, Jilin",
+  "mod": "Yehe, Siping, Jilin",
   "n": {
    "叶赫": "Yehe",
    "叶赫故城": "Old city of Yehe"
@@ -1582,7 +1581,7 @@
   }
  },
  "宁古塔": {
-  "mod": "Jiujie, Hailin, Heilongjiang",
+  "mod": "Jiujie (Gucheng Village), Hailin, Heilongjiang",
   "n": {
    "宁古塔": "Ningguta"
   }
@@ -4330,7 +4329,8 @@
  "皮岛": {
   "mod": "Ka Island off Cholsan, North Pyongan, North Korea (Pi Island)",
   "n": {
-   "皮岛": "Pi Island"
+   "皮岛": "Pi Island",
+   "椵岛": "Kado Island"
   }
  },
  "盐井": {
@@ -5424,7 +5424,7 @@
   }
  },
  "郓州": {
-  "mod": "northwest of Dongping, Shandong",
+  "mod": "Zhoucheng, Dongping, Shandong",
   "n": {
    "东平府": "Dongping Fu",
    "郓州": "Yunzhou",
@@ -6574,6 +6574,61 @@
   "mod": "Pucheng, Fan County, Henan",
   "n": {
    "濮州": "Puzhou"
+  }
+ },
+ "归绥": {
+  "mod": "Hohhot, Inner Mongolia",
+  "n": {
+   "归绥": "Guisui",
+   "归化城": "Guihua City"
+  }
+ },
+ "吐鲁番": {
+  "mod": "Turpan, Xinjiang",
+  "n": {
+   "吐鲁番": "Turpan"
+  }
+ },
+ "拉古萨": {
+  "mod": "Dubrovnik, Croatia",
+  "n": {
+   "拉古萨": "Ragusa"
+  }
+ },
+ "瓦拉几亚": {
+  "mod": "Wallachian Plain, Romania",
+  "n": {
+   "瓦拉几亚": "Wallachia"
+  }
+ },
+ "摩尔达维亚": {
+  "mod": "Moldova and eastern Romania",
+  "n": {
+   "摩尔达维亚": "Moldavia"
+  }
+ },
+ "波斯尼亚": {
+  "mod": "central Bosnia and Herzegovina",
+  "n": {
+   "波斯尼亚": "Bosnia"
+  }
+ },
+ "奥里萨": {
+  "mod": "Odisha, India",
+  "n": {
+   "奥里萨": "Odisha"
+  }
+ },
+ "马尔瓦": {
+  "mod": "Ujjain–Dhar, Madhya Pradesh, India",
+  "n": {
+   "马尔瓦": "Malwa"
+  }
+ },
+ "弗里吉亚": {
+  "mod": "Eskişehir–Kütahya, Turkey",
+  "n": {
+   "弗里吉亚": "Phrygia"
   }
  }
 }

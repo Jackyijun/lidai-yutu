@@ -83,6 +83,7 @@ def own_seeds():
     for l in open(content / "names.txt", encoding="utf8"):
         if l.strip() and not l.startswith("#"):
             sid, body = l.split(None, 1)
+            if body.startswith("随="): continue            # 归属跟着另一点走，不是改名
             names[sid] = {part.split(":", 1)[1] for part in body.strip().removeprefix("N=").split(",")}
     return ids, names
 

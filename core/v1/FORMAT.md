@@ -29,7 +29,7 @@
 | `global/glossary.jsonl` | 全局译名表 | 是 |
 | `global/decisions.toml` | 人工决定：地点定组与城址、治所迁城、政权合并与 ID、山川画法、译名 | 是（手写） |
 | `global/palette.toml` | 全局配色：按政权全局 ID 定浅、深两色，主朝取所尚之色（《规范-页面》第三节）；`core/v1/overlay.py` 套用；新政权用 `tools/palette.py` 选色 | 是（手写） |
-| `global/walls.toml` | 国界墙：统一疆域引擎烧进代价栅格的今国界与手画的历史界线（《规范-数据与构建》第三节第 10 条「国界墙」），民国卷与清卷 1842 年起用 | 是（手写） |
+| `global/walls.toml` | 国界墙：统一疆域引擎烧进代价栅格的今国界与手画的历史界线（《规范-数据与构建》第三节第 10 条「国界墙」），民国卷与清卷 1842 年起用；元明卷与清卷 1842 年以前只用注了起年、当时已经定下的几段 | 是（手写） |
 | `global/corrections.toml` | 各卷页面里要改的内容（坐标以外） | 是（手写） |
 | `global/corrections.md` | 各卷改正清单：坐标、内容、英文 | 是 |
 | `global/junctions.toml` | 相邻两卷的衔接 | 是（手写） |

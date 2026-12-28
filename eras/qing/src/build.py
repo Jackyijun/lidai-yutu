@@ -72,8 +72,18 @@ def check_names(path, sid, names, a):
         raise SystemExit(f"{path.name} {sid}：N= 的改名年份要不早于 ^ 加入年、早于 ~ 退出年")
 
 
+def parse_follow(x, where):
+    """随=点 或 随=点,年:点,…：归属跟着哪个点走，中途改属的接写「年:点」（1646—1910 年）。返回 [(起用年, 点), …]"""
+    q = [y.split(":", 1) if ":" in y else ["0", y] for y in x[2:].split(",")]
+    if (not all(y.isdigit() and k for y, k in q) or [int(y) for y, _ in q] != sorted({int(y) for y, _ in q}) or q[0][0] != "0"
+            or not all(1645 < int(y) <= 1910 for y, _ in q[1:])):
+        raise SystemExit(f"随= 写错（写「随=点」或「随=点,年:点」，年份在 1646—1910 之间、递增）：{where}")
+    return [(int(y), k) for y, k in q]
+
+
 def read_seeds(path, own=True):   # own=False：读宋元卷、元明卷的点，放过它们的 V=（起显年）
-    """seeds.txt：ID 经度 纬度 今地 [类型] [N=年:名,…] [R=可达代价倍数] [V=年份] [^年份] [~年份]（写法同宋元卷、元明卷）。
+    """seeds.txt：ID 经度 纬度 今地 [类型] [N=年:名,…] [R=可达代价倍数] [V=年份] [随=点[,年:点,…]] [^年份] [~年份]（写法同宋元卷、元明卷，另加 随=）。
+    随=：本卷补的点归属跟着另一点走（府城在谁手里属县就归谁，不必在 snaps.txt 里逐节点写），中途改属的接写「年:点」。
     V=：本卷补的点从这一年起才在页面上显示（城未建以前的节点不画、不列沿革；仍照常参与分区），写法同元明卷。
     own：本卷的点须在推算范围以内；共用的点（宋元卷、元明卷的）不查，读完再按推算范围取舍"""
     out = []
@@ -82,7 +92,7 @@ def read_seeds(path, own=True):   # own=False：读宋元卷、元明卷的点�
         if not line or line.startswith("#"): continue
         t = line.split()
         sid, lo, la, mod = t[0], float(t[1]), float(t[2]), t[3]
-        typ, names, reach, a, vis = "z", None, 1.0, [None, None], None
+        typ, names, reach, a, vis, follow = "z", None, 1.0, [None, None], None, None
         for x in t[4:]:
             if x in ("c", "r", "z"): typ = x
             elif x[0] in "^~" and x[1:].isdigit(): a[x[0] == "~"] = int(x[1:])
@@ -95,6 +105,7 @@ def read_seeds(path, own=True):   # own=False：读宋元卷、元明卷的点�
             elif x.startswith("V="):
                 if vis is not None or not x[2:].isdigit(): raise SystemExit(f"{path.name} V= 写错或重复：{line}")
                 vis = int(x[2:])
+            elif x.startswith("随=") and own and follow is None: follow = parse_follow(x, f"{path.name}：{line}")
             else: raise SystemExit(f"{path.name} 无法识别的字段：{line}")
         if own and not REGION.contains(Point(lo, la)):
             raise SystemExit(f"{path.name} {sid}：归属点在推算范围外")
@@ -107,12 +118,17 @@ def read_seeds(path, own=True):   # own=False：读宋元卷、元明卷的点�
                 raise SystemExit(f"{path.name} {sid}：改名年份早于 V= 显示年")
         if own and names: check_names(path, sid, names, a)
         out.append(dict(id=sid, n=sid.split("·")[0], lon=lo, lat=la, mod=mod, t=typ, names=names, R=reach,
-                        **({"a": a} if a != [None, None] else {}), **({"v": vis} if vis is not None else {})))
+                        **({"a": a} if a != [None, None] else {}), **({"v": vis} if vis is not None else {}),
+                        **({"follow": follow} if follow else {})))
     return out
 
 
+J0 = 1644                          # 与元明卷共用的衔接节点
+
+
 def add_names(pts, path, y0, who):
-    """names.txt：共用点接着写的改名（只写 y0 年以后的，接在原有沿革之后、递增）"""
+    """names.txt：共用点接着写的改名「点 N=年:名,…」（只写 y0 年以后的，接在原有沿革之后、递增）；
+    本卷的 names.txt 还可以写「点 随=点[,年:点,…]」：1645 年起归属跟着另一点走（写法同 seeds.txt 的 随=）"""
     by = {x["id"]: x for x in pts}
     for line in open(path, encoding="utf8"):
         line = line.strip()
@@ -121,6 +137,10 @@ def add_names(pts, path, y0, who):
         s = by.get(sid)
         if s is None:
             raise SystemExit(f"{path} 的 {sid} 不是{who}的点（本卷补的点把沿革直接写在 seeds.txt）")
+        if len(body.split()) != 1: raise SystemExit(f"{path} 的 {sid}：一行只写一样（N= 或 随=，不带空格；两样都要的写两行）")
+        if body.strip().startswith("随=") and y0 == J0 + 1:
+            if s.get("follow"): raise SystemExit(f"{path} 的 {sid}：随= 写了两行")
+            s["follow"] = parse_follow(body.strip(), f"{path} 的 {sid}"); continue
         add = []
         for part in body.strip().removeprefix("N=").split(","):
             y, n = part.split(":", 1); add.append([int(y), n])
@@ -187,7 +207,7 @@ def read_late(path, mg_ids):
         if not t or t[0].startswith("#"): continue
         where = f"content/late.txt 第 {ln} 行"
         if t[0] == "+":
-            if len(t) not in (3, 4) or not (t[2][0] == "~" and t[2][1:].isdigit()) or t[1] in keep or not all(x.startswith("R=") for x in t[3:]):
+            if len(t) not in (3, 4) or not (t[2][0] == "~" and t[2][1:].isdigit()) or t[1] in keep or not all(re.fullmatch(r"R=\d+(\.\d+)?", x) for x in t[3:]):
                 raise SystemExit(f"{where}：写成「+ 本卷原有的点 ~退出年 [R=可达倍数]」，每点一行")
             keep[t[1]] = int(t[2][1:]); continue
         mi, rest = t[0], t[1:]
@@ -288,6 +308,9 @@ _gone = sum(1 for s in EARLY if s["id"] not in KEEP and s["id"] not in L_KEEP an
 print("1842 年起：民国卷的点", len(MG), "，接着用本卷原有的点", len(CONT), "（另照旧用到某年的", len(L_KEEP), "），新加入", len(LATE),
       "，本卷原有的点退出", len(EARLY) - len(KEEP) - len(L_KEEP) - _gone, "（另有 1842 年以前废弃的", _gone, "）")
 SID = {s["id"]: i for i, s in enumerate(SEEDS)}
+FOLLOW = {s["id"]: s["follow"] for s in SEEDS if s.get("follow")}   # 归属跟着另一点走的点（seeds.txt、names.txt 的 随=）：所随的须在、自己不能再随别的点
+_bad = [f"{k}→{q}" for k, v in FOLLOW.items() for _, q in v if q not in SID or q in FOLLOW]
+if _bad: raise SystemExit("content/seeds.txt、names.txt 的 随=：所随的点不存在，或它自己也写了 随=：" + "、".join(_bad))
 if len(SID) != len(SEEDS):
     dup = sorted({s["id"] for s in SEEDS if [x["id"] for x in SEEDS].count(s["id"]) > 1})
     raise SystemExit("本卷 content/seeds.txt 的点与元明卷的点（或本卷的点之间）重名：" + "、".join(dup[:10]))
@@ -307,7 +330,6 @@ assert len(UK) == len(UNITS), "units.py 中有重复的键"
 #   · 标题、概述照元明卷（@1644 两栏写“=”），年号本卷自己写（清顺治元年，括注年末仍在的并立政权）；
 #   · 名称：共用点 1644 年的名称照元明卷，names.txt 只写 1645 年以后的改名。
 # 元明卷 1644 年的所属政权与本卷 units.py 不同的单位在这里钉住；本卷以后要改所属，在 snaps.txt 写「>政权」。
-J0 = 1644
 YM = json.load(open(C.YUANMING / "source.json", encoding="utf8"))
 YM_LAST = YM["geo"]["snaps"][-1]
 if YM_LAST["y"] != J0 or YM_LAST.get("m"):
@@ -356,6 +378,7 @@ state = dict(own=dict(YM_STATE["own"]), lab=dict(YM_STATE["lab"]),
              seat=dict(YM_STATE["seat"]), hatch=set(YM_STATE["hatch"]))
 cur = None; history = {}; start = None
 def snapshot(): return dict(own=dict(state["own"]), lab=dict(state["lab"]), pol=dict(state["pol"]), seat=dict(state["seat"]), hatch=set(state["hatch"]))
+# 写了 随= 的点：snaps.txt 里单写了归属的，从那个节点起照写的，到写「随: 点 …」的节点起再跟着走；没单写的不进 state["own"]
 
 for ln, raw in enumerate(open(C.CONTENT / "snaps.txt", encoding="utf8"), 1):
     line = raw.rstrip("\n")
@@ -378,6 +401,9 @@ for ln, raw in enumerate(open(C.CONTENT / "snaps.txt", encoding="utf8"), 1):
         if (cur["y"] != J0 or mo) and not J2_here and "=" in (parts[2], parts[3]):
             raise SystemExit(f"snaps.txt 第 {ln} 行：只有 {J0} 年、{J2[0]} 年 {J2[1]} 月两个衔接节点的标题、概述写“=”")
         assert not SNAPS or tkey(cur) > tkey(SNAPS[-1]), ("节点年份须递增", parts[0])
+        if len(SNAPS) == 1:                 # 1645 年起：共用的点写了 随= 的（names.txt）不再照元明卷 1644 年的归属，跟着所随的点
+            for k in FOLLOW:
+                if k not in OWN_IDS: state["own"].pop(k, None)
         start = dict(own=dict(state["own"]))
         continue
     head, _, body = line.partition(":")
@@ -392,6 +418,11 @@ for ln, raw in enumerate(open(C.CONTENT / "snaps.txt", encoding="utf8"), 1):
         for k in toks:
             assert k in UK, ("斜线行里的单位不存在", k, ln)
             (state["hatch"].add if head[0] == "+" else state["hatch"].discard)(k)
+        continue
+    if head == "随":                        # 写了 随= 的点：此前单写了归属的，本节点起恢复跟着所随的点
+        for tk in toks:
+            if tk not in FOLLOW or tk not in state["own"]: raise SystemExit(f"snaps.txt 第 {ln} 行：{tk} 没写 随=，或本来就跟着所随的点")
+            del state["own"][tk]
         continue
     if head == "·":
         for tk in toks:
@@ -431,6 +462,17 @@ print("snaps", len(SNAPS), [skey(s) for s in SNAPS])
 def live(s, sn):                 # 这一节点参与分区的点：^ 加入年以后、~ 退出年以前（节点画年末，年份等于 ^ 年的节点已参与）
     a = s.get("a", [None, None]); y = sn["y"]
     return (a[0] is None or y >= a[0]) and (a[1] is None or y < a[1])
+for k, v in FOLLOW.items():          # 随= 的每一段都要有节点用得上（年份写错、所随的点改了年份会漏掉一段）
+    for (y, q), y1 in zip(v, [w[0] for w in v[1:]] + [9999]):
+        if not any(y <= sn["y"] < y1 and sn["y"] > J0 and live(SEEDS[SID[k]], sn) for sn in SNAPS):
+            raise SystemExit(f"{k} 的 随=：{q} 这一段没有节点用得上")
+for sn in SNAPS:                     # 跟着走的点：照这一节点所随的点的归属
+    for k, v in FOLLOW.items():
+        if k in sn["st"]["own"] or not live(SEEDS[SID[k]], sn): continue
+        q = [p for y, p in v if y <= sn["y"]][-1]
+        if not live(SEEDS[SID[q]], sn) or q not in sn["st"]["own"]:
+            raise SystemExit(f"{skey(sn)} 年节点：{k} 所随的 {q} 不在（随= 改随在用的点，或在 snaps.txt 单写归属）")
+        sn["st"]["own"][k] = sn["st"]["own"][q]
 for sn in SNAPS:
     missing = [s["id"] for s in SEEDS if live(s, sn) and s["id"] not in sn["st"]["own"]]
     if missing: print("  未分配 at", skey(sn), missing[:30], "…" if len(missing) > 30 else "")
