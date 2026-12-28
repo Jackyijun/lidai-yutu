@@ -683,7 +683,7 @@
   const uVar = u => `var(--u-${u})`;
 
   /* ---------------- 语言 ---------------- */
-  // 中文是源文本；英文在构建时并入数据：单位 ne/se/notee，州府 ne/nme/mode/notee（汉末卷另有郡名 jne/jnme），条目 e{…}，节点 erae/era2e/te/de/labe，海名第 5 项，路线地名 pe，今省 ne。
+  // 中文是源文本；英文在构建时并入数据：单位 ne/se/notee，州府 ne/nme/mode/notee（汉末、两晋两卷另有郡名 jne/jnme，两晋卷还有州名 zne/znme），条目 e{…}，节点 erae/era2e/te/de/labe，海名第 5 项，路线地名 pe，今省 ne。
   // 缺译时构建脚本已把中文填在英文位置，这里只管按当前语言取值。
   // 两晋卷第一轮只有中文（DATA.noen）：隐藏「中 | EN」，一律中文
   const HAS_EN = !DATA.noen && (!("en" in DATA) || !!DATA.en);
@@ -768,16 +768,18 @@
     if (S.nm) S.nm.forEach(([y, nm], j) => { if (!y || Y >= y) n = (S.nme && S.nme[j]) || nm; });
     return n;
   };
-  // 哪一年是哪个郡国的治所（汉末卷）→ [郡名, 英文]，那时不是郡治的为 null。jn 头一个郡名；jnm [[起年, 郡名], …]，空的是那时不是郡治
-  const jnAt = (S, Y) => {
-    if (!S.jnm) return S.jn ? [S.jn, S.jne || S.jn] : null;
+  // 哪一年是哪个郡国（k 为 jn，汉末、两晋两卷）、哪个州（zn，两晋卷）的治所 → [名字, 英文]，那时不是的、图上不注的为 null。jnm、znm 是沿革 [[起年, 名字], …]，空的是那时不是，第三项为 1 的图上不注，只列进沿革；一直是同一个的没有沿革，只有 jn、zn
+  const jnAt = (S, Y, k = "jn") => {
+    const L = S[k + "m"], E = S[k + "me"];
+    if (!L) return S[k] ? [S[k], S[k + "e"] || S[k]] : null;
     let r = null;
-    S.jnm.forEach(([y, n], j) => { if (!y || Y >= y) r = n ? [n, (S.jnme && S.jnme[j]) || n] : null; });
+    L.forEach(([y, n, off], j) => { if (!y || Y >= y) r = n && !off ? [n, (E && E[j]) || n] : null; });
     return r;
   };
-  // 郡治的城名后面括注的郡名：去掉末尾的「郡」「国」，两个字的（吴郡、梁国）和属国照写；和城名相同的、城名自带括号的、[web] jun_tag_skip 列的都城不注
+  // 城名后面括注的：是州治的写州名，不是州治、是郡治的写郡名。郡名去掉末尾的「郡」「国」，两个字的（吴郡、梁国）和属国照写；和城名相同的、城名自带括号的、[web] jun_tag_skip 列的都城不注，[web] tag_end 那一年起都不注
   const jnTag = (s, Y) => {
-    const S = SEEDS[s], j = jnAt(S, Y);
+    if (WEB.tag_end && Y >= WEB.tag_end) return "";
+    const S = SEEDS[s], j = jnAt(S, Y, "zn") || jnAt(S, Y);
     if (!j || (WEB.jun_tag_skip || []).includes(S.id)) return "";
     const [n, e] = j, city = seedZh(s, Y), cut = n.length > 2 && /[郡国]$/.test(n) && !n.endsWith("属国"), short = cut ? n.slice(0, -1) : n;
     if (city.includes("（") || city.startsWith(short) || city === n.slice(0, -1) || city + "属国" === n) return "";
@@ -1262,7 +1264,7 @@
 
   /* ---------------- 检索 ---------------- */
   function unitText(u) { const U = UNITS[u], parts = [U.k, U.n, U.ne, U.se]; for (const sn of SNAPS) { if (sn.lab[u]) parts.push(sn.lab[u]); if (sn.labe && sn.labe[u]) parts.push(sn.labe[u]); } return fold(parts.join(" ")); }
-  function seedText(s) { const S = SEEDS[s]; return fold([S.id, S.n, S.mod, S.ne, S.mode, S.jn, S.jne, ...(S.nm || []).map(x => x[1]), ...(S.nme || []), ...(S.jnm || []).map(x => x[1]), ...(S.jnme || []),
+  function seedText(s) { const S = SEEDS[s]; return fold([S.id, S.n, S.mod, S.ne, S.mode, S.zn, S.zne, S.jn, S.jne, ...(S.nm || []).map(x => x[1]), ...(S.nme || []), ...(S.znm || []).map(x => x[1]), ...(S.znme || []), ...(S.jnm || []).map(x => x[1]), ...(S.jnme || []),
     ...(CAPS_AT.get(s) || []).flatMap(it => [it.old, it.mod, (it.e || {}).old, (it.e || {}).mod])].join(" ")); }
   function itemText(it) { const e = it.e || {}; return fold([it.old, it.mod, it.sides, it.cmd, it.zhi, it.alias, e.old, e.mod, e.sides, e.cmd, e.zhi].join(" ")); }
   const UTXT = UNITS.map((u, i) => unitText(i)), STXT = SEEDS.map((s, i) => seedText(i)), ITXT = ITEMS.map(itemText);
@@ -1466,7 +1468,7 @@
       let text, sub, size, base, tag = "", short = "";
       if (p.kind === "pref" || p.kind === "seat") {
         text = seedName(p.s, YY); sub = sMod(SEEDS[p.s]); tag = jnTag(p.s, YY);
-        // 短名：整个名字放不下时改写的。选中、悬停的郡治连郡名一起放，放不下只写城名；城名自带括注的（[web] short_name 的卷，沛县（小沛）），放不下只写括注前的
+        // 短名：整个名字放不下时改写的。选中、悬停的州治、郡治连州名、郡名一起放，放不下只写城名；城名自带括注的（[web] short_name 的卷，沛县（小沛）），放不下只写括注前的
         const cut = WEB.short_name ? text.search(/（| \(/) : -1;
         if (on && tag) { short = text; text += tag; tag = ""; }
         else if (cut > 0) short = text.slice(0, cut);
@@ -1684,7 +1686,7 @@
         txt({ class: "map-text lbl-geo", x: X, y: YP + 4, "text-anchor": "middle", "font-size": it.size, fill: "var(--ink-3)", opacity: .75, ...halo }, it.text);
       }
     }
-    // 郡治的郡名补在城名后面：全部注记放好以后，旁边还有空地的才补，先试原来的位置，再试别的位置；都放不下的只写城名，不挤掉别的注记
+    // 州治的州名、郡治的郡名补在城名后面：全部注记放好以后，旁边还有空地的才补，先试原来的位置，再试别的位置；都放不下的只写城名，不挤掉别的注记
     for (const [it, put, t1, t2] of tagged) {
       const cur = [put.dx, put.dy, put.anchor];
       for (const [dx, dy, anchor] of [cur, ...siteCands(it).filter(c => c.some((v, j) => v !== cur[j]))]) {
@@ -1792,17 +1794,24 @@
     return out.join("");
   }
   const yParen = TIME === "t" ? y => y > SNAPS[0].t ? LZ("（" + tShort(y) + "）", " (" + tShort(y) + ")") : "" : TIME === "qinhan" ? y => y ? LZ("（" + yLab(y) + "）", " (" + yLab(y) + ")") : "" : y => y > 0 ? LZ("（" + y + "）", " (" + y + ")") : "";
+  const nm1 = t => WEB.nm1 ? `<span class="nm1">${t}</span>` : t;   // 沿革的一项，中间不折行
   function namesHTML(S) {   // 英文里前后两项写法相同的（多半只是中文换了译名、写法）只列一次；只剩一项、又跟点的本名相同的，整行不列
     let L = (S.nm || []).map(([y, n], j) => [y, isEN() ? (S.nme && S.nme[j]) || n : n]);
     if (isEN()) { L = L.filter((x, j) => !j || x[1] !== L[j - 1][1]); if (L.length === 1 && S.nm.length > 1 && L[0][1] === (S.ne || S.n)) return ""; }
-    return L.map(([y, n]) => { const t = `${esc(n)}${yParen(y)}`; return WEB.nm1 ? `<span class="nm1">${t}</span>` : t; }).join(" → ");
+    return L.map(([y, n]) => nm1(esc(n) + yParen(y))).join(" → ");
   }
   const seedList = (ss, y, sep) => ss.map(s => esc(seedName(s, y) + jnTag(s, y))).join(sep);
-  function jnNamesHTML(S, inner) {   // 哪几年是哪个郡国的治所；起初不是郡治的，头一项不列。inner：写在括号里面的，年份不再加括号，只有一项的只写起年
-    const L = (S.jnm || []).map(([y, n], j) => [y, n ? LZ(n, (S.jnme && S.jnme[j]) || n) : j ? LZ("不是郡治", "none") : ""]).filter(x => x[1]);
+  function jnNamesHTML(S, inner, k = "jn") {   // 哪几年是哪个郡国（k 为 zn 时是州）的治所；起初不是的，头一项不列；前后两项写出来一样的只列一次。inner：写在括号里面的，年份不再加括号，只有一项的只写起年
+    const E = S[k + "me"], L = (S[k + "m"] || []).map(([y, n], j) => [y, n ? LZ(n, (E && E[j]) || n) : j ? LZ(k === "zn" ? "不是州治" : "不是郡治", "none") : ""]).filter((x, j, A) => x[1] && !(j && A[j - 1][1] === x[1]));
     if (inner && L.length === 1) return L[0][0] > 0 ? LZ(`${L[0][0]} 年起`, `from ${L[0][0]}`) : "";
-    return L.map(([y, n]) => esc(n) + (inner ? (y > 0 ? " " + y : "") : yParen(y))).join(" → ");
+    return L.map(([y, n]) => nm1(esc(n) + (inner ? (y > 0 ? " " + y : "") : yParen(y)))).join(" → ");
   }
+  const HAS_ZN = SEEDS.some(S => S.zn);   // 记州治的卷（两晋）
+  // 州治、郡治各一行：这一年是的写「X治所」，括注历年；这一年不是的、图上不注的只列沿革。记州治的卷沿革长，窄屏的提示框只写这一年是的，免得盖住所点的城，沿革看列表
+  const seatHTML = (S, YY, mode) => [["zn", "州治", "Provincial seat"], ["jn", "郡治", "Commandery seat"]].map(([k, zh, en]) => {
+    const j = jnAt(S, YY, k), hist = HAS_ZN && mode === "tip" && W < 600 ? "" : jnNamesHTML(S, j, k);
+    return j ? `<br><span class="mono">${LZ(zh, "Seat of")}</span>` + LZ(`${esc(j[0])}治所`, esc(j[1])) + (hist ? LZ(`（${hist}）`, ` (${hist})`) : "") : hist ? `<br><span class="mono">${LZ(zh + "沿革", en)}</span>` + hist : "";
+  }).join("");
   function info(k, mode) {
     // mode: "tip" | "row"
     const [t, i] = parseKey(k), sn = SNAPS[si], YY = YOF(sn), TT = NT(sn);
@@ -1854,10 +1863,7 @@
       else meta += `<span class="tag">${pick(WEB.unowned || ["无属", "no state"])}</span>`;
       const seatOf = Object.entries(at.seat).filter(([uu, s]) => s === i).map(([uu]) => at.labOf(+uu));
       if (seatOf.length) meta += `<br>` + LZ(`${esc(seatOf.join("、"))}${SEAT_W[0]}`, `${SEAT_W[2]} ${esc(seatOf.join(", "))}`);
-      if (S.jn) {   // 这时不是郡治的只列沿革
-        const j = jnAt(S, YY), hist = jnNamesHTML(S, j);
-        meta += `<br><span class="mono">${j ? LZ("郡治", "Seat of") : LZ("郡治沿革", "Commandery seat")}</span>` + (j ? LZ(`${esc(j[0])}治所`, esc(j[1])) + (hist ? LZ(`（${hist}）`, ` (${hist})`) : "") : hist);
-      }
+      meta += seatHTML(S, YY, mode);
       const nm = namesHTML(S);
       if (nm) meta += `<br><span class="mono">${LZ("沿革", "Names")}</span>${nm}`;
       const caps = CAPS_AT.get(i);
@@ -1868,7 +1874,7 @@
     }
     const it = ITEMS[i];
     let meta = "";
-    if (it.c === "capital") meta = `<span class="tag st" style="--k:${uVar(it.st)}">${esc(uShort(it.st))}</span><span class="mono">${yrsText(it.yrs)}</span>` + (capActive(it, NT(sn)) ? (CAPW.now ? pick(CAPW.now) : LZ("时为都城", "capital at this date")) : "");
+    if (it.c === "capital") meta = `<span class="tag st" style="--k:${uVar(it.st)}">${esc(uShort(it.st))}</span><span class="mono">${yrsText(it.yrs)}</span>` + (capActive(it, NT(sn)) ? (CAPW.now ? pick(CAPW.now) : LZ("时为都城", "capital at this date")) + (HAS_ZN && capSeedOf(it) != null ? seatHTML(SEEDS[capSeedOf(it)], YY, mode) : "") : "");   // 图上这几年画都城，不画同处的州府点：州治、郡治写在这里
     else if (it.c === "battle") meta = `<span class="mono">${esc(iF(it, "yt"))}</span>${esc(iF(it, "sides"))}` + (it.cmd ? `<br><span class="mono">${LZ("主将", "Commanders")}</span>${esc(iF(it, "cmd"))}` : "");
     else if (it.c === "event") meta = `<span class="mono">${esc(iF(it, "yt"))}</span>` + (lastNow(it, si) ? `<span class="tag lst">${LZ("存续", "Extant")}</span>` + (lastStops(it) ? LZ(`至 ${lastEnd(it)}`, `until ${lastEnd(it)}`) : "") : "");
     else if (it.c === "road" && it.yt) meta = `<span class="mono">${esc(iF(it, "yt"))}</span>` + (it.y > YY ? LZ("（尚未修筑）", " (not yet built)") : it.gone != null && YY >= it.gone ? LZ(`（${yTxt(it.gone, true)} 前后废弃）`, ` (abandoned c. ${yTxt(it.gone, true)})`) : "");
@@ -2402,8 +2408,8 @@
     };
     SEEDS.forEach((S, s) => {
       if (S.t === "r" || !match(keyOf("s", s))) return;
-      const nm = LZ(S.n, S.ne || S.n), note = sNote(S), seat = S.jn && !(S.jnm && !S.jnm[0][1]);   // 起初就是郡治的，郡名括注在城名后面；后来才是的只写在沿革里
-      addRow(keyOf("s", s), seat ? nm + LZ(`（${S.jn}）`, ` (${S.jne || S.jn})`) : nm, sMod(S), S.t === "c" || S.t === "t" ? pick(WEB.town_kind || ["城邑", "Town"]) : pick(WEB.pref_kind || ["州府", "Prefecture"]), "var(--c-city)", [S.nm ? namesHTML(S) : "", S.jnm ? LZ("郡治：", "Seat of: ") + jnNamesHTML(S) : ""].filter(Boolean).join("<br>"), [S.lon, S.lat], "",
+      const nm = LZ(S.n, S.ne || S.n), note = sNote(S), seat = !HAS_ZN && S.jn && !(S.jnm && !S.jnm[0][1]);   // 起初就是郡治的，郡名括注在城名后面，后来才是的写在沿革里；记州治的卷，州治、郡治都写在沿革里
+      addRow(keyOf("s", s), seat ? nm + LZ(`（${S.jn}）`, ` (${S.jne || S.jn})`) : nm, sMod(S), S.t === "c" || S.t === "t" ? pick(WEB.town_kind || ["城邑", "Town"]) : pick(WEB.pref_kind || ["州府", "Prefecture"]), "var(--c-city)", [S.nm ? namesHTML(S) : "", S.zn ? LZ("州治：", "Provincial seat: ") + (S.znm ? jnNamesHTML(S, false, "zn") : esc(LZ(S.zn, S.zne || S.zn))) : "", S.jnm || HAS_ZN && S.jn ? LZ("郡治：", "Commandery seat: ") + (S.jnm ? jnNamesHTML(S) : esc(LZ(S.jn, S.jne || S.jn))) : ""].filter(Boolean).join("<br>"), [S.lon, S.lat], "",
         `<span class="chain" style="display:block">${chainHTML(s)}</span>` + (note ? `<span style="display:block;margin-top:3px">${esc(note)}</span>` : ""), S.n);
     });
     for (const it of ITEMS) {

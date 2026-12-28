@@ -447,6 +447,7 @@ NAMES.update({
     "广县": "Guang County",
     "高都": "Gaodu",
     "荡阴": "Tangyin",
+    "垫江": "Diejiang",
     "阳夏": "Yangjia",
     "单父": "Shanfu",
     "平阿": "Ping'e",

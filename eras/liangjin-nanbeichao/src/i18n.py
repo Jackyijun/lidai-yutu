@@ -4,7 +4,7 @@
 #
 #   units.json    政权、方镇、部族         {"晋": {"n": 全称, "s": 地图短名（可省）, "note": 说明}}
 #   labels.json   节点里的当年别名         {"魏（翟魏）": "Wei (Zhai Wei)"}
-#   seeds.json    郡县城邑（键为点的 ID）   {"雍州": {"mod": 今地, "n": {"长安": …, "雍州": …}}}
+#   seeds.json    郡县城邑（键为点的 ID）   {"雍州": {"mod": 今地, "n": {"长安": …}, "zn": {"雍州": …}, "jn": {"京兆郡": …}}}（n 城名，zn 所治的州，jn 所治的郡）
 #   items.json    条目（键为 类别:古名，同名者加 @政权 或 @今地）  {"battle:淝水之战": {"old", "mod", "note", "yt", "sides", "cmd", "p": {路线地名: …}}}
 #   snaps.json    时间节点（键为年份）      {"383": {"era": 年号, "era2": 北方或另一方年号, "t": 标题, "d": 概述}}
 #   misc.json     今省名                   {"prov": {"河南": "Henan"}}
@@ -64,6 +64,12 @@ def shown_seeds(geo, data):
     return [i for i, s in enumerate(data['seeds']) if s['t'] != 'r' or i in seat]
 
 
+def seat_names(s, k):
+    """所治的州名（k 为 zn）、郡名（jn），空的是那时不是州治、郡治"""
+    if not s.get(k): return []
+    return list(dict.fromkeys([s[k]] + [x[1] for x in (s.get(k + 'm') or []) if x[1]]))
+
+
 def snap_key(s):
     return f"{s['y']}-{s['m']:02d}" if s.get('m') else str(s['y'])
 
@@ -81,6 +87,8 @@ def required(geo, data):
         if s.get('mod'): req.append(('seeds', (s['id'], 'mod'), s['mod']))
         names = [s['n']] + [n for _, n in (s.get('nm') or [])]
         for n in dict.fromkeys(names): req.append(('seeds', (s['id'], 'n', n), n))
+        for k in ('zn', 'jn'):
+            for n in seat_names(s, k): req.append(('seeds', (s['id'], k, n), n))
     IK = item_keys(data)
     for it, k in zip(data['items'], IK):
         for f in ITEM_FIELDS:
@@ -133,6 +141,10 @@ def attach(geo, data, en=None):
         s = data['seeds'][i]
         s['ne'] = g('seeds', s['id'], 'n', s['n']) or s['n']
         if s.get('nm'): s['nme'] = [g('seeds', s['id'], 'n', n) or n for _, n in s['nm']]
+        for k in ('zn', 'jn'):
+            if s.get(k):
+                s[k + 'e'] = g('seeds', s['id'], k, s[k]) or s[k]
+                if s.get(k + 'm'): s[k + 'me'] = [x[1] and (g('seeds', s['id'], k, x[1]) or x[1]) for x in s[k + 'm']]
         s['mode'] = g('seeds', s['id'], 'mod') or s.get('mod', '')
     IK = item_keys(data)
     for it, k in zip(data['items'], IK):

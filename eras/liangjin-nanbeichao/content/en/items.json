@@ -491,9 +491,9 @@
   "cmd": "Tao Kan vs. Zhang Chang"
  },
  "battle:荡阴之战": {
-  "old": "Battle of Dangyin",
+  "old": "Battle of Tangyin",
   "mod": "Tangyin, Henan",
-  "note": "Sima Yue took Emperor Hui north on campaign and was routed by Shi Chao at Dangyin; the emperor was struck in the face by three arrows, the Palace Attendant Ji Shao shielded him with his body and died, his blood splashing the emperor's robes, and Emperor Hui was carried captive into Ye.",
+  "note": "Sima Yue took Emperor Hui north on campaign and was routed by Shi Chao at Tangyin; the emperor was struck in the face by three arrows, the Palace Attendant Ji Shao shielded him with his body and died, his blood splashing the emperor's robes, and Emperor Hui was carried captive into Ye.",
   "yt": "7th month, 304",
   "sides": "Sima Ying, Prince of Chengdu, defeated Sima Yue, Prince of Donghai",
   "cmd": "Sima Ying (Shi Chao) vs. Sima Yue"
@@ -1523,7 +1523,7 @@
  "event:浮山堰": {
   "old": "Fushan Dam",
   "mod": "between Wuhe, Anhui and Sihong, Jiangsu",
-  "note": "Following the advice of Wang Zu, a defector from Wei, Emperor Wu of Liang put two hundred thousand soldiers and civilians to work building a dam at Fushan to hold back the Huai and flood Shouyang; the finished dam was nine li long. In the 9th month of 516 the Huai rose suddenly and the dam burst, sweeping more than a hundred thousand people of the towns, forts and villages along the river into the sea.",
+  "note": "Following the advice of Wang Zu, a defector from Wei, Emperor Wu of Liang put two hundred thousand soldiers and civilians to work building a dam at Fushan to hold back the Huai and flood Shouchun; the finished dam was nine li long. In the 9th month of 516 the Huai rose suddenly and the dam burst, sweeping more than a hundred thousand people of the towns, forts and villages along the river into the sea.",
   "yt": "514–516"
  },
  "event:六镇起义": {
@@ -2773,12 +2773,12 @@
  "route:苻坚南征": {
   "old": "Fu Jian's southern campaign",
   "mod": "383",
-  "note": "Fu Jian marched south from Chang'an at the head of a great army, and his vanguard under Fu Rong took Shouyang; after the defeat at the Fei River Fu Jian, struck by a stray arrow, fled north alone on horseback and returned to Chang'an by way of Luoyang.",
+  "note": "Fu Jian marched south from Chang'an at the head of a great army, and his vanguard under Fu Rong took Shouchun; after the defeat at the Fei River Fu Jian, struck by a stray arrow, fled north alone on horseback and returned to Chang'an by way of Luoyang.",
   "p": {
    "长安": "Chang'an",
    "洛阳": "Luoyang",
    "项城": "Xiangcheng",
-   "寿阳": "Shouyang",
+   "寿春": "Shouchun",
    "淝水": "Fei River",
    "汝南": "Runan"
   }

@@ -76,6 +76,13 @@ split = [
   "hanmosanguo:琅邪国", "qinhan:琅邪国", "hanmosanguo:渔阳郡", "qinhan:渔阳郡", "hanmosanguo:东平国", "hanmosanguo:辽西郡", "qinhan:辽西郡",
   "hanmosanguo:象林", "hanmosanguo:巴丘",
   "hanmosanguo:葭萌", "hanmosanguo:盱眙", "hanmosanguo:章安", "hanmosanguo:鲁国", "qinhan:废丘", "qinhan:剧",
+  # 两晋卷的点改写当年的城名、补齐郡名沿革以后（2026-12），会按名字把别的两组连成一处，照原来分组（并回见下 merge）：
+  #   郡名碰巧相同、城不是一处的：盱眙（临淮郡）与泗州
+  #   先后两座城、两晋卷只有一个点的：青州（临淄、广固、东阳）与临淄，许州（许昌、长社）与长社，滑州（白马、滑台）与白马，贝州（清河、武城）与武城，
+  #   灵州（富平故城、薄骨律）与北地郡的富平故城，新城（高句骊县、新城）与玄菟郡的高句骊县，拔汗那与西汉的贵山城
+  #   同一座城、两边的点相差两公里，分开记的：疾陵城与扎兰季
+  "liangjin-nanbeichao:盱眙", "liangjin-nanbeichao:青州", "hanmosanguo:长社", "qinhan:长社", "hanmosanguo:白马", "qinhan:白马", "qing:武城",
+  "hanmosanguo:北地郡", "qinhan:北地郡", "hanmosanguo:玄菟郡", "qinhan:玄菟郡", "qinhan:贵山", "qinhan:i:贵山城", "liangjin-nanbeichao:疾陵城", "suitang:疾陵城",
 ]
 merge = [
   ["hanmosanguo:定莋", "qinhan:定莋", "liangjin-nanbeichao:定莋"],
@@ -112,6 +119,16 @@ merge = [
   ["hanmosanguo:章安", "qinhan:章安"],
   ["hanmosanguo:鲁国", "qinhan:鲁国"],
   ["zhanguo:i:雒", "hanmosanguo:广汉郡"],   # 汉末卷写「雒县」以后不再按名字并进来
+  # 两晋卷改写城名以后照原来分组的（2026-12，见上 split）
+  ["liangjin-nanbeichao:盱眙", "qinhan:盱眙"],
+  ["liangjin-nanbeichao:青州", "liangjin-nanbeichao:i:广固@350", "liangjin-nanbeichao:i:广固@399", "suitang:青州"],
+  ["hanmosanguo:长社", "qinhan:长社"],
+  ["hanmosanguo:白马", "qinhan:白马"],
+  ["hanmosanguo:北地郡", "qinhan:北地郡"],
+  ["hanmosanguo:玄菟郡", "qinhan:玄菟郡"],
+  ["qinhan:贵山", "qinhan:i:贵山城"],
+  ["liangjin-nanbeichao:疾陵城", "suitang:疾陵城"],
+  ["liangjin-nanbeichao:永州", "minguo-xinzhongguo:零陵"],   # 两晋卷写「泉陵」以后不再按名字并进来
 ]
 
 [places.keep]
@@ -451,6 +468,10 @@ merge = [
 "hanmosanguo:辽东属国" = "辽东属国"   # 自动取名为「无虑」
 "hanmosanguo:玄菟郡" = "玄菟郡"   # 自动取名为「高句骊县」
 "qinhan:高句骊" = "高句骊"   # 自动取名为「高句骊县（辽宁新宾西（永陵南城址））」
+# 两晋卷改写当年的城名以后自动取名会变的，钉回原 ID（2026-12）
+"liangjin-nanbeichao:博斯普鲁斯" = "刻赤"   # 自动取名为「博斯普鲁斯」
+"liangjin-nanbeichao:大加耶" = "高灵"   # 自动取名为「大加耶」
+"liangjin-nanbeichao:良州" = "驾洛"   # 自动取名为「金官」
 
 [places.alias]
 # 两个已发布的组被新加的卷连成一处时只能留一个 ID，丢掉的 ID 记在这里（旧 ID = 现在那一组里任一条），
@@ -1426,7 +1447,7 @@ anchor = "liangjin-nanbeichao:吉州"
 mod = "江西吉安"
 sites = [{lon = 114.98, lat = 27.12, note = "今吉安：唐永淳元年（682）以后吉州治"},
          {lon = 114.83, lat = 26.94, note = "汉庐陵故城（泰和西北三十里，今吉安西南）"}]
-note = "两晋庐陵郡治所有石阳一说，待考"
+note = "晋太康中庐陵郡移治石阳，至陈不改（《元和志》《寰宇记》）：石阳在今吉水东北，东晋移到今吉安，两晋卷并在这一点"
 
 [[place]]
 id = "即墨"
@@ -1701,13 +1722,13 @@ merge = [["tangsong:i:郁水", "qing:i:浔江", "minguo-xinzhongguo:i:浔江"],
 [glossary]
 by_era = [
   "阿里什|阿里什",          # 宋元 al-Arish（中世纪阿拉伯语转写），民国 El Arish（近代通行）
-  "特拉比松|特拉布宗",      # 两晋 Trapezus（罗马时期），民国 Trebizond
   "莎车|莎车",              # 各卷译名体例：古代 Yarkand，民国用今名拼音
   "焉耆|焉耆",              # 同上：Karasahr / Yanqi
   "高昌|高昌",              # 麴氏高昌 Gaochang，回鹘高昌 Qocho
   "陆州|陆州",              # 唐陆州（治乌雷、罗浮，今广西）Luzhou；李朝陆州（今越南广宁）Lục Châu（2026-12 谭图审核改正第三批）
   "陕州|陕县",              # 各卷县名体例：Shan County / Shanxian
   "随州|随县",              # 同上
+  "莱州|掖县",              # 同上：Ye County / Yexian
   "灌县|灌县",                  # 同上
   "环县|环县",                  # 同上
   "兴县|兴县",                  # 同上
@@ -1822,7 +1843,7 @@ id = "复州"
 anchor = "songyuan:复州"
 add = ["liangjin-nanbeichao:复州"]
 sites = [{lon = 113.16, lat = 30.66, note = "今天门：西魏以后竟陵、复州"},
-         {lon = 112.87, lat = 30.41, note = "竟陵故城（潜江西南）：两晋竟陵郡（317—556）"}]
+         {lon = 112.87, lat = 30.41, note = "竟陵故城（潜江西南）：东晋、南朝的竟陵县（317—556）；竟陵郡治石城，在今钟祥"}]
 
 [[place]]
 id = "雷州"

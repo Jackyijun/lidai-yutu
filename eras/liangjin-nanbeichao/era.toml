@@ -125,7 +125,7 @@ key2 = ["名义臣属·实则自立", "Nominal vassal, in fact independent"]
 # 图例是否列「行军路线」
 key_route = false
 # 图例脚注 [中, 英]
-foot = ["疆域据《晋书》、南北八史、《资治通鉴》《十六国春秋》辑本及谭其骧《中国历史地图集》第三、四册大意推定，以郡县为单位、沿山川划界，仅为示意；州郡点取当时的郡县治所，名称随年代变化，见各点“名称沿革”。280 年节点照搬《汉末三国形势图》末节点，581 年节点照搬《隋至盛唐形势图》首节点，两端无缝衔接。斜线为名义臣属、实则自立的方镇或附庸；虚线疆域为部族，草原、高原诸部并无确切界线。萨珊、罗马、天竺、南海诸国只画大势。战役与事件只显示当前节点所涵盖的时段（上一节点之后至本节点）。石窟、寺院、碑刻、堰坝等留下来的东西，此后各期画空心三角。点击疆域、城邑、战役、山川均可查看说明。", "Borders are inferred in outline from the Book of Jin, the eight histories of the Northern and Southern Dynasties, the Zizhi tongjian, the reconstituted Annals of the Sixteen Kingdoms and vols. 3–4 of Tan Qixiang’s Historical Atlas of China. Territory is assigned commandery by commandery and bounded along mountains and rivers, so it is only indicative; the points are the commandery and county seats of the time, whose names change over the years (see each point’s “Names”). The 280 snapshot copies the last snapshot of the Late Han and Three Kingdoms map and the 581 snapshot the first snapshot of the Sui to the High Tang map, so the maps join seamlessly at both ends. Hatching marks regional commands or dependencies that were nominal vassals but in fact independent; dashed territories are tribes, and the peoples of the steppe and the plateau had no fixed borders. Sasanian Persia, Rome, India and the states of the Southern Seas are shown only in broad outline. Battles and events are shown only for the period covered by the current snapshot (after the previous snapshot, up to this one). Cave temples, monasteries, steles, dams and other lasting works are shown as hollow triangles in the periods that follow. Click any territory, town, battle, mountain or river for a note."]
+foot = ["疆域据《晋书》、南北八史、《资治通鉴》《十六国春秋》辑本及谭其骧《中国历史地图集》第三、四册大意推定，以郡县为单位、沿山川划界，仅为示意；城邑写当年的城名，括号里是它当时所治的州或郡，都随年代变化，停在点上可以看沿革。280 年节点照搬《汉末三国形势图》末节点，581 年节点照搬《隋至盛唐形势图》首节点，两端无缝衔接。斜线为名义臣属、实则自立的方镇或附庸；虚线疆域为部族，草原、高原诸部并无确切界线。萨珊、罗马、天竺、南海诸国只画大势。战役与事件只显示当前节点所涵盖的时段（上一节点之后至本节点）。石窟、寺院、碑刻、堰坝等留下来的东西，此后各期画空心三角。点击疆域、城邑、战役、山川均可查看说明。", "Borders are inferred in outline from the Book of Jin, the eight histories of the Northern and Southern Dynasties, the Zizhi tongjian, the reconstituted Annals of the Sixteen Kingdoms and vols. 3–4 of Tan Qixiang’s Historical Atlas of China. Territory is assigned commandery by commandery and bounded along mountains and rivers, so it is only indicative. Each town is shown under its name at the time, followed in parentheses by the province (zhou) or commandery of which it was then the seat; both change over the years (hover over a point for its history). On the map a province is written Yongzhou, in the notes Yong Province. The 280 snapshot copies the last snapshot of the Late Han and Three Kingdoms map and the 581 snapshot the first snapshot of the Sui to the High Tang map, so the maps join seamlessly at both ends. Hatching marks regional commands or dependencies that were nominal vassals but in fact independent; dashed territories are tribes, and the peoples of the steppe and the plateau had no fixed borders. Sasanian Persia, Rome, India and the states of the Southern Seas are shown only in broad outline. Battles and events are shown only for the period covered by the current snapshot (after the previous snapshot, up to this one). Cave temples, monasteries, steles, dams and other lasting works are shown as hollow triangles in the periods that follow. Click any territory, town, battle, mountain or river for a note."]
 # 索引图高度（宽 140）
 inset_h = 92
 # 索引图范围 [西, 东, 南, 北]
@@ -143,13 +143,17 @@ kind_own = true
 # 顶栏计数里二级单位的说法 [中, 英单数, 英复数]
 count_zhen = ["个方镇", "regional command", "regional commands"]
 # 政权说明里「领 N 州」的说法 [中（{n} 为数）, 英单数, 英复数]
-holds = ["领 {n} 郡（处）", "commandery", "commanderies"]
+holds = ["领 {n} 郡（处）", "commandery or town", "commanderies and towns"]
 # 所领地点一行的标题
-holds_label = ["领郡", "Commanderies"]
+holds_label = ["领郡", "Holds"]
 # 归属沿革里政权用固定名（缺省用各节点的名称）
 chain_static = true
 # 名称沿革每项不折行
 nm1 = true
+# 城名自带括注的点，整个名字放不下时只写括注前的（延城（龟兹） → 延城）
+short_name = true
+# 城名后面括注州名、郡名（content/names.tsv）只到这一年以前：581 年的点名照《隋至盛唐形势图》，本身多是州名、郡名
+tag_end = 581
 # 诸族年代：[起界, 起界文字, 止界, 止界文字, 「约」放最前]
 people = [false, false, 581, ["", ""], true]
 # 对照表里诸族止于卷末的不写止年
@@ -179,7 +183,7 @@ cap_group = ["都城", "Capitals"]
 # 索引里州府一组的名称
 pref_group = ["郡县 · 城邑", "Commanderies & towns"]
 # 对照表里州府的类别名
-pref_kind = ["郡县", "Commandery"]
+pref_kind = ["郡县", "Commandery or county seat"]
 # 索引里其他时期一组的名称
 other_group = ["其他时期的政权", "States of other periods"]
 # 索引里二级单位一组的名称
@@ -187,14 +191,14 @@ zhen_group = ["方镇 · 诸王", "Regional commands"]
 # 英文对照表、年表里关于日期的说明
 date_note_en = "Dates give the lunar month without conversion to the Western calendar (“11th month, 383”); the year is the Western year in which most of that lunar year falls, so a 12th month can reach into January of the next year. Reign years are given as era name plus year (“Taiyuan 8”)."
 # 对照表导语（{n} 为节点数，{date_note} 为上一项）
-table_intro = ["<p>图中全部郡县、城邑与地物，一名一行。郡县的“名称沿革”记晋、南北朝时的郡名与北朝、南朝后期所设州名，括号内为始用之年；“归属沿革”取自地图上各时间节点，连续相同的归属合并显示。经纬度取今日遗址或所在城市，可在任意地图应用中定位；点击任一行回到地图并定位。</p>", "<p>Every commandery or county seat, town and feature on the map, one name per row. For commanderies and counties, “Names” gives the commandery names of the Jin and the Northern and Southern Dynasties and the names of the zhou (provinces) set up in the later Northern and Southern Dynasties, with the year each came into use in brackets; “Allegiance” is taken from the map’s {n} snapshots, with consecutive identical entries merged. Coordinates are those of the modern site or city and work in any map app; click a row to return to the map and locate it.</p><p>{date_note}</p>"]
+table_intro = ["<p>图中全部郡县、城邑与地物，一名一行。“名称沿革”记这座城哪年叫什么，是州治、郡治的另记哪年治哪个州、哪个郡，括号内为起始之年；“归属沿革”取自地图上各时间节点，连续相同的归属合并显示。经纬度取今日遗址或所在城市，可在任意地图应用中定位；点击任一行回到地图并定位。</p>", "<p>Every commandery or county seat, town and feature on the map, one name per row. “Names” gives what each town was called and, where it was a seat, which province (zhou) and commandery it was the seat of, with the starting year of each in parentheses; “Allegiance” is taken from the map’s {n} snapshots, with consecutive identical entries merged. Coordinates are those of the modern site or city and work in any map app; click a row to return to the map and locate it.</p><p>{date_note}</p>"]
 # 年表导语
 chron_intro = ["<p>把战役、事件、行军与行程、都城迁移、灭国、归附与地图上的全部 {n} 个时间节点排成一条线，月份照旧史记农历月，不折算公历。灰底为地图节点；点击任一事件，地图会跳到该事件所在时段的节点并定位。</p>", "<p>Battles, events, campaigns and journeys, capital moves, the fall or submission of states and all {n} snapshots of the map on a single line. Shaded entries are map snapshots; click any entry to jump to the snapshot covering it and locate it on the map.</p><p>{date_note}</p>"]
 # 年表收哪些年份的都城迁移 [起, 止, 起是否不含]（起为 false 取首节点，止为 false 不设上限）
 chron_cap = [280, 581, true]
 # 本卷专属样式
 css = """
-html[lang="en"] td.when { white-space:normal; min-width:18ch; max-width:46ch; }
+td.when { white-space:normal; min-width:18ch; max-width:46ch; }
 html[lang="en"] td.cat { white-space:normal; min-width:12ch; max-width:24ch; }
 html[lang="en"] .row { grid-template-columns:minmax(0,auto) minmax(9ch,1fr); }
 """

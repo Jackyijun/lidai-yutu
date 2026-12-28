@@ -1813,7 +1813,7 @@
 {"id":"汉·旺苍","n":"旺苍","mod":"","lon":106.25,"lat":32.3,"t":"r","a":[-1968,null],"global":false,"ne":"Wangcang","mode":""},
 {"id":"汉·资中","n":"资中","mod":"","lon":104.72,"lat":30.05,"t":"r","a":[-1968,null],"global":false,"ne":"Zizhong","mode":""},
 {"id":"汉·安岳","n":"安岳","mod":"","lon":105.25,"lat":30.05,"t":"r","a":[-1968,null],"global":false,"ne":"Anyue","mode":""},
-{"id":"汉·垫江","n":"垫江","mod":"","lon":106.3,"lat":30.05,"t":"r","a":[-1968,null],"global":false,"ne":"Dianjiang","mode":""},
+{"id":"汉·垫江","n":"垫江","mod":"","lon":106.3,"lat":30.05,"t":"r","a":[-1968,null],"global":false,"ne":"Diejiang","mode":""},
 {"id":"汉·广汉","n":"广汉","mod":"","lon":105.55,"lat":30.55,"t":"r","a":[-1968,null],"global":false,"ne":"Guanghan","mode":""},
 {"id":"汉·郪县","n":"郪县","mod":"","lon":105.1,"lat":30.78,"t":"r","a":[-1968,null],"global":false,"ne":"Qi County","mode":""},
 {"id":"汉·广都","n":"广都","mod":"","lon":104.05,"lat":30.47,"t":"r","a":[-1968,null],"global":false,"ne":"Guangdu","mode":""},

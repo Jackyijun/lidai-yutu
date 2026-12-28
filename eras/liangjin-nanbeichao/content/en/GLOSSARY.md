@@ -6,7 +6,7 @@
 
 1. **说真话**：英文只翻译中文已有的内容，不增不减；中文本身有误时先改中文，再改英文（并运行 `python tools/i18n.py lock`）。
 2. **通俗写法，全图统一**：采用英文读者最常见的写法（Fei River、Kumarajiva、Hephthalites、Gupta、Constantinople），不用学术转写。美式拼写（color、labor、center）。拼音撇号用直撇（Chang'an、Xi'an）。
-3. **地名用当时当地的名称**：汉字圈的地名用拼音转写中文古名；汉字圈以外用当时当地名称的通行英文写法，不把中文译音再转回拼音（朅盘陀 Kabandha、特牧城 Vyadhapura、阿㝹罗陀补罗 Anuradhapura、特拉布宗 Trapezus、阿得水 Atil、文荼山 Vindhya Range）；只见于汉文史籍、别无通行写法的南海诸国照拼（盘盘 Panpan、丹丹 Dandan、婆利 Poli、诃罗单 Heluodan）。
+3. **地名用当时当地的名称**：汉字圈的地名用拼音转写中文古名；汉字圈以外用当时当地名称的通行英文写法，不把中文译音再转回拼音（渴槃陀、朅盘陀 Kabandha，者舌 Chach，悉万斤 Samarkand，忸密 Numijkat，伽色尼 Kesh，呼似密 Khwarazm，范阳（梵衍那）Bamiyan，罽饶夷 Kanyakubja，头和 Dvaravati，特牧城 Vyadhapura、阿㝹罗陀补罗 Anuradhapura、特拉佩祖斯 Trapezus、阿得水 Atil、文荼山 Vindhya Range）；只见于汉文史籍、别无通行写法的南海诸国照拼（盘盘 Panpan、丹丹 Dandan、婆利 Poli、诃罗单 Heluodan）。
 4. **今地 / 今名**用今天的通行英文名和行政区（Xi'an, Shaanxi；Gimhae, South Gyeongsang, South Korea；İzmit, Türkiye）。方位写 “northwest of Linfen, Shanxi”；“一带” 写 “around …”；“一说” 写 “(or …)”；“地望有争议” 写 “(location disputed)”；“X—Y” 两地之间写 “X to Y”，路线的起讫用 en dash。土耳其作 Türkiye。
 5. **地图注记不加中文里没有的消歧义**：同音的不同名称照写，靠位置、年代和悬停里的汉字区分（后凉、后梁都作 Later Liang；苻健、苻坚都作 Fu Jian；萧绎、萧懿都作 Xiao Yi；王浚、王濬都作 Wang Jun）。同一段说明里同时出现、不分开就会读错的同音人名，在英文名后加汉字区分：Fu Jian (苻健) / Fu Jian (苻坚)、Wang Yan (王衍)、Xiao Yi (萧懿)。
 6. **中文名自带括注的照译**：晋（西晋·东晋）Jin (Western and Eastern Jin)、北凉（河西王）Northern Liang (King of Hexi)。括注里的「·」英文改用逗号或 and。政权全称可括注英文通行的别称（Linyi (Champa)、Hephthalites (White Huns)），地图短名（s）不括注。
@@ -18,15 +18,20 @@
 | 类别 | 写法 | 例 |
 |---|---|---|
 | 拼音 | 不标声调；音节界限有歧义时加撇号；ü 保留 | Chang'an、Jian'an、Lü Guang、Lüliang、Bogulü |
-| 多音字、旧读 | 按古地名、人名的传统读音 | 冯翊 Pingyi、会稽 Kuaiji、枹罕 Fuhan、乐都 Ledu、涂中 Chuzhong、西都 Xidu、碻磝 Qiao'ao、般阳 Panyang、浚仪 Junyi、沌口 Zhuankou、广阿 Guang'e、笮桥 Zuoqiao、越巂 Yuexi、濡水 Nuan River、㶟水 Lei River（均从汉末卷）、乞伏乾归 Qifu Gangui、万俟 Moqi、尉迟 Yuchi、尉元 Yu Yuan（单姓尉，与尉迟不同）、曹嶷 Cao Ni、太兴（年号）Taixing |
+| 多音字、旧读 | 按古地名、人名的传统读音 | 冯翊 Pingyi、会稽 Kuaiji、枹罕 Fuhan、乐都 Ledu、西都 Xidu、碻磝 Qiao'ao、般阳 Panyang、浚仪 Junyi、沌口 Zhuankou、广阿 Guang'e、笮桥 Zuoqiao、越巂 Yuexi、濡水 Nuan River、㶟水 Lei River（均从汉末卷）；乐陵 Laoling（乐音来各翻）、荡阴 Tangyin（荡音汤）、垫江 Diejiang（垫音叠）（同秦汉卷）；宕昌 Dangchang（今县名读 Tanchang，写今地时用）、宕渠 Dangqu（宕徒浪翻）、须句 Xuqu（句音朐）、朐 Qu（音劬）、郪 Qi（千移翻）、浇河 Jiaohe（浇坚尧翻）、龙沮 Longju（沮子余翻），据《通鉴》胡注；西阿 Xi'e（照东阿、曲阿类推）；乞伏乾归 Qifu Gangui、万俟 Moqi、尉迟 Yuchi、尉元 Yu Yuan（单姓尉，与尉迟不同）、曹嶷 Cao Ni、太兴（年号）Taixing。古注另有读音而各卷已照通行读音写的，不从古注：令支 Lingzhi、越巂 Yuexi、宛 Wan、汶山 Wenshan |
 | 州（作政区：行文、官衔、方镇、势力注记、节点标题、视野名） | X Province | 荆州刺史 Inspector of Jing Province、王敦（荆江）Wang Dun (Jing and Jiang)、河西·凉州 Hexi & Liang Province |
-| 州（作州治地名：归属点名称、点状条目名） | 单音节专名连写，多音节分写 Zhou；与隋唐卷一致 | 雍州 Yongzhou、原州（高平）Yuanzhou (Gaoping)、西宁州 Xining Zhou、相州之战 Battle of Xiangzhou |
-| 郡 | X Commandery | 冯翊郡（临晋）Pingyi Commandery (Linjin)、乐浪郡 Lelang Commandery |
+| 州（作州治地名：归属点名称、点状条目名） | 单音节专名连写，多音节分写 Zhou；与隋唐卷一致。城名后面括注的州名、提示框里的州治同此；两州同治一城用 & | 雍州 Yongzhou、西宁州 Xining Zhou、相州之战 Battle of Xiangzhou；襄阳（雍州）Xiangyang (Yongzhou)、徐州、兖州 Xuzhou & Yanzhou |
+| 郡 | X Commandery | 冯翊郡 Pingyi Commandery、乐浪郡 Lelang Commandery |
+| 城名后面括注的郡国名 | 去掉 Commandery、Kingdom；中文两个字的照写（同汉末卷） | 野王（河内）Yewang (Henei)、睢阳（梁郡）Suiyang (Liang Commandery) |
+| 哪些年是州治、郡治 | 提示框里，是的年份 Seat of X，不是的年份列沿革，用 Provincial seat、Commandery seat；对照表一律用 Provincial seat:、Commandery seat:。中间断开的写 none | Provincial seat Sizhou (470) → Yingzhou (504) |
+| 尹（京畿郡） | 照拼 Yin（同汉末卷） | 河南尹 Henan Yin、代尹 Dai Yin、清都尹 Qingdu Yin |
 | 县 | X County（单字县名、带“县”字的） | 郑县 Zheng County、汧县 Qian County；两字县名直接拼（临晋 Linjin） |
 | 国（王国、封国） | X Kingdom | 睢阳（梁国）Suiyang (Liang Kingdom) |
 | 镇 | X Garrison | 统万镇 Tongwan Garrison、怀朔镇 Huaishuo Garrison；六镇 Six Garrisons |
+| 军（北魏的军镇）/ 戍 / 堡、壁 | X Jun（同隋唐、唐宋卷）/ X Outpost / X Fort | 张掖军 Zhangye Jun；晋昌戍 Jinchang Outpost；李润堡 Lirun Fort、高昌壁 Gaochang Fort；单音节加「壁」的连写：柏壁 Baibi、台壁 Taibi、柴壁 Chaibi |
 | 城（城名的一部分） | City；朝鲜半岛高句丽的城作 Fortress | 统万城 Tongwan City、宁平城 Ningping City；国内城 Gungnae Fortress |
-| 故地 | former X lands | 朔方故地 former Shuofang lands；真腊故地 Chenla homeland |
+| 故城（废了、空了的城） | Old city of X，与各卷一致 | 平城故城 Old city of Pingcheng |
+| 故地 | former X lands | 吐谷浑故地 former Tuyuhun lands、珠崖故地 former Zhuya lands；悉补野部故地 Pugyal homeland |
 | 故城 / 城址 / 遗址（今地括注） | X city site / X ruins | （汉魏洛阳故城）(Han–Wei Luoyang city site)、（统万城遗址）(Tongwan City ruins)、（珠崖岭城址）(Zhuyaling city site) |
 | 关 / 塞 / 陉 / 口 | Pass / Fort / Defile / Pass；已成专名者照拼 | 潼关 Tong Pass、卢龙塞 Lulong Fort、句注陉 Gouzhu Defile、井陉口 Jingxing Pass、古北口 Gubeikou、濡须口 Ruxukou |
 | 水 / 河 / 江 | X River | 淝水 Fei River、湨水 Ju River、汾水 Fen River；江 Yangtze、河 Yellow River |
@@ -83,7 +88,7 @@
 - 与隋唐卷 581 年节点共有的政权、州名照隋唐卷英文，即使与本图第二、三节的写法不同：交州（李佛子）Jiaozhou (Lý Phật Tử)、高宝宁（营州）Gao Baoning (Yingzhou)、杨坚代周·隋朝建立 Yang Jian supplants the Zhou · Sui founded。
 - 汉末卷与隋唐卷写法不一的：濡水取汉末卷 Nuan River；今地 “一带” 取隋唐卷 around X。
 - 沿用隋唐卷的按语按本卷体例统一：“（今名）” 写 The name is modern.，“中原” 写 Central Plain（隋唐卷作 Central Plains）；作行政区的幽州在按语里写 You Province（隋唐卷作 Youzhou）。
-- 本图改正了隋唐卷一处写法：特拉布宗用当时名称 Trapezus。筑紫（那津官家）原先隋唐卷作 Natsu，2026-11-23 已改作 Nanotsu no Miyake，两卷一致。
+- 本图改正了隋唐卷一处写法：特拉布宗用当时的名称，写特拉佩祖斯 Trapezus。筑紫（那津官家）原先隋唐卷作 Natsu，2026-11-23 已改作 Nanotsu no Miyake，两卷一致。
 
 ## 八、维护
 

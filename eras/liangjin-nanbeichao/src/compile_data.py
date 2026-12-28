@@ -145,7 +145,8 @@ def build():
     KIND = {'state': 'state', 'zhen': 'zhen', 'tribe': 'tribe', 'waste': 'tribe', 'misc': 'misc'}
     DATA = {
         'units': [{'k': u['k'], 'n': u['n'], 'kind': KIND[u['kind']], 'note': u['note'], **({'waste': 1} if u['kind'] == 'waste' else {})} for u in U],
-        'seeds': [{k: v for k, v in dict(id=s['id'], n=s['n'], mod=s['mod'], lon=s['lon'], lat=s['lat'], t=s['t'], nm=s['nm']).items() if v is not None}
+        # 城名沿革、所治的州与郡及其沿革、起显年（content/names.tsv）
+        'seeds': [{k: s[k] for k in ('id', 'n', 'mod', 'lon', 'lat', 't', 'nm', 'zn', 'znm', 'jn', 'jnm', 'v') if s.get(k) is not None}
                   | ({'a': [None, UNTIL[s['id']]], 'global': False} if s['id'] in UNTIL else {}) for s in SEEDS],
         'items': ITEMS,
     }
