@@ -756,7 +756,7 @@
     sn.lzs = {};
     for (const u in sn.lz) if (Array.isArray(sn.lz[u][0])) { sn.lzs[u] = sn.lz[u]; sn.lz[u] = sn.lz[u][0]; }
   }
-  const seedLive = (s, Y) => { const S = SEEDS[s], a = S.a; return (!a || a[0] == null || Y >= a[0]) && (S.v == null || Y >= S.v) && !(WEB.seed_end && a && a[1] != null && Y >= a[1]); };   // 隋唐卷：670 年起补的点、州未置以前的点，此前的节点不画、不列沿革（Y 为节点的年份；按 t 计时的卷 YOF 给的是月序，将来那些卷要用 a、v 时须先换算）；[web] seed_end 的卷（清卷 1842 年起改用民国卷的点）退出分区以后也不画
+  const seedLive = (s, Y) => { const S = SEEDS[s], a = S.a; return (!a || a[0] == null || Y >= a[0]) && (S.v == null || Y >= S.v) && !(WEB.seed_end && a && a[1] != null && Y >= a[1]); };   // 隋唐卷：670 年起补的点、州未置以前的点，此前的节点不画、不列沿革（Y 是 YOF 给的：按年 + 月计时的卷带月份；按 t 计时的卷是月序，将来那些卷要用 a、v 时须先换算）；[web] seed_end 的卷（清卷 1842 年起改用民国卷的点）退出分区以后也不画
   const seedZh = (s, Y) => { const S = SEEDS[s]; if (!S.nm) return S.n; let n = S.n; for (const [y, nm] of S.nm) if (!y || Y >= y) n = nm; return n; };   // 头一项的 0 是「起初」，公元前的节点也算
   const seedName = (s, Y) => {
     if (LANG !== "en") return seedZh(s, Y);
@@ -1064,10 +1064,10 @@
   const timed = it => it.c === "battle" || it.c === "event" || it.c === "route";
   const regionOn = (R, y) => y >= R.y0 && y < (R.y1 ?? OPEN);
   const lineOn = (it, t) => it.t0 <= t && t < it.t1;
-  // 节点日期：长（顶栏计数）与短（提示、索引、沿革）；YOF 是节点在州府名称沿革等处用的时间（民国为月序号，其余为 y）
+  // 节点日期：长（顶栏计数）与短（提示、索引、沿革）；YOF 是节点在州府名称沿革等处用的时间（民国为月序号；按年 + 月计时的卷为 年 + (月 − 1) / 12，没写月的取十二月，名称沿革里写到月的才分得出先后；其余为 y）
   const nodeDate = sn => TIME === "ym" ? snapLab(sn) : TIME === "t" ? tLong(sn.t) : TIME === "qinhan" ? sLab(sn) : LZ(`${yTxt(sn.y)} 年`, yTxt(sn.y));
   const nodeShort = sn => TIME === "ym" ? snapLab(sn) : TIME === "t" ? tShort(sn.t) : TIME === "qinhan" ? sLab(sn) : yTxt(sn.y);
-  const YOF = sn => TIME === "t" ? sn.t : sn.y;
+  const YOF = sn => TIME === "t" ? sn.t : TIME === "ym" ? (sn.y * 12 + (sn.m || 12) - 1) / 12 : sn.y;
   // 诸族的年代（era.toml [web] people：[起界, 起界文字, 止界, 止界文字, 「约」放最前]）
   const peopleSpan = it => {
     if (WEB.people_txt) return pick(WEB.people_txt);   // 史前卷的传说地望：不写年代，只说标在哪些节点
@@ -1343,7 +1343,7 @@
     hatchPat.setAttribute("patternTransform", `scale(${(1 / view.k).toFixed(5)}) rotate(45)`);
     dotPat.setAttribute("patternTransform", `scale(${(1 / view.k).toFixed(5)})`);
     gMark.replaceChildren();
-    const sn = SNAPS[si], YY = TIME === "t" ? sn.t : sn.y, TT = NT(sn);
+    const sn = SNAPS[si], YY = YOF(sn), TT = NT(sn);
     const obstacles = [], items = [], topMarks = [];
     const K = view.k;
     const zoomedIn = K > 6;
@@ -1789,7 +1789,7 @@
     }
     return out.join("");
   }
-  const yParen = TIME === "t" ? y => y > SNAPS[0].t ? LZ("（" + tShort(y) + "）", " (" + tShort(y) + ")") : "" : TIME === "qinhan" ? y => y ? LZ("（" + yLab(y) + "）", " (" + yLab(y) + ")") : "" : y => y > 0 ? LZ("（" + y + "）", " (" + y + ")") : "";
+  const yParen = TIME === "t" ? y => y > SNAPS[0].t ? LZ("（" + tShort(y) + "）", " (" + tShort(y) + ")") : "" : TIME === "qinhan" ? y => y ? LZ("（" + yLab(y) + "）", " (" + yLab(y) + ")") : "" : y => y > 0 ? LZ("（" + Math.floor(y) + "）", " (" + Math.floor(y) + ")") : "";   // 写到月的只列年
   const nm1 = t => WEB.nm1 ? `<span class="nm1">${t}</span>` : t;   // 沿革的一项，中间不折行
   function namesHTML(S) {   // 英文里前后两项写法相同的（多半只是中文换了译名、写法）只列一次；只剩一项、又跟点的本名相同的，整行不列
     let L = (S.nm || []).map(([y, n], j) => [y, isEN() ? (S.nme && S.nme[j]) || n : n]);
@@ -1799,8 +1799,8 @@
   const seedList = (ss, y, sep) => ss.map(s => esc(seedName(s, y) + jnTag(s, y))).join(sep);
   function jnNamesHTML(S, inner, k = "jn") {   // 哪几年是哪个郡国（k 为 zn 时是州）的治所；起初不是的，头一项不列；前后两项写出来一样的只列一次。inner：写在括号里面的，年份不再加括号，只有一项的只写起年
     const E = S[k + "me"], L = (S[k + "m"] || []).map(([y, n], j) => [y, n ? LZ(n, (E && E[j]) || n) : j ? LZ(k === "zn" ? "不是州治" : "不是郡治", "none") : ""]).filter((x, j, A) => x[1] && !(j && A[j - 1][1] === x[1]));
-    if (inner && L.length === 1) return L[0][0] > 0 ? LZ(`${L[0][0]} 年起`, `from ${L[0][0]}`) : "";
-    return L.map(([y, n]) => nm1(esc(n) + (inner ? (y > 0 ? " " + y : "") : yParen(y)))).join(" → ");
+    if (inner && L.length === 1) return L[0][0] > 0 ? LZ(`${Math.floor(L[0][0])} 年起`, `from ${Math.floor(L[0][0])}`) : "";
+    return L.map(([y, n]) => nm1(esc(n) + (inner ? (y > 0 ? " " + Math.floor(y) : "") : yParen(y)))).join(" → ");
   }
   const HAS_ZN = SEEDS.some(S => S.zn);   // 记州治的卷（两晋）
   // 州治、郡治各一行：这一年是的写「X治所」，括注历年；这一年不是的、图上不注的只列沿革。记州治的卷沿革长，窄屏的提示框只写这一年是的，免得盖住所点的城，沿革看列表
@@ -2610,7 +2610,7 @@
   // 没有英文数据时隐藏语言切换（两晋、民国第一轮只有中文）
   if (!HAS_EN) { document.getElementById("langsw").hidden = true; LANG = "zh"; }
   applyLang();
-  setSnap(DATA.first != null ? DATA.first : Math.max(0, SNAPS.findIndex(s => YOF(s) === GEO.first)), false);
+  setSnap(DATA.first != null ? DATA.first : Math.max(0, SNAPS.findIndex(s => (TIME === "t" ? s.t : s.y) === GEO.first)), false);
   buildTerr();
   buildIndex(); buildTable(); buildChron();
   resize();
@@ -2621,6 +2621,15 @@
   const TOK = new Map();
   for (const t in GIDS) GIDS[t].forEach((g, i) => { if (g && !TOK.has(g)) TOK.set(g, keyOf(t, i)); });
   for (const g in ALIAS) if (!TOK.has(g)) TOK.set(g, ALIAS[g]);
+  // 链接里的地点这一期不画的（清卷 1842 年换了一套点），先找同一标识、这一期画着的点，再找同一处的租界记号（达曼、第乌）；都没有才照旧跳到画着它的节点
+  const tokKey = g => {
+    const k = TOK.get(g), [t, i] = k ? parseKey(k) : [], Y = YOF(SNAPS[si]);
+    if (t !== "s" || seedLive(i, Y)) return k;
+    const s = GIDS.s.findIndex((x, j) => x === g && SEEDS[j].t !== "r" && seedLive(j, Y));
+    if (s >= 0) return keyOf("s", s);
+    const c = ITEMS.find(it => it.c === "conc" && Math.hypot(it.lon - SEEDS[i].lon, it.lat - SEEDS[i].lat) < .05 && lineOn(it, NT(SNAPS[si])));
+    return c ? keyOf("i", c.i) : k;
+  };
   const snapLabel = TIME === "qinhan" ? j => { const [y, m] = yParts(SNAPS[j].y); return SNAPS[j].tp === "m" ? `${y}.${m}` : String(y); } : j => SNAPS[j].m ? `${SNAPS[j].y}.${SNAPS[j].m}` : String(SNAPS[j].y);
   function snapOfLabel(v) {
     const [a, b] = String(v).split("."), y = +a, m = b ? +b : 12;
@@ -2653,7 +2662,7 @@
       buildTerr(); render(); buildIndex(); markRows();
       return () => {
         fitTo(activeFit, false);
-        const k = st.sel && TOK.get(st.sel);
+        const k = st.sel && tokKey(st.sel);
         if (k) select(k, false);
         if (st.z) {
           const [z, lo, la] = st.z.split("/").map(Number);

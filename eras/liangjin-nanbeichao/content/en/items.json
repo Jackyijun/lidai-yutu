@@ -362,12 +362,7 @@
  "capital:平壤": {
   "old": "Pyongyang",
   "mod": "Pyongyang, North Korea",
-  "note": "King Jangsu moved the capital to Pyongyang in 427, the royal city lying around the Daeseongsan mountain fortress and the Anhak Palace; from 552 the Jangan Fortress was built to the south."
- },
- "capital:平壤（长安城）": {
-  "old": "Pyongyang (Jangan Fortress)",
-  "mod": "Pyongyang, North Korea",
-  "note": "In 586 Goguryeo moved into the newly built Jangan Fortress (Pyongyang), the ultimate target of the repeated Sui and Tang expeditions. It was stormed in the 9th month of 668 by Li Ji, Xue Rengui and Silla troops."
+  "note": "King Jangsu moved the capital to Pyongyang in 427, the royal city lying around the Daeseongsan mountain fortress and the Anhak Palace; from 552 the Jangan Fortress was built to the south, and the court moved into it in 586."
  },
  "capital:汉城（慰礼城）": {
   "old": "Hanseong (Wiryeseong)",
@@ -393,11 +388,6 @@
   "old": "Yamato",
   "mod": "Nara Basin, Japan",
   "note": "The center of the Wa royal power, where the great mounded tombs of the 3rd century onward are concentrated; at the end of the 6th century Empress Suiko made Asuka her capital."
- },
- "capital:飞鸟": {
-  "old": "Asuka",
-  "mod": "Asuka, Nara, Japan",
-  "note": "The political center of Wa from the reign of Empress Suiko on. After the Taika Reform of 645 the court moved for a time to Naniwa, and in 667 to Ōmi-Ōtsu."
  },
  "capital:典冲（林邑都）": {
   "old": "Simhapura (Linyi capital)",

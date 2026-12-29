@@ -185,13 +185,17 @@ def place_alias(gids, alias):
                     alias.setdefault(f"{c}:{old}{rest[len(g):]}", key)
 
 
-def item_alias(slug, W, gids, alias):
+def item_alias(slug, W, gids, alias, hidden=()):
     """条目改了名以后，已发布的旧标识照旧认得（era.toml [web] item_alias：「旧标识」=「新标识」，如 "event:莫高窟开凿" = "event:莫高窟"；
     2026-12 各卷事件审查把存续的东西改成东西本身的名字）。新标识须在本卷，旧标识不许还被别的条目用着。
-    地点也可以写：原来连成一处的两座城拆开以后，旧标识还是另一卷那座城的 ID、本卷却不再有（民国卷 "place:马都八" = "place:毛淡棉"）"""
+    地点也可以写：原来连成一处的两座城拆开以后，旧标识还是另一卷那座城的 ID、本卷却不再有（民国卷 "place:马都八" = "place:毛淡棉"）；
+    城点改成不显示的区域点、名字另由条目写的也写在这里（民国卷 "place:达曼" = "conc:达曼"）：hidden 是不显示的点的序号，它们让出这个标识"""
     ia = W.get("item_alias", {})
     if not ia:
         return
+    for k in hidden:
+        if gids["s"][k] in ia:
+            gids["s"][k] = None
     pos = {t: f"{kind}:{k}" for kind in ("s", "i") for k, t in enumerate(gids[kind]) if t}
     for old, new in ia.items():
         if new not in pos:
@@ -232,7 +236,7 @@ def render(slug, b):
     dark = " ".join(f"--u-{i}:{c[1]};" for i, c in enumerate(colors))
     place_alias(gids, alias)
     polity_alias(gids, alias)
-    item_alias(slug, W, gids, alias)
+    item_alias(slug, W, gids, alias, [k for k, s in enumerate(D["seeds"]) if s.get("t") == "r"])
     t = t.replace("__GIDS__", dumps(gids)).replace("__ALIAS__", dumps(alias))
     t = t.replace("__UCSS_LIGHT__", light).replace("__UCSS_DARK__", dark)
     t = t.replace("__GEO__", dumps(G)).replace("__DATA__", dumps(D))

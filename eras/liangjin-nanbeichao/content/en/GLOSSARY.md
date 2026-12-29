@@ -6,7 +6,7 @@
 
 1. **说真话**：英文只翻译中文已有的内容，不增不减；中文本身有误时先改中文，再改英文（并运行 `python tools/i18n.py lock`）。
 2. **通俗写法，全图统一**：采用英文读者最常见的写法（Fei River、Kumarajiva、Hephthalites、Gupta、Constantinople），不用学术转写。美式拼写（color、labor、center）。拼音撇号用直撇（Chang'an、Xi'an）。
-3. **地名用当时当地的名称**：汉字圈的地名用拼音转写中文古名；汉字圈以外用当时当地名称的通行英文写法，不把中文译音再转回拼音（渴槃陀、朅盘陀 Kabandha，者舌 Chach，悉万斤 Samarkand，忸密 Numijkat，伽色尼 Kesh，呼似密 Khwarazm，范阳（梵衍那）Bamiyan，罽饶夷 Kanyakubja，头和 Dvaravati，特牧城 Vyadhapura、阿㝹罗陀补罗 Anuradhapura、特拉佩祖斯 Trapezus、阿得水 Atil、文荼山 Vindhya Range）；只见于汉文史籍、别无通行写法的南海诸国照拼（盘盘 Panpan、丹丹 Dandan、婆利 Poli、诃罗单 Heluodan）。
+3. **地名用当时当地的名称**：汉字圈的地名用拼音转写中文古名；汉字圈以外用当时当地名称的通行英文写法，不把中文译音再转回拼音（渴槃陀、喝盘陀 Kabandha，者舌 Chach，悉万斤 Samarkand，忸密 Numijkat，伽色尼 Kesh，呼似密 Khwarazm，范阳（梵衍那）Bamiyan，罽饶夷 Kanyakubja，头和 Dvaravati，特牧城 Vyadhapura、阿㝹罗陀补罗 Anuradhapura、特拉佩祖斯 Trapezus、阿得水 Atil、文荼山 Vindhya Range）；只见于汉文史籍、别无通行写法的南海诸国照拼（盘盘 Panpan、丹丹 Dandan、婆利 Poli、诃罗单 Heluodan）。
 4. **今地 / 今名**用今天的通行英文名和行政区（Xi'an, Shaanxi；Gimhae, South Gyeongsang, South Korea；İzmit, Türkiye）。方位写 “northwest of Linfen, Shanxi”；“一带” 写 “around …”；“一说” 写 “(or …)”；“地望有争议” 写 “(location disputed)”；“X—Y” 两地之间写 “X to Y”，路线的起讫用 en dash。土耳其作 Türkiye。
 5. **地图注记不加中文里没有的消歧义**：同音的不同名称照写，靠位置、年代和悬停里的汉字区分（后凉、后梁都作 Later Liang；苻健、苻坚都作 Fu Jian；萧绎、萧懿都作 Xiao Yi；王浚、王濬都作 Wang Jun）。同一段说明里同时出现、不分开就会读错的同音人名，在英文名后加汉字区分：Fu Jian (苻健) / Fu Jian (苻坚)、Wang Yan (王衍)、Xiao Yi (萧懿)。
 6. **中文名自带括注的照译**：晋（西晋·东晋）Jin (Western and Eastern Jin)、北凉（河西王）Northern Liang (King of Hexi)。括注里的「·」英文改用逗号或 and。政权全称可括注英文通行的别称（Linyi (Champa)、Hephthalites (White Huns)），地图短名（s）不括注。
@@ -31,6 +31,7 @@
 | 军（北魏的军镇）/ 戍 / 堡、壁 | X Jun（同隋唐、唐宋卷）/ X Outpost / X Fort | 张掖军 Zhangye Jun；晋昌戍 Jinchang Outpost；李润堡 Lirun Fort、高昌壁 Gaochang Fort；单音节加「壁」的连写：柏壁 Baibi、台壁 Taibi、柴壁 Chaibi |
 | 城（城名的一部分） | City；朝鲜半岛高句丽的城作 Fortress | 统万城 Tongwan City、宁平城 Ningping City；国内城 Gungnae Fortress |
 | 故城（废了、空了的城） | Old city of X，与各卷一致 | 平城故城 Old city of Pingcheng |
+| 某州地 / 某郡地（那时这里没有州县治所） | part of X | 崖州地 part of Yazhou、天门郡地 part of Tianmen Commandery |
 | 故地 | former X lands | 吐谷浑故地 former Tuyuhun lands、珠崖故地 former Zhuya lands；悉补野部故地 Pugyal homeland |
 | 故城 / 城址 / 遗址（今地括注） | X city site / X ruins | （汉魏洛阳故城）(Han–Wei Luoyang city site)、（统万城遗址）(Tongwan City ruins)、（珠崖岭城址）(Zhuyaling city site) |
 | 关 / 塞 / 陉 / 口 | Pass / Fort / Defile / Pass；已成专名者照拼 | 潼关 Tong Pass、卢龙塞 Lulong Fort、句注陉 Gouzhu Defile、井陉口 Jingxing Pass、古北口 Gubeikou、濡须口 Ruxukou |

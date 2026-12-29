@@ -213,7 +213,8 @@
   "n": {
    "沃野镇": "Woye Garrison",
    "沃野镇故城": "Old city of Woye Garrison",
-   "丰州": "Fengzhou"
+   "丰州": "Fengzhou",
+   "甘草城": "Gancao City"
   }
  },
  "并州": {
@@ -343,7 +344,8 @@
   "mod": "Changzhi, Shanxi",
   "n": {
    "壶关": "Huguan",
-   "潞州": "Luzhou"
+   "潞州": "Luzhou",
+   "上党郡": "Shangdang Commandery"
   },
   "jn": {
    "上党郡": "Shangdang Commandery"
@@ -395,7 +397,8 @@
    "正平": "Zhengping",
    "临汾": "Linfen",
    "柏壁": "Baibi",
-   "绛州": "Jiangzhou"
+   "绛州": "Jiangzhou",
+   "正平郡": "Zhengping Commandery"
   },
   "zn": {
    "东雍州": "Dongyong Zhou",
@@ -460,8 +463,7 @@
   "mod": "southeast of Huailai, Hebei (Juyang city site)",
   "n": {
    "沮阳": "Juyang",
-   "沮阳故城": "Old city of Juyang",
-   "燕州": "Yanzhou"
+   "沮阳故城": "Old city of Juyang"
   },
   "jn": {
    "上谷郡": "Shanggu Commandery"
@@ -587,7 +589,7 @@
   "n": {
    "南皮": "Nanpi",
    "浮阳": "Fuyang",
-   "浮阳县": "Fuyang County"
+   "浮阳郡": "Fuyang Commandery"
   },
   "jn": {
    "勃海郡": "Bohai Commandery",
@@ -714,7 +716,8 @@
    "汲县": "Ji County",
    "汲县故城": "Old city of Ji County",
    "伍城": "Wucheng",
-   "卫州": "Weizhou"
+   "卫州": "Weizhou",
+   "伍城县": "Wucheng County"
   },
   "zn": {
    "义州": "Yizhou",
@@ -823,7 +826,8 @@
  "汝州": {
   "mod": "Ruzhou, Henan",
   "n": {
-   "梁县": "Liang County"
+   "梁县": "Liang County",
+   "汝原县": "Ruyuan County"
   },
   "jn": {
    "汝北郡": "Rubei Commandery",
@@ -957,7 +961,8 @@
   "mod": "Fuyang, Anhui",
   "n": {
    "汝阴": "Ruyin",
-   "颍州": "Yingzhou"
+   "颍州": "Yingzhou",
+   "汝阴郡": "Ruyin Commandery"
   },
   "zn": {
    "颍州": "Yingzhou"
@@ -999,7 +1004,7 @@
   "n": {
    "须昌": "Xuchang",
    "无盐": "Wuyan",
-   "须句城": "Xuqu City"
+   "须句故城": "Old city of Xuqu"
   },
   "jn": {
    "东平郡": "Dongping Commandery",
@@ -1288,13 +1293,14 @@
   "mod": "Hefei, Anhui",
   "n": {
    "合肥": "Hefei",
-   "合州": "Hezhou"
+   "庐州": "Luzhou"
   },
   "zn": {
    "合州": "Hezhou",
    "司州": "Sizhou",
    "豫州": "Yuzhou",
-   "南豫州": "Nanyu Zhou"
+   "南豫州": "Nanyu Zhou",
+   "庐州": "Luzhou"
   },
   "jn": {
    "南汝阴郡": "Nanruyin Commandery"
@@ -1340,7 +1346,7 @@
    "弋阳": "Yiyang",
    "北弋阳": "Beiyiyang",
    "定城": "Dingcheng",
-   "定城县": "Dingcheng County"
+   "淮南郡": "Huainan Commandery"
   },
   "jn": {
    "弋阳郡": "Yiyang Commandery",
@@ -1461,7 +1467,7 @@
   "n": {
    "秭归": "Zigui",
    "长宁": "Changning",
-   "长宁县": "Changning County"
+   "秭归郡": "Zigui Commandery"
   },
   "jn": {
    "秭归郡": "Zigui Commandery"
@@ -1485,8 +1491,7 @@
  "复州": {
   "mod": "southwest of Qianjiang, Hubei",
   "n": {
-   "竟陵": "Jingling",
-   "竟陵郡": "Jingling Commandery"
+   "竟陵": "Jingling"
   }
  },
  "郢州": {
@@ -1525,7 +1530,7 @@
   "mod": "Danjiangkou, Hubei (old Jun County)",
   "n": {
    "武当": "Wudang",
-   "淅州": "Xizhou"
+   "丰州": "Fengzhou"
   },
   "zn": {
    "丰州": "Fengzhou"
@@ -1671,7 +1676,8 @@
  "果州": {
   "mod": "Nanchong, Sichuan",
   "n": {
-   "安汉": "Anhan"
+   "安汉": "Anhan",
+   "安汉故城": "Old city of Anhan"
   },
   "jn": {
    "南宕渠郡": "Nandangqu Commandery",
@@ -1779,6 +1785,9 @@
   },
   "jn": {
    "平羌郡": "Pingqiang Commandery"
+  },
+  "zn": {
+   "嘉州": "Jiazhou"
   }
  },
  "邛州": {
@@ -1786,13 +1795,15 @@
   "n": {
    "临邛": "Linqiong",
    "依政": "Yizheng",
-   "邛州": "Qiongzhou"
+   "邛州": "Qiongzhou",
+   "临邛郡": "Linqiong Commandery"
   },
   "zn": {
    "邛州": "Qiongzhou"
   },
   "jn": {
-   "蒲阳郡": "Puyang Commandery"
+   "蒲阳郡": "Puyang Commandery",
+   "临邛郡": "Linqiong Commandery"
   }
  },
  "雅州": {
@@ -1865,12 +1876,13 @@
    "江州": "Jiangzhou",
    "垫江": "Diejiang",
    "巴县": "Ba County",
-   "楚州": "Chuzhou"
+   "渝州": "Yuzhou"
   },
   "zn": {
    "楚州": "Chuzhou",
    "益州": "Yizhou",
-   "巴州": "Bazhou"
+   "巴州": "Bazhou",
+   "渝州": "Yuzhou"
   },
   "jn": {
    "巴郡": "Ba Commandery"
@@ -1908,11 +1920,12 @@
   "mod": "Xichang, Sichuan",
   "n": {
    "邛都": "Qiongdu",
-   "西宁州": "Xining Zhou"
+   "严州": "Yanzhou"
   },
   "zn": {
    "巂州": "Xizhou",
-   "西宁州": "Xining Zhou"
+   "西宁州": "Xining Zhou",
+   "严州": "Yanzhou"
   },
   "jn": {
    "越巂郡": "Yuexi Commandery"
@@ -2023,7 +2036,7 @@
   "mod": "Suzhou, Jiangsu",
   "n": {
    "吴县": "Wu County",
-   "吴州": "Wuzhou"
+   "吴郡": "Wu Commandery"
   },
   "zn": {
    "吴州": "Wuzhou"
@@ -2049,7 +2062,7 @@
   "mod": "Hangzhou, Zhejiang",
   "n": {
    "钱唐": "Qiantang",
-   "钱唐郡": "Qiantang Commandery"
+   "钱唐县": "Qiantang County"
   }
  },
  "越州": {
@@ -2070,21 +2083,20 @@
   "mod": "Linhai, Zhejiang",
   "n": {
    "临海": "Linhai",
-   "临海郡": "Linhai Commandery"
+   "临海县": "Linhai County"
   }
  },
  "婺州": {
   "mod": "Jinhua, Zhejiang",
   "n": {
    "长山": "Changshan",
-   "金华郡": "Jinhua Commandery"
+   "东阳郡": "Dongyang Commandery"
   },
   "zn": {
    "缙州": "Jinzhou"
   },
   "jn": {
-   "东阳郡": "Dongyang Commandery",
-   "金华郡": "Jinhua Commandery"
+   "东阳郡": "Dongyang Commandery"
   }
  },
  "温州": {
@@ -2106,7 +2118,7 @@
   "mod": "Xuancheng, Anhui",
   "n": {
    "宛陵": "Wanling",
-   "南豫州": "Nanyu Zhou"
+   "宣城郡": "Xuancheng Commandery"
   },
   "zn": {
    "南豫州": "Nanyu Zhou"
@@ -2173,7 +2185,7 @@
   "mod": "Poyang, Jiangxi",
   "n": {
    "鄱阳": "Poyang",
-   "鄱阳郡": "Poyang Commandery"
+   "吴州": "Wuzhou"
   },
   "zn": {
    "吴州": "Wuzhou"
@@ -2316,7 +2328,8 @@
  "澧州": {
   "mod": "Li County, Hunan",
   "n": {
-   "澧阳": "Liyang"
+   "澧阳": "Liyang",
+   "天门郡地": "part of Tianmen Commandery"
   },
   "jn": {
    "天门郡": "Tianmen Commandery"
@@ -2388,7 +2401,7 @@
   "n": {
    "徐闻": "Xuwen",
    "齐康": "Qikang",
-   "南合州": "Nanhe Zhou"
+   "齐康郡": "Qikang Commandery"
   },
   "jn": {
    "齐康郡": "Qikang Commandery"
@@ -2478,7 +2491,8 @@
  "崖州": {
   "mod": "Longtang, Qiongshan, Haikou, Hainan (Zhuyaling city site)",
   "n": {
-   "珠崖故地": "former Zhuya lands"
+   "珠崖故地": "former Zhuya lands",
+   "崖州地": "part of Yazhou"
   }
  },
  "儋州": {
@@ -2495,13 +2509,15 @@
   "mod": "Hanoi, Vietnam",
   "n": {
    "龙编": "Longbian",
-   "交州": "Jiaozhou"
+   "交州": "Jiaozhou",
+   "宋平郡": "Songping Commandery"
   },
   "zn": {
    "交州": "Jiaozhou"
   },
   "jn": {
-   "交趾郡": "Jiaozhi Commandery"
+   "交趾郡": "Jiaozhi Commandery",
+   "宋平郡": "Songping Commandery"
   }
  },
  "峰州": {
@@ -2630,7 +2646,8 @@
    "阴平": "Yinping",
    "曲水": "Qushui",
    "建昌": "Jianchang",
-   "文州": "Wenzhou"
+   "文州": "Wenzhou",
+   "曲水县": "Qushui County"
   },
   "zn": {
    "文州": "Wenzhou"
@@ -2839,8 +2856,7 @@
   "mod": "Beiting ruins, Jimsar, Xinjiang",
   "n": {
    "务涂谷（车师后部）": "Wutugu (Further Jushi)",
-   "务涂谷": "Wutugu",
-   "可汗浮图城": "Kehan Futu City"
+   "务涂谷": "Wutugu"
   }
  },
  "焉耆": {
@@ -2854,7 +2870,7 @@
   "mod": "Kuqa, Xinjiang",
   "n": {
    "延城（龟兹）": "Yancheng (Kucha)",
-   "龟兹国都（伊逻卢城）": "Kucha (Yiluolu City)"
+   "龟兹国都（延城）": "Kucha (Yancheng)"
   }
  },
  "拨换": {
@@ -2884,7 +2900,7 @@
   "n": {
    "渴槃陀": "Kabandha",
    "蒲犁": "Puli",
-   "朅盘陀国": "Kabandha"
+   "喝盘陀国": "Kabandha"
   }
  },
  "鄯善": {
@@ -2925,15 +2941,13 @@
  "雅隆": {
   "mod": "Tsetang, Lhoka, Tibet",
   "n": {
-   "雅隆（悉补野）": "Yarlung (Pugyal)",
-   "雅隆（悉补野部故地）": "Yarlung (Pugyal homeland)"
+   "雅隆（悉补野）": "Yarlung (Pugyal)"
   }
  },
  "苏毗": {
   "mod": "around Nagqu, Tibet",
   "n": {
-   "苏毗": "Sumpa",
-   "苏毗（孙波）": "Sumpa (Sunbo)"
+   "苏毗": "Sumpa"
   }
  },
  "羊同": {
@@ -2971,7 +2985,7 @@
   "mod": "Dali, Yunnan",
   "n": {
    "叶榆": "Yeyu",
-   "洱海诸部（六诏）": "Erhai tribes (Six Zhao)"
+   "洱海诸部": "Erhai tribes"
   },
   "jn": {
    "西阿郡": "Xi'e Commandery"
@@ -2992,8 +3006,7 @@
   "n": {
    "平壤": "Pyongyang",
    "朝鲜县": "Chaoxian County",
-   "平壤（高句丽都）": "Pyongyang (Goguryeo capital)",
-   "平壤城（长安城）": "Pyongyang (Jangan Fortress)"
+   "平壤（高句丽都）": "Pyongyang (Goguryeo capital)"
   },
   "jn": {
    "乐浪郡": "Lelang Commandery"
@@ -3073,7 +3086,8 @@
   "n": {
    "汉城（慰礼城）": "Hanseong (Wiryeseong)",
    "汉城": "Hanseong",
-   "汉山": "Hansan"
+   "汉山": "Hansan",
+   "北汉山城": "Bukhansan Fortress"
   }
  },
  "良州": {
@@ -3094,17 +3108,16 @@
  "飞鸟": {
   "mod": "Nara Basin, Japan",
   "n": {
-   "大和": "Yamato",
-   "飞鸟（倭国都）": "Asuka (Wa capital)"
+   "大和": "Yamato"
   }
  },
  "粟末": {
   "mod": "around Jilin City, Jilin",
   "n": {
-   "夫余王城": "Buyeo royal city",
    "夫余王城（鹿山）": "Buyeo royal city (Lushan)",
    "夫余故城": "Old city of Buyeo",
-   "粟末": "Sumo"
+   "粟末": "Sumo",
+   "夫余王城": "Buyeo royal city"
   }
  },
  "大利城": {
@@ -3163,43 +3176,41 @@
   "n": {
    "贵山城（大宛）": "Guishan (Dayuan)",
    "贵山城（破洛那）": "Guishan (Ferghana)",
-   "拔汗那（渴塞城）": "Ferghana (Kasan)"
+   "钹汗国": "Ferghana"
   }
  },
  "康国": {
   "mod": "Samarkand, Uzbekistan",
   "n": {
    "悉万斤": "Samarkand",
-   "康国（萨末建城）": "Samarkand"
+   "康国（阿禄迪城）": "Samarkand (Aludi City)"
   }
  },
  "安国": {
   "mod": "Bukhara, Uzbekistan",
   "n": {
    "忸密": "Numijkat",
-   "安国（布豁）": "Bukhara"
+   "安国": "Bukhara"
   }
  },
  "史国": {
   "mod": "Shahrisabz, Uzbekistan",
   "n": {
    "伽色尼": "Kesh",
-   "史国（羯霜那）": "Kesh (Kashana)"
+   "史国": "Kesh"
   }
  },
  "火寻": {
   "mod": "around Khiva, Uzbekistan (Khwarazm)",
   "n": {
-   "花剌子模": "Khwarazm",
    "呼似密（花剌子模）": "Khwarazm",
-   "火寻（花剌子模）": "Khwarazm"
+   "花剌子模": "Khwarazm"
   }
  },
  "活国": {
   "mod": "Kunduz, Afghanistan",
   "n": {
-   "活国": "Warwaliz",
-   "活国（吐火罗叶护牙）": "Warwaliz (seat of the Tokharistan yabghu)"
+   "活国": "Warwaliz"
   }
  },
  "缚喝": {
@@ -3212,15 +3223,16 @@
  "帆延": {
   "mod": "Bamyan, Afghanistan",
   "n": {
-   "梵衍那": "Bamiyan",
-   "范阳（梵衍那）": "Bamiyan"
+   "范阳（梵衍那）": "Bamiyan",
+   "帆延": "Bamiyan",
+   "梵衍那": "Bamiyan"
   }
  },
  "罽宾": {
   "mod": "Bagram, Afghanistan (Kapisa)",
   "n": {
    "迦毕试": "Kapisa",
-   "迦毕试（罽宾）": "Kapisa (Jibin)"
+   "漕国（迦毕试）": "Cao (Kapisa)"
   }
  },
  "木鹿": {
@@ -3248,15 +3260,14 @@
   "mod": "Kannauj, India",
   "n": {
    "曲女城": "Kanyakubja",
-   "罽饶夷（曲女城）": "Kanyakubja",
-   "曲女城（戒日王都）": "Kanyakubja (Harsha's capital)"
+   "罽饶夷（曲女城）": "Kanyakubja"
   }
  },
  "摩揭陀": {
   "mod": "Patna, India (Pataliputra)",
   "n": {
    "华氏城（摩竭提）": "Pataliputra (Magadha)",
-   "摩揭陀（那烂陀寺所在）": "Magadha (site of Nalanda Monastery)"
+   "华氏城（摩揭陀）": "Pataliputra (Magadha)"
   }
  },
  "泥婆罗": {

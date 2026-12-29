@@ -177,7 +177,7 @@
  "capital:于都斤山（突厥牙帐）": {
   "old": "Ötüken (Turkic royal camp)",
   "mod": "eastern Khangai Mountains, Mongolia",
-  "note": "The sacred mountain (in Chinese, Yudujin or Yudujun Mountain) where the Turkic qaghans kept their royal camp; the Turkic inscriptions call it the \"Ötüken forest\". Around the Sui–Tang transition Illig Qaghan usually stayed south of the Gobi, around Dingxiang."
+  "note": "The sacred mountain (in Chinese, Yudujin or Yudujun Mountain) where the Turkic qaghans kept their royal camp; the Turkic inscriptions call it the \"Ötüken forest\". In 603 Tardu (Bujia) Qaghan was defeated and fled, and Qimin Qaghan took over all his people; from then on the qaghans usually stayed south of the Gobi, Illig Qaghan staying around Dingxiang."
  },
  "capital:郁督军山（薛延陀牙帐）": {
   "old": "Ötüken (Xueyantuo royal camp)",
@@ -209,10 +209,10 @@
   "mod": "Gaochang ruins, Turpan, Xinjiang",
   "note": "Capital of the Qu family's Gaochang. In 630 (or 628) Xuanzang lectured on the sutras here for over a month, and Qu Wentai became his sworn brother."
  },
- "capital:平壤（长安城）": {
-  "old": "Pyongyang (Jangan Fortress)",
+ "capital:平壤": {
+  "old": "Pyongyang",
   "mod": "Pyongyang, North Korea",
-  "note": "In 586 Goguryeo moved into the newly built Jangan Fortress (Pyongyang), the ultimate target of the repeated Sui and Tang expeditions. It was stormed in the 9th month of 668 by Li Ji, Xue Rengui and Silla troops."
+  "note": "Capital of Goguryeo from 427, and the ultimate target of the repeated Sui and Tang expeditions; in 586 the court moved to the newly built walled city of Pyongyang (Jangan Fortress). It was stormed in the 9th month of 668 by Li Ji, Xue Rengui and Silla troops."
  },
  "capital:泗沘": {
   "old": "Sabi",
@@ -229,10 +229,15 @@
   "mod": "Gyeongju, North Gyeongsang, South Korea",
   "note": "The royal capital of Silla, today's Gyeongju. The Cheomseongdae observatory and the nine-story pagoda of Hwangnyong Temple were built under Queen Seondeok."
  },
+ "capital:大和": {
+  "old": "Yamato",
+  "mod": "Nara Basin, Japan",
+  "note": "The center of the Wa royal power, where most of its successive rulers had their palaces; from the 12th month of 592 Empress Suiko made Asuka her capital."
+ },
  "capital:飞鸟": {
   "old": "Asuka",
   "mod": "Asuka, Nara, Japan",
-  "note": "The political center of Wa from the reign of Empress Suiko on. After the Taika Reform of 645 the court moved for a time to Naniwa, and in the 3rd month of 667 Emperor Tenji moved the capital to the Ōmi-Ōtsu Palace. After the Jinshin War of 672 Emperor Tenmu moved the capital back to the Asuka Kiyomihara Palace, and in the 12th month of 694 Empress Jitō moved to Fujiwara-kyō."
+  "note": "The political center of Wa from the enthronement of Empress Suiko in the 12th month of 592. In the 12th month of 645 the capital moved to Naniwa, in 655 it moved back to Asuka, and in the 3rd month of 667 Emperor Tenji moved it to the Ōmi-Ōtsu Palace. After the Jinshin War of 672 Emperor Tenmu moved the capital back to the Asuka Kiyomihara Palace, and in the 12th month of 694 Empress Jitō moved to Fujiwara-kyō."
  },
  "capital:典冲（林邑都）": {
   "old": "Simhapura (Linyi capital)",
@@ -844,7 +849,7 @@
   "old": "Shi Wansui's southern campaign",
   "mod": "around Qujing, Yunnan",
   "yt": "597",
-  "note": "Shi Wansui led an army into Nanzhong, crossed the Xi'er River and passed Lake Dian, reaching the \"more than 80 tribes of Nanzhong\", and Cuan Wan submitted. Sui set up the Nanning Zhou Area Command there, but the region soon rebelled again."
+  "note": "Shi Wansui led an army into Nanzhong, crossed the Xi'er River, marched more than a thousand li and defeated over 30 tribes; the peoples of the region asked to submit. Cuan Wan submitted too, but rebelled again the next year."
  },
  "event:开皇辽东之役": {
   "old": "Kaihuang Liaodong campaign",
@@ -2088,6 +2093,11 @@
   "old": "Hephthalite remnants",
   "mod": "northern Afghanistan",
   "note": "The Hephthalites (White Huns) were destroyed in the 560s by a pincer attack from the Turks and Persia; their remnants scattered across the lands of Tokharistan."
+ },
+ "capital:难波宫": {
+  "old": "Naniwa Palace",
+  "mod": "Osaka, Japan",
+  "note": "In the 12th month of 645 Emperor Kōtoku moved the capital from Asuka to Naniwa, where the Naniwa Nagara-Toyosaki Palace was completed in 652. He died in the 10th month of 654, and in the 1st month of the next year Empress Saimei was enthroned at Asuka."
  },
  "capital:近江大津宫": {
   "old": "Ōmi-Ōtsu Palace",

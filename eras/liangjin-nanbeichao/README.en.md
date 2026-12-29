@@ -65,7 +65,7 @@ eras/liangjin-nanbeichao/
 │   ├── snaps_shiliu.py later Sixteen Kingdoms, 384–439 (32)
 │   ├── snaps_nanbei.py Northern and Southern Dynasties, 442–581 (43)
 │   ├── items.py        notes for passes, mountains, rivers and lakes, canals and deserts (geometry from the Tang–Song map, text rewritten for this period)
-│   ├── items_hist.py   87 capitals, 108 battles, 65 events, 24 peoples, 15 campaign and journey routes
+│   ├── items_hist.py   85 capitals, 108 battles, 65 events, 24 peoples, 15 campaign and journey routes
 │   ├── falls.tsv      falls of states: year, the fallen state (its name on the map), what happened, and English; the same format in every volume (see the section 灭国表 in core/web/README.md, in Chinese)
 │   ├── frontier.py     the outer edge of the map (east and north as in the Sui–Tang map, widened to the west and south; the unified engine takes its computation extent from it)
 │   ├── junction.py     the allegiance of each point inside the neighboring volume's area at the two joining snapshots, 280 and 581 (set from the neighbor, listed point by point)

@@ -29,6 +29,8 @@
 | 防 | X Post | 周武防 Zhouwu Post |
 | 城（城名的一部分） | City；朝鲜半岛的山城作 Fortress | 统万城 Tongwan City、伏俟城 Fuqi City；安市城 Ansi Fortress |
 | 故城 / 城址 / 遗址 | 作点名的故城：Old city of X；今地括注里的故城、城址、遗址：X city site / X ruins | 岚州故城 Old city of Lanzhou；（珠崖岭城址）(Zhuyaling city site) |
+| 某州地 / 某县地（那时这里没有州县治所） | part of X | 桐庐县地 part of Tonglu County、沅陵郡地 part of Yuanling Commandery、睦州桐庐县地 part of Tonglu County, Muzhou |
+| 某某故地 | former X lands | 沃沮故地 former Okjeo lands、扶余故地 former Buyeo lands |
 | 关 / 口 / 岭 | Pass；已成专名者照拼 | 蒲津关 Pujin Pass、飞狐口 Feihu Pass、古北口 Gubeikou |
 | 水 / 河 / 江 | X River；外域河流用当地通行名，不把中文译音转回拼音 | 汾水 Fen River；乌浒水 Oxus、药杀水 Jaxartes、曳咥河 Irtysh、嗢昆水 Orkhon、娑陵水 Selenga、剑河 Kem、胪朐河 Kherlen、臧河 Tsangpo、雷翥海 Aral Sea；朝鲜半岛按韩语读音：萨水 Salsu River、浿水 Paesu River、蛇水 Sasu River、黄山江 Hwangsan River；越南的沱江 Đà River |
 | 山 | 山脉 X Mountains；单峰 Mount X | 燕然山 Yanran Mountains、邙山 Mount Mang |
@@ -79,7 +81,7 @@
 - 日本用平文式：Asuka、Naniwa、Tsukushi、Ōmi-Ōtsu、Nanotsu no Miyake（那津官家，与两晋卷一致）。越南保留声调符号：Lý Phật Tử、Trà Kiệu、Quảng Nam；但隋唐在今越南设的州郡是中国建置，用拼音（交州 Jiaozhou、爱州 Aizhou、驩州 Huanzhou、日南郡 Rinan Commandery），今地才写越南名。
 - 高句丽的城用新罗马字加 Fortress（辽东城 Yodong Fortress、建安城 Geonan Fortress、安市城 Ansi Fortress），隋唐所设州郡仍用拼音。
 - 吐蕃：Songtsen Gampo、Gar Tongtsen（禄东赞）、Pugyal（悉补野）、Yarlung、Rasa（逻些）；象雄 Zhangzhung、苏毗 Sumpa。
-- 西域与葱岭以西：焉耆 Karasahr、龟兹 Kucha、于阗 Khotan、疏勒 Kashgar、康国 Samarkand、安国 Bukhara、石国 Chach、史国 Kesh、拔汗那 Ferghana、吐火罗 Tokharistan、缚喝 Balkh、帆延 Bamiyan、迦毕试 Kapisa、木鹿 Merv、疾陵城 Zaranj。
+- 西域与葱岭以西：焉耆 Karasahr、龟兹 Kucha、于阗 Khotan、疏勒 Kashgar、康国 Samarkand、安国 Bukhara、石国 Chach、史国 Kesh、拔汗那 Ferghana、吐火罗 Tokharistan、缚喝 Balkh、帆延 Bamiyan、迦毕试 Kapisa、木鹿 Merv、疾陵城 Zaranj；隋代汉文的旧译名同指一地的，英文不另拟（钹汗国 Ferghana、呼似密 Khwarazm、薄知 Balkh）；漕国 Cao (Kapisa)、罽宾 Jibin（分别括注 Kapisa、Kashmir）、西鞬城 Akhsikath、喝盘陀 Kabandha、来威国 Laiwei (Kesh)、契骨 Qigu 与结骨 Jiegu（括注 Kyrgyz）。
 - 670—755 年的政权与人名：后突厥 Second Turkic Qaghanate（短名 Second Turks），阿史那骨咄禄 Ashina Qutlugh、默啜 Qapaghan、毗伽可汗 Bilge Qaghan、阙特勤 Kül Tegin、暾欲谷 Tonyukuk；突骑施 Türgesh，乌质勒 Üch Elig、娑葛 Saqal、苏禄 Suluk；葛逻禄 Karluks；拔悉密 Basmyl；黠戛斯 Kyrgyz（坚昆 Jiankun）；回纥、回鹘 Uyghurs（670—743 年正文作 Huihe (Uyghurs)；670 年以前作铁勒一部时作 Huihe），汗国 Uyghur Qaghanate，骨力裴罗 Guli Peiluo、骨咄禄毗伽阙可汗 Qutlugh Bilge Kül Qaghan、怀仁可汗 Huairen Qaghan；于都斤山、乌德鞬山 Ötüken。渤海 Balhae（震国 Jin），人名用新罗马字（大祚荣 Dae Joyeong、大武艺 Dae Muye、大钦茂 Dae Heummu），府州用拼音（显州 Xianzhou）；渤海郡王 Commandery Prince of Bohai。南诏 Nanzhao，六诏的诏作 zhao（蒙舍诏 Mengshe zhao），皮罗阁 Piluoge、阁罗凤 Geluofeng；两爨 the two Cuan。日本 Japan（705 年起），人名、地名用平文式：Fujiwara-kyō、Heijō-kyō、Awata no Mahito、Abe no Nakamaro、Kibi no Makibi。大食 Arab Caliphate，屈底波 Qutayba ibn Muslim，信度 Sindh。小勃律 Little Balur，大勃律 Great Balur，归仁军 Guiren Jun。
 - 政权名见 `units.json`：地图上用短名（s），说明里用全称（n）。隋末群雄写作 “国号 (人名)”：Xia (Dou Jiande)、Zheng (Wang Shichong)。
 

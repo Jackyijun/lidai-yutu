@@ -1800,6 +1800,7 @@
 {"id":"昆仑关","kind":"place","zh":"昆仑关","en":"Kunlun Pass"}
 {"id":"崇","kind":"place","zh":"崇","en":"Chong"}
 {"id":"宜州","kind":"place","zh":"宜州","en":"Yizhou"}
+{"id":"宜州","kind":"place","zh":"粤州","en":"Yuezhou"}
 {"id":"照金","kind":"place","zh":"照金","en":"Zhaojin"}
 {"id":"照金","kind":"place","zh":"照金镇","en":"Zhaojin Town"}
 {"id":"宜山","kind":"place","zh":"宜山","en":"Yishan"}
@@ -1946,6 +1947,7 @@
 {"id":"华州","kind":"place","zh":"华州","en":"Huazhou"}
 {"id":"泉护村","kind":"place","zh":"泉护村","en":"Quanhucun"}
 {"id":"叙州","kind":"place","zh":"叙州","en":"Xuzhou"}
+{"id":"叙州","kind":"place","zh":"龙标县","en":"Longbiao County"}
 {"id":"银州","kind":"place","zh":"银州","en":"Yinzhou"}
 {"id":"九原","kind":"place","zh":"九原","en":"Jiuyuan"}
 {"id":"永顺","kind":"place","zh":"永顺","en":"Yongshun"}
@@ -1978,6 +1980,7 @@
 {"id":"雷州","kind":"place","zh":"雷州","en":"Leizhou"}
 {"id":"浔州","kind":"place","zh":"秀京（大成国）","en":"Xiujing (Dacheng)"}
 {"id":"浔州","kind":"place","zh":"浔州","en":"Xunzhou"}
+{"id":"浔州","kind":"place","zh":"龚州桂平县","en":"Guiping County, Gongzhou"}
 {"id":"华阴","kind":"place","zh":"华阴","en":"Huayin"}
 {"id":"上庸","kind":"place","zh":"上庸","en":"Shangyong"}
 {"id":"大荔王城","kind":"place","zh":"大荔王城","en":"Dali Wangcheng"}
@@ -3260,6 +3263,7 @@
 {"id":"承德","kind":"place","zh":"承德","en":"Chengde"}
 {"id":"信州","kind":"place","zh":"上饶","en":"Shangrao"}
 {"id":"信州","kind":"place","zh":"信州","en":"Xinzhou"}
+{"id":"信州","kind":"place","zh":"上饶县","en":"Shangrao County"}
 {"id":"濡须","kind":"place","zh":"濡须","en":"Ruxu"}
 {"id":"濡须坞","kind":"place","zh":"濡须坞","en":"Ruxu Fort"}
 {"id":"费","kind":"place","zh":"费","en":"Bi"}
@@ -3332,7 +3336,7 @@
 {"id":"采石","kind":"place","zh":"采石","en":"Caishi"}
 {"id":"牛渚","kind":"place","zh":"牛渚","en":"Niuzhu"}
 {"id":"泗州（江苏盱眙对岸（已没于洪泽湖））","kind":"place","zh":"泗州","en":"Sizhou"}
-{"id":"泗州（江苏盱眙对岸（已没于洪泽湖））","kind":"place","zh":"泗州徐城县","en":"Xucheng County, Sizhou"}
+{"id":"泗州（江苏盱眙对岸（已没于洪泽湖））","kind":"place","zh":"泗州徐城县地","en":"part of Xucheng County, Sizhou"}
 {"id":"青州","kind":"place","zh":"广固","en":"Guanggu"}
 {"id":"青州","kind":"place","zh":"青州","en":"Qingzhou"}
 {"id":"闽北","kind":"place","zh":"闽北","en":"Northern Min"}
@@ -3344,7 +3348,7 @@
 {"id":"酅","kind":"place","zh":"酅","en":"Xi"}
 {"id":"仙霞关","kind":"place","zh":"仙霞关","en":"Xianxia Pass"}
 {"id":"泉州","kind":"place","zh":"泉州","en":"Quanzhou"}
-{"id":"泉州","kind":"place","zh":"晋江","en":"Jinjiang"}
+{"id":"泉州","kind":"place","zh":"南安郡","en":"Nan'an Commandery"}
 {"id":"沂水","kind":"place","zh":"沂水","en":"Yishui"}
 {"id":"沂水","kind":"place","zh":"沂水县","en":"Yishui County"}
 {"id":"凌","kind":"place","zh":"凌","en":"Ling"}
@@ -3793,7 +3797,6 @@
 {"id":"带方","kind":"place","zh":"带方","en":"Daifang"}
 {"id":"平壤","kind":"place","zh":"朝鲜县","en":"Chaoxian County"}
 {"id":"平壤","kind":"place","zh":"平壤","en":"Pyongyang"}
-{"id":"平壤","kind":"place","zh":"平壤（长安城）","en":"Pyongyang (Jangan Fortress)"}
 {"id":"平壤","kind":"place","zh":"平壤（北朝鲜临时人民委员会）","en":"Pyongyang (Provisional People's Committee for North Korea)"}
 {"id":"平壤","kind":"place","zh":"王险城","en":"Wangxian"}
 {"id":"沙里院","kind":"place","zh":"沙里院","en":"Sariwon"}
@@ -3873,7 +3876,7 @@
 {"id":"涟川","kind":"place","zh":"涟川","en":"Yeoncheon"}
 {"id":"平泽","kind":"place","zh":"平泽","en":"Pyeongtaek"}
 {"id":"熊州","kind":"place","zh":"熊州","en":"Ungju"}
-{"id":"熊州","kind":"place","zh":"熊津城（熊津都督府）","en":"Ungjin Fortress (Ungjin Area Command)"}
+{"id":"熊州","kind":"place","zh":"熊川郡","en":"Ungcheon-gun"}
 {"id":"熊津","kind":"place","zh":"熊津","en":"Ungjin"}
 {"id":"慰礼城","kind":"place","zh":"汉城（慰礼城）","en":"Hanseong (Wiryeseong)"}
 {"id":"完山州","kind":"place","zh":"全州","en":"Jeonju"}
@@ -3933,6 +3936,7 @@
 {"id":"东牟山","kind":"place","zh":"旧国（东牟山）","en":"Old Capital (Mount Dongmou)"}
 {"id":"东牟山","kind":"place","zh":"东牟山","en":"Mount Dongmou"}
 {"id":"尚州","kind":"place","zh":"尚州","en":"Sangju"}
+{"id":"尚州","kind":"place","zh":"沙伐州","en":"Sabeolju"}
 {"id":"麟蹄","kind":"place","zh":"麟蹄","en":"Inje"}
 {"id":"安汶","kind":"place","zh":"安汶","en":"Ambon"}
 {"id":"惠山","kind":"place","zh":"惠山","en":"Hyesan"}
@@ -3945,7 +3949,7 @@
 {"id":"高城","kind":"place","zh":"高城","en":"Kosong"}
 {"id":"弁韩","kind":"place","zh":"弁韩","en":"Byeonhan"}
 {"id":"北青","kind":"place","zh":"南京南海府","en":"Nanhai Fu (Southern Capital)"}
-{"id":"北青","kind":"place","zh":"北青","en":"Pukchong"}
+{"id":"北青","kind":"place","zh":"沃沮故地","en":"former Okjeo lands"}
 {"id":"摩罗泰","kind":"place","zh":"摩罗泰","en":"Morotai"}
 {"id":"宁越","kind":"place","zh":"宁越","en":"Yeongwol"}
 {"id":"杆城","kind":"place","zh":"杆城","en":"Ganseong"}
@@ -3959,6 +3963,7 @@
 {"id":"临屯","kind":"place","zh":"临屯","en":"Lintun"}
 {"id":"溟州","kind":"place","zh":"江陵","en":"Gangneung"}
 {"id":"溟州","kind":"place","zh":"溟州","en":"Myeongju"}
+{"id":"溟州","kind":"place","zh":"何瑟罗州","en":"Haseullaju"}
 {"id":"中京显德府","kind":"place","zh":"显州（中京）","en":"Xianzhou (Central Capital)"}
 {"id":"中京显德府","kind":"place","zh":"显州","en":"Xianzhou"}
 {"id":"中京显德府","kind":"place","zh":"中京显德府","en":"Xiande Fu (Central Capital)"}
@@ -4038,6 +4043,7 @@
 {"id":"奥尔加","kind":"place","zh":"奥尔加","en":"Olga"}
 {"id":"大坂","kind":"place","zh":"大阪","en":"Osaka"}
 {"id":"大坂","kind":"place","zh":"大坂","en":"Ōsaka"}
+{"id":"大坂","kind":"place","zh":"难波宫","en":"Naniwa Palace"}
 {"id":"平安京","kind":"place","zh":"京都","en":"Kyoto"}
 {"id":"平安京","kind":"place","zh":"京都（平安京）","en":"Kyoto (Heian-kyō)"}
 {"id":"平安京","kind":"place","zh":"平安京","en":"Heian-kyō"}
@@ -4678,7 +4684,7 @@
 {"id":"河间王司马颙","kind":"polity","zh":"河间王司马颙","en":"Sima Yong, Prince of Hejian"}
 {"id":"波斯（萨珊）","kind":"polity","zh":"波斯（萨珊）","en":"Persia (Sasanian)"}
 {"id":"泥婆罗","kind":"polity","zh":"泥婆罗","en":"Nepal"}
-{"id":"洱海诸部（六诏）","kind":"polity","zh":"洱海诸部（六诏）","en":"Erhai tribes (Six Zhao)"}
+{"id":"洱海诸部（六诏）","kind":"polity","zh":"洱海诸部","en":"Erhai tribes"}
 {"id":"湘东王萧绎（江陵）","kind":"polity","zh":"湘东王萧绎（江陵）","en":"Xiao Yi, Prince of Xiangdong (Jiangling)"}
 {"id":"焉耆","kind":"polity","zh":"焉耆","en":"Karasahr"}
 {"id":"爨氏（南宁）","kind":"polity","zh":"爨氏（南宁）","en":"Cuan clan (Nanning)"}

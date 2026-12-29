@@ -91,12 +91,12 @@ class Clock:
     def since(self, v):
         if v == self.begin:
             return BEGIN
-        return v if self.monthly else v * 12
+        return v if self.monthly else round(v * 12)     # 写到月的（隋唐卷的名称沿革）是 年 + (月 − 1) / 12
 
     def since_back(self, v):
         if v == BEGIN:
             return self.begin
-        return v if self.monthly else v // 12
+        return v if self.monthly else v // 12 if v % 12 == 0 else v / 12
 
     # 年段（含两端），如都城为都年段、诸族存续
     def span(self, a, b):
