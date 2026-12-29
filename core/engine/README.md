@@ -49,7 +49,7 @@ python core/engine/build.py suitang          只推算：build/engine/<短名>.j
 一卷的节点可以按年代分几遍推算：era.toml 写 `[[engine.pass]]`，`from = "年.月"`（含）起的节点改用本段写的设置（只能改写
 `seeds`、`walls`、`prov_walls`、`far_islands`、`reach`，见 `data.py` 的 `PASS_KEYS`），此前的节点照 `[engine]`。夏商西周卷分三段，各段的可达代价不同；清卷 1842 年起另算一遍：
 改用民国卷的点（`seeds` 列表末项 `content/late.txt` 写接续、改键与退出），国界墙、今省界弱墙、远洋小岛照民国卷；1842 年以前的一遍写 `walls = "dated"`，
-只烧 `global/walls.toml` 里注了起年、当时已经划定的几段（额尔古纳河与外兴安岭 1689、阿尔泰山梁 1697、恰克图界 1727），其余今国界不用。国界墙各段的
+只烧 `global/walls.toml` 里注了起年、当时已经划定的几段（额尔古纳河与外兴安岭 1689、阿尔泰山梁 1697、恰克图界 1727、西藏南界 1794、尼泊尔界 1816），其余今国界不用。国界墙各段的
 起止（`global/walls.toml` 的 `from`、`to`）由 `wall_view` 按每一遍的节点取舍，涵盖民国卷全部节点的段在民国卷当常设墙。
 各遍的格网标号互不相干；`build/engine/<卷>.npz` 的 `lab` 只存末遍末节点的（末遍的点序）。
 

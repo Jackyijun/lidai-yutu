@@ -60,7 +60,7 @@ split = [
   "minguo-xinzhongguo:托博尔斯克", # （2026-11-29，元明清第 2 批）
   "qing:永顺", "qing:托博尔斯克", "qing:铁原",   # 清卷 1842 年起用的民国卷三点，按名称并进前代的一组；同上，随民国卷另成一组（2026-12-01，元明清第 4 批）
   "qing:新义州", "minguo-xinzhongguo:新义州",   # 新义州是 20 世纪初新起的城，与义州（保州）相距 7 km，另成一组
-  "minguo-xinzhongguo:东京", "minguo-xinzhongguo:i:东京", "qing:东京",   # 民国卷东京的点取在新宿一带，与江户城相距 6 km；仍分两组，民国卷一批再议
+  "minguo-xinzhongguo:东京", "minguo-xinzhongguo:i:东京",   # 民国卷东京的点取在新宿一带，与江户城相距 6 km；仍分两组，民国卷一批再议
   "yuanming:马打蓝", "yuanming:i:马打蓝（哥打格德）", "qing:马打蓝",   # 马打蓝（哥打格德）与 1755 年新建的日惹相距 6 km，是两城
   # 2026-12 谭图审核改正第一批：民国卷公安改到民国县城南平，原坐标留作区域辅助点「斗湖堤」（县境仍归公安），与汉末公安城同处，不并进「公安」
   "minguo-xinzhongguo:斗湖堤", "qing:斗湖堤",
@@ -95,7 +95,7 @@ merge = [
   ["minguo-xinzhongguo:托博尔斯克", "qing:托博尔斯克"],
   ["minguo-xinzhongguo:铁原", "qing:铁原"],
   ["minguo-xinzhongguo:新义州", "qing:新义州"],
-  ["minguo-xinzhongguo:东京", "minguo-xinzhongguo:i:东京", "qing:东京"],
+  ["minguo-xinzhongguo:东京", "minguo-xinzhongguo:i:东京"],
   ["qing:首里", "minguo-xinzhongguo:那霸"],   # 首里今在那霸市内，相距约 4 km，清卷 1842 年起接着用首里的点（late.txt）；清卷去掉 1879 年起的「那霸」以后仍在一组（2026-12 清卷名称审查）
   ["yuanming:马打蓝", "yuanming:i:马打蓝（哥打格德）", "qing:马打蓝"],
   ["minguo-xinzhongguo:斗湖堤", "qing:斗湖堤"],   # 2026-12 谭图审核改正第一批，见上
@@ -138,6 +138,7 @@ merge = [
 "qinhan:秦·咸阳" = "秦内史（咸阳）这一只参与分区的点照原坐标：挪到窑店会并进汉长安（京兆尹，相距约 10 km），三秦、三辅之间的界线大块变动；本卷的咸阳都城条目在窑店（eras/qinhan/src/build.py 的 QIN_SEAT_LL）"   # 2026-12 谭图审核改正第二批
 "qinhan:善无" = "区域辅助点（不显示，随雁门郡），只参与分区；善无城由同城的定襄郡点（东汉治善无）表示"   # 2026-12 谭图审核改正第二批
 "minguo-xinzhongguo:南宁" = "与邕州（108.32, 22.82）同城，取点在市区东部，本卷南宁各场战役都标在这一处"   # 清卷 1842 年起接着用邕州一点
+"qing:图鲁汉斯克·今" = "20 世纪迁去的今城，与民国卷同一点；1842—1910 年只参与分区、不标名，清代的城由「图鲁汉斯克」一点标"
 
 [places.id]
 # 已发布的全局 ID 不改（深链接 sel=place:… 跨卷通用）。秦汉卷并入后自动取名会变的，在这里钉住原 ID（2026-11-16）
@@ -426,6 +427,7 @@ merge = [
 # 2026-12 谭图审核改正第四批：宋元、民国卷补区域辅助点「罗浮」，与隋唐卷「陆州·宁海」自动归成一组，钉回原 ID
 "suitang:陆州·宁海" = "陆州（广西东兴东（罗浮））"                        # 自动取名为「罗浮」
 # 秦汉、汉末两卷的郡治点按年份写郡国名（2026-12）以后自动取名会变的，钉回原 ID
+"qing:锡斯坦" = "扎博勒"   # 哈蒙湖一带的辅助点；自动取名会带两层括号，「锡斯坦」已归别处
 "hanmosanguo:清河国" = "清河国"
 "hanmosanguo:乐安国" = "乐安国"
 # 秦汉、汉末两卷的郡治点改写当年的城名以后自动取名会变的，钉回原 ID（2026-12）
@@ -495,7 +497,6 @@ merge = [
 "卡利卡特" = "minguo-xinzhongguo:卡利卡特"                          # 并入「古里」
 "曼尼普尔" = "qing:曼尼普尔"                                        # 并入「英帕尔」
 "密支那" = "minguo-xinzhongguo:密支那"                              # 并入「丽水城」
-"毛淡棉" = "minguo-xinzhongguo:毛淡棉"                              # 并入「马都八」
 "丹老" = "minguo-xinzhongguo:丹老"                                  # 并入「丹那沙林」
 "定远营" = "minguo-xinzhongguo:定远营"                              # 并入「白马强镇」
 "茂物" = "minguo-xinzhongguo:茂物"                                  # 并入「巽他」
@@ -2058,10 +2059,16 @@ sites = [{lon = 114.72, lat = 41.15, note = "今张北县城：金抚州、元�
 
 [[place]]
 id = "马都八"
-refs = ["minguo-xinzhongguo:毛淡棉", "qing:马都八", "yuanming:i:马都八", "yuanming:马都八"]
+refs = ["qing:马都八", "yuanming:i:马都八", "yuanming:马都八"]
 mod = "缅甸孟邦莫塔马"
-sites = [{lon = 97.61, lat = 16.53, to = 1911, note = "莫塔马（Mottama，萨尔温江口北岸）：马都八王国的都城；清卷 1842 年起这个点改标对岸的毛淡棉，仍用此处"},
-         {lon = 97.63, lat = 16.49, from = 1912, note = "毛淡棉（南岸）：民国卷的点"}]
+sites = [{lon = 97.61, lat = 16.53, note = "莫塔马（Mottama，萨尔温江口北岸）：马都八王国的都城；对岸的毛淡棉 1827 年才建城，另是一处"}]
+
+[[place]]
+id = "图鲁汉斯克"
+refs = ["minguo-xinzhongguo:图鲁汉斯克", "qing:图鲁汉斯克", "qing:图鲁汉斯克·今"]
+mod = "俄罗斯图鲁汉斯克"
+sites = [{lon = 87.57, lat = 65.93, to = 1910, note = "旧图鲁汉斯克村（图鲁汉河口）：1660 年代曼加泽亚督军移驻于此，至 20 世纪初为图鲁汉斯克边区治所"},
+         {lon = 87.95, lat = 65.80, from = 1911, note = "今图鲁汉斯克（原修道院村，下通古斯卡河口）"}]
 
 [[place]]
 id = "可敦城"

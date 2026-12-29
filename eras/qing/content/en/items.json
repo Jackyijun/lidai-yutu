@@ -2009,7 +2009,7 @@
  "capital:坎大哈（霍塔基）": {
   "old": "Kandahar (Hotaks)",
   "mod": "Kandahar, Afghanistan",
-  "note": "Mirwais rose in revolt here in 1709; Nader Shah took the city in 1738."
+  "note": "In 1709 Mirwais rose in revolt here; in 1722 Mahmud took Isfahan and moved the capital there."
  },
  "capital:坎大哈（杜兰尼）": {
   "old": "Kandahar (Durranis)",
@@ -4522,5 +4522,10 @@
   "old": "Chinese Eastern Railway, southern branch (Changchun–Port Arthur)",
   "mod": "now the Changchun–Shenyang section of the Beijing–Harbin Railway and the Shenyang–Dalian Railway",
   "note": "The branch of the Chinese Eastern Railway that Russia obtained with the lease of Port Arthur and Dalny in 1898. The whole line opened in July 1903, running south to Port Arthur and Dalny. After the Russo-Japanese War the part south of Changchun went to Japan; the South Manchuria Railway Company was founded in November 1906, and the line was renamed the South Manchuria Railway."
+ },
+ "capital:坎大哈（侯赛因）": {
+  "old": "Kandahar (Hussain)",
+  "mod": "Kandahar, Afghanistan",
+  "note": "From 1725 it was held by Hussain Hotak, younger brother of Mahmud; in 1738 it was stormed by Nader Shah."
  }
 }

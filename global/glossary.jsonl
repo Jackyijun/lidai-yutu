@@ -284,7 +284,6 @@
 {"id":"纳希切万","kind":"place","zh":"纳希切万","en":"Nakhichevan"}
 {"id":"苏莱曼尼亚","kind":"place","zh":"苏莱曼尼亚","en":"Sulaymaniyah"}
 {"id":"马哈巴德","kind":"place","zh":"马哈巴德","en":"Mahabad"}
-{"id":"马哈巴德","kind":"place","zh":"萨沃季博拉格","en":"Savojbolagh"}
 {"id":"库特","kind":"place","zh":"库特","en":"Kut"}
 {"id":"萨拉托夫","kind":"place","zh":"萨拉托夫","en":"Saratov"}
 {"id":"马拉盖","kind":"place","zh":"马拉盖","en":"Maragheh"}
@@ -422,6 +421,7 @@
 {"id":"秋明","kind":"place","zh":"秋明","en":"Tyumen"}
 {"id":"坎大哈","kind":"place","zh":"坎大哈","en":"Kandahar"}
 {"id":"坎大哈","kind":"place","zh":"坎大哈（霍塔基）","en":"Kandahar (Hotaks)"}
+{"id":"坎大哈","kind":"place","zh":"坎大哈（侯赛因）","en":"Kandahar (Hussain)"}
 {"id":"坎大哈","kind":"place","zh":"坎大哈（杜兰尼）","en":"Kandahar (Durranis)"}
 {"id":"那色波","kind":"place","zh":"那色波","en":"Nasaf"}
 {"id":"那色波","kind":"place","zh":"卡尔希","en":"Qarshi"}
@@ -455,6 +455,7 @@
 {"id":"梵衍那","kind":"place","zh":"梵衍那","en":"Bamiyan"}
 {"id":"梵衍那","kind":"place","zh":"巴米扬","en":"Bamyan"}
 {"id":"梵衍那","kind":"place","zh":"帆延","en":"Bamiyan"}
+{"id":"吉扎克","kind":"place","zh":"吉扎克","en":"Jizzakh"}
 {"id":"托博尔斯克","kind":"place","zh":"托博尔斯克","en":"Tobolsk"}
 {"id":"突厥斯坦","kind":"place","zh":"突厥斯坦（亚瑟）","en":"Turkistan (Yasy)"}
 {"id":"突厥斯坦","kind":"place","zh":"突厥斯坦","en":"Turkistan"}
@@ -562,9 +563,11 @@
 {"id":"迦湿弥罗","kind":"place","zh":"迦湿弥罗","en":"Kashmir"}
 {"id":"迦湿弥罗","kind":"place","zh":"斯利那加","en":"Srinagar"}
 {"id":"迦湿弥罗","kind":"place","zh":"克什米尔","en":"Kashmir"}
+{"id":"门格洛尔","kind":"place","zh":"门格洛尔","en":"Mangalore"}
 {"id":"查谟","kind":"place","zh":"查谟","en":"Jammu"}
 {"id":"阿姆利则","kind":"place","zh":"阿姆利则","en":"Amritsar"}
 {"id":"达尔瓦尔","kind":"place","zh":"达尔瓦尔","en":"Dharwar"}
+{"id":"贝德努尔","kind":"place","zh":"贝德努尔","en":"Bednur"}
 {"id":"碎叶","kind":"place","zh":"碎叶城","en":"Suyab"}
 {"id":"碎叶","kind":"place","zh":"碎叶（突骑施牙帐）","en":"Suyab (Türgesh royal camp)"}
 {"id":"碎叶","kind":"place","zh":"碎叶","en":"Suyab"}
@@ -589,6 +592,7 @@
 {"id":"斋浦尔","kind":"place","zh":"斋浦尔","en":"Jaipur"}
 {"id":"马尔瓦","kind":"place","zh":"马尔瓦","en":"Malwa"}
 {"id":"印多尔","kind":"place","zh":"印多尔","en":"Indore"}
+{"id":"卢迪亚纳","kind":"place","zh":"卢迪亚纳","en":"Ludhiana"}
 {"id":"疏勒","kind":"place","zh":"疏勒","en":"Kashgar"}
 {"id":"疏勒","kind":"place","zh":"喀什","en":"Kashi"}
 {"id":"疏勒","kind":"place","zh":"喀什噶尔（阿古柏）","en":"Kashgar (Yakub Beg)"}
@@ -599,6 +603,7 @@
 {"id":"卡吉尔","kind":"place","zh":"卡吉尔","en":"Kargil"}
 {"id":"英吉沙尔","kind":"place","zh":"英吉沙尔","en":"Yengisar"}
 {"id":"柯枝","kind":"place","zh":"柯枝","en":"Cochin"}
+{"id":"冈格拉","kind":"place","zh":"冈格拉","en":"Kangra"}
 {"id":"毗奢耶那伽罗","kind":"place","zh":"毗奢耶那伽罗","en":"Vijayanagara"}
 {"id":"俱蓝","kind":"place","zh":"俱蓝","en":"Kollam"}
 {"id":"迈索尔","kind":"place","zh":"迈索尔","en":"Mysore"}
@@ -912,8 +917,8 @@
 {"id":"察隅","kind":"place","zh":"察隅","en":"Zayu"}
 {"id":"察隅","kind":"place","zh":"杂瑜","en":"Zayul"}
 {"id":"火烧沟","kind":"place","zh":"火烧沟","en":"Huoshaogou"}
-{"id":"马都八","kind":"place","zh":"毛淡棉","en":"Moulmein"}
 {"id":"马都八","kind":"place","zh":"马都八","en":"Martaban"}
+{"id":"毛淡棉","kind":"place","zh":"毛淡棉","en":"Moulmein"}
 {"id":"南坎","kind":"place","zh":"南坎","en":"Namhkam"}
 {"id":"腊戍","kind":"place","zh":"腊戍","en":"Lashio"}
 {"id":"麓川","kind":"place","zh":"麓川","en":"Luchuan"}
@@ -3745,7 +3750,6 @@
 {"id":"安东","kind":"place","zh":"安东","en":"Andong"}
 {"id":"安东","kind":"place","zh":"安东县","en":"Andong County"}
 {"id":"新义州","kind":"place","zh":"新义州","en":"Sinuiju"}
-{"id":"新义州","kind":"place","zh":"义州","en":"Uiju"}
 {"id":"扶余城","kind":"place","zh":"扶余城","en":"Buyeo Fortress"}
 {"id":"保州（辽宁丹东—朝鲜义州一带）","kind":"place","zh":"保州","en":"Baozhou"}
 {"id":"叶赫","kind":"place","zh":"叶赫","en":"Yehe"}
@@ -4056,7 +4060,6 @@
 {"id":"镰仓","kind":"place","zh":"镰仓","en":"Kamakura"}
 {"id":"横滨","kind":"place","zh":"横滨","en":"Yokohama"}
 {"id":"东京","kind":"place","zh":"东京","en":"Tokyo"}
-{"id":"东京","kind":"place","zh":"江户","en":"Edo"}
 {"id":"江户","kind":"place","zh":"江户","en":"Edo"}
 {"id":"江户","kind":"place","zh":"东京","en":"Tokyo"}
 {"id":"奴儿干","kind":"place","zh":"奴儿干","en":"Nurgan"}
@@ -5279,6 +5282,7 @@
 {"id":"关东州","kind":"polity","zh":"关东州","en":"Kwantung Leased Territory"}
 {"id":"关岛","kind":"polity","zh":"关岛","en":"Guam"}
 {"id":"兴义回民军","kind":"polity","zh":"兴义回民军","en":"Muslim rebels of Xingyi"}
+{"id":"凯拉迪（贝德努尔）","kind":"polity","zh":"凯拉迪（贝德努尔）","en":"Keladi (Bednur)"}
 {"id":"占巴塞","kind":"polity","zh":"占巴塞","en":"Champasak"}
 {"id":"卡塔尔","kind":"polity","zh":"卡塔尔","en":"Qatar"}
 {"id":"卡拉特汗国","kind":"polity","zh":"卡拉特汗国","en":"Khanate of Kalat"}
@@ -5299,6 +5303,7 @@
 {"id":"哲德沙尔（阿古柏）","kind":"polity","zh":"哲德沙尔（阿古柏）","en":"Yettishar (Yakub Beg)"}
 {"id":"唐努乌梁海","kind":"polity","zh":"唐努乌梁海","en":"Tannu Uriankhai"}
 {"id":"土库曼诸部","kind":"polity","zh":"土库曼诸部","en":"Turkmen tribes"}
+{"id":"坎大哈（侯赛因·霍塔基）","kind":"polity","zh":"坎大哈（侯赛因·霍塔基）","en":"Kandahar (Hussain Hotak)"}
 {"id":"坦焦尔","kind":"polity","zh":"坦焦尔","en":"Thanjavur"}
 {"id":"埃及","kind":"polity","zh":"埃及（穆罕默德·阿里）","en":"Egypt (Muhammad Ali)"}
 {"id":"埃及","kind":"polity","zh":"埃及","en":"Egypt"}

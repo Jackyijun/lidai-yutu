@@ -187,17 +187,18 @@ def place_alias(gids, alias):
 
 def item_alias(slug, W, gids, alias):
     """条目改了名以后，已发布的旧标识照旧认得（era.toml [web] item_alias：「旧标识」=「新标识」，如 "event:莫高窟开凿" = "event:莫高窟"；
-    2026-12 各卷事件审查把存续的东西改成东西本身的名字）。新标识须在本卷，旧标识不许还被别的条目用着"""
+    2026-12 各卷事件审查把存续的东西改成东西本身的名字）。新标识须在本卷，旧标识不许还被别的条目用着。
+    地点也可以写：原来连成一处的两座城拆开以后，旧标识还是另一卷那座城的 ID、本卷却不再有（民国卷 "place:马都八" = "place:毛淡棉"）"""
     ia = W.get("item_alias", {})
     if not ia:
         return
-    pos = {t: k for k, t in enumerate(gids["i"])}
+    pos = {t: f"{kind}:{k}" for kind in ("s", "i") for k, t in enumerate(gids[kind]) if t}
     for old, new in ia.items():
         if new not in pos:
             sys.exit(f"eras/{slug}/era.toml [web] item_alias：新标识「{new}」不在本卷")
         if old in pos or old in alias:
             sys.exit(f"eras/{slug}/era.toml [web] item_alias：旧标识「{old}」还被用着")
-        alias[old] = f"i:{pos[new]}"
+        alias[old] = pos[new]
 
 
 def shorts(b, G):

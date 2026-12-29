@@ -937,7 +937,7 @@
 {"id":"交趾","n":"交趾","kind":"zhen","eras":["yuanming"],"refs":["yuanming:交趾"],"colors":{"yuanming":["#A56C87","#BF799A"]},"en":"Jiaozhi Province"}
 {"id":"俄国","n":"俄国","kind":"state","eras":["yuanming","qing","minguo-xinzhongguo"],"refs":["yuanming:俄国","qing:俄国","minguo-xinzhongguo:俄国"],"colors":{"yuanming":["#A7C6BC","#B0DCCF"],"qing":["#A7C6BC","#B0DCCF"],"minguo-xinzhongguo":["#A7C6BC","#B0DCCF"]},"en":"Russia"}
 {"id":"信德","n":"信德","kind":"state","eras":["yuanming"],"refs":["yuanming:信德"],"colors":{"yuanming":["#6481B0","#7093CC"]},"en":"Sindh"}
-{"id":"俱蓝（威纳德）","n":"俱蓝（威纳德）","kind":"state","eras":["yuanming","qing"],"refs":["yuanming:俱蓝","qing:俱蓝"],"colors":{"yuanming":["#5B84AE","#6497CA"],"qing":["#5B84AE","#6497CA"]},"en":"Kollam (Venad)"}
+{"id":"俱蓝（威纳德）","n":"俱蓝（威纳德）","kind":"state","eras":["yuanming","qing"],"refs":["yuanming:俱蓝","qing:俱蓝"],"colors":{"yuanming":["#90AFE1","#9DC2FF"],"qing":["#90AFE1","#9DC2FF"]},"en":"Kollam (Venad)"}
 {"id":"兀良哈三卫","n":"兀良哈三卫","kind":"zhen","eras":["yuanming"],"refs":["yuanming:兀良哈三卫"],"colors":{"yuanming":["#7F78AD","#9188C9"]},"en":"Three Uriankhai Guards"}
 {"id":"克什米尔王国","n":"克什米尔王国","kind":"state","eras":["yuanming"],"refs":["yuanming:克什米尔王国"],"colors":{"yuanming":["#E2AACE","#FCB9E4"]},"en":"Kingdom of Kashmir"}
 {"id":"克里米亚汗国","n":"克里米亚汗国","kind":"state","eras":["yuanming"],"refs":["yuanming:克里米亚"],"colors":{"yuanming":["#7A8750","#8B9A57"]},"en":"Crimean Khanate"}
@@ -1110,14 +1110,15 @@
 {"id":"关东州","n":"关东州","kind":"zhen","eras":["qing","minguo-xinzhongguo"],"refs":["qing:关东州","minguo-xinzhongguo:关东州"],"colors":{"qing":["#89668F","#A074A6"],"minguo-xinzhongguo":["#89668F","#A074A6"]},"en":"Kwantung Leased Territory"}
 {"id":"关岛","n":"关岛","kind":"zhen","eras":["qing","minguo-xinzhongguo"],"refs":["qing:关岛","minguo-xinzhongguo:关岛"],"colors":{"qing":["#8BB2BE","#92C8D8"],"minguo-xinzhongguo":["#8BB2BE","#92C8D8"]},"en":"Guam"}
 {"id":"兴义回民军","n":"兴义回民军","kind":"state","eras":["qing"],"refs":["qing:兴义回民军"],"colors":{"qing":["#96796E","#B08878"]},"en":"Muslim rebels of Xingyi"}
-{"id":"占巴塞","n":"占巴塞","kind":"state","eras":["qing"],"refs":["qing:占巴塞"],"colors":{"qing":["#8B8147","#9F934B"]},"en":"Champasak"}
+{"id":"凯拉迪（贝德努尔）","n":"凯拉迪（贝德努尔）","kind":"state","eras":["qing"],"refs":["qing:凯拉迪"],"colors":{"qing":["#B7C68B","#C9DB93"]},"en":"Keladi (Bednur)"}
+{"id":"占巴塞","n":"占巴塞","kind":"state","eras":["qing"],"refs":["qing:占巴塞"],"colors":{"qing":["#997B46","#B08C4A"]},"en":"Champasak"}
 {"id":"卡塔尔","n":"卡塔尔","kind":"state","eras":["qing","minguo-xinzhongguo"],"refs":["qing:卡塔尔","minguo-xinzhongguo:卡塔尔"],"colors":{"qing":["#D2BA91","#EACD97"],"minguo-xinzhongguo":["#D2BA91","#EACD97"]},"en":"Qatar"}
 {"id":"卡拉特汗国","n":"卡拉特汗国","kind":"state","eras":["qing","minguo-xinzhongguo"],"refs":["qing:卡拉特","minguo-xinzhongguo:卡拉特"],"colors":{"qing":["#90CBC4","#95E2D8"],"minguo-xinzhongguo":["#90CBC4","#95E2D8"]},"en":"Khanate of Kalat"}
 {"id":"卡特利-卡赫季王国","n":"卡特利-卡赫季王国","kind":"state","eras":["qing"],"refs":["qing:卡特利"],"colors":{"qing":["#3B8F93","#39A4A9"]},"en":"Kingdom of Kartli–Kakheti"}
 {"id":"卡纳蒂克（阿尔果德）","n":"卡纳蒂克（阿尔果德）","kind":"state","eras":["qing"],"refs":["qing:卡纳蒂克"],"colors":{"qing":["#7A8750","#8B9A57"]},"en":"Carnatic (Arcot)"}
 {"id":"台湾省（清）","n":"台湾省","kind":"zhen","eras":["qing"],"refs":["qing:台湾省"],"colors":{"qing":["#4A9079","#4EA589"]},"en":"Taiwan Province"}
 {"id":"台湾（日据）","n":"台湾（日据）","kind":"zhen","eras":["qing","minguo-xinzhongguo"],"refs":["qing:台湾","minguo-xinzhongguo:台湾"],"colors":{"qing":["#604E7B","#735C94"],"minguo-xinzhongguo":["#604E7B","#735C94"]},"en":"Taiwan (under Japanese occupation)"}
-{"id":"吉兰丹与丁加奴","n":"吉兰丹与丁加奴","kind":"state","eras":["qing"],"refs":["qing:吉兰丹"],"colors":{"qing":["#3B8F93","#39A4A9"]},"en":"Kelantan and Terengganu"}
+{"id":"吉兰丹与丁加奴","n":"吉兰丹与丁加奴","kind":"state","eras":["qing"],"refs":["qing:吉兰丹"],"colors":{"qing":["#88CFB6","#8EE6C8"]},"en":"Kelantan and Terengganu"}
 {"id":"吉尔伯特与埃利斯群岛","n":"吉尔伯特与埃利斯群岛","kind":"zhen","eras":["qing","minguo-xinzhongguo"],"refs":["qing:吉尔伯特","minguo-xinzhongguo:吉尔伯特"],"colors":{"qing":["#D5B7A2","#F0C8AB"],"minguo-xinzhongguo":["#D5B7A2","#F0C8AB"]},"en":"Gilbert and Ellice Islands"}
 {"id":"吉打","n":"吉打","kind":"state","eras":["qing"],"refs":["qing:吉打"],"colors":{"qing":["#997B46","#B08C4A"]},"en":"Kedah"}
 {"id":"吉林","n":"吉林","kind":"zhen","eras":["qing"],"refs":["qing:吉林"],"colors":{"qing":["#83854A","#96984F"]},"en":"Jilin"}
@@ -1129,7 +1130,8 @@
 {"id":"哈萨克草原（哈萨克）","n":"哈萨克草原（哈萨克）","kind":"zhen","eras":["qing","minguo-xinzhongguo"],"refs":["qing:草原","minguo-xinzhongguo:草原"],"colors":{"qing":["#9EB38A","#ADC894"],"minguo-xinzhongguo":["#9EB38A","#ADC894"]},"en":"Kazakh Steppe (Kazakh)"}
 {"id":"哲德沙尔（阿古柏）","n":"哲德沙尔（阿古柏）","kind":"state","eras":["qing"],"refs":["qing:阿古柏"],"colors":{"qing":["#E2AACE","#FCB9E4"]},"en":"Yettishar (Yakub Beg)"}
 {"id":"唐努乌梁海","n":"唐努乌梁海","kind":"state","eras":["qing","minguo-xinzhongguo"],"refs":["qing:唐努乌梁海","minguo-xinzhongguo:唐努乌梁海"],"colors":{"qing":["#9D7F6E","#B78E77"],"minguo-xinzhongguo":["#9D7F6E","#B78E77"]},"en":"Tannu Uriankhai","kinds":{"qing":"zhen","minguo-xinzhongguo":"state"}}
-{"id":"土库曼诸部","n":"土库曼诸部","kind":"state","eras":["qing"],"refs":["qing:土库曼诸部"],"colors":{"qing":["#6481B0","#7093CC"]},"en":"Turkmen tribes"}
+{"id":"土库曼诸部","n":"土库曼诸部","kind":"state","eras":["qing"],"refs":["qing:土库曼诸部"],"colors":{"qing":["#B8BBD8","#C9CDF6"]},"en":"Turkmen tribes"}
+{"id":"坎大哈（侯赛因·霍塔基）","n":"坎大哈（侯赛因·霍塔基）","kind":"state","eras":["qing"],"refs":["qing:坎大哈汗国"],"colors":{"qing":["#A4754E","#BD8454"]},"en":"Kandahar (Hussain Hotak)"}
 {"id":"坦焦尔","n":"坦焦尔","kind":"state","eras":["qing"],"refs":["qing:坦焦尔"],"colors":{"qing":["#E6A9C5","#FFB9D9"]},"en":"Thanjavur"}
 {"id":"埃及","n":"埃及","kind":"state","eras":["qing","minguo-xinzhongguo"],"refs":["qing:埃及","minguo-xinzhongguo:埃及"],"colors":{"qing":["#9FCAAC","#AAE0BA"],"minguo-xinzhongguo":["#9FCAAC","#AAE0BA"]},"en":"Egypt (Muhammad Ali)","names":["埃及","埃及（穆罕默德·阿里）"],"kinds":{"qing":"zhen","minguo-xinzhongguo":"state"}}
 {"id":"塔什干","n":"塔什干","kind":"state","eras":["qing"],"refs":["qing:塔什干"],"colors":{"qing":["#A4754E","#BD8454"]},"en":"Tashkent"}
@@ -1151,7 +1153,7 @@
 {"id":"川边","n":"川边","kind":"zhen","eras":["qing","minguo-xinzhongguo"],"refs":["qing:川边","minguo-xinzhongguo:川边"],"colors":{"qing":["#B88E76","#D39D7F"],"minguo-xinzhongguo":["#B88E76","#D39D7F"]},"en":"Sichuan Frontier"}
 {"id":"巴厘诸国","n":"巴厘诸国","kind":"state","eras":["qing"],"refs":["qing:巴厘"],"colors":{"qing":["#4989A7","#4D9DC1"]},"en":"Balinese kingdoms"}
 {"id":"巴布亚（澳属）","n":"巴布亚（澳属）","kind":"zhen","eras":["qing","minguo-xinzhongguo"],"refs":["qing:巴布亚","minguo-xinzhongguo:巴布亚"],"colors":{"qing":["#69A4A9","#6CBAC0"],"minguo-xinzhongguo":["#69A4A9","#6CBAC0"]},"en":"Papua (Australian)"}
-{"id":"巴林","n":"巴林","kind":"zhen","eras":["qing","minguo-xinzhongguo"],"refs":["qing:巴林","minguo-xinzhongguo:巴林"],"colors":{"qing":["#7BB7BC","#7FCDD3"],"minguo-xinzhongguo":["#7BB7BC","#7FCDD3"]},"en":"Bahrain"}
+{"id":"巴林","n":"巴林","kind":"zhen","eras":["qing","minguo-xinzhongguo"],"refs":["qing:巴林","minguo-xinzhongguo:巴林"],"colors":{"qing":["#668C5E","#72A068"],"minguo-xinzhongguo":["#668C5E","#72A068"]},"en":"Bahrain"}
 {"id":"巴达赫尚","n":"巴达赫尚","kind":"state","eras":["qing"],"refs":["qing:巴达赫尚"],"colors":{"qing":["#CA8E79","#E59D83"]},"en":"Badakhshan"}
 {"id":"布鲁特（吉尔吉斯）","n":"布鲁特（吉尔吉斯）","kind":"tribe","eras":["qing"],"refs":["qing:布鲁特"],"colors":{"qing":["#4A9079","#4EA589"]},"en":"Burut (Kyrgyz)"}
 {"id":"帕米尔（俄国强占）","n":"帕米尔（俄国强占）","kind":"zhen","eras":["qing","minguo-xinzhongguo"],"refs":["qing:俄占帕米尔","minguo-xinzhongguo:俄占帕米尔"],"colors":{"qing":["#95777F","#AF8590"],"minguo-xinzhongguo":["#95777F","#AF8590"]},"en":"Pamirs (seized by Russia)"}
@@ -1226,7 +1228,7 @@
 {"id":"阿西尔（伊德里斯）","n":"阿西尔（伊德里斯）","kind":"state","eras":["qing","minguo-xinzhongguo"],"refs":["qing:阿西尔","minguo-xinzhongguo:阿西尔"],"colors":{"qing":["#DFB39B","#FBC3A4"],"minguo-xinzhongguo":["#DFB39B","#FBC3A4"]},"en":"Asir (Idrisi)"}
 {"id":"阿霍姆（阿萨姆）","n":"阿霍姆（阿萨姆）","kind":"state","eras":["qing"],"refs":["qing:阿霍姆"],"colors":{"qing":["#E6A9C5","#FFB9D9"]},"en":"Ahom (Assam)"}
 {"id":"陕甘回民军","n":"陕甘回民军","kind":"state","eras":["qing"],"refs":["qing:陕甘回民军"],"colors":{"qing":["#E2B0A7","#FFBFB4"]},"en":"Shaanxi–Gansu Muslim rebels"}
-{"id":"雪兰莪","n":"雪兰莪","kind":"state","eras":["qing"],"refs":["qing:雪兰莪"],"colors":{"qing":["#5187AB","#579AC6"]},"en":"Selangor"}
+{"id":"雪兰莪","n":"雪兰莪","kind":"state","eras":["qing"],"refs":["qing:雪兰莪"],"colors":{"qing":["#7FB5DC","#87C9F9"]},"en":"Selangor"}
 {"id":"霍塔基王朝","n":"霍塔基王朝","kind":"state","eras":["qing"],"refs":["qing:霍塔基"],"colors":{"qing":["#7D8469","#8E9771"]},"en":"Hotak dynasty"}
 {"id":"霹雳","n":"霹雳","kind":"state","eras":["qing"],"refs":["qing:霹雳"],"colors":{"qing":["#CB8A93","#E798A3"]},"en":"Perak"}
 {"id":"青海","n":"青海","kind":"zhen","eras":["qing"],"refs":["qing:青海"],"colors":{"qing":["#5B84AE","#6497CA"]},"en":"Kokonor (Qinghai)"}
@@ -1259,7 +1261,7 @@
 {"id":"中原解放区","n":"中原解放区","kind":"zhen","eras":["minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:中原解放区"],"colors":{"minguo-xinzhongguo":["#DC7861","#F8866C"]},"en":"Central Plains Liberated Area"}
 {"id":"中国共产党","n":"中国共产党","kind":"state","eras":["minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:中共"],"colors":{"minguo-xinzhongguo":["#B45249","#CF5E55"]},"en":"Communist Party of China"}
 {"id":"中央直辖各省市","n":"中央直辖各省市","kind":"zhen","eras":["minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:中央直辖"],"colors":{"minguo-xinzhongguo":["#A03F40","#BA4A4C"]},"en":"Provinces and municipalities under the central government"}
-{"id":"中央省与贝拉尔","n":"中央省与贝拉尔","kind":"zhen","eras":["minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:中央省"],"colors":{"minguo-xinzhongguo":["#B68F73","#D09F7A"]},"en":"Central Provinces and Berar"}
+{"id":"中央省与贝拉尔","n":"中央省与贝拉尔","kind":"zhen","eras":["minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:中央省"],"colors":{"minguo-xinzhongguo":["#858B5F","#979E66"]},"en":"Central Provinces and Berar"}
 {"id":"中央红军（长征）","n":"中央红军（长征）","kind":"zhen","eras":["minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:中央红军"],"colors":{"minguo-xinzhongguo":["#A0422D","#BA4E36"]},"en":"Central Red Army (Long March)"}
 {"id":"中央苏区","n":"中央苏区","kind":"zhen","eras":["minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:中央苏区"],"colors":{"minguo-xinzhongguo":["#B45249","#CF5E55"]},"en":"Central Soviet Area"}
 {"id":"五省联军（孙传芳）","n":"五省联军（孙传芳）","kind":"zhen","eras":["minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:孙传芳"],"colors":{"minguo-xinzhongguo":["#A5C9A6","#B1DFB3"]},"en":"Five-Province Allied Army (Sun Chuanfang)"}

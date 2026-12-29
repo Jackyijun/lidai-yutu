@@ -19,7 +19,7 @@
  "俱蓝": {
   "n": "Kollam (Venad)",
   "s": "Kollam",
-  "note": "The kingdom of Venad (Quilon) at the southwestern tip of India. Between 1729 and 1758 Marthanda Varma annexed the neighboring states and built up the kingdom of Travancore, defeating the Dutch at Colachel in 1741. In 1795 it concluded a treaty with Britain, and thereafter it was under British protection."
+  "note": "The kingdom of Venad (Quilon) at the southwestern tip of India. Between 1729 and 1758 Marthanda Varma annexed the neighboring states and built up the kingdom of Travancore, defeating the Dutch at Colachel in 1741. In 1795 it concluded a treaty with Britain, and thereafter it was under British protection (hatched)."
  },
  "泥婆罗": {
   "n": "Nepal",
@@ -109,7 +109,7 @@
  "福建": {
   "n": "Fujian Province",
   "s": "Fujian",
-  "note": "In the intercalary 6th month of 1645 the Prince of Tang took the throne at Fuzhou (Longwu); in the 8th month of the following year the Qing army entered Fujian, and the Longwu Emperor died at Tingzhou. Thereafter Zheng Chenggong held Xiamen and Jinmen, and in 1674–1676 Geng Jingzhong held the whole province against the Qing. The governor-general of Fujian and Zhejiang was based at Fuzhou. In 1684 Taiwan Fu was set up under Fujian, governing the three counties of Taiwan, Fengshan and Zhuluo; later Zhanghua County, Danshui Subprefecture (1723) and Gamalan Subprefecture (1811) were added. In 1842 Fuzhou and Xiamen were opened as trading ports; in 1884 the Fujian Fleet was wiped out at the Battle of Fuzhou; in 1885 Taiwan was separated from Fujian and made a province."
+  "note": "In the intercalary 6th month of 1645 the Prince of Tang took the throne at Fuzhou (Longwu); in the 8th month of the following year the Qing army entered Fujian, and the Longwu Emperor died at Tingzhou. Thereafter Zheng Chenggong held Xiamen and Jinmen, and in 1674–1676 Geng Jingzhong held the whole province against the Qing. The governor-general of Fujian and Zhejiang was based at Fuzhou. In 1684 Taiwan Fu was set up under Fujian, governing the three counties of Taiwan, Fengshan and Zhuluo; later Zhanghua County, Danshui Subprefecture (1723) and Gamalan Subprefecture (1811) were added. From 1695–1696 the villages of the east coast and of Yilan paid tax to the authorities, and the map includes them. In 1842 Fuzhou and Xiamen were opened as trading ports; in 1884 the Fujian Fleet was wiped out at the Battle of Fuzhou; in 1885 Taiwan was separated from Fujian and made a province."
  },
  "广东": {
   "n": "Guangdong Province",
@@ -254,7 +254,7 @@
  },
  "柯枝": {
   "n": "Cochin",
-  "note": "The kingdom of Cochin in the south of the Malabar Coast. In 1663 the Dutch took the Portuguese fort at Cochin, and the kingdom became a Dutch vassal (hatched); from 1791 it paid tribute to Britain, and from 1800 it was under British protection."
+  "note": "The kingdom of Cochin in the south of the Malabar Coast. In 1663 the Dutch took the Portuguese fort at Cochin, and the kingdom became a Dutch vassal (hatched); in 1776 it submitted to Mysore and became its tributary (hatched), from 1791 it paid tribute to Britain, and from 1800 it was under British protection."
  },
  "康提": {
   "n": "Kingdom of Kandy",
@@ -302,7 +302,7 @@
  "苏禄": {
   "n": "Sulu Sultanate",
   "s": "Sulu",
-  "note": "The Sulu Sultanate of the Sulu Archipelago, with its capital at Jolo. It fought Spain for a long time, and in the Yongzheng and Qianlong periods it several times sent tribute missions (from 1726); in the late 17th century, after the civil war in Brunei, it gained northern Sabah. In 1878 it signed a treaty with Spain acknowledging Spanish sovereignty (hatched), and in 1899 the Bates Treaty recognized American sovereignty."
+  "note": "The Sulu Sultanate of the Sulu Archipelago, with its capital at Jolo. It fought Spain for a long time, and in the Yongzheng and Qianlong periods it several times sent tribute missions (from 1726); in the late 17th century, after the civil war in Brunei, it gained northern Sabah (in 1704 by another account). In 1878 it signed a treaty with Spain acknowledging Spanish sovereignty (hatched), and in 1899 the Bates Treaty recognized American sovereignty."
  },
  "米南加保": {
   "n": "Minangkabau (Pagaruyung)",
@@ -414,7 +414,7 @@
  "布鲁特": {
   "n": "Burut (Kyrgyz)",
   "s": "Kyrgyz",
-  "note": "The Kyrgyz nomadic tribes of the western Tian Shan, called Burut by the Qing. They were divided into eastern and western groups, grazing around Lake Issyk-Kul, the Naryn River and the Chu and Talas rivers, and had once been subject to the Dzungars. In 1758 the Eastern Burut tribes declared themselves vassals of the Qing. From 1825 Kokand built Pishpek (today's Bishkek) and other forts in the Chu valley, and some of the Burut came under Kokand's rule. From 1855 the tribes around Lake Issyk-Kul submitted to Russia one after another, and the Protocol of Tarbagatai of 1864 assigned them to Russia; the southern tribes belonged to Kokand and were absorbed into Russia along with Kokand in 1876. On the map, from 1759 the Eastern Burut are drawn as a Qing dependency (hatched); from 1828 the Chu valley is drawn as part of Kokand."
+  "note": "The Kyrgyz nomadic tribes of the western Tian Shan, called Burut by the Qing. They were divided into eastern and western groups, grazing around Lake Issyk-Kul, the Naryn River and the Chu and Talas rivers, and had once been subject to the Dzungars. In 1758 the Eastern Burut tribes declared themselves vassals of the Qing. From 1825 Kokand built Pishpek (today's Bishkek) and other forts in the Chu valley, and some of the Burut came under Kokand's rule. From 1855 the tribes around Lake Issyk-Kul submitted to Russia one after another, and the Protocol of Tarbagatai of 1864 assigned them to Russia; the southern tribes belonged to Kokand and were absorbed into Russia along with Kokand in 1876. On the map, from 1759 the Eastern Burut are drawn as a Qing dependency (hatched); from 1828 the Chu and Talas valleys are drawn as part of Kokand."
  },
  "浩罕": {
   "n": "Khanate of Kokand",
@@ -424,7 +424,7 @@
  "霍塔基": {
   "n": "Hotak dynasty",
   "s": "Hotaks",
-  "note": "The Ghilzai Afghans of Kandahar. In 1709 Mirwais rose up and broke away from the Safavids; his son Mahmud took Isfahan in 1722 and proclaimed himself shah of Iran. Ashraf succeeded him and was driven out by Nader in 1729; in 1738 Nader took Kandahar, and the Hotaks came to an end."
+  "note": "The Ghilzai Afghans of Kandahar. In 1709 Mirwais rose up and broke away from the Safavids; his son Mahmud took Isfahan in 1722 and proclaimed himself shah of Iran. In 1725 Ashraf seized the throne, while Mahmud's younger brother Hussain held Kandahar separately. Ashraf was driven out by Nader in 1729; in 1738 Kandahar too fell to Nader, and the Hotaks came to an end."
  },
  "阿布达里": {
   "n": "Abdalis (Herat)",
@@ -444,7 +444,7 @@
  "恺加": {
   "n": "Qajar dynasty",
   "s": "Qajars",
-  "note": "The Turkic Qajar tribe of Astarabad, on the southeastern shore of the Caspian. In the mid-18th century Mohammad Hasan Khan contended with the Zands for supremacy and was defeated and killed in 1759; his son Agha Mohammad Khan escaped home in 1779, made Tehran his capital in 1786, destroyed the Zands in 1794, and in 1796 took Khorasan and was crowned shah. In the reign of Fath-Ali Shah Iran fought Russia twice, ceding the Transcaucasian khanates in the Treaty of Gulistan of 1813 and the Treaty of Turkmenchay of 1828. It took Herat in 1856 and withdrew the next year under British pressure; in 1881 it fixed the northern border of Khorasan with Russia; in 1906 came the Constitutional Revolution, in 1907 the Anglo-Russian Convention divided the country into northern and southern spheres of influence, and in 1909 Russian troops moved into the north."
+  "note": "The Turkic Qajar tribe of Astarabad, on the southeastern shore of the Caspian. In the mid-18th century Mohammad Hasan Khan contended with the Zands for supremacy, held Isfahan in 1757, and was defeated and killed in 1759; his son Agha Mohammad Khan escaped home in 1779, made Tehran his capital in 1786, destroyed the Zands in 1794, and in 1796 took Khorasan and was crowned shah. In the reign of Fath-Ali Shah Iran fought Russia twice, ceding the Transcaucasian khanates in the Treaty of Gulistan of 1813 and the Treaty of Turkmenchay of 1828. It took Herat in 1856 and withdrew the next year under British pressure; in 1881 it fixed the northern border of Khorasan with Russia; in 1906 came the Constitutional Revolution, in 1907 the Anglo-Russian Convention divided the country into northern and southern spheres of influence, and in 1909 Russian troops moved into the north."
  },
  "外高加索诸汗国": {
   "n": "Transcaucasian khanates",
@@ -458,7 +458,7 @@
  "埃及": {
   "n": "Egypt (Muhammad Ali)",
   "s": "Egypt",
-  "note": "Nominally an Ottoman province, from 1805 it was in practice ruled autonomously by its governor, Muhammad Ali. In 1811–1818, on the sultan's orders, he sent armies into the Hejaz and Najd and destroyed the First Saudi State, and thereafter, until 1840, he held the Hejaz (hatched). Egypt proper lies outside the area this map covers and is not drawn. After the Treaty of London of 1840 Egypt withdrew from the Hejaz and Syria; in 1882 British forces occupied Egypt."
+  "note": "Nominally an Ottoman province, from 1805 it was in practice ruled autonomously by its governor, Muhammad Ali. In 1811–1818, on the sultan's orders, he sent armies into the Hejaz and Najd and destroyed the First Saudi State, and thereafter, until 1840, he held the Hejaz (hatched). Egypt proper lies outside the area this map covers; only Damietta and the Sinai are drawn. After the Treaty of London of 1840 Egypt withdrew from the Hejaz and Syria, although al-Wajh and other forts on the northern Red Sea coast were handed back only from 1887 on; in 1882 British forces occupied Egypt."
  },
  "沙特": {
   "n": "Saudis (Emirate of Diriyah)",
@@ -472,7 +472,7 @@
  },
  "阿曼": {
   "n": "Oman",
-  "note": "In 1624 the Yaruba dynasty united inland Oman; in 1650 it drove the Portuguese out of Muscat and afterwards extended its power to the coast of East Africa. In the 1740s there was civil war, and a Persian army invaded for a time; from 1744 the Al Bu Said dynasty ruled, and in the early 19th century Said bin Sultan built a maritime commercial empire centered on Muscat and Zanzibar."
+  "note": "In 1624 the Yaruba dynasty united inland Oman; in 1650 it drove the Portuguese out of Muscat and afterwards extended its power to the coast of East Africa. In the 1740s there was civil war, and a Persian army invaded for a time; from 1744 the Al Bu Said dynasty ruled, and in the early 19th century Said bin Sultan built a maritime commercial empire centered on Muscat and Zanzibar. Oman acquired Gwadar around 1784; from 1794 to 1868 it leased the Bandar Abbas area from Iran, which the map still draws as Iran."
  },
  "马拉塔": {
   "n": "Marathas",
@@ -506,7 +506,7 @@
  },
  "迈索尔": {
   "n": "Mysore",
-  "note": "The kingdom of Mysore in southern India. Its Wodeyar royal house made Seringapatam its capital from 1610, and from the mid-17th century it broke away from Vijayanagara and expanded. Hyder Ali took power in 1761, and he and his son Tipu Sultan fought Britain four times; Mysore took Calicut in 1766 and ceded Malabar to Britain in 1792. In 1799 Seringapatam fell and Tipu was killed in battle; Britain restored the Wodeyar royal house, and Mysore became a protectorate (hatched)."
+  "note": "The kingdom of Mysore in southern India. Its Wodeyar royal house made Seringapatam its capital from 1610, and from the mid-17th century it broke away from Vijayanagara and expanded. Hyder Ali took power in 1761 and destroyed Keladi in 1763; he and his son Tipu Sultan fought Britain four times; Mysore took Calicut in 1766 and ceded Malabar to Britain in 1792. In 1799 Seringapatam fell and Tipu was killed in battle; Britain restored the Wodeyar royal house, and Mysore became a protectorate (hatched)."
  },
  "马杜赖": {
   "n": "Madurai Nayaks",
@@ -535,7 +535,7 @@
  "卡拉特": {
   "n": "Khanate of Kalat",
   "s": "Kalat",
-  "note": "The Brahui khanate of Baluchistan, founded around 1666, with its capital at Kalat. In 1758 it concluded a treaty with Ahmad Shah, acknowledging the Durrani dynasty as overlord and sending troops on its campaigns, but paying no tribute and keeping its internal autonomy; it was at its height under Nasir Khan I (1749–1794). It concluded a treaty with Britain in 1854, and after the Treaty of Jacobabad of 1876 it became a British protectorate (hatched)."
+  "note": "The Brahui khanate of Baluchistan, founded around 1666, with its capital at Kalat. In 1758 it concluded a treaty with Ahmad Shah, acknowledging the Durrani dynasty as overlord and sending troops on its campaigns, but paying no tribute and keeping its internal autonomy; it was at its height under Nasir Khan I (1749–1794), when the tribes of Makran paid it tribute. It concluded a treaty with Britain in 1854, and after the Treaty of Jacobabad of 1876 it became a British protectorate (hatched)."
  },
  "信德": {
   "n": "Sindh (Talpurs)",
@@ -544,7 +544,7 @@
  },
  "廓尔喀": {
   "n": "Gorkha",
-  "note": "The Gorkha kingdom in the central hills of Nepal. From 1744 Prithvi Narayan Shah pushed east; in 1768–1769 he destroyed the states of the Kathmandu Valley, moved his capital to Kathmandu and unified Nepal, and Gorkha went on to take Kumaon and Garhwal in the west and to invade Sikkim in the east. It invaded Tsang twice, in 1788 and 1791; defeated by Fukang'an in 1792, it sued for peace and sent tribute. In the Anglo-Nepalese War of 1814–1816 it signed the Treaty of Sugauli, ceding Kumaon, Garhwal and part of the Terai to Britain. From 1846 the Rana family held the office of prime minister by inheritance and wielded real power; in 1855–1856 Nepal invaded Tibet and concluded the Treaty of Thapathali; in 1860 Britain returned the western Terai."
+  "note": "The Gorkha kingdom in the central hills of Nepal. From 1744 Prithvi Narayan Shah pushed east; in 1768–1769 he destroyed the states of the Kathmandu Valley, moved his capital to Kathmandu and unified Nepal, and Gorkha went on to take Jumla, Doti and other small states, as well as Kumaon and Garhwal, in the west and to invade Sikkim in the east. It invaded Tsang twice, in 1788 and 1791; defeated by Fukang'an in 1792, it sued for peace and sent tribute. In the Anglo-Nepalese War of 1814–1816 it signed the Treaty of Sugauli, ceding Kumaon, Garhwal and part of the Terai to Britain. From 1846 the Rana family held the office of prime minister by inheritance and wielded real power; in 1855–1856 Nepal invaded Tibet and concluded the Treaty of Thapathali; in 1860 Britain returned the western Terai."
  },
  "不丹": {
   "n": "Bhutan",
@@ -780,7 +780,7 @@
  },
  "锡金": {
   "n": "Sikkim",
-  "note": "The kingdom of Sikkim on the southern slopes of the Himalayas. It ceded Darjeeling to the British East India Company in 1835; after the Treaty of Tumlong of 1861 it became a British protectorate (hatched), which the Sino-British Convention relating to Sikkim and Tibet of 1890 recognized."
+  "note": "The kingdom of Sikkim on the southern slopes of the Himalayas, called Zhemengxiong by the Qing. Founded in 1642, it revered the Dalai Lama. It ceded Darjeeling to the British East India Company in 1835; after the Treaty of Tumlong of 1861 it became a British protectorate (hatched), which the Sino-British Convention relating to Sikkim and Tibet of 1890 recognized."
  },
  "克什米尔": {
   "n": "Jammu and Kashmir",
@@ -816,11 +816,11 @@
  },
  "雪兰莪": {
   "n": "Selangor",
-  "note": "The Selangor Sultanate on the west coast of the Malay Peninsula. In 1857 Chinese miners opened the tin mines of Kuala Lumpur, and civil war followed in 1867–1874; in 1874 Britain placed a Resident there (hatched), and in 1895 Selangor joined the Federated Malay States."
+  "note": "The Selangor Sultanate on the west coast of the Malay Peninsula, founded by the Bugis in the mid-18th century. In 1857 Chinese miners opened the tin mines of Kuala Lumpur, and civil war followed in 1867–1874; in 1874 Britain placed a Resident there (hatched), and in 1895 Selangor joined the Federated Malay States."
  },
  "森美兰": {
   "n": "Negeri Sembilan",
-  "note": "The Minangkabau states north of Malacca (Sungai Ujong, Rembau and others), later known together as Negeri Sembilan. In 1874 Britain placed a Resident in Sungai Ujong (hatched), and in 1895 Negeri Sembilan joined the Federated Malay States."
+  "note": "The Minangkabau states north of Malacca (Sungai Ujong, Rembau and others), which in 1773 chose a common ruler and were later known together as Negeri Sembilan. In 1874 Britain placed a Resident in Sungai Ujong (hatched), and in 1895 Negeri Sembilan joined the Federated Malay States."
  },
  "沙捞越": {
   "n": "Sarawak (Brooke Raj)",
@@ -869,7 +869,7 @@
  },
  "亚丁保护地": {
   "n": "Aden Protectorate",
-  "note": "The sultanates and tribes of the Aden hinterland, such as Lahej, Hadhramaut and Mahra, which from the 1880s concluded protection treaties with Britain one after another (hatched)."
+  "note": "The sultanates and tribes of the Aden hinterland, such as Lahej, Hadhramaut and Mahra. In the late 17th century Hadhramaut for a time belonged to Yemen, and in 1728 Lahej broke away from Yemen; the map labels them \"South Arabian sultanates\" before 1885. From the 1880s they concluded protection treaties with Britain one after another (hatched)."
  },
  "特鲁西尔": {
   "n": "Trucial States",
@@ -877,7 +877,7 @@
  },
  "巴林": {
   "n": "Bahrain",
-  "note": "The island of Bahrain, ruled by the Al Khalifa family, which accepted British protection by a treaty of 1861 (hatched) and concluded further exclusive agreements in 1880 and 1892."
+  "note": "The island of Bahrain, ruled from 1783 by the Al Khalifa family, which also held Qatar until the two were separated in 1868. It accepted British protection by a treaty of 1861 (hatched) and concluded further exclusive agreements in 1880 and 1892."
  },
  "卡塔尔": {
   "n": "Qatar",
@@ -893,7 +893,7 @@
  },
  "阿西尔": {
   "n": "Asir (Idrisi)",
-  "note": "Asir in the southwest of the Arabian Peninsula, where local chiefs took power after the Egyptian withdrawal in 1840; it was conquered by the Ottoman Empire in 1871. In 1909 the Idrisi family rose at Sabya against the Ottomans."
+  "note": "Asir in the southwest of the Arabian Peninsula, which submitted to the Saudis around 1801. From the 1820s its local chiefs resisted Egypt, and after the Egyptian withdrawal in 1840 they ruled on their own; it was conquered by the Ottoman Empire in 1871. In 1909 the Idrisi family rose at Sabya against the Ottomans."
  },
  "萨摩斯": {
   "n": "Principality of Samos",
@@ -911,7 +911,7 @@
  "俄占七河": {
   "n": "Semirechye (Russian encroachment)",
   "s": "Semirechye",
-  "note": "The Semirechye region south of Lake Balkhash, from the lower Ili River to north of Lake Issyk-Kul: pastures of the Kazakh Senior Horde lying beyond the guard posts of the Qing Ili general but within the boundary. Some sultans of the Senior Horde had already asked for Russian subjecthood in 1818–1824, and its clans submitted to Russia one after another in 1846–1848; Russia built Fort Kopal in 1847 and Fort Verny (today's Almaty) in 1854, encroaching step by step, and the Protocol of Tarbagatai of 1864 ceded about 440,000 square kilometers east and south of Lake Balkhash to Russia."
+  "note": "The Semirechye region south of Lake Balkhash, from the lower Ili River to north of Lake Issyk-Kul: pastures of the Kazakh Senior Horde lying beyond the guard posts of the Qing Ili general but within the boundary. Some sultans of the Senior Horde had already asked for Russian subjecthood in 1818–1824, and its clans submitted to Russia one after another in 1846–1848; Russia built Fort Kopal in 1847 and Fort Verny (today's Almaty) in 1854, encroaching step by step. Northeast of Lake Balkhash it also set up administrative offices at Ayaguz (1831) and Kokpekty (1844), which the map includes from 1842 and 1853 respectively. The Protocol of Tarbagatai of 1864 ceded about 440,000 square kilometers east and south of Lake Balkhash to Russia."
  },
  "俄占庙街": {
   "n": "Nikolayevsk (seized by Russia)",
@@ -940,7 +940,7 @@
  },
  "巴达赫尚": {
   "n": "Badakhshan",
-  "note": "The mirs of Badakhshan on the upper Amu Darya (with their capital at Faizabad), who also ruled small mountain states such as Wakhan. In 1859 the Afghan emir Dost Mohammad made Badakhshan a vassal (hatched), and in 1873 an Anglo-Russian agreement fixed the Amu Darya as Afghanistan's northern border, after which Badakhshan and Wakhan came under direct Afghan rule."
+  "note": "The mirs of Badakhshan on the upper Amu Darya (with their capital at Faizabad), who also ruled small mountain states such as Wakhan. In the 1820s Murad Beg of Kunduz took Taloqan and annexed Badakhshan (in 1829 by one account); the map labels the area \"Kunduz and Badakhshan\" in 1828–1856. In 1859 the Afghan emir Dost Mohammad made Badakhshan a vassal (hatched), and in 1873 an Anglo-Russian agreement fixed the Amu Darya as Afghanistan's northern border, after which Badakhshan and Wakhan came under direct Afghan rule."
  },
  "土库曼诸部": {
   "n": "Turkmen tribes",
@@ -954,11 +954,11 @@
  },
  "吉兰丹": {
   "n": "Kelantan and Terengganu",
-  "note": "The sultanates of Kelantan and Terengganu on the northeast coast of the Malay Peninsula, which sent gold and silver flowers as tribute to Siam and were Siamese vassals (hatched). By the Anglo-Siamese Treaty of 1909 Siam transferred its suzerainty over the two states, together with Kedah and Perlis, to Britain; the map merges them into the Unfederated Malay States in 1910."
+  "note": "The sultanates of Kelantan and Terengganu on the northeast coast of the Malay Peninsula. Terengganu was founded in 1724, and Kelantan was unified in the 1760s; from the 1780s they sent gold and silver flowers as tribute to Siam and were Siamese vassals (hatched). By the Anglo-Siamese Treaty of 1909 Siam transferred its suzerainty over the two states, together with Kedah and Perlis, to Britain; the map merges them into the Unfederated Malay States in 1910."
  },
  "塔什干": {
   "n": "Tashkent",
-  "note": "Tashkent on the middle Syr Darya and the cities to its north and northeast, Sayram (Isfijab) and Talas respectively. After the fall of the Dzungars, Tashkent was divided among the khojas of its quarters (in 1758 Turzhan sent envoys to declare himself a vassal of the Qing); around it lay the clans of the Senior Horde, and Turkistan was the seat of the khan of the Middle Horde. From 1784 Yunus Khoja united Tashkent; around 1798 he subdued the nearby clans of the Senior Horde, and in 1799 he took Turkistan (which returned to the khan of the Middle Horde around 1805). Kokand annexed Tashkent in 1809 (some say 1808), and the Turkistan cities by about 1815. On the map it lies outside the Qing boundary in 1759–1804 and, like Kokand, is drawn as an independent state that had declared itself a vassal of the Qing; before 1784 the Sayram and Talas area was mostly held by Kazakh clans (in 1767–1768 Tashkent itself paid tribute to Ablai Khan), so drawing it as one block is only schematic."
+  "note": "Tashkent on the middle Syr Darya and Sayram (Isfijab) to its north. After the fall of the Dzungars, Tashkent was divided among the khojas of its quarters (in 1758 Turzhan sent envoys to declare himself a vassal of the Qing); around it lay the clans of the Senior Horde, and Turkistan was the seat of the khan of the Middle Horde. From 1784 Yunus Khoja united Tashkent; around 1798 he subdued the nearby clans of the Senior Horde, and in 1799 he took Turkistan (which returned to the khan of the Middle Horde around 1805). Kokand annexed Tashkent in 1809 (some say 1808), and the Turkistan cities by about 1815. On the map it lies outside the Qing boundary in 1759–1804 and, like Kokand, is drawn as an independent state that had declared itself a vassal of the Qing; before 1784 the Sayram area was mostly held by Kazakh clans (in 1767–1768 Tashkent itself paid tribute to Ablai Khan), so drawing it as one block is only schematic."
  },
  "新界": {
   "n": "New Territories",
@@ -1004,5 +1004,15 @@
   "n": "Yanling Kingdom (Wu Lingyun)",
   "s": "Yanling",
   "note": "Wu Lingyun rose in the Zuo River area of Guangxi. In autumn 1860 he took the seat of Taiping Fu, and in December Yangli Zhou; the next year he founded the Yanling Kingdom and styled himself King of Yanling. In March 1862 the Qing army recovered the seat of Taiping Fu, and the next year Wu Lingyun was killed in battle at Longluo. His son Wu Yazhong led the remnants on, fighting back and forth across the Vietnamese border until he was defeated and killed in 1869."
+ },
+ "坎大哈汗国": {
+  "n": "Kandahar (Hussain Hotak)",
+  "s": "Kandahar",
+  "note": "The branch of the Hotak dynasty that stayed in Kandahar. In 1725 Ashraf made himself ruler in Isfahan, while Mahmud's younger brother Hussain held Kandahar; neither answered to the other. Nader besieged the city from 1737, and in 1738 it fell and Hussain surrendered."
+ },
+ "凯拉迪": {
+  "n": "Keladi (Bednur)",
+  "s": "Keladi",
+  "note": "The kingdom of the Keladi Nayakas on the Kanara coast and in the central Western Ghats, originally vassals of Vijayanagara and independent after 1565. Around 1639 the capital moved to Bednur; Shivappa Nayaka (r. 1645–1660) drove out the Portuguese around 1653 and held the seaports from Mangalore to Honnavar. In 1763 the kingdom was destroyed by Hyder Ali of Mysore."
  }
 }

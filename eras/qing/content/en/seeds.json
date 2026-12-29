@@ -272,7 +272,7 @@
   }
  },
  "图鲁汉斯克": {
-  "mod": "Turukhansk, Russia",
+  "mod": "Turukhansk (old village), Russia",
   "n": {
    "图鲁汉斯克": "Turukhansk",
    "新曼加泽亚": "New Mangazeya"
@@ -350,8 +350,8 @@
   "mod": "Ulan-Ude, Russia",
   "n": {
    "上乌丁斯克": "Verkhneudinsk",
-   "乌金斯克": "Udinsk",
-   "上乌金斯克": "Verkhneudinsk"
+   "上乌金斯克": "Verkhneudinsk",
+   "乌的柏兴": "Udinsk"
   }
  },
  "恰克图": {
@@ -602,7 +602,8 @@
  "阿萨姆": {
   "mod": "Sivasagar (Garhgaon), Assam, India",
   "n": {
-   "阿萨姆": "Assam"
+   "阿萨姆": "Assam",
+   "锡布萨加尔": "Sibsagar"
   }
  },
  "曼尼普尔": {
@@ -837,7 +838,6 @@
  },
  "马都八": {
   "n": {
-   "毛淡棉": "Moulmein",
    "马达班": "Martaban"
   }
  },
@@ -968,16 +968,6 @@
  "大泊": {
   "n": {
    "久春古丹": "Kushunkotan"
-  }
- },
- "新义州": {
-  "n": {
-   "义州": "Uiju"
-  }
- },
- "东京": {
-  "n": {
-   "江户": "Edo"
   }
  },
  "函馆": {
@@ -1597,7 +1587,8 @@
  },
  "怛逻斯城": {
   "n": {
-   "塔拉斯": "Talas"
+   "塔拉斯": "Talas",
+   "奥利耶阿塔": "Aulie-Ata"
   }
  },
  "逻些": {
@@ -3990,6 +3981,444 @@
   "n": {
    "镇沅": "Zhenyuan",
    "镇沅厅": "Zhenyuan Subprefecture"
+  }
+ },
+ "比卡内尔": {
+  "mod": "Bikaner, India",
+  "n": {
+   "比卡内尔": "Bikaner"
+  }
+ },
+ "杰伊瑟尔梅尔": {
+  "mod": "Jaisalmer, India",
+  "n": {
+   "杰伊瑟尔梅尔": "Jaisalmer"
+  }
+ },
+ "巴哈瓦尔布尔": {
+  "mod": "Bahawalpur, Pakistan",
+  "n": {
+   "巴哈瓦尔布尔": "Bahawalpur"
+  }
+ },
+ "苏库尔": {
+  "mod": "Sukkur, Pakistan",
+  "n": {
+   "苏库尔": "Sukkur"
+  }
+ },
+ "贾巴尔普尔": {
+  "mod": "Jabalpur, India",
+  "n": {
+   "贾巴尔普尔": "Jubbulpore"
+  }
+ },
+ "赖布尔": {
+  "mod": "Raipur, India",
+  "n": {
+   "赖布尔": "Raipur"
+  }
+ },
+ "维沙卡帕特南": {
+  "mod": "Visakhapatnam, India",
+  "n": {
+   "维沙卡帕特南": "Vizagapatam"
+  }
+ },
+ "班加罗尔": {
+  "mod": "Bengaluru, India",
+  "n": {
+   "班加罗尔": "Bangalore"
+  }
+ },
+ "尼泊尔甘杰": {
+  "mod": "Nepalgunj, Nepal",
+  "n": {
+   "尼泊尔甘杰": "Nepalgunj"
+  }
+ },
+ "甘托克": {
+  "mod": "Gangtok, India",
+  "n": {
+   "甘托克": "Gangtok"
+  }
+ },
+ "奎达": {
+  "mod": "Quetta, Pakistan",
+  "n": {
+   "奎达": "Quetta"
+  }
+ },
+ "瓜达尔": {
+  "mod": "Gwadar, Pakistan",
+  "n": {
+   "瓜达尔": "Gwadar"
+  }
+ },
+ "埃里温": {
+  "mod": "Yerevan, Armenia",
+  "n": {
+   "埃里温": "Erivan"
+  }
+ },
+ "纳希切万": {
+  "mod": "Nakhchivan, Azerbaijan",
+  "n": {
+   "纳希切万": "Nakhichevan"
+  }
+ },
+ "舒沙": {
+  "mod": "Shusha, Azerbaijan (Karabakh)",
+  "n": {
+   "舒沙": "Shusha"
+  }
+ },
+ "乌尔米耶": {
+  "mod": "Urmia, Iran",
+  "n": {
+   "乌尔米耶": "Urmia"
+  }
+ },
+ "马哈巴德": {
+  "mod": "Mahabad, Iran",
+  "n": {
+   "马哈巴德": "Mahabad",
+   "萨沃季博拉格": "Savojbolagh"
+  }
+ },
+ "克拉斯诺沃茨克": {
+  "mod": "Türkmenbaşy, Turkmenistan",
+  "n": {
+   "克拉斯诺沃茨克": "Krasnovodsk"
+  }
+ },
+ "杜尚别": {
+  "mod": "Dushanbe, Tajikistan",
+  "n": {
+   "杜尚别": "Dushanbe"
+  }
+ },
+ "库利亚布": {
+  "mod": "Kulob, Tajikistan",
+  "n": {
+   "库利亚布": "Kulyab"
+  }
+ },
+ "吉德拉尔": {
+  "mod": "Chitral, Pakistan",
+  "n": {
+   "吉德拉尔": "Chitral"
+  }
+ },
+ "德拉伊斯梅尔汗": {
+  "mod": "Dera Ismail Khan, Pakistan",
+  "n": {
+   "德拉伊斯梅尔汗": "Dera Ismail Khan"
+  }
+ },
+ "帕米尔哨所": {
+  "mod": "Murghab, Tajikistan",
+  "n": {
+   "帕米尔哨所": "Pamirsky Post"
+  }
+ },
+ "布赖代": {
+  "mod": "Buraidah, Saudi Arabia (Qassim)",
+  "n": {
+   "布赖代": "Buraidah"
+  }
+ },
+ "哈伊勒": {
+  "mod": "Ha'il, Saudi Arabia",
+  "n": {
+   "哈伊勒": "Ha'il"
+  }
+ },
+ "多哈": {
+  "mod": "Doha, Qatar",
+  "n": {
+   "多哈": "Doha"
+  }
+ },
+ "阿布扎比": {
+  "mod": "Abu Dhabi, United Arab Emirates",
+  "n": {
+   "阿布扎比": "Abu Dhabi"
+  }
+ },
+ "胡富夫": {
+  "mod": "Hofuf, Saudi Arabia (Hasa)",
+  "n": {
+   "胡富夫": "Hofuf"
+  }
+ },
+ "焦夫": {
+  "mod": "Dumat al-Jandal, Saudi Arabia (Jawf)",
+  "n": {
+   "焦夫": "Jawf"
+  }
+ },
+ "图拉巴": {
+  "mod": "Turabah, Saudi Arabia",
+  "n": {
+   "图拉巴": "Turabah"
+  }
+ },
+ "塔布克": {
+  "mod": "Tabuk, Saudi Arabia",
+  "n": {
+   "塔布克": "Tabuk"
+  }
+ },
+ "沃季": {
+  "mod": "Al Wajh, Saudi Arabia",
+  "n": {
+   "沃季": "Wajh"
+  }
+ },
+ "塔伊兹": {
+  "mod": "Taiz, Yemen",
+  "n": {
+   "塔伊兹": "Taiz"
+  }
+ },
+ "马里卜": {
+  "mod": "Marib, Yemen",
+  "n": {
+   "马里卜": "Marib"
+  }
+ },
+ "萨达": {
+  "mod": "Saada, Yemen",
+  "n": {
+   "萨达": "Saada"
+  }
+ },
+ "奈季兰": {
+  "mod": "Najran, Saudi Arabia",
+  "n": {
+   "奈季兰": "Najran"
+  }
+ },
+ "艾卜哈": {
+  "mod": "Abha, Saudi Arabia",
+  "n": {
+   "艾卜哈": "Abha"
+  }
+ },
+ "孟拱": {
+  "mod": "Mogaung, Myanmar",
+  "n": {
+   "孟拱": "Mogaung"
+  }
+ },
+ "毛淡棉": {
+  "mod": "Mawlamyine, Myanmar",
+  "n": {
+   "毛淡棉": "Moulmein"
+  }
+ },
+ "达府": {
+  "mod": "Tak, Thailand",
+  "n": {
+   "达府": "Tak"
+  }
+ },
+ "北碧": {
+  "mod": "Kanchanaburi, Thailand",
+  "n": {
+   "北碧": "Kanchanaburi"
+  }
+ },
+ "垒固": {
+  "mod": "Loikaw, Kayah State, Myanmar",
+  "n": {
+   "垒固": "Loikaw"
+  }
+ },
+ "葡萄": {
+  "mod": "Putao, Myanmar",
+  "n": {
+   "葡萄": "Putao"
+  }
+ },
+ "马德望": {
+  "mod": "Battambang, Cambodia",
+  "n": {
+   "马德望": "Battambang"
+  }
+ },
+ "川圹": {
+  "mod": "Xiangkhouang, Laos",
+  "n": {
+   "川圹": "Xieng Khouang"
+  }
+ },
+ "桑怒": {
+  "mod": "Xam Neua, Laos",
+  "n": {
+   "桑怒": "Sam Neua"
+  }
+ },
+ "哥打巴鲁": {
+  "mod": "Kota Bharu, Malaysia",
+  "n": {
+   "哥打巴鲁": "Kota Bharu"
+  }
+ },
+ "瓜拉丁加奴": {
+  "mod": "Kuala Terengganu, Malaysia",
+  "n": {
+   "瓜拉丁加奴": "Kuala Trengganu"
+  }
+ },
+ "吉隆坡": {
+  "mod": "Kuala Lumpur, Malaysia",
+  "n": {
+   "吉隆坡": "Kuala Lumpur"
+  }
+ },
+ "芙蓉": {
+  "mod": "Seremban, Malaysia",
+  "n": {
+   "芙蓉": "Seremban"
+  }
+ },
+ "明古鲁": {
+  "mod": "Bengkulu, Indonesia",
+  "n": {
+   "明古鲁": "Bengkulu"
+  }
+ },
+ "马辰": {
+  "mod": "Banjarmasin, Indonesia",
+  "n": {
+   "马辰": "Banjarmasin"
+  }
+ },
+ "桑皮特": {
+  "mod": "Sampit, Central Kalimantan, Indonesia",
+  "n": {
+   "桑皮特": "Sampit"
+  }
+ },
+ "万鸦老": {
+  "mod": "Manado, Indonesia",
+  "n": {
+   "万鸦老": "Manado"
+  }
+ },
+ "哥伦打洛": {
+  "mod": "Gorontalo, Indonesia",
+  "n": {
+   "哥伦打洛": "Gorontalo"
+  }
+ },
+ "古邦": {
+  "mod": "Kupang, Indonesia",
+  "n": {
+   "古邦": "Kupang"
+  }
+ },
+ "山打根": {
+  "mod": "Sandakan, Malaysia",
+  "n": {
+   "山打根": "Sandakan"
+  }
+ },
+ "古晋": {
+  "mod": "Kuching, Malaysia",
+  "n": {
+   "古晋": "Kuching"
+  }
+ },
+ "拉赫季": {
+  "mod": "Lahij, Yemen",
+  "n": {
+   "拉赫季": "Lahej"
+  }
+ },
+ "达利阿": {
+  "mod": "Al Dhale, Yemen",
+  "n": {
+   "达利阿": "Dhala"
+  }
+ },
+ "穆卡拉": {
+  "mod": "Mukalla, Yemen",
+  "n": {
+   "穆卡拉": "Mukalla"
+  }
+ },
+ "盖伊达": {
+  "mod": "Al Ghaydah, Yemen (Mahra)",
+  "n": {
+   "盖伊达": "Al Ghaydah"
+  }
+ },
+ "索科特拉": {
+  "mod": "Socotra, Yemen",
+  "n": {
+   "索科特拉": "Socotra"
+  }
+ },
+ "江户": {
+  "n": {
+   "东京": "Tokyo"
+  }
+ },
+ "卢迪亚纳": {
+  "mod": "Ludhiana, India",
+  "n": {
+   "卢迪亚纳": "Ludhiana"
+  }
+ },
+ "金吉": {
+  "mod": "Gingee, Tamil Nadu, India",
+  "n": {
+   "金吉": "Gingee"
+  }
+ },
+ "贝德努尔": {
+  "mod": "Nagara (Bednur), Karnataka, India",
+  "n": {
+   "贝德努尔": "Bednur"
+  }
+ },
+ "门格洛尔": {
+  "mod": "Mangaluru, Karnataka, India",
+  "n": {
+   "门格洛尔": "Mangalore"
+  }
+ },
+ "冈格拉": {
+  "mod": "Kangra, Himachal Pradesh, India",
+  "n": {
+   "冈格拉": "Kangra"
+  }
+ },
+ "吉扎克": {
+  "mod": "Jizzakh, Uzbekistan",
+  "n": {
+   "吉扎克": "Jizzakh"
+  }
+ },
+ "卡拉奇": {
+  "mod": "Karachi, Pakistan",
+  "n": {
+   "卡拉奇": "Karachi"
+  }
+ },
+ "拉瓦尔品第": {
+  "mod": "Rawalpindi, Pakistan",
+  "n": {
+   "拉瓦尔品第": "Rawalpindi"
+  }
+ },
+ "外南梦": {
+  "mod": "Banyuwangi, Indonesia",
+  "n": {
+   "外南梦": "Banyuwangi"
   }
  }
 }
