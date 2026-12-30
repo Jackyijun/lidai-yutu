@@ -3027,7 +3027,7 @@
 {"id":"巢","n":"巢","names":["巢"],"mod":"安徽巢湖东北","lon":117.9,"lat":31.63,"eras":["xiashang-xizhou","chunqiu"],"refs":["chunqiu:i:147","xiashang-xizhou:i:188"],"en":"Chao"}
 {"id":"奚","n":"奚","names":["奚"],"mod":"河北承德一带","lon":117.9,"lat":40.98,"eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing"],"refs":["liangjin-nanbeichao:奚","qing:奚·承德","songyuan:奚·承德","suitang:奚","tangsong:奚·承德","yuanming:奚·承德"]}
 {"id":"濡须口","n":"濡须口","names":["濡须口"],"mod":"安徽无为东南","lon":117.93,"lat":31.3,"eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:i:282"],"en":"Ruxukou"}
-{"id":"下邳","n":"下邳","names":["下邳","下邳国","下邳郡"],"mod":"江苏睢宁古邳镇","lon":117.93,"lat":34.13,"eras":["chunqiu","zhanguo","qinhan","hanmosanguo","liangjin-nanbeichao"],"refs":["chunqiu:i:328","hanmosanguo:下邳国","liangjin-nanbeichao:下邳","qinhan:下邳国","zhanguo:i:272"],"en":"Xiapi","sites":[{"lon":117.93,"lat":34.13,"note":"下邳故城"}]}
+{"id":"下邳","n":"下邳","names":["下邳","下邳国","下邳郡","归政"],"mod":"江苏睢宁古邳镇","lon":117.93,"lat":34.13,"eras":["chunqiu","zhanguo","qinhan","hanmosanguo","liangjin-nanbeichao"],"refs":["chunqiu:i:328","hanmosanguo:下邳国","liangjin-nanbeichao:下邳","qinhan:下邳国","zhanguo:i:272"],"en":"Xiapi","sites":[{"lon":117.93,"lat":34.13,"note":"下邳故城"}]}
 {"id":"睢宁","n":"睢宁","names":["睢宁"],"mod":"江苏睢宁","lon":117.94,"lat":33.9,"eras":["qing"],"refs":["qing:睢宁"]}
 {"id":"蒙阴","n":"蒙阴","names":["蒙阴","蒙阴县"],"mod":"山东蒙阴","lon":117.94,"lat":35.71,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:蒙阴","qing:蒙阴"],"en":"Mengyin","en_variants":["Mengyin","Mengyin County"]}
 {"id":"承德","n":"承德","names":["承德","承德州","承德府","热河厅"],"mod":"河北承德","lon":117.94,"lat":40.95,"eras":["qing","minguo-xinzhongguo"],"refs":["minguo-xinzhongguo:承德","qing:承德"],"en":"Chengde"}

@@ -442,7 +442,10 @@
 {"id":"倭国","n":"倭国","kind":"state","eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:倭","suitang:倭"],"colors":{"liangjin-nanbeichao":["#B49889","#CFA893"],"suitang":["#B49889","#CFA893"]},"en":"Wa (Japan)"}
 {"id":"党项","n":"党项","kind":"tribe","eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:党项","suitang:党项"],"colors":{"liangjin-nanbeichao":["#3D908B","#3CA59F"],"suitang":["#3D908B","#3CA59F"]},"en":"Tanguts"}
 {"id":"冉魏","n":"冉魏","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:冉魏"],"colors":{"liangjin-nanbeichao":["#98A66D","#A9BA74"]},"en":"Ran Wei"}
+{"id":"冯鸯（上党）","n":"冯鸯（上党）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:冯鸯"],"colors":{"liangjin-nanbeichao":["#858AC0","#959BDD"]},"en":"Feng Yang (Shangdang)"}
 {"id":"凉州张氏","n":"凉州张氏","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:凉州张氏"],"colors":{"liangjin-nanbeichao":["#7EAA92","#87C0A1"]},"en":"Zhang clan of Liang Province"}
+{"id":"刘季连（益州）","n":"刘季连（益州）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:刘季连"],"colors":{"liangjin-nanbeichao":["#3D908B","#3CA59F"]},"en":"Liu Jilian (Yi Province)"}
+{"id":"刘显（襄国）","n":"刘显（襄国）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:刘显襄国"],"colors":{"liangjin-nanbeichao":["#937B69","#AC8B71"]},"en":"Liu Xian (Xiangguo)"}
 {"id":"刘琨（并州）","n":"刘琨（并州）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:刘琨"],"colors":{"liangjin-nanbeichao":["#96D3BD","#A7E6CF"]},"en":"Liu Kun (Bing Province)"}
 {"id":"前凉","n":"前凉","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:前凉"],"colors":{"liangjin-nanbeichao":["#79AB99","#80C1AA"]},"en":"Former Liang"}
 {"id":"前燕","n":"前燕","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:前燕"],"colors":{"liangjin-nanbeichao":["#68A8C7","#6DBCE2"]},"en":"Former Yan"}
@@ -461,6 +464,7 @@
 {"id":"南阳王司马保（秦州）","n":"南阳王司马保（秦州）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:司马保"],"colors":{"liangjin-nanbeichao":["#D2B8E7","#D4B3EF"]},"en":"Sima Bao, Prince of Nanyang (Qin Province)"}
 {"id":"南阳王司马模","n":"南阳王司马模","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:南阳王模"],"colors":{"liangjin-nanbeichao":["#81CAE1","#86E0FC"]},"en":"Sima Mo, Prince of Nanyang"}
 {"id":"卢循（广州）","n":"卢循（广州）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:卢循"],"colors":{"liangjin-nanbeichao":["#C6C994","#D9DDA4"]},"en":"Lu Xun (Guang Province)"}
+{"id":"司马勋（梁州）","n":"司马勋（梁州）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:司马勋"],"colors":{"liangjin-nanbeichao":["#888157","#9C935D"]},"en":"Sima Xun (Liang Province)"}
 {"id":"后凉","n":"后凉","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:后凉"],"colors":{"liangjin-nanbeichao":["#A7B67C","#B9CB84"]},"en":"Later Liang"}
 {"id":"后梁（西梁）","n":"后梁（西梁）","kind":"state","eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:后梁","suitang:后梁"],"colors":{"liangjin-nanbeichao":["#E6A9C5","#FFB9D9"],"suitang":["#E6A9C5","#FFB9D9"]},"en":"Later Liang (Western Liang)"}
 {"id":"后燕","n":"后燕","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:后燕"],"colors":{"liangjin-nanbeichao":["#77B8D7","#7DCDF3"]},"en":"Later Yan"}
@@ -469,6 +473,7 @@
 {"id":"吐火罗","n":"吐火罗","kind":"state","eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:吐火罗","suitang:吐火罗"],"colors":{"liangjin-nanbeichao":["#A56C87","#BF799A"],"suitang":["#A56C87","#BF799A"]},"en":"Tokharistan"}
 {"id":"吐蕃","n":"吐蕃","kind":"state","eras":["liangjin-nanbeichao","suitang","tangsong"],"refs":["liangjin-nanbeichao:吐蕃","suitang:吐蕃","tangsong:吐蕃"],"colors":{"liangjin-nanbeichao":["#B491B0","#CDA0C8"],"suitang":["#B491B0","#CDA0C8"],"tangsong":["#B491B0","#CDA0C8"]},"en":"Tibetan Empire"}
 {"id":"吐谷浑","n":"吐谷浑","kind":"state","eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:吐谷浑","suitang:吐谷浑"],"colors":{"liangjin-nanbeichao":["#D0A292","#ECB19D"],"suitang":["#D0A292","#ECB19D"]},"en":"Tuyuhun"}
+{"id":"周成（洛阳）","n":"周成（洛阳）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:周成"],"colors":{"liangjin-nanbeichao":["#CDAA5C","#E5BC60"]},"en":"Zhou Cheng (Luoyang)"}
 {"id":"哥特诸部","n":"哥特诸部","kind":"tribe","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:哥特"],"colors":{"liangjin-nanbeichao":["#A2C8F0","#A6D0FC"]},"en":"Gothic tribes"}
 {"id":"嚈哒（白匈奴）","n":"嚈哒（白匈奴）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:嚈哒"],"colors":{"liangjin-nanbeichao":["#E8B2CA","#F2B0CD"]},"en":"Hephthalites (White Huns)"}
 {"id":"堕罗钵底","n":"堕罗钵底","kind":"state","eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:堕罗钵底","suitang:堕罗钵底"],"colors":{"liangjin-nanbeichao":["#B1A9C4","#C5BAE0"],"suitang":["#B1A9C4","#C5BAE0"]},"en":"Dvaravati"}
@@ -476,6 +481,8 @@
 {"id":"多罗磨","n":"多罗磨","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:多罗磨"],"colors":{"liangjin-nanbeichao":["#8ED3CE","#9FE6E1"]},"en":"Tarumanagara"}
 {"id":"天竺","n":"天竺","kind":"state","eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:天竺","suitang:天竺"],"colors":{"liangjin-nanbeichao":["#C9BF83","#DFD289"],"suitang":["#C9BF83","#DFD289"]},"en":"India"}
 {"id":"奚","n":"奚","kind":"state","eras":["liangjin-nanbeichao","suitang","tangsong"],"refs":["liangjin-nanbeichao:奚","suitang:奚","tangsong:奚"],"colors":{"liangjin-nanbeichao":["#B87B8D","#D3899F"],"suitang":["#B87B8D","#D3899F"],"tangsong":["#B87B8D","#D3899F"]},"en":"Xi","kinds":{"liangjin-nanbeichao":"tribe","suitang":"tribe","tangsong":"state"}}
+{"id":"姚襄（羌）","n":"姚襄（羌）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:姚襄"],"colors":{"liangjin-nanbeichao":["#668C5E","#72A068"]},"en":"Yao Xiang (Qiang)"}
+{"id":"姜乳（上邽）","n":"姜乳（上邽）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:姜乳"],"colors":{"liangjin-nanbeichao":["#888157","#9C935D"]},"en":"Jiang Ru (Shanggui)"}
 {"id":"婆利","n":"婆利","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:婆利"],"colors":{"liangjin-nanbeichao":["#8ED3CE","#9FE6E1"]},"en":"Poli"}
 {"id":"婆皇","n":"婆皇","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:婆皇"],"colors":{"liangjin-nanbeichao":["#8ED3CE","#9FE6E1"]},"en":"Pohuang"}
 {"id":"宇文部","n":"宇文部","kind":"tribe","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:宇文"],"colors":{"liangjin-nanbeichao":["#A4D1AC","#B6E3BE"]},"en":"Yuwen tribe"}
@@ -487,11 +494,15 @@
 {"id":"尔朱兆（晋阳）","n":"尔朱兆（晋阳）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:尔朱兆"],"colors":{"liangjin-nanbeichao":["#B5CE9E","#C7E1AF"]},"en":"Erzhu Zhao (Jinyang)"}
 {"id":"尔朱天光（关陇）","n":"尔朱天光（关陇）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:尔朱天光"],"colors":{"liangjin-nanbeichao":["#6DBCCA","#70D2E3"]},"en":"Erzhu Tianguang (Guanlong)"}
 {"id":"尔朱荣（晋阳）","n":"尔朱荣（晋阳）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:尔朱荣"],"colors":{"liangjin-nanbeichao":["#B2C3F3","#A5BCFD"]},"en":"Erzhu Rong (Jinyang)"}
+{"id":"就德兴（营州）","n":"就德兴（营州）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:就德兴"],"colors":{"liangjin-nanbeichao":["#708A56","#7E9E5E"]},"en":"Jiu Dexing (Ying Province)"}
 {"id":"岳阳王萧詧（襄阳）","n":"岳阳王萧詧（襄阳）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:萧詧"],"colors":{"liangjin-nanbeichao":["#A2C8F0","#A6D0FC"]},"en":"Xiao Cha, Prince of Yueyang (Xiangyang)"}
 {"id":"希木叶尔","n":"希木叶尔","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:希木叶尔"],"colors":{"liangjin-nanbeichao":["#96BBE3","#A9CDF4"]},"en":"Himyar"}
 {"id":"干陁利","n":"干陁利","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:干陁利"],"colors":{"liangjin-nanbeichao":["#D999AC","#F5A7BF"]},"en":"Kantoli"}
 {"id":"庾亮·庾翼（武昌）","n":"庾亮·庾翼（武昌）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:庾氏"],"colors":{"liangjin-nanbeichao":["#B5A3DA","#CAB3F6"]},"en":"Yu Liang & Yu Yi (Wuchang)"}
 {"id":"张平（并州）","n":"张平（并州）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:张平"],"colors":{"liangjin-nanbeichao":["#8ED3CE","#9FE6E1"]},"en":"Zhang Ping (Bing Province)"}
+{"id":"张彪（会稽）","n":"张彪（会稽）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:张彪"],"colors":{"liangjin-nanbeichao":["#847B95","#988BAF"]},"en":"Zhang Biao (Kuaiji)"}
+{"id":"张超（南皮）","n":"张超（南皮）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:张超"],"colors":{"liangjin-nanbeichao":["#429082","#43A594"]},"en":"Zhang Chao (Nanpi)"}
+{"id":"彭利和（漒川）","n":"彭利和（漒川）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:彭利和"],"colors":{"liangjin-nanbeichao":["#708A56","#7E9E5E"]},"en":"Peng Lihe (Qiangchuan)"}
 {"id":"悦般","n":"悦般","kind":"tribe","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:悦般"],"colors":{"liangjin-nanbeichao":["#96A6D5","#A7B8E7"]},"en":"Yueban"}
 {"id":"慕容鲜卑","n":"慕容鲜卑","kind":"tribe","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:慕容"],"colors":{"liangjin-nanbeichao":["#AF8758","#C8975D"]},"en":"Murong Xianbei"}
 {"id":"成汉","n":"成汉","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:成汉"],"colors":{"liangjin-nanbeichao":["#A2A86C","#B8C078"]},"en":"Cheng Han"}
@@ -504,26 +515,35 @@
 {"id":"新罗","n":"新罗","kind":"state","eras":["liangjin-nanbeichao","suitang","tangsong"],"refs":["liangjin-nanbeichao:新罗","suitang:新罗","tangsong:新罗"],"colors":{"liangjin-nanbeichao":["#D1A3A4","#E3B4B6"],"suitang":["#D1A3A4","#E3B4B6"],"tangsong":["#D1A3A4","#E3B4B6"]},"en":"Silla"}
 {"id":"昭武九姓","n":"昭武九姓","kind":"state","eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:昭武九姓","suitang:昭武九姓"],"colors":{"liangjin-nanbeichao":["#B3BDD8","#C2D0F6"],"suitang":["#B3BDD8","#C2D0F6"]},"en":"Sogdian states (Zhaowu)"}
 {"id":"曹嶷（青州）","n":"曹嶷（青州）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:曹嶷"],"colors":{"liangjin-nanbeichao":["#B5A3DA","#CAB3F6"]},"en":"Cao Ni (Qing Province)"}
+{"id":"李俨（陇西）","n":"李俨（陇西）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:李俨"],"colors":{"liangjin-nanbeichao":["#6D7EB1","#7B8FCD"]},"en":"Li Yan (Longxi)"}
+{"id":"李历（濮阳）","n":"李历（濮阳）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:李历"],"colors":{"liangjin-nanbeichao":["#4A9079","#4EA589"]},"en":"Li Li (Puyang)"}
 {"id":"杜弢（湘州流民）","n":"杜弢（湘州流民）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:杜弢"],"colors":{"liangjin-nanbeichao":["#B5A3DA","#CAB3F6"]},"en":"Du Tao (Xiang Province refugees)"}
 {"id":"杜洛周（上谷）","n":"杜洛周（上谷）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:杜洛周"],"colors":{"liangjin-nanbeichao":["#B2C3F3","#A5BCFD"]},"en":"Du Luozhou (Shanggu)"}
+{"id":"杜龛（吴兴）","n":"杜龛（吴兴）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:杜龛"],"colors":{"liangjin-nanbeichao":["#6D7EB1","#7B8FCD"]},"en":"Du Kan (Wuxing)"}
 {"id":"杨佺期（雍州）","n":"杨佺期（雍州）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:杨佺期"],"colors":{"liangjin-nanbeichao":["#ADA6DE","#C0B7FB"]},"en":"Yang Quanqi (Yong Province)"}
+{"id":"杨法琛（黎州）","n":"杨法琛（黎州）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:杨法琛"],"colors":{"liangjin-nanbeichao":["#5187AB","#579AC6"]},"en":"Yang Fachen (Li Province)"}
 {"id":"柔然","n":"柔然","kind":"tribe","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:柔然"],"colors":{"liangjin-nanbeichao":["#7CCED2","#7FE4E9"]},"en":"Rouran"}
+{"id":"柳恭（河东）","n":"柳恭（河东）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:柳恭"],"colors":{"liangjin-nanbeichao":["#429082","#43A594"]},"en":"Liu Gong (Hedong)"}
 {"id":"桓温（荆州）","n":"桓温（荆州）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:桓温"],"colors":{"liangjin-nanbeichao":["#D2B8E7","#D4B3EF"]},"en":"Huan Wen (Jing Province)"}
 {"id":"桓玄（荆江）","n":"桓玄（荆江）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:桓玄"],"colors":{"liangjin-nanbeichao":["#B5A3DA","#CAB3F6"]},"en":"Huan Xuan (Jing and Jiang)"}
 {"id":"梁","n":"梁","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:梁"],"colors":{"liangjin-nanbeichao":["#B7C68B","#C9DB93"]},"en":"Liang"}
 {"id":"楚（桓楚）","n":"楚（桓楚）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:桓楚"],"colors":{"liangjin-nanbeichao":["#7A6CA2","#8978BA"]},"en":"Chu (Huan Chu)"}
+{"id":"樊子鹄（兖州）","n":"樊子鹄（兖州）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:樊子鹄"],"colors":{"liangjin-nanbeichao":["#3B8F93","#39A4A9"]},"en":"Fan Zihu (Yan Province)"}
 {"id":"武陵王萧纪（益州）","n":"武陵王萧纪（益州）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:萧纪"],"colors":{"liangjin-nanbeichao":["#62AFA0","#65C5B3"]},"en":"Xiao Ji, Prince of Wuling (Yi Province)"}
 {"id":"段部鲜卑","n":"段部鲜卑","kind":"tribe","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:段部"],"colors":{"liangjin-nanbeichao":["#D2B8E7","#D4B3EF"]},"en":"Duan Xianbei"}
 {"id":"段龛（齐）","n":"段龛（齐）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:段龛"],"colors":{"liangjin-nanbeichao":["#E8B2CA","#F2B0CD"]},"en":"Duan Kan (Qi)"}
 {"id":"殷仲堪（荆州）","n":"殷仲堪（荆州）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:殷仲堪"],"colors":{"liangjin-nanbeichao":["#C6C994","#D9DDA4"]},"en":"Yin Zhongkan (Jing Province)"}
 {"id":"汉赵（汉·前赵）","n":"汉赵（汉·前赵）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:汉赵"],"colors":{"liangjin-nanbeichao":["#B98670","#D0967D"]},"en":"Han Zhao (Han and Former Zhao)"}
 {"id":"河东王萧誉（湘州）","n":"河东王萧誉（湘州）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:萧誉"],"colors":{"liangjin-nanbeichao":["#87B2DF","#91C6FC"]},"en":"Xiao Yu, Prince of Hedong (Xiang Province)"}
+{"id":"河北诸豪（朱秃等）","n":"河北诸豪（朱秃等）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:河北诸豪"],"colors":{"liangjin-nanbeichao":["#429082","#43A594"]},"en":"Strongmen of Hebei (Zhu Tu and others)"}
 {"id":"河间王司马颙","n":"河间王司马颙","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:河间王颙"],"colors":{"liangjin-nanbeichao":["#EDB2BA","#F7ACB6"]},"en":"Sima Yong, Prince of Hejian"}
 {"id":"波斯（萨珊）","n":"波斯（萨珊）","kind":"state","eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:波斯","suitang:波斯"],"colors":{"liangjin-nanbeichao":["#D89F80","#F3AF89"],"suitang":["#D89F80","#F3AF89"]},"en":"Persia (Sasanian)"}
 {"id":"泥婆罗","n":"泥婆罗","kind":"state","eras":["liangjin-nanbeichao","suitang","tangsong","songyuan","yuanming","qing"],"refs":["liangjin-nanbeichao:泥婆罗","suitang:泥婆罗","tangsong:泥婆罗","songyuan:泥婆罗","yuanming:泥婆罗","qing:泥婆罗"],"colors":{"liangjin-nanbeichao":["#AFA99A","#C4BCA9"],"suitang":["#AFA99A","#C4BCA9"],"tangsong":["#AFA99A","#C4BCA9"],"songyuan":["#AFA99A","#C4BCA9"],"yuanming":["#AFA99A","#C4BCA9"],"qing":["#AFA99A","#C4BCA9"]},"en":"Nepal"}
 {"id":"洱海诸部（六诏）","n":"洱海诸部","kind":"tribe","eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:洱海","suitang:洱海"],"colors":{"liangjin-nanbeichao":["#9FAF9B","#AFC4AA"],"suitang":["#9FAF9B","#AFC4AA"]},"en":"Erhai tribes"}
+{"id":"海南诸部","n":"海南诸部","kind":"tribe","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:海南诸部"],"colors":{"liangjin-nanbeichao":["#C79071","#E29F7A"]},"en":"Hainan tribes"}
 {"id":"湘东王萧绎（江陵）","n":"湘东王萧绎（江陵）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:萧绎"],"colors":{"liangjin-nanbeichao":["#EDB2BA","#F7ACB6"]},"en":"Xiao Yi, Prince of Xiangdong (Jiangling)"}
 {"id":"焉耆","n":"焉耆","kind":"state","eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:焉耆","suitang:焉耆"],"colors":{"liangjin-nanbeichao":["#9A9156","#AFA45B"],"suitang":["#9A9156","#AFA45B"]},"en":"Karasahr"}
+{"id":"焦朗（姑臧）","n":"焦朗（姑臧）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:焦朗"],"colors":{"liangjin-nanbeichao":["#4989A7","#4D9DC1"]},"en":"Jiao Lang (Guzang)"}
 {"id":"爨氏（南宁）","n":"爨氏（南宁）","kind":"tribe","eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:爨","suitang:爨"],"colors":{"liangjin-nanbeichao":["#6481B0","#7093CC"],"suitang":["#6481B0","#7093CC"]},"en":"Cuan clan (Nanning)"}
 {"id":"牂柯诸蛮","n":"牂柯诸蛮","kind":"tribe","eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:牂柯","suitang:牂柯"],"colors":{"liangjin-nanbeichao":["#A5AB97","#B8C0A6"],"suitang":["#A5AB97","#B8C0A6"]},"en":"Zangke tribes"}
 {"id":"独孤（刘库仁）","n":"独孤（刘库仁）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:刘库仁"],"colors":{"liangjin-nanbeichao":["#C6C994","#D9DDA4"]},"en":"Dugu (Liu Kuren)"}
@@ -531,7 +551,9 @@
 {"id":"狮子国","n":"狮子国","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:狮子国"],"colors":{"liangjin-nanbeichao":["#96A6D5","#A7B8E7"]},"en":"Simhala (Sri Lanka)"}
 {"id":"狼牙修","n":"狼牙修","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:狼牙修"],"colors":{"liangjin-nanbeichao":["#CF969E","#E2A7AF"]},"en":"Langkasuka"}
 {"id":"王僧辩（建康）","n":"王僧辩（建康）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:王僧辩"],"colors":{"liangjin-nanbeichao":["#D2B8E7","#D4B3EF"]},"en":"Wang Sengbian (Jiankang)"}
+{"id":"王午·吕护（鲁口）","n":"王午·吕护（鲁口）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:王午"],"colors":{"liangjin-nanbeichao":["#777BB0","#878CCC"]},"en":"Wang Wu & Lü Hu (Lukou)"}
 {"id":"王如（流民）","n":"王如（流民）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:王如"],"colors":{"liangjin-nanbeichao":["#E8B2CA","#F2B0CD"]},"en":"Wang Ru (refugees)"}
+{"id":"王擢（陇西）","n":"王擢（陇西）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:王擢"],"colors":{"liangjin-nanbeichao":["#6D7EB1","#7B8FCD"]},"en":"Wang Zhuo (Longxi)"}
 {"id":"王敦（荆江）","n":"王敦（荆江）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:王敦"],"colors":{"liangjin-nanbeichao":["#B5A3DA","#CAB3F6"]},"en":"Wang Dun (Jing and Jiang)"}
 {"id":"王浚（幽州）","n":"王浚（幽州）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:王浚"],"colors":{"liangjin-nanbeichao":["#71BAD1","#75CFEB"]},"en":"Wang Jun (You Province)"}
 {"id":"王琳（湘郢）","n":"王琳（湘郢）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:王琳"],"colors":{"liangjin-nanbeichao":["#95CDE9","#A9DEF9"]},"en":"Wang Lin (Xiang and Ying)"}
@@ -554,8 +576,11 @@
 {"id":"苏峻（历阳）","n":"苏峻（历阳）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:苏峻"],"colors":{"liangjin-nanbeichao":["#C6C994","#D9DDA4"]},"en":"Su Jun (Liyang)"}
 {"id":"苏毗","n":"苏毗","kind":"tribe","eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:苏毗","suitang:苏毗"],"colors":{"liangjin-nanbeichao":["#9AACE1","#A9BEFF"],"suitang":["#9AACE1","#A9BEFF"]},"en":"Sumpa"}
 {"id":"苟晞（兖青）","n":"苟晞（兖青）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:苟晞"],"colors":{"liangjin-nanbeichao":["#E8B2CA","#F2B0CD"]},"en":"Gou Xi (Yan and Qing)"}
+{"id":"范贲（成都）","n":"范贲（成都）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:范贲"],"colors":{"liangjin-nanbeichao":["#708A56","#7E9E5E"]},"en":"Fan Ben (Chengdu)"}
 {"id":"范阳王司马虓","n":"范阳王司马虓","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:范阳王虓"],"colors":{"liangjin-nanbeichao":["#D5B087","#E8C297"]},"en":"Sima Xiao, Prince of Fanyang"}
+{"id":"萧敬文（涪城）","n":"萧敬文（涪城）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:萧敬文"],"colors":{"liangjin-nanbeichao":["#888157","#9C935D"]},"en":"Xiao Jingwen (Fucheng)"}
 {"id":"萧衍（雍荆起兵）","n":"萧衍（雍荆起兵）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:萧衍"],"colors":{"liangjin-nanbeichao":["#D2B8E7","#D4B3EF"]},"en":"Xiao Yan (rising in Yong and Jing)"}
+{"id":"袁瑾（寿春）","n":"袁瑾（寿春）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:袁瑾"],"colors":{"liangjin-nanbeichao":["#3B8F93","#39A4A9"]},"en":"Yuan Jin (Shouchun)"}
 {"id":"西凉","n":"西凉","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:西凉"],"colors":{"liangjin-nanbeichao":["#B7C29C","#CAD6AC"]},"en":"Western Liang"}
 {"id":"西燕","n":"西燕","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:西燕"],"colors":{"liangjin-nanbeichao":["#ADA6DE","#C0B7FB"]},"en":"Western Yan"}
 {"id":"西秦","n":"西秦","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:西秦"],"colors":{"liangjin-nanbeichao":["#BAA4CB","#D0B4E6"]},"en":"Western Qin"}
@@ -564,7 +589,9 @@
 {"id":"诃罗单","n":"诃罗单","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:诃罗单"],"colors":{"liangjin-nanbeichao":["#CF969E","#E2A7AF"]},"en":"Heluodan"}
 {"id":"贺拔岳·宇文泰（关陇）","n":"贺拔岳·宇文泰（关陇）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:贺拔岳"],"colors":{"liangjin-nanbeichao":["#71B4C0","#7EC9D7"]},"en":"Heba Yue & Yuwen Tai (Guanlong)"}
 {"id":"赵廞（成都）","n":"赵廞（成都）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:赵廞"],"colors":{"liangjin-nanbeichao":["#C5B3EA","#D8C6FE"]},"en":"Zhao Xin (Chengdu)"}
+{"id":"越巂诸部","n":"越巂诸部","kind":"tribe","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:越巂诸部"],"colors":{"liangjin-nanbeichao":["#A86C7E","#C27990"]},"en":"Yuexi tribes"}
 {"id":"车师","n":"车师","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:车师"],"colors":{"liangjin-nanbeichao":["#E8B2CA","#F2B0CD"]},"en":"Jushi"}
+{"id":"辛晏（枹罕）","n":"辛晏（枹罕）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:辛晏"],"colors":{"liangjin-nanbeichao":["#5187AB","#579AC6"]},"en":"Xin Yan (Fuhan)"}
 {"id":"辰韩","n":"辰韩","kind":"tribe","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:辰韩"],"colors":{"liangjin-nanbeichao":["#D19FA5","#EDAEB5"]},"en":"Jinhan"}
 {"id":"辽","n":"契丹","kind":"state","eras":["liangjin-nanbeichao","suitang","tangsong","songyuan"],"refs":["liangjin-nanbeichao:契丹","suitang:契丹","tangsong:契丹","songyuan:辽"],"colors":{"liangjin-nanbeichao":["#6EA1B2","#73B6CC"],"suitang":["#6EA1B2","#73B6CC"],"tangsong":["#6EA1B2","#73B6CC"],"songyuan":["#6EA1B2","#73B6CC"]},"en":"Khitan","names":["契丹","辽"],"kinds":{"liangjin-nanbeichao":"tribe","suitang":"tribe","tangsong":"state","songyuan":"state"}}
 {"id":"迦湿弥罗","n":"迦湿弥罗","kind":"state","eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:迦湿弥罗","suitang:迦湿弥罗"],"colors":{"liangjin-nanbeichao":["#82A6A8","#88BCBF"],"suitang":["#82A6A8","#88BCBF"]},"en":"Kashmir"}
@@ -579,20 +606,25 @@
 {"id":"阿拉伯诸部","n":"阿拉伯诸部","kind":"tribe","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:阿拉伯"],"colors":{"liangjin-nanbeichao":["#CDBF9E","#E0D1AF"]},"en":"Arab tribes"}
 {"id":"阿瓦尔","n":"阿瓦尔","kind":"tribe","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:阿瓦尔"],"colors":{"liangjin-nanbeichao":["#EAB89C","#F8C6AA"]},"en":"Avars"}
 {"id":"附国·东女诸羌","n":"附国·东女诸羌","kind":"tribe","eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:附国","suitang:附国"],"colors":{"liangjin-nanbeichao":["#C5A69B","#E1B6A6"],"suitang":["#C5A69B","#E1B6A6"]},"en":"Fuguo, Eastern Women's Kingdom and Qiang tribes"}
+{"id":"陆纳（湘州）","n":"陆纳（湘州）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:陆纳"],"colors":{"liangjin-nanbeichao":["#3B8F93","#39A4A9"]},"en":"Lu Na (Xiang Province)"}
 {"id":"陈","n":"陈","kind":"state","eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:陈","suitang:陈"],"colors":{"liangjin-nanbeichao":["#7AAD84","#84C391"],"suitang":["#7AAD84","#84C391"]},"en":"Chen"}
+{"id":"陈安（秦州）","n":"陈安（秦州）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:陈安"],"colors":{"liangjin-nanbeichao":["#6D7EB1","#7B8FCD"]},"en":"Chen An (Qin Province)"}
 {"id":"陈敏（江东）","n":"陈敏（江东）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:陈敏"],"colors":{"liangjin-nanbeichao":["#C6C994","#D9DDA4"]},"en":"Chen Min (Jiangdong)"}
 {"id":"陈霸先（京口）","n":"陈霸先（京口）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:陈霸先"],"colors":{"liangjin-nanbeichao":["#81C4D0","#90D8E4"]},"en":"Chen Baxian (Jingkou)"}
 {"id":"陶侃（荆州）","n":"陶侃（荆州）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:陶侃"],"colors":{"liangjin-nanbeichao":["#C6C994","#D9DDA4"]},"en":"Tao Kan (Jing Province)"}
 {"id":"隋","n":"隋","kind":"state","eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:隋","suitang:隋"],"colors":{"liangjin-nanbeichao":["#B26A5E","#CD7869"],"suitang":["#B26A5E","#CD7869"]},"en":"Sui"}
 {"id":"霫","n":"霫","kind":"tribe","eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:霫","suitang:霫"],"colors":{"liangjin-nanbeichao":["#A9A49A","#BEB7A9"],"suitang":["#A9A49A","#BEB7A9"]},"en":"Xi (Bai Xi)"}
 {"id":"靺鞨","n":"靺鞨","kind":"tribe","eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:靺鞨","suitang:靺鞨"],"colors":{"liangjin-nanbeichao":["#9EA690","#B1BB9E"],"suitang":["#9EA690","#B1BB9E"]},"en":"Mohe"}
+{"id":"韩楼（幽州）","n":"韩楼（幽州）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:韩楼"],"colors":{"liangjin-nanbeichao":["#3B8F93","#39A4A9"]},"en":"Han Lou (You Province)"}
 {"id":"马韩","n":"马韩","kind":"tribe","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:马韩"],"colors":{"liangjin-nanbeichao":["#C2B183","#D7C492"]},"en":"Mahan"}
 {"id":"骠国","n":"骠国","kind":"state","eras":["liangjin-nanbeichao","suitang","tangsong"],"refs":["liangjin-nanbeichao:骠国","suitang:骠国","tangsong:骠国"],"colors":{"liangjin-nanbeichao":["#C98B8F","#E49A9F"],"suitang":["#C98B8F","#E49A9F"],"tangsong":["#C98B8F","#E49A9F"]},"en":"Pyu"}
 {"id":"高加索阿尔巴尼亚","n":"高加索阿尔巴尼亚","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:阿尔巴尼亚"],"colors":{"liangjin-nanbeichao":["#DFB4DA","#EAB8E4"]},"en":"Caucasian Albania"}
 {"id":"高宝宁（营州）","n":"高宝宁（营州）","kind":"state","eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:高宝宁","suitang:高宝宁"],"colors":{"liangjin-nanbeichao":["#A7A17C","#BEB689"],"suitang":["#A7A17C","#BEB689"]},"en":"Gao Baoning (Yingzhou)"}
 {"id":"高昌","n":"高昌","kind":"state","eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:高昌","suitang:高昌"],"colors":{"liangjin-nanbeichao":["#ADAAC6","#C0BBE3"],"suitang":["#ADAAC6","#C0BBE3"]},"en":"Gaochang"}
+{"id":"高昌（东燕）","n":"高昌（东燕）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:高昌东燕"],"colors":{"liangjin-nanbeichao":["#83854A","#96984F"]},"en":"Gao Chang (Dongyan)"}
 {"id":"高欢（晋阳霸府）","n":"高欢（晋阳霸府）","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:高欢"],"colors":{"liangjin-nanbeichao":["#EDB2BA","#F7ACB6"]},"en":"Gao Huan (Jinyang headquarters)"}
 {"id":"高车（敕勒）","n":"高车（敕勒）","kind":"tribe","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:高车"],"colors":{"liangjin-nanbeichao":["#A7A074","#BCB37A"]},"en":"Gaoche (Chile)"}
+{"id":"鲜于阿胡（平城）","n":"鲜于阿胡（平城）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:鲜于阿胡"],"colors":{"liangjin-nanbeichao":["#4989A7","#4D9DC1"]},"en":"Xianyu Ahu (Pingcheng)"}
 {"id":"齐万年（氐羌起事）","n":"齐万年（氐羌起事）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:齐万年"],"colors":{"liangjin-nanbeichao":["#C5B3EA","#D8C6FE"]},"en":"Qi Wannian (Di–Qiang uprising)"}
 {"id":"齐王司马冏","n":"齐王司马冏","kind":"zhen","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:齐王冏"],"colors":{"liangjin-nanbeichao":["#7AB6A1","#87CCB4"]},"en":"Sima Jiong, Prince of Qi"}
 {"id":"齐（南齐）","n":"齐（南齐）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:齐"],"colors":{"liangjin-nanbeichao":["#A3B583","#B6CB91"]},"en":"Qi (Southern Qi)"}

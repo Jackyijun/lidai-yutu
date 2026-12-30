@@ -282,7 +282,7 @@
  "capital:武兴": {
   "old": "Wuxing",
   "mod": "Lüeyang, Shaanxi",
-  "note": "Capital of the Yang clan's kingdom of Wuxing, destroyed by the Northern Wei in 506."
+  "note": "Capital of the Yang clan's kingdom of Wuxing, destroyed by the Northern Wei in 506. At the end of the Northern Wei, Yang Shaoxian escaped back and restored the kingdom; in 545 the Western Wei set up Dongyi Province here."
  },
  "capital:盛乐@北魏": {
   "old": "Shengle",
@@ -651,7 +651,7 @@
  "battle:伊水之战": {
   "old": "Battle of the Yi River",
   "mod": "south of Luoyang, Henan",
-  "note": "Huan Wen put on his armor and directed the battle himself, crushed Yao Xiang on the north bank of the Yi River, and recovered Luoyang.",
+  "note": "Yao Xiang was besieging Zhou Cheng, who held Luoyang; Huan Wen put on his armor, directed the battle himself and crushed Yao Xiang on the north bank of the Yi River. Zhou Cheng surrendered, and Luoyang was recovered.",
   "yt": "8th month, 356",
   "sides": "Jin defeated Yao Xiang",
   "cmd": "Huan Wen vs. Yao Xiang"
@@ -2722,11 +2722,12 @@
  "route:桓温收复洛阳": {
   "old": "Huan Wen recovers Luoyang",
   "mod": "356",
-  "note": "Setting out from Jiangling, Huan Wen crushed Yao Xiang at the Yi River in the 8th month, recovered Luoyang, restored the imperial tombs and returned south.",
+  "note": "Setting out from Jiangling, Huan Wen first sent Gao Wu to hold Luyang and Dai Shi to station himself on the Yellow River and asked Xu and Yu provinces to send troops up the Huai and the Si into the Yellow River (there is no record that they set out), then followed with the main army; in the 8th month he crushed Yao Xiang at the Yi River, Zhou Cheng surrendered Luoyang, and Huan Wen restored the imperial tombs and returned south. The stops at Xiangyang and Wan are inferred. Huan Wen's biography in the Book of Jin says that he passed Jincheng and crossed the Huai and the Si, a passage taken from A New Account of the Tales of the World; most scholars assign it to the northern expedition of 369, though there is no firm proof.",
   "p": {
    "江陵": "Jiangling",
    "襄阳": "Xiangyang",
    "宛": "Wan",
+   "鲁阳": "Luyang",
    "伊水": "Yi River",
    "洛阳": "Luoyang"
   }
@@ -2734,16 +2735,17 @@
  "route:桓温北伐前燕": {
   "old": "Huan Wen's northern expedition against Former Yan",
   "mod": "369",
-  "note": "Huan Wen set out from Gushu with fifty thousand foot and horse, went north along the Si, cut a channel through the Juye Marsh into the Yellow River and advanced to Fangtou; the Yan army cut his supply line, he burned his boats and withdrew overland, and was ambushed and routed at Xiangyi.",
+  "note": "Huan Wen set out from Gushu with fifty thousand foot and horse. By one account he passed Jincheng (northeast of today's Nanjing, Jiangsu), saw that the willows he had planted there years before had grown ten spans around, and sighed, \"If even trees are like this, how can a man bear it?\" He went north along the Si, cut a channel through the Juye Marsh into the Yellow River and advanced to Fangtou; the Yan army cut his supply line, he burned his boats and withdrew overland, and was ambushed and routed at Xiangyi; in the 10th month he gathered his scattered troops and camped at Shanyang.",
   "p": {
    "姑孰": "Gushu",
+   "金城（江乘）": "Jincheng (Jiangcheng)",
    "广陵": "Guangling",
    "彭城": "Pengcheng",
    "金乡": "Jinxiang",
    "巨野": "Juye",
    "枋头": "Fangtou",
    "襄邑": "Xiangyi",
-   "寿春": "Shouchun"
+   "山阳": "Shanyang"
   }
  },
  "route:吕光西征": {

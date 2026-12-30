@@ -1,5 +1,6 @@
 # 时间节点：每个节点在上一节点归属基础上改动（《规范-页面》第六节）
 #   own   {单位: [归属点或 '#组名']}：按书写顺序覆盖；同一节点里后写的优先
+#   but   {单位: [归属点或 '#组名']}：和 own 写法相同，在 own、drop 之后套用。own 多按组写，组里个别城和整组不是一家的写在这里
 #   move  {旧单位: 新单位}：整体改归（如“晋”改“宋”）
 #   drop  [归属点]：改为无主
 #   pol   {单位: 所属政权}：二级单位（方镇）在“政权”着色下并入哪个政权
@@ -29,9 +30,9 @@ def expand(lst):
 NODES = []
 
 
-def node(y, era, t, d, own=None, pol=None, lab=None, seat=None, h=None, drop=None, move=None, kd=None, era2='', junction=None):
+def node(y, era, t, d, own=None, pol=None, lab=None, seat=None, h=None, drop=None, but=None, move=None, kd=None, era2='', junction=None):
     NODES.append(dict(y=y, era=era, era2=era2, t=t, d=d.strip(), own=own or {}, pol=pol or {}, lab=lab or {}, seat=seat or {},
-                      h=h, drop=drop or [], move=move or {}, kd=kd or {}, junction=junction))
+                      h=h, drop=drop or [], but=but or {}, move=move or {}, kd=kd or {}, junction=junction))
 
 
 FIRST = 401   # 首屏节点（年份）

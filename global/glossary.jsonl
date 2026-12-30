@@ -4605,7 +4605,10 @@
 {"id":"倭国","kind":"polity","zh":"倭国","en":"Wa (Japan)"}
 {"id":"党项","kind":"polity","zh":"党项","en":"Tanguts"}
 {"id":"冉魏","kind":"polity","zh":"冉魏","en":"Ran Wei"}
+{"id":"冯鸯（上党）","kind":"polity","zh":"冯鸯（上党）","en":"Feng Yang (Shangdang)"}
 {"id":"凉州张氏","kind":"polity","zh":"凉州张氏","en":"Zhang clan of Liang Province"}
+{"id":"刘季连（益州）","kind":"polity","zh":"刘季连（益州）","en":"Liu Jilian (Yi Province)"}
+{"id":"刘显（襄国）","kind":"polity","zh":"刘显（襄国）","en":"Liu Xian (Xiangguo)"}
 {"id":"刘琨（并州）","kind":"polity","zh":"刘琨（并州）","en":"Liu Kun (Bing Province)"}
 {"id":"前凉","kind":"polity","zh":"前凉","en":"Former Liang"}
 {"id":"前燕","kind":"polity","zh":"前燕","en":"Former Yan"}
@@ -4624,6 +4627,7 @@
 {"id":"南阳王司马保（秦州）","kind":"polity","zh":"南阳王司马保（秦州）","en":"Sima Bao, Prince of Nanyang (Qin Province)"}
 {"id":"南阳王司马模","kind":"polity","zh":"南阳王司马模","en":"Sima Mo, Prince of Nanyang"}
 {"id":"卢循（广州）","kind":"polity","zh":"卢循（广州）","en":"Lu Xun (Guang Province)"}
+{"id":"司马勋（梁州）","kind":"polity","zh":"司马勋（梁州）","en":"Sima Xun (Liang Province)"}
 {"id":"后凉","kind":"polity","zh":"后凉","en":"Later Liang"}
 {"id":"后梁（西梁）","kind":"polity","zh":"后梁（西梁）","en":"Later Liang (Western Liang)"}
 {"id":"后燕","kind":"polity","zh":"后燕","en":"Later Yan"}
@@ -4632,6 +4636,7 @@
 {"id":"吐火罗","kind":"polity","zh":"吐火罗","en":"Tokharistan"}
 {"id":"吐蕃","kind":"polity","zh":"吐蕃","en":"Tibetan Empire"}
 {"id":"吐谷浑","kind":"polity","zh":"吐谷浑","en":"Tuyuhun"}
+{"id":"周成（洛阳）","kind":"polity","zh":"周成（洛阳）","en":"Zhou Cheng (Luoyang)"}
 {"id":"哥特诸部","kind":"polity","zh":"哥特诸部","en":"Gothic tribes"}
 {"id":"嚈哒（白匈奴）","kind":"polity","zh":"嚈哒（白匈奴）","en":"Hephthalites (White Huns)"}
 {"id":"堕罗钵底","kind":"polity","zh":"堕罗钵底","en":"Dvaravati"}
@@ -4639,6 +4644,8 @@
 {"id":"多罗磨","kind":"polity","zh":"多罗磨","en":"Tarumanagara"}
 {"id":"天竺","kind":"polity","zh":"天竺","en":"India"}
 {"id":"奚","kind":"polity","zh":"奚","en":"Xi"}
+{"id":"姚襄（羌）","kind":"polity","zh":"姚襄（羌）","en":"Yao Xiang (Qiang)"}
+{"id":"姜乳（上邽）","kind":"polity","zh":"姜乳（上邽）","en":"Jiang Ru (Shanggui)"}
 {"id":"婆利","kind":"polity","zh":"婆利","en":"Poli"}
 {"id":"婆皇","kind":"polity","zh":"婆皇","en":"Pohuang"}
 {"id":"宇文部","kind":"polity","zh":"宇文部","en":"Yuwen tribe"}
@@ -4650,11 +4657,15 @@
 {"id":"尔朱兆（晋阳）","kind":"polity","zh":"尔朱兆（晋阳）","en":"Erzhu Zhao (Jinyang)"}
 {"id":"尔朱天光（关陇）","kind":"polity","zh":"尔朱天光（关陇）","en":"Erzhu Tianguang (Guanlong)"}
 {"id":"尔朱荣（晋阳）","kind":"polity","zh":"尔朱荣（晋阳）","en":"Erzhu Rong (Jinyang)"}
+{"id":"就德兴（营州）","kind":"polity","zh":"就德兴（营州）","en":"Jiu Dexing (Ying Province)"}
 {"id":"岳阳王萧詧（襄阳）","kind":"polity","zh":"岳阳王萧詧（襄阳）","en":"Xiao Cha, Prince of Yueyang (Xiangyang)"}
 {"id":"希木叶尔","kind":"polity","zh":"希木叶尔","en":"Himyar"}
 {"id":"干陁利","kind":"polity","zh":"干陁利","en":"Kantoli"}
 {"id":"庾亮·庾翼（武昌）","kind":"polity","zh":"庾亮·庾翼（武昌）","en":"Yu Liang & Yu Yi (Wuchang)"}
 {"id":"张平（并州）","kind":"polity","zh":"张平（并州）","en":"Zhang Ping (Bing Province)"}
+{"id":"张彪（会稽）","kind":"polity","zh":"张彪（会稽）","en":"Zhang Biao (Kuaiji)"}
+{"id":"张超（南皮）","kind":"polity","zh":"张超（南皮）","en":"Zhang Chao (Nanpi)"}
+{"id":"彭利和（漒川）","kind":"polity","zh":"彭利和（漒川）","en":"Peng Lihe (Qiangchuan)"}
 {"id":"悦般","kind":"polity","zh":"悦般","en":"Yueban"}
 {"id":"慕容鲜卑","kind":"polity","zh":"慕容鲜卑","en":"Murong Xianbei"}
 {"id":"成汉","kind":"polity","zh":"成汉","en":"Cheng Han"}
@@ -4667,26 +4678,35 @@
 {"id":"新罗","kind":"polity","zh":"新罗","en":"Silla"}
 {"id":"昭武九姓","kind":"polity","zh":"昭武九姓","en":"Sogdian states (Zhaowu)"}
 {"id":"曹嶷（青州）","kind":"polity","zh":"曹嶷（青州）","en":"Cao Ni (Qing Province)"}
+{"id":"李俨（陇西）","kind":"polity","zh":"李俨（陇西）","en":"Li Yan (Longxi)"}
+{"id":"李历（濮阳）","kind":"polity","zh":"李历（濮阳）","en":"Li Li (Puyang)"}
 {"id":"杜弢（湘州流民）","kind":"polity","zh":"杜弢（湘州流民）","en":"Du Tao (Xiang Province refugees)"}
 {"id":"杜洛周（上谷）","kind":"polity","zh":"杜洛周（上谷）","en":"Du Luozhou (Shanggu)"}
+{"id":"杜龛（吴兴）","kind":"polity","zh":"杜龛（吴兴）","en":"Du Kan (Wuxing)"}
 {"id":"杨佺期（雍州）","kind":"polity","zh":"杨佺期（雍州）","en":"Yang Quanqi (Yong Province)"}
+{"id":"杨法琛（黎州）","kind":"polity","zh":"杨法琛（黎州）","en":"Yang Fachen (Li Province)"}
 {"id":"柔然","kind":"polity","zh":"柔然","en":"Rouran"}
+{"id":"柳恭（河东）","kind":"polity","zh":"柳恭（河东）","en":"Liu Gong (Hedong)"}
 {"id":"桓温（荆州）","kind":"polity","zh":"桓温（荆州）","en":"Huan Wen (Jing Province)"}
 {"id":"桓玄（荆江）","kind":"polity","zh":"桓玄（荆江）","en":"Huan Xuan (Jing and Jiang)"}
 {"id":"梁","kind":"polity","zh":"梁","en":"Liang"}
 {"id":"楚（桓楚）","kind":"polity","zh":"楚（桓楚）","en":"Chu (Huan Chu)"}
+{"id":"樊子鹄（兖州）","kind":"polity","zh":"樊子鹄（兖州）","en":"Fan Zihu (Yan Province)"}
 {"id":"武陵王萧纪（益州）","kind":"polity","zh":"武陵王萧纪（益州）","en":"Xiao Ji, Prince of Wuling (Yi Province)"}
 {"id":"段部鲜卑","kind":"polity","zh":"段部鲜卑","en":"Duan Xianbei"}
 {"id":"段龛（齐）","kind":"polity","zh":"段龛（齐）","en":"Duan Kan (Qi)"}
 {"id":"殷仲堪（荆州）","kind":"polity","zh":"殷仲堪（荆州）","en":"Yin Zhongkan (Jing Province)"}
 {"id":"汉赵（汉·前赵）","kind":"polity","zh":"汉赵（汉·前赵）","en":"Han Zhao (Han and Former Zhao)"}
 {"id":"河东王萧誉（湘州）","kind":"polity","zh":"河东王萧誉（湘州）","en":"Xiao Yu, Prince of Hedong (Xiang Province)"}
+{"id":"河北诸豪（朱秃等）","kind":"polity","zh":"河北诸豪（朱秃等）","en":"Strongmen of Hebei (Zhu Tu and others)"}
 {"id":"河间王司马颙","kind":"polity","zh":"河间王司马颙","en":"Sima Yong, Prince of Hejian"}
 {"id":"波斯（萨珊）","kind":"polity","zh":"波斯（萨珊）","en":"Persia (Sasanian)"}
 {"id":"泥婆罗","kind":"polity","zh":"泥婆罗","en":"Nepal"}
 {"id":"洱海诸部（六诏）","kind":"polity","zh":"洱海诸部","en":"Erhai tribes"}
+{"id":"海南诸部","kind":"polity","zh":"海南诸部","en":"Hainan tribes"}
 {"id":"湘东王萧绎（江陵）","kind":"polity","zh":"湘东王萧绎（江陵）","en":"Xiao Yi, Prince of Xiangdong (Jiangling)"}
 {"id":"焉耆","kind":"polity","zh":"焉耆","en":"Karasahr"}
+{"id":"焦朗（姑臧）","kind":"polity","zh":"焦朗（姑臧）","en":"Jiao Lang (Guzang)"}
 {"id":"爨氏（南宁）","kind":"polity","zh":"爨氏（南宁）","en":"Cuan clan (Nanning)"}
 {"id":"牂柯诸蛮","kind":"polity","zh":"牂柯诸蛮","en":"Zangke tribes"}
 {"id":"独孤（刘库仁）","kind":"polity","zh":"独孤（刘库仁）","en":"Dugu (Liu Kuren)"}
@@ -4694,7 +4714,9 @@
 {"id":"狮子国","kind":"polity","zh":"狮子国","en":"Simhala (Sri Lanka)"}
 {"id":"狼牙修","kind":"polity","zh":"狼牙修","en":"Langkasuka"}
 {"id":"王僧辩（建康）","kind":"polity","zh":"王僧辩（建康）","en":"Wang Sengbian (Jiankang)"}
+{"id":"王午·吕护（鲁口）","kind":"polity","zh":"王午·吕护（鲁口）","en":"Wang Wu & Lü Hu (Lukou)"}
 {"id":"王如（流民）","kind":"polity","zh":"王如（流民）","en":"Wang Ru (refugees)"}
+{"id":"王擢（陇西）","kind":"polity","zh":"王擢（陇西）","en":"Wang Zhuo (Longxi)"}
 {"id":"王敦（荆江）","kind":"polity","zh":"王敦（荆江）","en":"Wang Dun (Jing and Jiang)"}
 {"id":"王浚（幽州）","kind":"polity","zh":"王浚（幽州）","en":"Wang Jun (You Province)"}
 {"id":"王琳（湘郢）","kind":"polity","zh":"王琳（湘郢）","en":"Wang Lin (Xiang and Ying)"}
@@ -4719,8 +4741,11 @@
 {"id":"苏峻（历阳）","kind":"polity","zh":"苏峻（历阳）","en":"Su Jun (Liyang)"}
 {"id":"苏毗","kind":"polity","zh":"苏毗","en":"Sumpa"}
 {"id":"苟晞（兖青）","kind":"polity","zh":"苟晞（兖青）","en":"Gou Xi (Yan and Qing)"}
+{"id":"范贲（成都）","kind":"polity","zh":"范贲（成都）","en":"Fan Ben (Chengdu)"}
 {"id":"范阳王司马虓","kind":"polity","zh":"范阳王司马虓","en":"Sima Xiao, Prince of Fanyang"}
+{"id":"萧敬文（涪城）","kind":"polity","zh":"萧敬文（涪城）","en":"Xiao Jingwen (Fucheng)"}
 {"id":"萧衍（雍荆起兵）","kind":"polity","zh":"萧衍（雍荆起兵）","en":"Xiao Yan (rising in Yong and Jing)"}
+{"id":"袁瑾（寿春）","kind":"polity","zh":"袁瑾（寿春）","en":"Yuan Jin (Shouchun)"}
 {"id":"西凉","kind":"polity","zh":"西凉","en":"Western Liang"}
 {"id":"西燕","kind":"polity","zh":"西燕","en":"Western Yan"}
 {"id":"西秦","kind":"polity","zh":"西秦","en":"Western Qin"}
@@ -4729,7 +4754,9 @@
 {"id":"诃罗单","kind":"polity","zh":"诃罗单","en":"Heluodan"}
 {"id":"贺拔岳·宇文泰（关陇）","kind":"polity","zh":"贺拔岳·宇文泰（关陇）","en":"Heba Yue & Yuwen Tai (Guanlong)"}
 {"id":"赵廞（成都）","kind":"polity","zh":"赵廞（成都）","en":"Zhao Xin (Chengdu)"}
+{"id":"越巂诸部","kind":"polity","zh":"越巂诸部","en":"Yuexi tribes"}
 {"id":"车师","kind":"polity","zh":"车师","en":"Jushi"}
+{"id":"辛晏（枹罕）","kind":"polity","zh":"辛晏（枹罕）","en":"Xin Yan (Fuhan)"}
 {"id":"辰韩","kind":"polity","zh":"辰韩","en":"Jinhan"}
 {"id":"辽","kind":"polity","zh":"契丹","en":"Khitan"}
 {"id":"辽","kind":"polity","zh":"辽","en":"Liao"}
@@ -4745,20 +4772,25 @@
 {"id":"阿拉伯诸部","kind":"polity","zh":"阿拉伯诸部","en":"Arab tribes"}
 {"id":"阿瓦尔","kind":"polity","zh":"阿瓦尔","en":"Avars"}
 {"id":"附国·东女诸羌","kind":"polity","zh":"附国·东女诸羌","en":"Fuguo, Eastern Women's Kingdom and Qiang tribes"}
+{"id":"陆纳（湘州）","kind":"polity","zh":"陆纳（湘州）","en":"Lu Na (Xiang Province)"}
 {"id":"陈","kind":"polity","zh":"陈","en":"Chen"}
+{"id":"陈安（秦州）","kind":"polity","zh":"陈安（秦州）","en":"Chen An (Qin Province)"}
 {"id":"陈敏（江东）","kind":"polity","zh":"陈敏（江东）","en":"Chen Min (Jiangdong)"}
 {"id":"陈霸先（京口）","kind":"polity","zh":"陈霸先（京口）","en":"Chen Baxian (Jingkou)"}
 {"id":"陶侃（荆州）","kind":"polity","zh":"陶侃（荆州）","en":"Tao Kan (Jing Province)"}
 {"id":"隋","kind":"polity","zh":"隋","en":"Sui"}
 {"id":"霫","kind":"polity","zh":"霫","en":"Xi (Bai Xi)"}
 {"id":"靺鞨","kind":"polity","zh":"靺鞨","en":"Mohe"}
+{"id":"韩楼（幽州）","kind":"polity","zh":"韩楼（幽州）","en":"Han Lou (You Province)"}
 {"id":"马韩","kind":"polity","zh":"马韩","en":"Mahan"}
 {"id":"骠国","kind":"polity","zh":"骠国","en":"Pyu"}
 {"id":"高加索阿尔巴尼亚","kind":"polity","zh":"高加索阿尔巴尼亚","en":"Caucasian Albania"}
 {"id":"高宝宁（营州）","kind":"polity","zh":"高宝宁（营州）","en":"Gao Baoning (Yingzhou)"}
 {"id":"高昌","kind":"polity","zh":"高昌","en":"Gaochang"}
+{"id":"高昌（东燕）","kind":"polity","zh":"高昌（东燕）","en":"Gao Chang (Dongyan)"}
 {"id":"高欢（晋阳霸府）","kind":"polity","zh":"高欢（晋阳霸府）","en":"Gao Huan (Jinyang headquarters)"}
 {"id":"高车（敕勒）","kind":"polity","zh":"高车（敕勒）","en":"Gaoche (Chile)"}
+{"id":"鲜于阿胡（平城）","kind":"polity","zh":"鲜于阿胡（平城）","en":"Xianyu Ahu (Pingcheng)"}
 {"id":"齐万年（氐羌起事）","kind":"polity","zh":"齐万年（氐羌起事）","en":"Qi Wannian (Di–Qiang uprising)"}
 {"id":"齐王司马冏","kind":"polity","zh":"齐王司马冏","en":"Sima Jiong, Prince of Qi"}
 {"id":"齐（南齐）","kind":"polity","zh":"齐（南齐）","en":"Qi (Southern Qi)"}

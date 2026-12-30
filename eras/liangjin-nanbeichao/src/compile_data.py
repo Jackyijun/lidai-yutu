@@ -58,6 +58,14 @@ for n in NODES:
         for sid in expand(lst):
             own[SID[sid]] = uk
     for sid in expand(n['drop']): own[SID[sid]] = None
+    for uk, lst in n['but'].items():                      # 组里个别城的例外，在 own、drop 之后
+        assert uk in UK, (n['y'], uk)
+        for sid in expand(lst):
+            own[SID[sid]] = uk
+    for w in ('own', 'but'):                              # 逐点写的归属会被边地辅助点的规则盖掉的，写了不起作用
+        for uk, lst in n[w].items():
+            dead = [x for x in lst if x[0] != '#' and rule_at(x, n['y']) is not None]
+            assert not dead, f"{n['y']} 年 {w} 的 {uk}：{dead} 这一年随锚点（content/bianjie.py），写在这里不起作用"
     if n['junction']:                                     # 邻卷范围以内的点照邻卷定（content/junction.py）
         for uk, lst in JN.OWN[n['junction']].items():
             for sid in lst: own[SID[sid]] = uk
@@ -73,6 +81,9 @@ for n in NODES:
                 own[SID[sid]] = r[1:] if r[0] == '=' else own[SID[r]]
     pol.update(n['pol']); lab.update(n['lab']); kd.update(n['kd'])
     if n['h'] is not None: h = n['h']
+    for w in ('pol', 'seat', 'h'):                        # 归属、治所、斜线写给了这一年没有地盘的单位
+        gone = [uk for uk in n[w] or [] if uk not in own]
+        assert not gone, f"{n['y']} 年 {w}：{gone} 这一年没有归属点"
     present = sorted(set(x for x in own if x))
     if n['junction']:
         present = sorted(set(present) | set(JN.UNITS[n['junction']]))
