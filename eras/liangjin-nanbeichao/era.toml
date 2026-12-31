@@ -24,8 +24,8 @@ capital = 85
 event = 65
 range = 50
 pass = 27
-people = 24
-route = 15
+people = 27
+route = 17
 desert = 10
 canal = 2
 
@@ -39,6 +39,7 @@ legacy = [36, 102]           # 旧版页面（原仓库的网页，见 [legacy]�
 
 [engine]                    # 第 5 步统一疆域引擎（core/engine/）的外缘设置；归属点与节点取 v1 数据包
 outer = "frontier"          # 手绘外缘：content/frontier.py
+label_at = { "冉魏" = [114.25, 36.0] }   # 大字往南放一点，不压住邺（351 年）
 geometry = "engine"         # 第 7 步起页面疆域由统一引擎出：eras/liangjin-nanbeichao/engine.json（构建时重算，入库），生成 v1 时换进去
 
 [junction.prev]
@@ -97,6 +98,10 @@ fits = [
   ["tz", "天竺·狮子国", "India & Simhala", [62, 96, 4, 36]],
   ["nh", "南海诸国", "Southern Seas", [92, 126, -12, 24]],
 ]
+# 这几条诸族注记贴着驻地写，不让给郡县名（枋头、滠头一带城点密）
+people_first = ["氐（蒲洪）", "羌（姚弋仲）"]
+# 路线途经点里不画到图上的：不是地名、只说方位、泛指大片地方的（说明栏「全程」照写）
+way_skip = ["吐谷浑", "高加索", "咸海"]
 # 打开页面时的视野
 fit0 = "sl"
 # 打开页面时的着色：zhen（二级单位）或 pol（政权）

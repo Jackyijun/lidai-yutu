@@ -743,6 +743,24 @@
    "黎阳郡": "Liyang Commandery"
   }
  },
+ "枋头": {
+  "mod": "southwest of Xun County, Henan",
+  "n": {
+   "枋头": "Fangtou",
+   "永昌": "Yongchang"
+  },
+  "jn": {
+   "汲郡": "Ji Commandery"
+  }
+ },
+ "滠头": {
+  "mod": "east of Zaoqiang, Hebei",
+  "n": {
+   "滠头": "Shetou",
+   "广川": "Guangchuan",
+   "枣强": "Zaoqiang"
+  }
+ },
  "怀州": {
   "mod": "Qinyang, Henan",
   "n": {
@@ -3356,6 +3374,23 @@
   "jn": {
    "新野郡": "Xinye Commandery",
    "义阳国": "Yiyang Kingdom"
+  }
+ },
+ "鲁阳": {
+  "mod": "Lushan, Henan",
+  "n": {
+   "鲁阳": "Luyang",
+   "鲁阳镇": "Luyang Garrison",
+   "山北": "Shanbei",
+   "鲁山": "Lushan"
+  },
+  "zn": {
+   "荆州": "Jingzhou",
+   "广州": "Guangzhou",
+   "鲁州": "Luzhou"
+  },
+  "jn": {
+   "鲁阳郡": "Luyang Commandery"
   }
  },
  "武昌": {

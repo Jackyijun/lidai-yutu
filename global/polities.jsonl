@@ -481,7 +481,7 @@
 {"id":"多罗磨","n":"多罗磨","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:多罗磨"],"colors":{"liangjin-nanbeichao":["#8ED3CE","#9FE6E1"]},"en":"Tarumanagara"}
 {"id":"天竺","n":"天竺","kind":"state","eras":["liangjin-nanbeichao","suitang"],"refs":["liangjin-nanbeichao:天竺","suitang:天竺"],"colors":{"liangjin-nanbeichao":["#C9BF83","#DFD289"],"suitang":["#C9BF83","#DFD289"]},"en":"India"}
 {"id":"奚","n":"奚","kind":"state","eras":["liangjin-nanbeichao","suitang","tangsong"],"refs":["liangjin-nanbeichao:奚","suitang:奚","tangsong:奚"],"colors":{"liangjin-nanbeichao":["#B87B8D","#D3899F"],"suitang":["#B87B8D","#D3899F"],"tangsong":["#B87B8D","#D3899F"]},"en":"Xi","kinds":{"liangjin-nanbeichao":"tribe","suitang":"tribe","tangsong":"state"}}
-{"id":"姚襄（羌）","n":"姚襄（羌）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:姚襄"],"colors":{"liangjin-nanbeichao":["#668C5E","#72A068"]},"en":"Yao Xiang (Qiang)"}
+{"id":"姚襄（羌）","n":"姚襄（羌）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:姚襄"],"colors":{"liangjin-nanbeichao":["#D89F80","#F3AF89"]},"en":"Yao Xiang (Qiang)"}
 {"id":"姜乳（上邽）","n":"姜乳（上邽）","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:姜乳"],"colors":{"liangjin-nanbeichao":["#888157","#9C935D"]},"en":"Jiang Ru (Shanggui)"}
 {"id":"婆利","n":"婆利","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:婆利"],"colors":{"liangjin-nanbeichao":["#8ED3CE","#9FE6E1"]},"en":"Poli"}
 {"id":"婆皇","n":"婆皇","kind":"state","eras":["liangjin-nanbeichao"],"refs":["liangjin-nanbeichao:婆皇"],"colors":{"liangjin-nanbeichao":["#8ED3CE","#9FE6E1"]},"en":"Pohuang"}

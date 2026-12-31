@@ -102,12 +102,14 @@ class Clock:
     def span(self, a, b):
         if self.monthly:
             return [a, b]
-        return [a * 12, b * 12 + 11]
+        e = b * 12 + 11                                      # 止年可以带小数（年 + 月/12，两晋卷的部族注记）
+        return [a * 12, int(e) if e == int(e) else e]
 
     def span_back(self, s):
         if self.monthly:
             return list(s)
-        return [s[0] // 12, (s[1] - 11) // 12]
+        e = s[1] - 11
+        return [s[0] // 12, e / 12 if e % 12 else e // 12]
 
 
 # ---------------------------------------------------------------- 几何

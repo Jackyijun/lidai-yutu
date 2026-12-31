@@ -1063,7 +1063,7 @@
   // 诸族的年代（era.toml [web] people：[起界, 起界文字, 止界, 止界文字, 「约」放最前]）
   const peopleSpan = it => {
     if (WEB.people_txt) return pick(WEB.people_txt);   // 史前卷的传说地望：不写年代，只说标在哪些节点
-    const [lo, loT, hi, hiT, always] = WEB.people || [null, null, null, null, true], ap = LZ("约 ", "c. "), f = y => TIME === "qinhan" ? yLab(y) : yTxt(y, true);
+    const [lo, loT, hi, hiT, always] = WEB.people || [null, null, null, null, true], ap = LZ("约 ", "c. "), f = y => TIME === "qinhan" ? yLab(y) : yTxt(Math.floor(y), true);   // 止年可以带小数（年 + 月/12），只写到年
     const A = loT && it.y0 <= lo ? pick(loT) : (always ? "" : ap) + f(it.y0), B = hiT && it.y1 >= hi ? pick(hiT) : f(it.y1);
     return (always ? ap : "") + A + DASH() + B;
   };
@@ -1343,6 +1343,7 @@
     const inView = (x, y) => x > -40 && x < W + 40 && y > -30 && y < H + 30;
 
     // 行军路线：本期走过的一段实线加箭头，此前走过的虚线
+    const ways = [];   // 要画的途经点：[路线, 第几点, 是否选中]，全部记号画好以后再定画不画（下面「途经点」）
     if (layerOn.route) for (const RT of ROUTES) {
       const it = RT.item;
       if (!match(RT.k)) continue;
@@ -1367,6 +1368,7 @@
         }
       }
       const all = past.concat(cur);
+      if (all.length) for (let i = 0; i <= all.length; i++) if (RT.pts[i][3] && !(WEB.way_skip || []).includes(RT.pts[i][3])) ways.push([RT, i, on]);
       if (all.length) {
         gMark.append(el("path", { d: seg(all), class: "hit", "data-k": RT.k, fill: "none", stroke: on ? "color-mix(in srgb, var(--c-route) 22%, transparent)" : "transparent", "stroke-width": 10, "stroke-linecap": "round", "pointer-events": "stroke" }));
         // 路线名标在本期最后一段（或全线最后一段）的终点旁
@@ -1444,7 +1446,7 @@
         if (p.kind === "jun" && K < 1.6) continue;
         if (p.kind === "capital" && !p.act && K < 2.4) continue;
       }
-      nShown++;
+      nShown++; p.dr = true;
       const g = el("g", { class: "marker", "data-k": p.k, style: "cursor:pointer" });
       const r = drawMarker(g, p.kind, x, y, on, { act: p.act, u: p.u, fut: p.fut, recent: p.recent, c: p.c, tw: p.tw, oc: p.oc && (on || query || K >= 2.4), lst: p.lst });   // 治所 1.05 倍起就画，外框照旧都框 2.4 倍起
       g.append(el("circle", { cx: x, cy: y, r: 11, fill: "transparent" }));
@@ -1545,8 +1547,8 @@
       const x = sx(it.xy), y = sy(it.xy);
       if (x < 10 || x > W - 10 || y < 10 || y > H - 10) continue;
       if (K < 1.3 && !isOn(keyOf("i", it.i))) continue;
-      const pt = iF(it, "old");
-      items.push({ kind: "people", it, x, y, size: 12, text: pt, on: isOn(keyOf("i", it.i)), w: isEN() ? mw(pt, 12, "b", 400, true) + pt.length * 12 * .06 : textW(pt, 12) * 1.45, h: 14, pri: 92 });
+      const pt = iF(it, "old"), first = (WEB.people_first || []).includes(it.old);   // people_first：贴着驻地写，排在治所、战役之后，关隘、郡县之前
+      items.push({ kind: "people", it, x, y, first, size: 12, text: pt, on: isOn(keyOf("i", it.i)), w: isEN() ? mw(pt, 12, "b", 400, true) + pt.length * 12 * .06 : textW(pt, 12) * 1.45, h: 14, pri: first ? 50 : 92 });
     }
     // 考古学文化圈的名称
     if (layerOn.arch) for (const A of ARCH) {
@@ -1594,6 +1596,32 @@
       items.push({ kind: "prov", x, y, size: 11, text: pt, w: isEN() ? mw(pt, 11) + pt.length * 11 * .06 : textW(pt, 11) * 1.4, h: 12, pri: 120 });
     }
 
+    // 途经点：旁边已经画出城邑、治所、都城、关隘的，或同名的战役、事件的，不另画；别的画小点（2.2 倍起）、写地名（3.4 倍起）；选中的路线不论倍数都画，放得下的写名。
+    // 近旁已有同名的山河、诸族、政权注记的只画点。只为画出弯折、没有地名的点，和 [web] way_skip 列的（不是地名、只说方位、泛指大片地方的）不画
+    {
+      const DEG = 17.45, base = s => s.replace(/\s*[（(].*$/, ""), seen = [], place = k => k !== "battle" && k !== "event";
+      const near = items.filter(q => q.kind === "site").map(q => [q.p.xy, q.text + (q.tag || ""), q.p.kind]);
+      for (const [RT, i, on] of ways.sort((a, b) => b[2] - a[2])) {   // 选中的路线先画
+        if (!on && K < 2.2) continue;
+        const a = RT.xy[i], nm = ptName(RT, i), b = base(nm), x = sx(a), y = sy(a);
+        if (!inView(x, y)) continue;
+        const gap = q => Math.hypot(q[0] - a[0], q[1] - a[1]) / DEG;
+        if (seen.some(s => s[1] === b && gap(s[0]) < .5)) continue;
+        const here = pts.filter(p => p.dr && gap(p.xy) < .1), dot = here.some(p => place(p.kind));
+        if (dot && (!on || near.some(q => place(q[2]) && gap(q[0]) < .1))) continue;   // 选中的路线，城点画了、城名还没到倍数的，补写地名
+        if (near.some(q => gap(q[0]) < .3 && q[1].includes(b))) continue;
+        seen.push([a, b]);
+        if (!here.length) {   // 同一处已有战役、事件记号的不再画点，免得盖住
+          gMark.append(el("circle", { cx: x, cy: y, r: on ? 3 : 2.4, fill: "var(--land)", stroke: "var(--c-route)", "stroke-width": 1.4, "pointer-events": "none" }));
+          obstacles.push({ x: x - 3.5, y: y - 3.5, w: 7, h: 7, mk: true, wd: true });   // wd：当期都城名、战役名、线名可以压在这种小点上
+        }
+        if (!on && K < 3.4) continue;
+        if (items.some(q => !["site", "route", "way"].includes(q.kind) && q.text && base(q.text).includes(b) && Math.hypot(q.x - x, q.y - y) < 80)) continue;
+        const s = on ? 12 : 11;
+        items.push({ kind: "way", x, y, size: s, text: nm, on, w: (isEN() ? mw(nm, s, "d", 500) : textW(nm, s)) + 2, h: s + 2, pri: on ? 26 : 65 });   // 选中的排在当期都城、战役之后
+      }
+    }
+
     items.sort((a, b) => a.pri - b.pri);
     const placed = obstacles.slice(), tagged = [];
     const siteCands = it => [[it.r + 5, 0, "start"], [-it.r - 5, 0, "end"], [0, -it.r - 6, "middle"], [0, it.r + it.h - 1, "middle"], [it.r + 4, -it.h * .7, "start"], [-it.r - 4, -it.h * .7, "end"], [it.r + 4, it.h * .8, "start"], [-it.r - 4, it.h * .8, "end"]];
@@ -1614,8 +1642,9 @@
       let cands;
       if (it.kind === "site") cands = siteCands(it);
       else if (it.kind === "state" || it.kind === "region") cands = [[0, 0, "middle"], [0, -it.size * .9, "middle"], [0, it.size * .9, "middle"], [-it.size * 1.2, 0, "middle"], [it.size * 1.2, 0, "middle"]];
-      else if (it.kind === "route") cands = [[8, 0, "start"], [-8, 0, "end"], [0, -12, "middle"], [0, 16, "middle"], [8, -14, "start"], [-8, -14, "end"], [8, 14, "start"], [-8, 14, "end"]];
+      else if (it.kind === "route" || it.kind === "way") cands = [[8, 0, "start"], [-8, 0, "end"], [0, -12, "middle"], [0, 16, "middle"], [8, -14, "start"], [-8, -14, "end"], [8, 14, "start"], [-8, 14, "end"]];
       else if (it.kind === "regsub") cands = [[0, 0, "middle"], [0, -16, "middle"], [0, 16, "middle"], [0, -30, "middle"], [0, 30, "middle"], [-48, 0, "middle"], [48, 0, "middle"], [-40, -22, "middle"], [40, -22, "middle"], [-40, 22, "middle"], [40, 22, "middle"]];
+      else if (it.first) cands = [[0, 20, "middle"], [0, -18, "middle"], [8, 18, "start"], [-8, 18, "end"], [8, -16, "start"], [-8, -16, "end"], [-12, 0, "end"], [12, 0, "start"], [0, 32, "middle"], [0, -30, "middle"]];
       else cands = [[0, 0, "middle"], [0, -14, "middle"], [0, 14, "middle"], [-30, 0, "middle"], [30, 0, "middle"]];
       let put = null;
       for (const s of it.short ? ["", it.short] : [""]) {   // 有短名的先试整个名字，各处都放不下再试短名
@@ -1624,7 +1653,7 @@
           const box = boxAt(it, it.w, dx, dy, anchor);
           if (!box) continue;
           if (it.kind === "regsub" && placed.some(q => !q.mk && overlap(box, q))) continue;   // 分区注记可压在小点上，但不压文字
-          if (it.kind !== "state" && it.kind !== "region" && it.kind !== "regsub" && placed.some(q => overlap(box, q) && !(it.cap && q.lg))) continue;
+          if (it.kind !== "state" && it.kind !== "region" && it.kind !== "regsub" && placed.some(q => overlap(box, q) && !(it.cap && q.lg) && !(q.wd && (it.cap || it.kind === "route" || it.kind === "site" && it.p.kind === "battle")))) continue;
           if ((it.kind === "state" || it.kind === "region") && placed.some(q => q.state && overlap(box, q))) continue;
           put = { dx, dy, anchor, box }; break;
         }
@@ -1665,9 +1694,11 @@
       } else if (it.kind === "arch") {
         txt({ class: "map-text lbl-geo", x: X, y: YP + 4, "text-anchor": "middle", "font-size": it.size, fill: "var(--c-arch)", "font-style": "italic", ...halo, "font-weight": it.on ? 700 : 500 }, it.text);
       } else if (it.kind === "people") {
-        txt({ class: "map-text lbl-geo", x: X, y: YP + 4, "text-anchor": "middle", "font-size": it.size, fill: "var(--ink-3)", "font-style": "italic", ...halo, "font-weight": it.on ? 700 : 400 }, it.text);
+        txt({ class: "map-text lbl-geo", x: X, y: YP + 4, "text-anchor": put.anchor, "font-size": it.size, fill: "var(--ink-3)", "font-style": "italic", ...halo, "font-weight": it.on ? 700 : 400 }, it.text);
       } else if (it.kind === "sea") {
         txt({ class: "map-text lbl-riv", x: X, y: YP + 4, "text-anchor": "middle", "font-size": it.size, "letter-spacing": it.ls.toFixed(1) + "px", fill: "var(--water)", opacity: .8 }, it.text);
+      } else if (it.kind === "way") {
+        txt({ class: "map-text lbl-site", x: X, y: YP + 4, "text-anchor": put.anchor, "font-size": it.size, fill: "color-mix(in srgb, var(--c-route) 75%, var(--ink))", ...halo, "font-weight": 500 }, it.text);
       } else if (it.kind === "route") {
         txt({ class: "map-text lbl-site", x: X, y: YP + 4, "text-anchor": put.anchor, "font-size": it.size, fill: "var(--c-route)", ...halo, "font-weight": it.on ? 700 : 600 }, it.text);
       } else if (it.kind === "prov") {
@@ -2407,7 +2438,7 @@
         : it.c === "conc" || LSTY[it.c] && it.t0 != null ? `${lnS(it.t0)}${DASH()}${it.t1 >= OPEN ? "" : lnS(it.t1)}`
         : it.c === "route" && WEB.route_when_mod ? esc(iF(it, "mod"))
         : it.c === "canal" && WEB.canal_when ? (it.y0 > 0 ? `${it.y0}` : WEB.canal_when === "bc" ? LZ(`前${-it.y0}`, `${-it.y0} BC`) : LZ("秦", "Qin"))
-        : it.c === "jun" ? (it.y0 > -9000 ? yTxt(it.y0) : LZ("京畿", "capital region")) : it.yt ? esc(iF(it, "yt")) : it.c === "people" && WEB.people_txt ? esc(pick(WEB.people_txt)) : it.c === "people" ? `${TIME === "qinhan" ? yLab(it.y0) : yTxt(it.y0)}${DASH()}${WEB.people_open && it.y1 >= WEB.people[2] ? "" : TIME === "qinhan" ? yLab(it.y1) : yTxt(it.y1)}`
+        : it.c === "jun" ? (it.y0 > -9000 ? yTxt(it.y0) : LZ("京畿", "capital region")) : it.yt ? esc(iF(it, "yt")) : it.c === "people" && WEB.people_txt ? esc(pick(WEB.people_txt)) : it.c === "people" ? `${TIME === "qinhan" ? yLab(it.y0) : yTxt(it.y0)}${DASH()}${WEB.people_open && it.y1 >= WEB.people[2] ? "" : TIME === "qinhan" ? yLab(it.y1) : yTxt(Math.floor(it.y1))}`
         : it.c === "river" && it.y0 != null && TIME === "t" ? `${tShort(it.y0)}${DASH()}${tShort(it.y1)}` : "";
       addRow(keyOf("i", it.i), iF(it, "old"), it.c === "route" && WEB.route_when_mod ? "" : iF(it, "mod"), pick(CATNAME[it.c]) + (it.c === "capital" || it.c === "conc" ? LZ("·", " · ") + uShort(it.st) : ""), it.c === "capital" || it.c === "conc" ? uVar(it.st) : K_OF[it.c], when, ll,
         it.c === "battle" ? `${iF(it, "sides")}${LZ("。", ". ")}${iF(it, "note")}` : iF(it, "note"), null, it.old);

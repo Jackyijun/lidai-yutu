@@ -95,7 +95,7 @@ def required(geo, data):
             if it.get(f): req.append(('items', (k, f), it[f]))
     for R in geo.get('routes', []):    # 路线：各点地名记在该路线条目的 p 下
         k = IK[R['it']]
-        for p in dict.fromkeys(p[3] for p in R['pts']): req.append(('items', (k, 'p', p), p))
+        for p in dict.fromkeys(p[3] for p in R['pts'] if p[3]): req.append(('items', (k, 'p', p), p))
     for s in geo['snaps']:
         y = snap_key(s)
         for f in ('era', 'era2', 't', 'd'):
@@ -151,7 +151,7 @@ def attach(geo, data, en=None):
         it['e'] = {f: (g('items', k, f) or it[f]) for f in ITEM_FIELDS if it.get(f)}
     for R in geo.get('routes', []):
         k = IK[R['it']]
-        R['pe'] = [g('items', k, 'p', p[3]) or p[3] for p in R['pts']]
+        R['pe'] = [p[3] and (g('items', k, 'p', p[3]) or p[3]) for p in R['pts']]
     for s in geo['snaps']:
         y = snap_key(s)
         s['erae'] = g('snaps', y, 'era') or s.get('era', '')

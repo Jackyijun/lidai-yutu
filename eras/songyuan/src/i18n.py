@@ -65,7 +65,7 @@ def required(geo, data):
         for g in R["groups"]: req.append(("items", (k, "g", g["n"]), g["n"]))
     for R in geo.get("routes", []):
         k = item_key(data["items"][R["it"]])
-        for p in dict.fromkeys(p[3] for p in R["pts"]): req.append(("items", (k, "p", p), p))
+        for p in dict.fromkeys(p[3] for p in R["pts"] if p[3]): req.append(("items", (k, "p", p), p))
     for s in geo["snaps"]:
         y = str(s["y"])
         for f in ("era", "t", "d"):
@@ -121,7 +121,7 @@ def attach(geo, data, en=None):
         for gr in R["groups"]: gr["ne"] = g("items", k, "g", gr["n"]) or gr["n"]
     for R in geo.get("routes", []):
         k = item_key(data["items"][R["it"]])
-        R["pe"] = [g("items", k, "p", p[3]) or p[3] for p in R["pts"]]
+        R["pe"] = [p[3] and (g("items", k, "p", p[3]) or p[3]) for p in R["pts"]]
     for s in geo["snaps"]:
         y = str(s["y"])
         s["erae"] = g("snaps", y, "era") or s.get("era", "")

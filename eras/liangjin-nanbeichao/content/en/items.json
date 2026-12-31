@@ -2719,6 +2719,42 @@
    "白鹿原": "Bailuyuan"
   }
  },
+ "route:苻健西入关中": {
+  "old": "Fu Jian marches west into Guanzhong",
+  "mod": "350",
+  "note": "After Fu Hong's death Fu Jian (苻健) took over his followers. In the 8th month he set out west from Fangtou, built a pontoon bridge at Mengjin and crossed the Yellow River; his younger brother Fu Xiong went ahead through Tong Pass, while his nephew Fu Jing took a separate road through Zhi Pass into Hedong. Fu Jian advanced all the way to Chang'an, and Du Hong, who held Guanzhong, fled; in the 11th month Fu Jian entered the city, and the next year he founded the Former Qin.",
+  "p": {
+   "枋头": "Fangtou",
+   "盟津": "Mengjin",
+   "潼关": "Tong Pass",
+   "长安": "Chang'an"
+  }
+ },
+ "route:姚襄转战": {
+  "old": "Yao Xiang's campaigns",
+  "mod": "352–357",
+  "note": "After Yao Yizhong's death Yao Xiang led sixty thousand households south from Shetou, was defeated, went over to Jin and camped at Qiao; with Xie Shang he attacked Xuchang without success, then moved to Liyang. In 353 Yin Hao came to distrust him; Yao Xiang defeated Yin Hao at Shansang, crossed the Huai and held Xuyi, where his following grew to seventy thousand. In 355 he went back north and held Xuchang; in 356 he besieged Luoyang, was defeated by Huan Wen and fled to Pingyang. In 357 he tried to take Guanzhong and was defeated and killed at Sanyuan, and his younger brother Yao Chang led his people over to the Former Qin.",
+  "p": {
+   "滠头": "Shetou",
+   "元城": "Yuancheng",
+   "碻磝": "Qiao'ao",
+   "荥阳": "Xingyang",
+   "谯": "Qiao",
+   "许昌": "Xuchang",
+   "芍陂": "Quebei",
+   "历阳": "Liyang",
+   "蠡台": "Litai",
+   "山桑": "Shansang",
+   "盱眙": "Xuyi",
+   "外黄": "Waihuang",
+   "洛阳": "Luoyang",
+   "平阳": "Pingyang",
+   "北屈": "Beiqu",
+   "杏城": "Xingcheng",
+   "黄落": "Huangluo",
+   "三原": "Sanyuan"
+  }
+ },
  "route:桓温收复洛阳": {
   "old": "Huan Wen recovers Luoyang",
   "mod": "356",
@@ -2939,6 +2975,21 @@
   "old": "Di",
   "mod": "around Qin'an, Gansu (Lüeyang)",
   "note": "The Di of the Lüeyang and Tianshui area, from whom came the Yang of Chouchi, the Fu of the Former Qin, the Lü of the Later Liang and the Li of Cheng Han (the Ba Di)."
+ },
+ "people:羌": {
+  "old": "Qiang",
+  "mod": "around Longxi, Gansu (Chiting in Nan'an)",
+  "note": "The Qiang of Chiting in Nan'an, led by the Yao clan. In 312 Yao Yizhong led his people east to Yumei, and in 333 Shi Hu moved them again, to the lands east of the passes. Of Yao Yizhong's sons, Yao Xiang fought his way across the Central Plain and Yao Chang founded the Later Qin."
+ },
+ "people:氐（蒲洪）": {
+  "old": "Di (Pu Hong)",
+  "mod": "southwest of Xun County, Henan (Fangtou)",
+  "note": "In 333 Shi Hu moved more than a hundred thousand households, commoners of Qin and Yong provinces as well as Di and Qiang, to the lands east of the passes and made Pu Hong, a Di chief from Lüeyang, Area Commander of the Refugees, stationed at Fangtou; in 338 he had fifty thousand troops under him. In the intercalary 2nd month of 350 he changed his surname to Fu and styled himself King of the Three Qin, and in the 3rd month he was poisoned; his son Fu Jian (苻健) led the people back west and founded the Former Qin the next year."
+ },
+ "people:羌（姚弋仲）": {
+  "old": "Qiang (Yao Yizhong)",
+  "mod": "east of Zaoqiang, Hebei (Shetou)",
+  "note": "In 333 Shi Hu made Yao Yizhong, a Qiang chief from Nan'an, Grand Area Commander of the Western Qiang and had him move with his tens of thousands of followers to Shetou, on the banks of the Qing River in Hebei. After his death in 352 his son Yao Xiang led the people south; another son, Yao Chang, later founded the Later Qin."
  },
  "people:卢水胡": {
   "old": "Lushui Hu",
