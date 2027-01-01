@@ -127,7 +127,12 @@
  "capital:豫章": {
   "old": "Yuzhang",
   "mod": "Nanchang, Jiangxi",
-  "note": "In the 12th month of 616 Lin Shihong proclaimed himself emperor at Yuzhang, naming his state Chu, with the reign title Taiping."
+  "note": "In the 12th month of 616 Lin Shihong proclaimed himself emperor at Yuzhang, naming his state Chu, with the era name Taiping; in the 12th month of the next year the city was taken by Xiao Xian's general Su Hu'er."
+ },
+ "capital:余干": {
+  "old": "Yugan",
+  "mod": "Yugan, Jiangxi",
+  "note": "In the 12th month of 617 Xiao Xian took Yuzhang and Lin Shihong fell back to Yugan (per the Zizhi tongjian); his biographies in the two Books of Tang say he held Qianzhou."
  },
  "capital:历阳": {
   "old": "Liyang",
@@ -137,7 +142,7 @@
  "capital:海陵": {
   "old": "Hailing",
   "mod": "Taizhou, Jiangsu",
-  "note": "Li Zitong held Hailing and styled himself Prince of Chu; in the 9th month of 619 he went south and took Jiangdu."
+  "note": "In 616 Li Zitong seized Hailing and styled himself Prince of Chu; in the 9th month of 619 he went west and took Jiangdu."
  },
  "capital:余杭": {
   "old": "Yuhang",

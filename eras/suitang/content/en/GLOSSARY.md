@@ -8,7 +8,7 @@
 2. **通俗写法，全图统一**：采用英文读者最常见的写法（Samarkand、Bukhara、Kashgar、Khotan、Goguryeo），不用学术转写。
 3. **地名用当时当地的名称**：中国及汉字文化圈的地名用汉语拼音转写中文古名；汉字圈以外的地名用当地当时名称的通行英文写法，而不是把中文译音再转回拼音（碎叶 → Suyab，怛逻斯 → Talas，曲女城 → Kanyakubja，飞鸟 → Asuka）。
 4. **今地 / 今名**用今天的通行英文名和行政区（Xi'an, Shaanxi；Gongju, South Chungcheong, South Korea）；方位写成 “northwest of Changwu”，“一带” 写成 “around …”。行政区划变了中英文一起改（越南 2025 年 7 月并省：广南并入岘港、广平并入广治、平定并入嘉莱、永福并入富寿）。
-5. **地图注记不加中文里没有的消歧义**：同音的不同地名照写（弋阳郡、义阳郡都作 Yiyang Commandery；奚、霫的地图短名都作 Xi），靠位置和悬停里的汉字区分；政权全称可括注（霫 Xi (Bai Xi)）。
+5. **地图注记不加中文里没有的消歧义**：同音的不同地名照写（弋阳郡、义阳郡都作 Yiyang Commandery；奚、霫的地图短名都作 Xi），靠位置和悬停里的汉字区分；政权全称可括注（霫 Xi (Bai Xi)）。正文里同形易混的名字括注汉字（岚州 Lanzhou (岚州)、登州 Dengzhou (登州)、淮州 Huaizhou (淮州)、李景 Li Jing (李景)）。
 6. 英文界面里，地图注记只显示英文；悬停说明、索引、对照表、年表在英文名后附注汉字原名。
 7. 拼音撇号一律用直撇 '（Chang'an、Xi'an、Wu'an）；引号也用直双引号。
 8. 美式拼写（labor、honor、center、armor、traveled），与宋元图一致。
@@ -83,7 +83,7 @@
 - 吐蕃：Songtsen Gampo、Gar Tongtsen（禄东赞）、Pugyal（悉补野）、Yarlung、Rasa（逻些）；象雄 Zhangzhung、苏毗 Sumpa。
 - 西域与葱岭以西：焉耆 Karasahr、龟兹 Kucha、于阗 Khotan、疏勒 Kashgar、康国 Samarkand、安国 Bukhara、石国 Chach、史国 Kesh、拔汗那 Ferghana、吐火罗 Tokharistan、缚喝 Balkh、帆延 Bamiyan、迦毕试 Kapisa、木鹿 Merv、疾陵城 Zaranj；隋代汉文的旧译名同指一地的，英文不另拟（钹汗国 Ferghana、呼似密 Khwarazm、薄知 Balkh）；漕国 Cao (Kapisa)、罽宾 Jibin（分别括注 Kapisa、Kashmir）、西鞬城 Akhsikath、喝盘陀 Kabandha、来威国 Laiwei (Kesh)、契骨 Qigu 与结骨 Jiegu（括注 Kyrgyz）。
 - 670—755 年的政权与人名：后突厥 Second Turkic Qaghanate（短名 Second Turks），阿史那骨咄禄 Ashina Qutlugh、默啜 Qapaghan、毗伽可汗 Bilge Qaghan、阙特勤 Kül Tegin、暾欲谷 Tonyukuk；突骑施 Türgesh，乌质勒 Üch Elig、娑葛 Saqal、苏禄 Suluk；葛逻禄 Karluks；拔悉密 Basmyl；黠戛斯 Kyrgyz（坚昆 Jiankun）；回纥、回鹘 Uyghurs（670—743 年正文作 Huihe (Uyghurs)；670 年以前作铁勒一部时作 Huihe），汗国 Uyghur Qaghanate，骨力裴罗 Guli Peiluo、骨咄禄毗伽阙可汗 Qutlugh Bilge Kül Qaghan、怀仁可汗 Huairen Qaghan；于都斤山、乌德鞬山 Ötüken。渤海 Balhae（震国 Jin），人名用新罗马字（大祚荣 Dae Joyeong、大武艺 Dae Muye、大钦茂 Dae Heummu），府州用拼音（显州 Xianzhou）；渤海郡王 Commandery Prince of Bohai。南诏 Nanzhao，六诏的诏作 zhao（蒙舍诏 Mengshe zhao），皮罗阁 Piluoge、阁罗凤 Geluofeng；两爨 the two Cuan。日本 Japan（705 年起），人名、地名用平文式：Fujiwara-kyō、Heijō-kyō、Awata no Mahito、Abe no Nakamaro、Kibi no Makibi。大食 Arab Caliphate，屈底波 Qutayba ibn Muslim，信度 Sindh。小勃律 Little Balur，大勃律 Great Balur，归仁军 Guiren Jun。
-- 政权名见 `units.json`：地图上用短名（s），说明里用全称（n）。隋末群雄写作 “国号 (人名)”：Xia (Dou Jiande)、Zheng (Wang Shichong)。
+- 政权名见 `units.json`：地图上用短名（s），说明里用全称（n）。隋末群雄写作 “国号 (人名)”：Xia (Dou Jiande)、Zheng (Wang Shichong)。没有国号的写 “人名 (据地)”：Luo Yi (Youzhou)、Zhou Faming (Yong'an)；隋旧郡县 Remaining Sui commanderies and counties；几家合用一色的写 “统称 (某人 and others)”：海岱诸豪 Strongmen of Shandong (Wang Bo and others)、李密旧部 Li Mi's former generals (Yuan Baozang and others)；首领姓名失传的 建安人（拥众自保） People of Jian'an (armed self-defense)。人名：綦公顺 Qi Gongshun、臧君相 Zang Junxiang、殷恭邃 Yin Gongsui、宁长真 Ning Changzhen、高昙晟 Gao Tansheng、唐弼 Tang Bi、贺拔行威 Heba Xingwei；稽胡 Jihu；汉东四郡 the four commanderies of Handong。
 
 ## 五、年代
 

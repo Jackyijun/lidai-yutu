@@ -3127,6 +3127,7 @@
 {"id":"饶州","kind":"place","zh":"番","en":"Po"}
 {"id":"饶州","kind":"place","zh":"鄱阳","en":"Poyang"}
 {"id":"饶州","kind":"place","zh":"饶州","en":"Raozhou"}
+{"id":"余干","kind":"place","zh":"余干","en":"Yugan"}
 {"id":"下蔡","kind":"place","zh":"下蔡","en":"Xiacai"}
 {"id":"卢","kind":"place","zh":"卢","en":"Lu"}
 {"id":"南皮","kind":"place","zh":"南皮","en":"Nanpi"}
@@ -4809,10 +4810,13 @@
 {"id":"后突厥","kind":"polity","zh":"后突厥","en":"Second Turkic Qaghanate"}
 {"id":"吴（李子通）","kind":"polity","zh":"吴（李子通）","en":"Wu (Li Zitong)"}
 {"id":"吴（汪华）","kind":"polity","zh":"吴（汪华）","en":"Wu (Wang Hua)"}
+{"id":"周法明（永安）","kind":"polity","zh":"周法明（永安）","en":"Zhou Faming (Yong'an)"}
 {"id":"唐","kind":"polity","zh":"唐","en":"Tang"}
+{"id":"唐弼（汧源）","kind":"polity","zh":"唐弼（汧源）","en":"Tang Bi (Qianyuan)"}
 {"id":"回鹘","kind":"polity","zh":"回鹘","en":"Uyghur Qaghanate"}
 {"id":"夏（窦建德）","kind":"polity","zh":"夏（窦建德）","en":"Xia (Dou Jiande)"}
 {"id":"大食","kind":"polity","zh":"大食","en":"Arab Caliphate"}
+{"id":"宁长真（宁越）","kind":"polity","zh":"宁长真（宁越）","en":"Ning Changzhen (Ningyue)"}
 {"id":"安东都护府","kind":"polity","zh":"安东都护府","en":"Andong Protectorate"}
 {"id":"安北都护府","kind":"polity","zh":"安北都护府","en":"Anbei Protectorate"}
 {"id":"安西","kind":"polity","zh":"安西都护府","en":"Anxi Protectorate"}
@@ -4825,14 +4829,21 @@
 {"id":"山南西道","kind":"polity","zh":"山南西道","en":"Shannan West Circuit"}
 {"id":"岭南","kind":"polity","zh":"岭南","en":"Lingnan"}
 {"id":"平卢","kind":"polity","zh":"平卢","en":"Pinglu"}
+{"id":"建安人（拥众自保）","kind":"polity","zh":"建安人（拥众自保）","en":"People of Jian'an (armed self-defense)"}
+{"id":"张善安（豫章）","kind":"polity","zh":"张善安（豫章）","en":"Zhang Shan'an (Yuzhang)"}
 {"id":"日本","kind":"polity","zh":"日本","en":"Japan"}
 {"id":"昆陵都护府","kind":"polity","zh":"昆陵都护府","en":"Kunling Protectorate"}
 {"id":"朔方","kind":"polity","zh":"朔方","en":"Shuofang"}
+{"id":"李密旧部（元宝藏等）","kind":"polity","zh":"李密旧部（元宝藏等）","en":"Li Mi's former generals (Yuan Baozang and others)"}
 {"id":"杜伏威（江淮）","kind":"polity","zh":"杜伏威（江淮）","en":"Du Fuwei (Jianghuai)"}
+{"id":"杨士林（山南）","kind":"polity","zh":"杨士林（山南）","en":"Yang Shilin (Shannan)"}
 {"id":"梁（梁师都）","kind":"polity","zh":"梁（梁师都）","en":"Liang (Liang Shidu)"}
 {"id":"梁（沈法兴）","kind":"polity","zh":"梁（沈法兴）","en":"Liang (Shen Faxing)"}
 {"id":"梁（萧铣）","kind":"polity","zh":"梁（萧铣）","en":"Liang (Xiao Xian)"}
+{"id":"梅知岩（宣城）","kind":"polity","zh":"梅知岩（宣城）","en":"Mei Zhiyan (Xuancheng)"}
+{"id":"楚（朱粲）","kind":"polity","zh":"楚（朱粲）","en":"Chu (Zhu Can)"}
 {"id":"楚（林士弘）","kind":"polity","zh":"楚（林士弘）","en":"Chu (Lin Shihong)"}
+{"id":"殷恭邃（同安）","kind":"polity","zh":"殷恭邃（同安）","en":"Yin Gongsui (Tong'an)"}
 {"id":"水真腊","kind":"polity","zh":"水真腊","en":"Water Chenla"}
 {"id":"永乐（郭子和）","kind":"polity","zh":"永乐（郭子和）","en":"Yongle (Guo Zihe)"}
 {"id":"汉东（刘黑闼）","kind":"polity","zh":"汉东（刘黑闼）","en":"Handong (Liu Heita)"}
@@ -4843,24 +4854,32 @@
 {"id":"河北道","kind":"polity","zh":"河北道","en":"Hebei Circuit"}
 {"id":"河南道","kind":"polity","zh":"河南道","en":"Henan Circuit"}
 {"id":"河西","kind":"polity","zh":"河西","en":"Hexi"}
+{"id":"海岱诸豪（王薄等）","kind":"polity","zh":"海岱诸豪（王薄等）","en":"Strongmen of Shandong (Wang Bo and others)"}
 {"id":"淮南","kind":"polity","zh":"淮南","en":"Huainan"}
 {"id":"渤海","kind":"polity","zh":"渤海","en":"Balhae"}
 {"id":"濛池都护府","kind":"polity","zh":"濛池都护府","en":"Mengchi Protectorate"}
 {"id":"熊津都督府","kind":"polity","zh":"熊津都督府","en":"Ungjin Area Command"}
 {"id":"燕（高开道）","kind":"polity","zh":"燕（高开道）","en":"Yan (Gao Kaidao)"}
 {"id":"秦（薛举）","kind":"polity","zh":"秦（薛举）","en":"Qin (Xue Ju)"}
+{"id":"稽胡","kind":"polity","zh":"稽胡","en":"Jihu"}
 {"id":"突厥叛部（泥熟匐）","kind":"polity","zh":"突厥叛部（泥熟匐）","en":"Turkic rebels (Nishufu)"}
 {"id":"突骑施","kind":"polity","zh":"突骑施","en":"Türgesh"}
+{"id":"綦公顺（北海）","kind":"polity","zh":"綦公顺（北海）","en":"Qi Gongshun (Beihai)"}
 {"id":"罗艺（幽州）","kind":"polity","zh":"罗艺（幽州）","en":"Luo Yi (Youzhou)"}
+{"id":"臧君相（海州）","kind":"polity","zh":"臧君相（海州）","en":"Zang Junxiang (Haizhou)"}
+{"id":"苗海潮（永嘉）","kind":"polity","zh":"苗海潮（永嘉）","en":"Miao Haichao (Yongjia)"}
 {"id":"范阳","kind":"polity","zh":"范阳","en":"Fanyang"}
 {"id":"葛逻禄","kind":"polity","zh":"葛逻禄","en":"Karluks"}
 {"id":"薛延陀","kind":"polity","zh":"薛延陀","en":"Xueyantuo"}
 {"id":"西突厥","kind":"polity","zh":"西突厥","en":"Western Turkic Qaghanate"}
 {"id":"许（宇文化及）","kind":"polity","zh":"许（宇文化及）","en":"Xu (Yuwen Huaji)"}
+{"id":"贺拔行威（瓜州）","kind":"polity","zh":"贺拔行威（瓜州）","en":"Heba Xingwei (Guazhou)"}
+{"id":"邓文进（番禺）","kind":"polity","zh":"邓文进（番禺）","en":"Deng Wenjin (Panyu)"}
 {"id":"郑（王世充）","kind":"polity","zh":"郑（王世充）","en":"Zheng (Wang Shichong)"}
 {"id":"都畿","kind":"polity","zh":"都畿","en":"Eastern Capital District"}
 {"id":"陇右","kind":"polity","zh":"陇右","en":"Longyou"}
-{"id":"隋旧郡县","kind":"polity","zh":"隋旧郡县","en":"Former Sui commanderies and counties"}
+{"id":"隋旧郡县","kind":"polity","zh":"隋旧郡县","en":"Remaining Sui commanderies and counties"}
+{"id":"高昙晟（怀戎）","kind":"polity","zh":"高昙晟（怀戎）","en":"Gao Tansheng (Huairong)"}
 {"id":"魏（李密）","kind":"polity","zh":"魏（李密）","en":"Wei (Li Mi)"}
 {"id":"鲁（徐圆朗）","kind":"polity","zh":"鲁（徐圆朗）","en":"Lu (Xu Yuanlang)"}
 {"id":"黑水靺鞨","kind":"polity","zh":"黑水靺鞨","en":"Heishui Mohe"}

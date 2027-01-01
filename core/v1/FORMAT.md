@@ -98,7 +98,7 @@ v1 里所有时间都是**月序号** `t = 年 × 12 + (月 − 1)`。
 | `key` | 卷内的键 |
 | `gid` | 全局 ID（`global/polities.jsonl`） |
 | `n` | 名称 |
-| `kind` | `state` 政权、`zhen` 二级单位（藩镇、方镇、路、派系……）、`tribe` 部族、`culture` 考古学文化（史前卷、夏商西周卷的夏时期；页面上与部族一样画虚线边、不描粗边，填色照常浓淡，顶栏计不计看 `[web] count_soft`，`[web.kind_txt]` 要写 `culture`）、`trad` 文献所载（夏商西周卷的夏：照部族淡画，`count_soft` 写了才计）、`waste` 弃地（汉末卷）、`misc` 其他（隋唐卷的隋余） |
+| `kind` | `state` 政权、`zhen` 二级单位（藩镇、方镇、路、派系……）、`tribe` 部族、`culture` 考古学文化（史前卷、夏商西周卷的夏时期；页面上与部族一样画虚线边、不描粗边，填色照常浓淡，顶栏计不计看 `[web] count_soft`，`[web.kind_txt]` 要写 `culture`）、`trad` 文献所载（夏商西周卷的夏：照部族淡画，`count_soft` 写了才计）、`waste` 弃地（汉末卷）、`misc` 其他（隋唐卷的突厥叛部） |
 | `color` | `[浅色, 深色]`；`global/palette.toml` 列了的政权按它改 |
 | `note` `mod` | 说明、族姓等 |
 | `en` | 英文：`n` `s` `note` `mod` |

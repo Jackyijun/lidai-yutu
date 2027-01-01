@@ -641,10 +641,13 @@
 {"id":"后突厥","n":"后突厥","kind":"state","eras":["suitang"],"refs":["suitang:后突厥"],"colors":{"suitang":["#A3A587","#B8BB95"]},"en":"Second Turkic Qaghanate"}
 {"id":"吴（李子通）","n":"吴（李子通）","kind":"state","eras":["suitang"],"refs":["suitang:吴李"],"colors":{"suitang":["#A28D54","#B89F58"]},"en":"Wu (Li Zitong)"}
 {"id":"吴（汪华）","n":"吴（汪华）","kind":"state","eras":["suitang"],"refs":["suitang:汪华"],"colors":{"suitang":["#81A0D1","#8DB3EE"]},"en":"Wu (Wang Hua)"}
+{"id":"周法明（永安）","n":"周法明（永安）","kind":"state","eras":["suitang"],"refs":["suitang:周法明"],"colors":{"suitang":["#81868F","#8E98AB"]},"en":"Zhou Faming (Yong'an)"}
 {"id":"唐","n":"唐","kind":"state","eras":["suitang","tangsong"],"refs":["suitang:唐","tangsong:唐"],"colors":{"suitang":["#C5A579","#DEB67F"],"tangsong":["#C5A579","#DEB67F"]},"en":"Tang"}
+{"id":"唐弼（汧源）","n":"唐弼（汧源）","kind":"state","eras":["suitang"],"refs":["suitang:唐弼"],"colors":{"suitang":["#81868F","#8E98AB"]},"en":"Tang Bi (Qianyuan)"}
 {"id":"回鹘","n":"回鹘","kind":"state","eras":["suitang","tangsong"],"refs":["suitang:回鹘","tangsong:回鹘"],"colors":{"suitang":["#94B68C","#A1CC98"],"tangsong":["#94B68C","#A1CC98"]},"en":"Uyghur Qaghanate"}
 {"id":"夏（窦建德）","n":"夏（窦建德）","kind":"state","eras":["suitang"],"refs":["suitang:夏"],"colors":{"suitang":["#8CB4D1","#95C8ED"]},"en":"Xia (Dou Jiande)"}
 {"id":"大食","n":"大食","kind":"state","eras":["suitang"],"refs":["suitang:大食"],"colors":{"suitang":["#89975E","#9AAB65"]},"en":"Arab Caliphate"}
+{"id":"宁长真（宁越）","n":"宁长真（宁越）","kind":"state","eras":["suitang"],"refs":["suitang:宁长真"],"colors":{"suitang":["#81868F","#8E98AB"]},"en":"Ning Changzhen (Ningyue)"}
 {"id":"安东都护府","n":"安东都护府","kind":"zhen","eras":["suitang"],"refs":["suitang:安东"],"colors":{"suitang":["#A28D54","#B89F58"]},"en":"Andong Protectorate"}
 {"id":"安北都护府","n":"安北都护府","kind":"zhen","eras":["suitang"],"refs":["suitang:安北"],"colors":{"suitang":["#98A66D","#A9BA74"]},"en":"Anbei Protectorate"}
 {"id":"安西","n":"安西都护府","kind":"zhen","eras":["suitang","tangsong"],"refs":["suitang:安西","tangsong:安西"],"colors":{"suitang":["#8CC5B3","#93DCC5"],"tangsong":["#8CC5B3","#93DCC5"]},"en":"Anxi Protectorate","names":["安西","安西都护府"]}
@@ -656,14 +659,21 @@
 {"id":"山南西道","n":"山南西道","kind":"zhen","eras":["suitang","tangsong"],"refs":["suitang:山南西道","tangsong:山南西道"],"colors":{"suitang":["#ACC093","#BCD59C"],"tangsong":["#ACC093","#BCD59C"]},"en":"Shannan West Circuit"}
 {"id":"岭南","n":"岭南","kind":"zhen","eras":["suitang","tangsong"],"refs":["suitang:岭南","tangsong:岭南"],"colors":{"suitang":["#A87BA0","#C089B7"],"tangsong":["#A87BA0","#C089B7"]},"en":"Lingnan"}
 {"id":"平卢","n":"平卢","kind":"zhen","eras":["suitang","tangsong"],"refs":["suitang:平卢","tangsong:平卢"],"colors":{"suitang":["#909059","#A4A35F"],"tangsong":["#909059","#A4A35F"]},"en":"Pinglu"}
+{"id":"建安人（拥众自保）","n":"建安人（拥众自保）","kind":"state","eras":["suitang"],"refs":["suitang:建安人"],"colors":{"suitang":["#81868F","#8E98AB"]},"en":"People of Jian'an (armed self-defense)"}
+{"id":"张善安（豫章）","n":"张善安（豫章）","kind":"state","eras":["suitang"],"refs":["suitang:张善安"],"colors":{"suitang":["#81868F","#8E98AB"]},"en":"Zhang Shan'an (Yuzhang)"}
 {"id":"日本","n":"日本","kind":"zhen","eras":["suitang","tangsong","songyuan","yuanming","qing","minguo-xinzhongguo","minguo-xinzhongguo"],"refs":["suitang:日本","tangsong:日本","songyuan:日本","yuanming:日本","qing:日本","minguo-xinzhongguo:日本","minguo-xinzhongguo:日本本土"],"colors":{"suitang":["#6D5886","#81679F"],"tangsong":["#6D5886","#81679F"],"songyuan":["#6D5886","#81679F"],"yuanming":["#6D5886","#81679F"],"qing":["#6D5886","#81679F"],"minguo-xinzhongguo":["#6D5886","#81679F"]},"en":"Japan","kinds":{"suitang":"state","tangsong":"state","songyuan":"state","yuanming":"state","qing":"state","minguo-xinzhongguo":"zhen"}}
 {"id":"昆陵都护府","n":"昆陵都护府","kind":"zhen","eras":["suitang"],"refs":["suitang:昆陵"],"colors":{"suitang":["#DB9D88","#F7AC93"]},"en":"Kunling Protectorate"}
 {"id":"朔方","n":"朔方","kind":"zhen","eras":["suitang","tangsong"],"refs":["suitang:朔方","tangsong:朔方"],"colors":{"suitang":["#9F7849","#B7884E"],"tangsong":["#9F7849","#B7884E"]},"en":"Shuofang"}
+{"id":"李密旧部（元宝藏等）","n":"李密旧部（元宝藏等）","kind":"state","eras":["suitang"],"refs":["suitang:李密旧部"],"colors":{"suitang":["#81868F","#8E98AB"]},"en":"Li Mi's former generals (Yuan Baozang and others)"}
 {"id":"杜伏威（江淮）","n":"杜伏威（江淮）","kind":"state","eras":["suitang"],"refs":["suitang:杜伏威"],"colors":{"suitang":["#8FB2AC","#9EC7C0"]},"en":"Du Fuwei (Jianghuai)"}
+{"id":"杨士林（山南）","n":"杨士林（山南）","kind":"state","eras":["suitang"],"refs":["suitang:杨士林"],"colors":{"suitang":["#81868F","#8E98AB"]},"en":"Yang Shilin (Shannan)"}
 {"id":"梁（梁师都）","n":"梁（梁师都）","kind":"state","eras":["suitang"],"refs":["suitang:梁师都"],"colors":{"suitang":["#ACC5B0","#B8DBBE"]},"en":"Liang (Liang Shidu)"}
 {"id":"梁（沈法兴）","n":"梁（沈法兴）","kind":"state","eras":["suitang"],"refs":["suitang:沈梁"],"colors":{"suitang":["#B1C69E","#C1DBA8"]},"en":"Liang (Shen Faxing)"}
 {"id":"梁（萧铣）","n":"梁（萧铣）","kind":"state","eras":["suitang"],"refs":["suitang:萧梁"],"colors":{"suitang":["#A7B67C","#B9CB84"]},"en":"Liang (Xiao Xian)"}
+{"id":"梅知岩（宣城）","n":"梅知岩（宣城）","kind":"state","eras":["suitang"],"refs":["suitang:梅知岩"],"colors":{"suitang":["#81868F","#8E98AB"]},"en":"Mei Zhiyan (Xuancheng)"}
+{"id":"楚（朱粲）","n":"楚（朱粲）","kind":"state","eras":["suitang"],"refs":["suitang:朱粲"],"colors":{"suitang":["#777BB0","#878CCC"]},"en":"Chu (Zhu Can)"}
 {"id":"楚（林士弘）","n":"楚（林士弘）","kind":"state","eras":["suitang"],"refs":["suitang:楚"],"colors":{"suitang":["#BAA4CB","#D0B4E6"]},"en":"Chu (Lin Shihong)"}
+{"id":"殷恭邃（同安）","n":"殷恭邃（同安）","kind":"state","eras":["suitang"],"refs":["suitang:殷恭邃"],"colors":{"suitang":["#81868F","#8E98AB"]},"en":"Yin Gongsui (Tong'an)"}
 {"id":"水真腊","n":"水真腊","kind":"state","eras":["suitang","tangsong"],"refs":["suitang:水真腊","tangsong:水真腊"],"colors":{"suitang":["#5B84AE","#6497CA"],"tangsong":["#5B84AE","#6497CA"]},"en":"Water Chenla"}
 {"id":"永乐（郭子和）","n":"永乐（郭子和）","kind":"state","eras":["suitang"],"refs":["suitang:郭子和"],"colors":{"suitang":["#DEB39C","#FAC3A6"]},"en":"Yongle (Guo Zihe)"}
 {"id":"汉东（刘黑闼）","n":"汉东（刘黑闼）","kind":"state","eras":["suitang"],"refs":["suitang:汉东"],"colors":{"suitang":["#A2B6CF","#B3C8E1"]},"en":"Handong (Liu Heita)"}
@@ -674,24 +684,32 @@
 {"id":"河北道","n":"河北道","kind":"zhen","eras":["suitang","tangsong"],"refs":["suitang:河北道","tangsong:河北道"],"colors":{"suitang":["#76976B","#83AC75"],"tangsong":["#76976B","#83AC75"]},"en":"Hebei Circuit"}
 {"id":"河南道","n":"河南道","kind":"zhen","eras":["suitang","tangsong"],"refs":["suitang:河南道","tangsong:河南道"],"colors":{"suitang":["#C6BF93","#DCD39A"],"tangsong":["#C6BF93","#DCD39A"]},"en":"Henan Circuit"}
 {"id":"河西","n":"河西","kind":"zhen","eras":["suitang","tangsong"],"refs":["suitang:河西","tangsong:河西"],"colors":{"suitang":["#5198A7","#53ADC0"],"tangsong":["#5198A7","#53ADC0"]},"en":"Hexi"}
+{"id":"海岱诸豪（王薄等）","n":"海岱诸豪（王薄等）","kind":"state","eras":["suitang"],"refs":["suitang:海岱诸豪"],"colors":{"suitang":["#81868F","#8E98AB"]},"en":"Strongmen of Shandong (Wang Bo and others)"}
 {"id":"淮南","n":"淮南","kind":"zhen","eras":["suitang","tangsong"],"refs":["suitang:淮南","tangsong:淮南"],"colors":{"suitang":["#C68B9C","#E199AF"],"tangsong":["#C68B9C","#E199AF"]},"en":"Huainan"}
 {"id":"渤海","n":"渤海","kind":"state","eras":["suitang","tangsong"],"refs":["suitang:渤海","tangsong:渤海"],"colors":{"suitang":["#90AFE1","#9DC2FF"],"tangsong":["#90AFE1","#9DC2FF"]},"en":"Balhae"}
 {"id":"濛池都护府","n":"濛池都护府","kind":"zhen","eras":["suitang"],"refs":["suitang:濛池"],"colors":{"suitang":["#9D8E65","#B3A06B"]},"en":"Mengchi Protectorate"}
 {"id":"熊津都督府","n":"熊津都督府","kind":"zhen","eras":["suitang"],"refs":["suitang:熊津"],"colors":{"suitang":["#9C8D74","#B49E7B"]},"en":"Ungjin Area Command"}
 {"id":"燕（高开道）","n":"燕（高开道）","kind":"state","eras":["suitang"],"refs":["suitang:燕"],"colors":{"suitang":["#BEA0D4","#D4B0EF"]},"en":"Yan (Gao Kaidao)"}
 {"id":"秦（薛举）","n":"秦（薛举）","kind":"state","eras":["suitang"],"refs":["suitang:秦"],"colors":{"suitang":["#C0A5B6","#DAB4CC"]},"en":"Qin (Xue Ju)"}
+{"id":"稽胡","n":"稽胡","kind":"tribe","eras":["suitang"],"refs":["suitang:稽胡"],"colors":{"suitang":["#81868F","#8E98AB"]},"en":"Jihu"}
 {"id":"突厥叛部（泥熟匐）","n":"突厥叛部（泥熟匐）","kind":"misc","eras":["suitang"],"refs":["suitang:突厥叛部"],"colors":{"suitang":["#C7B8CA","#DFC8E3"]},"en":"Turkic rebels (Nishufu)"}
 {"id":"突骑施","n":"突骑施","kind":"state","eras":["suitang","tangsong"],"refs":["suitang:突骑施","tangsong:突骑施"],"colors":{"suitang":["#B091BF","#C7A0D9"],"tangsong":["#B091BF","#C7A0D9"]},"en":"Türgesh"}
+{"id":"綦公顺（北海）","n":"綦公顺（北海）","kind":"state","eras":["suitang"],"refs":["suitang:綦公顺"],"colors":{"suitang":["#81868F","#8E98AB"]},"en":"Qi Gongshun (Beihai)"}
 {"id":"罗艺（幽州）","n":"罗艺（幽州）","kind":"state","eras":["suitang"],"refs":["suitang:罗艺"],"colors":{"suitang":["#5CAEB2","#5DC4C9"]},"en":"Luo Yi (Youzhou)"}
+{"id":"臧君相（海州）","n":"臧君相（海州）","kind":"state","eras":["suitang"],"refs":["suitang:臧君相"],"colors":{"suitang":["#81868F","#8E98AB"]},"en":"Zang Junxiang (Haizhou)"}
+{"id":"苗海潮（永嘉）","n":"苗海潮（永嘉）","kind":"state","eras":["suitang"],"refs":["suitang:苗海潮"],"colors":{"suitang":["#81868F","#8E98AB"]},"en":"Miao Haichao (Yongjia)"}
 {"id":"范阳","n":"范阳","kind":"zhen","eras":["suitang","tangsong"],"refs":["suitang:范阳","tangsong:范阳"],"colors":{"suitang":["#BCB8E2","#CFCAFC"],"tangsong":["#BCB8E2","#CFCAFC"]},"en":"Fanyang"}
 {"id":"葛逻禄","n":"葛逻禄","kind":"state","eras":["suitang","tangsong","songyuan"],"refs":["suitang:葛逻禄","tangsong:葛逻禄","songyuan:葛逻禄"],"colors":{"suitang":["#4C9EA2","#4CB3B8"],"tangsong":["#4C9EA2","#4CB3B8"],"songyuan":["#4C9EA2","#4CB3B8"]},"en":"Karluks"}
 {"id":"薛延陀","n":"薛延陀","kind":"state","eras":["suitang"],"refs":["suitang:薛延陀"],"colors":{"suitang":["#3B8F93","#39A4A9"]},"en":"Xueyantuo"}
 {"id":"西突厥","n":"西突厥","kind":"state","eras":["suitang"],"refs":["suitang:西突厥"],"colors":{"suitang":["#E6A9C5","#FFB9D9"]},"en":"Western Turkic Qaghanate"}
 {"id":"许（宇文化及）","n":"许（宇文化及）","kind":"state","eras":["suitang"],"refs":["suitang:许"],"colors":{"suitang":["#C58AA5","#DF98B9"]},"en":"Xu (Yuwen Huaji)"}
+{"id":"贺拔行威（瓜州）","n":"贺拔行威（瓜州）","kind":"state","eras":["suitang"],"refs":["suitang:贺拔行威"],"colors":{"suitang":["#81868F","#8E98AB"]},"en":"Heba Xingwei (Guazhou)"}
+{"id":"邓文进（番禺）","n":"邓文进（番禺）","kind":"state","eras":["suitang"],"refs":["suitang:邓文进"],"colors":{"suitang":["#81868F","#8E98AB"]},"en":"Deng Wenjin (Panyu)"}
 {"id":"郑（王世充）","n":"郑（王世充）","kind":"state","eras":["suitang"],"refs":["suitang:郑"],"colors":{"suitang":["#DB99A2","#F7A7B3"]},"en":"Zheng (Wang Shichong)"}
 {"id":"都畿","n":"都畿","kind":"zhen","eras":["suitang","tangsong"],"refs":["suitang:都畿","tangsong:都畿"],"colors":{"suitang":["#81CAE1","#86E0FC"],"tangsong":["#81CAE1","#86E0FC"]},"en":"Eastern Capital District"}
 {"id":"陇右","n":"陇右","kind":"zhen","eras":["suitang","tangsong"],"refs":["suitang:陇右","tangsong:陇右"],"colors":{"suitang":["#96BCDF","#A0D0FC"],"tangsong":["#96BCDF","#A0D0FC"]},"en":"Longyou"}
-{"id":"隋旧郡县","n":"隋旧郡县","kind":"misc","eras":["suitang"],"refs":["suitang:隋余"],"colors":{"suitang":["#AAA3A0","#C6B3AB"]},"en":"Former Sui commanderies and counties"}
+{"id":"隋旧郡县","n":"隋旧郡县","kind":"state","eras":["suitang"],"refs":["suitang:隋余"],"colors":{"suitang":["#AAA3A0","#C6B3AB"]},"en":"Remaining Sui commanderies and counties"}
+{"id":"高昙晟（怀戎）","n":"高昙晟（怀戎）","kind":"state","eras":["suitang"],"refs":["suitang:高昙晟"],"colors":{"suitang":["#81868F","#8E98AB"]},"en":"Gao Tansheng (Huairong)"}
 {"id":"魏（李密）","n":"魏（李密）","kind":"state","eras":["suitang"],"refs":["suitang:魏"],"colors":{"suitang":["#429082","#43A594"]},"en":"Wei (Li Mi)"}
 {"id":"鲁（徐圆朗）","n":"鲁（徐圆朗）","kind":"state","eras":["suitang"],"refs":["suitang:鲁"],"colors":{"suitang":["#B7C68B","#C9DB93"]},"en":"Lu (Xu Yuanlang)"}
 {"id":"黑水靺鞨","n":"黑水靺鞨","kind":"tribe","eras":["suitang","tangsong"],"refs":["suitang:黑水靺鞨","tangsong:黑水靺鞨"],"colors":{"suitang":["#AD825C","#C69262"],"tangsong":["#AD825C","#C69262"]},"en":"Heishui Mohe"}
