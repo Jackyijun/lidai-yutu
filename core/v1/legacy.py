@@ -590,11 +590,11 @@ def to_v1(slug, G, D, inline=None):
                     p["t1"] = s["a"][1] * mon - 1
             if s.get("global") is False:         # 不进全局地点表（秦汉卷借战国卷的点画秦郡界）
                 p["global"] = False
-            if "v" in s:                         # 从这一年起才在页面上显示（州未置、城未建以前不画；秦汉、汉末、隋唐、唐宋、宋元、元明、清卷；秦汉卷记月序号）
+            if "v" in s:                         # 从这一年起才在页面上显示（州未置、城未建以前不画；秦汉、汉末、隋唐、唐宋、宋元、元明、清、民国卷；秦汉、民国两卷记月序号）
                 p["v0"] = s["v"] * mon
             if "nm" in s:
                 p["names"] = [[clock.since(t), nm] for t, nm in s["nm"]]
-            for k in ("zn", "znm", "jn", "jnm", "note"):       # 所治的州、郡国及其沿革（沿革一项 [起年, 名]，两晋卷不注在图上的另带第三项 1）
+            for k in ("zn", "znm", "jn", "jnm", "note"):       # 所治的州、郡国（民国卷是县）及其沿革（沿革一项 [起年, 名]，两晋、民国两卷不注在图上的另带第三项 1）
                 if k in s:
                     p[k] = [[clock.since(x[0]), *x[1:]] for x in s[k]] if k in ("znm", "jnm") else s[k]
             en = {k2: s[k] for k, k2 in (("ne", "n"), ("nme", "names"), ("mode", "mod"), ("notee", "note"),

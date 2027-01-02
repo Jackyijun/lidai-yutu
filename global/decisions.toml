@@ -84,6 +84,10 @@ split = [
   #   同一座城、两边的点相差两公里，分开记的：疾陵城与扎兰季
   "liangjin-nanbeichao:盱眙", "liangjin-nanbeichao:青州", "hanmosanguo:长社", "qinhan:长社", "hanmosanguo:白马", "qinhan:白马", "qing:武城",
   "hanmosanguo:北地郡", "qinhan:北地郡", "hanmosanguo:玄菟郡", "qinhan:玄菟郡", "qinhan:贵山", "qinhan:i:贵山城", "liangjin-nanbeichao:疾陵城", "suitang:疾陵城",
+  # 民国卷改写当时的名字以后，会按名字把别的两组连成一处，照原来分组（并回见下 merge）：盘县的点在今城（红果），与普安州旧城（双凤）相距 20 公里；
+  # 黑河 1933 年起是瑷珲县治，与瑷珲城是两座城，相距 28 公里；
+  # 奉节、惠民与夔州、棣州两组取点差二到四公里，并进去要照那两组的城址挪点，照旧分记（2027-01）
+  "minguo-xinzhongguo:盘县", "qing:盘县", "minguo-xinzhongguo:黑河", "qing:黑河", "minguo-xinzhongguo:奉节", "minguo-xinzhongguo:惠民",
 ]
 merge = [
   ["hanmosanguo:定莋", "qinhan:定莋", "liangjin-nanbeichao:定莋"],
@@ -130,6 +134,7 @@ merge = [
   ["qinhan:贵山", "qinhan:i:贵山城"],
   ["liangjin-nanbeichao:疾陵城", "suitang:疾陵城"],
   ["liangjin-nanbeichao:永州", "minguo-xinzhongguo:零陵"],   # 两晋卷写「泉陵」以后不再按名字并进来
+  ["minguo-xinzhongguo:盘县", "qing:盘县"], ["minguo-xinzhongguo:黑河", "qing:黑河"],   # 民国卷改写当时的名字以后不再按名字并进来
 ]
 
 [places.keep]
@@ -479,6 +484,185 @@ merge = [
 "suitang:火寻" = "火寻"   # 自动取名为「呼似密」
 "suitang:罽宾" = "罽宾"   # 自动取名为「漕国」
 "suitang:飞鸟" = "飞鸟"   # 自动取名为「大和」
+# 民国卷改写当时的名字以后自动取名会变的（多半只差一个「县」字），钉回原 ID（2027-01）
+"minguo-xinzhongguo:伊兹米特" = "伊兹米特"   # 与「尼科米底亚」连成一处，留这一个
+"minguo-xinzhongguo:巴楚" = "巴楚"
+"minguo-xinzhongguo:惠远" = "惠远"
+"minguo-xinzhongguo:于田" = "于田"
+"minguo-xinzhongguo:塔城" = "塔城"
+"minguo-xinzhongguo:乌苏" = "乌苏"
+"minguo-xinzhongguo:绥来" = "绥来"
+"minguo-xinzhongguo:奇台" = "奇台"
+"minguo-xinzhongguo:i:畹町桥" = "畹町"
+"minguo-xinzhongguo:石渠" = "石渠"
+"minguo-xinzhongguo:芒市" = "芒市"
+"minguo-xinzhongguo:龙陵" = "龙陵"
+"minguo-xinzhongguo:高台" = "高台"
+"minguo-xinzhongguo:稻城" = "稻城"
+"minguo-xinzhongguo:思茅" = "思茅"
+"minguo-xinzhongguo:山丹" = "山丹"
+"minguo-xinzhongguo:道孚" = "道孚"
+"minguo-xinzhongguo:湟源" = "湟源"
+"minguo-xinzhongguo:门源" = "门源"
+"minguo-xinzhongguo:丹巴" = "丹巴"
+"minguo-xinzhongguo:同仁" = "同仁"
+"minguo-xinzhongguo:冕宁" = "冕宁"
+"minguo-xinzhongguo:禄劝" = "禄劝"
+"minguo-xinzhongguo:天全" = "天全"
+"minguo-xinzhongguo:古浪" = "古浪"
+"minguo-xinzhongguo:理县" = "理县"
+"minguo-xinzhongguo:蒙自" = "蒙自"
+"minguo-xinzhongguo:宣威" = "宣威"
+"minguo-xinzhongguo:自贡" = "自贡"
+"minguo-xinzhongguo:内江" = "内江"
+"minguo-xinzhongguo:苍溪" = "苍溪"
+"minguo-xinzhongguo:黔西" = "黔西"
+"minguo-xinzhongguo:宁羌" = "宁羌"
+"minguo-xinzhongguo:营山" = "营山"
+"minguo-xinzhongguo:百色" = "百色"
+"minguo-xinzhongguo:綦江" = "綦江"
+"minguo-xinzhongguo:桐梓" = "桐梓"
+"minguo-xinzhongguo:东兰" = "东兰"
+"minguo-xinzhongguo:独山" = "独山"
+"minguo-xinzhongguo:西峰" = "西峰"
+"minguo-xinzhongguo:宣汉" = "宣汉"
+"minguo-xinzhongguo:炉山" = "炉山"
+"minguo-xinzhongguo:河池" = "河池"
+"minguo-xinzhongguo:五原" = "五原"
+"minguo-xinzhongguo:印江" = "印江"
+"minguo-xinzhongguo:照金" = "照金"
+"minguo-xinzhongguo:黔江" = "黔江"
+"minguo-xinzhongguo:靖边" = "靖边"
+"minguo-xinzhongguo:三原" = "三原"
+"minguo-xinzhongguo:甘泉" = "甘泉"
+"minguo-xinzhongguo:洛川" = "洛川"
+"minguo-xinzhongguo:渭南" = "渭南"
+"minguo-xinzhongguo:通道" = "通道"
+"minguo-xinzhongguo:东胜" = "东胜"
+"minguo-xinzhongguo:鹤峰" = "鹤峰"
+"minguo-xinzhongguo:包头" = "包头"
+"minguo-xinzhongguo:清涧" = "清涧"
+"minguo-xinzhongguo:桑植" = "桑植"
+"minguo-xinzhongguo:巴东" = "巴东（湖北巴东）"
+"minguo-xinzhongguo:大庸" = "大庸"
+"minguo-xinzhongguo:神木" = "神木"
+"minguo-xinzhongguo:兴安" = "兴安"
+"minguo-xinzhongguo:河曲" = "河曲"
+"minguo-xinzhongguo:灌阳" = "灌阳"
+"minguo-xinzhongguo:曲沃" = "曲沃（山西曲沃）"
+"minguo-xinzhongguo:岢岚" = "岢岚"
+"minguo-xinzhongguo:枣阳" = "枣阳"
+"minguo-xinzhongguo:湘潭" = "湘潭"
+"minguo-xinzhongguo:宜章" = "宜章"
+"minguo-xinzhongguo:清远" = "清远"
+"minguo-xinzhongguo:五台" = "五台"
+"minguo-xinzhongguo:茶陵" = "茶陵"
+"minguo-xinzhongguo:平江" = "平江"
+"minguo-xinzhongguo:浏阳" = "浏阳"
+"minguo-xinzhongguo:汝城" = "汝城"
+"minguo-xinzhongguo:东莞" = "东莞"
+"minguo-xinzhongguo:新乡" = "新乡"
+"minguo-xinzhongguo:漯河" = "漯河"
+"minguo-xinzhongguo:确山" = "确山"
+"minguo-xinzhongguo:宁冈" = "宁冈"
+"minguo-xinzhongguo:平山" = "平山"
+"minguo-xinzhongguo:阜平" = "阜平"
+"minguo-xinzhongguo:永新" = "永新"
+"minguo-xinzhongguo:咸宁" = "咸宁"
+"minguo-xinzhongguo:铜鼓" = "铜鼓"
+"minguo-xinzhongguo:赞皇" = "赞皇"
+"minguo-xinzhongguo:黄安" = "黄安"
+"minguo-xinzhongguo:周口" = "周口"
+"minguo-xinzhongguo:涞源" = "涞源"
+"minguo-xinzhongguo:张北" = "张北"
+"minguo-xinzhongguo:万安" = "万安"
+"minguo-xinzhongguo:兰封" = "兰封"
+"minguo-xinzhongguo:信丰" = "信丰"
+"minguo-xinzhongguo:大冶" = "大冶"
+"minguo-xinzhongguo:麻城" = "麻城"
+"minguo-xinzhongguo:海丰" = "海丰"
+"minguo-xinzhongguo:兴国" = "兴国"
+"minguo-xinzhongguo:南宫" = "南宫"
+"minguo-xinzhongguo:雩都" = "雩都"
+"minguo-xinzhongguo:商城" = "商城"
+"minguo-xinzhongguo:陆丰" = "陆丰"
+"minguo-xinzhongguo:固始" = "固始"
+"minguo-xinzhongguo:衡水" = "衡水"
+"minguo-xinzhongguo:德安" = "德安"
+"minguo-xinzhongguo:会昌" = "会昌"
+"minguo-xinzhongguo:湖口" = "湖口"
+"minguo-xinzhongguo:宛平" = "宛平"
+"minguo-xinzhongguo:广昌" = "广昌"
+"minguo-xinzhongguo:霍山" = "霍山"
+"minguo-xinzhongguo:石城" = "石城"
+"minguo-xinzhongguo:永城" = "永城"
+"minguo-xinzhongguo:南丰" = "南丰"
+"minguo-xinzhongguo:宁化" = "宁化"
+"minguo-xinzhongguo:连城" = "连城"
+"minguo-xinzhongguo:寿县" = "寿春"
+"minguo-xinzhongguo:黎川" = "黎川"
+"minguo-xinzhongguo:贵溪" = "贵溪"
+"minguo-xinzhongguo:永安" = "永安"
+"minguo-xinzhongguo:蚌埠" = "蚌埠"
+"minguo-xinzhongguo:弋阳" = "弋阳"
+"minguo-xinzhongguo:定远" = "定远"
+"minguo-xinzhongguo:莱芜" = "莱芜"
+"minguo-xinzhongguo:围场" = "围场"
+"minguo-xinzhongguo:博山" = "博山"
+"minguo-xinzhongguo:无为" = "无为"
+"minguo-xinzhongguo:蒙阴" = "蒙阴"
+"minguo-xinzhongguo:林西" = "林西"
+"minguo-xinzhongguo:屯溪" = "屯溪"
+"minguo-xinzhongguo:广饶" = "广饶"
+"minguo-xinzhongguo:沂水" = "沂水"
+"minguo-xinzhongguo:沭阳" = "沭阳"
+"minguo-xinzhongguo:龙泉" = "龙泉"
+"minguo-xinzhongguo:昌黎" = "昌黎"
+"minguo-xinzhongguo:句容" = "句容"
+"minguo-xinzhongguo:溧阳" = "溧阳"
+"minguo-xinzhongguo:宁德" = "宁德"
+"minguo-xinzhongguo:日照" = "日照"
+"minguo-xinzhongguo:海拉尔" = "海拉尔"
+"minguo-xinzhongguo:阜宁" = "阜宁"
+"minguo-xinzhongguo:马祖" = "马祖"
+"minguo-xinzhongguo:盐城" = "盐城"
+"minguo-xinzhongguo:福鼎" = "福鼎"
+"minguo-xinzhongguo:江阴" = "江阴"
+"minguo-xinzhongguo:无锡" = "无锡"
+"minguo-xinzhongguo:东台" = "东台"
+"minguo-xinzhongguo:海安" = "海安"
+"minguo-xinzhongguo:如皋" = "如皋"
+"minguo-xinzhongguo:莱阳" = "莱阳"
+"minguo-xinzhongguo:旅顺" = "旅顺"
+"minguo-xinzhongguo:开鲁" = "开鲁"
+"minguo-xinzhongguo:奉化" = "奉化"
+"minguo-xinzhongguo:花莲" = "花莲"
+"minguo-xinzhongguo:阜新" = "阜新"
+"minguo-xinzhongguo:洮南" = "洮南"
+"minguo-xinzhongguo:新民" = "新民"
+"minguo-xinzhongguo:白城" = "白城"
+"minguo-xinzhongguo:庄河" = "庄河"
+"minguo-xinzhongguo:本溪" = "本溪"
+"minguo-xinzhongguo:四平" = "四平"
+"minguo-xinzhongguo:通化" = "通化"
+"minguo-xinzhongguo:磐石" = "磐石"
+"minguo-xinzhongguo:呼玛" = "呼玛"
+"minguo-xinzhongguo:桦甸" = "桦甸"
+"minguo-xinzhongguo:绥化" = "绥化"
+"minguo-xinzhongguo:抚松" = "抚松"
+"minguo-xinzhongguo:长白" = "长白"
+"minguo-xinzhongguo:敦化" = "敦化"
+"minguo-xinzhongguo:安东·朝鲜" = "安东（韩国安东）"
+"qing:大通·黑" = "大通（黑龙江通河三站镇）"
+"minguo-xinzhongguo:延吉" = "延吉"
+"minguo-xinzhongguo:密山" = "密山"
+"minguo-xinzhongguo:富锦" = "富锦"
+"minguo-xinzhongguo:同江" = "同江"
+"minguo-xinzhongguo:抚远" = "抚远"
+"minguo-xinzhongguo:黑河" = "黑河"
+"minguo-xinzhongguo:大通" = "大通"
+"minguo-xinzhongguo:安东" = "安东"
+"minguo-xinzhongguo:比什凯克" = "伏龙芝"
 
 [places.alias]
 # 两个已发布的组被新加的卷连成一处时只能留一个 ID，丢掉的 ID 记在这里（旧 ID = 现在那一组里任一条），
@@ -528,6 +712,25 @@ merge = [
 "秭归" = "hanmosanguo:秭归"                                       # 2026-12 谭图审核改正第二批：先秦、秦汉、汉末各卷秭归改到旧县城归州镇，与「归州」同城，并入
 "定襄郡" = "hanmosanguo:定襄郡"                                     # 同上：战国卷善无改到右卫镇，与汉末卷定襄郡（治善无）同城，并为一组
 "鄚" = "zhanguo:i:鄚"                                              # 2026-12 谭图审核改正第二批：战国卷鄚改到鄚州镇，与民国卷任丘一起并入「莫州」
+# 民国卷改写当时的名字以后（2027-01），这些点首项与清卷同名，和前代的同一座城连成一处
+"尼科米底亚" = "minguo-xinzhongguo:伊兹米特"   # 并入「伊兹米特」
+"克尔曼沙阿" = "minguo-xinzhongguo:克尔曼沙阿"   # 并入「克尔曼沙赫」
+"乌代浦尔" = "minguo-xinzhongguo:乌代浦尔"   # 并入「乌代布尔」
+"同古" = "minguo-xinzhongguo:同古"   # 并入「东吁」
+"亚罗士打" = "minguo-xinzhongguo:亚罗士打"   # 并入「吉打」
+"巨港" = "minguo-xinzhongguo:巨港"   # 并入「旧港」
+"荣市" = "minguo-xinzhongguo:荣市"   # 并入「驩州」
+"宜山" = "minguo-xinzhongguo:宜山"   # 并入「宜州」
+"芽庄" = "minguo-xinzhongguo:芽庄"   # 并入「古笪罗」
+"恩施" = "minguo-xinzhongguo:恩施"   # 并入「施州」
+"宜川" = "minguo-xinzhongguo:宜川"   # 并入「丹州」
+"万宁" = "minguo-xinzhongguo:万宁"   # 并入「万安州」
+"吉县" = "minguo-xinzhongguo:吉县"   # 并入「慈州」
+"阳江" = "minguo-xinzhongguo:阳江"   # 并入「恩州（广东阳江）」
+"涅尔琴斯克" = "minguo-xinzhongguo:涅尔琴斯克"   # 并入「尼布楚」
+"宿县" = "minguo-xinzhongguo:宿县"   # 并入「宿州」
+"和乐" = "minguo-xinzhongguo:和乐"   # 并入「苏禄」
+"海州（辽宁海城）" = "minguo-xinzhongguo:海城"   # 并入「海城」
 
 
 # ================================================================ 地点：人工定组

@@ -38,7 +38,7 @@ python run.py --web     # 不重算，只由各卷的 source.json、engine.json 
 
 本目录的 `run.py` 是第 1 段：由 `content/` 的史料与 `geodata/` 的底图写出 **`source.json`**（节点归属、文字、条目与底图，不含疆域与配色，入库），单仓由它转成 v1 数据。疆域由统一疆域引擎（单仓 `core/engine/`）按各节点的归属推算，结果存在本目录的 `engine.json`（入库）；颜色由单仓 `global/palette.toml` 定；页面由单仓 `core/web/` 生成。
 
-本卷读三卷的东西：宋元卷、元明卷的归属点（`eras/songyuan/content/seeds.txt`、`eras/yuanming/content/seeds.txt` 与 `names.txt`）和元明卷的 `source.json`（1644 年节点），民国卷的归属点（`eras/minguo-xinzhongguo/content/seeds/`）、租界与铁路（`content/items/`）和 `source.json`（1910 年 8 月节点）。所以这几卷要先构建过；单仓重建宋元卷、元明卷或民国卷时（如 `python run.py minguo-xinzhongguo`），本卷第 1 段与疆域也跟着重算。
+本卷读三卷的东西：宋元卷、元明卷的归属点（`eras/songyuan/content/seeds.txt`、`eras/yuanming/content/seeds.txt` 与 `names.txt`）和元明卷的 `source.json`（1644 年节点），民国卷的归属点（`eras/minguo-xinzhongguo/content/seeds/`，1910 年的名称在 `content/names.tsv`）、租界与铁路（`content/items/`）和 `source.json`（1910 年 8 月节点）。所以这几卷要先构建过；单仓重建宋元卷、元明卷或民国卷时（如 `python run.py minguo-xinzhongguo`），本卷第 1 段与疆域也跟着重算。
 
 | 命令（本目录） | 作用 |
 |---|---|

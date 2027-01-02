@@ -62,6 +62,7 @@ def load_desc(nodes):
 
 # ---------------------------------------------------------------- 归属点
 def load_seeds():
+    """归属点：seeds/*.txt 写坐标、今地、类型、可达倍数；画在图上的点叫什么、县治、哪年起画，写在 names.tsv"""
     seeds = []
     for f in sorted((CONTENT / "seeds").glob("*.txt")):
         for ln, raw in enumerate(open(f, encoding="utf8"), 1):
@@ -73,26 +74,72 @@ def load_seeds():
             try: lo, la = float(t[1]), float(t[2])
             except ValueError: err(f"{where} 经纬度不是数字"); continue
             if not (-180 <= lo <= 360 and -60 <= la <= 85): err(f"{where} 经纬度超出范围")
-            typ, names, reach = "z", None, 1.0
+            typ, reach = "z", 1.0
             for x in t[4:]:
                 if x in ("c", "r", "z"): typ = x
-                elif x.startswith("N="):
-                    names = []
-                    for part in x[2:].split(","):
-                        if ":" not in part: err(f"{where} 名称沿革应写成 年.月:名"); continue
-                        y, n = part.split(":", 1)
-                        try: names.append([T(y), n])
-                        except ValueError as e: err(f"{where} {e}")
                 elif x.startswith("R="):
                     try: reach = float(x[2:])
                     except ValueError: err(f"{where} R= 应为数字")
-                else: err(f"{where} 无法识别的字段：{x}（今地里不能有空格）")
-            seeds.append(dict(id=t[0], n=t[0].split("·")[0], lon=lo, lat=la, mod=t[3], t=typ, names=names, R=reach, file=f.name))
+                else: err(f"{where} 无法识别的字段：{x}（今地里不能有空格；名称沿革写在 content/names.tsv）")
+            seeds.append(dict(id=t[0], n=t[0].split("·")[0], lon=lo, lat=la, mod=t[3], t=typ, names=None, R=reach, file=f.name))
     ids = {}
     for s in seeds:
         if s["id"] in ids: err(f"归属点 ID 重复：{s['id']}（{ids[s['id']]} 与 {s['file']}）")
         ids[s["id"]] = s["file"]
+    load_names(seeds)
     return seeds
+
+T0 = 1910 * 12                          # 沿革头一项从 1910 年起（首节点 1910 年 8 月，FIRST_T）
+FIRST_T = 1910 * 12 + 7
+NAME_RE = re.compile(r"~?[\u4e00-\u9fff]+(?:[-—·][\u4e00-\u9fff]+)*(?:（[\u4e00-\u9fff]+）)?")
+def name_chain(v, where, seat=False):
+    """「甲>年.月>乙」→ [[月序, 名], …]；县治一栏的「—」是那时不是县治（记成空），「~某县」图上不注、只进提示框（第三项记 1）"""
+    p = v.split(">"); out = []
+    if len(p) % 2 == 0: err(f"{where} 要写成「甲>年.月>乙」：{v}"); return out
+    for d, n in zip([None] + p[1::2], p[0::2]):
+        if not n.strip("~"): err(f"{where} 有一项没有写名字：{v!r}"); return out
+        try: t = T0 if d is None else T(d)
+        except ValueError as e: err(f"{where} {e}"); return out
+        if d is not None and not FIRST_T < t < 1955 * 12: err(f"{where} 年月要在 1910.9—1954.12：{d}")
+        if out and t <= out[-1][0]: err(f"{where} 年月要递增：{v}")
+        if not (NAME_RE.fullmatch(n) or seat and n == "—") or n[0] == "~" and not seat: err(f"{where} 名字写得不对：{n!r}")
+        e = [t, "" if n == "—" else n.lstrip("~")] + ([1] if n[0] == "~" else [])
+        if out and e[1:] == out[-1][1:]: err(f"{where} 前后两项相同：{v}")
+        out.append(e)
+    return out
+
+def load_names(seeds):
+    """names.tsv：点、名称沿革、县治、起显、依据。画在图上的点一处一行"""
+    by = {s["id"]: s for s in seeds}; seen = set()
+    for ln, raw in enumerate(open(CONTENT / "names.tsv", encoding="utf8"), 1):
+        line = raw.rstrip("\n")
+        if not line.strip() or line.startswith("#"): continue
+        c = line.split("\t"); where = f"names.tsv:{ln}"
+        if c[0] == "点": continue
+        if len(c) != 5: err(f"{where} 应有 5 栏（制表符分隔）：点、名称沿革、县治、起显、依据"); continue
+        i, names, jn, v, why = (x.strip() for x in c)
+        s = by.get(i)
+        if s is None or s["t"] == "r": err(f"{where} 没有这个画在图上的点：{i}"); continue
+        if i in seen: err(f"{where} {i} 写了两行"); continue
+        seen.add(i)
+        if not why: err(f"{where} {i} 没有写依据")
+        L = name_chain(names, f"{where} {i} 名称沿革")
+        if not L: continue
+        if len(L) > 1 or L[0][1] != s["n"]: s["names"] = L
+        if jn:
+            J = name_chain(jn, f"{where} {i} 县治", seat=True)
+            if J and not any(x[1] for x in J): err(f"{where} {i} 始终不是县治的，「县治」一栏空着")
+            elif J:
+                s["jnm"] = J
+                span = {}
+                for a, b in zip(J, J[1:] + [[1955 * 12]]): span[a[1]] = span.get(a[1], 0) + (b[0] - a[0] if a[1] else 0)
+                s["jn"] = max(span, key=lambda k: span[k])            # 本名取用得最久的县名
+        if v:
+            try: s["v"] = T(v)
+            except ValueError as e: err(f"{where} {i} 起显 {e}"); continue
+            if not FIRST_T < s["v"] <= 1955 * 12: err(f"{where} {i} 起显要在 1910.9—1955.1（1955.1 是本卷始终不画）：{v}")
+    lost = [s["id"] for s in seeds if s["t"] != "r" and s["id"] not in seen]
+    if lost: err("names.tsv 少了这些点：" + "、".join(lost))
 
 # ---------------------------------------------------------------- 单位与说明
 def _import(path):

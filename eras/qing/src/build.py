@@ -181,20 +181,23 @@ def km(a, b):
 
 
 def read_mg():
-    """民国卷的点：ID 经度 纬度 今地 [类型] [N=年.月:名,…] [R=]；只取 1910 年的名称（名称沿革的首项，民国卷从 1910 年写起）"""
+    """民国卷的点：ID 经度 纬度 今地 [类型] [R=]；1910 年的名称取它 content/names.tsv「名称沿革」的头一项（那一卷从 1910 年写起），
+    那时还没有城镇、不画的（写了「起显」）另记 late"""
+    nm = {}
+    for line in open(C.MINGUO / "content" / "names.tsv", encoding="utf8"):
+        c = line.rstrip("\n").split("\t")
+        if line.startswith("#") or not line.strip() or c[0] == "点": continue
+        if len(c) != 5: raise SystemExit(f"民国卷 content/names.tsv 这一行不是 5 栏：{line.strip()}")
+        nm[c[0].strip()] = (c[1].split(">")[0].strip(), bool(c[3].strip()))
     out = []
     for f in sorted((C.MINGUO / "content" / "seeds").glob("*.txt")):
         for line in open(f, encoding="utf8"):
             t = line.split()
             if not t or t[0].startswith("#"): continue
-            typ, n1910 = "z", t[0].split("·")[0]
-            for x in t[4:]:
-                if x in ("c", "r", "z"): typ = x
-                elif x.startswith("N="):
-                    y, n1910 = x[2:].split(",")[0].split(":", 1)
-                    if y.split(".")[0] != "1910":
-                        raise SystemExit(f"民国卷 {f.name} {t[0]}：名称沿革不是从 1910 年写起的，本卷取不到 1910 年的名称")
-            out.append(dict(id=t[0], lon=float(t[1]), lat=float(t[2]), mod=t[3], t=typ, n1910=n1910))
+            typ = next((x for x in t[4:] if x in ("c", "r", "z")), "z")
+            if typ != "r" and t[0] not in nm: raise SystemExit(f"民国卷 content/names.tsv 没有这个点，本卷取不到 1910 年的名称：{t[0]}")
+            n, late = nm.get(t[0], (t[0].split("·")[0], False))
+            out.append(dict(id=t[0], lon=float(t[1]), lat=float(t[2]), mod=t[3], t=typ, n1910=n, late=late))
     return out
 
 
@@ -276,7 +279,8 @@ for m in MG:
             raise SystemExit(f"content/late.txt：{m['id']} 的 N= 相邻两项名称相同")
     if m["id"] in L_VIS and not J1 < L_VIS[m["id"]] <= 1911:
         raise SystemExit(f"content/late.txt：{m['id']} 的显示年 v{L_VIS[m['id']]} 应在 {J1} 年以后（当时没有城镇、或 1911 年以后才设的写 v1911，本卷不显示）")
-    LATE.append(dict(id=L_REN.get(m["id"], m["id"]), n=nm[0][1] if nm else m["n1910"], lon=m["lon"], lat=m["lat"], mod=m["mod"], t=m["t"],
+    # 名称取民国卷 1910 年的；本卷始终不画的（v1911）用点的 ID
+    LATE.append(dict(id=L_REN.get(m["id"], m["id"]), n=nm[0][1] if nm else m["id"].split("·")[0] if L_VIS.get(m["id"]) == 1911 else m["n1910"], lon=m["lon"], lat=m["lat"], mod=m["mod"], t=m["t"],
                      names=nm if nm and len(nm) > 1 else None, R=1.0, a=[J1, None], mg=m["id"],
                      **({"v": L_VIS[m["id"]]} if m["id"] in L_VIS else {})))
 KEEP = set(CONT.values())
@@ -302,6 +306,27 @@ _never = [s["id"] for s in EARLY if (s.get("a") or [None, None])[1] is not None 
 if _never:
     raise SystemExit("这几个点的加入年（^）、显示年（V=）或改名年份不早于退出年，图上画不出来（要接着用的，在 content/late.txt 写「+ 点 ~年」）：" + "、".join(_never))
 SEEDS = EARLY + LATE
+# 1910 年 8 月两卷共用的节点：同一座城两卷写的名字相同（只许括注不同），画不画也相同
+def _n1910(x):
+    n = x["n"]
+    for y, v in x.get("names") or []:
+        if y <= 1910: n = v
+    return n
+_old, _new = {x["id"]: x for x in EARLY}, {x["mg"]: x for x in LATE}
+_bare = lambda n: re.sub("（.*?）", "", n)
+_at = {}
+for x in SEEDS:
+    if x["t"] != "r" and (x.get("v") or 0) <= 1910 and ((x.get("a") or [0, None])[1] or 9999) > 1910: _at.setdefault(_n1910(x), []).append(x)
+_diff = []
+for m in MG:
+    if m["t"] == "r": continue
+    x = _old[CONT[m["id"]]] if m["id"] in CONT else _new[m["id"]]
+    shown = x["t"] != "r" and (x.get("v") or 0) <= 1910
+    if not shown and not m["late"] and any(km((m["lon"], m["lat"]), (y["lon"], y["lat"])) < 40 for y in _at.get(m["n1910"], [])): continue      # 民国卷的点偏在后来的新城上，本卷同名的城另有一点（剑州、盘州厅）
+    if shown == m["late"]: _diff.append(f"{m['id']}（{'本卷画、民国卷不画' if shown else '民国卷画、本卷不画'}）")
+    elif shown and _bare(_n1910(x)) != _bare(m["n1910"]): _diff.append(f"{m['id']}（本卷 {_n1910(x)}、民国卷 {m['n1910']}）")
+if _diff:
+    raise SystemExit("1910 年 8 月和民国卷 content/names.tsv 写得不一样：" + "、".join(_diff))
 C.BUILD.mkdir(parents=True, exist_ok=True)                       # 1842 年起新加入的点：本卷 ID → 民国卷 ID（src/i18n.py 据此取民国卷的英文）
 (C.BUILD / "late_ids.json").write_text(json.dumps({s["id"]: s["mg"] for s in LATE}, ensure_ascii=False, indent=0), encoding="utf8")
 _gone = sum(1 for s in EARLY if s["id"] not in KEEP and s["id"] not in L_KEEP and s["a"][1] < J1)

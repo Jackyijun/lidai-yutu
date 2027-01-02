@@ -278,7 +278,7 @@ GEO = dict(land=LAND_OUT, prov=PROV, border=BORDER, rivers=RIV_OUT, lakes=LAKES,
            snaps=OUTSN, routes=ROUTES, seas=SEAS, ext=[LON0, LON1, LAT0, LAT1], extpoly=EXTPOLY,
            base=list(C.BASE_EXTENT), proj=list(C.PROJ), first=FIRST)
 UOUT = [dict(k=u["k"], n=u["n"], kind=u["kind"], note=u.get("note", "")) for u in UNITS]
-SOUT = [dict(id=s["id"], n=s["n"], mod=s["mod"], lon=s["lon"], lat=s["lat"], t=s["t"], **({"nm": s["names"]} if s["names"] else {})) for s in SEEDS]
+SOUT = [dict(id=s["id"], n=s["n"], mod=s["mod"], lon=s["lon"], lat=s["lat"], t=s["t"], **({"nm": s["names"]} if s["names"] else {}), **{k: s[k] for k in ("jn", "jnm", "v") if k in s}) for s in SEEDS]   # 名称沿革、所治的县及其沿革、起显年月：content/names.tsv
 DATA = dict(units=UOUT, seeds=SOUT, items=ITEMS)
 C.BUILD.mkdir(exist_ok=True)
 json.dump(GEO, open(C.BUILD / "geo.json", "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))

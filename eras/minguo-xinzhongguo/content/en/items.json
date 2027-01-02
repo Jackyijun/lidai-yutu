@@ -3869,7 +3869,7 @@
  },
  "capital:克孜勒@唐努乌梁海": {
   "mod": "Kyzyl, Tuva, Russia",
-  "note": "In August 1921 the “Tannu Tuva People's Republic” was set up with Soviet Russian backing, with its capital at Khem-Beldyr (renamed Kyzyl in 1926); in October 1944 it was incorporated into the Soviet Union.",
+  "note": "Capital of the “Tannu Tuva People's Republic”, originally called Khem-Beldyr and renamed in 1926; in October 1944 it was incorporated into the Soviet Union.",
   "old": "Kyzyl"
  },
  "capital:克孜勒奥尔达@草原": {
@@ -3894,7 +3894,7 @@
  },
  "capital:北京@中共": {
   "mod": "Beijing",
-  "note": "In March 1949 the CPC Central Committee moved from Xibaipo into Beiping; in September the First Plenary Session of the Chinese People's Political Consultative Conference decided to make Beiping the capital and rename it Beijing; on 1 October the People's Republic of China was founded and the founding ceremony was held.",
+  "note": "In September 1949 the First Plenary Session of the Chinese People's Political Consultative Conference decided to make Beiping the capital and rename it Beijing; on 1 October the People's Republic of China was founded and the founding ceremony was held.",
   "old": "Beijing"
  },
  "capital:北京@北洋政府": {
@@ -4099,7 +4099,7 @@
  },
  "capital:库伦@外蒙古": {
   "mod": "Ulaanbaatar, Mongolia",
-  "note": "In December 1911, instigated by tsarist Russia, the Jebtsundamba Khutughtu declared “independence” at Urga and proclaimed himself emperor; in November 1924 the Mongolian People's Republic was founded and the city was renamed Ulan Bator.",
+  "note": "In December 1911, instigated by tsarist Russia, the Jebtsundamba Khutughtu declared “independence” at Urga and proclaimed himself emperor; in November 1924 the city was renamed Ulan Bator.",
   "old": "Urga"
  },
  "capital:延安@中共": {
@@ -4271,11 +4271,6 @@
   "mod": "Tel Aviv, Israel",
   "note": "Where the founding of the state was proclaimed on 14 May 1948; seat of the provisional government.",
   "old": "Tel Aviv"
- },
- "capital:瑞金@中共": {
-  "mod": "Ruijin, Jiangxi",
-  "note": "In November 1931 the Provisional Central Government of the Chinese Soviet Republic was established at Yeping, Ruijin; in October 1934 the Central Red Army set out on the Long March and withdrew from Ruijin.",
-  "old": "Ruijin"
  },
  "capital:瓦窑堡@中共": {
   "mod": "Wayaobu, Zichang, Shaanxi",
@@ -10703,5 +10698,45 @@
   "note": "The Netherlands set up a post on Humboldt Bay on the north coast of New Guinea, named it Hollandia, and asserted its rule over the western half of New Guinea. In 1944 MacArthur set up his Southwest Pacific headquarters here.",
   "old": "Hollandia",
   "yt": "founded March 1910"
+ },
+ "capital:乌兰巴托@外蒙古": {
+  "mod": "Ulaanbaatar, Mongolia",
+  "note": "In November 1924 the Mongolian People's Republic was founded and Urga was renamed Ulan Bator.",
+  "old": "Ulan Bator"
+ },
+ "capital:赫姆别勒迪尔@唐努乌梁海": {
+  "mod": "Kyzyl, Tuva, Russia",
+  "note": "In August 1921 the “Tannu Tuva People's Republic” was set up with Soviet Russian backing, with its capital at Khem-Beldyr, renamed Kyzyl in 1926.",
+  "old": "Khem-Beldyr"
+ },
+ "capital:瑞京@中共": {
+  "mod": "Ruijin, Jiangxi",
+  "note": "In November 1931 the Provisional Central Government of the Chinese Soviet Republic was established at Yeping, Ruijin, and Ruijin was renamed Ruijing (“Auspicious Capital”); in October 1934 the Central Red Army set out on the Long March and withdrew from the city.",
+  "old": "Ruijing"
+ },
+ "capital:波尔托拉茨克@土库曼": {
+  "mod": "Ashgabat, Turkmenistan",
+  "note": "The name of Ashkhabad from 1919 to 1927; the capital of Turkmenistan from 1924.",
+  "old": "Poltoratsk"
+ },
+ "capital:斯大林纳巴德@塔吉克": {
+  "mod": "Dushanbe, Tajikistan",
+  "note": "Capital of Tajikistan, formerly Dushanbe; renamed in October 1929.",
+  "old": "Stalinabad"
+ },
+ "capital:皮什佩克@吉尔吉斯": {
+  "mod": "Bishkek, Kyrgyzstan",
+  "note": "From 1924 the capital of the Kara-Kirghiz Autonomous Oblast; renamed Frunze in 1926.",
+  "old": "Pishpek"
+ },
+ "capital:第比利斯@格鲁吉亚": {
+  "mod": "Tbilisi, Georgia",
+  "note": "Capital of Georgia, formerly called Tiflis; renamed in August 1936.",
+  "old": "Tbilisi"
+ },
+ "capital:北平@中共": {
+  "mod": "Beijing",
+  "note": "Beiping was peacefully liberated in January 1949, and in March the CPC Central Committee moved there from Xibaipo; in September it was made the capital and renamed Beijing.",
+  "old": "Beiping"
  }
 }

@@ -671,7 +671,7 @@
   const uVar = u => `var(--u-${u})`;
 
   /* ---------------- 语言 ---------------- */
-  // 中文是源文本；英文在构建时并入数据：单位 ne/se/notee，州府 ne/nme/mode/notee（汉末、两晋两卷另有郡名 jne/jnme，两晋卷还有州名 zne/znme），条目 e{…}，节点 erae/era2e/te/de/labe，海名第 5 项，路线地名 pe，今省 ne。
+  // 中文是源文本；英文在构建时并入数据：单位 ne/se/notee，州府 ne/nme/mode/notee（汉末、两晋两卷另有郡名 jne/jnme，民国卷的 jne/jnme 是所治的县，两晋卷还有州名 zne/znme），条目 e{…}，节点 erae/era2e/te/de/labe，海名第 5 项，路线地名 pe，今省 ne。
   // 缺译时构建脚本已把中文填在英文位置，这里只管按当前语言取值。
   // 两晋卷第一轮只有中文（DATA.noen）：隐藏「中 | EN」，一律中文
   const HAS_EN = !DATA.noen && (!("en" in DATA) || !!DATA.en);
@@ -748,7 +748,7 @@
     sn.lzs = {};
     for (const u in sn.lz) if (Array.isArray(sn.lz[u][0])) { sn.lzs[u] = sn.lz[u]; sn.lz[u] = sn.lz[u][0]; }
   }
-  const seedLive = (s, Y) => { const S = SEEDS[s], a = S.a; return (!a || a[0] == null || Y >= a[0]) && (S.v == null || Y >= S.v) && !(WEB.seed_end && a && a[1] != null && Y >= a[1]); };   // 隋唐卷：670 年起补的点、州未置以前的点，此前的节点不画、不列沿革（Y 是 YOF 给的：按年 + 月计时的卷带月份；按 t 计时的卷是月序，将来那些卷要用 a、v 时须先换算）；[web] seed_end 的卷（清卷 1842 年起改用民国卷的点）退出分区以后也不画
+  const seedLive = (s, Y) => { const S = SEEDS[s], a = S.a; return (!a || a[0] == null || Y >= a[0]) && (S.v == null || Y >= S.v) && !(WEB.seed_end && a && a[1] != null && Y >= a[1]); };   // 隋唐卷：670 年起补的点、州未置以前的点，此前的节点不画、不列沿革（Y 是 YOF 给的：按年 + 月计时的卷带月份；按 t 计时的卷是月序，民国卷的 v 也直接记月序）；[web] seed_end 的卷（清卷 1842 年起改用民国卷的点）退出分区以后也不画
   const seedZh = (s, Y) => { const S = SEEDS[s]; if (!S.nm) return S.n; let n = S.n; for (const [y, nm] of S.nm) if (!y || Y >= y) n = nm; return n; };   // 头一项的 0 是「起初」，公元前的节点也算
   const seedName = (s, Y) => {
     if (LANG !== "en") return seedZh(s, Y);
@@ -756,7 +756,7 @@
     if (S.nm) S.nm.forEach(([y, nm], j) => { if (!y || Y >= y) n = (S.nme && S.nme[j]) || nm; });
     return n;
   };
-  // 哪一年是哪个郡国（k 为 jn，汉末、两晋两卷）、哪个州（zn，两晋卷）的治所 → [名字, 英文]，那时不是的、图上不注的为 null。jnm、znm 是沿革 [[起年, 名字], …]，空的是那时不是，第三项为 1 的图上不注，只列进沿革；一直是同一个的没有沿革，只有 jn、zn
+  // 哪一年是哪个郡国（k 为 jn，汉末、两晋两卷；民国卷是哪个县）、哪个州（zn，两晋卷）的治所 → [名字, 英文]，那时不是的、图上不注的为 null。jnm、znm 是沿革 [[起年, 名字], …]，空的是那时不是，第三项为 1 的图上不注，只列进沿革；一直是同一个的没有沿革，只有 jn、zn
   const jnAt = (S, Y, k = "jn") => {
     const L = S[k + "m"], E = S[k + "me"];
     if (!L) return S[k] ? [S[k], S[k + "e"] || S[k]] : null;
@@ -1817,17 +1817,21 @@
   function namesHTML(S) {   // 英文里前后两项写法相同的（多半只是中文换了译名、写法）只列一次；只剩一项、又跟点的本名相同的，整行不列
     let L = (S.nm || []).map(([y, n], j) => [y, isEN() ? (S.nme && S.nme[j]) || n : n]);
     if (isEN()) { L = L.filter((x, j) => !j || x[1] !== L[j - 1][1]); if (L.length === 1 && S.nm.length > 1 && L[0][1] === (S.ne || S.n)) return ""; }
+    if (WEB.first_name && L.length === 1) return "";   // 从头到尾一个名字的，标题已经写着
     return L.map(([y, n]) => nm1(esc(n) + yParen(y))).join(" → ");
   }
   const seedList = (ss, y, sep) => ss.map(s => esc(seedName(s, y) + jnTag(s, y))).join(sep);
   function jnNamesHTML(S, inner, k = "jn") {   // 哪几年是哪个郡国（k 为 zn 时是州）的治所；起初不是的，头一项不列；前后两项写出来一样的只列一次。inner：写在括号里面的，年份不再加括号，只有一项的只写起年
-    const E = S[k + "me"], L = (S[k + "m"] || []).map(([y, n], j) => [y, n ? LZ(n, (E && E[j]) || n) : j ? LZ(k === "zn" ? "不是州治" : "不是郡治", "none") : ""]).filter((x, j, A) => x[1] && !(j && A[j - 1][1] === x[1]));
-    if (inner && L.length === 1) return L[0][0] > 0 ? LZ(`${Math.floor(L[0][0])} 年起`, `from ${Math.floor(L[0][0])}`) : "";
-    return L.map(([y, n]) => nm1(esc(n) + (inner ? (y > 0 ? " " + Math.floor(y) : "") : yParen(y)))).join(" → ");
+    const E = S[k + "me"], L = (S[k + "m"] || []).map(([y, n], j) => [y, n ? LZ(n, (E && E[j]) || n) : j ? LZ(k === "zn" ? "不是州治" : `不是${JUNW[0]}`, "none") : ""]).filter((x, j, A) => x[1] && !(j && A[j - 1][1] === x[1]));
+    const yy = y => TIME === "t" ? tShort(y) : Math.floor(y);   // 按月的卷（民国）写年月
+    const dated = y => TIME === "t" ? y > SNAPS[0].t : y > 0;   // 起初就是的不写起年
+    if (inner && L.length === 1) return dated(L[0][0]) ? LZ(`${yy(L[0][0])} ${TIME === "t" ? "起" : "年起"}`, `from ${yy(L[0][0])}`) : "";
+    return L.map(([y, n]) => nm1(esc(n) + (inner ? (dated(y) ? " " + yy(y) : "") : yParen(y)))).join(" → ");
   }
+  const JUNW = WEB.jun_word || ["郡治", "Commandery seat"];   // jn 一项叫什么：民国卷是「县治」（老府城写城名，括注所治的县：保定（清苑县））
   const HAS_ZN = SEEDS.some(S => S.zn);   // 记州治的卷（两晋）
   // 州治、郡治各一行：这一年是的写「X治所」，括注历年；这一年不是的、图上不注的只列沿革。记州治的卷沿革长，窄屏的提示框只写这一年是的，免得盖住所点的城，沿革看列表
-  const seatHTML = (S, YY, mode) => [["zn", "州治", "Provincial seat"], ["jn", "郡治", "Commandery seat"]].map(([k, zh, en]) => {
+  const seatHTML = (S, YY, mode) => [["zn", "州治", "Provincial seat"], ["jn", JUNW[0], JUNW[1]]].map(([k, zh, en]) => {
     const j = jnAt(S, YY, k), hist = HAS_ZN && mode === "tip" && W < 600 ? "" : jnNamesHTML(S, j, k);
     return j ? `<br><span class="mono">${LZ(zh, "Seat of")}</span>` + LZ(`${esc(j[0])}治所`, esc(j[1])) + (hist ? LZ(`（${hist}）`, ` (${hist})`) : "") : hist ? `<br><span class="mono">${LZ(zh + "沿革", en)}</span>` + hist : "";
   }).join("");
@@ -2427,9 +2431,9 @@
     };
     SEEDS.forEach((S, s) => {
       if (S.t === "r" || !match(keyOf("s", s))) return;
-      const nm = LZ(S.n, S.ne || S.n), note = sNote(S), seat = !HAS_ZN && S.jn && !(S.jnm && !S.jnm[0][1]);   // 起初就是郡治的，郡名括注在城名后面，后来才是的写在沿革里；记州治的卷，州治、郡治都写在沿革里
-      addRow(keyOf("s", s), seat ? nm + LZ(`（${S.jn}）`, ` (${S.jne || S.jn})`) : nm, sMod(S), S.t === "c" || S.t === "t" ? pick(WEB.town_kind || ["城邑", "Town"]) : pick(WEB.pref_kind || ["州府", "Prefecture"]), "var(--c-city)", [S.nm ? namesHTML(S) : "", S.zn ? LZ("州治：", "Provincial seat: ") + (S.znm ? jnNamesHTML(S, false, "zn") : esc(LZ(S.zn, S.zne || S.zn))) : "", S.jnm || HAS_ZN && S.jn ? LZ("郡治：", "Commandery seat: ") + (S.jnm ? jnNamesHTML(S) : esc(LZ(S.jn, S.jne || S.jn))) : ""].filter(Boolean).join("<br>"), [S.lon, S.lat], "",
-        `<span class="chain" style="display:block">${chainHTML(s)}</span>` + (note ? `<span style="display:block;margin-top:3px">${esc(note)}</span>` : ""), S.n);
+      const nm = WEB.first_name && S.nm ? LZ(S.nm[0][1], (S.nme && S.nme[0]) || S.nm[0][1]) : LZ(S.n, S.ne || S.n), note = sNote(S), seat = !HAS_ZN && S.jn && !(S.jnm && !S.jnm[0][1]);   // 起初就是郡治的，郡名括注在城名后面，后来才是的写在沿革里；记州治的卷，州治、郡治都写在沿革里
+      addRow(keyOf("s", s), seat ? nm + LZ(`（${S.jn}）`, ` (${S.jne || S.jn})`) : nm, sMod(S), S.t === "c" || S.t === "t" ? pick(WEB.town_kind || ["城邑", "Town"]) : pick(WEB.pref_kind || ["州府", "Prefecture"]), "var(--c-city)", [S.nm ? namesHTML(S) : "", S.zn ? LZ("州治：", "Provincial seat: ") + (S.znm ? jnNamesHTML(S, false, "zn") : esc(LZ(S.zn, S.zne || S.zn))) : "", S.jnm || HAS_ZN && S.jn ? LZ(`${JUNW[0]}：`, `${JUNW[1]}: `) + (S.jnm ? jnNamesHTML(S) : esc(LZ(S.jn, S.jne || S.jn))) : ""].filter(Boolean).join("<br>"), [S.lon, S.lat], "",
+        `<span class="chain" style="display:block">${chainHTML(s)}</span>` + (note ? `<span style="display:block;margin-top:3px">${esc(note)}</span>` : ""), WEB.first_name && S.nm ? S.nm[0][1] : S.n);
     });
     for (const it of ITEMS) {
       if (!CATNAME[it.c] || !match(keyOf("i", it.i))) continue;
@@ -2647,6 +2651,10 @@
   // 链接里的地点这一期不画的（清卷 1842 年换了一套点），先找同一标识、这一期画着的点，再找同一处的租界记号（达曼、第乌）；都没有才照旧跳到画着它的节点
   const tokKey = g => {
     const k = TOK.get(g), [t, i] = k ? parseKey(k) : [], Y = YOF(SNAPS[si]);
+    if (t === "i" && ITEMS[i].c === "capital" && !capActive(ITEMS[i], NT(SNAPS[si]))) {   // 都城改过名、分几条写的（库伦、乌兰巴托）：找同一政权、同一处、这一期为都城的那条
+      const g0 = GIDS.i[i].split("@")[0], j = ITEMS.findIndex((it, n) => it.c === "capital" && it.st === ITEMS[i].st && GIDS.i[n] && GIDS.i[n].split("@")[0] === g0 && capActive(it, NT(SNAPS[si])));
+      return j >= 0 ? keyOf("i", j) : k;
+    }
     if (t !== "s" || seedLive(i, Y)) return k;
     const s = GIDS.s.findIndex((x, j) => x === g && SEEDS[j].t !== "r" && seedLive(j, Y));
     if (s >= 0) return keyOf("s", s);

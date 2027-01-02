@@ -17,6 +17,9 @@
 |---|---|---|
 | 拼音 | 不标声调；音节界限有歧义时加撇号；ü 保留 | Xi'an、Yan'an、Lüshun、Lüliang |
 | 单字县名 + 县 | 连写 | 涿县 Zhuoxian、涉县 Shexian、蔚县 Yuxian |
+| 两字以上的县名 + 县 | X County；城名后括注所治的县同此 | 邯郸县 Handan County；保定（清苑县）Baoding (Qingyuan County) |
+| 府、州、厅（1910 年） | 与清卷相同：府 X Fu，州 X Zhou（单音节专名连写），厅 X Subprefecture | 保定府 Baoding Fu、绥德州 Suide Zhou、沧州 Cangzhou、丰镇厅 Fengzhen Subprefecture |
+| 设治局 | X Preparatory County | 集宁设治局 Jining Preparatory County |
 | 州（单音节专名） | 连写 | 沧州 Cangzhou、通州 Tongzhou |
 | 镇、堡、口作地名一部分 | 连写；作通名时意译 | 吴起镇 Wuqizhen、瓦窑堡 Wayaobu、古北口 Gubeikou；独树镇 Dushu Town |
 | 关（关隘条目） | X Pass；已成地名的城镇连写 | 平型关 Pingxing Pass、娘子关 Niangzi Pass；城镇「山海关」Shanhaiguan |

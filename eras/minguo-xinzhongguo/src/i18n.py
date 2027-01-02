@@ -5,7 +5,7 @@
 
   units.json    政权、派系、根据地、殖民地  {"国民政府": {"n": 全称, "s": 地图短名（可省）, "note": 说明}}
   labels.json   节点里的当年别名           {"东北军（张学良）": "Northeastern Army (Zhang Xueliang)"}
-  seeds.json    城市与城镇（键为点的 ID）   {"西安": {"mod": 今地, "n": {"西安": …, "长安": …}}}
+  seeds.json    城市与城镇（键为点的 ID）   {"西安": {"mod": 今地, "n": {"西安": …, "长安": …}, "jn": {所治的县: …}}}
   items.json    条目（键为 类别:名称）      {"battle:台儿庄战役": {"old", "mod", "note", "yt", "sides", "cmd", "p": {路线地名: …}}}
                 都城另加 @政权键             "capital:南京@国民政府"
   snaps.json    时间节点（键为 年.月）      {"1937.12": {"era": 纪年, "t": 标题, "d": 概述}}
@@ -53,6 +53,11 @@ def snap_key(s):
     return f"{s['y']}.{s['m']:02d}"
 
 
+def seat_names(s):
+    """这座城先后所治的县（names.tsv 的「县治」）"""
+    return list(dict.fromkeys(x[1] for x in s.get("jnm") or [] if x[1]))
+
+
 def required(geo, data):
     """列出全部需要英文的 (文件, 路径, 中文)。路径是键名组成的元组。"""
     UNIT_KEYS[:] = [u["k"] for u in data["units"]]
@@ -67,6 +72,7 @@ def required(geo, data):
         if s.get("mod"): req.append(("seeds", (s["id"], "mod"), s["mod"]))
         names = [s["n"]] + [n for _, n in (s.get("nm") or [])]
         for n in dict.fromkeys(names): req.append(("seeds", (s["id"], "n", n), n))
+        for n in seat_names(s): req.append(("seeds", (s["id"], "jn", n), n))
     for it in data["items"]:
         k = item_key(it)
         for f in ITEM_FIELDS:
@@ -121,6 +127,9 @@ def attach(geo, data, en=None):
         if s["t"] == "r": continue
         s["ne"] = g("seeds", s["id"], "n", s["n"]) or s["n"]
         if s.get("nm"): s["nme"] = [g("seeds", s["id"], "n", n) or n for _, n in s["nm"]]
+        if s.get("jn"):
+            s["jne"] = g("seeds", s["id"], "jn", s["jn"]) or s["jn"]
+            s["jnme"] = [x[1] and (g("seeds", s["id"], "jn", x[1]) or x[1]) for x in s["jnm"]]
         s["mode"] = g("seeds", s["id"], "mod") or s.get("mod", "")
     for it in data["items"]:
         k = item_key(it)

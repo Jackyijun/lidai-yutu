@@ -4,7 +4,7 @@
 
 An interactive historical map of China and all of Asia from the 1911 Revolution to victory in the War to Resist US Aggression and Aid Korea and the Geneva Conference (1911–1954, opening in 1910 with the last years of the Qing), in Chinese and English. It has 115 monthly snapshots: from the late Qing, Beiyang rule and the warlord wars, through the founding of the Communist Party of China, the first KMT–CPC cooperation and the Northern Expedition, the Central Plains War, the Nanchang and Autumn Harvest Uprisings, the revolutionary base areas and the Long March of the Red Army, to Japan's invasion of China and the nationwide War of Resistance, the Pacific War, the War of Liberation and the founding of the People's Republic of China, the War to Resist US Aggression and Aid Korea and the Vietnamese people's war of resistance against France, ending with the Geneva Conference of 1954. The view covers all of Asia: Japanese expansion, Korea, Siberia, Indochina, Southeast, South, Central and West Asia are all on the map.
 
-The map has 328 states, factions, base areas and colonial divisions; historical and modern names and the allegiance over time of 1,352 cities and towns; 471 battles, 499 events and 82 campaign routes (the four Long March routes and the Western Route Army, the Korean War, the advance into Xizang and the Indochina War are marked stage by stage with arrival dates); 134 capitals and seats, 85 railways, 56 concessions and leased territories and 33 passes.
+The map has 328 states, factions, base areas and colonial divisions; historical and modern names and the allegiance over time of 1,352 cities and towns; 471 battles, 499 events and 82 campaign routes (the four Long March routes and the Western Route Army, the Korean War, the advance into Xizang and the Indochina War are marked stage by stage with arrival dates); 141 capitals and seats, 85 railways, 56 concessions and leased territories and 33 passes.
 
 It continues the *Qing* map (1644–1911): the two maps share the August 1910 snapshot, and this map is authoritative for it. The Qing map copies its territories (the Qing's outline as is, its interior divided into the Qing map's provinces and dependencies), and every point must belong to the same state in both. From 1842 the Qing map reads this map's allegiance points (`content/seeds/`) and the concessions and railways opened before 1911 (`content/items/`), so when `python run.py minguo-xinzhongguo` rebuilds this volume in the monorepo, the Qing volume's stage 1 and territories are recomputed as well.
 
@@ -77,6 +77,7 @@ eras/minguo-xinzhongguo/
 │   ├── nodes.txt          115 snapshots: year.month | era | title
 │   ├── desc/              snapshot descriptions, one file per period
 │   ├── seeds/             1,619 places: cn China (incl. Outer Mongolia, Xizang, Taiwan), ne Northeast Asia, se Southeast Asia and the Pacific, sw South, Central and West Asia
+│   ├── names.tsv          what each of the 1,352 cities and towns was called from which month, which county it was the seat of, and from when it is shown, with sources on every line
 │   ├── snaps/             allegiance at each snapshot: cn1–cn7 seven periods of China, ne, se, sw three regions
 │   ├── units/             states, factions, base areas, colonial divisions: core.py the shared core, the rest by period and region
 │   ├── notes/             notes for the shared units in core.py
@@ -142,9 +143,9 @@ This map uses a hybrid method. Modern international and colonial borders are pre
 日占区: 岳阳
 ```
 
-**Add a place**: add a line `ID longitude latitude modern-place [type] [N=year.month:name,…]` to the right regional file in `seeds/`, then assign it to a unit in the first snapshot block of every period file (`python tools/check.py` lists unassigned places).
+**Add a place**: add a line `ID longitude latitude modern-place [type]` to the right regional file in `seeds/` and, if the place is shown, a row to `names.tsv`, then assign it to a unit in the first snapshot block of every period file (`python tools/check.py` lists unassigned places).
 
-**Renamed places**: add `N=1910:old-name,year.month:new-name` to the place, e.g. `N=1910:奉天,1929.4:沈阳,1932.3:奉天,1945.8:沈阳`.
+**Change what a place is called**: edit its row in `names.tsv`. The column `名称沿革` lists its names, earliest first, as in `奉天府>1913.3>奉天>1929.4>沈阳>1931.9>奉天>1945.8>沈阳`; `县治` gives the county a city was the seat of where the two names differ, shown in brackets on the map, as in Baoding (Qingyuan County); `起显` is the month from which the town existed; the last column gives the sources. The rules are at the head of the file. Put the English of each name in `en/seeds.json`, under `n` (city) or `jn` (county). The August 1910 snapshot is shared with the Qing map: names there must match, and the Qing build checks it.
 
 **Add a snapshot**: insert `@year.month | era | title` in `nodes.txt`, write the description in `desc/`, then write that month's changes from the previous snapshot in the `snaps/*.txt` files concerned, and add a short title to `short.tsv` (if you forget, nothing reports it and the tick stays blank).
 
@@ -188,7 +189,7 @@ Chinese is the source text; the English is written under the same keys in `conte
 |---|---|---|
 | `units.json` | states, factions, base areas, colonial divisions: full name `n`, short map label `s`, note `note` | unit key |
 | `labels.json` | names a unit bears at particular snapshots | Chinese name |
-| `seeds.json` | cities and towns: modern place `mod`, names at different dates `n` | place ID |
+| `seeds.json` | cities and towns: modern place `mod`, names at different dates `n`, counties it was the seat of `jn` | place ID |
 | `items.json` | entry fields `old` `mod` `note` `yt` `sides` `cmd`, place names along routes `p` | `category:name` (capitals add `@unit-key`) |
 | `snaps.json` | snapshots: era `era`, title `t`, description `d` | `year.month` |
 | `misc.json` | sea names, modern province names | Chinese name |

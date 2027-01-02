@@ -21,7 +21,7 @@ default = "派系"
 event = 499
 battle = 471
 river = 149
-capital = 134
+capital = 141
 range = 85
 rail = 85
 route = 82
@@ -79,6 +79,10 @@ h1 = ["民国至新中国初期形势图", "Republican China to the Early PRC"]
 sub = ["1911 — 1954 · 辛亥革命至抗美援朝胜利、日内瓦会议 · 古今地名对照", "1911–1954 · from the 1911 Revolution to victory in Korea and the Geneva Conference · historical and modern place names"]
 # 地图的无障碍名称
 map_label = ["民国至新中国初期形势图", "Map of China from the Republic to the early People’s Republic"]
+# 城名后面括注、提示框里列出的是所治的县（content/names.tsv 的「县治」）：保定（清苑县）
+jun_word = ["县治", "County seat"]
+# 对照表第一栏写 1910 年的名字（点的 ID 是内部标识，和图上写法不同）
+first_name = true
 # 视野：[代号, 中文名, 英文名, [西, 东, 南, 北]]，第一项为默认
 fits = [
   ["cn", "中国", "China", [73, 135, 17, 54]],
